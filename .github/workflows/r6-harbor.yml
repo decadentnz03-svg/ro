@@ -1,0 +1,68 @@
+name: Render R6 on Kaggle
+on:
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: Compressed render script matching the approved SHA-256
+        required: true
+        type: string
+permissions: {}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Verify render input
+        run: |
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, zlib
+          data = json.load(open(os.environ['GITHUB_EVENT_PATH']))['inputs']['payload'].encode()
+          if hashlib.sha256(data).hexdigest() != 'e01d944da9fa693bbb85a021085f003a2b7db6b2b0887ce0162297b04efcf6e9':
+              raise SystemExit("Unexpected script digest")
+          pathlib.Path("job").mkdir()
+          pathlib.Path("job/render.py").write_bytes(zlib.decompress(base64.b64decode(data)))
+          PY
+          python -m pip install -q kaggle==2.2.6
+      - name: Render privately and verify PNG checksums
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          python -u - <<'PY'
+          import json, os, pathlib, time
+          from kaggle import api
+          api.authenticate()
+          owner = api.get_config_value('username')
+          if not owner:
+              raise SystemExit("Authentication failed")
+          print('::add-mask::' + owner)
+          slug = 'r6-harbor-' + os.environ['GITHUB_RUN_ID']
+          ref = owner + '/' + slug
+          meta = dict(id=ref, title='R6 Harbor ' + os.environ['GITHUB_RUN_ID'],
+                      code_file='render.py', language='python', kernel_type='script',
+                      is_private=True, enable_gpu=False, enable_internet=True)
+          pathlib.Path('job/kernel-metadata.json').write_text(json.dumps(meta))
+          result = api.kernels_push('job')
+          if result.error:
+              raise SystemExit(str(result.error)[:300])
+          print('Submitted private render')
+          for _ in range(65):
+              time.sleep(10)
+              state = api.kernels_status(ref)
+              status = str(state.status).split('.')[-1].upper()
+              print(status)
+              if status == 'COMPLETE':
+                  break
+              if status in ('ERROR', 'CANCELLED', 'FAILED'):
+                  raise SystemExit(str(state.failure_message)[:240])
+          else:
+              raise SystemExit('Kaggle timeout')
+          api.kernels_output(ref, 'output', file_pattern=r'^(checks[.]json|error[.]txt)$')
+          error = pathlib.Path('output/error.txt')
+          if error.exists():
+              raise SystemExit(error.read_text()[:450])
+          hashes = json.loads(pathlib.Path('output/checks.json').read_text())
+          if len(hashes) != 7:
+              raise SystemExit('Expected seven renders')
+          for filename, digest in sorted(hashes.items()):
+              print(filename, digest)
+          PY
