@@ -1,0 +1,110 @@
+"""Bối cảnh quầy mới. Module dùng chung với tập, dựng từ các hàm và nguồn của roblox-system."""
+import bpy,math,random
+from mathutils import Vector
+from common import collection,material,ground,lm
+from reference_world import pbr,surface
+from scene_parts import block,ico,line,real,textflat,mat,R
+def mesh(n,verts,faces,mats,indices=None):
+ me=bpy.data.meshes.new(n);me.from_pydata(verts,[],faces);me.update()
+ for m in mats:me.materials.append(mat(m) if isinstance(m,str) else m)
+ if indices:
+  for f,i in zip(me.polygons,indices):f.material_index=i
+ o=bpy.data.objects.new(n,me);collection('Décor').objects.link(o);return o
+def world():
+ s=bpy.context.scene;s.world=bpy.data.worlds.new('Trời quang không mây • chân trời sương xa');s.world.use_nodes=True
+ n=s.world.node_tree.nodes;l=s.world.node_tree.links;n.clear()
+ coord=n.new('ShaderNodeTexCoord');sep=n.new('ShaderNodeSeparateXYZ');l.new(coord.outputs['Generated'],sep.inputs[0]);ab=n.new('ShaderNodeMath');ab.operation='ABSOLUTE';l.new(sep.outputs['Z'],ab.inputs[0]);r=n.new('ShaderNodeValToRGB');l.new(ab.outputs[0],r.inputs[0])
+ el=r.color_ramp.elements;el[0].position=0;el[0].color=lm('#c1e4ef');el[1].position=1;el[1].color=lm('#2077b1')
+ for t,c in [(.06,'#a0d7eb'),(.16,'#80c7e7'),(.32,'#50add7'),(.55,'#2989c6')]:el.new(t).color=lm(c)
+ sky=n.new('ShaderNodeBackground');l.new(r.outputs['Color'],sky.inputs['Color']);sky.inputs[1].default_value=1.05
+ ambient=n.new('ShaderNodeBackground');ambient.inputs['Color'].default_value=(.45,.58,.69,1);ambient.inputs[1].default_value=.47
+ ray=n.new('ShaderNodeLightPath');mix=n.new('ShaderNodeMixShader');l.new(ray.outputs['Is Camera Ray'],mix.inputs[0]);l.new(ambient.outputs[0],mix.inputs[1]);l.new(sky.outputs[0],mix.inputs[2]);out=n.new('ShaderNodeOutputWorld');l.new(mix.outputs[0],out.inputs[0])
+ sun=bpy.data.lights.new('Nắng chính • từ trái mặt tiền','SUN');sun.energy=3.25;sun.color=(1,.91,.81);sun.angle=R(3.2)
+ o=bpy.data.objects.new(sun.name,sun);s.collection.objects.link(o);o.rotation_euler=(R(35),R(-25),R(-52))
+ area=bpy.data.lights.new('Hắt từ trời • không đèn sân khấu','AREA');area.energy=230;area.size=5;area.color=(.84,.93,1);o=bpy.data.objects.new(area.name,area);s.collection.objects.link(o);o.location=(1,-4,4.2);o.rotation_euler=(Vector((-.2,.42,1))-o.location).to_track_quat('-Z','Y').to_euler()
+ s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast';s.view_settings.exposure=.12
+def qtop(name,x,y,z,w,d,wood):
+ o=surface(name,(x,y,z),w,d,wood,1.05,group='Décor');return o
+def table(name,cx,cy,w,d,z,wood,frame='#786044'):
+ for x in (cx-w/2+.06,cx+w/2-.06):
+  for y in (cy-d/2+.055,cy+d/2-.055):block(name+' • chân',(.075,.075,z),(x,y,z/2),frame,.005)
+ for x in (cx-w/2+.06,cx+w/2-.06):block(name+' • giằng',(.055,d-.06,.065),(x,cy,.23),frame,.004)
+ block(name+' • cạnh bàn',(w,d,.061),(cx,cy,z-.026),'#926846',.006)
+ qtop(name+' • gỗ thớ dọc',cx,cy,z+.006,w-.012,d-.012,wood)
+def canopy():
+ # Tấm bạt sân hội tự dựng có độ võng, đường may và khung thật. Không extrude mặt chữ.
+ x0,x1=-1.65,.85;y0,y1=-.60,1.22;nx,ny=20,8;verts=[];faces=[]
+ for j in range(ny+1):
+  y=y0+(y1-y0)*j/ny;zg=2.20+.34*j/ny
+  for i in range(nx+1):
+   t=i/nx;u=j/ny;z=zg-.075*math.sin(math.pi*t)-.042*math.sin(math.pi*u);verts.append((x0+(x1-x0)*t,y,z))
+ for j in range(ny):
+  for i in range(nx):
+   p=j*(nx+1)+i;faces.append((p,p+1,p+nx+2,p+nx+1))
+ cloth=material('Canvas đỏ dâu • màu sạch, rough 0.86','#b74438',.86);n=cloth.node_tree.nodes;l=cloth.node_tree.links;c=n.new('ShaderNodeTexCoord');v=n.new('ShaderNodeTexNoise');v.inputs['Scale'].default_value=128;v.inputs['Detail'].default_value=1;l.new(c.outputs['Generated'],v.inputs[0]);b=n.new('ShaderNodeBump');b.inputs['Strength'].default_value=.09;b.inputs['Distance'].default_value=.001;l.new(v.outputs['Fac'],b.inputs['Height']);l.new(b.outputs[0],n.get('Principled BSDF').inputs['Normal'])
+ ob=mesh('Mái canvas cạnh quầy',verts,faces,[cloth]);ob.modifiers.new('Bề dày vải','SOLIDIFY').thickness=.003
+ for i in (0,5,10,15,20):line('Đường may mái',[tuple(verts[j*(nx+1)+i][k]+(.003 if k==2 else 0) for k in range(3)) for j in range(ny+1)],.002,'#c2674e')
+ vs=[];fs=[]
+ for i in range(nx+1):
+  x,y,z=verts[i];vs.extend([(x,y-.004,z),(x,y-.011,z-.14-.018*math.cos(6*math.pi*i/nx))])
+ for i in range(nx):fs.append((2*i,2*i+1,2*i+3,2*i+2))
+ mesh('Yếm vải',vs,fs,[cloth])
+ for x in (x0+.04,x1-.04):
+  for y,h in [(y0+.05,2.19),(y1-.04,2.53)]:block('Trụ khung bạt',(.043,.043,h),(x,y,h/2),'#515b50',.004)
+ line('Ống trước mái',[(x0,y0,2.155),(x1,y0,2.155)],.016,'#8b8476')
+def bowl(n,at,r,metal):
+ x,y,z=at;vs=[];fs=[];segments=40
+ rings=[(.04*r,0),(.6*r,.012),(.85*r,.04),(r,.09),(1.01*r,.104),(.965*r,.109),(.89*r,.069),(.52*r,.026),(.07*r,.017)]
+ for radius,h in rings:
+  for i in range(segments):
+   t=2*math.pi*i/segments;vs.append((x+radius*math.cos(t),y+radius*math.sin(t),z+h))
+ for j in range(len(rings)-1):
+  for i in range(segments):
+   k=j*segments+i;k2=j*segments+(i+1)%segments;fs.append((k,k2,k2+segments,k+segments))
+ return mesh(n,vs,fs,[metal])
+def loaf(n,x,y,z,t,shade):
+ o=ico(n,(x,y,z),(.14,.061,.052),shade);o.rotation_euler.z=t
+ for off in (-.059,-.012,.045):
+  px=x+off*math.cos(t);py=y+off*math.sin(t)
+  line('Entaille de pain',[(px-.010,py-.022,z+.041),(px+.010,py+.023,z+.044)],.0045,'#f0cb85')
+def cotton(x,y,z,col):
+ line('Bâton de barbe à papa',[(x,y,z),(x+.012,y+.005,z+.36)],.006,'#b89869')
+ for j in range(4):
+  a=j*2.5;ico('Kẹo bông trong ly',(x+math.cos(a)*.025,y+math.sin(a)*.027,z+.29+j*.044),(.078-j*.007,.072-j*.007,.10),col)
+def build_market():
+ world();stone=pbr('cobblestone_pavement','Đá tự nhiên • quầy hội',tint=(.83,.89,.91,1));wood=pbr('wood_table','Bàn gỗ thật • Poly Haven',tint=(.95,.86,.73,1));grass=pbr('leafy_grass','Vạt cỏ ven chợ',tint=(.44,.83,.42,1));asphalt=pbr('asphalt_02','Đường asphalt')
+ # Sàn chống see-through, đá nhìn cận chỉ chiếm vùng hoạt động. Xa hơn là lối qua đường và triền vườn.
+ surface('Lối đá dưới quầy',(0,0,0),31,14,stone,2.4,group='Sàn')
+ surface('Đất vườn bên dốc',(0,17,-.10),120,58,grass,4.5,group='Sàn')
+ surface('Mặt đường yên',(0,8.05,-.045),48,3.0,asphalt,3.2,group='Sàn')
+ for x in range(-16,18,3):block('Bó lề vát',(2.96,.17,.17),(x,6.36,-.005),'#a8ad9f',.018)
+ for x in (-1.8,-.69,.36,1.5,2.4):
+  block('Rãnh thoát sàn',(.026,1.04,.008),(x,2.25,-.020),'#677264')
+ for x,y,h,ang in [(-4.0,4.1,4.85,-12),(3.1,6.6,5.60,32),(-1.9,9.9,6.8,132),(6.4,9.0,6.4,-70),(-6.8,9.1,7.6,36),(6,15,8.2,170),(0,19,8.6,-25),(-11.2,14,8.1,60)]:
+  real('tree',(x,y,-.04 if y<7 else -.085),h,ang)
+ real('shop',(-6.4,10.2,-.095),5.7,15);real('row',(13.2,26.5,-.09),12.5,-21)
+ # Dãy nhà ở xa, không dùng atlas 512 cho vật cận; xe bánh mì thật ở kích thước đời thực.
+ cart=real('cart',(-.66,.51,0),1.94,-5);canopy()
+ for x in (-1.55,-.10):block('Đế chân đỡ sàn',(.10,.10,.027),(x,-.50,.0135),'#777a68',.01)
+ metal=material('Thép khay bán hàng','#b6c0ba',.31);metal.node_tree.nodes.get('Principled BSDF').inputs['Metallic'].default_value=.64
+ table('Quầy giao bánh',.38,-.35,1.24,.57,.90,wood,frame='#495b4e')
+ # Trục ngang quầy: khay bánh trái; kẹo bông, menu và dụng cụ mua hàng bên phải.
+ bowl('Khay bánh nướng',(.18,-.35,.906),.255,metal)
+ for i,(xx,yy,zz,t) in enumerate([(.12,-.40,.991,.1),(.24,-.32,.994,-.30),(.05,-.29,1.002,.32),(.15,-.32,1.046,-.5),(.26,-.38,1.05,.43)]):loaf('Bánh giòn',xx,yy,zz,t,['#bd802e','#d69c4b','#bb7235'][i%3])
+ for k in range(3):
+  x=.67+k*.068;y=-.41+(k%2)*.06
+  block('Ly đứng đựng que',(.085,.095,.13),(x,y,.971),'#ebd7b7',.008);cotton(x,y,.98,['#e8a1aa','#d9c3a7','#dfa79b'][k])
+ # Bảng in không tự phát sáng; nằm ở sát quầy, giữ mặt tiền cart gốc.
+ block('Thẻ giá gỗ',(.43,.035,.23),(.55,-.635,1.01),'#38594c',.006);textflat('BÁNH NÓNG',(.55,-.656,1.044),.063,'#fff2cf');textflat('KẸO BÔNG',(.55,-.656,.975),.046,'#edce99')
+ # Cạnh gần: góc bàn nhận đồ tạo overlap chứ không hàng cờ chạy ngang framing.
+ table('Bàn nhận đồ',1.48,-1.34,.69,.55,.72,wood,frame='#776747')
+ for j in range(3):block('Giấy gói',(.23,.16,.004),(1.33+j*.025,-1.35+j*.018,.731+j*.005),'#e5cfa1')
+ # Bàn xa thật và lối vào hội hơi chéo.
+ table('Bàn bên vườn',1.52,4.55,1.4,.58,.76,wood)
+ for x in (-.3,2.05):block('Trụ quầy xa',(.055,.06,2.15),(x,4.7,1.075),'#776351')
+ line('Mép lều quầy xa',[(-.5,4.7,2.15),(.2,4.7,2.10),(1.2,4.7,2.10),(2.3,4.7,2.15)],.052,'#9aa779')
+ # Phần phụ: không lặp cờ khắp nơi, chỉ ba cờ nhỏ gắn trên sợi dây sau cây.
+ line('Dây ba cờ',[(1.65,4.62,2.97),(2.7,4.7,2.76),(4.2,4.88,2.97)],.009,'#7d806d')
+ for j,(xx,yy,zz,col) in enumerate([(2.3,4.67,2.83,'#ae6a42'),(2.69,4.7,2.77,'#d3a64c'),(3.08,4.75,2.81,'#477c78')]):mesh('Cờ nhỏ',[(xx,yy,zz),(xx+.28,yy,zz+.016),(xx+.14,yy-.04,zz-.29)],[(0,1,2)],[col])
+ bpy.context.view_layer.update()
+ return dict(cart=cart,anchors={'cart':[-.66,.51,1.05],'tray':[.18,-.35,1.01],'canopy':[-.4,-.6,2.15],'tree':[-1.9,9.9,4.4],'prep':[1.45,-1.3,.72]})
