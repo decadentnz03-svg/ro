@@ -1,0 +1,4 @@
+# Tập 1: Nhà nào tắt đèn — REVIEW
+Script được user duyệt. Nhánh riêng, dùng pipeline Blender/EEVEE và voice clock hệ thống, không dùng town trước. Bối cảnh riêng: ven sông có phố cong, tiệm điện, rạp phim thật, trường + sân bóng rổ thật, cầu đá, đồi an toàn. Model CC BY thật được kiểm thumbnail/license/cache, PBR CC0. R6 đơn giản nguyên tác vì nguồn rig/face user cấp không được public redistribution; 13 FK phù hợp hợp đồng local.
+Voice Piper offline vi_VN-vais1000-medium, 151.121587s, 59 câu; 690 mốc tiếng đo từ phoneme alignments trên PCM cùng lần tổng hợp, không ước lượng. Resolver 59 shot/3627f ở 24fps, one-word SRT. Không nhạc.
+Render GitHub dùng ep01_render.py; pure frame reset state, nước, nhà di chuyển cùng real assets. Stills review 60% 8 samples và moving draft 25% 2 samples trước full 100% 16 samples raytrace. Không gọi ảnh review thành final.
