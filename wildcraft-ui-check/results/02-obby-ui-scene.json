@@ -1,0 +1,369 @@
+{
+  "id": "scene_wildlife",
+  "name": "Wildlife Adventure",
+  "environment": "roblox_obby",
+  "duration": 16,
+  "objects": [
+    {
+      "id": "obj_roblox_spawn_pad_129",
+      "assetId": "roblox_spawn_pad",
+      "name": "SpawnLocation Pad",
+      "category": "buildings",
+      "position": [
+        0,
+        0,
+        4.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "idle",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_roblox_obby_stage_130",
+      "assetId": "roblox_obby_stage",
+      "name": "Rainbow Obby Stage",
+      "category": "buildings",
+      "position": [
+        0,
+        0,
+        -2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.3,
+        1.3
+      ],
+      "animation": "idle",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_roblox_tycoon_plot_131",
+      "assetId": "roblox_tycoon_plot",
+      "name": "Tycoon Dropper Plot",
+      "category": "buildings",
+      "position": [
+        -7.2,
+        0,
+        -3.5
+      ],
+      "rotation": [
+        0,
+        0.35,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_roblox_island_cliff_132",
+      "assetId": "roblox_island_cliff",
+      "name": "Studded Cliff Plateau",
+      "category": "nature",
+      "position": [
+        7.5,
+        0,
+        -6.5
+      ],
+      "rotation": [
+        0,
+        -0.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_roblox_stud_tree_133",
+      "assetId": "roblox_stud_tree",
+      "name": "Stud Tree L",
+      "category": "nature",
+      "position": [
+        -6.5,
+        0,
+        3.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_roblox_stud_tree_134",
+      "assetId": "roblox_stud_tree",
+      "name": "Stud Tree R",
+      "category": "nature",
+      "position": [
+        7.2,
+        2.2,
+        -6.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_noob_135",
+      "assetId": "blox_noob",
+      "name": "Classic Noob",
+      "category": "characters",
+      "position": [
+        -1.8,
+        0,
+        2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "wave",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_obby_pro_136",
+      "assetId": "blox_obby_pro",
+      "name": "Obby Speedrunner",
+      "category": "characters",
+      "position": [
+        -2.8,
+        0.55,
+        -2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "jump",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_police_137",
+      "assetId": "blox_police",
+      "name": "Blox City Officer",
+      "category": "characters",
+      "position": [
+        2.2,
+        0,
+        2.6
+      ],
+      "rotation": [
+        0,
+        -0.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "walk",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_cat_hoodie_138",
+      "assetId": "blox_cat_hoodie",
+      "name": "Kitty Hoodie Avatar",
+      "category": "characters",
+      "position": [
+        4.2,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "dance",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_king_139",
+      "assetId": "blox_king",
+      "name": "Blox Royal King",
+      "category": "characters",
+      "position": [
+        -4.6,
+        0,
+        -1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "wave",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    }
+  ],
+  "lighting": {
+    "preset": "day",
+    "ambientIntensity": 0.45,
+    "directionalIntensity": 1.55,
+    "hemisphereIntensity": 0.75,
+    "pointLightIntensity": 0.4,
+    "sunElevation": 48,
+    "sunAzimuth": 38,
+    "fogEnabled": true,
+    "fogDensity": 0.011,
+    "skyColor": "#8ecae6",
+    "fogColor": "#a8dadc",
+    "shadowsEnabled": true
+  },
+  "camera": {
+    "mode": "fixed",
+    "fov": 48,
+    "position": [
+      7.3,
+      4.9,
+      12.4
+    ],
+    "target": [
+      -0.35,
+      1,
+      -1.8
+    ],
+    "followTargetId": null,
+    "autoOrbitSpeed": 0.45,
+    "keyframes": []
+  }
+}

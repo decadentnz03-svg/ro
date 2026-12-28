@@ -1,0 +1,47 @@
+{
+  "upstream": "2eaa43c71cfe33105897f6dca8e00e75a55da471",
+  "githubRun": "52343026809",
+  "implementation": "Original upstream npm run dev + original React UI preset clicks, SSE-connected documented MCP camera tool, original viewport native canvas PNG extraction",
+  "mcp": {
+    "name": "wildcraft-threejs-mcp",
+    "version": "1.1.0"
+  },
+  "shots": [
+    {
+      "id": "01-city-ui",
+      "preset": "city",
+      "uiLabel": "Town & City",
+      "objectCount": 16,
+      "connectedViewports": 1,
+      "width": 1440,
+      "height": 900,
+      "sampledColors": 4623,
+      "sha256": "9b4ec55bfd9eb93dbb44dd17e4041109a4198686312fa9b031906411bebb2fb3",
+      "proofSha256": "247a5ec8c157a78f8cb386af048cf7a7edf3207f7e561621c1c8781788dc5fa4"
+    },
+    {
+      "id": "02-obby-ui",
+      "preset": "roblox_obby",
+      "uiLabel": "Roblox Obby World",
+      "objectCount": 11,
+      "connectedViewports": 1,
+      "width": 1440,
+      "height": 900,
+      "sampledColors": 3644,
+      "sha256": "fe988812a5b25d9fb4fe1af0ca590af6269956120cea595d7532c312bdd520ac",
+      "proofSha256": "513e8ad312bd13b4456728a6aa7eed48d5f39bb0e1d438fa329c7a3820ad1a02"
+    },
+    {
+      "id": "03-valley-ui",
+      "preset": "voxel_sunset_valley",
+      "uiLabel": "Voxel Sunset Valley",
+      "objectCount": 18,
+      "connectedViewports": 1,
+      "width": 1440,
+      "height": 900,
+      "sampledColors": 2804,
+      "sha256": "5c5f58368879d4f6ed6bdb99053b3aebe06c5bbab89990972990da8d02ed2378",
+      "proofSha256": "a86ee826177eb25886e91d2718c29c080520ae860eca4957a584ea42ebdd0ee1"
+    }
+  ]
+}

@@ -1,0 +1,581 @@
+{
+  "id": "scene_wildlife",
+  "name": "Wildlife Adventure",
+  "environment": "voxel_sunset_valley",
+  "duration": 16,
+  "objects": [
+    {
+      "id": "obj_voxel_mountain_peak_129",
+      "assetId": "voxel_mountain_peak",
+      "name": "Sunset Ridge Peak L",
+      "category": "nature",
+      "position": [
+        -10.5,
+        0,
+        -16.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.4,
+        2.5,
+        2.4
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_mountain_peak_130",
+      "assetId": "voxel_mountain_peak",
+      "name": "Sunset Ridge Peak R",
+      "category": "nature",
+      "position": [
+        1.5,
+        0,
+        -18
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.8,
+        3,
+        2.8
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_castle_131",
+      "assetId": "voxel_castle",
+      "name": "Sunset Citadel Castle",
+      "category": "buildings",
+      "position": [
+        10.5,
+        0,
+        -14.5
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0
+      ],
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_waterfall_cliff_132",
+      "assetId": "voxel_waterfall_cliff",
+      "name": "Waterfall Canyon Cliff",
+      "category": "nature",
+      "position": [
+        -7.2,
+        0,
+        -5.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.35,
+        1.35,
+        1.35
+      ],
+      "animation": "water_flow",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_ring_portal_133",
+      "assetId": "voxel_ring_portal",
+      "name": "Fiery Ember Ring Portal",
+      "category": "buildings",
+      "position": [
+        7.8,
+        0,
+        -5.8
+      ],
+      "rotation": [
+        0,
+        -0.45,
+        0
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "animation": "idle",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_village_house_134",
+      "assetId": "voxel_village_house",
+      "name": "Valley Cottage A",
+      "category": "buildings",
+      "position": [
+        -1.8,
+        0,
+        -8.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_village_house_135",
+      "assetId": "voxel_village_house",
+      "name": "Valley Cottage B",
+      "category": "buildings",
+      "position": [
+        3.5,
+        0,
+        -9.2
+      ],
+      "rotation": [
+        0,
+        -0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_oak_tree_136",
+      "assetId": "voxel_oak_tree",
+      "name": "Valley Oak L",
+      "category": "nature",
+      "position": [
+        -11.5,
+        0,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_oak_tree_137",
+      "assetId": "voxel_oak_tree",
+      "name": "Valley Oak R",
+      "category": "nature",
+      "position": [
+        11,
+        0,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_pond_oasis_138",
+      "assetId": "voxel_pond_oasis",
+      "name": "Lower River Pool",
+      "category": "nature",
+      "position": [
+        -4.8,
+        0,
+        3.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "water_flow",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_truck_139",
+      "assetId": "voxel_truck",
+      "name": "Adventure Truck A",
+      "category": "vehicles",
+      "position": [
+        -0.6,
+        0,
+        -3.5
+      ],
+      "rotation": [
+        0,
+        0.45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "drive",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_truck_140",
+      "assetId": "voxel_truck",
+      "name": "Adventure Truck B",
+      "category": "vehicles",
+      "position": [
+        2.8,
+        0,
+        -4.8
+      ],
+      "rotation": [
+        0,
+        0.25,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "idle",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {
+        "primaryColor": "#1d4ed8"
+      },
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_alex_141",
+      "assetId": "blox_alex",
+      "name": "Alex (Hero)",
+      "category": "characters",
+      "position": [
+        -1.6,
+        0,
+        2.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "wave",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_luna_142",
+      "assetId": "blox_luna",
+      "name": "Luna",
+      "category": "characters",
+      "position": [
+        0.2,
+        0,
+        2.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "talk",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_bolt_143",
+      "assetId": "blox_bolt",
+      "name": "Bolt Robot",
+      "category": "characters",
+      "position": [
+        1.5,
+        0,
+        2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "jump",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_hoodie_hero_144",
+      "assetId": "voxel_hoodie_hero",
+      "name": "Winter Hoodie Hero",
+      "category": "characters",
+      "position": [
+        -3.1,
+        0,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "idle",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_blox_the_admin_145",
+      "assetId": "blox_the_admin",
+      "name": "The Admin",
+      "category": "characters",
+      "position": [
+        5.8,
+        0,
+        -2.5
+      ],
+      "rotation": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "idle",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_voxel_glow_sword_146",
+      "assetId": "voxel_glow_sword",
+      "name": "Glowing Pixel Sword",
+      "category": "gaming",
+      "position": [
+        -0.7,
+        0.4,
+        2.5
+      ],
+      "rotation": [
+        0.3,
+        0.2,
+        -0.3
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    }
+  ],
+  "lighting": {
+    "preset": "sunset",
+    "ambientIntensity": 0.35,
+    "directionalIntensity": 1.25,
+    "hemisphereIntensity": 0.55,
+    "pointLightIntensity": 1.05,
+    "sunElevation": 11,
+    "sunAzimuth": 16,
+    "fogEnabled": true,
+    "fogDensity": 0.015,
+    "skyColor": "#d95b26",
+    "fogColor": "#f59e56",
+    "shadowsEnabled": true
+  },
+  "camera": {
+    "mode": "fixed",
+    "fov": 48,
+    "position": [
+      3.8,
+      3.6,
+      10.2
+    ],
+    "target": [
+      0,
+      2.25,
+      -4.1
+    ],
+    "followTargetId": null,
+    "autoOrbitSpeed": 0.45,
+    "keyframes": []
+  }
+}

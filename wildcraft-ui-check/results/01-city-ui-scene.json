@@ -1,0 +1,519 @@
+{
+  "id": "scene_wildlife",
+  "name": "Wildlife Adventure",
+  "environment": "city",
+  "duration": 16,
+  "objects": [
+    {
+      "id": "obj_road_129",
+      "assetId": "road",
+      "name": "Main Avenue A",
+      "category": "buildings",
+      "position": [
+        0,
+        0,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        1.8
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_road_130",
+      "assetId": "road",
+      "name": "Main Avenue B",
+      "category": "buildings",
+      "position": [
+        0,
+        0,
+        -9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        1.8
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_skyscraper_131",
+      "assetId": "skyscraper",
+      "name": "Metro Glass Tower",
+      "category": "buildings",
+      "position": [
+        -6.5,
+        0,
+        -8.5
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.3,
+        1.3
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_office_tower_132",
+      "assetId": "office_tower",
+      "name": "Apex Corporate Plaza",
+      "category": "buildings",
+      "position": [
+        -6.2,
+        0,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_modern_mall_133",
+      "assetId": "modern_mall",
+      "name": "Central Shopping Mall",
+      "category": "buildings",
+      "position": [
+        -6.8,
+        0,
+        5.5
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_hotel_tower_134",
+      "assetId": "hotel_tower",
+      "name": "Grand Skyline Hotel",
+      "category": "buildings",
+      "position": [
+        6.5,
+        0,
+        -7.5
+      ],
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_apartment_tower_135",
+      "assetId": "apartment_tower",
+      "name": "Parkview Residences",
+      "category": "buildings",
+      "position": [
+        6.2,
+        0,
+        -0.5
+      ],
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_hospital_136",
+      "assetId": "hospital",
+      "name": "City Medical Center",
+      "category": "buildings",
+      "position": [
+        6.8,
+        0,
+        6.2
+      ],
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_observatory_tower_137",
+      "assetId": "observatory_tower",
+      "name": "Skyline Needle Spire",
+      "category": "buildings",
+      "position": [
+        0,
+        0,
+        -17
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.35,
+        1.35,
+        1.35
+      ],
+      "animation": "none",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_streetlight_138",
+      "assetId": "streetlight",
+      "name": "Street Lamp L",
+      "category": "buildings",
+      "position": [
+        -2.8,
+        0,
+        2.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "idle",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_streetlight_139",
+      "assetId": "streetlight",
+      "name": "Street Lamp R",
+      "category": "buildings",
+      "position": [
+        2.8,
+        0,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "idle",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_sports_car_140",
+      "assetId": "sports_car",
+      "name": "Red Supercar",
+      "category": "vehicles",
+      "position": [
+        -1,
+        0,
+        3.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "drive",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "patrol_line",
+      "motionRadius": 5.5
+    },
+    {
+      "id": "obj_ev_suv_141",
+      "assetId": "ev_suv",
+      "name": "Electric SUV",
+      "category": "vehicles",
+      "position": [
+        1,
+        0,
+        -4.5
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "drive",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_motorcycle_142",
+      "assetId": "motorcycle",
+      "name": "Sport Superbike",
+      "category": "vehicles",
+      "position": [
+        2.4,
+        0,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "drive",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_male_143",
+      "assetId": "male",
+      "name": "City Architect",
+      "category": "characters",
+      "position": [
+        -3.3,
+        0,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "talk",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    },
+    {
+      "id": "obj_female_144",
+      "assetId": "female",
+      "name": "Pedestrian",
+      "category": "characters",
+      "position": [
+        3.2,
+        0,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animation": "wave",
+      "animationSpeed": 1,
+      "animationStart": 0,
+      "animationEnd": 0,
+      "material": {},
+      "keyframes": [],
+      "visible": true,
+      "motionMode": "static",
+      "motionRadius": 0
+    }
+  ],
+  "lighting": {
+    "preset": "day",
+    "ambientIntensity": 0.45,
+    "directionalIntensity": 1.55,
+    "hemisphereIntensity": 0.75,
+    "pointLightIntensity": 0.4,
+    "sunElevation": 48,
+    "sunAzimuth": 38,
+    "fogEnabled": true,
+    "fogDensity": 0.011,
+    "skyColor": "#8ecae6",
+    "fogColor": "#a8dadc",
+    "shadowsEnabled": true
+  },
+  "camera": {
+    "mode": "fixed",
+    "fov": 48,
+    "position": [
+      10,
+      8.6,
+      21
+    ],
+    "target": [
+      0,
+      3,
+      -4
+    ],
+    "followTargetId": null,
+    "autoOrbitSpeed": 0.45,
+    "keyframes": []
+  }
+}
