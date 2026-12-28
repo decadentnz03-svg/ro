@@ -1,0 +1,80 @@
+{
+  "shot": "S02",
+  "action": "grow",
+  "place": "shop",
+  "camera": "CAM-02",
+  "lens_mm": 30,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    72,
+    128
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 72,
+      "ray_front_m": 7.497,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        -0.037,
+        0.602
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 99,
+      "ray_front_m": 8.354,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.073,
+        0.512
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 127,
+      "ray_front_m": 5.918,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.159,
+        0.468
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    72,
+    100,
+    128
+  ],
+  "hashes": {
+    "72": "7274f2218643ac486fa7b2533108f2bb57c549375b14df8517888417ace1c0d3",
+    "100": "dc8905b39aed70648659da3dc75dbbbbb5a02e367bbc1fab3bfd4bc37d7c9de5",
+    "128": "d7fc1a36583ae935ed19120a8319bdb23369d3ffca5021afc15ae7025793b769"
+  }
+}

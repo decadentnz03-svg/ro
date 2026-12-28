@@ -1,0 +1,77 @@
+{
+  "shot": "S05",
+  "action": "split",
+  "place": "school",
+  "camera": "CAM-05",
+  "lens_mm": 28,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "CÔ",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    238,
+    368
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 238,
+      "ray_front_m": 16.652,
+      "ray_object": "Sân tập",
+      "torso_uv": [
+        0.282,
+        0.456
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 302,
+      "ray_front_m": 16.661,
+      "ray_object": "Sân tập",
+      "torso_uv": [
+        0.259,
+        0.445
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 367,
+      "ray_front_m": 9.731,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        0.235,
+        0.434
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    238,
+    303,
+    368
+  ],
+  "hashes": {
+    "238": "ea5665c52e52bacb40fbe64fa3eb97a19136d657c3f302931b5c8302e1879d19",
+    "303": "3317ae80763e508262f0615b5005909445d71a1ce4572628651b78263a2dba7a",
+    "368": "ed385539979ab365a20218a5beb38e1ab8bc4e522d369b4f4eaa58d74ae171af"
+  }
+}
