@@ -1,0 +1,6 @@
+# Rà lại tỷ lệ theo cảm giác “thành phố tí hon”
+Trước: [run 52363557837](https://github.com/decadentnz03-svg/ro/actions/runs/52363557837), cảnh nhà ga ngang, props rời, hai góc ngoài ga không thấy người. Nhận xét của người dùng là về cảm giác thu nhỏ chứ không yêu cầu dựng thành phố đồ chơi.
+
+Sau: đúng cùng công trình ga CC BY; dựng camera phối cảnh dọc theo sân ga như người đang đứng ở đó. Máy cao 1,54 m trên bề mặt đi bộ, 26 mm / FOV dọc khoảng 69°, không DOF/tilt-shift, nhân vật R6 làm mốc tỷ lệ ngay cạnh máy; mái che 3,6 m trên sàn, cột và ray lặp vào xa, ga cao 10,3 m. Ánh sáng ban ngày với [Kloofendal 48d Partly Cloudy Pure Sky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky), Greg Zaal và Jarod Guest, [CC0](https://polyhaven.com/license). Các kích thước còn lại / tác giả mô hình xem EP02.md.
+Tên dán cũ trên mặt ga được định vị bằng ray từ PNG GitHub cũ tới hình học thật; biển tiếng Việt mới đặt vừa đúng vật thể. Biển địa hình ĐỘ CAO 840 MÉT giữ phẳng 2D. Hai câu thoại thật từ L012–L013; không lồng nhạc hay dùng hình/tiếng riêng của video tham chiếu. Đối chiếu video gốc riêng ở giây 4/9/33/54; không tái đăng frame gốc.
+Bản này để **duyệt góc/tỷ lệ và chất liệu**, chưa phải phim hoàn chỉnh. Người thật xem các ảnh và clip trước khi công bố đạt; trường/hẻm núi/các place sau chỉ dựng và kiểm, không render đến khi người dùng duyệt.

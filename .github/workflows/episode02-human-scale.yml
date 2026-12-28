@@ -1,0 +1,93 @@
+name: EP02 | Human-scale station | Blender EEVEE
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/human_scale.py','.github/workflows/episode02-human-scale.yml','roblox-system/e2/cue/scale-cue.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: episode02-human-scale-review
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [stills, motion]
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Verify public source, attribution and exact word clock
+        working-directory: roblox-system
+        run: |
+          set -eu
+          python3 e2/unpack.py
+          python3 -m pip install --break-system-packages -r requirements.txt
+          python3 -m unittest discover -s tests -v
+          python3 e2/clock.py e2/cue
+          test ! -d local/import && test ! -d inputs
+      - name: Install pinned Blender 4.3.2/Mesa and ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb ffmpeg fonts-dejavu-core
+          curl -fsSL --retry 4 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir /tmp/e2blender && tar -xJf /tmp/blender.tar.xz -C /tmp/e2blender --strip-components=1
+          /tmp/e2blender/blender --version
+      - name: Render the original episode place with the common pipeline
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/ep02-render /tmp/ep02-delivery
+          curl -fsSL --retry 3 https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr -o /tmp/ep02-sky.hdr
+          echo 'fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798  /tmp/ep02-sky.hdr' | sha256sum -c -
+          /tmp/e2blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P e2/human_scale.py -- --sky /tmp/ep02-sky.hdr --mode ${{ matrix.mode }} --out /tmp/ep02-render
+          cp /tmp/ep02-render/scale-audit.json /tmp/ep02-delivery/geometry-audit.json
+          echo "${GITHUB_SHA}" > /tmp/ep02-delivery/commit.txt
+          echo "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /tmp/ep02-delivery/run.txt
+          cp e2/EP02.md /tmp/ep02-delivery/credits-compliance.md
+          cp e2/SCALE_REVIEW.md /tmp/ep02-delivery/
+          if [ "${{ matrix.mode }}" = stills ]; then
+            cp /tmp/ep02-render/*.png /tmp/ep02-delivery/
+            test "$(find /tmp/ep02-delivery -name '*.png' | wc -l)" = 5
+            python3 e2/scale-pixels.py /tmp/ep02-delivery
+          else
+            read start frames <<< "$(python3 -c 'import json;d=json.load(open("e2/cue/scale-cue.json"));print(d["start_sec"],d["frames"])')"
+            test "$(find /tmp/ep02-render -name 'f_*.png' | wc -l)" = "$frames"
+            ffmpeg -v error -ss "$start" -i e2/ep02-vi.ogg -t "$(python3 -c "print($frames/24)")" -ar 48000 -ac 1 -y /tmp/scene.wav
+            python3 05_output/assemble.py --frames '/tmp/ep02-render/f_%04d.png' --voice /tmp/scene.wav --out /tmp/ep02-delivery/canh-cua-nho-duong-camera-moi.mp4 --fps 24
+            ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,r_frame_rate:format=duration -of json /tmp/ep02-delivery/canh-cua-nho-duong-camera-moi.mp4 > /tmp/ep02-delivery/ffprobe.json
+          fi
+          cd /tmp/ep02-delivery && sha256sum * > /tmp/checksums.txt && mv /tmp/checksums.txt .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EP02-scale-${{ matrix.mode }}-${{ github.run_id }}
+          path: /tmp/ep02-delivery/
+          if-no-files-found: error
+          retention-days: 30
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-02-door}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: EP02-scale-*-${{ github.run_id }}
+          path: releases/episode02-scale/${{ github.run_id }}
+      - name: Publish only output from this Actions run on the episode branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir="releases/episode02-scale/${GITHUB_RUN_ID}"
+          find "$dir" -type f | sort
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$dir" && git commit -m "Publish attributed EP02 place review from Actions ${GITHUB_RUN_ID}"
+          git push origin HEAD:roblox/episode-02-door

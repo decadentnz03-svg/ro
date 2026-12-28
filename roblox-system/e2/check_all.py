@@ -3,7 +3,11 @@ import sys,json,traceback,argparse
 from pathlib import Path
 from types import SimpleNamespace
 E=Path(__file__).resolve().parent;sys.path.insert(0,str(E));import direct
-p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);p.add_argument('--only',default='');p.add_argument('--resume',action='store_true');args=p.parse_args(sys.argv[sys.argv.index('--')+1:]);args.out.mkdir(parents=True,exist_ok=True)
+p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);p.add_argument('--only',default='');p.add_argument('--resume',action='store_true');p.add_argument('--public-asset-root',type=Path,help='Preflight exact previously verified redistribution cache, e.g. /tmp/staging/04_blender/assets');args=p.parse_args(sys.argv[sys.argv.index('--')+1:]);args.out.mkdir(parents=True,exist_ok=True)
+if args.public_asset_root:
+ import common,reference_world,lighting
+ for mod in (common,reference_world,lighting):
+  mod.AS=args.public_asset_root.resolve()
 errors=[];shots=list(map(int,args.only.split(','))) if args.only else list(range(1,60))
 for i in shots:
  f=args.out/(f'EP2_S{i:02}'+'.json')

@@ -66,7 +66,7 @@ def stage(sh,n):
     if k=='unhook':addprop(boy,'knob')
    focus=(px,py,1.58);eye=(px-1.32,py-3.06,1.85);lens=35
   elif k in ('arrival','rails','light-snow','spring','amber'):
-   focus=(.40,9.3,2.75);eye=(-6.2,-.8,2.54);lens=31
+   focus=(.40,7.25,3.40);eye=(5.9,-.4,2.25);lens=31
    if k=='rails':eye=(-4.0,2.51,1.14);focus=(8.3,3.21,.65)
   elif k in ('clock','clockwork'):
    focus=(-2.05,5.423,2.88);eye=(-2.9,3.55,2.89);lens=46
@@ -116,7 +116,7 @@ def stage(sh,n):
    fl=mountain();fl.keyframe_insert('location',frame=1);fl.location=(.28,.08,-.86);fl.keyframe_insert('location',frame=n)
    if k=='bus':focus=(.4,4.5,1.35);eye=(-3.9,-1.31,2.07);lens=31
    elif k=='avalanche':focus=(1.23,11.77,1.31);eye=(5.5,4.2,3.59);lens=33
-   else:focus=(.85,6.8,1.75);eye=(-3.2,-6.30,3.2);lens=29
+   else:focus=(1.5,10.15,1.68);eye=(-6.30,-2.60,4.80);lens=29
   settinglight(s,'mountain')
  elif loc=='bakery':
   obs=bakery();settinglight(s,loc);focus=(0,2.45,1.8);eye=(-3.8,-3.6,2.55);lens=31
@@ -142,7 +142,7 @@ def do(args):
  for f in sorted(set((1,max(1,n//2),n))):
   s.frame_set(f);v=world_to_camera_view(s,cam,Vector(focus));vis=camera_clear(cam,Vector(focus),skips)
   di=Vector(focus)-cam.location;hit=s.ray_cast(bpy.context.evaluated_depsgraph_get(),cam.location,di.normalized(),distance=di.length);first=hit[4].name if hit[0] else None
-  intended={'avalanche':('Snow drifts',),'darkcase':('Gelato crest',),'window':('EP2 • Valley house 0',),'rescue':('EP02 • Rescue car',)}
+  intended={'warehouse':('Swinging warehouse door','Warehouse panel',),'valley':('EP2 • Valley house',),'bus':('EP02 • School bus',),'snowroad':('Snow drifts',),'avalanche':('Snow drifts',),'darkcase':('Gelato crest',),'window':('EP2 • Valley house 0',),'rescue':('EP02 • Rescue car',)}
   surface_seen=bool(first and any(first.startswith(k) for k in intended.get(sh['setup'],())))
   qa['samples'].append({'f':f,'center_uv':[round(v.x,3),round(v.y,3)],'visibility_ray_to_center':vis,'first_surface':first,'expected_subject_surface':surface_seen,'camera_path_clear_to_subject':bool(vis or surface_seen)})
   if args.mode=='stills':
