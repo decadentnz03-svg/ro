@@ -1,0 +1,61 @@
+name: WildCraft · Render gallery
+on:
+  push:
+    branches: [wildcraft-render-gallery]
+    paths:
+      - 'wildcraft-gallery/**'
+      - '!wildcraft-gallery/renders/**'
+      - '.github/workflows/wildcraft-render.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: 3rj4n/Wildcraft3s
+          ref: 2eaa43c71cfe33105897f6dca8e00e75a55da471
+          path: upstream
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Render three native WildCraft presets
+        working-directory: wildcraft-gallery
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          CHROME_BIN="$(command -v google-chrome)" node render.mjs ../upstream ./renders
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wildcraft-gallery-png
+          path: wildcraft-gallery/renders/
+          retention-days: 14
+          if-no-files-found: error
+  gallery:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wildcraft-render-gallery
+      - uses: actions/download-artifact@v4
+        with:
+          name: wildcraft-gallery-png
+          path: wildcraft-gallery/renders
+      - name: Publish only the verified images and manifest
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- wildcraft-gallery/renders/01-town-avenue.png wildcraft-gallery/renders/02-obby-plaza.png wildcraft-gallery/renders/03-sunset-valley.png wildcraft-gallery/renders/manifest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish three GitHub-rendered WildCraft stills"
+            git push origin HEAD:wildcraft-render-gallery
+          fi
