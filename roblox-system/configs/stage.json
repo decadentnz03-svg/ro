@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "stage",
+  "title": "Sân thử nhân vật",
+  "materials": {
+    "floor": "#c99f6a",
+    "back": "#40746d",
+    "trim": "#f0cb76"
+  },
+  "pieces": [
+    {
+      "n": "Sàn",
+      "shape": "box",
+      "p": [
+        0,
+        0,
+        -0.1
+      ],
+      "s": [
+        12,
+        10,
+        0.2
+      ],
+      "mat": "floor"
+    },
+    {
+      "n": "Phông",
+      "shape": "box",
+      "p": [
+        0,
+        2,
+        2.2
+      ],
+      "s": [
+        12,
+        0.2,
+        4.4
+      ],
+      "mat": "back"
+    },
+    {
+      "n": "Dải sáng",
+      "shape": "box",
+      "p": [
+        0,
+        1.88,
+        1.1
+      ],
+      "s": [
+        12,
+        0.05,
+        0.12
+      ],
+      "mat": "trim"
+    }
+  ],
+  "anchors": {
+    "hero": [
+      0,
+      0,
+      0
+    ]
+  },
+  "lights": {
+    "sun": [
+      30,
+      -32,
+      -26
+    ],
+    "power": 3
+  },
+  "cameras": {
+    "test": {
+      "loc": [
+        0,
+        -5.8,
+        1.5
+      ],
+      "look": [
+        0,
+        0,
+        1.2
+      ],
+      "lens": 49,
+      "res": [
+        640,
+        800
+      ]
+    }
+  },
+  "cast": [
+    {
+      "name": "An",
+      "p": [
+        0,
+        0,
+        0
+      ],
+      "heading": 180,
+      "color": "#af492b",
+      "face": "Cheerful Grin.png"
+    }
+  ]
+}

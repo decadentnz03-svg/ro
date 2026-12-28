@@ -1,0 +1,8 @@
+# Ba tập mới — review trước sản xuất
+Đọc cả 10 SRT do user cung cấp riêng (không phát hành source SRT), so cấu trúc Kreelux 01-find-the-formula/02-write-the-script và In This Town directing/pipeline/camera. Nguồn SRT gốc dài 2:14–2:53 (667–855 tiếng viết cách nhau bởi dấu cách, ~300 tiếng/phút; khác đếm "410 words" tiếng Anh trong guide). Ba truyện nguyên tác theo nhịp: hook một luật có thể nhìn thấy → 3 ví dụ đời sống/hài → giới hạn luật → điểm yếu + clue → biến cố/time pressure → thử thất bại → dùng clue/đảo nghĩa → cứu người → câu kết callback. Không copy nhân vật/cảnh/tên/thoại gốc, không dùng âm thanh/nhạc từ SRT/video.
+
+1. **Nhà nào tắt đèn**: đề xuất ưu tiên vì hook quái vật/cảnh đêm, shot môi trường ven sông–trường–đồi mạnh, reveal đảo chiều gợi cảm xúc. Cần môi trường modular thật, nước/mưa và parent animation chuyển một building. Không cần quái vật phức tạp: silhouette original.
+2. **Cánh cửa nhớ đường**: ưu tiên ga tàu, trường/sân ga tương phản tuyết, cảm xúc ký ức ông nội. Portal bằng cut/plate real geometry, không dùng ảnh AI thay scene.
+3. **Cây phấn vẽ lối thoát**: dễ sản xuất nhất, trường/chợ/lễ hội với tường phép hình học; hiệu ứng dễ đọc, lối ra là cao trào, môi trường có nhiều chi tiết đời sống.
+
+Sau khi duyệt story: chốt bối cảnh/asset sheet 3 góc thật, cho user xem, tiếp voice script từng line với tag, align_words và shotlist theo từ; 9:16 24fps EEVEE, preview/hook/stills QA trước final. GitHub Actions chỉ public source tự viết và assets CC BY/CC0 đủ credit; rig/face/catalog nguồn riêng không chia sẻ nếu quyền chưa rõ. Scene Blender public render environment-only hoặc cast nguyên tác có license phù hợp; production rig riêng chạy với nguồn user cung cấp.

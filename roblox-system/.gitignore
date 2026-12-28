@@ -1,0 +1,28 @@
+# Tài sản nguồn / thành phẩm cá nhân: không đẩy lên Git
+local/
+output/
+.env
+.env.*
+!.env.example
+*.blend1
+*.blend2
+__pycache__/
+*.py[cod]
+*.zip
+*token*
+*secret*
+*.pem
+.DS_Store
+
+# Tài sản tải về và đầu ra riêng tư
+04_blender/assets/*
+!04_blender/assets/README.md
+03_audio/*.mp3
+03_audio/*.wav
+03_audio/narration_words.json
+04_blender/*.blend
+05_output/*
+!05_output/README.md
+06_qa/generated/
+
+!05_output/assemble.py

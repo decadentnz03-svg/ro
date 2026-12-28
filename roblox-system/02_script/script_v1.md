@@ -1,0 +1,1 @@
+Ở thị trấn này đồng hồ luôn đứng yên. Nhưng sáng nay nó vừa chạy lại.

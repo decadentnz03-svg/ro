@@ -1,0 +1,162 @@
+{
+  "rigs": [
+    {
+      "file": "Starter_2.0_Rig.blend",
+      "collections": [
+        "Starter 2.0 Rig"
+      ],
+      "armatures": [
+        {
+          "name": "Starter 2.0 Rig",
+          "bone_count": 62,
+          "fk13_available": true,
+          "missing_fk": []
+        }
+      ]
+    },
+    {
+      "file": "Starter_Blocky_Rig.blend",
+      "collections": [
+        "Starter Blocky Rig"
+      ],
+      "armatures": [
+        {
+          "name": "Blocky Rig",
+          "bone_count": 57,
+          "fk13_available": true,
+          "missing_fk": []
+        }
+      ]
+    },
+    {
+      "file": "Starter_Boy_Rig.blend",
+      "collections": [
+        "Starter Boy Rig"
+      ],
+      "armatures": [
+        {
+          "name": "Starter Boy Rig",
+          "bone_count": 77,
+          "fk13_available": true,
+          "missing_fk": []
+        }
+      ]
+    },
+    {
+      "file": "Starter_Girl_Rig.blend",
+      "collections": [
+        "Starter Girl Rig"
+      ],
+      "armatures": [
+        {
+          "name": "Starter Girl Rig",
+          "bone_count": 78,
+          "fk13_available": true,
+          "missing_fk": []
+        }
+      ]
+    },
+    {
+      "file": "Starter_Man_Rig.blend",
+      "collections": [
+        "Starter Man Rig"
+      ],
+      "armatures": [
+        {
+          "name": "Starter Man Rig",
+          "bone_count": 65,
+          "fk13_available": true,
+          "missing_fk": []
+        }
+      ]
+    },
+    {
+      "file": "Starter_Superhero_Rig.blend",
+      "collections": [
+        "Starter Superhero Rig"
+      ],
+      "armatures": [
+        {
+          "name": "Starter Superhero Rig",
+          "bone_count": 57,
+          "fk13_available": true,
+          "missing_fk": []
+        }
+      ]
+    },
+    {
+      "file": "Starter_Woman_Rig.blend",
+      "collections": [
+        "Starter Woman Rig"
+      ],
+      "armatures": [
+        {
+          "name": "Starter Woman Rig",
+          "bone_count": 63,
+          "fk13_available": true,
+          "missing_fk": []
+        }
+      ]
+    }
+  ],
+  "face_count": 377,
+  "notice": "All 7 opened and 39 FK rotation curves each verified at frames 1/24/48. Source-driver warnings on several variants; only Blocky verified for visual clothes/face/render.",
+  "fk_smoke": [
+    {
+      "rig": "Starter_2.0_Rig.blend",
+      "name": "Starter 2.0 Rig",
+      "bones": 62,
+      "fk_curves": 39,
+      "frame_check": 24,
+      "status": "FK key/skeleton smoke only; visual UV/head/clothing not tested"
+    },
+    {
+      "rig": "Starter_Blocky_Rig.blend",
+      "name": "Blocky Rig",
+      "bones": 57,
+      "fk_curves": 39,
+      "frame_check": 24,
+      "status": "FK key/skeleton smoke only; visual UV/head/clothing not tested"
+    },
+    {
+      "rig": "Starter_Boy_Rig.blend",
+      "name": "Starter Boy Rig",
+      "bones": 77,
+      "fk_curves": 39,
+      "frame_check": 24,
+      "status": "FK key/skeleton smoke only; visual UV/head/clothing not tested"
+    },
+    {
+      "rig": "Starter_Girl_Rig.blend",
+      "name": "Starter Girl Rig",
+      "bones": 78,
+      "fk_curves": 39,
+      "frame_check": 24,
+      "status": "FK key/skeleton smoke only; visual UV/head/clothing not tested"
+    },
+    {
+      "rig": "Starter_Man_Rig.blend",
+      "name": "Starter Man Rig",
+      "bones": 65,
+      "fk_curves": 39,
+      "frame_check": 24,
+      "status": "FK key/skeleton smoke only; visual UV/head/clothing not tested"
+    },
+    {
+      "rig": "Starter_Superhero_Rig.blend",
+      "name": "Starter Superhero Rig",
+      "bones": 57,
+      "fk_curves": 39,
+      "frame_check": 24,
+      "status": "FK key/skeleton smoke only; visual UV/head/clothing not tested"
+    },
+    {
+      "rig": "Starter_Woman_Rig.blend",
+      "name": "Starter Woman Rig",
+      "bones": 63,
+      "fk_curves": 39,
+      "frame_check": 24,
+      "status": "FK key/skeleton smoke only; visual UV/head/clothing not tested"
+    }
+  ]
+}
