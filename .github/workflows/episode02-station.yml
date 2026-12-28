@@ -8,7 +8,7 @@ permissions:
   contents: read
 concurrency:
   group: episode02-place-review
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -52,6 +52,7 @@ jobs:
           if [ "${{ matrix.mode }}" = stills ]; then
             cp /tmp/ep02-render/*.png /tmp/ep02-delivery/
             test "$(find /tmp/ep02-delivery -name '*.png' | wc -l)" = 5
+            python3 e2/qa_scouts.py /tmp/ep02-delivery
           else
             read start frames <<< "$(python3 -c 'import json;d=json.load(open("e2/cue/preview-cue.json"));print(d["start_sec"],d["frames"])')"
             test "$(find /tmp/ep02-render -name 'f_*.png' | wc -l)" = "$frames"

@@ -31,7 +31,7 @@ def block(n,s,p,m,g='EP02 • Original set dressing',bev=0):
 def flat(t,pos,size,color):
  o=text(t,pos,size,color,group='EP02 • Flat printed lettering');o.data.extrude=0;o.data.bevel_depth=0;return o
 def sphere(n,at,scale,m):
- bpy.ops.mesh.primitive_uv_sphere_add(segments=24,ring_count=12,location=at);o=bpy.context.object;o.name=n;o.scale=scale;o.data.materials.append(m);relocate(o,collection('EP02 • Original set dressing'));return o
+ bpy.ops.mesh.primitive_uv_sphere_add(segments=24,ring_count=12,location=at);o=bpy.context.object;o.name=n;o.scale=scale;[setattr(poly,'use_smooth',True) for poly in o.data.polygons];o.data.materials.append(m);relocate(o,collection('EP02 • Original set dressing'));return o
 def parent(o,p):
  world=o.matrix_world.copy();o.parent=p;o.matrix_world=world;return o
 def empty(n,at):
@@ -88,7 +88,7 @@ def station():
  sta=gltf(S,'EP02 • Nieborowice station (CC BY)');rotate(sta,90);move_to(sta,(1,12.65,.35),8.20)
  rails()
  # Actual pine forest as shared GN instances. Leave silhouette gaps to show sky and facade.
- common_world.TREE=PINE;points=[(-15,9,0),(-13,13,0),(-11,22,0),(13,16,0),(15,13,0),(19,7,0),(22,0,0),(-22,-2,0),(11,23,0)]
+ common_world.TREE=PINE;points=[(-7.6,6.9,0),(7.85,6.8,0),(10.95,8.2,0),(-9.65,5.9,0),(-15,9,0),(-13,13,0),(-11,22,0),(13,16,0),(15,13,0),(19,7,0),(22,0,0),(-22,-2,0),(11,23,0)]
  tr=common_world.tree_scatter(points);ng=tr.modifiers[0].node_group;inst=next(n for n in ng.nodes if n.type=='INSTANCE_ON_POINTS');ins=ng.nodes.new('FunctionNodeRandomValue');ins.data_type='FLOAT';ins.inputs[2].default_value=1.9;ins.inputs[3].default_value=3.75;ng.links.new(ins.outputs[1],inst.inputs['Scale'])
  # Mountain silhouettes in receding planes; rounded faceted ridges, not backdrop cards.
  random.seed(18)
@@ -100,6 +100,11 @@ def station():
   for dx in (-.58,.58):block('Bench iron leg',(.105,.43,.48),(x+dx,6.05,.62),ink)
   for j in range(4):block('Bench slat',(1.7,.11,.06),(x,5.83+j*.12,.93),mat('Varnished chestnut','#a1663c'),bev=.015)
   for j in range(3):block('Bench back slat',(1.7,.08,.09),(x,6.25,1.10+j*.115),mat('Varnished chestnut','#a1663c'),bev=.015)
+ for px,py in [(-5.7,5.5),(5.83,5.72)]:
+  earth=mat('Rich earth','#453b2a');fol=mat('Glossy summer leaves','#42823d');pine=mat('Deep leaf','#2e6942');pot=mat('Station brick planter','#ad6146')
+  block('Original terracotta planter',(1.28,.6,.45),(px,py,.59),pot,bev=.045);block('Planter lip',(1.35,.65,.09),(px,py,.848),trim if 'trim' in locals() else mat('Sandstone','#cfb18c'),bev=.025);block('Live planting bed',(1.21,.52,.06),(px,py,.89),earth)
+  for j in range(6):
+   z=.98+random.uniform(0,.14);bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1,radius=1,location=(px-.49+j*.185,py+random.uniform(-.08,.08),z));ob=bpy.context.object;ob.scale=(.205,.19,.21+random.uniform(0,.10));ob.data.materials.append(fol if j%2 else pine);relocate(ob,collection('EP02 • Foliage'))
  sx=1.40;sy=5.88
  for dx in (-1.40,1.40):block('Enamel sign posts',(.076,.076,1.70),(sx+dx,sy,1.19),ink)
  block('Station enamel board frame',(3.14,.11,.75),(sx,sy,2.02),brass,bev=.03)
@@ -148,13 +153,21 @@ def doorway():
 def run():
  p=argparse.ArgumentParser();p.add_argument('--mode',choices=['check','stills','motion'],required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);a.out.mkdir(exist_ok=True,parents=True)
  bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;render_settings(s,True);s.render.use_overwrite=True;s.render.use_placeholder=False;sta=station();hinge=doorway();look('bright')
+ sun=next(x for x in bpy.data.objects if x.type=='LIGHT' and x.data.type=='SUN');sun.rotation_euler=Vector((10,20,-28)).to_track_quat('-Z','Y').to_euler();sun.data.energy=4.45;sun.data.color=(1,.84,.68);s.view_settings.exposure=.25
+ for o in sta:
+  for mt in o.data.materials:
+   if mt and mt.use_nodes:
+    grade=mt.node_tree.nodes.get('Guide Look Saturation')
+    if grade:grade.inputs['Value'].default_value=1.28;grade.inputs['Saturation'].default_value=1.16
  lamp('Bedroom window warm baffle',(-2.2,-7.2,3.8),(0,-4.8,1.3),250,(1,.83,.66),3.6)
- floor=ground(2.8,5.12,z_start=1.35,collection_name=G);boy=actor('MINH',(2.8,5.12,floor),'#c96837',128);pose(boy,1,{'Head':(0,4,0),'Upperarm.L':(9,0,-10)},constant=False);pose(boy,80,{'Head':(0,-5,0),'Upperarm.L':(-9,0,4)});pose(boy,143,{'Head':(0,-7,2),'Upperarm.L':(4,0,-7)})
+ floor=ground(.85,-5.56,z_start=1.15,collection_name=G);boy=actor('MINH',(.85,-5.56,floor),'#c96837')
+ for f,angle,x,y in [(1,75,.85,-5.56),(30,75,.85,-5.56),(44,80,.85,-5.50),(61,51,.97,-5.50),(84,18,1.07,-5.6),(143,11,1.10,-5.72)]:
+  pose(boy,f,{'Head':(-4,(-4 if f<50 else -15),0),'Upperarm.R':(angle,0,0),'Upperarm.L':(3,0,-6),'Lowerarm.R':(4 if f<48 else 14,0,0)},(.85 if f<44 else x,y,floor))
  # 6 seconds from real narration clause, at 24fps: turn + reveal, not a fake camera pan.
  keys=[(1,0),(32,0),(48,8),(84,78),(119,102),(143,103)]
  for f,z in keys:hinge.rotation_euler.z=RAD(z);hinge.keyframe_insert('rotation_euler',frame=f)
- e0=(.67,-6.20,1.64);v0=(.37,-4.84,1.54);e1=(.19,-6.62,1.81);v1=(.05,-4.80,1.70);e2=(.10,-6.28,1.80);v2=(.25,8.5,2.38)
- pan=camera('EP02_CAM_PORTAL',e0,v0,32);camera_path(pan,[(1,e0,v0),(50,e1,v1),(100,e2,v2),(143,(-.15,-5.39,1.75),(.60,8.4,2.9))])
+ e0=(-.57,-7.11,1.90);v0=(.43,-4.93,1.52);e1=(-.52,-7.24,1.86);v1=(.25,-4.80,1.68);e2=(-.25,-7.53,1.82);v2=(.25,8.5,2.38)
+ pan=camera('EP02_CAM_PORTAL',e0,v0,32);camera_path(pan,[(1,e0,v0),(50,e1,v1),(100,e2,v2),(143,(-.21,-7.65,1.74),(.50,8.4,2.83))])
  wide=camera('EP02_CAM_STATION',(-6.4,-1.30,2.41),(.3,10.1,2.75),31);clue=camera('EP02_CAM_840',(-.05,2.35,2.25),(1.08,5.9,2.05),31)
  cue=json.loads((BASE/'cue/preview-cue.json').read_text());nframes=cue['frames'];turn=cue['turn_frame']
  def convert(frame):
@@ -179,6 +192,7 @@ def run():
  if a.mode=='check':return
  if a.mode=='stills':
   s.render.resolution_percentage=50
+  s.timeline_markers.clear() # prevent bound-camera timeline from overriding scouting cameras during render
   for name,cam,f in [('01-knob',pan,1),('02-hinge',pan,(nframes+1)//2),('03-doorway',pan,nframes),('04-ga-deo-may',wide,nframes),('05-840m',clue,nframes)]:
    s.frame_set(f);s.camera=cam;s.render.filepath=str(a.out/(name+'.png'));bpy.ops.render.render(write_still=True)
  else:
