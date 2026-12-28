@@ -52,7 +52,9 @@ def sunsky():
  d=bpy.data.lights.new('Nắng xiên','SUN');d.energy=3.2;d.angle=R(2);o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.rotation_euler=(R(33),R(-28),R(-32))
  for nm,loc,energy,col in [('Fill',(-1,-5,7),650,(1,.93,.81)),('Viền',(3,5,6),800,(1,.9,.69))]:
   q=bpy.data.lights.new(nm,'AREA');q.energy=energy;q.color=col;q.shape='DISK';q.size=7;o=bpy.data.objects.new(nm,q);s.collection.objects.link(o);o.location=loc;o.rotation_euler=(Vector((0,0,1))-o.location).to_track_quat('-Z','Y').to_euler()
- s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast'
+ # Look game/Roblox: trời azure thật sự xanh; tách màu nền nhìn thấy khỏi ánh sáng fill.
+ bg2=n.new('ShaderNodeBackground');bg2.inputs['Color'].default_value=(.024,.37,.89,1);bg2.inputs['Strength'].default_value=1.0;path=n.new('ShaderNodeLightPath');mix=n.new('ShaderNodeMixShader');l.new(path.outputs['Is Camera Ray'],mix.inputs[0]);l.new(bg.outputs[0],mix.inputs[1]);l.new(bg2.outputs[0],mix.inputs[2]);l.new(mix.outputs[0],n.get('World Output').inputs[0])
+ s.view_settings.view_transform='Khronos PBR Neutral';s.view_settings.look='None';s.view_settings.exposure=-.22
 def bunting(y,z,phase=0):
  points=[(-10+i,y,z+.008*(i-10)**2-.65) for i in range(21)]
  line('Dây cờ hội',points,.014,'#304249')
@@ -67,7 +69,7 @@ def station(place,act):
  surface("Lòng đường",(0,-14,-.04),80,7,asphalt,3,group='Sàn')
  for x in range(-26,28,4):block('Vạch tim',(1.7,.13,.023),(x,-14,-.02),'#e8ac39')
  for i in range(7):block('Sơn qua đường',(.5,3,.02),(-5+i*.9,-11.4,-.024),'#f0f2e8')
- for x in (-18,0,18):real('row',(x,16,0),8.3,0)
+ for x,y,angle,h in [(-18,20,7,9.3),(0,21,0,7.2),(19,18,-12,8.4)]:real('row',(x,y,0),h,angle)
  for x,y,h in [(-9,6,5.1),(10,8,5.8),(-15,8,5.9),(16,6.5,4.2)]:real('tree',(x,y,0),h,(x*7)%360)
  if place in ('shop','road','flower','garden'):
   real('shop',(-2.6,6.1,0),5.35);real('cart',(3.9,2.8,.01),2.05,-19);real('tent',(-7.5,2.6,0),2.8,90)
@@ -82,11 +84,13 @@ def station(place,act):
     x=-1.7+i%4*.47;y=1.3+i//4*.34
     line('Cành',[(x,y,0),(x,y,.68)],.023,'#438c58');ico('Hoa',(x,y,.76),(.19,.18,.2),['#f2ac33','#f66475','#ec6f43'][i%3])
  elif place in ('school','class'):
-  surface('Sân tập',(0,2,.008),14,11,pbr('leafy_grass','Cỏ sân trường'),1.8,group='Sàn')
+  surface('Sân tập',(0,2,.008),14,11,pbr('leafy_grass','Cỏ sân trường',tint=(.38,1.18,.48,1)),1.8,group='Sàn')
   for x in (-5.5,5.5):line('Khung thành',[(x,2.4,0),(x,2.4,1.8),(x,4.8,1.8),(x,4.8,0)],.07,'#ecf0ea')
   for y in (-1.1,5.9):block('Biên sân',(11,.08,.012),(0,y,.02),'#f1f4db')
   block('Trục sân',(.07,7,.011),(0,2.4,.019),'#f1f4db')
-  fascia('TRƯỜNG TIỂU HỌC BỜ SÔNG',0,7,3.2,7,'#24566a')
+  fascia('SÂN BÓNG  •  BỜ SÔNG',0,7,2.54,6.3,'#23625d')
+  for xx in (-2.9,2.9):block('Cột bảng sân',(.13,.13,2.53),(xx,7,1.26),'#5d645a')
+  for yy in (-2.05,6.82):block('Dải màu biên sân',(15,.16,.017),(0,yy,.02),'#d7864d')
   for x in (-3.4,0,3.2):block('Ghế sân trường',(2.1,.52,.12),(x,5.75,.47),'#9a623e');block('Bệ ghế',(1.2,.29,.42),(x,5.75,.21),'#697c7a')
   if place=='class':
    block('Ghế Tùng',(.74,.78,.11),(1.5,.92,.42),'#c48d60');block('Lưng ghế',(.74,.09,.72),(1.5,1.29,.76),'#e1aa75');block('Chân ghế',(.44,.43,.4),(1.5,.94,.2),'#546878')
@@ -94,12 +98,42 @@ def station(place,act):
   # Quảng trường hình quạt, chừa trục thoát chính; không copy phố cũ.
   for x,y,rot,h,kind in [(-5.1,3.1,-12,2.55,'stall'),(4.1,3.4,10,2.85,'tent'),(-1.1,8.2,4,2.35,'cart'),(7.1,6.1,-18,2.5,'stall'),(-7.4,7.1,40,3.1,'tent')]:real(kind,(x,y,0),h,rot)
   fascia('KẸO BÔNG',4.1,1.95,2.35,2.4,'#aa3f50');fascia('CHỢ MÙA HÈ',-4.8,1.6,2.4,2.8,'#a44636')
-  for yy in (4.5,8.2):bunting(yy,4.6,round(yy))
+  for yy in (3.5,8.2):bunting(yy,4.6,round(yy))
+  # Vệt gạch/đá gọn dẫn mắt vào quầy bánh bên trái và sân khấu phía sau.
+  for j in range(12):
+   for side in (-1,1):
+    x=-1.8+side*1.65+j*.15;y=-4.1+j*.67
+    o=block('Viền lối đi gạch nung',(.26,.6,.014),(x,y,.022),'#b37b53');o.rotation_euler.z=-.18
+  for x,y in [(-3.35,-1.1),(3.10,1.32)]:
+   block('Hộp gỗ tiểu cảnh',(.85,.71,.55),(x,y,.275),'#ad794d',.035)
+   for k2 in range(7):ico('Cúc lễ hội',(x+(k2%3-1)*.17,y+(k2//3-1)*.14,.61+(k2%2)*.09),(.12,.13,.15),['#f3b62d','#f47c45','#63814c'][k2%3])
   block('Sân khấu',(6,3,.54),(1.3,8,.27),'#815e4d');fascia('LỄ HỘI MÙA HÈ',1.3,6.51,3.75,5.3,'#0d6b79',.73)
   for x in (-1.2,3.8):block('Truss sân khấu',(.1,.12,3.8),(x,6.6,1.9),'#4b606a')
   if place in ('maze','sweet','fair'):
    for x,y,sz in [(-4.3,1.5,(.16,3,2)),(-5.4,3.2,(2.3,.16,2)),(4.2,4.7,(.16,3.1,2)),(3.0,6.1,(2.6,.16,2)),(-1.8,5,(2.4,.16,2))]:
     block('Mê cung phấn',sz,(x,y,1.01),'#dfe6e2',.035)
+ # Các đạo cụ có chức năng trong chính kịch bản: thỏ, trái bóng, hộp phấn trắng/xám.
+ if place=='garden':
+  for j,(x,y) in enumerate([(-1.55,.12),(1.22,1.14)]):
+   col=('#ded6bc','#c2b39a')[j];ico('Thỏ cạnh luống',(x,y,.19),(.2,.28,.20),col);ico('Đầu thỏ',(x,y-.18,.32),(.14,.15,.14),col)
+   for side in (-1,1):
+    e=ico('Tai thỏ',(x+side*.071,y-.15,.50),(.046,.064,.16),col);e.rotation_euler.y=side*.12
+    ico('Mắt thỏ',(x+side*.082,y-.294,.346),(.024,.023,.027),'#40392c')
+ if place=='school':
+  ball=ico('Bóng đá trường',(1.02,.11,.223),(.22,.22,.22),'#eee9d9');ball.data.materials.append(mat('#293b47'))
+  for face in ball.data.polygons:
+   if face.index%4==1:face.material_index=1
+ if place=='shop' and act=='newsign':
+  block('Kệ trưng bày hộp phấn',(1.3,.51,.84),(.9,1.38,.42),'#b48353',.045)
+  for j in range(2):
+   block('Khay phấn',(.44,.32,.08),(.6+j*.57,1.36,.89),'#c69b5c',.018)
+   for i in range(5):block('Phấn trắng và xám',(.055,.22,.05),(.46+j*.57+i*.069,1.36,.955),'#f8f2df' if j==0 else '#788283',.01)
+ # Bồn cây phủ lớp gạch thật Poly Haven, UV theo mét (không kéo dãn một atlas cho cả phố).
+ if place in ('garden','school','road','shop'):
+  brick=pbr('brick_wall_001','Gạch bồn cây')
+  for x in (-5,6.5):
+   block('Nắp bồn cây',(1.51,.92,.13),(x,4.13,.42),'#c0ab8f',.023)
+   face=surface('Mặt gạch bồn cây',(x,3.69,.21),1.45,.42,brick,.9,group='Décor');face.rotation_euler.x=math.pi/2
  if place!='garden':
   for x in (-8.2,8.5):
    block('Cột đèn',(.12,.13,3.65),(x,.3,1.825),'#34535e');block('Đèn phố',(.56,.48,.25),(x,.3,3.6),'#f8de99',.06)

@@ -9,6 +9,19 @@ env:
   LIBGL_ALWAYS_SOFTWARE: '1'
   OMP_NUM_THREADS: '4'
 jobs:
+  supersede:
+    runs-on: ubuntu-latest
+    permissions: {actions: write, contents: read}
+    steps:
+      - name: Dừng riêng run xem trước cũ của chính tập 3 để không tốn runner
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          set -euo pipefail
+          for state in queued in_progress; do
+            for id in $(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/ep03-chalk-preview.yml/runs?branch=roblox%2Fepisode-03-chalk&event=push&status=${state}" --jq '.workflow_runs[].id'); do
+              if [ "$id" -lt "$GITHUB_RUN_ID" ]; then gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/$id/cancel" || true; fi
+            done
+          done
   proof:
     runs-on: ubuntu-latest
     timeout-minutes: 50
@@ -36,7 +49,9 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f roblox-system/episode03/preview/proof
+          mkdir -p roblox-system/episode03/preview/archive
+          cp roblox-system/episode03/preview/proof/ba-boi-canh.jpg "roblox-system/episode03/preview/archive/${GITHUB_RUN_ID}-ba-canh.jpg"
+          git add -f roblox-system/episode03/preview/proof roblox-system/episode03/preview/archive
           git diff --cached --quiet || git commit -m "Tập 3: ba bối cảnh render trên Actions, run ${GITHUB_RUN_ID}"
           git pull --rebase origin roblox/episode-03-chalk
           git push origin HEAD:roblox/episode-03-chalk

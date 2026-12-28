@@ -19,7 +19,10 @@ def fx(s,sh,fr,en):
  if a in ('draw_white','draw_gray','gray','mark','grow','split','crack','open','wash','lookline','garden','flowers','room','door','push','joke','joke_end','call','escape','offer','guide','gesture','lost','crowd','run','wait','cross','empty','newsign'):
   if a not in ('empty','newsign'):
    o=block('Vệt phấn trắng',(3.8,.065,.017),(0,.58,.017),'#f7f5dd',.012)
-   if a in ('draw_white','mark'):k(o,'scale',[(fr,(.001,1,1)),(q(.8),(1,1,1))])
+   if a in ('draw_white','mark'):
+    if a=='draw_white':
+     k(o,'scale',[(fr,(.001,1,1)),(q(.70),(.27,1,1))]);k(o,'location',[(fr,(-.45,.43,.017)),(q(.70),(.06,.43,.017))])
+    else:k(o,'scale',[(fr,(.001,1,1)),(q(.8),(1,1,1))])
   if a in ('draw_gray','gray','crack','open','lookline'):
    o=block('Vệt phấn xám',(.10,1.31,.018),(.22,.5,.028),gray,.007)
    if a!='lookline':k(o,'scale',[(fr,(1,.001,1)),(q(.67),(1,1,1))])
@@ -57,8 +60,10 @@ def fx(s,sh,fr,en):
 def buildshot(i,draft):
  sh=PLAN['shots'][i-1];a=sh['act'];v=sh['view'];fr=sh['frame_in'];en=sh['last_pose_frame']
  bpy.ops.wm.read_factory_settings(use_empty=True);st.reset();s=bpy.context.scene;render_settings(s,draft);s.render.use_placeholder=False;s.render.use_overwrite=True
+ if draft:s.eevee.taa_render_samples=8
  station(sh['place'],a);fx(s,sh,fr,en)
  hero=(-.88,-.42) if v not in ('detail','insert') else (-.83,-.61)
+ if v=='rise':hero=(.10,-.25)
  heading=167 if a not in ('escape','guide','run') else 146
  tool='cotton' if a in ('cotton','treat','cotton_end','wait') else 'box' if a in ('box','offer','give') else 'gray' if a in ('open','gray','draw_gray','crack') else 'white' if a in ('draw_white','mark','grow','split') else None
  actor=build(sh['actor'],hero,.82 if sh['actor']=='MI' else (1.08 if sh['actor'] in ('BA','BÁC','CHÚ') else 1),heading,'alert' if a in ('lost','smoke','call','wait') else 'neutral',tool)
@@ -68,6 +73,9 @@ def buildshot(i,draft):
  if a in ('give','box','flowers','split','joke','offer','guide','gesture','escape','cotton','treat','wait','joke_end','room','crowd','lost','fair','open','door','wind','smoke'):
   for j,(nm,x,y) in enumerate([('LINH' if sh['actor']!='LINH' else 'BA',1.4,-.25),('MI' if sh['actor']!='MI' else 'TÙNG',2.55,1.7)]):
    ar=build(nm,(x,y),.81 if nm=='MI' else 1,160+j*24,tool='cotton' if nm=='MI' else None);play(ar,fr,en,'hello' if j==0 else 'none',(.42,-.2) if a in ('crowd','escape') else (0,0),j+.7);others.append(ar)
+ if a in ('crowd','escape','guide','lost','fair'):
+  for j,(nm,x,y) in enumerate([('BÁC',-2.03,1.03),('MẸ',1.73,2.4),('TÙNG',-2.9,2.35),('CÔ',3.2,3.15)]):
+   ar=build(nm,(x,y),.88+j*.035,140+j*11);play(ar,fr,en,'gesture' if j==2 else 'none',(.45,-.24) if a in ('escape','guide') else (0,0),.65+j*.7);others.append(ar)
  # shot-specific editorial framing in world metres; action stays inside protected area above the captions.
  views={'insert':((1.21,-1.46,.79),(.01,.44,.18),(1.10,-1.35,.69),(.16,.52,.15),40),
  'detail':((1.55,-2.25,1.04),(.13,.62,.62),(1.29,-2.04,.91),(.14,.64,.55),36),
@@ -75,7 +83,7 @@ def buildshot(i,draft):
  'low':((2.3,-4.8,1.22),(-.33,.43,1.02),(1.86,-4.58,1.28),(-.28,.45,1.18),32),
  'side':((3.64,-5.20,2.48),(-.22,.46,1.10),(2.87,-4.90,2.25),(-.15,.49,1.15),33),
  'rise':((1.67,-3.21,1.38),(.1,.56,.73),(2.3,-4.56,2.95),(-.01,.65,1.28),30),
- 'wide':((5.1,-8.7,5.25),(-.27,2.2,1.22),(4.43,-7.9,4.84),(-.2,2.62,1.36),28),
+ 'wide':((4.1,-7.5,3.91),(-.15,2.25,1.59),(3.48,-7.02,3.51),(-.1,2.58,1.61),28),
  'sky':((0,-4.4,1.78),(.8,8.8,6.63),(.34,-4.05,2.04),(1.1,8.8,7.24),34),
  'sign':((1.4,-4.9,2.5),(-2.1,3.05,2.73),(.81,-4.51,2.62),(-2.10,3.05,2.96),43),
  'street':((3.34,-6.09,2.76),(-.43,1.01,1.33),(3.02,-5.5,2.39),(-.12,1.21,1.37),32)}
@@ -97,7 +105,10 @@ def buildshot(i,draft):
   uv=world_to_camera_view(s,cam,actor.location+Vector((0,0,1.25)))
   foot=ground(actor.location.x,actor.location.y,3,'Sàn')
   if abs(actor.location.z-foot)>.036:raise ValueError('Pied hors sol')
-  tests.append(dict(frame=frame,ray_front_m=round(firsthit,3) if hit else None,ray_object=obj.name if hit else None,torso_uv=[round(uv.x,3),round(uv.y,3)],feet_m=round(abs(actor.location.z-foot),5)))
+  pts=[world_to_camera_view(s,cam,ob.evaluated_get(deps).matrix_world@Vector(c)) for ob in s.objects if ob.parent==actor and ob.type in ('MESH','CURVE') for c in ob.bound_box]
+  limits=[round(min(p.x for p in pts),3),round(max(p.x for p in pts),3),round(min(p.y for p in pts),3),round(max(p.y for p in pts),3)] if pts else []
+  if v in ('rise','wide') and limits and (limits[0]<-.02 or limits[1]>1.02):raise ValueError(f'{sh["shot"]} biên ngang nhân vật cần chỉnh: {limits}')
+  tests.append(dict(frame=frame,hero_bounds_xy=limits,ray_front_m=round(firsthit,3) if hit else None,ray_object=obj.name if hit else None,torso_uv=[round(uv.x,3),round(uv.y,3)],feet_m=round(abs(actor.location.z-foot),5)))
  qa['camera_ground_samples']=tests;qa['visual_review']='required: ray checks do not establish artistic approval';s.frame_set(fr)
  return s,sh,qa
 def main():
