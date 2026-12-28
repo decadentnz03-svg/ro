@@ -75,7 +75,7 @@ def loaf(n,x,y,z,t,shade):
    v.append((x+xx*math.cos(t)-yy*math.sin(t),y+xx*math.sin(t)+yy*math.cos(t),z+max(-sz*.63,zz)))
  for j in range(nr):
   for i in range(ns):k=j*ns+i;k2=j*ns+(i+1)%ns;f.append((k,k2,k2+ns,k+ns))
- crust=material('Vỏ bánh nướng '+n+str(t),shade,.88);nd=crust.node_tree.nodes;l=crust.node_tree.links;noise=nd.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=5;noise.inputs['Detail'].default_value=2;coord=nd.new('ShaderNodeTexCoord');l.new(coord.outputs['Generated'],noise.inputs['Vector']);ramp=nd.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].color=lm('#9c5523');ramp.color_ramp.elements[1].color=lm(shade);l.new(noise.outputs['Fac'],ramp.inputs[0]);l.new(ramp.outputs[0],nd.get('Principled BSDF').inputs['Base Color'])
+ crust=material('Vỏ bánh nướng '+n+str(t),shade,.88);nd=crust.node_tree.nodes;l=crust.node_tree.links;noise=nd.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=5;noise.inputs['Detail'].default_value=2;coord=nd.new('ShaderNodeTexCoord');l.new(coord.outputs['Generated'],noise.inputs['Vector']);ramp=nd.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].color=lm('#be7938');ramp.color_ramp.elements[1].color=lm(shade);l.new(noise.outputs['Fac'],ramp.inputs[0]);l.new(ramp.outputs[0],nd.get('Principled BSDF').inputs['Base Color'])
  o=mesh(n,v,f,[crust])
  for poly in o.data.polygons:poly.use_smooth=True
  for off in (-.10,-.03,.041,.102):
@@ -83,7 +83,7 @@ def loaf(n,x,y,z,t,shade):
   for k in range(6):
    dx=off+(k-2.5)*.006;dy=(k-2.5)*.013;h=sz*((max(.001,1-(dx/sx)**2))**.34)*max(0,1-(dy/sy)**2)**.5
    pts.append((x+dx*math.cos(t)-dy*math.sin(t),y+dx*math.sin(t)+dy*math.cos(t),z+h+.001))
-  line('Đường rạch vỏ bánh',pts,.0065,'#f5cb84')
+  line('Đường rạch vỏ bánh',pts,.0065,'#fbd49b')
 def cotton(x,y,z,col):
  line('Bâton de barbe à papa',[(x,y,z),(x+.012,y+.005,z+.36)],.006,'#b89869')
  for j in range(3):
@@ -91,7 +91,13 @@ def cotton(x,y,z,col):
   c=material('Kẹo bông mịn '+str(j),col,.94);puff.data.materials.append(c)
   for poly in puff.data.polygons:poly.use_smooth=True
 def build_market():
- world();stone=pbr('cobblestone_pavement','Đá tự nhiên • quầy hội',tint=(.83,.89,.91,1));wood=pbr('wood_table','Bàn gỗ thật • Poly Haven',tint=(.95,.86,.73,1));grass=pbr('leafy_grass','Vạt cỏ ven chợ',tint=(.44,.83,.42,1));asphalt=pbr('asphalt_02','Đường asphalt')
+ world();stone=pbr('cobblestone_pavement','Đá tự nhiên • quầy hội',tint=(.83,.89,.91,1))
+ # G4: chỉ giảm tương phản / độ gồ của đá quầy, giữ ron và AO thật, không chỉnh grade chung.
+ pn=stone.node_tree.nodes;pl=stone.node_tree.links;pr=pn.get('Principled BSDF')
+ inp=pr.inputs['Base Color'];old=inp.links[0].from_socket;soft=pn.new('ShaderNodeMixRGB');soft.blend_type='MIX';soft.inputs[0].default_value=.22;soft.inputs[2].default_value=lm('#a4a294');pl.new(old,soft.inputs[1]);pl.new(soft.outputs[0],inp)
+ for nx in pn:
+  if nx.type=='NORMAL_MAP':nx.inputs['Strength'].default_value=.145
+ wood=pbr('wood_table','Bàn gỗ thật • Poly Haven',tint=(.95,.86,.73,1));grass=pbr('leafy_grass','Vạt cỏ ven chợ',tint=(.44,.83,.42,1));asphalt=pbr('asphalt_02','Đường asphalt')
  # Sàn chống see-through, đá nhìn cận chỉ chiếm vùng hoạt động. Xa hơn là lối qua đường và triền vườn.
  surface('Lối đá dưới quầy',(0,0,0),31,14,stone,2.4,group='Sàn')
  surface('Đất vườn bên dốc',(0,17,-.10),120,58,grass,4.5,group='Sàn')
@@ -104,6 +110,17 @@ def build_market():
  # A/B G2: đổi riêng set dressing / occlusion, không đổi đèn/grade/roughness hòng tô bù.
  for x,y,h,ang in [(-2.7,5.15,5.5,27),(.80,8.1,6.9,112),(4.3,10.1,6.1,-38),(-5.2,13.1,7.6,167)]:
   real('leaf_canopy',(x,y,-.035 if y<7 else -.08),h,ang)
+ # Nguồn glTF chỉ khai báo baseColorTexture; mặc định metallicFactor=1 làm cây tối kiểu kim loại.
+ # Ghi các giá trị *đã đọc trong Blender* trước/sau thay vì suy roughness từ pixel.
+ adjusted=set()
+ for ob in st.P['leaf_canopy'].objects:
+  if ob.type!='MESH':continue
+  for m in ob.data.materials:
+   if not m or m.name in adjusted or not m.use_nodes:continue
+   pr=m.node_tree.nodes.get('Principled BSDF')
+   if pr:
+    adjusted.add(m.name);m['golden_g4_metallic_original']=float(pr.inputs['Metallic'].default_value)
+    pr.inputs['Metallic'].default_value=0.0;pr.inputs['Roughness'].default_value=.83;pr.inputs['Specular IOR Level'].default_value=.26
  real('shop',(-8.8,12.2,-.095),5.7,18);real('row',(16.7,29.5,-.09),12.5,-21)
  # Dãy nhà ở xa, không dùng atlas 512 cho vật cận; xe bánh mì thật ở kích thước đời thực.
  cart=real('cart',(-.70,.53,0),1.94,-5)
@@ -122,7 +139,7 @@ def build_market():
    pr=m.node_tree.nodes.get('Principled BSDF')
    if pr is not None:
     for lnk in list(pr.inputs['Alpha'].links):m.node_tree.links.remove(lnk)
-    pr.inputs['Alpha'].default_value=.19;pr.inputs['Roughness'].default_value=.23
+    pr.inputs['Alpha'].default_value=.065;pr.inputs['Roughness'].default_value=.16;pr.inputs['Specular IOR Level'].default_value=.18;pr.inputs['Base Color'].default_value=(.80,.91,.90,1)
     if 'Transmission Weight' in pr.inputs:pr.inputs['Transmission Weight'].default_value=0.0
     m.surface_render_method='BLENDED'
  canopy()
@@ -131,13 +148,13 @@ def build_market():
  table('Quầy giao bánh',.47,-.28,1.14,.52,.90,wood,frame='#495b4e')
  # Trục ngang quầy: khay bánh trái; kẹo bông, menu và dụng cụ mua hàng bên phải.
  bowl('Khay bánh nướng',(.26,-.34,.906),.365,metal)
- for i,(xx,yy,zz,t) in enumerate([(.22,-.48,.995,.06),(.30,-.34,1.001,-.19),(.20,-.20,1.004,.12),(.23,-.39,1.087,-.35),(.30,-.25,1.093,-.17)]):loaf('Bánh giòn',xx,yy,zz,t,['#e7b267','#efbe73','#dba255'][i%3])
+ for i,(xx,yy,zz,t) in enumerate([(.22,-.48,.995,.06),(.30,-.34,1.001,-.19),(.20,-.20,1.004,.12),(.23,-.39,1.087,-.35),(.30,-.25,1.093,-.17)]):loaf('Bánh giòn',xx,yy,zz,t,['#f7c978','#fbd286','#f1bc65'][i%3])
  for k in range(3):
   x=.67+k*.068;y=-.41+(k%2)*.06
   block('Ly đứng đựng que',(.085,.095,.13),(x,y,.971),'#ebd7b7',.008);cotton(x,y,.98,['#e8a1aa','#d9c3a7','#dfa79b'][k])
  # Bảng in không tự phát sáng; nằm ở sát quầy, giữ mặt tiền cart gốc.
  # Mảng yếm nằm DƯỚI mặt bàn; bảng giá không chắn khay bánh và không giả phát sáng.
- block('Yếm quầy gỗ sơn mịn',(.99,.034,.392),(.49,-.53,.651),'#ac5143',.005)
+ block('Yếm quầy gỗ sơn mịn',(.99,.034,.392),(.49,-.53,.651),'#b8523e',.005)
  block('Gờ yếm',(.99,.045,.023),(.49,-.533,.849),'#99724e',.003)
  block('Thẻ giá gỗ',(.45,.018,.174),(.70,-.556,.687),'#365447',.004)
  textflat('BÁNH NÓNG',(.70,-.567,.711),.062,'#fff2cf');textflat('KẸO BÔNG',(.70,-.567,.657),.043,'#edce99')
