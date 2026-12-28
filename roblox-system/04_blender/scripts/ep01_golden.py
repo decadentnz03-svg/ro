@@ -15,9 +15,11 @@ a=p.parse_args(sys.argv[sys.argv.index('--')+1:])
 s,cam=W.build(include_cast=False);meta=apply(s,cam,a.slide);render_settings(s,True)
 s.render.resolution_percentage=a.resolution;s.eevee.taa_render_samples=a.samples;s.eevee.use_raytracing=False;s.render.use_motion_blur=False;s.render.film_transparent=False
 assert len(W.ACTORS)==0
+windowfactor=bpy.data.materials["storefront_1"].node_tree.nodes["Window mood factor"].inputs[1].default_value
+if abs(windowfactor)>1e-7:raise RuntimeError("DAY golden cannot emit amber light from windows")
 s.render.image_settings.file_format='PNG'
 s.render.fps=24
-meta.update(engine=s.render.engine,blender=bpy.app.version_string,mode=a.mode,render=[s.render.resolution_x,s.render.resolution_y,a.resolution],samples=a.samples,raytracing=s.eevee.use_raytracing,motion_blur=s.render.use_motion_blur,DOF=cam.data.dof.use_dof,view_transform=s.view_settings.view_transform,exposure=s.view_settings.exposure,fps=s.render.fps,actors=0,source_commit='Provided by GitHub Actions metadata')
+meta.update(engine=s.render.engine,blender=bpy.app.version_string,mode=a.mode,render=[s.render.resolution_x,s.render.resolution_y,a.resolution],samples=a.samples,raytracing=s.eevee.use_raytracing,motion_blur=s.render.use_motion_blur,DOF=cam.data.dof.use_dof,view_transform=s.view_settings.view_transform,exposure=s.view_settings.exposure,fps=s.render.fps,actors=0,day_window_emission_factor=windowfactor,source_commit='Provided by GitHub Actions metadata')
 col=bpy.data.collections['03 • Dad electrical shop'];lo,hi=bbox(list(col.objects));meta['hero_bbox_m']=[list(lo),list(hi)]
 pts=[world_to_camera_view(s,cam,Vector((x,y,z))) for x in [lo.x,hi.x] for y in [hi.y] for z in [lo.z,hi.z]];meta['projected_face_01']={'x':[min(x.x for x in pts),max(x.x for x in pts)],'y_top':[1-max(x.y for x in pts),1-min(x.y for x in pts)]}
 try:meta['camera_ground_m']=ground(cam.location.x,cam.location.y,3,W.GROUND)

@@ -11,7 +11,7 @@ from reference_world import text
 TREE='0adf522a14634f4fab0252233ab5f48a'
 G='07 • Golden environment revision'
 LANE=[(-55,-13),(-42,-11),(-31,-11.9),(-19,-11.3),(-7,-12.3),(7,-13.1),(19,-15),(34,-17),(57,-18.3),(84,-20)]
-CENTER=Vector((2.15,-21.60,.17));EYE=Vector((4.0,-6.72,1.69));TARGET=Vector((2.25,-18.76,2.68))
+CENTER=Vector((2.15,-21.60,.17));EYE=Vector((4.95,-6.72,1.69));TARGET=Vector((2.25,-18.76,2.68))
 def P(m):
  return next(n for n in m.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
 def detach(tree,socket):
@@ -44,7 +44,7 @@ def storefront_finish():
   # Select warm red brick by chromatic relationship, not broad grade. Preserve neutral mortar.
   sep=n.new('ShaderNodeSeparateColor');l.new(src,sep.inputs['Color']);delta=n.new('ShaderNodeMath');delta.operation='SUBTRACT';l.new(sep.outputs['Red'],delta.inputs[0]);l.new(sep.outputs['Green'],delta.inputs[1])
   clamp=n.new('ShaderNodeMapRange');clamp.clamp=True;clamp.inputs['From Min'].default_value=.023;clamp.inputs['From Max'].default_value=.10;l.new(delta.outputs[0],clamp.inputs['Value'])
-  warm=n.new('ShaderNodeHueSaturation');warm.inputs['Saturation'].default_value=1.50;warm.inputs['Value'].default_value=1.13;l.new(src,warm.inputs['Color'])
+  warm=n.new('ShaderNodeHueSaturation');warm.inputs['Saturation'].default_value=1.36;warm.inputs['Value'].default_value=1.06;l.new(src,warm.inputs['Color'])
   blend=n.new('ShaderNodeMixRGB');blend.name='Brick only, source mortar retained';l.new(clamp.outputs[0],blend.inputs[0]);l.new(src,blend.inputs[1]);l.new(warm.outputs[0],blend.inputs[2])
   sel=n.new('ShaderNodeTexImage');sel.image=plaster;sel.name='Source UV clean painted stone regions'
   cleaned=mix_node(n,l,'Clean paint/concrete, retained joint detail',blend.outputs[0],'#b7b3a9',sel.outputs[0])
@@ -69,8 +69,17 @@ def place_electrical():
  base=Vector((5.4,-21.6,.17));T=Matrix.Translation(CENTER)@Matrix.Diagonal((.86,1,1.16,1))@Matrix.Translation(-base)
  for g in ['03 • Dad electrical shop','03 • Electrical shop sign']:transform_group(g,T)
  # Existing licensed product stand + original battery boxes travel with shop.
+ shelf=[]
  for o in collection('03 • Shop props').objects:
-  if o.location.x>0:o.matrix_world=T@o.matrix_world
+  if o.location.x>0:
+   o.matrix_world=Matrix.Translation(Vector((1.55,.11,0)))@T@o.matrix_world;shelf.append(o)
+ # Story-specific shelf moved to the side to keep actual entrance clear; visible legs, not a brown cube.
+ for o in shelf:
+  if o.name.startswith('Product stand'):
+   o.location.z=1.04;o.scale.z=.095
+   for dx in [-.43,.43]:
+    for dy in [-.18,.18]:W.box('Display shelf metal leg',(.055,.055,.85),(o.location.x+dx,o.location.y+dy,.60),material('Shelf brushed dark steel','#515b5e',.66),G)
+
  # Make physical sign clean and 2D lettering (existing sign, not a fake overlay).
  plate=bpy.data.objects['TIỆM ĐIỆN AN plate'];plate.data=plate.data.copy()
  plate.data.materials.clear();plate.data.materials.append(material('Electric shop enamel fascia','#12516b',.65))
@@ -84,7 +93,8 @@ def place_electrical():
  W.box('Electric shop • threshold step',(1.05,.32,.09),(CENTER.x,front+.19,z+.025),stone,G)
  W.box('Electric shop • threshold stone lip',(1.10,.12,.085),(CENTER.x,front+.39,z+.022),stone,G)
  # Actual signboard mount: two bolts, printed 2D purpose label on an enamel support by door.
- W.sign('SỬA ĐÈN',(CENTER.x+2.14,front+.045,1.40),.79,180,G,'#284e61',.12)
+ # Utility plaque should sit on a real wall pier, never cover the actual window.
+ W.sign('SỬA ĐÈN',(CENTER.x+.88,front+.066,2.13),.61,180,G,'#284e61',.105)
  # Original small hardware display gives the shop a concrete use even with no actors.
  # Existing shelf remains; add a cluster of boxed lamps as product props, not scatter.
  # Door height derived from source ground floor (2.15m post-transform), bench actual asset 0.82m.
@@ -101,8 +111,8 @@ def vertical_curb(name,ps,offset,m):
   if i:faces.append((2*i-2,2*i,2*i+1,2*i-1))
  return W.mesh_surface(name,vs,faces,m,uv)
 def road_geometry():
- road=W.MATS['road'];pav=W.MATS['pav'];quiet_surface(road,'#53565f',.10,.92,.025);quiet_surface(pav,'#b5b6b3',.13,.86,.05)
- curb=material('Curb - neutral clean concrete','#a3aaaf',.88);stripe=material('Painted warm yellow lanes','#eddf76',.85);edge=material('Painted muted road edge','#e3e1c8',.90)
+ road=W.MATS['road'];pav=W.MATS['pav'];quiet_surface(road,'#454750',.10,.92,.025);quiet_surface(pav,'#a5a8ac',.17,.86,.05);quiet_surface(W.MATS['grass'],'#47702d',.20,.94,.04)
+ curb=material('Curb - neutral clean concrete','#b3b7bc',.88);stripe=material('Painted warm yellow lanes','#eddf76',.85);edge=material('Painted muted road edge','#e3e1c8',.90)
  # North walkable pavement has a real break at the bridge approach; South walkway uninterrupted.
  # Sample full ribbon into sections, avoiding a sidewalk slab across the traffic crossing.
  old=bpy.data.objects.get('North sidewalk')
@@ -120,16 +130,40 @@ def road_geometry():
   y=-12.3-(x+7)*.8/14 if x<=7 else -13.1-(x-7)*1.9/12
   W.box('South sidewalk seam',(.018,1.90,.002),(x,y-4.13,.166),curb,G)
  # The road's bridge approach already exists. Marking converges into the junction.
- for dx in [-.111,.111]:
-  W.box('Bridge approach double painted yellow',(.085,3.40,.006),(5+dx,-8.40,.081),stripe,G)
+ for dx in [-.115,.115]:
+  W.box('Bridge approach double painted yellow',(.095,4.10,.008),(5+dx,-8.80,.093),stripe,G)
+ for off in [-.12,.12]:
+  band('Main street double yellow road edge',LANE,off,.087,.082,stripe)
  # Mark the adjoining actual road; keep dashed strips outside the clear foreground.
  for o in bpy.data.objects:
   if o.name.startswith('Road center stripe'):
-   if abs(o.location.x-5)<3.3:o.hide_render=True
-   else:
-    o.data=o.data.copy();o.data.materials.clear();o.data.materials.append(stripe)
+   o.hide_render=True
  # The facade's apron is extended to the new entrance without creating sidewalk islands.
  W.rect('Electric relocated forecourt',(-.96,5.04,-19.0,-16.8),.18,pav,2,W.GROUND)
+def opening_neighborhood():
+ # Ray cast A01: white patch from sports-hall interior, opposite flank was grocery sidewall.
+ # Move real scene groups (not composite/paint out); update corresponding marks/rewire full shot plan after look approval.
+ d=Vector((17.5,-6.0,0));T=Matrix.Translation(d)
+ for o,m in W.DYNAMIC['gym']:o.matrix_world=T@m
+ for o in bpy.data.objects:
+  if o.name.startswith('Entry stair tread'):o.matrix_world=T@o.matrix_world
+ for k,v in W.MARKS.items():
+  if k.startswith('gym_'):v+=d
+ base=Vector((-4.8,-19,.17));end=Vector((-9.2,-30.1,.17))
+ Tg=Matrix.Translation(end)@Matrix.Rotation(math.radians(13),4,'Z')@Matrix.Translation(-base)
+ for name in ['03 • Corner grocery','03 • Grocery sign']:transform_group(name,Tg)
+ for o in collection('03 • Shop props').objects:
+  if o.location.x<-1.6:o.matrix_world=Tg@o.matrix_world
+ # Grove around flanks and actual neighborhood path on both sides; a low fence does not cross doors.
+ rail=material('Enamel steel garden fence','#2c556a',.71)
+ for start,end in [(-5.7,-1.3),(5.8,9.8)]:
+  y=-17.65;length=end-start
+  for zz in [.56,.91]:W.box('Garden fence rail',(length,.048,.048),((start+end)/2,y,zz),rail,G)
+  for i in range(6):
+   x=start+i*length/5;W.box('Garden fence post',(.073,.075,.98),(x,y,.65),rail,G)
+  for i in range(1,15):
+   x=start+i*length/15;W.box('Garden fence picket',(.036,.036,.59),(x,y,.71),rail,G)
+ bpy.context.view_layer.update()
 def foliage_and_layers():
  # Real licensed CC-BY broadleaf replaces intrusive near pine silhouette in golden.
  for o in bpy.data.objects:
@@ -140,7 +174,7 @@ def foliage_and_layers():
    if m and m.use_nodes:
     p=P(m);p.inputs['Metallic'].default_value=0;p.inputs['Roughness'].default_value=.92;p.inputs['Specular IOR Level'].default_value=.15
  # Flanking trees and neighborhood depth, original source new layout; do not line up.
- for i,(x,y,h,ang) in enumerate([(-2.1,-25.9,8.8,32),(9.8,-25.9,9.1,-43),(-10.7,-29.5,9.8,82),(14.8,-32.4,10.0,123),(-19.0,-36.5,9.3,210),(26.2,-35.6,10.4,270),(-6.3,-19.2,5.1,5),(11.8,-18.6,5.8,145),(2.5,-37.5,10.6,224)]):
+ for i,(x,y,h,ang) in enumerate([(-3.0,-22.9,8.4,32),(7.7,-23.7,9.1,-43),(-8.7,-24.5,8.9,82),(13.8,-28.4,10.0,123),(-19.0,-36.5,9.3,210),(26.2,-35.6,10.4,270),(-5.2,-19.9,5.1,5),(10.0,-19.4,5.8,145),(2.5,-32.5,10.6,224)]):
   zz=.15;W.clone(src,(x,y,zz),'07 • CC BY broadleaf %02d'%i,ang,h)
  for o in src:o.hide_render=True;o.hide_viewport=True
  # A small patch of sward at the near/medium left reveals material edges; no new decorative toy blocks.
@@ -148,7 +182,7 @@ def foliage_and_layers():
  bench=bpy.data.collections.get('05 • Bench 1')
  if bench:
   obs=list(bench.objects);lo,hi=bbox(obs);ctr=Vector(((lo.x+hi.x)/2,(lo.y+hi.y)/2,lo.z))
-  tr=Matrix.Translation(Vector((-1.88,-16.3,.18)))@Matrix.Rotation(math.radians(90),4,'Z')@Matrix.Translation(-ctr)
+  tr=Matrix.Translation(Vector((7.02,-16.47,.18)))@Matrix.Rotation(math.radians(90),4,'Z')@Matrix.Translation(-ctr)
   for o in obs:o.matrix_world=tr@o.matrix_world
  # Hide only non-current cinematic variants: moved intact cinema is offscreen; they must not overlay the town.
  for o,m in W.DYNAMIC['cinema_high']:o.hide_render=True
@@ -156,8 +190,8 @@ def foliage_and_layers():
 def golden_sky(s):
  n=s.world.node_tree.nodes;l=s.world.node_tree.links;env=next(x for x in n if x.type=='TEX_ENVIRONMENT')
  tc=n.new('ShaderNodeTexCoord');sep=n.new('ShaderNodeSeparateXYZ');l.new(tc.outputs['Normal'],sep.inputs[0])
- ra=n.new('ShaderNodeMapRange');ra.clamp=True;ra.inputs['From Min'].default_value=-.05;ra.inputs['From Max'].default_value=.60;l.new(sep.outputs['Z'],ra.inputs['Value'])
- gradient=n.new('ShaderNodeMixRGB');gradient.name='Clear blue atmospheric gradient';gradient.inputs[1].default_value=lm('#56a5d9');gradient.inputs[2].default_value=lm('#135db9');l.new(ra.outputs[0],gradient.inputs[0])
+ ra=n.new('ShaderNodeMapRange');ra.clamp=True;ra.inputs['From Min'].default_value=-.03;ra.inputs['From Max'].default_value=.58;neg=n.new('ShaderNodeMath');neg.operation='MULTIPLY';neg.inputs[1].default_value=-1;l.new(sep.outputs['Z'],neg.inputs[0]);l.new(neg.outputs[0],ra.inputs['Value'])
+ gradient=n.new('ShaderNodeMixRGB');gradient.name='Clear blue atmospheric gradient';gradient.inputs[1].default_value=lm('#208bd3');gradient.inputs[2].default_value=lm('#1057bf');l.new(ra.outputs[0],gradient.inputs[0])
  # Preserve actual licensed HDR cloud shapes; blue background gradient rather than whole-image saturation.
  rgba=n.new('ShaderNodeSeparateColor');l.new(env.outputs[0],rgba.inputs[0]);div=n.new('ShaderNodeMath');div.operation='DIVIDE';l.new(rgba.outputs['Red'],div.inputs[0]);l.new(rgba.outputs['Blue'],div.inputs[1])
  clouds=n.new('ShaderNodeMapRange');clouds.clamp=True;clouds.inputs['From Min'].default_value=.55;clouds.inputs['From Max'].default_value=.85;l.new(div.outputs[0],clouds.inputs['Value'])
@@ -172,7 +206,7 @@ def golden_light(s):
  bpy.data.objects['Shot face fill'].data.energy=0
  golden_sky(s)
 def apply(s,cam,slide=0.0):
- place_electrical();road_geometry();foliage_and_layers();storefront_finish();golden_light(s)
+ place_electrical();road_geometry();opening_neighborhood();foliage_and_layers();storefront_finish();golden_light(s)
  cam.location=EYE+Vector((slide,0,0));cam.rotation_euler=(TARGET-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.sensor_fit='VERTICAL';cam.data.sensor_height=36;cam.data.lens=29.0;cam.data.dof.use_dof=False;cam.data.clip_start=.05;cam.data.clip_end=160;s.camera=cam
  bpy.context.view_layer.update()
  return {'eye_m':list(cam.location),'target_m':list(TARGET),'door_height_est_m':2.15,'bench_height_m':.82,'facade_width_m':5.90,'facade_height_m':6.61,'sensor_fit':cam.data.sensor_fit,'sensor_height_mm':cam.data.sensor_height,'fov_vertical_deg':math.degrees(2*math.atan(cam.data.sensor_height/(2*cam.data.lens))), 'hero_center_m':list(CENTER),'tree_uid':TREE,'reference':'BAO-068 (local only; no reference footage/pixels in scene)'}

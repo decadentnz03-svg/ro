@@ -376,7 +376,9 @@ def set_lighting(mood,eye,target,gymdark=False,flash=0):
   if m.name=='Gym golden window interior':
    p.inputs['Base Color'].default_value=lm('#d6a256' if night and not gymdark else '#829fb2');p.inputs['Emission Color'].default_value=lm('#ffd27d' if night else '#829fb2')
  for m in bpy.data.materials:
-  if m.use_nodes and 'Window mood factor' in m.node_tree.nodes:m.node_tree.nodes['Window mood factor'].inputs[1].default_value=1.05 if night else .58
+  if m.use_nodes and 'Window mood factor' in m.node_tree.nodes:
+   revised=any(n.name.startswith('Night-only amber') for n in m.node_tree.nodes)
+   m.node_tree.nodes['Window mood factor'].inputs[1].default_value=(.85 if night else 0.0) if revised else (1.05 if night else .58)
  f=bpy.data.objects['Shot face fill'];f.location=Vector(eye)+Vector((0,0,.50));f.rotation_euler=(Vector(target)-f.location).to_track_quat('-Z','Y').to_euler();f.data.energy=(175 if mood=='interior' else 100) if night else 35
 def anchors():
  # Stage coordinates measured against terrain and actual gym-floor geometry.
