@@ -5,8 +5,10 @@ e=Path(__file__).parent
 path=e/'review-request.json';r=json.loads(path.read_text())
 if r.get('episode')!=2 or r.get('phase') not in {'place-qa','final'}:raise ValueError('EP2 review phase is required')
 # No approved-place or final work may start until the latest environment acceptance exists.
-from golden_gate import check as check_empty_environment
+from golden_gate import check as check_empty_environment,verify_github_receipt
+import os
 check_empty_environment(r)
+if os.getenv('GITHUB_ACTIONS')=='true':verify_github_receipt(r)
 for key in ('style','voice','first_place'):
  if not isinstance(r.get('approved',{}).get(key),str) or len(r['approved'][key].strip())<3:raise ValueError(f'Requires real review note for {key}')
 shots=r.get('shots'); assert isinstance(shots,list) and len(shots)==len(set(shots)) and all(type(i) is int and 1<=i<=59 for i in shots) and len(shots)>0
