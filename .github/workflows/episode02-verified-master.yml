@@ -1,0 +1,58 @@
+name: EP02 | Canonical verified master with only approved native replacements
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/final-replacement-receipt.json']
+permissions: {contents: read, actions: read}
+concurrency: {group: episode02-verified-master, cancel-in-progress: false}
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: source
+        name: Verify eligible source run and number of native shards, not a second full render
+        working-directory: roblox-system
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          set -euo pipefail
+          id=$(jq -er .source_full_run e2/final-replacement-receipt.json)
+          sha=$(jq -er .source_commit e2/final-replacement-receipt.json)
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" | jq -e --arg sha "$sha" '.head_sha==$sha and .head_branch=="roblox/episode-02-door" and .status=="completed"' >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts?per_page=100" | jq -e '[.artifacts[]|select(.name|startswith("EP02-native-set-"))]|length==85' >/dev/null
+          echo "run=$id" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ steps.source.outputs.run }}
+          github-token: ${{ github.token }}
+          pattern: 'EP02-native-set-*'
+          path: '/tmp/e2-all'
+          merge-multiple: true
+      - name: Replace only the accepted corrected shots and prove all other native chunks are identical
+        working-directory: roblox-system
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: python3 e2/apply_native_repair.py /tmp/e2-all e2/final-replacement-receipt.json /tmp/verified-native-replacements.json
+      - name: Compile 59 shots, time-locked Vietnamese voice/captions and quiet original Foley
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python3 -m pip install -q --break-system-packages pillow numpy
+          python3 e2/unpack.py
+          mkdir -p /tmp/e2-final/visual-qc
+          python3 e2/verify_segments.py /tmp/e2-all /tmp/e2-cut.txt
+          python3 e2/production_sheets.py /tmp/e2-all /tmp/e2-final/visual-qc
+          python3 e2/captions_ass.py e2/cue/words.json /tmp/e2-final/captions.ass
+          python3 e2/soft_foley.py /tmp/e2-foley.wav
+          ffmpeg -hide_banner -loglevel error -f concat -safe 0 -i /tmp/e2-cut.txt -i e2/ep02-vi.ogg -i /tmp/e2-foley.wav -filter_complex "[1:a][2:a]amix=inputs=2:normalize=0:duration=shortest[a]" -map 0:v -map "[a]" -vf 'ass=/tmp/e2-final/captions.ass' -frames:v 3879 -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p -c:a aac -b:a 128k -metadata:s:a:0 language=vie -movflags +faststart /tmp/e2-final/canh-cua-nho-duong-1080.mp4
+          ffprobe -v error -show_streams -show_format -of json /tmp/e2-final/*.mp4 >/tmp/e2-final/ffprobe.json
+          python3 -c 'import json;s=json.load(open("/tmp/e2-final/ffprobe.json"))["streams"];v=next(x for x in s if x["codec_type"]=="video");a=next(x for x in s if x["codec_type"]=="audio");assert (v["width"],v["height"],v["r_frame_rate"],int(v["nb_frames"]))==(1080,1920,"24/1",3879) and a["codec_name"]=="aac"'
+          cp e2/final-replacement-receipt.json /tmp/verified-native-replacements.json /tmp/e2-final/
+          cp e2/{EP02.md,production-request.json} e2/cue/word-clock.srt /tmp/e2-final
+          echo "$GITHUB_SHA" > /tmp/e2-final/commit.txt
+          echo "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /tmp/e2-final/run.txt
+          cd /tmp/e2-final && sha256sum *.mp4 > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: 'EP02-complete-native-verified', path: '/tmp/e2-final', if-no-files-found: error, retention-days: 30}
