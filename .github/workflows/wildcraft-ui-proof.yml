@@ -45,7 +45,7 @@ jobs:
           npm run build > ../wildcraft-ui-check/results/upstream-build.log 2>&1
           BUILD=$?
           set -e
-          printf 'npm run lint exit=%s\nnpm run build exit=%s\n' "$LINT" "$BUILD" | tee ../wildcraft-ui-check/results/upstream-checks.txt wildcraft-ui-check/results/install.txt
+          printf 'npm run lint exit=%s\nnpm run build exit=%s\n' "$LINT" "$BUILD" | tee ../wildcraft-ui-check/results/upstream-checks.txt
           git diff --exit-code
           test "$(git rev-parse HEAD)" = 2eaa43c71cfe33105897f6dca8e00e75a55da471
       - name: Install the test driver
