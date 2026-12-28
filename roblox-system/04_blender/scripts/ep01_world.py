@@ -410,9 +410,12 @@ def anchors():
  point('Bathroom lamp',(80,-30.2,2.65),220,(1,.86,.68));MARKS['bath_mother']=Vector((78.6,-30.5,ground(78.6,-30.5,2,GROUND)+.012))
  for k,v in MARKS.items():
   o=bpy.data.objects.new('Anchor • '+k,None);collection('Anchors').objects.link(o);o.location=v;o.empty_display_size=.25
-def build():
+def build(include_cast=True):
  bpy.ops.wm.read_factory_settings(use_empty=True);UNIT.clear();MATS.clear();DYNAMIC.clear();LIGHTS.clear();ACTORS.clear();MARKS.clear()
  terrain();buildings();gym();vegetation_and_props();lighting();bpy.context.view_layer.update();anchors()
+ if not include_cast:
+  cam=camera('EP01 • Story camera',(0,-13,3),(0,-20,1.8),30);cam.data.clip_end=300;bpy.context.scene.camera=cam
+  return bpy.context.scene,cam
  data={'AN':('#e0b17a','#2d8a88','#334559','#5a3426',1.72),
  'BA':('#be8553','#de9241','#263642','#49372e',1.91),
  'MA':('#d7a172','#cf735f','#465971','#603d33',1.76),

@@ -1,30 +1,37 @@
-name: EP01 visual correction proof V2
+name: EP01 golden environment A01 - 4 controlled passes
 on:
   push:
     branches: [roblox/episode-01-lights]
     paths:
       - '.github/workflows/roblox-ep01-proof.yml'
-      - 'roblox-system/04_blender/scripts/ep01_*.py'
-      - 'roblox-system/04_blender/scripts/public_r6.py'
-      - 'roblox-system/episode01/prepare-ci.sh'
+      - 'roblox-system/04_blender/scripts/ep01_golden*.py'
+      - 'roblox-system/04_blender/scripts/ep01_world.py'
+      - 'roblox-system/episode01/cache/golden-tree.zip.*'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  actual-stills:
+  golden-environment:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        shot: [L005, L011, L024, L034, L055]
+        pass: [clay, albedo, diffuse, beauty]
     env:
       LIBGL_ALWAYS_SOFTWARE: '1'
     steps:
       - uses: actions/checkout@v4
         with: {persist-credentials: false}
-      - name: Reassemble authorized source assets and word-clock
+      - name: Reassemble vetted episode assets and shared word clock
         run: bash roblox-system/episode01/prepare-ci.sh
+      - name: Restore additional CC BY tree (license, derivative SHA and size in manifest)
+        working-directory: roblox-system
+        run: |
+          cat episode01/cache/golden-tree.zip.* > /tmp/ep01-golden-tree.zip
+          echo '07e290332ea4c19278850e75b44bfe5373bd571084450f24aec6acd54da1887f  /tmp/ep01-golden-tree.zip' | sha256sum -c -
+          unzip -q /tmp/ep01-golden-tree.zip
+          python3 -c 'import json; j=json.load(open("ci/ep01-golden-tree-provenance.json")); assert j["source"]["license"]=="CC BY"; print("Licensed oak-style broadleaf source:",j["source"]["author"],j["source"]["url"])'
       - name: Install Blender 4.3.2 and Mesa
         run: |
           sudo apt-get update -qq
@@ -32,32 +39,13 @@ jobs:
           curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
           mkdir -p /tmp/blender
           tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
-      - name: Render actual story shot in Blender EEVEE
+      - name: Render no-actor environment via EP01 integrated pipeline
         working-directory: roblox-system
         run: |
-          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P 04_blender/scripts/ep01_render.py -- --plan episode01/cache/plan.json --out 05_output/ep01-${{ matrix.shot }} --mode stills --quality review --sample-shots ${{ matrix.shot }}
-          cat 05_output/ep01-${{ matrix.shot }}/qa.json
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P 04_blender/scripts/ep01_golden.py -- --out 05_output/golden-A01-${{ matrix.pass }} --pass ${{ matrix.pass }} --resolution 60 --samples 8
+          cat 05_output/golden-A01-${{ matrix.pass }}/qa.json
+          printf '%s\n' "$GITHUB_SHA" > 05_output/golden-A01-${{ matrix.pass }}/commit.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: ep01-v2-review-${{ matrix.shot }}
-          path: roblox-system/05_output/ep01-${{ matrix.shot }}/
-  publish-stills:
-    needs: actual-stills
-    if: always() && needs.actual-stills.result == 'success'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-        with: {ref: roblox/episode-01-lights}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: ep01-v2-review-*
-          path: roblox-system/episode01/review-v2
-      - name: Publish preliminary review, not final
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add roblox-system/episode01/review-v2
-          git diff --cached --quiet || git commit -m 'Publish actual EP01 visual correction proof v2; not final'
-          git push origin HEAD:roblox/episode-01-lights
+          name: ep01-golden-A01-${{ matrix.pass }}
+          path: roblox-system/05_output/golden-A01-${{ matrix.pass }}/
