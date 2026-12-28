@@ -1,0 +1,24 @@
+{
+  "source_full_run": 52374600953,
+  "source_commit": "088c4f28c9b35c22da3d997c389a231980d0aa53",
+  "repairs": [
+    {
+      "shot": 3,
+      "run_id": 52379037521,
+      "commit": "16f48622b2abd268696c92f4fcdf335de1283e41",
+      "artifact_id": 18087785470,
+      "artifact_name": "EP02-repair-S03-complete",
+      "artifact_digest": "sha256:17bf97b318d44d0be4bc55291175aea80f2bba138653edf3d6fb787160f0b14f",
+      "reviewed_by": "episode2_door",
+      "native_visual_qc": "PASS",
+      "reason": "Original S03 had no mother and was an unenclosed bakery cutaway. The 66-frame replacement shows the mother coming out of the stockroom and carrying her tray into the enclosed licensed bakery. No change to 58 other shots, spoken words, clock, or style revision.",
+      "owner_personally_reviewed": false,
+      "observations": [
+        "Actual 1080 × 1920 EEVEE frames 1/33/66 inspected, both native H.264 streams concatenate to 66 unique-timed frames at 24fps.",
+        "Three actor/shelf ray samples: mother 1.76/2.79/4.12%, licensed counter/shelving 50.44/48.97/46.03%, no sky hole. Complete walking action and door opening are visible.",
+        "Source license: Oleaf CC BY 4.0, photographed oak CC0, locally varied palette without an overall saturation boost. Shared director/rig helpers; no private ZIPs or facial textures published.",
+        "Reviewed native SHA256 for both clips and three PNGs; complete archive SHA256 matches GitHub's published digest."
+      ]
+    }
+  ]
+}
