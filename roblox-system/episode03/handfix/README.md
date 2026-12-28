@@ -1,0 +1,4 @@
+# Khắc phục kỹ thuật tiếp xúc tay/phấn
+Trong đoạn mở 1080 gốc, mẩu tay áo và bàn tay không nối thân; loại bỏ chúng khỏi các shot S01/S11/S14/S32. Không thay style của thị trấn. Dùng đúng rig công khai 13 FK cũ đặt nhân vật quỳ, khớp vai/khuỷu/cổ tay nối liên tục; viên phấn là con của xương Hand.R thật. Stroke theo world XYZ của đầu viên khi vẽ, chỉ nâng tay sau khi nét đã đủ. Mỗi keypose đo lệch nét/bàn tay/phấn/khớp.
+
+Workflow ep03-contact-fix chỉ render 4 shot này, cùng clock/camera + G4. Chỉ giao bản mo-canh-sua sau so hình; không dùng phiên bản mở tay nổi. Sau khi các shard còn lại của run 52374681800 xong, bước ghép đọc corrected.json ở preview/production/52374681800/handfix, xác minh toàn bộ SHA và đúng phiên bản ở từng shot; từ chối xuất lẫn tay cũ. 42 shot không bị lỗi tiếp tục dùng khung gốc.

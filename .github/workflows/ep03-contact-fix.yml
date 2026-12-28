@@ -1,0 +1,98 @@
+name: EP03 • sửa kỹ thuật tay cầm phấn (4 shot)
+on:
+  push:
+    branches: [roblox/episode-03-chalk]
+    paths: ['roblox-system/episode03/handfix/request.json']
+permissions: {contents: read}
+env: {LIBGL_ALWAYS_SOFTWARE: '1', OMP_NUM_THREADS: '4'}
+jobs:
+  fix-opening:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: {"include": [{"shot": 1, "lo": 1, "hi": 35, "label": "S01-00001"}, {"shot": 1, "lo": 36, "hi": 71, "label": "S01-00036"}]}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Từng khung Blender native, không dùng hình tĩnh hay nội suy
+        working-directory: roblox-system
+        env: {SHOT: '${{ matrix.shot }}', LO: '${{ matrix.lo }}', HI: '${{ matrix.hi }}'}
+        run: |
+          set -euo pipefail
+          python3 episode03/golden/fetch_materials.py
+          /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/handfix/connected.py -- --shots "$SHOT" --mode production --lo "$LO" --hi "$HI" --out /tmp/out
+          python3 episode03/production_cut/assemble.py seg /tmp/out "$SHOT" "$LO" "$HI" /tmp/parts
+      - uses: actions/upload-artifact@v4
+        with: {name: 'fixed-${{ matrix.label }}', path: /tmp/parts, retention-days: 5, if-no-files-found: error}
+
+  fix-inserts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: {"include": [{"shot": 11, "lo": 695, "hi": 731, "label": "S11-00695"}, {"shot": 11, "lo": 732, "hi": 768, "label": "S11-00732"}, {"shot": 14, "lo": 911, "hi": 945, "label": "S14-00911"}, {"shot": 14, "lo": 946, "hi": 980, "label": "S14-00946"}, {"shot": 14, "lo": 981, "hi": 1015, "label": "S14-00981"}, {"shot": 32, "lo": 2311, "hi": 2341, "label": "S32-02311"}, {"shot": 32, "lo": 2342, "hi": 2372, "label": "S32-02342"}]}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Từng khung Blender native, không dùng hình tĩnh hay nội suy
+        working-directory: roblox-system
+        env: {SHOT: '${{ matrix.shot }}', LO: '${{ matrix.lo }}', HI: '${{ matrix.hi }}'}
+        run: |
+          set -euo pipefail
+          python3 episode03/golden/fetch_materials.py
+          /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/handfix/connected.py -- --shots "$SHOT" --mode production --lo "$LO" --hi "$HI" --out /tmp/out
+          python3 episode03/production_cut/assemble.py seg /tmp/out "$SHOT" "$LO" "$HI" /tmp/parts
+      - uses: actions/upload-artifact@v4
+        with: {name: 'fixed-${{ matrix.label }}', path: /tmp/parts, retention-days: 5, if-no-files-found: error}
+
+  deliver-opening-corrected:
+    needs: fix-opening
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'fixed-S01-*', path: /tmp/parts, merge-multiple: true}
+      - name: Kiểm và xuất video thật cùng lời đọc/phụ đề
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          sudo apt-get -qq update && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m pip -q install --break-system-packages pillow
+          python3 episode03/prepare.py
+          d="episode03/preview/production/52374681800/mo-canh-sua"
+          python3 episode03/production_cut/assemble.py finish /tmp/parts "$d" 71
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$d/kiem-tra.json" "$d/phu-de.ass"
+          if compgen -G "$d/*.jpg" > /dev/null; then git add -f "$d"/*.jpg; fi
+          for f in "$d"/*.mp4; do if [ "$(stat -c%s "$f")" -lt 95000000 ]; then git add -f "$f"; fi; done
+          git commit -m "Tập 3: mo-canh 1080×1920 đã kiểm, run ${GITHUB_RUN_ID}"
+          git pull --rebase origin roblox/episode-03-chalk;git push origin HEAD:roblox/episode-03-chalk
+      - uses: actions/upload-artifact@v4
+        with: {name: 'ep03-mo-canh-sua-1080', path: 'roblox-system/episode03/preview/production/52374681800/mo-canh-sua', retention-days: 10, if-no-files-found: error}
+
+
+  publish-replacement-only:
+    needs: [fix-opening,fix-inserts]
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'fixed-S*', merge-multiple: true, path: roblox-system/episode03/preview/production/52374681800/handfix/parts}
+      - name: Bàn giao đúng shard sửa + kiểm SHA/pose trên khung thực
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          d=episode03/preview/production/52374681800/handfix
+          python3 episode03/handfix/receipt.py "$d/parts" "$d/corrected.json"
+          git config user.name 'github-actions[bot]';git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$d";git commit -m "Tập 3: bàn giao riêng bốn cú tay sửa, run ${GITHUB_RUN_ID}"
+          git pull --rebase origin roblox/episode-03-chalk;git push origin HEAD:roblox/episode-03-chalk
