@@ -1,0 +1,15 @@
+{
+  "source_native_run": 52374600953,
+  "source_native_commit": "088c4f28c9b35c22da3d997c389a231980d0aa53",
+  "prior_classroom_render_run": 52385217340,
+  "prior_classroom_artifact": 18091218365,
+  "look_revision": 2,
+  "scope": [
+    51
+  ],
+  "global_range": [
+    3318,
+    3379
+  ],
+  "reason": "One corrected S51 only. The source assembly grouped desk and chair: old snow bottom was at chair height ~1.523m, ~0.335m above the true 1.188m table. Bind a soft layer to 16 actual wood tops at 96 mesh-surface ray samples per desk (base within 1mm), retaining corrected ceiling/walls, all other shots, lights and cameras."
+}

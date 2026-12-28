@@ -126,6 +126,9 @@ def stage(sh,n):
   if os.getenv('EP02_REPAIR_SCHOOL')=='1':
    from school_repair import apply as fix_source_shell
    fix_source_shell()
+   if k=='snowdesks' and os.getenv('EP02_REPAIR_SNOW')=='1':
+    from snow_contact import apply as fix_table_snow
+    fix_table_snow()
   if k in ('portal','click','knob'):
    a=person('MINH',-.12,-2.47,168,'#c96837',gesture='offer');addprop(a,'knob');focus=(-.37,-3.54,1.07);eye=(.96,-1.33,1.63);lens=38
    if k=='portal':
