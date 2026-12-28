@@ -1,0 +1,122 @@
+{
+  "commit": "9fff377e621d9fb7a2f9bc5f8685308af1943203",
+  "run": "52366407093",
+  "source_first_stage": "approved Vietnamese script clauses 12–13; pure source assets shared e2 cache. Compare old run 52363557837",
+  "settings": "Blender 4.3.2 / EEVEE / 24fps / normal perspective / true separate camera objects",
+  "cue": {
+    "start_sec": 36.93125,
+    "end_sec": 39.73202,
+    "frames": 67,
+    "fps": 24,
+    "text": "Phía bên kia là một sân ga bỏ hoang. Chẳng có đoàn tàu nào.",
+    "first": "L012",
+    "last": "L013"
+  },
+  "platform_m": 0.3500000536441803,
+  "station_dimensions_m": [
+    23.83,
+    13.34,
+    10.3
+  ],
+  "foreground_person": [
+    {
+      "frame": 1,
+      "camera": "EP02_eye_level_long_platform",
+      "eye_above_walk_surface_m": 1.54,
+      "focal_mm": 26.0,
+      "vertical_perspective_FOV_deg": 69.39,
+      "pitch_up_deg": 1.12,
+      "dof": false,
+      "perspective": "PERSP",
+      "hero_height_m": 1.822,
+      "hero_box_uv": [
+        0.079,
+        0.032,
+        0.572,
+        0.57
+      ],
+      "hero_visible_height_fraction": 0.538,
+      "feet_gap_m": 0.0
+    },
+    {
+      "frame": 34,
+      "camera": "EP02_eye_level_long_platform",
+      "eye_above_walk_surface_m": 1.54,
+      "focal_mm": 26.0,
+      "vertical_perspective_FOV_deg": 69.39,
+      "pitch_up_deg": 1.34,
+      "dof": false,
+      "perspective": "PERSP",
+      "hero_height_m": 1.85,
+      "hero_box_uv": [
+        0.073,
+        0.027,
+        0.565,
+        0.575
+      ],
+      "hero_visible_height_fraction": 0.548,
+      "feet_gap_m": -0.0
+    },
+    {
+      "frame": 67,
+      "camera": "EP02_eye_level_long_platform",
+      "eye_above_walk_surface_m": 1.54,
+      "focal_mm": 26.0,
+      "vertical_perspective_FOV_deg": 69.39,
+      "pitch_up_deg": 1.56,
+      "dof": false,
+      "perspective": "PERSP",
+      "hero_height_m": 1.847,
+      "hero_box_uv": [
+        0.067,
+        0.027,
+        0.557,
+        0.571
+      ],
+      "hero_visible_height_fraction": 0.544,
+      "feet_gap_m": -0.0
+    }
+  ],
+  "other_sights": [
+    {
+      "frame": 34,
+      "camera": "EP02_eye_level_return",
+      "eye_above_walk_surface_m": 1.5,
+      "focal_mm": 28.0,
+      "vertical_perspective_FOV_deg": 65.47,
+      "pitch_up_deg": -1.46,
+      "dof": false,
+      "perspective": "PERSP",
+      "hero_height_m": 1.85,
+      "hero_box_uv": [
+        0.212,
+        0.16,
+        0.604,
+        0.599
+      ],
+      "hero_visible_height_fraction": 0.439,
+      "feet_gap_m": -0.0
+    },
+    {
+      "frame": 67,
+      "camera": "EP02_eye_level_threequarter",
+      "eye_above_walk_surface_m": 1.54,
+      "focal_mm": 27.0,
+      "vertical_perspective_FOV_deg": 67.38,
+      "pitch_up_deg": 6.17,
+      "dof": false,
+      "perspective": "PERSP",
+      "hero_height_m": 1.847,
+      "hero_box_uv": [
+        0.6,
+        -0.116,
+        1.188,
+        0.521
+      ],
+      "hero_visible_height_fraction": 0.521,
+      "feet_gap_m": -0.0
+    }
+  ],
+  "station_nameplate": "measured by camera-ray against source mesh, new flat Vietnamese enamel fitted over original plaque",
+  "reference_comparison": "Privately examined uploaded video at 4/9/33/54s; 4s person approximately half height with full-scale cropping, 9s strong street vanishing lines. No reference image/audio used here."
+}
