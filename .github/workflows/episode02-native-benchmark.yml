@@ -1,0 +1,59 @@
+name: EP02 | Compare two native 1080p rendering presets on the golden station
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/native_benchmark.py','.github/workflows/episode02-native-benchmark.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: episode02-native-benchmark
+  cancel-in-progress: true
+jobs:
+  review:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [guide, native-fast]
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '4'
+      KIND: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify shared source, 14 tests, and true narration timing
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          python3 e2/unpack.py
+          python3 -m pip install --break-system-packages -r requirements.txt
+          python3 -m unittest discover -s tests -v
+          python3 e2/clock.py e2/cue
+          test ! -d local/import && test ! -d inputs
+      - name: Blender 4.3.2 with Mesa, ffmpeg
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb ffmpeg fonts-dejavu-core
+          curl -fsSL --retry 4 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir /tmp/e2blender && tar -xJf /tmp/blender.tar.xz -C /tmp/e2blender --strip-components=1
+          /tmp/e2blender/blender --version
+      - name: Render only the first environment, on this runner
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          dest=/tmp/ep02-review
+          mkdir -p "$dest" /tmp/ep02-deliver
+          curl -fsSL --retry 4 https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr -o /tmp/ep02-sky.hdr
+          /tmp/e2blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P e2/native_benchmark.py -- --preset "$KIND" --sky /tmp/ep02-sky.hdr --out "$dest"
+          cp "$dest"/*.png "$dest"/*.json /tmp/ep02-deliver/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EP02-native-benchmark-${{ matrix.mode }}-${{ github.run_id }}
+          path: /tmp/ep02-deliver/
+          if-no-files-found: error
+          retention-days: 30
