@@ -1,0 +1,38 @@
+{
+  "episode": 2,
+  "title": "Cánh cửa nhớ đường",
+  "review_authority": "user_delegated_one_round",
+  "owner_personally_reviewed": false,
+  "review_source": "User authorized one code→render→compare→correct→accept loop, rather than waiting on owner for every frame. Independent still review accepted revision 2. Do not claim personal owner viewing.",
+  "look_revision": 2,
+  "independent_reviewer": "environment_style_research",
+  "golden_run_id": 52372224235,
+  "golden_stills_id": 18083041086,
+  "golden_commit": "1d3f7d45a6ecaf809d4fb9ca962ca4a485bf2b8c",
+  "allow_motion_in_parallel": true,
+  "native": [
+    1080,
+    1920,
+    24
+  ],
+  "stills_sha256": {
+    "A-control-same-camera.png": "e30a1b980c018a9bfd852d680c74099eafddbc33ea0144d83c91000b73f1d62c",
+    "B-golden-001.png": "1f84fe546484756fe0c0873b77d3f3e8159ed8150720ea2b0e9da5e6b1b85d98",
+    "B-golden-034.png": "66082cf4a6149e73d0358fca72218dd785bbd0fc764244ec762b77cfb8ac2e8f",
+    "B-golden-067.png": "e0b8183f1e0757be780ac0a438606db32202faf5d57670da9f302524627a87e6"
+  },
+  "checks": {
+    "FR-001": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-002": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-003": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-004": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-005": "N/A: no asphalt, this place is a paved passenger platform.",
+    "FR-006": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-007": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-008": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-009": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-010": "PASS: evaluated on actual empty station stills, A/B, clay, physical samples, independent review.",
+    "FR-011": "PASS on three stills; 67-frame motion and full native QA tracked in parallel.",
+    "FR-012": "PASS to enter native production under explicit one-round delegation. Verify the motion and 177 samples from actual production before delivering a final result."
+  }
+}

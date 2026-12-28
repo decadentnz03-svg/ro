@@ -9,7 +9,9 @@ def check(data):
  required(g.get('style_spec')=='1.0','STYLE-SPEC 1.0 evidence required')
  required(type(g.get('run_id')) is int and g['run_id']>0,'positive GitHub Actions run ID required')
  required(bool(re.fullmatch(r'[0-9a-f]{40}',g.get('commit',''))),'exact rendering commit required')
- required(g.get('owner_look_approved') is True and bool(re.fullmatch(r'20\d{2}-\d{2}-\d{2}',g.get('owner_review_date',''))),'wait for actual owner review of this no-character environment')
+ owner = g.get('owner_look_approved') is True and bool(re.fullmatch(r'20\d{2}-\d{2}-\d{2}',g.get('owner_review_date','')))
+ delegated = g.get('review_authority')=='user_delegated_one_round' and g.get('self_review_approved') is True and bool(g.get('independent_reviewer')) and g.get('owner_personally_reviewed') is False
+ required(owner or delegated,'record actual review by owner OR the specifically delegated one-round review; never claim personal owner viewing')
  required(g.get('empty_environment') is True,'golden must exclude rigs')
  rows=g.get('checks',{});ids={f'FR-{i:03d}' for i in range(1,13)};required(set(rows)==ids,'report all twelve criteria exactly once')
  for code in sorted(ids):

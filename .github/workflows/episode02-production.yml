@@ -1,0 +1,113 @@
+name: EP02 | Native 24 fps complete episode - one review round
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/production-request.json']
+permissions: {contents: read}
+concurrency:
+  group: episode02-native-full-production
+  cancel-in-progress: false
+jobs:
+  plan:
+    permissions: {actions: read, contents: read}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: plan
+        name: Verify the real reviewed GitHub still artifact and measured word-clock
+        working-directory: roblox-system
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          set -euo pipefail
+          python3 -m pip install -q --break-system-packages -r requirements.txt
+          python3 -m unittest discover -s tests -v
+          python3 e2/clock.py e2/cue
+          id=$(python3 -c "import json;print(json.load(open('e2/production-request.json'))['golden_run_id'])")
+          art=$(python3 -c "import json;print(json.load(open('e2/production-request.json'))['golden_stills_id'])")
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" > /tmp/golden-run.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts" | jq -e --argjson art "$art" '.artifacts[]|select(.id==$art and .expired==false)' >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$art/zip" >/tmp/golden-stills.zip
+          python3 e2/production_receipt.py >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: runtime
+        with: {path: '~/.cache/ep02-runtime', key: 'ep02-ubuntu-blender-4.3.2-sky-v1'}
+      - name: Cache the official Blender 4.3.2 runtime and exact daylight sky for the whole batch
+        if: steps.runtime.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/.cache/ep02-runtime
+          curl -fsSL --retry 4 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o ~/.cache/ep02-runtime/blender.tar.xz
+          curl -fsSL --retry 4 https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr -o ~/.cache/ep02-runtime/day.hdr
+          echo "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798  $HOME/.cache/ep02-runtime/day.hdr" | sha256sum -c -
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env: {LIBGL_ALWAYS_SOFTWARE: '1', LP_NUM_THREADS: '4', EP02_PRODUCTION: '1'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/cache/restore@v4
+        with: {path: '~/.cache/ep02-runtime', key: 'ep02-ubuntu-blender-4.3.2-sky-v1', fail-on-cache-miss: true}
+      - name: Native EEVEE 1080x1920 / 24 actual frames per second
+        working-directory: roblox-system
+        env:
+          SHOT: ${{ matrix.shot }}
+          FIRST: ${{ matrix.first }}
+          LAST: ${{ matrix.last }}
+          N: ${{ matrix.frames }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb ffmpeg fonts-dejavu-core
+          python3 -m pip install -q --break-system-packages -r requirements.txt pillow
+          python3 e2/unpack.py
+          mkdir -p /tmp/e2blender /tmp/ep02-native /tmp/e2-part /tmp/ep02-prod-wood
+          tar -xJf ~/.cache/ep02-runtime/blender.tar.xz -C /tmp/e2blender --strip-components=1
+          export EP02_GOLDEN_SKY="$HOME/.cache/ep02-runtime/day.hdr" EP02_WORK_TEXTURES=/tmp/ep02-prod-wood
+          /tmp/e2blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P e2/direct.py -- --shot "$SHOT" --mode final --approval --first "$FIRST" --last "$LAST" --out /tmp/ep02-native
+          test "$(find /tmp/ep02-native -name '*-f_*.png' | wc -l)" -eq "$((LAST-FIRST+1))"
+          for ((low=FIRST;low<=LAST;low+=36)); do
+            high=$((low+35)); if [ "$high" -gt "$LAST" ]; then high="$LAST"; fi
+            python3 e2/production_part.py /tmp/ep02-native /tmp/e2-part "$SHOT" "$low" "$high" "$N"
+          done
+      - uses: actions/upload-artifact@v4
+        with: {name: 'EP02-native-set-${{ matrix.part }}', path: '/tmp/e2-part', if-no-files-found: error, retention-days: 21}
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'EP02-native-set-*', path: '/tmp/e2-all', merge-multiple: true}
+      - name: Compile 59 shots, time-locked Vietnamese voice/captions and quiet original Foley
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python3 -m pip install -q --break-system-packages pillow numpy
+          python3 e2/unpack.py
+          mkdir -p /tmp/e2-final/visual-qc
+          python3 e2/verify_segments.py /tmp/e2-all /tmp/e2-cut.txt
+          python3 e2/production_sheets.py /tmp/e2-all /tmp/e2-final/visual-qc
+          python3 e2/captions_ass.py e2/cue/words.json /tmp/e2-final/captions.ass
+          python3 e2/soft_foley.py /tmp/e2-foley.wav
+          ffmpeg -hide_banner -loglevel error -f concat -safe 0 -i /tmp/e2-cut.txt -i e2/ep02-vi.ogg -i /tmp/e2-foley.wav -filter_complex "[1:a][2:a]amix=inputs=2:normalize=0:duration=shortest[a]" -map 0:v -map "[a]" -vf 'ass=/tmp/e2-final/captions.ass' -frames:v 3879 -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p -c:a aac -b:a 128k -metadata:s:a:0 language=vie -movflags +faststart /tmp/e2-final/canh-cua-nho-duong-1080.mp4
+          ffprobe -v error -show_streams -show_format -of json /tmp/e2-final/*.mp4 >/tmp/e2-final/ffprobe.json
+          python3 -c 'import json;s=json.load(open("/tmp/e2-final/ffprobe.json"))["streams"];v=next(x for x in s if x["codec_type"]=="video");a=next(x for x in s if x["codec_type"]=="audio");assert (v["width"],v["height"],v["r_frame_rate"],int(v["nb_frames"]))==(1080,1920,"24/1",3879) and a["codec_name"]=="aac"'
+          cp e2/{EP02.md,production-request.json} e2/cue/word-clock.srt /tmp/e2-final
+          echo "$GITHUB_SHA" > /tmp/e2-final/commit.txt
+          echo "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /tmp/e2-final/run.txt
+          cd /tmp/e2-final && sha256sum *.mp4 > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: 'EP02-complete-native-one-round', path: '/tmp/e2-final', if-no-files-found: error, retention-days: 30}
