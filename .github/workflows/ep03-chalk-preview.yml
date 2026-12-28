@@ -1,0 +1,101 @@
+name: EP03 • render Blender — duyệt hình
+on:
+  push:
+    branches: [roblox/episode-03-chalk]
+    paths: ['roblox-system/episode03/*.py', 'roblox-system/episode03/data/plan.json', '.github/workflows/ep03-chalk-preview.yml', '.github/actions/ep03-setup/**']
+permissions:
+  contents: read
+env:
+  LIBGL_ALWAYS_SOFTWARE: '1'
+  OMP_NUM_THREADS: '4'
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Render phố, sân bóng và quảng trường thật (không phải tranh minh họa)
+        working-directory: roblox-system
+        run: |
+          /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/render_episode.py -- --shots 2,5,18 --mode stills --out /tmp/proof
+          python3 episode03/media.py sheet /tmp/proof /tmp/proof/ba-boi-canh.jpg
+      - uses: actions/upload-artifact@v4
+        with: {name: ep03-proof, path: /tmp/proof, if-no-files-found: error}
+  publish-first:
+    needs: proof
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {name: ep03-proof, path: 'roblox-system/episode03/preview/proof'}
+      - name: Chỉ đăng render và QA
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f roblox-system/episode03/preview/proof
+          git diff --cached --quiet || git commit -m "Tập 3: ba bối cảnh render trên Actions, run ${GITHUB_RUN_ID}"
+          git pull --rebase origin roblox/episode-03-chalk
+          git push origin HEAD:roblox/episode-03-chalk
+  hook:
+    needs: proof
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Render trọn 2 cú mở đầu 128 frame thật 24fps
+        working-directory: roblox-system
+        run: |
+          /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/render_episode.py -- --shots 1,2 --mode hook --out /tmp/hook
+          python3 episode03/media.py video /tmp/hook /tmp/hook/ep03-hook.mp4 128
+          mkdir -p /tmp/handoff
+          cp /tmp/hook/*.json /tmp/hook/*.mp4 /tmp/handoff/
+      - uses: actions/upload-artifact@v4
+        with: {name: ep03-hook, path: /tmp/handoff, if-no-files-found: error}
+  boards:
+    needs: proof
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shots: ['1,2,3,4,5,6,7,8', '9,10,11,12,13,14,15,16', '17,18,19,20,21,22,23,24', '25,26,27,28,29,30,31,32', '33,34,35,36,37,38,39,40', '41,42,43,44,45,46']
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Ba ảnh đầu/giữa/cuối mỗi cú
+        working-directory: roblox-system
+        env: {SHOTS: '${{ matrix.shots }}'}
+        run: /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/render_episode.py -- --shots "$SHOTS" --mode stills --out /tmp/boards
+      - uses: actions/upload-artifact@v4
+        with: {name: 'ep03-board-${{ strategy.job-index }}', path: /tmp/boards, if-no-files-found: error}
+  publish-gate:
+    needs: [hook, boards, publish-first]
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'ep03-board-*', path: 'roblox-system/episode03/preview/boards', merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {name: ep03-hook, path: 'roblox-system/episode03/preview/hook'}
+      - name: Lưu bảng và hook chờ duyệt look
+        run: |
+          set -euo pipefail
+          cd roblox-system
+          test "$(find episode03/preview/boards -type f -name '*.png' | wc -l)" = 138
+          python3 -m pip -q install --break-system-packages pillow
+          python3 episode03/media.py sheet episode03/preview/boards episode03/preview/boards/toan-tap.jpg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f episode03/preview/boards episode03/preview/hook
+          git diff --cached --quiet || git commit -m "Tập 3: hook EEVEE 24fps và 138 stills, run ${GITHUB_RUN_ID}"
+          git push origin HEAD:roblox/episode-03-chalk

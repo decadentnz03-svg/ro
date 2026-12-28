@@ -1,0 +1,28 @@
+name: Chuẩn bị pipeline chung Roblox
+description: Blender 4.3.2, Mesa và 10 asset có hồ sơ
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 ffmpeg fonts-dejavu-core
+        python3 -m pip -q install --break-system-packages -r roblox-system/requirements.txt pillow
+        cd roblox-system
+        python3 -m unittest discover -s tests -v
+        python3 episode03/prepare.py
+    - uses: actions/cache@v4
+      id: blender
+      with:
+        path: /tmp/ep03-blender
+        key: blender-linux-x64-4.3.2-ep03-v1
+    - shell: bash
+      if: steps.blender.outputs.cache-hit != 'true'
+      run: |
+        set -euo pipefail
+        curl -fsSL --retry 4 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/b432.tar.xz
+        mkdir -p /tmp/ep03-blender
+        tar -xJf /tmp/b432.tar.xz -C /tmp/ep03-blender --strip-components=1
+    - shell: bash
+      run: /tmp/ep03-blender/blender --version | head -3
