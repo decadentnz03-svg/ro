@@ -17,8 +17,8 @@ def setup(variant):
   import reference_world;reference_world.AS=Path(os.environ['GOLDEN_MATERIAL_ROOT'])
  s=bpy.context.scene;render_settings(s,True);s.eevee.taa_render_samples=6
  s.render.use_overwrite=True;s.render.use_placeholder=False;assets=build_market()
- eye=(1.22,-3.58,1.62);target=(-.24,.47,1.27);cam=camera('CAM E03 / golden quầy hội',eye,target,29);cam.data.sensor_height=36;cam.data.sensor_fit='VERTICAL';cam.data.dof.use_dof=False;s.camera=cam
- camera_path(cam,[(1,eye,target),(24,(1.16,-3.53,1.62),(-.22,.47,1.28))])
+ eye=(1.01,-3.03,1.60);target=(-.17,.46,1.25);cam=camera('CAM E03 / golden quầy hội',eye,target,29);cam.data.sensor_height=36;cam.data.sensor_fit='VERTICAL';cam.data.dof.use_dof=False;s.camera=cam
+ camera_path(cam,[(1,eye,target),(24,(.95,-2.99,1.60),(-.15,.46,1.26))])
  mark_shots(s,{'fps':24,'frames':24,'shots':[{'shot':'Golden S18-b','camera':cam.name,'frame_in':1}]});s.frame_set(12)
  if variant in ('clay','base','light'):
   for m in bpy.data.materials:
@@ -37,7 +37,7 @@ def setup(variant):
  if variant!='grade':
   s.view_settings.view_transform='AgX';s.view_settings.look='None';s.view_settings.exposure=0
  deps=bpy.context.evaluated_depsgraph_get();contacts={}
- for label,xy in [('cart',(-.66,.51)),('poteau',(-1.61,-.55)),('table',(.38-1.24/2+.06,-.35-.57/2+.055)),('table_avant',(1.48-.69/2+.06,-1.34-.55/2+.055))]:
+ for label,xy in [('cart',(-.70,.53)),('poteau',(-1.61,-.55)),('table',(.47-1.14/2+.06,-.28-.52/2+.055)),('table_avant',(1.17-.62/2+.06,-1.23-.53/2+.055))]:
   contacts[label]=ground(*xy,2.5,'Sàn')
  assert max(abs(x) for x in contacts.values())<.005,contacts
  uvs={}

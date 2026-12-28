@@ -14,3 +14,17 @@ for row in json.loads((HERE/'materials.json').read_text()):
   assert hashlib.sha256(q.read_bytes()).hexdigest()==row['maps'][k]['sha256'],str(q)
  (dst/'source.json').write_text(json.dumps({k:v for k,v in row.items() if k!='downloads'},ensure_ascii=False,indent=2))
  print('CC0',row['uid'],list(row['downloads']))
+
+# Un seul asset CC BY, vérifié de la même manière que les 10 du kit initial. Pas d'archive source privée.
+import io,zipfile
+leaf=b''.join(q.read_bytes() for q in sorted((HERE.parent/'gold_sources').glob('leaf.*')))
+assert hashlib.sha256(leaf).hexdigest()=='3796e8ba9e92db4c964d65a3894b9bd34a008da6cb79a978c09171f5e4c4d8c7'
+with zipfile.ZipFile(io.BytesIO(leaf)) as z:
+ for n in z.namelist():
+  if n=='ci/public-asset-provenance.json':continue
+  assert n.startswith('04_blender/assets/sketchfab/0adf522a14634f4fab0252233ab5f48a/') and '..' not in Path(n).parts
+  q=ROOT/n;q.parent.mkdir(exist_ok=True,parents=True);q.write_bytes(z.read(n))
+ rec=json.loads(z.read('ci/public-asset-provenance.json'))['assets'][0]
+ assert rec['source']['license']=='CC BY'
+ for f in rec['derived_files']:assert hashlib.sha256((ROOT/f['path']).read_bytes()).hexdigest()==f['sha256']
+print('CC BY verified',rec['source']['author'],rec['source']['url'])

@@ -4,6 +4,8 @@ from mathutils import Vector
 from common import collection,material,ground,lm
 from reference_world import pbr,surface
 from scene_parts import block,ico,line,real,textflat,mat,R
+import scene_parts as st
+st.UID['leaf_canopy']='0adf522a14634f4fab0252233ab5f48a'
 def mesh(n,verts,faces,mats,indices=None):
  me=bpy.data.meshes.new(n);me.from_pydata(verts,[],faces);me.update()
  for m in mats:me.materials.append(mat(m) if isinstance(m,str) else m)
@@ -82,14 +84,25 @@ def build_market():
   block('Rãnh thoát sàn',(.026,1.04,.008),(x,2.25,-.020),'#677264')
  for x,y,h,ang in [(-4.0,4.1,4.85,-12),(3.1,6.6,5.60,32),(-1.9,9.9,6.8,132),(6.4,9.0,6.4,-70),(-6.8,9.1,7.6,36),(6,15,8.2,170),(0,19,8.6,-25),(-11.2,14,8.1,60)]:
   real('tree',(x,y,-.04 if y<7 else -.085),h,ang)
- real('shop',(-6.4,10.2,-.095),5.7,15);real('row',(13.2,26.5,-.09),12.5,-21)
+ # A/B G2: đổi riêng set dressing / occlusion, không đổi đèn/grade/roughness hòng tô bù.
+ for x,y,h,ang in [(-2.7,5.15,5.5,27),(.80,8.1,6.9,112),(4.3,10.1,6.1,-38),(-5.2,13.1,7.6,167)]:
+  real('leaf_canopy',(x,y,-.035 if y<7 else -.08),h,ang)
+ real('shop',(-8.8,12.2,-.095),5.7,18);real('row',(16.7,29.5,-.09),12.5,-21)
  # Dãy nhà ở xa, không dùng atlas 512 cho vật cận; xe bánh mì thật ở kích thước đời thực.
- cart=real('cart',(-.66,.51,0),1.94,-5);canopy()
+ cart=real('cart',(-.70,.53,0),1.94,-5)
+ # Dỡ đúng chiếc mái cũ của xe (CC BY) khi thay bằng bạt canvas mới, không xếp hai mái.
+ import bmesh
+ for ob in st.P['cart'].objects:
+  if ob.type!='MESH':continue
+  bm=bmesh.new();bm.from_mesh(ob.data);upper=[v for v in bm.verts if (ob.matrix_world@v.co).z>.873]
+  if upper:bmesh.ops.delete(bm,geom=upper,context='VERTS');bm.to_mesh(ob.data);ob.data.update()
+  bm.free()
+ canopy()
  for x in (-1.55,-.10):block('Đế chân đỡ sàn',(.10,.10,.027),(x,-.50,.0135),'#777a68',.01)
  metal=material('Thép khay bán hàng','#b6c0ba',.31);metal.node_tree.nodes.get('Principled BSDF').inputs['Metallic'].default_value=.64
- table('Quầy giao bánh',.38,-.35,1.24,.57,.90,wood,frame='#495b4e')
+ table('Quầy giao bánh',.47,-.28,1.14,.52,.90,wood,frame='#495b4e')
  # Trục ngang quầy: khay bánh trái; kẹo bông, menu và dụng cụ mua hàng bên phải.
- bowl('Khay bánh nướng',(.18,-.35,.906),.255,metal)
+ bowl('Khay bánh nướng',(.23,-.32,.906),.297,metal)
  for i,(xx,yy,zz,t) in enumerate([(.12,-.40,.991,.1),(.24,-.32,.994,-.30),(.05,-.29,1.002,.32),(.15,-.32,1.046,-.5),(.26,-.38,1.05,.43)]):loaf('Bánh giòn',xx,yy,zz,t,['#bd802e','#d69c4b','#bb7235'][i%3])
  for k in range(3):
   x=.67+k*.068;y=-.41+(k%2)*.06
@@ -97,8 +110,8 @@ def build_market():
  # Bảng in không tự phát sáng; nằm ở sát quầy, giữ mặt tiền cart gốc.
  block('Thẻ giá gỗ',(.43,.035,.23),(.55,-.635,1.01),'#38594c',.006);textflat('BÁNH NÓNG',(.55,-.656,1.044),.063,'#fff2cf');textflat('KẸO BÔNG',(.55,-.656,.975),.046,'#edce99')
  # Cạnh gần: góc bàn nhận đồ tạo overlap chứ không hàng cờ chạy ngang framing.
- table('Bàn nhận đồ',1.48,-1.34,.69,.55,.72,wood,frame='#776747')
- for j in range(3):block('Giấy gói',(.23,.16,.004),(1.33+j*.025,-1.35+j*.018,.731+j*.005),'#e5cfa1')
+ table('Bàn nhận đồ',1.17,-1.23,.62,.53,.72,wood,frame='#776747')
+ for j in range(3):block('Giấy gói',(.23,.16,.004),(1.05+j*.025,-1.29+j*.018,.731+j*.005),'#e5cfa1')
  # Bàn xa thật và lối vào hội hơi chéo.
  table('Bàn bên vườn',1.52,4.55,1.4,.58,.76,wood)
  for x in (-.3,2.05):block('Trụ quầy xa',(.055,.06,2.15),(x,4.7,1.075),'#776351')
@@ -107,4 +120,4 @@ def build_market():
  line('Dây ba cờ',[(1.65,4.62,2.97),(2.7,4.7,2.76),(4.2,4.88,2.97)],.009,'#7d806d')
  for j,(xx,yy,zz,col) in enumerate([(2.3,4.67,2.83,'#ae6a42'),(2.69,4.7,2.77,'#d3a64c'),(3.08,4.75,2.81,'#477c78')]):mesh('Cờ nhỏ',[(xx,yy,zz),(xx+.28,yy,zz+.016),(xx+.14,yy-.04,zz-.29)],[(0,1,2)],[col])
  bpy.context.view_layer.update()
- return dict(cart=cart,anchors={'cart':[-.66,.51,1.05],'tray':[.18,-.35,1.01],'canopy':[-.4,-.6,2.15],'tree':[-1.9,9.9,4.4],'prep':[1.45,-1.3,.72]})
+ return dict(cart=cart,anchors={'cart':[-.66,.51,1.05],'tray':[.23,-.32,1.01],'canopy':[-.4,-.6,2.15],'tree':[-1.9,9.9,4.4],'prep':[1.06,-1.22,.72]})
