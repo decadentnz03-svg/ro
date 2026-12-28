@@ -67,7 +67,7 @@ def mountain():
   block('Timber road post',(.14,.15,.90),(x+2.71,y,.47+.006*(y+23)),bark,bev=.025);block('Painted road post top',(.15,.155,.18),(x+2.71,y,.84+.006*(y+23)),mat('Reflective post','#ada36c'))
  snow_banks([((-4+i*1.55,11+abs(i-3)*.5,.1), (2.95,2.30,1.28+(.65 if i==3 else 0))) for i in range(7)]+[((-11,11,1.0),(6,17,4.5)),((13,20,1.0),(7,13,7)),((6,36,2),(22,9,10)),((-20,23,2),(12,11,8.5))])
  bus=gltf(BUS,'EP02 • School bus (CC BY)');move_to(bus,(.25,4,0),2.75);z=ground(.25,4,z_start=.9,collection_name=G);move_to(bus,(.25,4,z),2.75)
- common_world.TREE=PINE;random.seed(23);pts=[(-8+random.uniform(-4,1),i*3-7,0) for i in range(11)]+[(8+random.uniform(-1,5),i*3.8-3,0) for i in range(9)]
+ common_world.TREE=PINE;random.seed(23);pts=[(-13+random.uniform(-3,0),i*3-7,0) for i in range(11)]+[(13+random.uniform(0,4),i*3.8-3,0) for i in range(9)]
  tr=common_world.tree_scatter(pts);inst=next(n for n in tr.modifiers[0].node_group.nodes if n.type=='INSTANCE_ON_POINTS');inst.inputs['Scale'].default_value=(2.3,2.3,2.3)
  return physical_snow_particles()
 def bakery():
