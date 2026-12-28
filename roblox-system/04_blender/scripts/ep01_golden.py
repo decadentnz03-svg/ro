@@ -9,8 +9,9 @@ from ep01_golden_style import apply,P,TARGET,EYE
 from build_full import render_settings
 from common import material,bbox,ground
 p=argparse.ArgumentParser()
-p.add_argument('--out',type=Path,required=True);p.add_argument('--pass',dest='mode',choices=['clay','albedo','diffuse','beauty','preflight'],required=True)
+p.add_argument('--out',type=Path,required=True);p.add_argument('--pass',dest='mode',choices=['clay','albedo','diffuse','beauty','preflight','motion'],required=True)
 p.add_argument('--resolution',type=int,default=60);p.add_argument('--samples',type=int,default=8);p.add_argument('--slide',type=float,default=0)
+p.add_argument('--start',type=int,default=1);p.add_argument('--end',type=int,default=72)
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:])
 s,cam=W.build(include_cast=False);meta=apply(s,cam,a.slide);render_settings(s,True)
 s.render.resolution_percentage=a.resolution;s.eevee.taa_render_samples=a.samples;s.eevee.use_raytracing=False;s.render.use_motion_blur=False;s.render.film_transparent=False
@@ -56,6 +57,23 @@ elif a.mode=='diffuse':
     for link in list(pr.inputs[sock].links):m.node_tree.links.remove(link)
    pr.inputs['Specular IOR Level'].default_value=0;pr.inputs['Metallic'].default_value=0
 a.out.mkdir(parents=True,exist_ok=False);meta['objects']=len(bpy.data.objects)
-if a.mode!='preflight':
+if a.mode=='motion':
+ # Environment-only 3s moving look proof, not full episode. Each shard uses same
+ # absolute 1..72 camera trajectory and frozen camera/lens/world, no audio.
+ assert 1<=a.start<=a.end<=72
+ s.frame_start=a.start;s.frame_end=a.end
+ cam.animation_data_clear()
+ for fr,dx in [(1,-.42),(36,0),(72,.42)]:
+  cam.location=EYE+Vector((dx,0,0));cam.rotation_euler=(TARGET-cam.location).to_track_quat('-Z','Y').to_euler()
+  cam.keyframe_insert(data_path='location',frame=fr);cam.keyframe_insert(data_path='rotation_euler',frame=fr)
+ for fc in cam.animation_data.action.fcurves:
+  for kp in fc.keyframe_points:kp.interpolation='LINEAR'
+ s.render.filepath=str(a.out/'f_######');s.render.use_placeholder=False;s.frame_set(a.start)
+ t=time.monotonic();bpy.ops.render.render(animation=True);meta['render_seconds']=time.monotonic()-t
+ expected=[a.out/('f_%06d.png'%f) for f in range(a.start,a.end+1)]
+ missing=[str(p) for p in expected if not p.is_file() or p.stat().st_size<32]
+ if missing:raise RuntimeError('Missing frames: '+str(missing))
+ meta['motion']={'start':a.start,'end':a.end,'fps':24,'path':'linear horizontal 0.84m slide looking at door','frames_sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in expected}}
+elif a.mode!='preflight':
  path=a.out/(a.mode+'.png');s.render.filepath=str(path);t=time.monotonic();bpy.ops.render.render(write_still=True);meta['render_seconds']=time.monotonic()-t;meta['png_sha256']=hashlib.sha256(path.read_bytes()).hexdigest()
 (a.out/'qa.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2));print('GOLDEN_QA',json.dumps(meta,ensure_ascii=False),flush=True)

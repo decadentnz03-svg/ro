@@ -111,7 +111,7 @@ def vertical_curb(name,ps,offset,m):
   if i:faces.append((2*i-2,2*i,2*i+1,2*i-1))
  return W.mesh_surface(name,vs,faces,m,uv)
 def road_geometry():
- road=W.MATS['road'];pav=W.MATS['pav'];quiet_surface(road,'#454750',.10,.92,.025);quiet_surface(pav,'#a5a8ac',.17,.86,.05);quiet_surface(W.MATS['grass'],'#47702d',.20,.94,.04)
+ road=W.MATS['road'];pav=W.MATS['pav'];quiet_surface(road,'#454750',.10,.92,.025);quiet_surface(pav,'#858b94',.17,.86,.05);quiet_surface(W.MATS['grass'],'#47702d',.20,.94,.04)
  curb=material('Curb - neutral clean concrete','#b3b7bc',.88);stripe=material('Painted warm yellow lanes','#eddf76',.85);edge=material('Painted muted road edge','#e3e1c8',.90)
  # North walkable pavement has a real break at the bridge approach; South walkway uninterrupted.
  # Sample full ribbon into sections, avoiding a sidewalk slab across the traffic crossing.
@@ -131,7 +131,7 @@ def road_geometry():
   W.box('South sidewalk seam',(.018,1.90,.002),(x,y-4.13,.166),curb,G)
  # The road's bridge approach already exists. Marking converges into the junction.
  for dx in [-.115,.115]:
-  W.box('Bridge approach double painted yellow',(.095,4.10,.008),(5+dx,-8.80,.093),stripe,G)
+  W.box('Bridge approach double painted yellow',(.095,6.30,.008),(5+dx,-9.80,.093),stripe,G)
  for off in [-.12,.12]:
   band('Main street double yellow road edge',LANE,off,.087,.082,stripe)
  # Mark the adjoining actual road; keep dashed strips outside the clear foreground.
@@ -140,6 +140,8 @@ def road_geometry():
    o.hide_render=True
  # The facade's apron is extended to the new entrance without creating sidewalk islands.
  W.rect('Electric relocated forecourt',(-.96,5.04,-19.0,-16.8),.18,pav,2,W.GROUND)
+ seam=material('Concrete joint muted grey','#82898e',.92)
+ for x in [.25,2.75,4.75]:W.box('Entry forecourt expansion joint',(.014,1.92,.002),(x,-17.83,.182),seam,G)
 def opening_neighborhood():
  # Ray cast A01: white patch from sports-hall interior, opposite flank was grocery sidewall.
  # Move real scene groups (not composite/paint out); update corresponding marks/rewire full shot plan after look approval.
@@ -187,7 +189,7 @@ def foliage_and_layers():
     p=P(m);p.inputs['Metallic'].default_value=0;p.inputs['Roughness'].default_value=.92;p.inputs['Specular IOR Level'].default_value=.15
  # Flanking trees and neighborhood depth, original source new layout; do not line up.
  for i,(x,y,h,ang) in enumerate([(-3.0,-22.9,8.4,32),(7.7,-23.7,8.6,-43),(-8.7,-24.5,8.9,82),(13.8,-28.4,9.1,123),(-19.0,-36.5,9.3,210),(26.2,-35.6,10.4,270),(-5.2,-20.1,5.1,5),(10.0,-20.8,5.8,145),(2.5,-32.5,10.6,224),
-   (8.7,-29.1,5.7,68),(6.7,-35.2,8.1,114),(12.4,-36.7,8.3,255),(20.7,-42.8,9.1,96),(-5.0,-32.4,7.3,87),(-15.5,-31.1,6.3,37)]):
+   (8.7,-29.1,5.7,68),(6.7,-35.2,8.1,114),(12.4,-36.7,8.3,255),(20.7,-42.8,9.1,96),(-5.0,-32.4,7.3,87),(-15.5,-31.1,6.3,37),(8.0,-46.8,8.5,142),(12.1,-47.8,9.3,45),(16.5,-45.4,8.1,211),(20.5,-50.1,9.3,96),(4.4,-50.2,8.2,38),(-9.0,-47.5,8.4,152)]):
   zz=.15;obs=W.clone(src,(x,y,zz),'07 • CC BY broadleaf %02d'%i,ang,h)
   # Width shaping only, retain real lobed tree source mesh/texture.
   pivot=Vector((x,y,zz));T=Matrix.Translation(pivot)@Matrix.Diagonal((.77,.77,1,1))@Matrix.Translation(-pivot)
