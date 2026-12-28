@@ -36,16 +36,26 @@ def cast(name,x,y,yaw,color,n=60,gesture='listen',walk=None,up=.6,scale=1):
   pose(rig,fr,vals,loc)
  return rig
 def pick_cam(shot,focus,eye,n,lens):
- target=Vector(focus);eye=Vector(eye);d=(target-eye).normalized();right=d.cross(Vector((0,0,1))).normalized();dist=(target-eye).length
+ target=Vector(focus);eye=Vector(eye)
+ # The human-scale revision applies to *every* place. First change height, not merely focal length.
+ # A real person can look up at a tall clock or down at a knob; the camera itself must not hover.
+ try:standing=ground(eye.x,eye.y,z_start=6.0,collection_name=G)
+ except ValueError:standing=0.0
+ eye.z=standing+1.54;lens=max(25,min(35,lens))
+ d=(target-eye).normalized();right=d.cross(Vector((0,0,1))).normalized();dist=(target-eye).length
  amount={'push':.12,'pull':-.10,'track':.04,'truck':.05,'arc':.04,'dolly':.14,'reveal':.05,'rack':.03,'match':0}.get(shot['move'],.04);side={'arc':.085,'track':.065,'truck':.105,'reveal':.11}.get(shot['move'],.018)
- cam=camera('EP2_CAM_'+shot['shot'],eye,target,lens);last=eye+d*amount*dist+right*side*dist;camera_path(cam,[(1,eye,target),(max(2,n),last,target+right*.02*dist)]);return cam
+ cam=camera('EP2_CAM_'+shot['shot'],eye,target,lens);cam.data.dof.use_dof=False;last=eye+d*amount*dist+right*side*dist
+ try:last.z=ground(last.x,last.y,z_start=6,collection_name=G)+1.54
+ except ValueError:last.z=eye.z
+ camera_path(cam,[(1,eye,target),(max(2,n),last,target+right*.02*dist)]);return cam
 def bgfloor():surface('Main room floor',(0,-1.9,.32),18,14,mat('Hall plank','#ae845b'),2,G)
 def stage(sh,n):
  loc=sh['stage'];k=sh['setup'];part=int(json.loads((BASE/'cue/segments.json').read_text())['segments'][int(sh['sentence'][1:])-1]['paragraph']);actors=[];focus=(0,1,1.3);eye=(-2,-3,1.8);lens=32;s=bpy.context.scene
  def person(*args,**kw):
   r=cast(*args,n=n,**kw);actors.append(r);return r
  if loc=='station' or loc=='home':
-  st=station();door=doorway();settinglight(s,loc);station_additions(k,part)
+  from human_scale import scaled_station
+  st=scaled_station();door=doorway();settinglight(s,loc);station_additions(k,part)
   if loc=='home':
    minh=person('MINH',.85,-5.56,0,'#c96837',gesture='offer' if k!='gift' else 'listen')
    if k=='gift':
@@ -67,7 +77,10 @@ def stage(sh,n):
    focus=(px,py,1.58);eye=(px-1.32,py-3.06,1.85);lens=35
   elif k in ('arrival','rails','light-snow','spring','amber'):
    focus=(.40,7.25,3.40);eye=(5.9,-.4,2.25);lens=31
-   if k=='rails':eye=(-4.0,2.51,1.14);focus=(8.3,3.21,.65)
+   if k=='arrival':
+    person('MINH',-3.69,4.77,-61,'#a95331',walk=(.55,.04));eye=(-6.36,4.09,1.89);focus=(6.3,5.60,2.14);lens=26
+   if k=='rails':
+    person('MINH',-3.14,4.81,-61,'#a95331',walk=(.48,.04));eye=(-5.76,4.11,1.89);focus=(6.92,5.64,2.21);lens=26
   elif k in ('clock','clockwork'):
    focus=(-2.05,5.423,2.88);eye=(-2.9,3.55,2.89);lens=46
    if k=='clockwork':
@@ -116,7 +129,7 @@ def stage(sh,n):
    fl=mountain();fl.keyframe_insert('location',frame=1);fl.location=(.28,.08,-.86);fl.keyframe_insert('location',frame=n)
    if k=='bus':focus=(.4,4.5,1.35);eye=(-3.9,-1.31,2.07);lens=31
    elif k=='avalanche':focus=(1.23,11.77,1.31);eye=(5.5,4.2,3.59);lens=33
-   else:focus=(1.5,10.15,1.68);eye=(-6.30,-2.60,4.80);lens=29
+   else:focus=(-1.1,11.0,1.9);eye=(-7.30,-3.40,4.10);lens=29
   settinglight(s,'mountain')
  elif loc=='bakery':
   obs=bakery();settinglight(s,loc);focus=(0,2.45,1.8);eye=(-3.8,-3.6,2.55);lens=31
@@ -138,7 +151,7 @@ def do(args):
  if args.mode=='final' and not args.approval:raise ValueError('User approval of the hero/voice/place and passing still QA is required; e2 approval record missing.')
  bpy.ops.wm.read_factory_settings(use_empty=True);M.clear();s=bpy.context.scene;render_settings(s,args.mode!='final');s.render.use_overwrite=False;s.render.use_placeholder=False
  focus,eye,lens,actors=stage(sh,n);cam=pick_cam(sh,focus,eye,n,lens);s.camera=cam;plan={'fps':24,'frames':n,'shots':[{'shot':sh['shot'],'camera':cam.name,'frame_in':1}]};mark_shots(s,plan);args.out.mkdir(parents=True,exist_ok=True)
- qa={'shot':sh,'global_frame_in':sh['frame_in'],'global_frame_out':sh['frame_out'],'frame_count':n,'focus':list(focus),'eyes':list(eye),'blender':bpy.app.version_string,'engine':s.render.engine,'actors':[a.name for a in actors],'samples':[]};skips=tuple(c.name for c in bpy.data.collections if c.name.startswith('Actor • '))
+ qa={'shot':sh,'global_frame_in':sh['frame_in'],'global_frame_out':sh['frame_out'],'frame_count':n,'focus':list(focus),'eye_at_first':list(cam.location),'focal_mm':cam.data.lens,'optics':'human standing footprint plus 1.54m, perspective, no DOF or tilt-shift','blender':bpy.app.version_string,'engine':s.render.engine,'actors':[a.name for a in actors],'samples':[]};skips=tuple(c.name for c in bpy.data.collections if c.name.startswith('Actor • '))
  for f in sorted(set((1,max(1,n//2),n))):
   s.frame_set(f);v=world_to_camera_view(s,cam,Vector(focus));vis=camera_clear(cam,Vector(focus),skips)
   di=Vector(focus)-cam.location;hit=s.ray_cast(bpy.context.evaluated_depsgraph_get(),cam.location,di.normalized(),distance=di.length);first=hit[4].name if hit[0] else None
