@@ -66,10 +66,14 @@ def station(place,act):
  # Camera nhìn từ trục -Y; sidewalk staging ở giữa, các góc trường–chợ dùng topology riêng.
  asphalt=pbr('asphalt_02','Mặt asphalt');pave=pbr('concrete_pavement_02','Bê tông');grass=pbr('leafy_grass','Cỏ')
  surf=surface("Nền nhân vật",(0,0,0),38,22,grass if place=='garden' else pave,2.1,group='Sàn')
+ # Nền liên tục đến tận chân tòa nhà. Trước V3 chỉ có sân 22m khiến thấy màu trời xuyên khe.
+ surface("Nền phố xa",(0,27,-.14),170,150,pave,2.4,group='Sàn')
+ surface("Đường ngang phố",(0,13.3,-.092),120,5.5,asphalt,3.4,group='Sàn')
+ for i in range(-14,15):block('Vạch phân làn phố xa',(1.7,.095,.017),(i*3.8,13.4,-.076),'#e5bb55')
  surface("Lòng đường",(0,-14,-.04),80,7,asphalt,3,group='Sàn')
  for x in range(-26,28,4):block('Vạch tim',(1.7,.13,.023),(x,-14,-.02),'#e8ac39')
  for i in range(7):block('Sơn qua đường',(.5,3,.02),(-5+i*.9,-11.4,-.024),'#f0f2e8')
- for x,y,angle,h in [(-18,20,7,9.3),(0,21,0,7.2),(19,18,-12,8.4)]:real('row',(x,y,0),h,angle)
+ for x,y,angle,h in [(-26,30,7,13.5),(0,29,-4,11.7),(27,25,-15,12.9)]:real('row',(x,y,0),h,angle)
  for x,y,h in [(-9,6,5.1),(10,8,5.8),(-15,8,5.9),(16,6.5,4.2)]:real('tree',(x,y,0),h,(x*7)%360)
  if place in ('shop','road','flower','garden'):
   real('shop',(-2.6,6.1,0),5.35);real('cart',(3.9,2.8,.01),2.05,-19);real('tent',(-7.5,2.6,0),2.8,90)
@@ -108,6 +112,7 @@ def station(place,act):
    block('Hộp gỗ tiểu cảnh',(.85,.71,.55),(x,y,.275),'#ad794d',.035)
    for k2 in range(7):ico('Cúc lễ hội',(x+(k2%3-1)*.17,y+(k2//3-1)*.14,.61+(k2%2)*.09),(.12,.13,.15),['#f3b62d','#f47c45','#63814c'][k2%3])
   block('Sân khấu',(6,3,.54),(1.3,8,.27),'#815e4d');fascia('LỄ HỘI MÙA HÈ',1.3,6.51,3.75,5.3,'#0d6b79',.73)
+  real('cart',(2.25,2.95,0),2.18,-18)
   for x in (-1.2,3.8):block('Truss sân khấu',(.1,.12,3.8),(x,6.6,1.9),'#4b606a')
   if place in ('maze','sweet','fair'):
    for x,y,sz in [(-4.3,1.5,(.16,3,2)),(-5.4,3.2,(2.3,.16,2)),(4.2,4.7,(.16,3.1,2)),(3.0,6.1,(2.6,.16,2)),(-1.8,5,(2.4,.16,2))]:

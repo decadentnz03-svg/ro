@@ -81,13 +81,13 @@ def buildshot(i,draft):
  'detail':((1.55,-2.25,1.04),(.13,.62,.62),(1.29,-2.04,.91),(.14,.64,.55),36),
  'medium':((.9,-3.78,1.63),(-.73,-.4,1.29),(.6,-3.41,1.63),(-.71,-.40,1.31),37),
  'low':((2.3,-4.8,1.22),(-.33,.43,1.02),(1.86,-4.58,1.28),(-.28,.45,1.18),32),
- 'side':((3.64,-5.20,2.48),(-.22,.46,1.10),(2.87,-4.90,2.25),(-.15,.49,1.15),33),
- 'rise':((1.67,-3.21,1.38),(.1,.56,.73),(2.3,-4.56,2.95),(-.01,.65,1.28),30),
- 'wide':((4.1,-7.5,3.91),(-.15,2.25,1.59),(3.48,-7.02,3.51),(-.1,2.58,1.61),28),
+ 'side':((3.30,-5.20,1.85),(-.22,.46,1.21),(2.87,-4.90,1.78),(-.15,.49,1.22),31),
+ 'rise':((1.67,-3.21,1.38),(.10,.56,.80),(2.03,-4.35,1.93),(-.01,.65,1.26),28),
+ 'wide':((1.98,-6.1,1.93),(-.26,2.08,1.47),(1.61,-5.56,1.86),(-.19,2.30,1.48),27),
  'sky':((0,-4.4,1.78),(.8,8.8,6.63),(.34,-4.05,2.04),(1.1,8.8,7.24),34),
- 'sign':((1.4,-4.9,2.5),(-2.1,3.05,2.73),(.81,-4.51,2.62),(-2.10,3.05,2.96),43),
- 'street':((3.34,-6.09,2.76),(-.43,1.01,1.33),(3.02,-5.5,2.39),(-.12,1.21,1.37),32)}
- e,t,e2,t2,lens=views[v];cam=camera(sh['camera'],e,t,lens);camera_path(cam,[(fr,e,t),(en,e2,t2)]);s.camera=cam
+ 'sign':((1.4,-4.9,1.86),(-2.1,3.05,2.63),(.81,-4.51,1.90),(-2.10,3.05,2.78),34),
+ 'street':((3.05,-6.09,1.93),(-.43,1.01,1.43),(2.73,-5.5,1.82),(-.12,1.21,1.42),30)}
+ e,t,e2,t2,lens=views[v];lens=min(34,lens);cam=camera(sh['camera'],e,t,lens);cam.data.sensor_fit='VERTICAL';cam.data.sensor_height=36;cam.data.dof.use_dof=False;camera_path(cam,[(fr,e,t),(en,e2,t2)]);s.camera=cam
  plan={'fps':24,'frames':PLAN['frames'],'shots':[sh]};mark_shots(s,plan);s.frame_start=fr;s.frame_end=sh['frame_out'];s.frame_set(fr)
  # 3D placement proof calculated on rendered scene, and real 13 FK / material / camera constraints.
  support=ground(*hero,3,'Sàn');assert abs(actor.location.z-support)<.035
@@ -109,14 +109,16 @@ def buildshot(i,draft):
   limits=[round(min(p.x for p in pts),3),round(max(p.x for p in pts),3),round(min(p.y for p in pts),3),round(max(p.y for p in pts),3)] if pts else []
   if v in ('rise','wide') and limits and (limits[0]<-.02 or limits[1]>1.02):raise ValueError(f'{sh["shot"]} biên ngang nhân vật cần chỉnh: {limits}')
   tests.append(dict(frame=frame,hero_bounds_xy=limits,ray_front_m=round(firsthit,3) if hit else None,ray_object=obj.name if hit else None,torso_uv=[round(uv.x,3),round(uv.y,3)],feet_m=round(abs(actor.location.z-foot),5)))
- qa['camera_ground_samples']=tests;qa['visual_review']='required: ray checks do not establish artistic approval';s.frame_set(fr)
+ qa['camera_ground_samples']=tests;qa['cam_eye_z_range_m']=[e[2],e2[2]];qa['fov_vertical_degrees']=round(math.degrees(2*math.atan(36/(2*lens))),2);qa['dof']=cam.data.dof.use_dof
+ if v in ('wide','street','side','rise') and (max(e[2],e2[2])>2.01 or qa['dof'] or not 55<=qa['fov_vertical_degrees']<=75):raise ValueError('Camera phố không được thành phố tí hon')
+ qa['visual_review']='required: ray checks do not establish artistic approval';s.frame_set(fr)
  return s,sh,qa
 def main():
- p=argparse.ArgumentParser();p.add_argument('--shots',required=True);p.add_argument('--mode',choices=['stills','hook','final'],required=True);p.add_argument('--out',required=True);p.add_argument('--frame-limit',type=int,default=0);args=p.parse_args(sys.argv[sys.argv.index('--')+1:]);out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
+ p=argparse.ArgumentParser();p.add_argument('--shots',required=True);p.add_argument('--mode',choices=['stills','hero','hook','final'],required=True);p.add_argument('--out',required=True);p.add_argument('--frame-limit',type=int,default=0);args=p.parse_args(sys.argv[sys.argv.index('--')+1:]);out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
  for i in map(int,args.shots.split(',')):
-  s,sh,audit=buildshot(i,args.mode!='final');a,b=sh['frame_in'],sh['frame_out'];fs=[a,(a+b)//2,b] if args.mode=='stills' else list(range(a,min(b,args.frame_limit or b)+1))
+  s,sh,audit=buildshot(i,args.mode!='final');a,b=sh['frame_in'],sh['frame_out'];fs=[(a+b)//2] if args.mode=='hero' else [a,(a+b)//2,b] if args.mode=='stills' else list(range(a,min(b,args.frame_limit or b)+1))
   if not fs:continue
-  pref=out/(sh['shot'] if args.mode=='stills' else 'frames');pref.mkdir(exist_ok=True)
+  pref=out/(sh['shot'] if args.mode in ('stills','hero') else 'frames');pref.mkdir(exist_ok=True)
   for f in fs:
    s.frame_set(f);s.render.filepath=str(pref/f'{f:06d}.png');bpy.ops.render.render(write_still=True)
   audit['rendered']=fs; audit['hashes']={str(f):hashlib.sha256((pref/f'{f:06d}.png').read_bytes()).hexdigest() for f in fs};(out/(sh['shot']+'-qa.json')).write_text(json.dumps(audit,ensure_ascii=False,indent=2));print('EP03_PASS',sh['shot'],len(fs),flush=True)

@@ -22,6 +22,35 @@ jobs:
               if [ "$id" -lt "$GITHUB_RUN_ID" ]; then gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/$id/cancel" || true; fi
             done
           done
+  first-eye-level:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Ưu tiên đúng một khung tầm mắt lễ hội
+        working-directory: roblox-system
+        run: /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/render_episode.py -- --shots 18 --mode hero --out /tmp/first-look
+      - uses: actions/upload-artifact@v4
+        with: {name: ep03-first-eye-level, path: /tmp/first-look, if-no-files-found: error}
+  publish-eye-level:
+    needs: first-eye-level
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {name: ep03-first-eye-level, path: 'roblox-system/episode03/preview/first/${{ github.run_id }}'}
+      - name: Lưu frame thật và camera signature
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "roblox-system/episode03/preview/first/${GITHUB_RUN_ID}"
+          git commit -m "Tập 3: frame tầm mắt đầu tiên, run ${GITHUB_RUN_ID}"
+          git pull --rebase origin roblox/episode-03-chalk
+          git push origin HEAD:roblox/episode-03-chalk
   proof:
     runs-on: ubuntu-latest
     timeout-minutes: 50
