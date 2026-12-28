@@ -50,7 +50,11 @@ jobs:
           ffprobe -v error -show_streams -show_format -of json /tmp/e2-final/*.mp4 >/tmp/e2-final/ffprobe.json
           python3 -c 'import json;s=json.load(open("/tmp/e2-final/ffprobe.json"))["streams"];v=next(x for x in s if x["codec_type"]=="video");a=next(x for x in s if x["codec_type"]=="audio");assert (v["width"],v["height"],v["r_frame_rate"],int(v["nb_frames"]))==(1080,1920,"24/1",3879) and a["codec_name"]=="aac"'
           cp e2/final-replacement-receipt.json /tmp/verified-native-replacements.json /tmp/e2-final/
-          cp e2/{EP02.md,production-request.json} e2/cue/word-clock.srt /tmp/e2-final
+          cp e2/{EP02.md,VOICE.md,production-request.json} e2/cue/word-clock.srt /tmp/e2-final
+          cp 02_script/episodes/02-canh-cua-nho-duong.md /tmp/e2-final/kich-ban.md
+          cp e2/cue/plan.json /tmp/e2-final/shotlist.json
+          cp e2/cue/words.json /tmp/e2-final/voice-word-timings.json
+          printf '%s\n' '# Tập 2: Cánh cửa nhớ đường' '' 'Mở canh-cua-nho-duong-1080.mp4: 59 cảnh, 3.879 khung hình gốc Blender, 1080×1920, 24 fps. Có lời kể tiếng Việt và phụ đề trên hình; không dùng nhạc hay âm thanh lấy từ video tham khảo.' '' 'kich-ban.md là kịch bản đã dựng; shotlist.json lưu mốc cắt. EP02.md và VOICE.md ghi công nguồn hình và giọng. visual-qc/ chứa ảnh kiểm ba mốc cho mỗi cảnh. verified-native-replacements.json liệt kê chính xác cảnh sửa kỹ thuật so với run đầu. run.txt là lần ghép cuối ở GitHub Actions; SHA256SUMS.txt dùng kiểm file.' > /tmp/e2-final/DOC-TRUOC.md
           echo "$GITHUB_SHA" > /tmp/e2-final/commit.txt
           echo "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /tmp/e2-final/run.txt
           cd /tmp/e2-final && sha256sum *.mp4 > SHA256SUMS.txt
