@@ -1,0 +1,712 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VI,DejaVu Sans,66,&H00FFFFFF,&H004BEFFF,&H00422E21,&H88291D19,-1,0,0,0,100,100,0,0,1,5,2,2,66,66,262,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:00.19,VI,,0,0,0,,{\c&H68E9FF&}Ở{\c&HFFFFFF&} thị trấn này
+Dialogue: 0,0:00:00.19,0:00:00.36,VI,,0,0,0,,Ở {\c&H68E9FF&}thị{\c&HFFFFFF&} trấn này
+Dialogue: 0,0:00:00.36,0:00:00.53,VI,,0,0,0,,Ở thị {\c&H68E9FF&}trấn{\c&HFFFFFF&} này
+Dialogue: 0,0:00:00.53,0:00:00.91,VI,,0,0,0,,Ở thị trấn {\c&H68E9FF&}này{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.91,0:00:01.10,VI,,0,0,0,,{\c&H68E9FF&}chỉ{\c&HFFFFFF&} cần vạch một
+Dialogue: 0,0:00:01.10,0:00:01.29,VI,,0,0,0,,chỉ {\c&H68E9FF&}cần{\c&HFFFFFF&} vạch một
+Dialogue: 0,0:00:01.29,0:00:01.51,VI,,0,0,0,,chỉ cần {\c&H68E9FF&}vạch{\c&HFFFFFF&} một
+Dialogue: 0,0:00:01.51,0:00:01.67,VI,,0,0,0,,chỉ cần vạch {\c&H68E9FF&}một{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.67,0:00:01.86,VI,,0,0,0,,{\c&H68E9FF&}đường{\c&HFFFFFF&} phấn trắng trên
+Dialogue: 0,0:00:01.86,0:00:02.07,VI,,0,0,0,,đường {\c&H68E9FF&}phấn{\c&HFFFFFF&} trắng trên
+Dialogue: 0,0:00:02.07,0:00:02.37,VI,,0,0,0,,đường phấn {\c&H68E9FF&}trắng{\c&HFFFFFF&} trên
+Dialogue: 0,0:00:02.37,0:00:02.52,VI,,0,0,0,,đường phấn trắng {\c&H68E9FF&}trên{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.52,0:00:02.69,VI,,0,0,0,,{\c&H68E9FF&}mặt{\c&HFFFFFF&} đất
+Dialogue: 0,0:00:02.69,0:00:02.95,VI,,0,0,0,,mặt {\c&H68E9FF&}đất{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.95,0:00:03.13,VI,,0,0,0,,{\c&H68E9FF&}một{\c&HFFFFFF&} bức
+Dialogue: 0,0:00:03.13,0:00:03.29,VI,,0,0,0,,một {\c&H68E9FF&}bức{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.29,0:00:03.53,VI,,0,0,0,,{\c&H68E9FF&}tường{\c&HFFFFFF&} cao hai mét
+Dialogue: 0,0:00:03.53,0:00:03.70,VI,,0,0,0,,tường {\c&H68E9FF&}cao{\c&HFFFFFF&} hai mét
+Dialogue: 0,0:00:03.70,0:00:03.91,VI,,0,0,0,,tường cao {\c&H68E9FF&}hai{\c&HFFFFFF&} mét
+Dialogue: 0,0:00:03.91,0:00:04.11,VI,,0,0,0,,tường cao hai {\c&H68E9FF&}mét{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.11,0:00:04.24,VI,,0,0,0,,{\c&H68E9FF&}sẽ{\c&HFFFFFF&} mọc lên ngay
+Dialogue: 0,0:00:04.24,0:00:04.45,VI,,0,0,0,,sẽ {\c&H68E9FF&}mọc{\c&HFFFFFF&} lên ngay
+Dialogue: 0,0:00:04.45,0:00:04.67,VI,,0,0,0,,sẽ mọc {\c&H68E9FF&}lên{\c&HFFFFFF&} ngay
+Dialogue: 0,0:00:04.67,0:00:04.83,VI,,0,0,0,,sẽ mọc lên {\c&H68E9FF&}ngay{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.83,0:00:04.97,VI,,0,0,0,,{\c&H68E9FF&}lập{\c&HFFFFFF&} tức
+Dialogue: 0,0:00:04.97,0:00:05.33,VI,,0,0,0,,lập {\c&H68E9FF&}tức{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.33,0:00:05.52,VI,,0,0,0,,{\c&H68E9FF&}Mẹ{\c&HFFFFFF&} tôi
+Dialogue: 0,0:00:05.52,0:00:05.69,VI,,0,0,0,,Mẹ {\c&H68E9FF&}tôi{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.69,0:00:05.87,VI,,0,0,0,,{\c&H68E9FF&}vẽ{\c&HFFFFFF&} một đường quanh
+Dialogue: 0,0:00:05.87,0:00:06.04,VI,,0,0,0,,vẽ {\c&H68E9FF&}một{\c&HFFFFFF&} đường quanh
+Dialogue: 0,0:00:06.04,0:00:06.24,VI,,0,0,0,,vẽ một {\c&H68E9FF&}đường{\c&HFFFFFF&} quanh
+Dialogue: 0,0:00:06.24,0:00:06.44,VI,,0,0,0,,vẽ một đường {\c&H68E9FF&}quanh{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.44,0:00:06.67,VI,,0,0,0,,{\c&H68E9FF&}vườn{\c&HFFFFFF&} rau để lũ
+Dialogue: 0,0:00:06.67,0:00:06.88,VI,,0,0,0,,vườn {\c&H68E9FF&}rau{\c&HFFFFFF&} để lũ
+Dialogue: 0,0:00:06.88,0:00:07.08,VI,,0,0,0,,vườn rau {\c&H68E9FF&}để{\c&HFFFFFF&} lũ
+Dialogue: 0,0:00:07.08,0:00:07.27,VI,,0,0,0,,vườn rau để {\c&H68E9FF&}lũ{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.27,0:00:07.54,VI,,0,0,0,,{\c&H68E9FF&}thỏ{\c&HFFFFFF&} khỏi vào ăn
+Dialogue: 0,0:00:07.54,0:00:07.74,VI,,0,0,0,,thỏ {\c&H68E9FF&}khỏi{\c&HFFFFFF&} vào ăn
+Dialogue: 0,0:00:07.74,0:00:07.90,VI,,0,0,0,,thỏ khỏi {\c&H68E9FF&}vào{\c&HFFFFFF&} ăn
+Dialogue: 0,0:00:07.90,0:00:08.03,VI,,0,0,0,,thỏ khỏi vào {\c&H68E9FF&}ăn{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.03,0:00:08.20,VI,,0,0,0,,{\c&H68E9FF&}Bác{\c&HFFFFFF&} bán hoa vẽ
+Dialogue: 0,0:00:08.20,0:00:08.40,VI,,0,0,0,,Bác {\c&H68E9FF&}bán{\c&HFFFFFF&} hoa vẽ
+Dialogue: 0,0:00:08.40,0:00:08.64,VI,,0,0,0,,Bác bán {\c&H68E9FF&}hoa{\c&HFFFFFF&} vẽ
+Dialogue: 0,0:00:08.64,0:00:08.82,VI,,0,0,0,,Bác bán hoa {\c&H68E9FF&}vẽ{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.82,0:00:08.96,VI,,0,0,0,,{\c&H68E9FF&}cả{\c&HFFFFFF&} gian hàng trong
+Dialogue: 0,0:00:08.96,0:00:09.17,VI,,0,0,0,,cả {\c&H68E9FF&}gian{\c&HFFFFFF&} hàng trong
+Dialogue: 0,0:00:09.17,0:00:09.33,VI,,0,0,0,,cả gian {\c&H68E9FF&}hàng{\c&HFFFFFF&} trong
+Dialogue: 0,0:00:09.33,0:00:09.47,VI,,0,0,0,,cả gian hàng {\c&H68E9FF&}trong{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.47,0:00:09.67,VI,,0,0,0,,{\c&H68E9FF&}ba{\c&HFFFFFF&} phút
+Dialogue: 0,0:00:09.67,0:00:09.86,VI,,0,0,0,,ba {\c&H68E9FF&}phút{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.86,0:00:10.02,VI,,0,0,0,,{\c&H68E9FF&}Còn{\c&HFFFFFF&} cô
+Dialogue: 0,0:00:10.02,0:00:10.19,VI,,0,0,0,,Còn {\c&H68E9FF&}cô{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.19,0:00:10.51,VI,,0,0,0,,{\c&H68E9FF&}giáo{\c&HFFFFFF&} chỉ cần vẽ
+Dialogue: 0,0:00:10.51,0:00:10.71,VI,,0,0,0,,giáo {\c&H68E9FF&}chỉ{\c&HFFFFFF&} cần vẽ
+Dialogue: 0,0:00:10.71,0:00:10.93,VI,,0,0,0,,giáo chỉ {\c&H68E9FF&}cần{\c&HFFFFFF&} vẽ
+Dialogue: 0,0:00:10.93,0:00:11.12,VI,,0,0,0,,giáo chỉ cần {\c&H68E9FF&}vẽ{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.12,0:00:11.29,VI,,0,0,0,,{\c&H68E9FF&}một{\c&HFFFFFF&} vạch giữa sân
+Dialogue: 0,0:00:11.29,0:00:11.48,VI,,0,0,0,,một {\c&H68E9FF&}vạch{\c&HFFFFFF&} giữa sân
+Dialogue: 0,0:00:11.48,0:00:11.63,VI,,0,0,0,,một vạch {\c&H68E9FF&}giữa{\c&HFFFFFF&} sân
+Dialogue: 0,0:00:11.63,0:00:11.91,VI,,0,0,0,,một vạch giữa {\c&H68E9FF&}sân{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.91,0:00:12.13,VI,,0,0,0,,{\c&H68E9FF&}trường{\c&HFFFFFF&} là đám học
+Dialogue: 0,0:00:12.13,0:00:12.27,VI,,0,0,0,,trường {\c&H68E9FF&}là{\c&HFFFFFF&} đám học
+Dialogue: 0,0:00:12.27,0:00:12.46,VI,,0,0,0,,trường là {\c&H68E9FF&}đám{\c&HFFFFFF&} học
+Dialogue: 0,0:00:12.46,0:00:12.65,VI,,0,0,0,,trường là đám {\c&H68E9FF&}học{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.65,0:00:12.86,VI,,0,0,0,,{\c&H68E9FF&}sinh{\c&HFFFFFF&} đang đá bóng
+Dialogue: 0,0:00:12.86,0:00:13.04,VI,,0,0,0,,sinh {\c&H68E9FF&}đang{\c&HFFFFFF&} đá bóng
+Dialogue: 0,0:00:13.04,0:00:13.19,VI,,0,0,0,,sinh đang {\c&H68E9FF&}đá{\c&HFFFFFF&} bóng
+Dialogue: 0,0:00:13.19,0:00:13.43,VI,,0,0,0,,sinh đang đá {\c&H68E9FF&}bóng{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.43,0:00:13.58,VI,,0,0,0,,{\c&H68E9FF&}ở{\c&HFFFFFF&} hai đầu chẳng
+Dialogue: 0,0:00:13.58,0:00:13.74,VI,,0,0,0,,ở {\c&H68E9FF&}hai{\c&HFFFFFF&} đầu chẳng
+Dialogue: 0,0:00:13.74,0:00:13.97,VI,,0,0,0,,ở hai {\c&H68E9FF&}đầu{\c&HFFFFFF&} chẳng
+Dialogue: 0,0:00:13.97,0:00:14.20,VI,,0,0,0,,ở hai đầu {\c&H68E9FF&}chẳng{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.20,0:00:14.39,VI,,0,0,0,,{\c&H68E9FF&}thể{\c&HFFFFFF&} làm phiền nhau
+Dialogue: 0,0:00:14.39,0:00:14.55,VI,,0,0,0,,thể {\c&H68E9FF&}làm{\c&HFFFFFF&} phiền nhau
+Dialogue: 0,0:00:14.55,0:00:14.79,VI,,0,0,0,,thể làm {\c&H68E9FF&}phiền{\c&HFFFFFF&} nhau
+Dialogue: 0,0:00:14.79,0:00:14.96,VI,,0,0,0,,thể làm phiền {\c&H68E9FF&}nhau{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.96,0:00:15.35,VI,,0,0,0,,{\c&H68E9FF&}nữa{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.35,0:00:15.50,VI,,0,0,0,,{\c&H68E9FF&}Bức{\c&HFFFFFF&} tường trơn
+Dialogue: 0,0:00:15.50,0:00:15.72,VI,,0,0,0,,Bức {\c&H68E9FF&}tường{\c&HFFFFFF&} trơn
+Dialogue: 0,0:00:15.72,0:00:15.94,VI,,0,0,0,,Bức tường {\c&H68E9FF&}trơn{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.94,0:00:16.13,VI,,0,0,0,,{\c&H68E9FF&}tới{\c&HFFFFFF&} mức không ai
+Dialogue: 0,0:00:16.13,0:00:16.28,VI,,0,0,0,,tới {\c&H68E9FF&}mức{\c&HFFFFFF&} không ai
+Dialogue: 0,0:00:16.28,0:00:16.44,VI,,0,0,0,,tới mức {\c&H68E9FF&}không{\c&HFFFFFF&} ai
+Dialogue: 0,0:00:16.44,0:00:16.61,VI,,0,0,0,,tới mức không {\c&H68E9FF&}ai{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.61,0:00:16.88,VI,,0,0,0,,{\c&H68E9FF&}trèo{\c&HFFFFFF&} qua được Bạn
+Dialogue: 0,0:00:16.88,0:00:17.02,VI,,0,0,0,,trèo {\c&H68E9FF&}qua{\c&HFFFFFF&} được Bạn
+Dialogue: 0,0:00:17.02,0:00:17.19,VI,,0,0,0,,trèo qua {\c&H68E9FF&}được{\c&HFFFFFF&} Bạn
+Dialogue: 0,0:00:17.19,0:00:17.40,VI,,0,0,0,,trèo qua được {\c&H68E9FF&}Bạn{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.40,0:00:17.53,VI,,0,0,0,,{\c&H68E9FF&}có{\c&HFFFFFF&} thể dựng chúng
+Dialogue: 0,0:00:17.53,0:00:17.73,VI,,0,0,0,,có {\c&H68E9FF&}thể{\c&HFFFFFF&} dựng chúng
+Dialogue: 0,0:00:17.73,0:00:17.96,VI,,0,0,0,,có thể {\c&H68E9FF&}dựng{\c&HFFFFFF&} chúng
+Dialogue: 0,0:00:17.96,0:00:18.15,VI,,0,0,0,,có thể dựng {\c&H68E9FF&}chúng{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.15,0:00:18.32,VI,,0,0,0,,{\c&H68E9FF&}trong{\c&HFFFFFF&} vài giây
+Dialogue: 0,0:00:18.32,0:00:18.54,VI,,0,0,0,,trong {\c&H68E9FF&}vài{\c&HFFFFFF&} giây
+Dialogue: 0,0:00:18.54,0:00:18.82,VI,,0,0,0,,trong vài {\c&H68E9FF&}giây{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.82,0:00:19.00,VI,,0,0,0,,{\c&H68E9FF&}nhưng{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.00,0:00:19.16,VI,,0,0,0,,{\c&H68E9FF&}chỉ{\c&HFFFFFF&} có mưa mới
+Dialogue: 0,0:00:19.16,0:00:19.28,VI,,0,0,0,,chỉ {\c&H68E9FF&}có{\c&HFFFFFF&} mưa mới
+Dialogue: 0,0:00:19.28,0:00:19.49,VI,,0,0,0,,chỉ có {\c&H68E9FF&}mưa{\c&HFFFFFF&} mới
+Dialogue: 0,0:00:19.49,0:00:19.67,VI,,0,0,0,,chỉ có mưa {\c&H68E9FF&}mới{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.67,0:00:19.84,VI,,0,0,0,,{\c&H68E9FF&}rửa{\c&HFFFFFF&} được những đường
+Dialogue: 0,0:00:19.84,0:00:20.02,VI,,0,0,0,,rửa {\c&H68E9FF&}được{\c&HFFFFFF&} những đường
+Dialogue: 0,0:00:20.02,0:00:20.17,VI,,0,0,0,,rửa được {\c&H68E9FF&}những{\c&HFFFFFF&} đường
+Dialogue: 0,0:00:20.17,0:00:20.35,VI,,0,0,0,,rửa được những {\c&H68E9FF&}đường{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.35,0:00:20.55,VI,,0,0,0,,{\c&H68E9FF&}phấn{\c&HFFFFFF&} ấy
+Dialogue: 0,0:00:20.55,0:00:20.93,VI,,0,0,0,,phấn {\c&H68E9FF&}ấy{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.93,0:00:21.10,VI,,0,0,0,,{\c&H68E9FF&}Bởi{\c&HFFFFFF&} vậy
+Dialogue: 0,0:00:21.10,0:00:21.29,VI,,0,0,0,,Bởi {\c&H68E9FF&}vậy{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.29,0:00:21.41,VI,,0,0,0,,{\c&H68E9FF&}ở{\c&HFFFFFF&} đây người giàu
+Dialogue: 0,0:00:21.41,0:00:21.63,VI,,0,0,0,,ở {\c&H68E9FF&}đây{\c&HFFFFFF&} người giàu
+Dialogue: 0,0:00:21.63,0:00:21.81,VI,,0,0,0,,ở đây {\c&H68E9FF&}người{\c&HFFFFFF&} giàu
+Dialogue: 0,0:00:21.81,0:00:22.05,VI,,0,0,0,,ở đây người {\c&H68E9FF&}giàu{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.05,0:00:22.25,VI,,0,0,0,,{\c&H68E9FF&}không{\c&HFFFFFF&} khoe đồng hồ
+Dialogue: 0,0:00:22.25,0:00:22.44,VI,,0,0,0,,không {\c&H68E9FF&}khoe{\c&HFFFFFF&} đồng hồ
+Dialogue: 0,0:00:22.44,0:00:22.63,VI,,0,0,0,,không khoe {\c&H68E9FF&}đồng{\c&HFFFFFF&} hồ
+Dialogue: 0,0:00:22.63,0:00:22.84,VI,,0,0,0,,không khoe đồng {\c&H68E9FF&}hồ{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.84,0:00:23.05,VI,,0,0,0,,{\c&H68E9FF&}hay{\c&HFFFFFF&} giày mới Họ
+Dialogue: 0,0:00:23.05,0:00:23.27,VI,,0,0,0,,hay {\c&H68E9FF&}giày{\c&HFFFFFF&} mới Họ
+Dialogue: 0,0:00:23.27,0:00:23.52,VI,,0,0,0,,hay giày {\c&H68E9FF&}mới{\c&HFFFFFF&} Họ
+Dialogue: 0,0:00:23.52,0:00:23.77,VI,,0,0,0,,hay giày mới {\c&H68E9FF&}Họ{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.77,0:00:23.94,VI,,0,0,0,,{\c&H68E9FF&}khoe{\c&HFFFFFF&} hộp phấn
+Dialogue: 0,0:00:23.94,0:00:24.12,VI,,0,0,0,,khoe {\c&H68E9FF&}hộp{\c&HFFFFFF&} phấn
+Dialogue: 0,0:00:24.12,0:00:24.48,VI,,0,0,0,,khoe hộp {\c&H68E9FF&}phấn{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.48,0:00:24.62,VI,,0,0,0,,{\c&H68E9FF&}Tôi{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.62,0:00:24.77,VI,,0,0,0,,{\c&H68E9FF&}là{\c&HFFFFFF&} Linh
+Dialogue: 0,0:00:24.77,0:00:24.90,VI,,0,0,0,,là {\c&H68E9FF&}Linh{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.90,0:00:25.10,VI,,0,0,0,,{\c&H68E9FF&}Ba{\c&HFFFFFF&} tôi
+Dialogue: 0,0:00:25.10,0:00:25.26,VI,,0,0,0,,Ba {\c&H68E9FF&}tôi{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.26,0:00:25.46,VI,,0,0,0,,{\c&H68E9FF&}làm{\c&HFFFFFF&} nghề kẻ vạch
+Dialogue: 0,0:00:25.46,0:00:25.66,VI,,0,0,0,,làm {\c&H68E9FF&}nghề{\c&HFFFFFF&} kẻ vạch
+Dialogue: 0,0:00:25.66,0:00:25.84,VI,,0,0,0,,làm nghề {\c&H68E9FF&}kẻ{\c&HFFFFFF&} vạch
+Dialogue: 0,0:00:25.84,0:00:26.05,VI,,0,0,0,,làm nghề kẻ {\c&H68E9FF&}vạch{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.05,0:00:26.25,VI,,0,0,0,,{\c&H68E9FF&}trên{\c&HFFFFFF&} đường và mang
+Dialogue: 0,0:00:26.25,0:00:26.47,VI,,0,0,0,,trên {\c&H68E9FF&}đường{\c&HFFFFFF&} và mang
+Dialogue: 0,0:00:26.47,0:00:26.62,VI,,0,0,0,,trên đường {\c&H68E9FF&}và{\c&HFFFFFF&} mang
+Dialogue: 0,0:00:26.62,0:00:26.83,VI,,0,0,0,,trên đường và {\c&H68E9FF&}mang{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.83,0:00:27.02,VI,,0,0,0,,{\c&H68E9FF&}về{\c&HFFFFFF&} cho tôi một
+Dialogue: 0,0:00:27.02,0:00:27.15,VI,,0,0,0,,về {\c&H68E9FF&}cho{\c&HFFFFFF&} tôi một
+Dialogue: 0,0:00:27.15,0:00:27.35,VI,,0,0,0,,về cho {\c&H68E9FF&}tôi{\c&HFFFFFF&} một
+Dialogue: 0,0:00:27.35,0:00:27.54,VI,,0,0,0,,về cho tôi {\c&H68E9FF&}một{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.54,0:00:27.70,VI,,0,0,0,,{\c&H68E9FF&}cây{\c&HFFFFFF&} phấn xám nhặt
+Dialogue: 0,0:00:27.70,0:00:27.91,VI,,0,0,0,,cây {\c&H68E9FF&}phấn{\c&HFFFFFF&} xám nhặt
+Dialogue: 0,0:00:27.91,0:00:28.18,VI,,0,0,0,,cây phấn {\c&H68E9FF&}xám{\c&HFFFFFF&} nhặt
+Dialogue: 0,0:00:28.18,0:00:28.39,VI,,0,0,0,,cây phấn xám {\c&H68E9FF&}nhặt{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.39,0:00:28.57,VI,,0,0,0,,{\c&H68E9FF&}được{\c&HFFFFFF&} trong kho
+Dialogue: 0,0:00:28.57,0:00:28.73,VI,,0,0,0,,được {\c&H68E9FF&}trong{\c&HFFFFFF&} kho
+Dialogue: 0,0:00:28.73,0:00:28.92,VI,,0,0,0,,được trong {\c&H68E9FF&}kho{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.92,0:00:29.14,VI,,0,0,0,,{\c&H68E9FF&}Tôi{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.14,0:00:29.37,VI,,0,0,0,,{\c&H68E9FF&}thử{\c&HFFFFFF&} vẽ một đường
+Dialogue: 0,0:00:29.37,0:00:29.56,VI,,0,0,0,,thử {\c&H68E9FF&}vẽ{\c&HFFFFFF&} một đường
+Dialogue: 0,0:00:29.56,0:00:29.72,VI,,0,0,0,,thử vẽ {\c&H68E9FF&}một{\c&HFFFFFF&} đường
+Dialogue: 0,0:00:29.72,0:00:29.91,VI,,0,0,0,,thử vẽ một {\c&H68E9FF&}đường{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.91,0:00:30.16,VI,,0,0,0,,{\c&H68E9FF&}dài{\c&HFFFFFF&} tận năm mét
+Dialogue: 0,0:00:30.16,0:00:30.36,VI,,0,0,0,,dài {\c&H68E9FF&}tận{\c&HFFFFFF&} năm mét
+Dialogue: 0,0:00:30.36,0:00:30.53,VI,,0,0,0,,dài tận {\c&H68E9FF&}năm{\c&HFFFFFF&} mét
+Dialogue: 0,0:00:30.53,0:00:30.74,VI,,0,0,0,,dài tận năm {\c&H68E9FF&}mét{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.74,0:00:30.96,VI,,0,0,0,,{\c&H68E9FF&}Chẳng{\c&HFFFFFF&} có gì mọc
+Dialogue: 0,0:00:30.96,0:00:31.10,VI,,0,0,0,,Chẳng {\c&H68E9FF&}có{\c&HFFFFFF&} gì mọc
+Dialogue: 0,0:00:31.10,0:00:31.28,VI,,0,0,0,,Chẳng có {\c&H68E9FF&}gì{\c&HFFFFFF&} mọc
+Dialogue: 0,0:00:31.28,0:00:31.51,VI,,0,0,0,,Chẳng có gì {\c&H68E9FF&}mọc{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.51,0:00:31.68,VI,,0,0,0,,{\c&H68E9FF&}lên{\c&HFFFFFF&} cả
+Dialogue: 0,0:00:31.68,0:00:32.00,VI,,0,0,0,,lên {\c&H68E9FF&}cả{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.00,0:00:32.18,VI,,0,0,0,,{\c&H68E9FF&}Thằng{\c&HFFFFFF&} Tùng
+Dialogue: 0,0:00:32.18,0:00:32.43,VI,,0,0,0,,Thằng {\c&H68E9FF&}Tùng{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.43,0:00:32.67,VI,,0,0,0,,{\c&H68E9FF&}giàu{\c&HFFFFFF&} nhất lớp thấy
+Dialogue: 0,0:00:32.67,0:00:32.84,VI,,0,0,0,,giàu {\c&H68E9FF&}nhất{\c&HFFFFFF&} lớp thấy
+Dialogue: 0,0:00:32.84,0:00:33.02,VI,,0,0,0,,giàu nhất {\c&H68E9FF&}lớp{\c&HFFFFFF&} thấy
+Dialogue: 0,0:00:33.02,0:00:33.20,VI,,0,0,0,,giàu nhất lớp {\c&H68E9FF&}thấy{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.20,0:00:33.45,VI,,0,0,0,,{\c&H68E9FF&}vậy{\c&HFFFFFF&} bèn dựng một
+Dialogue: 0,0:00:33.45,0:00:33.64,VI,,0,0,0,,vậy {\c&H68E9FF&}bèn{\c&HFFFFFF&} dựng một
+Dialogue: 0,0:00:33.64,0:00:33.85,VI,,0,0,0,,vậy bèn {\c&H68E9FF&}dựng{\c&HFFFFFF&} một
+Dialogue: 0,0:00:33.85,0:00:34.06,VI,,0,0,0,,vậy bèn dựng {\c&H68E9FF&}một{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.06,0:00:34.21,VI,,0,0,0,,{\c&H68E9FF&}bức{\c&HFFFFFF&} tường quanh chỗ
+Dialogue: 0,0:00:34.21,0:00:34.44,VI,,0,0,0,,bức {\c&H68E9FF&}tường{\c&HFFFFFF&} quanh chỗ
+Dialogue: 0,0:00:34.44,0:00:34.65,VI,,0,0,0,,bức tường {\c&H68E9FF&}quanh{\c&HFFFFFF&} chỗ
+Dialogue: 0,0:00:34.65,0:00:34.85,VI,,0,0,0,,bức tường quanh {\c&H68E9FF&}chỗ{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.85,0:00:35.03,VI,,0,0,0,,{\c&H68E9FF&}ngồi{\c&HFFFFFF&} của mình rồi
+Dialogue: 0,0:00:35.03,0:00:35.19,VI,,0,0,0,,ngồi {\c&H68E9FF&}của{\c&HFFFFFF&} mình rồi
+Dialogue: 0,0:00:35.19,0:00:35.43,VI,,0,0,0,,ngồi của {\c&H68E9FF&}mình{\c&HFFFFFF&} rồi
+Dialogue: 0,0:00:35.43,0:00:35.59,VI,,0,0,0,,ngồi của mình {\c&H68E9FF&}rồi{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.59,0:00:35.84,VI,,0,0,0,,{\c&H68E9FF&}bảo{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.84,0:00:36.12,VI,,0,0,0,,{\c&H68E9FF&}Tớ{\c&HFFFFFF&} có phòng
+Dialogue: 0,0:00:36.12,0:00:36.27,VI,,0,0,0,,Tớ {\c&H68E9FF&}có{\c&HFFFFFF&} phòng
+Dialogue: 0,0:00:36.27,0:00:36.48,VI,,0,0,0,,Tớ có {\c&H68E9FF&}phòng{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.48,0:00:36.84,VI,,0,0,0,,{\c&H68E9FF&}riêng{\c&HFFFFFF&} còn cậu có
+Dialogue: 0,0:00:36.84,0:00:37.09,VI,,0,0,0,,riêng {\c&H68E9FF&}còn{\c&HFFFFFF&} cậu có
+Dialogue: 0,0:00:37.09,0:00:37.27,VI,,0,0,0,,riêng còn {\c&H68E9FF&}cậu{\c&HFFFFFF&} có
+Dialogue: 0,0:00:37.27,0:00:37.39,VI,,0,0,0,,riêng còn cậu {\c&H68E9FF&}có{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.39,0:00:37.55,VI,,0,0,0,,{\c&H68E9FF&}bụi{\c&HFFFFFF&} phấn
+Dialogue: 0,0:00:37.55,0:00:37.93,VI,,0,0,0,,bụi {\c&H68E9FF&}phấn{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.93,0:00:38.09,VI,,0,0,0,,{\c&H68E9FF&}Một{\c&HFFFFFF&} hôm
+Dialogue: 0,0:00:38.09,0:00:38.26,VI,,0,0,0,,Một {\c&H68E9FF&}hôm{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.26,0:00:38.46,VI,,0,0,0,,{\c&H68E9FF&}trong{\c&HFFFFFF&} giờ thể dục
+Dialogue: 0,0:00:38.46,0:00:38.68,VI,,0,0,0,,trong {\c&H68E9FF&}giờ{\c&HFFFFFF&} thể dục
+Dialogue: 0,0:00:38.68,0:00:38.87,VI,,0,0,0,,trong giờ {\c&H68E9FF&}thể{\c&HFFFFFF&} dục
+Dialogue: 0,0:00:38.87,0:00:39.18,VI,,0,0,0,,trong giờ thể {\c&H68E9FF&}dục{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.18,0:00:39.37,VI,,0,0,0,,{\c&H68E9FF&}tôi{\c&HFFFFFF&} vô tình vạch
+Dialogue: 0,0:00:39.37,0:00:39.53,VI,,0,0,0,,tôi {\c&H68E9FF&}vô{\c&HFFFFFF&} tình vạch
+Dialogue: 0,0:00:39.53,0:00:39.77,VI,,0,0,0,,tôi vô {\c&H68E9FF&}tình{\c&HFFFFFF&} vạch
+Dialogue: 0,0:00:39.77,0:00:39.96,VI,,0,0,0,,tôi vô tình {\c&H68E9FF&}vạch{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.96,0:00:40.11,VI,,0,0,0,,{\c&H68E9FF&}cây{\c&HFFFFFF&} phấn xám ngang
+Dialogue: 0,0:00:40.11,0:00:40.32,VI,,0,0,0,,cây {\c&H68E9FF&}phấn{\c&HFFFFFF&} xám ngang
+Dialogue: 0,0:00:40.32,0:00:40.56,VI,,0,0,0,,cây phấn {\c&H68E9FF&}xám{\c&HFFFFFF&} ngang
+Dialogue: 0,0:00:40.56,0:00:40.74,VI,,0,0,0,,cây phấn xám {\c&H68E9FF&}ngang{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.74,0:00:40.95,VI,,0,0,0,,{\c&H68E9FF&}chân{\c&HFFFFFF&} bức tường cô
+Dialogue: 0,0:00:40.95,0:00:41.12,VI,,0,0,0,,chân {\c&H68E9FF&}bức{\c&HFFFFFF&} tường cô
+Dialogue: 0,0:00:41.12,0:00:41.36,VI,,0,0,0,,chân bức {\c&H68E9FF&}tường{\c&HFFFFFF&} cô
+Dialogue: 0,0:00:41.36,0:00:41.54,VI,,0,0,0,,chân bức tường {\c&H68E9FF&}cô{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.54,0:00:41.81,VI,,0,0,0,,{\c&H68E9FF&}giáo{\c&HFFFFFF&} vừa dựng
+Dialogue: 0,0:00:41.81,0:00:42.04,VI,,0,0,0,,giáo {\c&H68E9FF&}vừa{\c&HFFFFFF&} dựng
+Dialogue: 0,0:00:42.04,0:00:42.28,VI,,0,0,0,,giáo vừa {\c&H68E9FF&}dựng{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.28,0:00:42.46,VI,,0,0,0,,{\c&H68E9FF&}Trên{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.46,0:00:42.64,VI,,0,0,0,,{\c&H68E9FF&}tường{\c&HFFFFFF&} xuất hiện một
+Dialogue: 0,0:00:42.64,0:00:42.83,VI,,0,0,0,,tường {\c&H68E9FF&}xuất{\c&HFFFFFF&} hiện một
+Dialogue: 0,0:00:42.83,0:00:43.00,VI,,0,0,0,,tường xuất {\c&H68E9FF&}hiện{\c&HFFFFFF&} một
+Dialogue: 0,0:00:43.00,0:00:43.18,VI,,0,0,0,,tường xuất hiện {\c&H68E9FF&}một{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.18,0:00:43.36,VI,,0,0,0,,{\c&H68E9FF&}khe{\c&HFFFFFF&} nhỏ đúng bằng
+Dialogue: 0,0:00:43.36,0:00:43.61,VI,,0,0,0,,khe {\c&H68E9FF&}nhỏ{\c&HFFFFFF&} đúng bằng
+Dialogue: 0,0:00:43.61,0:00:43.78,VI,,0,0,0,,khe nhỏ {\c&H68E9FF&}đúng{\c&HFFFFFF&} bằng
+Dialogue: 0,0:00:43.78,0:00:43.98,VI,,0,0,0,,khe nhỏ đúng {\c&H68E9FF&}bằng{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.98,0:00:44.16,VI,,0,0,0,,{\c&H68E9FF&}nét{\c&HFFFFFF&} phấn
+Dialogue: 0,0:00:44.16,0:00:44.36,VI,,0,0,0,,nét {\c&H68E9FF&}phấn{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.36,0:00:44.55,VI,,0,0,0,,{\c&H68E9FF&}Cô{\c&HFFFFFF&} giáo
+Dialogue: 0,0:00:44.55,0:00:44.80,VI,,0,0,0,,Cô {\c&H68E9FF&}giáo{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.80,0:00:44.95,VI,,0,0,0,,{\c&H68E9FF&}đi{\c&HFFFFFF&} ngang qua nhìn
+Dialogue: 0,0:00:44.95,0:00:45.14,VI,,0,0,0,,đi {\c&H68E9FF&}ngang{\c&HFFFFFF&} qua nhìn
+Dialogue: 0,0:00:45.14,0:00:45.51,VI,,0,0,0,,đi ngang {\c&H68E9FF&}qua{\c&HFFFFFF&} nhìn
+Dialogue: 0,0:00:45.51,0:00:45.75,VI,,0,0,0,,đi ngang qua {\c&H68E9FF&}nhìn{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.75,0:00:45.96,VI,,0,0,0,,{\c&H68E9FF&}nó{\c&HFFFFFF&} rồi bảo Chắc
+Dialogue: 0,0:00:45.96,0:00:46.14,VI,,0,0,0,,nó {\c&H68E9FF&}rồi{\c&HFFFFFF&} bảo Chắc
+Dialogue: 0,0:00:46.14,0:00:46.42,VI,,0,0,0,,nó rồi {\c&H68E9FF&}bảo{\c&HFFFFFF&} Chắc
+Dialogue: 0,0:00:46.42,0:00:46.58,VI,,0,0,0,,nó rồi bảo {\c&H68E9FF&}Chắc{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.58,0:00:46.76,VI,,0,0,0,,{\c&H68E9FF&}mấy{\c&HFFFFFF&} viên gạch ở
+Dialogue: 0,0:00:46.76,0:00:46.97,VI,,0,0,0,,mấy {\c&H68E9FF&}viên{\c&HFFFFFF&} gạch ở
+Dialogue: 0,0:00:46.97,0:00:47.18,VI,,0,0,0,,mấy viên {\c&H68E9FF&}gạch{\c&HFFFFFF&} ở
+Dialogue: 0,0:00:47.18,0:00:47.32,VI,,0,0,0,,mấy viên gạch {\c&H68E9FF&}ở{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.32,0:00:47.51,VI,,0,0,0,,{\c&H68E9FF&}sân{\c&HFFFFFF&} bị nứt
+Dialogue: 0,0:00:47.51,0:00:47.62,VI,,0,0,0,,sân {\c&H68E9FF&}bị{\c&HFFFFFF&} nứt
+Dialogue: 0,0:00:47.62,0:00:47.93,VI,,0,0,0,,sân bị {\c&H68E9FF&}nứt{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.93,0:00:48.07,VI,,0,0,0,,{\c&H68E9FF&}Tôi{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.07,0:00:48.24,VI,,0,0,0,,{\c&H68E9FF&}cũng{\c&HFFFFFF&} chẳng để ý
+Dialogue: 0,0:00:48.24,0:00:48.48,VI,,0,0,0,,cũng {\c&H68E9FF&}chẳng{\c&HFFFFFF&} để ý
+Dialogue: 0,0:00:48.48,0:00:48.61,VI,,0,0,0,,cũng chẳng {\c&H68E9FF&}để{\c&HFFFFFF&} ý
+Dialogue: 0,0:00:48.61,0:00:48.75,VI,,0,0,0,,cũng chẳng để {\c&H68E9FF&}ý{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.75,0:00:49.15,VI,,0,0,0,,{\c&H68E9FF&}nữa{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.15,0:00:49.35,VI,,0,0,0,,{\c&H68E9FF&}Đến{\c&HFFFFFF&} lễ hội
+Dialogue: 0,0:00:49.35,0:00:49.53,VI,,0,0,0,,Đến {\c&H68E9FF&}lễ{\c&HFFFFFF&} hội
+Dialogue: 0,0:00:49.53,0:00:49.77,VI,,0,0,0,,Đến lễ {\c&H68E9FF&}hội{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.77,0:00:50.00,VI,,0,0,0,,{\c&H68E9FF&}mùa{\c&HFFFFFF&} hè cả quảng
+Dialogue: 0,0:00:50.00,0:00:50.33,VI,,0,0,0,,mùa {\c&H68E9FF&}hè{\c&HFFFFFF&} cả quảng
+Dialogue: 0,0:00:50.33,0:00:50.56,VI,,0,0,0,,mùa hè {\c&H68E9FF&}cả{\c&HFFFFFF&} quảng
+Dialogue: 0,0:00:50.56,0:00:50.78,VI,,0,0,0,,mùa hè cả {\c&H68E9FF&}quảng{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.78,0:00:51.01,VI,,0,0,0,,{\c&H68E9FF&}trường{\c&HFFFFFF&} biến thành một
+Dialogue: 0,0:00:51.01,0:00:51.21,VI,,0,0,0,,trường {\c&H68E9FF&}biến{\c&HFFFFFF&} thành một
+Dialogue: 0,0:00:51.21,0:00:51.41,VI,,0,0,0,,trường biến {\c&H68E9FF&}thành{\c&HFFFFFF&} một
+Dialogue: 0,0:00:51.41,0:00:51.60,VI,,0,0,0,,trường biến thành {\c&H68E9FF&}một{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.60,0:00:51.80,VI,,0,0,0,,{\c&H68E9FF&}mê{\c&HFFFFFF&} cung bằng tường
+Dialogue: 0,0:00:51.80,0:00:51.94,VI,,0,0,0,,mê {\c&H68E9FF&}cung{\c&HFFFFFF&} bằng tường
+Dialogue: 0,0:00:51.94,0:00:52.13,VI,,0,0,0,,mê cung {\c&H68E9FF&}bằng{\c&HFFFFFF&} tường
+Dialogue: 0,0:00:52.13,0:00:52.32,VI,,0,0,0,,mê cung bằng {\c&H68E9FF&}tường{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.32,0:00:52.53,VI,,0,0,0,,{\c&H68E9FF&}phấn{\c&HFFFFFF&} trắng
+Dialogue: 0,0:00:52.53,0:00:52.80,VI,,0,0,0,,phấn {\c&H68E9FF&}trắng{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.80,0:00:52.94,VI,,0,0,0,,{\c&H68E9FF&}Có{\c&HFFFFFF&} quầy
+Dialogue: 0,0:00:52.94,0:00:53.15,VI,,0,0,0,,Có {\c&H68E9FF&}quầy{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.15,0:00:53.46,VI,,0,0,0,,{\c&H68E9FF&}bánh{\c&HFFFFFF&} trò chơi tìm
+Dialogue: 0,0:00:53.46,0:00:53.67,VI,,0,0,0,,bánh {\c&H68E9FF&}trò{\c&HFFFFFF&} chơi tìm
+Dialogue: 0,0:00:53.67,0:00:53.88,VI,,0,0,0,,bánh trò {\c&H68E9FF&}chơi{\c&HFFFFFF&} tìm
+Dialogue: 0,0:00:53.88,0:00:54.09,VI,,0,0,0,,bánh trò chơi {\c&H68E9FF&}tìm{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.09,0:00:54.23,VI,,0,0,0,,{\c&H68E9FF&}kho{\c&HFFFFFF&} báu một sân
+Dialogue: 0,0:00:54.23,0:00:54.58,VI,,0,0,0,,kho {\c&H68E9FF&}báu{\c&HFFFFFF&} một sân
+Dialogue: 0,0:00:54.58,0:00:54.77,VI,,0,0,0,,kho báu {\c&H68E9FF&}một{\c&HFFFFFF&} sân
+Dialogue: 0,0:00:54.77,0:00:54.98,VI,,0,0,0,,kho báu một {\c&H68E9FF&}sân{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.98,0:00:55.20,VI,,0,0,0,,{\c&H68E9FF&}khấu{\c&HFFFFFF&} khổng lồ và
+Dialogue: 0,0:00:55.20,0:00:55.39,VI,,0,0,0,,khấu {\c&H68E9FF&}khổng{\c&HFFFFFF&} lồ và
+Dialogue: 0,0:00:55.39,0:00:55.70,VI,,0,0,0,,khấu khổng {\c&H68E9FF&}lồ{\c&HFFFFFF&} và
+Dialogue: 0,0:00:55.70,0:00:55.91,VI,,0,0,0,,khấu khổng lồ {\c&H68E9FF&}và{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.91,0:00:56.09,VI,,0,0,0,,{\c&H68E9FF&}đứa{\c&HFFFFFF&} nào cũng được
+Dialogue: 0,0:00:56.09,0:00:56.28,VI,,0,0,0,,đứa {\c&H68E9FF&}nào{\c&HFFFFFF&} cũng được
+Dialogue: 0,0:00:56.28,0:00:56.42,VI,,0,0,0,,đứa nào {\c&H68E9FF&}cũng{\c&HFFFFFF&} được
+Dialogue: 0,0:00:56.42,0:00:56.58,VI,,0,0,0,,đứa nào cũng {\c&H68E9FF&}được{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.58,0:00:56.82,VI,,0,0,0,,{\c&H68E9FF&}phát{\c&HFFFFFF&} bản đồ để
+Dialogue: 0,0:00:56.82,0:00:57.04,VI,,0,0,0,,phát {\c&H68E9FF&}bản{\c&HFFFFFF&} đồ để
+Dialogue: 0,0:00:57.04,0:00:57.25,VI,,0,0,0,,phát bản {\c&H68E9FF&}đồ{\c&HFFFFFF&} để
+Dialogue: 0,0:00:57.25,0:00:57.46,VI,,0,0,0,,phát bản đồ {\c&H68E9FF&}để{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.46,0:00:57.65,VI,,0,0,0,,{\c&H68E9FF&}khỏi{\c&HFFFFFF&} đi nhầm
+Dialogue: 0,0:00:57.65,0:00:57.79,VI,,0,0,0,,khỏi {\c&H68E9FF&}đi{\c&HFFFFFF&} nhầm
+Dialogue: 0,0:00:57.79,0:00:58.17,VI,,0,0,0,,khỏi đi {\c&H68E9FF&}nhầm{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.17,0:00:58.33,VI,,0,0,0,,{\c&H68E9FF&}Ba{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.33,0:00:58.53,VI,,0,0,0,,{\c&H68E9FF&}tôi{\c&HFFFFFF&} phụ trách kẻ
+Dialogue: 0,0:00:58.53,0:00:58.74,VI,,0,0,0,,tôi {\c&H68E9FF&}phụ{\c&HFFFFFF&} trách kẻ
+Dialogue: 0,0:00:58.74,0:00:58.95,VI,,0,0,0,,tôi phụ {\c&H68E9FF&}trách{\c&HFFFFFF&} kẻ
+Dialogue: 0,0:00:58.95,0:00:59.16,VI,,0,0,0,,tôi phụ trách {\c&H68E9FF&}kẻ{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.16,0:00:59.30,VI,,0,0,0,,{\c&H68E9FF&}những{\c&HFFFFFF&} lối đi ngoài
+Dialogue: 0,0:00:59.30,0:00:59.46,VI,,0,0,0,,những {\c&H68E9FF&}lối{\c&HFFFFFF&} đi ngoài
+Dialogue: 0,0:00:59.46,0:00:59.59,VI,,0,0,0,,những lối {\c&H68E9FF&}đi{\c&HFFFFFF&} ngoài
+Dialogue: 0,0:00:59.59,0:00:59.83,VI,,0,0,0,,những lối đi {\c&H68E9FF&}ngoài{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.83,0:01:00.06,VI,,0,0,0,,{\c&H68E9FF&}quảng{\c&HFFFFFF&} trường
+Dialogue: 0,0:01:00.06,0:01:00.35,VI,,0,0,0,,quảng {\c&H68E9FF&}trường{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.35,0:01:00.57,VI,,0,0,0,,{\c&H68E9FF&}Còn{\c&HFFFFFF&} em
+Dialogue: 0,0:01:00.57,0:01:00.74,VI,,0,0,0,,Còn {\c&H68E9FF&}em{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.74,0:01:00.93,VI,,0,0,0,,{\c&H68E9FF&}gái{\c&HFFFFFF&} tôi bé Mi
+Dialogue: 0,0:01:00.93,0:01:01.36,VI,,0,0,0,,gái {\c&H68E9FF&}tôi{\c&HFFFFFF&} bé Mi
+Dialogue: 0,0:01:01.36,0:01:01.55,VI,,0,0,0,,gái tôi {\c&H68E9FF&}bé{\c&HFFFFFF&} Mi
+Dialogue: 0,0:01:01.55,0:01:01.83,VI,,0,0,0,,gái tôi bé {\c&H68E9FF&}Mi{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.83,0:01:02.06,VI,,0,0,0,,{\c&H68E9FF&}đang{\c&HFFFFFF&} đứng xếp hàng
+Dialogue: 0,0:01:02.06,0:01:02.24,VI,,0,0,0,,đang {\c&H68E9FF&}đứng{\c&HFFFFFF&} xếp hàng
+Dialogue: 0,0:01:02.24,0:01:02.44,VI,,0,0,0,,đang đứng {\c&H68E9FF&}xếp{\c&HFFFFFF&} hàng
+Dialogue: 0,0:01:02.44,0:01:02.63,VI,,0,0,0,,đang đứng xếp {\c&H68E9FF&}hàng{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.63,0:01:02.81,VI,,0,0,0,,{\c&H68E9FF&}mua{\c&HFFFFFF&} một cây kẹo
+Dialogue: 0,0:01:02.81,0:01:02.99,VI,,0,0,0,,mua {\c&H68E9FF&}một{\c&HFFFFFF&} cây kẹo
+Dialogue: 0,0:01:02.99,0:01:03.17,VI,,0,0,0,,mua một {\c&H68E9FF&}cây{\c&HFFFFFF&} kẹo
+Dialogue: 0,0:01:03.17,0:01:03.34,VI,,0,0,0,,mua một cây {\c&H68E9FF&}kẹo{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.34,0:01:03.68,VI,,0,0,0,,{\c&H68E9FF&}bông{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.68,0:01:03.88,VI,,0,0,0,,{\c&H68E9FF&}Lúc{\c&HFFFFFF&} ấy trời
+Dialogue: 0,0:01:03.88,0:01:04.08,VI,,0,0,0,,Lúc {\c&H68E9FF&}ấy{\c&HFFFFFF&} trời
+Dialogue: 0,0:01:04.08,0:01:04.34,VI,,0,0,0,,Lúc ấy {\c&H68E9FF&}trời{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.34,0:01:04.58,VI,,0,0,0,,{\c&H68E9FF&}nóng{\c&HFFFFFF&} và chẳng có
+Dialogue: 0,0:01:04.58,0:01:04.77,VI,,0,0,0,,nóng {\c&H68E9FF&}và{\c&HFFFFFF&} chẳng có
+Dialogue: 0,0:01:04.77,0:01:04.99,VI,,0,0,0,,nóng và {\c&H68E9FF&}chẳng{\c&HFFFFFF&} có
+Dialogue: 0,0:01:04.99,0:01:05.14,VI,,0,0,0,,nóng và chẳng {\c&H68E9FF&}có{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.14,0:01:05.34,VI,,0,0,0,,{\c&H68E9FF&}một{\c&HFFFFFF&} đám mây
+Dialogue: 0,0:01:05.34,0:01:05.50,VI,,0,0,0,,một {\c&H68E9FF&}đám{\c&HFFFFFF&} mây
+Dialogue: 0,0:01:05.50,0:01:05.88,VI,,0,0,0,,một đám {\c&H68E9FF&}mây{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.88,0:01:06.04,VI,,0,0,0,,{\c&H68E9FF&}Một{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.04,0:01:06.24,VI,,0,0,0,,{\c&H68E9FF&}cơn{\c&HFFFFFF&} gió mạnh thổi
+Dialogue: 0,0:01:06.24,0:01:06.45,VI,,0,0,0,,cơn {\c&H68E9FF&}gió{\c&HFFFFFF&} mạnh thổi
+Dialogue: 0,0:01:06.45,0:01:06.66,VI,,0,0,0,,cơn gió {\c&H68E9FF&}mạnh{\c&HFFFFFF&} thổi
+Dialogue: 0,0:01:06.66,0:01:06.89,VI,,0,0,0,,cơn gió mạnh {\c&H68E9FF&}thổi{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.89,0:01:07.07,VI,,0,0,0,,{\c&H68E9FF&}bay{\c&HFFFFFF&} tấm bạt của
+Dialogue: 0,0:01:07.07,0:01:07.27,VI,,0,0,0,,bay {\c&H68E9FF&}tấm{\c&HFFFFFF&} bạt của
+Dialogue: 0,0:01:07.27,0:01:07.50,VI,,0,0,0,,bay tấm {\c&H68E9FF&}bạt{\c&HFFFFFF&} của
+Dialogue: 0,0:01:07.50,0:01:07.64,VI,,0,0,0,,bay tấm bạt {\c&H68E9FF&}của{\c&HFFFFFF&}
+Dialogue: 0,0:01:07.64,0:01:07.89,VI,,0,0,0,,{\c&H68E9FF&}gian{\c&HFFFFFF&} bếp phía sau
+Dialogue: 0,0:01:07.89,0:01:08.07,VI,,0,0,0,,gian {\c&H68E9FF&}bếp{\c&HFFFFFF&} phía sau
+Dialogue: 0,0:01:08.07,0:01:08.28,VI,,0,0,0,,gian bếp {\c&H68E9FF&}phía{\c&HFFFFFF&} sau
+Dialogue: 0,0:01:08.28,0:01:08.49,VI,,0,0,0,,gian bếp phía {\c&H68E9FF&}sau{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.49,0:01:08.72,VI,,0,0,0,,{\c&H68E9FF&}sân{\c&HFFFFFF&} khấu
+Dialogue: 0,0:01:08.72,0:01:08.97,VI,,0,0,0,,sân {\c&H68E9FF&}khấu{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.97,0:01:09.13,VI,,0,0,0,,{\c&H68E9FF&}Trong{\c&HFFFFFF&} chốc
+Dialogue: 0,0:01:09.13,0:01:09.29,VI,,0,0,0,,Trong {\c&H68E9FF&}chốc{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.29,0:01:09.63,VI,,0,0,0,,{\c&H68E9FF&}lát{\c&HFFFFFF&} khói bốc lên
+Dialogue: 0,0:01:09.63,0:01:09.85,VI,,0,0,0,,lát {\c&H68E9FF&}khói{\c&HFFFFFF&} bốc lên
+Dialogue: 0,0:01:09.85,0:01:10.01,VI,,0,0,0,,lát khói {\c&H68E9FF&}bốc{\c&HFFFFFF&} lên
+Dialogue: 0,0:01:10.01,0:01:10.25,VI,,0,0,0,,lát khói bốc {\c&H68E9FF&}lên{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.25,0:01:10.41,VI,,0,0,0,,{\c&H68E9FF&}giữa{\c&HFFFFFF&} các quầy hàng
+Dialogue: 0,0:01:10.41,0:01:10.57,VI,,0,0,0,,giữa {\c&H68E9FF&}các{\c&HFFFFFF&} quầy hàng
+Dialogue: 0,0:01:10.57,0:01:10.75,VI,,0,0,0,,giữa các {\c&H68E9FF&}quầy{\c&HFFFFFF&} hàng
+Dialogue: 0,0:01:10.75,0:01:10.93,VI,,0,0,0,,giữa các quầy {\c&H68E9FF&}hàng{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.93,0:01:11.10,VI,,0,0,0,,{\c&H68E9FF&}Người{\c&HFFFFFF&} ta chạy về
+Dialogue: 0,0:01:11.10,0:01:11.28,VI,,0,0,0,,Người {\c&H68E9FF&}ta{\c&HFFFFFF&} chạy về
+Dialogue: 0,0:01:11.28,0:01:11.47,VI,,0,0,0,,Người ta {\c&H68E9FF&}chạy{\c&HFFFFFF&} về
+Dialogue: 0,0:01:11.47,0:01:11.62,VI,,0,0,0,,Người ta chạy {\c&H68E9FF&}về{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.62,0:01:11.83,VI,,0,0,0,,{\c&H68E9FF&}phía{\c&HFFFFFF&} cửa chính
+Dialogue: 0,0:01:11.83,0:01:12.01,VI,,0,0,0,,phía {\c&H68E9FF&}cửa{\c&HFFFFFF&} chính
+Dialogue: 0,0:01:12.01,0:01:12.42,VI,,0,0,0,,phía cửa {\c&H68E9FF&}chính{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.42,0:01:12.59,VI,,0,0,0,,{\c&H68E9FF&}Nhưng{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.59,0:01:12.77,VI,,0,0,0,,{\c&H68E9FF&}cái{\c&HFFFFFF&} mê cung vốn
+Dialogue: 0,0:01:12.77,0:01:12.99,VI,,0,0,0,,cái {\c&H68E9FF&}mê{\c&HFFFFFF&} cung vốn
+Dialogue: 0,0:01:12.99,0:01:13.15,VI,,0,0,0,,cái mê {\c&H68E9FF&}cung{\c&HFFFFFF&} vốn
+Dialogue: 0,0:01:13.15,0:01:13.35,VI,,0,0,0,,cái mê cung {\c&H68E9FF&}vốn{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.35,0:01:13.52,VI,,0,0,0,,{\c&H68E9FF&}được{\c&HFFFFFF&} làm để khiến
+Dialogue: 0,0:01:13.52,0:01:13.70,VI,,0,0,0,,được {\c&H68E9FF&}làm{\c&HFFFFFF&} để khiến
+Dialogue: 0,0:01:13.70,0:01:13.91,VI,,0,0,0,,được làm {\c&H68E9FF&}để{\c&HFFFFFF&} khiến
+Dialogue: 0,0:01:13.91,0:01:14.11,VI,,0,0,0,,được làm để {\c&H68E9FF&}khiến{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.11,0:01:14.30,VI,,0,0,0,,{\c&H68E9FF&}bạn{\c&HFFFFFF&} phải tìm đường
+Dialogue: 0,0:01:14.30,0:01:14.51,VI,,0,0,0,,bạn {\c&H68E9FF&}phải{\c&HFFFFFF&} tìm đường
+Dialogue: 0,0:01:14.51,0:01:14.72,VI,,0,0,0,,bạn phải {\c&H68E9FF&}tìm{\c&HFFFFFF&} đường
+Dialogue: 0,0:01:14.72,0:01:14.94,VI,,0,0,0,,bạn phải tìm {\c&H68E9FF&}đường{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.94,0:01:15.12,VI,,0,0,0,,{\c&H68E9FF&}Giờ{\c&HFFFFFF&} ai cũng chạy
+Dialogue: 0,0:01:15.12,0:01:15.32,VI,,0,0,0,,Giờ {\c&H68E9FF&}ai{\c&HFFFFFF&} cũng chạy
+Dialogue: 0,0:01:15.32,0:01:15.48,VI,,0,0,0,,Giờ ai {\c&H68E9FF&}cũng{\c&HFFFFFF&} chạy
+Dialogue: 0,0:01:15.48,0:01:15.72,VI,,0,0,0,,Giờ ai cũng {\c&H68E9FF&}chạy{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.72,0:01:15.90,VI,,0,0,0,,{\c&H68E9FF&}ngược{\c&HFFFFFF&} chiều nhau hết
+Dialogue: 0,0:01:15.90,0:01:16.12,VI,,0,0,0,,ngược {\c&H68E9FF&}chiều{\c&HFFFFFF&} nhau hết
+Dialogue: 0,0:01:16.12,0:01:16.39,VI,,0,0,0,,ngược chiều {\c&H68E9FF&}nhau{\c&HFFFFFF&} hết
+Dialogue: 0,0:01:16.39,0:01:16.60,VI,,0,0,0,,ngược chiều nhau {\c&H68E9FF&}hết{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.60,0:01:16.81,VI,,0,0,0,,{\c&H68E9FF&}rẽ{\c&HFFFFFF&} trái lại rẽ
+Dialogue: 0,0:01:16.81,0:01:17.02,VI,,0,0,0,,rẽ {\c&H68E9FF&}trái{\c&HFFFFFF&} lại rẽ
+Dialogue: 0,0:01:17.02,0:01:17.20,VI,,0,0,0,,rẽ trái {\c&H68E9FF&}lại{\c&HFFFFFF&} rẽ
+Dialogue: 0,0:01:17.20,0:01:17.37,VI,,0,0,0,,rẽ trái lại {\c&H68E9FF&}rẽ{\c&HFFFFFF&}
+Dialogue: 0,0:01:17.37,0:01:17.68,VI,,0,0,0,,{\c&H68E9FF&}phải{\c&HFFFFFF&}
+Dialogue: 0,0:01:17.68,0:01:17.90,VI,,0,0,0,,{\c&H68E9FF&}còn{\c&HFFFFFF&} em tôi
+Dialogue: 0,0:01:17.90,0:01:18.10,VI,,0,0,0,,còn {\c&H68E9FF&}em{\c&HFFFFFF&} tôi
+Dialogue: 0,0:01:18.10,0:01:18.33,VI,,0,0,0,,còn em {\c&H68E9FF&}tôi{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.33,0:01:18.52,VI,,0,0,0,,{\c&H68E9FF&}đang{\c&HFFFFFF&} ở tít phía
+Dialogue: 0,0:01:18.52,0:01:18.64,VI,,0,0,0,,đang {\c&H68E9FF&}ở{\c&HFFFFFF&} tít phía
+Dialogue: 0,0:01:18.64,0:01:18.84,VI,,0,0,0,,đang ở {\c&H68E9FF&}tít{\c&HFFFFFF&} phía
+Dialogue: 0,0:01:18.84,0:01:19.01,VI,,0,0,0,,đang ở tít {\c&H68E9FF&}phía{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.01,0:01:19.18,VI,,0,0,0,,{\c&H68E9FF&}bên{\c&HFFFFFF&} kia hai bức
+Dialogue: 0,0:01:19.18,0:01:19.33,VI,,0,0,0,,bên {\c&H68E9FF&}kia{\c&HFFFFFF&} hai bức
+Dialogue: 0,0:01:19.33,0:01:19.55,VI,,0,0,0,,bên kia {\c&H68E9FF&}hai{\c&HFFFFFF&} bức
+Dialogue: 0,0:01:19.55,0:01:19.69,VI,,0,0,0,,bên kia hai {\c&H68E9FF&}bức{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.69,0:01:20.08,VI,,0,0,0,,{\c&H68E9FF&}tường{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.08,0:01:20.26,VI,,0,0,0,,{\c&H68E9FF&}Ba{\c&HFFFFFF&} tôi thử
+Dialogue: 0,0:01:20.26,0:01:20.47,VI,,0,0,0,,Ba {\c&H68E9FF&}tôi{\c&HFFFFFF&} thử
+Dialogue: 0,0:01:20.47,0:01:20.68,VI,,0,0,0,,Ba tôi {\c&H68E9FF&}thử{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.68,0:01:20.91,VI,,0,0,0,,{\c&H68E9FF&}dẫn{\c&HFFFFFF&} mọi người vòng
+Dialogue: 0,0:01:20.91,0:01:21.12,VI,,0,0,0,,dẫn {\c&H68E9FF&}mọi{\c&HFFFFFF&} người vòng
+Dialogue: 0,0:01:21.12,0:01:21.32,VI,,0,0,0,,dẫn mọi {\c&H68E9FF&}người{\c&HFFFFFF&} vòng
+Dialogue: 0,0:01:21.32,0:01:21.56,VI,,0,0,0,,dẫn mọi người {\c&H68E9FF&}vòng{\c&HFFFFFF&}
+Dialogue: 0,0:01:21.56,0:01:21.85,VI,,0,0,0,,{\c&H68E9FF&}qua{\c&HFFFFFF&} nhưng đường đó
+Dialogue: 0,0:01:21.85,0:01:22.04,VI,,0,0,0,,qua {\c&H68E9FF&}nhưng{\c&HFFFFFF&} đường đó
+Dialogue: 0,0:01:22.04,0:01:22.25,VI,,0,0,0,,qua nhưng {\c&H68E9FF&}đường{\c&HFFFFFF&} đó
+Dialogue: 0,0:01:22.25,0:01:22.47,VI,,0,0,0,,qua nhưng đường {\c&H68E9FF&}đó{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.47,0:01:22.61,VI,,0,0,0,,{\c&H68E9FF&}đã{\c&HFFFFFF&} chật kín
+Dialogue: 0,0:01:22.61,0:01:22.83,VI,,0,0,0,,đã {\c&H68E9FF&}chật{\c&HFFFFFF&} kín
+Dialogue: 0,0:01:22.83,0:01:23.04,VI,,0,0,0,,đã chật {\c&H68E9FF&}kín{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.04,0:01:23.21,VI,,0,0,0,,{\c&H68E9FF&}Một{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.21,0:01:23.36,VI,,0,0,0,,{\c&H68E9FF&}chú{\c&HFFFFFF&} bảo vệ cố
+Dialogue: 0,0:01:23.36,0:01:23.54,VI,,0,0,0,,chú {\c&H68E9FF&}bảo{\c&HFFFFFF&} vệ cố
+Dialogue: 0,0:01:23.54,0:01:23.76,VI,,0,0,0,,chú bảo {\c&H68E9FF&}vệ{\c&HFFFFFF&} cố
+Dialogue: 0,0:01:23.76,0:01:23.92,VI,,0,0,0,,chú bảo vệ {\c&H68E9FF&}cố{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.92,0:01:24.14,VI,,0,0,0,,{\c&H68E9FF&}đẩy{\c&HFFFFFF&} bức tường Nó
+Dialogue: 0,0:01:24.14,0:01:24.29,VI,,0,0,0,,đẩy {\c&H68E9FF&}bức{\c&HFFFFFF&} tường Nó
+Dialogue: 0,0:01:24.29,0:01:24.51,VI,,0,0,0,,đẩy bức {\c&H68E9FF&}tường{\c&HFFFFFF&} Nó
+Dialogue: 0,0:01:24.51,0:01:24.74,VI,,0,0,0,,đẩy bức tường {\c&H68E9FF&}Nó{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.74,0:01:24.94,VI,,0,0,0,,{\c&H68E9FF&}chẳng{\c&HFFFFFF&} nhúc nhích
+Dialogue: 0,0:01:24.94,0:01:25.10,VI,,0,0,0,,chẳng {\c&H68E9FF&}nhúc{\c&HFFFFFF&} nhích
+Dialogue: 0,0:01:25.10,0:01:25.40,VI,,0,0,0,,chẳng nhúc {\c&H68E9FF&}nhích{\c&HFFFFFF&}
+Dialogue: 0,0:01:25.40,0:01:25.55,VI,,0,0,0,,{\c&H68E9FF&}Ai{\c&HFFFFFF&}
+Dialogue: 0,0:01:25.55,0:01:25.77,VI,,0,0,0,,{\c&H68E9FF&}đó{\c&HFFFFFF&} hét lên Chờ
+Dialogue: 0,0:01:25.77,0:01:25.97,VI,,0,0,0,,đó {\c&H68E9FF&}hét{\c&HFFFFFF&} lên Chờ
+Dialogue: 0,0:01:25.97,0:01:26.32,VI,,0,0,0,,đó hét {\c&H68E9FF&}lên{\c&HFFFFFF&} Chờ
+Dialogue: 0,0:01:26.32,0:01:26.51,VI,,0,0,0,,đó hét lên {\c&H68E9FF&}Chờ{\c&HFFFFFF&}
+Dialogue: 0,0:01:26.51,0:01:26.70,VI,,0,0,0,,{\c&H68E9FF&}mưa{\c&HFFFFFF&} đi
+Dialogue: 0,0:01:26.70,0:01:27.03,VI,,0,0,0,,mưa {\c&H68E9FF&}đi{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.03,0:01:27.17,VI,,0,0,0,,{\c&H68E9FF&}Tôi{\c&HFFFFFF&} ngẩng
+Dialogue: 0,0:01:27.17,0:01:27.36,VI,,0,0,0,,Tôi {\c&H68E9FF&}ngẩng{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.36,0:01:27.54,VI,,0,0,0,,{\c&H68E9FF&}đầu{\c&HFFFFFF&} Bầu trời trong
+Dialogue: 0,0:01:27.54,0:01:27.72,VI,,0,0,0,,đầu {\c&H68E9FF&}Bầu{\c&HFFFFFF&} trời trong
+Dialogue: 0,0:01:27.72,0:01:27.95,VI,,0,0,0,,đầu Bầu {\c&H68E9FF&}trời{\c&HFFFFFF&} trong
+Dialogue: 0,0:01:27.95,0:01:28.12,VI,,0,0,0,,đầu Bầu trời {\c&H68E9FF&}trong{\c&HFFFFFF&}
+Dialogue: 0,0:01:28.12,0:01:28.32,VI,,0,0,0,,{\c&H68E9FF&}xanh{\c&HFFFFFF&} tới mức có
+Dialogue: 0,0:01:28.32,0:01:28.52,VI,,0,0,0,,xanh {\c&H68E9FF&}tới{\c&HFFFFFF&} mức có
+Dialogue: 0,0:01:28.52,0:01:28.66,VI,,0,0,0,,xanh tới {\c&H68E9FF&}mức{\c&HFFFFFF&} có
+Dialogue: 0,0:01:28.66,0:01:28.79,VI,,0,0,0,,xanh tới mức {\c&H68E9FF&}có{\c&HFFFFFF&}
+Dialogue: 0,0:01:28.79,0:01:29.03,VI,,0,0,0,,{\c&H68E9FF&}thể{\c&HFFFFFF&} nhìn thấy cả
+Dialogue: 0,0:01:29.03,0:01:29.21,VI,,0,0,0,,thể {\c&H68E9FF&}nhìn{\c&HFFFFFF&} thấy cả
+Dialogue: 0,0:01:29.21,0:01:29.41,VI,,0,0,0,,thể nhìn {\c&H68E9FF&}thấy{\c&HFFFFFF&} cả
+Dialogue: 0,0:01:29.41,0:01:29.64,VI,,0,0,0,,thể nhìn thấy {\c&H68E9FF&}cả{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.64,0:01:29.84,VI,,0,0,0,,{\c&H68E9FF&}chiếc{\c&HFFFFFF&} diều bé xíu
+Dialogue: 0,0:01:29.84,0:01:30.04,VI,,0,0,0,,chiếc {\c&H68E9FF&}diều{\c&HFFFFFF&} bé xíu
+Dialogue: 0,0:01:30.04,0:01:30.25,VI,,0,0,0,,chiếc diều {\c&H68E9FF&}bé{\c&HFFFFFF&} xíu
+Dialogue: 0,0:01:30.25,0:01:30.50,VI,,0,0,0,,chiếc diều bé {\c&H68E9FF&}xíu{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.50,0:01:30.64,VI,,0,0,0,,{\c&H68E9FF&}ở{\c&HFFFFFF&} đầu bên kia
+Dialogue: 0,0:01:30.64,0:01:30.85,VI,,0,0,0,,ở {\c&H68E9FF&}đầu{\c&HFFFFFF&} bên kia
+Dialogue: 0,0:01:30.85,0:01:31.05,VI,,0,0,0,,ở đầu {\c&H68E9FF&}bên{\c&HFFFFFF&} kia
+Dialogue: 0,0:01:31.05,0:01:31.17,VI,,0,0,0,,ở đầu bên {\c&H68E9FF&}kia{\c&HFFFFFF&}
+Dialogue: 0,0:01:31.17,0:01:31.30,VI,,0,0,0,,{\c&H68E9FF&}thị{\c&HFFFFFF&} trấn
+Dialogue: 0,0:01:31.30,0:01:31.70,VI,,0,0,0,,thị {\c&H68E9FF&}trấn{\c&HFFFFFF&}
+Dialogue: 0,0:01:31.70,0:01:31.88,VI,,0,0,0,,{\c&H68E9FF&}Rồi{\c&HFFFFFF&} tôi
+Dialogue: 0,0:01:31.88,0:01:32.10,VI,,0,0,0,,Rồi {\c&H68E9FF&}tôi{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.10,0:01:32.29,VI,,0,0,0,,{\c&H68E9FF&}nhìn{\c&HFFFFFF&} xuống mặt đất
+Dialogue: 0,0:01:32.29,0:01:32.47,VI,,0,0,0,,nhìn {\c&H68E9FF&}xuống{\c&HFFFFFF&} mặt đất
+Dialogue: 0,0:01:32.47,0:01:32.65,VI,,0,0,0,,nhìn xuống {\c&H68E9FF&}mặt{\c&HFFFFFF&} đất
+Dialogue: 0,0:01:32.65,0:01:32.86,VI,,0,0,0,,nhìn xuống mặt {\c&H68E9FF&}đất{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.86,0:01:33.08,VI,,0,0,0,,{\c&H68E9FF&}Dưới{\c&HFFFFFF&} chân bức tường
+Dialogue: 0,0:01:33.08,0:01:33.26,VI,,0,0,0,,Dưới {\c&H68E9FF&}chân{\c&HFFFFFF&} bức tường
+Dialogue: 0,0:01:33.26,0:01:33.42,VI,,0,0,0,,Dưới chân {\c&H68E9FF&}bức{\c&HFFFFFF&} tường
+Dialogue: 0,0:01:33.42,0:01:33.64,VI,,0,0,0,,Dưới chân bức {\c&H68E9FF&}tường{\c&HFFFFFF&}
+Dialogue: 0,0:01:33.64,0:01:33.78,VI,,0,0,0,,{\c&H68E9FF&}là{\c&HFFFFFF&} một nét phấn
+Dialogue: 0,0:01:33.78,0:01:33.94,VI,,0,0,0,,là {\c&H68E9FF&}một{\c&HFFFFFF&} nét phấn
+Dialogue: 0,0:01:33.94,0:01:34.11,VI,,0,0,0,,là một {\c&H68E9FF&}nét{\c&HFFFFFF&} phấn
+Dialogue: 0,0:01:34.11,0:01:34.32,VI,,0,0,0,,là một nét {\c&H68E9FF&}phấn{\c&HFFFFFF&}
+Dialogue: 0,0:01:34.32,0:01:34.58,VI,,0,0,0,,{\c&H68E9FF&}trắng{\c&HFFFFFF&} Tôi nhớ cái
+Dialogue: 0,0:01:34.58,0:01:34.79,VI,,0,0,0,,trắng {\c&H68E9FF&}Tôi{\c&HFFFFFF&} nhớ cái
+Dialogue: 0,0:01:34.79,0:01:34.97,VI,,0,0,0,,trắng Tôi {\c&H68E9FF&}nhớ{\c&HFFFFFF&} cái
+Dialogue: 0,0:01:34.97,0:01:35.13,VI,,0,0,0,,trắng Tôi nhớ {\c&H68E9FF&}cái{\c&HFFFFFF&}
+Dialogue: 0,0:01:35.13,0:01:35.29,VI,,0,0,0,,{\c&H68E9FF&}khe{\c&HFFFFFF&} nhỏ ở sân
+Dialogue: 0,0:01:35.29,0:01:35.52,VI,,0,0,0,,khe {\c&H68E9FF&}nhỏ{\c&HFFFFFF&} ở sân
+Dialogue: 0,0:01:35.52,0:01:35.65,VI,,0,0,0,,khe nhỏ {\c&H68E9FF&}ở{\c&HFFFFFF&} sân
+Dialogue: 0,0:01:35.65,0:01:35.87,VI,,0,0,0,,khe nhỏ ở {\c&H68E9FF&}sân{\c&HFFFFFF&}
+Dialogue: 0,0:01:35.87,0:01:36.25,VI,,0,0,0,,{\c&H68E9FF&}trường{\c&HFFFFFF&}
+Dialogue: 0,0:01:36.25,0:01:36.41,VI,,0,0,0,,{\c&H68E9FF&}Tôi{\c&HFFFFFF&} rút cây
+Dialogue: 0,0:01:36.41,0:01:36.61,VI,,0,0,0,,Tôi {\c&H68E9FF&}rút{\c&HFFFFFF&} cây
+Dialogue: 0,0:01:36.61,0:01:36.78,VI,,0,0,0,,Tôi rút {\c&H68E9FF&}cây{\c&HFFFFFF&}
+Dialogue: 0,0:01:36.78,0:01:36.99,VI,,0,0,0,,{\c&H68E9FF&}phấn{\c&HFFFFFF&} xám trong túi
+Dialogue: 0,0:01:36.99,0:01:37.26,VI,,0,0,0,,phấn {\c&H68E9FF&}xám{\c&HFFFFFF&} trong túi
+Dialogue: 0,0:01:37.26,0:01:37.46,VI,,0,0,0,,phấn xám {\c&H68E9FF&}trong{\c&HFFFFFF&} túi
+Dialogue: 0,0:01:37.46,0:01:37.68,VI,,0,0,0,,phấn xám trong {\c&H68E9FF&}túi{\c&HFFFFFF&}
+Dialogue: 0,0:01:37.68,0:01:37.86,VI,,0,0,0,,{\c&H68E9FF&}Vạch{\c&HFFFFFF&} một nét qua
+Dialogue: 0,0:01:37.86,0:01:38.02,VI,,0,0,0,,Vạch {\c&H68E9FF&}một{\c&HFFFFFF&} nét qua
+Dialogue: 0,0:01:38.02,0:01:38.20,VI,,0,0,0,,Vạch một {\c&H68E9FF&}nét{\c&HFFFFFF&} qua
+Dialogue: 0,0:01:38.20,0:01:38.38,VI,,0,0,0,,Vạch một nét {\c&H68E9FF&}qua{\c&HFFFFFF&}
+Dialogue: 0,0:01:38.38,0:01:38.63,VI,,0,0,0,,{\c&H68E9FF&}đường{\c&HFFFFFF&} trắng
+Dialogue: 0,0:01:38.63,0:01:38.84,VI,,0,0,0,,đường {\c&H68E9FF&}trắng{\c&HFFFFFF&}
+Dialogue: 0,0:01:38.84,0:01:39.02,VI,,0,0,0,,{\c&H68E9FF&}Một{\c&HFFFFFF&} vệt
+Dialogue: 0,0:01:39.02,0:01:39.21,VI,,0,0,0,,Một {\c&H68E9FF&}vệt{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.21,0:01:39.43,VI,,0,0,0,,{\c&H68E9FF&}xám{\c&HFFFFFF&} hiện lên rồi
+Dialogue: 0,0:01:39.43,0:01:39.67,VI,,0,0,0,,xám {\c&H68E9FF&}hiện{\c&HFFFFFF&} lên rồi
+Dialogue: 0,0:01:39.67,0:01:40.01,VI,,0,0,0,,xám hiện {\c&H68E9FF&}lên{\c&HFFFFFF&} rồi
+Dialogue: 0,0:01:40.01,0:01:40.21,VI,,0,0,0,,xám hiện lên {\c&H68E9FF&}rồi{\c&HFFFFFF&}
+Dialogue: 0,0:01:40.21,0:01:40.37,VI,,0,0,0,,{\c&H68E9FF&}một{\c&HFFFFFF&} dải tường biến
+Dialogue: 0,0:01:40.37,0:01:40.57,VI,,0,0,0,,một {\c&H68E9FF&}dải{\c&HFFFFFF&} tường biến
+Dialogue: 0,0:01:40.57,0:01:40.76,VI,,0,0,0,,một dải {\c&H68E9FF&}tường{\c&HFFFFFF&} biến
+Dialogue: 0,0:01:40.76,0:01:40.93,VI,,0,0,0,,một dải tường {\c&H68E9FF&}biến{\c&HFFFFFF&}
+Dialogue: 0,0:01:40.93,0:01:41.23,VI,,0,0,0,,{\c&H68E9FF&}mất{\c&HFFFFFF&}
+Dialogue: 0,0:01:41.23,0:01:41.37,VI,,0,0,0,,{\c&H68E9FF&}Tôi{\c&HFFFFFF&} vạch tiếp
+Dialogue: 0,0:01:41.37,0:01:41.54,VI,,0,0,0,,Tôi {\c&H68E9FF&}vạch{\c&HFFFFFF&} tiếp
+Dialogue: 0,0:01:41.54,0:01:41.72,VI,,0,0,0,,Tôi vạch {\c&H68E9FF&}tiếp{\c&HFFFFFF&}
+Dialogue: 0,0:01:41.72,0:01:41.90,VI,,0,0,0,,{\c&H68E9FF&}một{\c&HFFFFFF&} đường ngang rộng
+Dialogue: 0,0:01:41.90,0:01:42.08,VI,,0,0,0,,một {\c&H68E9FF&}đường{\c&HFFFFFF&} ngang rộng
+Dialogue: 0,0:01:42.08,0:01:42.30,VI,,0,0,0,,một đường {\c&H68E9FF&}ngang{\c&HFFFFFF&} rộng
+Dialogue: 0,0:01:42.30,0:01:42.50,VI,,0,0,0,,một đường ngang {\c&H68E9FF&}rộng{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.50,0:01:42.70,VI,,0,0,0,,{\c&H68E9FF&}hơn{\c&HFFFFFF&} Cả một khoảng
+Dialogue: 0,0:01:42.70,0:01:42.88,VI,,0,0,0,,hơn {\c&H68E9FF&}Cả{\c&HFFFFFF&} một khoảng
+Dialogue: 0,0:01:42.88,0:01:43.05,VI,,0,0,0,,hơn Cả {\c&H68E9FF&}một{\c&HFFFFFF&} khoảng
+Dialogue: 0,0:01:43.05,0:01:43.25,VI,,0,0,0,,hơn Cả một {\c&H68E9FF&}khoảng{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.25,0:01:43.45,VI,,0,0,0,,{\c&H68E9FF&}tường{\c&HFFFFFF&} vừa đủ cho
+Dialogue: 0,0:01:43.45,0:01:43.59,VI,,0,0,0,,tường {\c&H68E9FF&}vừa{\c&HFFFFFF&} đủ cho
+Dialogue: 0,0:01:43.59,0:01:43.78,VI,,0,0,0,,tường vừa {\c&H68E9FF&}đủ{\c&HFFFFFF&} cho
+Dialogue: 0,0:01:43.78,0:01:43.89,VI,,0,0,0,,tường vừa đủ {\c&H68E9FF&}cho{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.89,0:01:44.11,VI,,0,0,0,,{\c&H68E9FF&}hai{\c&HFFFFFF&} người đi qua
+Dialogue: 0,0:01:44.11,0:01:44.30,VI,,0,0,0,,hai {\c&H68E9FF&}người{\c&HFFFFFF&} đi qua
+Dialogue: 0,0:01:44.30,0:01:44.44,VI,,0,0,0,,hai người {\c&H68E9FF&}đi{\c&HFFFFFF&} qua
+Dialogue: 0,0:01:44.44,0:01:44.65,VI,,0,0,0,,hai người đi {\c&H68E9FF&}qua{\c&HFFFFFF&}
+Dialogue: 0,0:01:44.65,0:01:44.80,VI,,0,0,0,,{\c&H68E9FF&}bỗng{\c&HFFFFFF&} mở ra
+Dialogue: 0,0:01:44.80,0:01:44.95,VI,,0,0,0,,bỗng {\c&H68E9FF&}mở{\c&HFFFFFF&} ra
+Dialogue: 0,0:01:44.95,0:01:45.33,VI,,0,0,0,,bỗng mở {\c&H68E9FF&}ra{\c&HFFFFFF&}
+Dialogue: 0,0:01:45.33,0:01:45.50,VI,,0,0,0,,{\c&H68E9FF&}Ba{\c&HFFFFFF&}
+Dialogue: 0,0:01:45.50,0:01:45.76,VI,,0,0,0,,{\c&H68E9FF&}ơi{\c&HFFFFFF&} ở đây
+Dialogue: 0,0:01:45.76,0:01:45.87,VI,,0,0,0,,ơi {\c&H68E9FF&}ở{\c&HFFFFFF&} đây
+Dialogue: 0,0:01:45.87,0:01:46.21,VI,,0,0,0,,ơi ở {\c&H68E9FF&}đây{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.21,0:01:46.40,VI,,0,0,0,,{\c&H68E9FF&}Ba{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.40,0:01:46.59,VI,,0,0,0,,{\c&H68E9FF&}nhìn{\c&HFFFFFF&} lối mở lập
+Dialogue: 0,0:01:46.59,0:01:46.75,VI,,0,0,0,,nhìn {\c&H68E9FF&}lối{\c&HFFFFFF&} mở lập
+Dialogue: 0,0:01:46.75,0:01:47.07,VI,,0,0,0,,nhìn lối {\c&H68E9FF&}mở{\c&HFFFFFF&} lập
+Dialogue: 0,0:01:47.07,0:01:47.28,VI,,0,0,0,,nhìn lối mở {\c&H68E9FF&}lập{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.28,0:01:47.47,VI,,0,0,0,,{\c&H68E9FF&}tức{\c&HFFFFFF&} đưa các em
+Dialogue: 0,0:01:47.47,0:01:47.58,VI,,0,0,0,,tức {\c&H68E9FF&}đưa{\c&HFFFFFF&} các em
+Dialogue: 0,0:01:47.58,0:01:47.76,VI,,0,0,0,,tức đưa {\c&H68E9FF&}các{\c&HFFFFFF&} em
+Dialogue: 0,0:01:47.76,0:01:47.94,VI,,0,0,0,,tức đưa các {\c&H68E9FF&}em{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.94,0:01:48.15,VI,,0,0,0,,{\c&H68E9FF&}nhỏ{\c&HFFFFFF&} qua
+Dialogue: 0,0:01:48.15,0:01:48.34,VI,,0,0,0,,nhỏ {\c&H68E9FF&}qua{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.34,0:01:48.54,VI,,0,0,0,,{\c&H68E9FF&}Tôi{\c&HFFFFFF&} chạy
+Dialogue: 0,0:01:48.54,0:01:48.72,VI,,0,0,0,,Tôi {\c&H68E9FF&}chạy{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.72,0:01:48.94,VI,,0,0,0,,{\c&H68E9FF&}dọc{\c&HFFFFFF&} theo con đường
+Dialogue: 0,0:01:48.94,0:01:49.14,VI,,0,0,0,,dọc {\c&H68E9FF&}theo{\c&HFFFFFF&} con đường
+Dialogue: 0,0:01:49.14,0:01:49.36,VI,,0,0,0,,dọc theo {\c&H68E9FF&}con{\c&HFFFFFF&} đường
+Dialogue: 0,0:01:49.36,0:01:49.57,VI,,0,0,0,,dọc theo con {\c&H68E9FF&}đường{\c&HFFFFFF&}
+Dialogue: 0,0:01:49.57,0:01:49.76,VI,,0,0,0,,{\c&H68E9FF&}bên{\c&HFFFFFF&} ngoài cắt thêm
+Dialogue: 0,0:01:49.76,0:01:50.12,VI,,0,0,0,,bên {\c&H68E9FF&}ngoài{\c&HFFFFFF&} cắt thêm
+Dialogue: 0,0:01:50.12,0:01:50.28,VI,,0,0,0,,bên ngoài {\c&H68E9FF&}cắt{\c&HFFFFFF&} thêm
+Dialogue: 0,0:01:50.28,0:01:50.56,VI,,0,0,0,,bên ngoài cắt {\c&H68E9FF&}thêm{\c&HFFFFFF&}
+Dialogue: 0,0:01:50.56,0:01:50.70,VI,,0,0,0,,{\c&H68E9FF&}những{\c&HFFFFFF&} lối ngang ở
+Dialogue: 0,0:01:50.70,0:01:50.87,VI,,0,0,0,,những {\c&H68E9FF&}lối{\c&HFFFFFF&} ngang ở
+Dialogue: 0,0:01:50.87,0:01:51.13,VI,,0,0,0,,những lối {\c&H68E9FF&}ngang{\c&HFFFFFF&} ở
+Dialogue: 0,0:01:51.13,0:01:51.25,VI,,0,0,0,,những lối ngang {\c&H68E9FF&}ở{\c&HFFFFFF&}
+Dialogue: 0,0:01:51.25,0:01:51.44,VI,,0,0,0,,{\c&H68E9FF&}mấy{\c&HFFFFFF&} bức tường chắn
+Dialogue: 0,0:01:51.44,0:01:51.62,VI,,0,0,0,,mấy {\c&H68E9FF&}bức{\c&HFFFFFF&} tường chắn
+Dialogue: 0,0:01:51.62,0:01:51.88,VI,,0,0,0,,mấy bức {\c&H68E9FF&}tường{\c&HFFFFFF&} chắn
+Dialogue: 0,0:01:51.88,0:01:52.10,VI,,0,0,0,,mấy bức tường {\c&H68E9FF&}chắn{\c&HFFFFFF&}
+Dialogue: 0,0:01:52.10,0:01:52.25,VI,,0,0,0,,{\c&H68E9FF&}lối{\c&HFFFFFF&} thoát
+Dialogue: 0,0:01:52.25,0:01:52.61,VI,,0,0,0,,lối {\c&H68E9FF&}thoát{\c&HFFFFFF&}
+Dialogue: 0,0:01:52.61,0:01:52.78,VI,,0,0,0,,{\c&H68E9FF&}Thằng{\c&HFFFFFF&} Tùng
+Dialogue: 0,0:01:52.78,0:01:52.99,VI,,0,0,0,,Thằng {\c&H68E9FF&}Tùng{\c&HFFFFFF&}
+Dialogue: 0,0:01:52.99,0:01:53.17,VI,,0,0,0,,{\c&H68E9FF&}thấy{\c&HFFFFFF&} vậy đưa cho
+Dialogue: 0,0:01:53.17,0:01:53.37,VI,,0,0,0,,thấy {\c&H68E9FF&}vậy{\c&HFFFFFF&} đưa cho
+Dialogue: 0,0:01:53.37,0:01:53.51,VI,,0,0,0,,thấy vậy {\c&H68E9FF&}đưa{\c&HFFFFFF&} cho
+Dialogue: 0,0:01:53.51,0:01:53.64,VI,,0,0,0,,thấy vậy đưa {\c&H68E9FF&}cho{\c&HFFFFFF&}
+Dialogue: 0,0:01:53.64,0:01:53.86,VI,,0,0,0,,{\c&H68E9FF&}tôi{\c&HFFFFFF&} cả hộp phấn
+Dialogue: 0,0:01:53.86,0:01:54.06,VI,,0,0,0,,tôi {\c&H68E9FF&}cả{\c&HFFFFFF&} hộp phấn
+Dialogue: 0,0:01:54.06,0:01:54.21,VI,,0,0,0,,tôi cả {\c&H68E9FF&}hộp{\c&HFFFFFF&} phấn
+Dialogue: 0,0:01:54.21,0:01:54.45,VI,,0,0,0,,tôi cả hộp {\c&H68E9FF&}phấn{\c&HFFFFFF&}
+Dialogue: 0,0:01:54.45,0:01:54.70,VI,,0,0,0,,{\c&H68E9FF&}trắng{\c&HFFFFFF&} của cậu ấy
+Dialogue: 0,0:01:54.70,0:01:54.85,VI,,0,0,0,,trắng {\c&H68E9FF&}của{\c&HFFFFFF&} cậu ấy
+Dialogue: 0,0:01:54.85,0:01:55.02,VI,,0,0,0,,trắng của {\c&H68E9FF&}cậu{\c&HFFFFFF&} ấy
+Dialogue: 0,0:01:55.02,0:01:55.26,VI,,0,0,0,,trắng của cậu {\c&H68E9FF&}ấy{\c&HFFFFFF&}
+Dialogue: 0,0:01:55.26,0:01:55.43,VI,,0,0,0,,{\c&H68E9FF&}Tôi{\c&HFFFFFF&} bảo Không cần
+Dialogue: 0,0:01:55.43,0:01:55.71,VI,,0,0,0,,Tôi {\c&H68E9FF&}bảo{\c&HFFFFFF&} Không cần
+Dialogue: 0,0:01:55.71,0:01:55.90,VI,,0,0,0,,Tôi bảo {\c&H68E9FF&}Không{\c&HFFFFFF&} cần
+Dialogue: 0,0:01:55.90,0:01:56.08,VI,,0,0,0,,Tôi bảo Không {\c&H68E9FF&}cần{\c&HFFFFFF&}
+Dialogue: 0,0:01:56.08,0:01:56.31,VI,,0,0,0,,{\c&H68E9FF&}phấn{\c&HFFFFFF&} để xây tường
+Dialogue: 0,0:01:56.31,0:01:56.48,VI,,0,0,0,,phấn {\c&H68E9FF&}để{\c&HFFFFFF&} xây tường
+Dialogue: 0,0:01:56.48,0:01:56.68,VI,,0,0,0,,phấn để {\c&H68E9FF&}xây{\c&HFFFFFF&} tường
+Dialogue: 0,0:01:56.68,0:01:56.89,VI,,0,0,0,,phấn để xây {\c&H68E9FF&}tường{\c&HFFFFFF&}
+Dialogue: 0,0:01:56.89,0:01:57.06,VI,,0,0,0,,{\c&H68E9FF&}nữa{\c&HFFFFFF&}
+Dialogue: 0,0:01:57.06,0:01:57.24,VI,,0,0,0,,{\c&H68E9FF&}Bây{\c&HFFFFFF&} giờ mình
+Dialogue: 0,0:01:57.24,0:01:57.46,VI,,0,0,0,,Bây {\c&H68E9FF&}giờ{\c&HFFFFFF&} mình
+Dialogue: 0,0:01:57.46,0:01:57.68,VI,,0,0,0,,Bây giờ {\c&H68E9FF&}mình{\c&HFFFFFF&}
+Dialogue: 0,0:01:57.68,0:01:57.84,VI,,0,0,0,,{\c&H68E9FF&}cần{\c&HFFFFFF&} đường ra
+Dialogue: 0,0:01:57.84,0:01:58.02,VI,,0,0,0,,cần {\c&H68E9FF&}đường{\c&HFFFFFF&} ra
+Dialogue: 0,0:01:58.02,0:01:58.42,VI,,0,0,0,,cần đường {\c&H68E9FF&}ra{\c&HFFFFFF&}
+Dialogue: 0,0:01:58.42,0:01:58.57,VI,,0,0,0,,{\c&H68E9FF&}Cậu{\c&HFFFFFF&}
+Dialogue: 0,0:01:58.57,0:01:58.75,VI,,0,0,0,,{\c&H68E9FF&}ấy{\c&HFFFFFF&} chạy đi gọi
+Dialogue: 0,0:01:58.75,0:01:58.96,VI,,0,0,0,,ấy {\c&H68E9FF&}chạy{\c&HFFFFFF&} đi gọi
+Dialogue: 0,0:01:58.96,0:01:59.10,VI,,0,0,0,,ấy chạy {\c&H68E9FF&}đi{\c&HFFFFFF&} gọi
+Dialogue: 0,0:01:59.10,0:01:59.30,VI,,0,0,0,,ấy chạy đi {\c&H68E9FF&}gọi{\c&HFFFFFF&}
+Dialogue: 0,0:01:59.30,0:01:59.47,VI,,0,0,0,,{\c&H68E9FF&}người{\c&HFFFFFF&} lớn tới từng
+Dialogue: 0,0:01:59.47,0:01:59.65,VI,,0,0,0,,người {\c&H68E9FF&}lớn{\c&HFFFFFF&} tới từng
+Dialogue: 0,0:01:59.65,0:01:59.86,VI,,0,0,0,,người lớn {\c&H68E9FF&}tới{\c&HFFFFFF&} từng
+Dialogue: 0,0:01:59.86,0:02:00.02,VI,,0,0,0,,người lớn tới {\c&H68E9FF&}từng{\c&HFFFFFF&}
+Dialogue: 0,0:02:00.02,0:02:00.19,VI,,0,0,0,,{\c&H68E9FF&}lối{\c&HFFFFFF&} mở Chẳng bao
+Dialogue: 0,0:02:00.19,0:02:00.40,VI,,0,0,0,,lối {\c&H68E9FF&}mở{\c&HFFFFFF&} Chẳng bao
+Dialogue: 0,0:02:00.40,0:02:00.58,VI,,0,0,0,,lối mở {\c&H68E9FF&}Chẳng{\c&HFFFFFF&} bao
+Dialogue: 0,0:02:00.58,0:02:00.74,VI,,0,0,0,,lối mở Chẳng {\c&H68E9FF&}bao{\c&HFFFFFF&}
+Dialogue: 0,0:02:00.74,0:02:01.11,VI,,0,0,0,,{\c&H68E9FF&}lâu{\c&HFFFFFF&} quảng trường đã
+Dialogue: 0,0:02:01.11,0:02:01.39,VI,,0,0,0,,lâu {\c&H68E9FF&}quảng{\c&HFFFFFF&} trường đã
+Dialogue: 0,0:02:01.39,0:02:01.64,VI,,0,0,0,,lâu quảng {\c&H68E9FF&}trường{\c&HFFFFFF&} đã
+Dialogue: 0,0:02:01.64,0:02:01.79,VI,,0,0,0,,lâu quảng trường {\c&H68E9FF&}đã{\c&HFFFFFF&}
+Dialogue: 0,0:02:01.79,0:02:02.03,VI,,0,0,0,,{\c&H68E9FF&}trống{\c&HFFFFFF&}
+Dialogue: 0,0:02:02.03,0:02:02.18,VI,,0,0,0,,{\c&H68E9FF&}Em{\c&HFFFFFF&} Mi bước
+Dialogue: 0,0:02:02.18,0:02:02.35,VI,,0,0,0,,Em {\c&H68E9FF&}Mi{\c&HFFFFFF&} bước
+Dialogue: 0,0:02:02.35,0:02:02.55,VI,,0,0,0,,Em Mi {\c&H68E9FF&}bước{\c&HFFFFFF&}
+Dialogue: 0,0:02:02.55,0:02:02.75,VI,,0,0,0,,{\c&H68E9FF&}ra{\c&HFFFFFF&} sau cùng với
+Dialogue: 0,0:02:02.75,0:02:02.94,VI,,0,0,0,,ra {\c&H68E9FF&}sau{\c&HFFFFFF&} cùng với
+Dialogue: 0,0:02:02.94,0:02:03.11,VI,,0,0,0,,ra sau {\c&H68E9FF&}cùng{\c&HFFFFFF&} với
+Dialogue: 0,0:02:03.11,0:02:03.27,VI,,0,0,0,,ra sau cùng {\c&H68E9FF&}với{\c&HFFFFFF&}
+Dialogue: 0,0:02:03.27,0:02:03.45,VI,,0,0,0,,{\c&H68E9FF&}cây{\c&HFFFFFF&} kẹo bông còn
+Dialogue: 0,0:02:03.45,0:02:03.66,VI,,0,0,0,,cây {\c&H68E9FF&}kẹo{\c&HFFFFFF&} bông còn
+Dialogue: 0,0:02:03.66,0:02:03.83,VI,,0,0,0,,cây kẹo {\c&H68E9FF&}bông{\c&HFFFFFF&} còn
+Dialogue: 0,0:02:03.83,0:02:03.99,VI,,0,0,0,,cây kẹo bông {\c&H68E9FF&}còn{\c&HFFFFFF&}
+Dialogue: 0,0:02:03.99,0:02:04.19,VI,,0,0,0,,{\c&H68E9FF&}nguyên{\c&HFFFFFF&} trên tay
+Dialogue: 0,0:02:04.19,0:02:04.34,VI,,0,0,0,,nguyên {\c&H68E9FF&}trên{\c&HFFFFFF&} tay
+Dialogue: 0,0:02:04.34,0:02:04.70,VI,,0,0,0,,nguyên trên {\c&H68E9FF&}tay{\c&HFFFFFF&}
+Dialogue: 0,0:02:04.70,0:02:04.89,VI,,0,0,0,,{\c&H68E9FF&}Cuối{\c&HFFFFFF&}
+Dialogue: 0,0:02:04.89,0:02:05.27,VI,,0,0,0,,{\c&H68E9FF&}ngày{\c&HFFFFFF&} mọi người đứng
+Dialogue: 0,0:02:05.27,0:02:05.49,VI,,0,0,0,,ngày {\c&H68E9FF&}mọi{\c&HFFFFFF&} người đứng
+Dialogue: 0,0:02:05.49,0:02:05.67,VI,,0,0,0,,ngày mọi {\c&H68E9FF&}người{\c&HFFFFFF&} đứng
+Dialogue: 0,0:02:05.67,0:02:05.85,VI,,0,0,0,,ngày mọi người {\c&H68E9FF&}đứng{\c&HFFFFFF&}
+Dialogue: 0,0:02:05.85,0:02:06.07,VI,,0,0,0,,{\c&H68E9FF&}nhìn{\c&HFFFFFF&} những bức tường
+Dialogue: 0,0:02:06.07,0:02:06.21,VI,,0,0,0,,nhìn {\c&H68E9FF&}những{\c&HFFFFFF&} bức tường
+Dialogue: 0,0:02:06.21,0:02:06.36,VI,,0,0,0,,nhìn những {\c&H68E9FF&}bức{\c&HFFFFFF&} tường
+Dialogue: 0,0:02:06.36,0:02:06.57,VI,,0,0,0,,nhìn những bức {\c&H68E9FF&}tường{\c&HFFFFFF&}
+Dialogue: 0,0:02:06.57,0:02:06.69,VI,,0,0,0,,{\c&H68E9FF&}có{\c&HFFFFFF&} hàng chục cửa
+Dialogue: 0,0:02:06.69,0:02:06.86,VI,,0,0,0,,có {\c&H68E9FF&}hàng{\c&HFFFFFF&} chục cửa
+Dialogue: 0,0:02:06.86,0:02:07.07,VI,,0,0,0,,có hàng {\c&H68E9FF&}chục{\c&HFFFFFF&} cửa
+Dialogue: 0,0:02:07.07,0:02:07.30,VI,,0,0,0,,có hàng chục {\c&H68E9FF&}cửa{\c&HFFFFFF&}
+Dialogue: 0,0:02:07.30,0:02:07.50,VI,,0,0,0,,{\c&H68E9FF&}mở{\c&HFFFFFF&} Chưa ai từng
+Dialogue: 0,0:02:07.50,0:02:07.66,VI,,0,0,0,,mở {\c&H68E9FF&}Chưa{\c&HFFFFFF&} ai từng
+Dialogue: 0,0:02:07.66,0:02:07.81,VI,,0,0,0,,mở Chưa {\c&H68E9FF&}ai{\c&HFFFFFF&} từng
+Dialogue: 0,0:02:07.81,0:02:07.99,VI,,0,0,0,,mở Chưa ai {\c&H68E9FF&}từng{\c&HFFFFFF&}
+Dialogue: 0,0:02:07.99,0:02:08.19,VI,,0,0,0,,{\c&H68E9FF&}nghĩ{\c&HFFFFFF&} một viên phấn
+Dialogue: 0,0:02:08.19,0:02:08.37,VI,,0,0,0,,nghĩ {\c&H68E9FF&}một{\c&HFFFFFF&} viên phấn
+Dialogue: 0,0:02:08.37,0:02:08.59,VI,,0,0,0,,nghĩ một {\c&H68E9FF&}viên{\c&HFFFFFF&} phấn
+Dialogue: 0,0:02:08.59,0:02:08.81,VI,,0,0,0,,nghĩ một viên {\c&H68E9FF&}phấn{\c&HFFFFFF&}
+Dialogue: 0,0:02:08.81,0:02:09.01,VI,,0,0,0,,{\c&H68E9FF&}không{\c&HFFFFFF&} dựng được tường
+Dialogue: 0,0:02:09.01,0:02:09.22,VI,,0,0,0,,không {\c&H68E9FF&}dựng{\c&HFFFFFF&} được tường
+Dialogue: 0,0:02:09.22,0:02:09.38,VI,,0,0,0,,không dựng {\c&H68E9FF&}được{\c&HFFFFFF&} tường
+Dialogue: 0,0:02:09.38,0:02:09.59,VI,,0,0,0,,không dựng được {\c&H68E9FF&}tường{\c&HFFFFFF&}
+Dialogue: 0,0:02:09.59,0:02:09.75,VI,,0,0,0,,{\c&H68E9FF&}lại{\c&HFFFFFF&} có ích đến
+Dialogue: 0,0:02:09.75,0:02:09.88,VI,,0,0,0,,lại {\c&H68E9FF&}có{\c&HFFFFFF&} ích đến
+Dialogue: 0,0:02:09.88,0:02:10.05,VI,,0,0,0,,lại có {\c&H68E9FF&}ích{\c&HFFFFFF&} đến
+Dialogue: 0,0:02:10.05,0:02:10.23,VI,,0,0,0,,lại có ích {\c&H68E9FF&}đến{\c&HFFFFFF&}
+Dialogue: 0,0:02:10.23,0:02:10.64,VI,,0,0,0,,{\c&H68E9FF&}thế{\c&HFFFFFF&}
+Dialogue: 0,0:02:10.64,0:02:10.87,VI,,0,0,0,,{\c&H68E9FF&}Giờ{\c&HFFFFFF&} tiệm phấn
+Dialogue: 0,0:02:10.87,0:02:11.09,VI,,0,0,0,,Giờ {\c&H68E9FF&}tiệm{\c&HFFFFFF&} phấn
+Dialogue: 0,0:02:11.09,0:02:11.31,VI,,0,0,0,,Giờ tiệm {\c&H68E9FF&}phấn{\c&HFFFFFF&}
+Dialogue: 0,0:02:11.31,0:02:11.53,VI,,0,0,0,,{\c&H68E9FF&}bán{\c&HFFFFFF&} mỗi hộp gồm
+Dialogue: 0,0:02:11.53,0:02:11.76,VI,,0,0,0,,bán {\c&H68E9FF&}mỗi{\c&HFFFFFF&} hộp gồm
+Dialogue: 0,0:02:11.76,0:02:11.99,VI,,0,0,0,,bán mỗi {\c&H68E9FF&}hộp{\c&HFFFFFF&} gồm
+Dialogue: 0,0:02:11.99,0:02:12.15,VI,,0,0,0,,bán mỗi hộp {\c&H68E9FF&}gồm{\c&HFFFFFF&}
+Dialogue: 0,0:02:12.15,0:02:12.37,VI,,0,0,0,,{\c&H68E9FF&}mười{\c&HFFFFFF&} cây trắng và
+Dialogue: 0,0:02:12.37,0:02:12.56,VI,,0,0,0,,mười {\c&H68E9FF&}cây{\c&HFFFFFF&} trắng và
+Dialogue: 0,0:02:12.56,0:02:12.85,VI,,0,0,0,,mười cây {\c&H68E9FF&}trắng{\c&HFFFFFF&} và
+Dialogue: 0,0:02:12.85,0:02:13.02,VI,,0,0,0,,mười cây trắng {\c&H68E9FF&}và{\c&HFFFFFF&}
+Dialogue: 0,0:02:13.02,0:02:13.22,VI,,0,0,0,,{\c&H68E9FF&}mười{\c&HFFFFFF&} cây xám
+Dialogue: 0,0:02:13.22,0:02:13.37,VI,,0,0,0,,mười {\c&H68E9FF&}cây{\c&HFFFFFF&} xám
+Dialogue: 0,0:02:13.37,0:02:13.61,VI,,0,0,0,,mười cây {\c&H68E9FF&}xám{\c&HFFFFFF&}
+Dialogue: 0,0:02:13.61,0:02:13.81,VI,,0,0,0,,{\c&H68E9FF&}Ba{\c&HFFFFFF&}
+Dialogue: 0,0:02:13.81,0:02:14.03,VI,,0,0,0,,{\c&H68E9FF&}tôi{\c&HFFFFFF&} treo cái biển
+Dialogue: 0,0:02:14.03,0:02:14.24,VI,,0,0,0,,tôi {\c&H68E9FF&}treo{\c&HFFFFFF&} cái biển
+Dialogue: 0,0:02:14.24,0:02:14.40,VI,,0,0,0,,tôi treo {\c&H68E9FF&}cái{\c&HFFFFFF&} biển
+Dialogue: 0,0:02:14.40,0:02:14.59,VI,,0,0,0,,tôi treo cái {\c&H68E9FF&}biển{\c&HFFFFFF&}
+Dialogue: 0,0:02:14.59,0:02:14.75,VI,,0,0,0,,{\c&H68E9FF&}mới{\c&HFFFFFF&} trước nhà VẼ
+Dialogue: 0,0:02:14.75,0:02:14.97,VI,,0,0,0,,mới {\c&H68E9FF&}trước{\c&HFFFFFF&} nhà VẼ
+Dialogue: 0,0:02:14.97,0:02:15.33,VI,,0,0,0,,mới trước {\c&H68E9FF&}nhà{\c&HFFFFFF&} VẼ
+Dialogue: 0,0:02:15.33,0:02:15.53,VI,,0,0,0,,mới trước nhà {\c&H68E9FF&}VẼ{\c&HFFFFFF&}
+Dialogue: 0,0:02:15.53,0:02:15.77,VI,,0,0,0,,{\c&H68E9FF&}TƯỜNG{\c&HFFFFFF&} VÀ VẼ CỬA
+Dialogue: 0,0:02:15.77,0:02:15.95,VI,,0,0,0,,TƯỜNG {\c&H68E9FF&}VÀ{\c&HFFFFFF&} VẼ CỬA
+Dialogue: 0,0:02:15.95,0:02:16.13,VI,,0,0,0,,TƯỜNG VÀ {\c&H68E9FF&}VẼ{\c&HFFFFFF&} CỬA
+Dialogue: 0,0:02:16.13,0:02:16.46,VI,,0,0,0,,TƯỜNG VÀ VẼ {\c&H68E9FF&}CỬA{\c&HFFFFFF&}
+Dialogue: 0,0:02:16.46,0:02:16.64,VI,,0,0,0,,{\c&H68E9FF&}Còn{\c&HFFFFFF&} Tùng thì cứ
+Dialogue: 0,0:02:16.64,0:02:16.90,VI,,0,0,0,,Còn {\c&H68E9FF&}Tùng{\c&HFFFFFF&} thì cứ
+Dialogue: 0,0:02:16.90,0:02:17.07,VI,,0,0,0,,Còn Tùng {\c&H68E9FF&}thì{\c&HFFFFFF&} cứ
+Dialogue: 0,0:02:17.07,0:02:17.24,VI,,0,0,0,,Còn Tùng thì {\c&H68E9FF&}cứ{\c&HFFFFFF&}
+Dialogue: 0,0:02:17.24,0:02:17.43,VI,,0,0,0,,{\c&H68E9FF&}nhờ{\c&HFFFFFF&} tôi vẽ cửa
+Dialogue: 0,0:02:17.43,0:02:17.62,VI,,0,0,0,,nhờ {\c&H68E9FF&}tôi{\c&HFFFFFF&} vẽ cửa
+Dialogue: 0,0:02:17.62,0:02:17.83,VI,,0,0,0,,nhờ tôi {\c&H68E9FF&}vẽ{\c&HFFFFFF&} cửa
+Dialogue: 0,0:02:17.83,0:02:18.01,VI,,0,0,0,,nhờ tôi vẽ {\c&H68E9FF&}cửa{\c&HFFFFFF&}
+Dialogue: 0,0:02:18.01,0:02:18.16,VI,,0,0,0,,{\c&H68E9FF&}cho{\c&HFFFFFF&} phòng riêng của
+Dialogue: 0,0:02:18.16,0:02:18.37,VI,,0,0,0,,cho {\c&H68E9FF&}phòng{\c&HFFFFFF&} riêng của
+Dialogue: 0,0:02:18.37,0:02:18.55,VI,,0,0,0,,cho phòng {\c&H68E9FF&}riêng{\c&HFFFFFF&} của
+Dialogue: 0,0:02:18.55,0:02:18.69,VI,,0,0,0,,cho phòng riêng {\c&H68E9FF&}của{\c&HFFFFFF&}
+Dialogue: 0,0:02:18.69,0:02:18.85,VI,,0,0,0,,{\c&H68E9FF&}cậu{\c&HFFFFFF&} ấy
+Dialogue: 0,0:02:18.85,0:02:19.03,VI,,0,0,0,,cậu {\c&H68E9FF&}ấy{\c&HFFFFFF&}
+Dialogue: 0,0:02:19.03,0:02:19.25,VI,,0,0,0,,{\c&H68E9FF&}Hóa{\c&HFFFFFF&} ra
+Dialogue: 0,0:02:19.25,0:02:19.47,VI,,0,0,0,,Hóa {\c&H68E9FF&}ra{\c&HFFFFFF&}
+Dialogue: 0,0:02:19.47,0:02:19.75,VI,,0,0,0,,{\c&H68E9FF&}phòng{\c&HFFFFFF&} có bốn bức
+Dialogue: 0,0:02:19.75,0:02:19.88,VI,,0,0,0,,phòng {\c&H68E9FF&}có{\c&HFFFFFF&} bốn bức
+Dialogue: 0,0:02:19.88,0:02:20.07,VI,,0,0,0,,phòng có {\c&H68E9FF&}bốn{\c&HFFFFFF&} bức
+Dialogue: 0,0:02:20.07,0:02:20.22,VI,,0,0,0,,phòng có bốn {\c&H68E9FF&}bức{\c&HFFFFFF&}
+Dialogue: 0,0:02:20.22,0:02:20.46,VI,,0,0,0,,{\c&H68E9FF&}tường{\c&HFFFFFF&} mà không có
+Dialogue: 0,0:02:20.46,0:02:20.62,VI,,0,0,0,,tường {\c&H68E9FF&}mà{\c&HFFFFFF&} không có
+Dialogue: 0,0:02:20.62,0:02:20.79,VI,,0,0,0,,tường mà {\c&H68E9FF&}không{\c&HFFFFFF&} có
+Dialogue: 0,0:02:20.79,0:02:20.96,VI,,0,0,0,,tường mà không {\c&H68E9FF&}có{\c&HFFFFFF&}
+Dialogue: 0,0:02:20.96,0:02:21.18,VI,,0,0,0,,{\c&H68E9FF&}cửa{\c&HFFFFFF&} cũng bất tiện
+Dialogue: 0,0:02:21.18,0:02:21.32,VI,,0,0,0,,cửa {\c&H68E9FF&}cũng{\c&HFFFFFF&} bất tiện
+Dialogue: 0,0:02:21.32,0:02:21.48,VI,,0,0,0,,cửa cũng {\c&H68E9FF&}bất{\c&HFFFFFF&} tiện
+Dialogue: 0,0:02:21.48,0:02:21.68,VI,,0,0,0,,cửa cũng bất {\c&H68E9FF&}tiện{\c&HFFFFFF&}
+Dialogue: 0,0:02:21.68,0:02:21.86,VI,,0,0,0,,{\c&H68E9FF&}lắm{\c&HFFFFFF&}
