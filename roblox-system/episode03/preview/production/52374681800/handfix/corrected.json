@@ -8,15 +8,16 @@
     32
   ],
   "reason": "sole technical repair; actual first/mid/end of native opening showed isolated hand and sleeve. No change to accepted G4 environment, narration, grade or other 42 shots.",
-  "source": "dd4a063873897bf411f9e3e75549acb4eb189e40",
+  "source": "17fa75a4d6f6a6efea49cd516c252f694d000069",
   "repair_run": "52377671202",
   "segments": [
     {
       "name": "S01-00001.mp4",
-      "sha256": "940d2ea55272a28c1532dc0646c179828898ad9d7fd87f6160d182cd5db64193",
-      "source": "dd4a063873897bf411f9e3e75549acb4eb189e40",
+      "sha256": "38eb234387ea2bedb2b47702ca6b8ed69571c04f1db154cb37acaf297e6672f2",
+      "source": "17fa75a4d6f6a6efea49cd516c252f694d000069",
       "lo": 1,
-      "hi": 35
+      "hi": 35,
+      "bodylink": true
     },
     {
       "name": "S01-00036.mp4",
@@ -27,10 +28,11 @@
     },
     {
       "name": "S11-00695.mp4",
-      "sha256": "d5e7640a87d15099f9aaa495b8919a3c7e338bec3eeeffe1ee9476bad3821ba7",
-      "source": "dd4a063873897bf411f9e3e75549acb4eb189e40",
+      "sha256": "ab462df5190aa6e8a54a8313df69fe7e0201a342f48ebb704e440377a81d07bd",
+      "source": "17fa75a4d6f6a6efea49cd516c252f694d000069",
       "lo": 695,
-      "hi": 731
+      "hi": 731,
+      "bodylink": true
     },
     {
       "name": "S11-00732.mp4",
@@ -41,10 +43,11 @@
     },
     {
       "name": "S14-00911.mp4",
-      "sha256": "3e415c03e8190d905c90ea71b2aaeb15c4c392d922c641acb8fad28687ac46a1",
-      "source": "dd4a063873897bf411f9e3e75549acb4eb189e40",
+      "sha256": "3af8f0d10739a7110bd2a144ef7226a3f327e19dba4dd767d6d3496c313592b8",
+      "source": "17fa75a4d6f6a6efea49cd516c252f694d000069",
       "lo": 911,
-      "hi": 945
+      "hi": 945,
+      "bodylink": true
     },
     {
       "name": "S14-00946.mp4",
@@ -62,10 +65,11 @@
     },
     {
       "name": "S32-02311.mp4",
-      "sha256": "6a438f6e0f518cb540cbf0556eec10f497447272e26150ebacadcef5ae664474",
-      "source": "dd4a063873897bf411f9e3e75549acb4eb189e40",
+      "sha256": "da4480597c5f6df646e25cfee8d4685d36800a673a915c6a9d1e1737f81a639e",
+      "source": "17fa75a4d6f6a6efea49cd516c252f694d000069",
       "lo": 2311,
-      "hi": 2341
+      "hi": 2341,
+      "bodylink": true
     },
     {
       "name": "S32-02342.mp4",
@@ -74,5 +78,11 @@
       "lo": 2342,
       "hi": 2372
     }
+  ],
+  "version": 2,
+  "bodylink_run": "52382158463",
+  "source_commits": [
+    "17fa75a4d6f6a6efea49cd516c252f694d000069",
+    "dd4a063873897bf411f9e3e75549acb4eb189e40"
   ]
 }
