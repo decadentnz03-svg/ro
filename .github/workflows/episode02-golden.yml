@@ -1,0 +1,73 @@
+name: EP02 | Empty mountain station golden environment
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/golden_station.py','roblox-system/e2/golden-wood.json','.github/workflows/episode02-golden.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: episode02-golden-environment-v1
+  cancel-in-progress: true
+jobs:
+  review:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [stills, motion]
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '4'
+      KIND: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify shared source, 14 tests, and true narration timing
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          python3 e2/unpack.py
+          python3 -m pip install --break-system-packages -r requirements.txt
+          python3 -m unittest discover -s tests -v
+          python3 e2/clock.py e2/cue
+          test ! -d local/import && test ! -d inputs
+      - name: Blender 4.3.2 with Mesa, ffmpeg
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb ffmpeg fonts-dejavu-core
+          curl -fsSL --retry 4 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir /tmp/e2blender && tar -xJf /tmp/blender.tar.xz -C /tmp/e2blender --strip-components=1
+          /tmp/e2blender/blender --version
+      - name: Render only the first environment, on this runner
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          dest=/tmp/ep02-review
+          mkdir -p "$dest" /tmp/ep02-deliver
+          curl -fsSL --retry 4 https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr -o /tmp/ep02-sky.hdr
+          /tmp/e2blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P e2/golden_station.py -- --mode "$KIND" --sky /tmp/ep02-sky.hdr --out "$dest"
+          if [ "$KIND" = stills ]; then
+            test "$(find "$dest" -maxdepth 1 -name '*.png' | wc -l)" = 6
+            cp "$dest/"*.png /tmp/ep02-deliver/
+          else
+            start=$(python3 -c "import json;print(json.load(open('e2/cue/scale-cue.json'))['start_sec'])")
+            n=$(python3 -c "import json;print(json.load(open('e2/cue/scale-cue.json'))['frames'])")
+            test "$(find "$dest" -maxdepth 1 -name 'f_*.png' | wc -l)" = "$n"
+            ffmpeg -nostdin -v error -y -framerate 24 -start_number 1 -i "$dest/f_%04d.png" -ss "$start" -i e2/ep02-vi.ogg -map 0:v:0 -map 1:a:0 -t "$(awk -v n="$n" 'BEGIN{print n/24}')" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart /tmp/ep02-deliver/ga-deo-may-khong-nguoi.mp4
+            ffprobe -v error -show_streams -of json /tmp/ep02-deliver/*.mp4 > /tmp/ep02-deliver/streams.json
+            python3 -c "import json;s=json.load(open('/tmp/ep02-deliver/streams.json'))['streams'];v=next(i for i in s if i['codec_type']=='video');a=next(i for i in s if i['codec_type']=='audio');assert int(v['nb_frames'])==$n and v['width']==270 and v['height']==480 and a['codec_name']=='aac'"
+          fi
+          cp "$dest/geometry.json" e2/EP02.md /tmp/ep02-deliver/
+          printf '%s\n' "$GITHUB_SHA" >/tmp/ep02-deliver/commit.txt
+          echo "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /tmp/ep02-deliver/run.txt
+          cd /tmp/ep02-deliver && sha256sum * >/tmp/ep02-sha && mv /tmp/ep02-sha checksums.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EP02-environment-golden-${{ matrix.mode }}-${{ github.run_id }}
+          path: /tmp/ep02-deliver/
+          if-no-files-found: error
+          retention-days: 30
