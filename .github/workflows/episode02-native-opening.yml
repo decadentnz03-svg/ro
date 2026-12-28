@@ -1,0 +1,55 @@
+name: EP02 | Share the real native opening while the same full render continues
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/native-opening-request.json']
+permissions: {contents: read, actions: read}
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Assemble completed native production shards, never rerender the scene
+        working-directory: roblox-system
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python3 -m pip install -q --break-system-packages numpy
+          id=$(jq -r .source_full_run e2/native-opening-request.json)
+          sha=$(jq -r .source_commit e2/native-opening-request.json)
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" | jq -e --arg sha "$sha" '.head_sha==$sha and .head_branch=="roblox/episode-02-door"' >/dev/null
+          mkdir -p /tmp/ep02-opening/source /tmp/ep02-opening/out
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts?per_page=100" >/tmp/ep02-opening/artifacts.json
+          for group in 0 1 2 3 4; do
+            artifact=$(jq -er --arg name "EP02-native-set-$group" '.artifacts[]|select(.name==$name and .expired==false)|.id' /tmp/ep02-opening/artifacts.json)
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip" > "/tmp/ep02-opening/$group.zip"
+            unzip -qo "/tmp/ep02-opening/$group.zip" '*.mp4' -d /tmp/ep02-opening/source
+          done
+          python3 e2/unpack.py
+          python3 e2/captions_ass.py e2/cue/words.json /tmp/ep02-opening/captions.ass
+          python3 e2/soft_foley.py /tmp/ep02-opening/foley.wav
+          python3 - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          plan=json.load(open('e2/cue/plan.json'));p=Path('/tmp/ep02-opening/source');parts=[]
+          for i,s in enumerate(plan['shots'][:2],1):
+           n=s['frame_out']-s['frame_in']+1
+           for j in range(1,n+1,36):
+            f=p/f'EP2_S{i:02}-{j:04}.mp4'
+            d=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height,r_frame_rate,nb_frames','-of','json',str(f)]))['streams'][0]
+            assert (d['width'],d['height'],d['r_frame_rate'],int(d['nb_frames']))==(1080,1920,'24/1',min(36,n-j+1));parts.append(f"file '{f}'")
+          assert len(parts)==8 and plan['shots'][1]['frame_out']==253;Path('/tmp/ep02-opening/cut.txt').write_text('\n'.join(parts)+'\n')
+          PY
+          out=/tmp/ep02-opening/out
+          ffmpeg -loglevel error -f concat -safe 0 -i /tmp/ep02-opening/cut.txt -i e2/ep02-vi.ogg -i /tmp/ep02-opening/foley.wav -filter_complex '[1:a][2:a]amix=inputs=2:normalize=0:duration=shortest[a]' -map 0:v -map '[a]' -vf 'ass=/tmp/ep02-opening/captions.ass' -t 10.541667 -frames:v 253 -c:v libx264 -preset veryfast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 128k -metadata:s:a:0 language=vie -movflags +faststart "$out/Canh-cua-nho-duong-mo-dau-1080.mp4"
+          ffprobe -v error -show_streams -show_format -of json "$out"/*.mp4 > "$out/ffprobe.json"
+          python3 -c 'import json;s=json.load(open("/tmp/ep02-opening/out/ffprobe.json"))["streams"];v=next(x for x in s if x["codec_type"]=="video");a=next(x for x in s if x["codec_type"]=="audio");assert (v["width"],v["height"],int(v["nb_frames"]),v["r_frame_rate"])==(1080,1920,253,"24/1") and a["codec_name"]=="aac"'
+          cp e2/native-opening-request.json e2/EP02.md "$out/"
+          printf "https://github.com/%s/actions/runs/%s\n" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" > "$out/run.txt"
+          echo "$GITHUB_SHA" > "$out/commit.txt"
+          cd "$out" && sha256sum *.mp4 > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: 'EP02-actual-native-opening', path: '/tmp/ep02-opening/out', if-no-files-found: error, retention-days: 14}
