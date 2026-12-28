@@ -1,0 +1,76 @@
+{
+  "source": "https://github.com/3rj4n/Wildcraft3s",
+  "commit": "2eaa43c71cfe33105897f6dca8e00e75a55da471",
+  "githubRun": "52341521782",
+  "shots": [
+    {
+      "id": "01-town-avenue",
+      "preset": "city",
+      "frameSeconds": 2.15,
+      "camera": {
+        "eye": [
+          10,
+          8.6,
+          21
+        ],
+        "target": [
+          0,
+          3,
+          -4
+        ]
+      },
+      "objectCount": 16,
+      "triangles": 53210,
+      "width": 1440,
+      "height": 900,
+      "sampledColors": 4625,
+      "sha256": "5df7a59e4e9c8feb484e8002edac86ff301b8c4dd23b91c9398e58a208a0c5b7"
+    },
+    {
+      "id": "02-obby-plaza",
+      "preset": "roblox_obby",
+      "frameSeconds": 1.15,
+      "camera": {
+        "eye": [
+          7.3,
+          4.9,
+          12.4
+        ],
+        "target": [
+          -0.35,
+          1,
+          -1.8
+        ]
+      },
+      "objectCount": 11,
+      "triangles": 6150,
+      "width": 1440,
+      "height": 900,
+      "sampledColors": 3616,
+      "sha256": "91260defb48429983d0a0a469e8d7110f88b17fec917251a84651143b771afd4"
+    },
+    {
+      "id": "03-sunset-valley",
+      "preset": "voxel_sunset_valley",
+      "frameSeconds": 1.7,
+      "camera": {
+        "eye": [
+          3.8,
+          3.6,
+          10.2
+        ],
+        "target": [
+          0,
+          2.25,
+          -4.1
+        ]
+      },
+      "objectCount": 18,
+      "triangles": 6412,
+      "width": 1440,
+      "height": 900,
+      "sampledColors": 2760,
+      "sha256": "f16f84b8d1114ae8b310cb5b4950db2fa436d01fe3afac749877e8838e21c70b"
+    }
+  ]
+}
