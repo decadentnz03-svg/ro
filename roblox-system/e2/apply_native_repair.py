@@ -2,6 +2,8 @@
 import sys,json,hashlib,subprocess,zipfile,os,shutil
 from pathlib import Path
 root,manifest,out=map(Path,sys.argv[1:4]);r=json.loads(manifest.read_text());before={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in root.glob('EP2_*.mp4')};assert len(before)==137
+expected_shots={3}|set(json.loads((Path(__file__).parent/'school-technical-request.json').read_text())['scope'])
+assert {x['shot'] for x in r['repairs']}==expected_shots and len(r['repairs'])==len(expected_shots),('Refuse obsolete partial receipt: missing verified technical fixes',expected_shots)
 plan=json.loads((Path(__file__).parent/'cue/plan.json').read_text());used=set();records=[]
 for fix in r['repairs']:
  assert fix.get('reviewed_by') and fix.get('native_visual_qc')=='PASS' and fix.get('reason') and fix.get('owner_personally_reviewed') is False
