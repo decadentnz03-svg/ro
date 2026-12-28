@@ -3,7 +3,7 @@
   "action": "split",
   "place": "school",
   "camera": "CAM-05",
-  "lens_mm": 28,
+  "lens_mm": 27,
   "foot_ground_error_m": 0.001,
   "bones": [
     "Head",
@@ -35,52 +35,58 @@
     {
       "frame": 238,
       "hero_bounds_xy": [
-        0.152,
-        0.357,
-        0.314,
-        0.488
+        0.12,
+        0.401,
+        0.298,
+        0.538
       ],
-      "ray_front_m": 18.347,
-      "ray_object": "Nền nhân vật",
+      "ray_front_m": 31.323,
+      "ray_object": "Nguồn CC BY row • facade14Low.Ready.085_3",
       "torso_uv": [
-        0.229,
-        0.431
+        0.232,
+        0.46
       ],
       "feet_m": 0.001
     },
     {
       "frame": 302,
       "hero_bounds_xy": [
-        0.128,
-        0.345,
-        0.302,
-        0.485
+        0.094,
+        0.391,
+        0.286,
+        0.539
       ],
-      "ray_front_m": 18.756,
-      "ray_object": "Nền nhân vật",
+      "ray_front_m": 31.087,
+      "ray_object": "Nguồn CC BY row • facade14Low.Ready.085_3",
       "torso_uv": [
-        0.21,
-        0.426
+        0.213,
+        0.457
       ],
       "feet_m": 0.001
     },
     {
       "frame": 367,
       "hero_bounds_xy": [
-        0.105,
-        0.334,
-        0.29,
-        0.484
+        0.068,
+        0.383,
+        0.272,
+        0.542
       ],
-      "ray_front_m": 8.282,
+      "ray_front_m": 6.337,
       "ray_object": "Tường phấn hai mét.001",
       "torso_uv": [
-        0.192,
-        0.421
+        0.195,
+        0.455
       ],
       "feet_m": 0.001
     }
   ],
+  "cam_eye_z_range_m": [
+    1.93,
+    1.86
+  ],
+  "fov_vertical_degrees": 67.38,
+  "dof": false,
   "visual_review": "required: ray checks do not establish artistic approval",
   "rendered": [
     238,
@@ -88,8 +94,8 @@
     368
   ],
   "hashes": {
-    "238": "aecb322bcaf4de081ff8e528a14117fc892dace399837f8fdef0bf602b7fda3e",
-    "303": "9a614237a14e23ca0fa5bc22e461c9087fdbb2acafa917018f2bb441f0449e53",
-    "368": "e10503453a504307b08a5212d19c0045ca9a6f7fb9d76b827b899c854d9570a4"
+    "238": "a2a0a3958782b4d691e940e31050e795e701c298c846a972da796bc070d0f829",
+    "303": "c16a5ae49cab53e3206849092e9d058b194abd987d3105953158a2909f227baa",
+    "368": "755e6c46e1da68929e272a8799b7c6944a18dbaeada5fb56274efdcd2224c719"
   }
 }

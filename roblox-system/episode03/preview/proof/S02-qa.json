@@ -3,7 +3,7 @@
   "action": "grow",
   "place": "shop",
   "camera": "CAM-02",
-  "lens_mm": 30,
+  "lens_mm": 28,
   "foot_ground_error_m": 0.001,
   "bones": [
     "Head",
@@ -38,52 +38,58 @@
     {
       "frame": 72,
       "hero_bounds_xy": [
-        0.139,
-        0.708,
-        0.259,
-        0.779
+        0.164,
+        0.694,
+        0.261,
+        0.746
       ],
-      "ray_front_m": 3.31,
+      "ray_front_m": 3.302,
       "ray_object": "LINH torse",
       "torso_uv": [
-        0.361,
-        0.6
+        0.37,
+        0.58
       ],
       "feet_m": 0.001
     },
     {
       "frame": 99,
       "hero_bounds_xy": [
-        0.215,
-        0.674,
-        0.233,
-        0.635
+        0.226,
+        0.678,
+        0.255,
+        0.658
       ],
-      "ray_front_m": 3.866,
+      "ray_front_m": 3.754,
       "ray_object": "LINH tay áo.001",
       "torso_uv": [
-        0.394,
-        0.503
+        0.404,
+        0.525
       ],
       "feet_m": 0.001
     },
     {
       "frame": 127,
       "hero_bounds_xy": [
-        0.276,
-        0.652,
-        0.24,
-        0.562
+        0.273,
+        0.664,
+        0.248,
+        0.591
       ],
-      "ray_front_m": 4.946,
-      "ray_object": "LINH lọn",
+      "ray_front_m": 4.445,
+      "ray_object": "LINH torse",
       "torso_uv": [
-        0.423,
-        0.456
+        0.428,
+        0.48
       ],
       "feet_m": 0.001
     }
   ],
+  "cam_eye_z_range_m": [
+    1.38,
+    1.93
+  ],
+  "fov_vertical_degrees": 65.47,
+  "dof": false,
   "visual_review": "required: ray checks do not establish artistic approval",
   "rendered": [
     72,
@@ -91,8 +97,8 @@
     128
   ],
   "hashes": {
-    "72": "0d2e84a8b3f40a2f70a08377c3d294a2097fbb3f8b35e42fefa04a2c2e74213a",
-    "100": "b6240c2a19cbb4e4895e029bad6b93931570f781f196113abf21cd9a06281619",
-    "128": "6de3a938a3fd28c56229abcbeeb08d91d07b988231b18106d2ee089123a528f7"
+    "72": "4ae0956d505836ee3db3912da93f9cb05a2ee4933a6dccc37d3bceaef8a6de8d",
+    "100": "f9f2ee16c9ab62500ff909ae018aeb1856ae74939771837d9bce681158cc83e8",
+    "128": "968bcf758b33e1f8455df952e5694f0961fdd889fa93f2af3c304c1f9e8788ec"
   }
 }
