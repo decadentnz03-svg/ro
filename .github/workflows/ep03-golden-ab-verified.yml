@@ -1,0 +1,25 @@
+name: EP03 • đối chứng 5 lớp vật liệu bằng số đo
+on:
+  push:
+    branches: [roblox/episode-03-chalk]
+    paths: ['roblox-system/episode03/diagnostics/ab_request.json']
+permissions: {contents: read}
+env: {LIBGL_ALWAYS_SOFTWARE: '1', OMP_NUM_THREADS: '4'}
+jobs:
+  measure:
+    timeout-minutes: 50
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Đo MAE màu giữa năm lần render thật trên cùng góc
+        working-directory: roblox-system
+        run: |
+          python3 episode03/golden/fetch_materials.py
+          for v in clay base light material grade; do
+            /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/diagnostics/actual_ab.py -- "$v" /tmp/art-diagnostics
+          done
+          python3 episode03/diagnostics/report.py /tmp/art-diagnostics /tmp/private-results
+      - uses: actions/upload-artifact@v4
+        with: {name: golden-g4-surface-mae, path: /tmp/private-results, if-no-files-found: error}
