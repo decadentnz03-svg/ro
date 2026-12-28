@@ -1,0 +1,101 @@
+{
+  "shot": "S13",
+  "action": "joke",
+  "place": "class",
+  "camera": "CAM-13",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "TÙNG",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    861,
+    910
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 861,
+      "hero_bounds_xy": [
+        0.221,
+        0.773,
+        0.15,
+        0.656
+      ],
+      "ray_front_m": 3.53,
+      "ray_object": "TÙNG torse",
+      "torso_uv": [
+        0.437,
+        0.493
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 885,
+      "hero_bounds_xy": [
+        0.194,
+        0.782,
+        0.123,
+        0.664
+      ],
+      "ray_front_m": 3.304,
+      "ray_object": "TÙNG torse",
+      "torso_uv": [
+        0.426,
+        0.491
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 909,
+      "hero_bounds_xy": [
+        0.169,
+        0.796,
+        0.092,
+        0.673
+      ],
+      "ray_front_m": 3.074,
+      "ray_object": "TÙNG torse",
+      "torso_uv": [
+        0.418,
+        0.487
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.63,
+    1.63
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    861,
+    885,
+    910
+  ],
+  "hashes": {
+    "861": "dc8d6a81c0cb85955e1cc4d155cea23aa775c7dcaebb5c090990920225f79483",
+    "885": "6e05d0939a168f989dd866c2effb3b1fb7a7ac5ece9239ef39abb4ea50288c83",
+    "910": "0b804ac62c785f550c486c4f74e72052e3aa1c04cf864d2c2361ad793cf9f771"
+  }
+}

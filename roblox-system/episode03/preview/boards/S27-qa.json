@@ -1,0 +1,104 @@
+{
+  "shot": "S27",
+  "action": "crowd",
+  "place": "maze",
+  "camera": "CAM-27",
+  "lens_mm": 30,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "BA",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1923,
+    1993
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1923,
+      "hero_bounds_xy": [
+        0.165,
+        0.395,
+        0.305,
+        0.564
+      ],
+      "ray_front_m": 7.476,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.277,
+        0.47
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1957,
+      "hero_bounds_xy": [
+        0.11,
+        0.353,
+        0.294,
+        0.568
+      ],
+      "ray_front_m": 7.064,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.228,
+        0.469
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1992,
+      "hero_bounds_xy": [
+        0.05,
+        0.309,
+        0.282,
+        0.573
+      ],
+      "ray_front_m": 6.648,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        0.176,
+        0.468
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.93,
+    1.82
+  ],
+  "fov_vertical_degrees": 61.93,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1923,
+    1958,
+    1993
+  ],
+  "hashes": {
+    "1923": "1a60d5bc3d830fe63c7c3acdfa13d98f14d7dee84721b1177c1029d16af0f86b",
+    "1958": "36619481f855dbd71a020fc4a8c73a86ceba0ca821c317a8141e38f3c06f7198",
+    "1993": "978558a3e09a6572e24941e5254bead1f3303466a545eaf5589de08ab757cb1e"
+  }
+}

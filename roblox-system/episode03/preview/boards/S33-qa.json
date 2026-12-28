@@ -1,0 +1,104 @@
+{
+  "shot": "S33",
+  "action": "crack",
+  "place": "maze",
+  "camera": "CAM-33",
+  "lens_mm": 32,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    2373,
+    2430
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 2373,
+      "hero_bounds_xy": [
+        0.104,
+        0.482,
+        0.312,
+        0.649
+      ],
+      "ray_front_m": 6.059,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.241,
+        0.536
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2401,
+      "hero_bounds_xy": [
+        0.079,
+        0.475,
+        0.289,
+        0.642
+      ],
+      "ray_front_m": 5.844,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.225,
+        0.523
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2429,
+      "hero_bounds_xy": [
+        0.057,
+        0.472,
+        0.265,
+        0.634
+      ],
+      "ray_front_m": 5.641,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.212,
+        0.511
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.22,
+    1.28
+  ],
+  "fov_vertical_degrees": 58.72,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    2373,
+    2401,
+    2430
+  ],
+  "hashes": {
+    "2373": "0ade79bf25710a0b5d433d0de7e8927412f7283a422237b2285979eb15961b3f",
+    "2401": "b065504da89ca9d26e56e3d84e5f847e0f3b62fbd353769a660431efdbeab1de",
+    "2430": "8690155dc1e88962bee8fe2e2ca2b9ada43bf819002da9719cecdf45e3274996"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "shot": "S14",
+  "action": "draw_gray",
+  "place": "school",
+  "camera": "CAM-14",
+  "lens_mm": 31,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    911,
+    1015
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 911,
+      "hero_bounds_xy": [
+        0.144,
+        0.45,
+        0.317,
+        0.591
+      ],
+      "ray_front_m": 20.318,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.251,
+        0.501
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 962,
+      "hero_bounds_xy": [
+        0.119,
+        0.439,
+        0.308,
+        0.594
+      ],
+      "ray_front_m": 20.519,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.231,
+        0.501
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1014,
+      "hero_bounds_xy": [
+        0.094,
+        0.43,
+        0.298,
+        0.598
+      ],
+      "ray_front_m": 20.738,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.213,
+        0.5
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.85,
+    1.78
+  ],
+  "fov_vertical_degrees": 60.28,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    911,
+    963,
+    1015
+  ],
+  "hashes": {
+    "911": "58ba5f7bd790ccddaa023c963b8b330f424debd6aa05219dfc0bf903052a03f2",
+    "963": "5763885dd4cc7adac97a35a80dcd7dd5310d222f8035b7d968938f273b17e8d5",
+    "1015": "d99856e448e6cd10a02715c223977e81004122851354cabd8dd6356c9bddf763"
+  }
+}

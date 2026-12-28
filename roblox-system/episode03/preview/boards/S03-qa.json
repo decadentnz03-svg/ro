@@ -1,0 +1,104 @@
+{
+  "shot": "S03",
+  "action": "garden",
+  "place": "garden",
+  "camera": "CAM-03",
+  "lens_mm": 31,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "MẸ",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    129,
+    193
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 129,
+      "hero_bounds_xy": [
+        0.144,
+        0.45,
+        0.316,
+        0.59
+      ],
+      "ray_front_m": 10.94,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.251,
+        0.5
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 160,
+      "hero_bounds_xy": [
+        0.119,
+        0.439,
+        0.307,
+        0.593
+      ],
+      "ray_front_m": 10.62,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.232,
+        0.499
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 192,
+      "hero_bounds_xy": [
+        0.094,
+        0.43,
+        0.297,
+        0.597
+      ],
+      "ray_front_m": 6.342,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.213,
+        0.499
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.85,
+    1.78
+  ],
+  "fov_vertical_degrees": 60.28,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    129,
+    161,
+    193
+  ],
+  "hashes": {
+    "129": "50765f6723e177d4f731aaf8267009fa949e482b3ffad106e93d39aaac3ae5b2",
+    "161": "5666743d3a2a4a396f22149c502f6974604acd3fb44bcb1d844e3a28a94246e8",
+    "193": "ccb998e5cc822a7507a2bf8eaab8cfc9b17b6edf619e03ca8044ab393ca64bf7"
+  }
+}

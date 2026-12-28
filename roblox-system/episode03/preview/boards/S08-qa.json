@@ -1,0 +1,104 @@
+{
+  "shot": "S08",
+  "action": "box",
+  "place": "shop",
+  "camera": "CAM-08",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "TÙNG",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    503,
+    588
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 503,
+      "hero_bounds_xy": [
+        0.221,
+        0.779,
+        0.147,
+        0.654
+      ],
+      "ray_front_m": 3.53,
+      "ray_object": "TÙNG torse",
+      "torso_uv": [
+        0.437,
+        0.491
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 545,
+      "hero_bounds_xy": [
+        0.194,
+        0.789,
+        0.121,
+        0.662
+      ],
+      "ray_front_m": 3.304,
+      "ray_object": "TÙNG torse",
+      "torso_uv": [
+        0.426,
+        0.489
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 587,
+      "hero_bounds_xy": [
+        0.169,
+        0.804,
+        0.089,
+        0.671
+      ],
+      "ray_front_m": 3.074,
+      "ray_object": "TÙNG torse",
+      "torso_uv": [
+        0.418,
+        0.485
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.63,
+    1.63
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    503,
+    545,
+    588
+  ],
+  "hashes": {
+    "503": "33d514a43faa5da378f6edd64301bd1eb94be5d99b8e8b8455fd5496a417f835",
+    "545": "70ddec268302743e84112ac8fb675ae582756dff9ab7303dde739d34925cd642",
+    "588": "8c1440a731a60fd8ca0b4251d8f5dc826839c1611cd37de3deb254aca28174fd"
+  }
+}

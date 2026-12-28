@@ -1,0 +1,104 @@
+{
+  "shot": "S34",
+  "action": "open",
+  "place": "maze",
+  "camera": "CAM-34",
+  "lens_mm": 28,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    2431,
+    2528
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 2431,
+      "hero_bounds_xy": [
+        0.164,
+        0.694,
+        0.261,
+        0.746
+      ],
+      "ray_front_m": 3.302,
+      "ray_object": "LINH torse",
+      "torso_uv": [
+        0.37,
+        0.58
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2479,
+      "hero_bounds_xy": [
+        0.228,
+        0.677,
+        0.254,
+        0.656
+      ],
+      "ray_front_m": 3.738,
+      "ray_object": "LINH tay áo.001",
+      "torso_uv": [
+        0.405,
+        0.523
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2527,
+      "hero_bounds_xy": [
+        0.273,
+        0.664,
+        0.248,
+        0.591
+      ],
+      "ray_front_m": 4.445,
+      "ray_object": "LINH torse",
+      "torso_uv": [
+        0.428,
+        0.48
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.38,
+    1.93
+  ],
+  "fov_vertical_degrees": 65.47,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    2431,
+    2479,
+    2528
+  ],
+  "hashes": {
+    "2431": "42b2aae9d9584086a81f84f5a3bf81ba8c4334cfd7d53e171078f903104025cc",
+    "2479": "2dc554c7b00fa3af18d9bc979f07b3f92e9a871784a1f376aea636d86962d012",
+    "2528": "a666074e465f9583b7b0e4e7939fe2f249672e853886e191fb50ed1b4ca4a74e"
+  }
+}

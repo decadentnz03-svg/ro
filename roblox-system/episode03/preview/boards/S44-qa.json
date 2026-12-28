@@ -1,0 +1,104 @@
+{
+  "shot": "S44",
+  "action": "newsign",
+  "place": "shop",
+  "camera": "CAM-44",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "BA",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    3208,
+    3275
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 3208,
+      "hero_bounds_xy": [
+        0.221,
+        0.685,
+        0.016,
+        0.45
+      ],
+      "ray_front_m": 9.171,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.404,
+        0.3
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 3241,
+      "hero_bounds_xy": [
+        0.229,
+        0.725,
+        -0.03,
+        0.439
+      ],
+      "ray_front_m": 8.391,
+      "ray_object": "Mảng bảng in",
+      "torso_uv": [
+        0.427,
+        0.278
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 3274,
+      "hero_bounds_xy": [
+        0.243,
+        0.774,
+        -0.081,
+        0.427
+      ],
+      "ray_front_m": 8.111,
+      "ray_object": "Mảng bảng in",
+      "torso_uv": [
+        0.458,
+        0.255
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.86,
+    1.9
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    3208,
+    3241,
+    3275
+  ],
+  "hashes": {
+    "3208": "3020b1de18b2e8d8da3827eafd30d1a0f80dc874ab0c9bb2becdb8796c42a2d4",
+    "3241": "97ff2500b4627da314c179125220ca93fd6646fea8275cf37c7745c1f38dc3f1",
+    "3275": "c38e64c1c1d956f52ae2670c2b7a5b265759bc258c0afba3aa3fe4609fb5a8b3"
+  }
+}

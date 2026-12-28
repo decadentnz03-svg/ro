@@ -1,0 +1,104 @@
+{
+  "shot": "S25",
+  "action": "lost",
+  "place": "maze",
+  "camera": "CAM-25",
+  "lens_mm": 27,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "BA",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1739,
+    1864
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1739,
+      "hero_bounds_xy": [
+        0.111,
+        0.357,
+        0.296,
+        0.552
+      ],
+      "ray_front_m": 6.967,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        0.232,
+        0.459
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1801,
+      "hero_bounds_xy": [
+        0.084,
+        0.346,
+        0.283,
+        0.554
+      ],
+      "ray_front_m": 6.649,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        0.213,
+        0.456
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1863,
+      "hero_bounds_xy": [
+        0.057,
+        0.336,
+        0.269,
+        0.557
+      ],
+      "ray_front_m": 6.337,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        0.195,
+        0.454
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.93,
+    1.86
+  ],
+  "fov_vertical_degrees": 67.38,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1739,
+    1801,
+    1864
+  ],
+  "hashes": {
+    "1739": "e08516882280eafd93b7c3a8bf3631d08f413ccb1e4623dd2e4e0b96815589e6",
+    "1801": "adcbbf6b6487d8d6207187dd228a8aa4e23aa4ac94b3fdecc8251d088a3ac251",
+    "1864": "da6b3d33e1709b66920c8f56ed0346d2182640acfc90cd429d12050c2e1a8dcc"
+  }
+}

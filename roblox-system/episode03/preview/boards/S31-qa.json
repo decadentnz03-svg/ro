@@ -1,0 +1,104 @@
+{
+  "shot": "S31",
+  "action": "lookline",
+  "place": "maze",
+  "camera": "CAM-31",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    2202,
+    2310
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 2202,
+      "hero_bounds_xy": [
+        -0.704,
+        0.116,
+        0.181,
+        1.002
+      ],
+      "ray_front_m": 7.997,
+      "ray_object": "Nền nhân vật",
+      "torso_uv": [
+        -0.453,
+        0.705
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2255,
+      "hero_bounds_xy": [
+        -0.803,
+        0.092,
+        0.166,
+        1.065
+      ],
+      "ray_front_m": 7.725,
+      "ray_object": "Nền nhân vật",
+      "torso_uv": [
+        -0.528,
+        0.735
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2309,
+      "hero_bounds_xy": [
+        -0.915,
+        0.068,
+        0.148,
+        1.143
+      ],
+      "ray_front_m": 7.428,
+      "ray_object": "Nền nhân vật",
+      "torso_uv": [
+        -0.611,
+        0.772
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.04,
+    0.91
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    2202,
+    2256,
+    2310
+  ],
+  "hashes": {
+    "2202": "cb13f83a0f547b8b642e3030fcd9542ffee133e490401f3956f59aa09d3731bc",
+    "2256": "1fedd5b7eb0fe8e9ec0af2c34304eb1266348862ae64e47b33ca2a478be10c02",
+    "2310": "c67d039afbfa905e4e46da5b6f2c661ff27d62a2b704d20c0e88dd81d82e005c"
+  }
+}

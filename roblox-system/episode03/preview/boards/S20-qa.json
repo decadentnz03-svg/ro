@@ -1,0 +1,104 @@
+{
+  "shot": "S20",
+  "action": "mark",
+  "place": "road",
+  "camera": "CAM-20",
+  "lens_mm": 31,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "BA",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1397,
+    1448
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1397,
+      "hero_bounds_xy": [
+        0.136,
+        0.466,
+        0.315,
+        0.612
+      ],
+      "ray_front_m": 10.94,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.251,
+        0.5
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1422,
+      "hero_bounds_xy": [
+        0.11,
+        0.455,
+        0.305,
+        0.616
+      ],
+      "ray_front_m": 10.612,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.231,
+        0.499
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1447,
+      "hero_bounds_xy": [
+        0.084,
+        0.447,
+        0.295,
+        0.621
+      ],
+      "ray_front_m": 9.673,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.213,
+        0.499
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.85,
+    1.78
+  ],
+  "fov_vertical_degrees": 60.28,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1397,
+    1422,
+    1448
+  ],
+  "hashes": {
+    "1397": "23f53a016b705fbece0ec9221aee352232ed3100bf4d65d49a376cb16d90655f",
+    "1422": "22ac89f7b30d0470bf62f6ca8d37ac76bef3328de26a9f6f860b1d0f938bff70",
+    "1448": "f1920a5afc95c131aae064f64783214a6bde02b80c40f55cf0a3557f48fee289"
+  }
+}

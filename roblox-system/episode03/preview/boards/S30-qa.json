@@ -1,0 +1,104 @@
+{
+  "shot": "S30",
+  "action": "kite",
+  "place": "fair",
+  "camera": "CAM-30",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    2090,
+    2201
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 2090,
+      "hero_bounds_xy": [
+        -0.37,
+        0.243,
+        -0.489,
+        0.18
+      ],
+      "ray_front_m": 31.986,
+      "ray_object": "Nguồn CC BY row • facade14Low.Ready.085_3",
+      "torso_uv": [
+        -0.037,
+        0.001
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2145,
+      "hero_bounds_xy": [
+        -0.559,
+        0.146,
+        -0.631,
+        0.124
+      ],
+      "ray_front_m": null,
+      "ray_object": null,
+      "torso_uv": [
+        -0.159,
+        -0.069
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2200,
+      "hero_bounds_xy": [
+        -0.791,
+        0.032,
+        -0.804,
+        0.069
+      ],
+      "ray_front_m": null,
+      "ray_object": null,
+      "torso_uv": [
+        -0.302,
+        -0.15
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.78,
+    2.04
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    2090,
+    2145,
+    2201
+  ],
+  "hashes": {
+    "2090": "dab62e6de679466627a8fda0925294cd24fa940e51e453daf42f743c359eae15",
+    "2145": "9f79990ec09bb8dc5583a4930bbad17fcfaca0f7ab1ef02fd17d4a8ad617bfcf",
+    "2201": "368571d861b11f86e1e6cb5103ef8bce074a8d92c477e62bdd18f0433ed0ae86"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "shot": "S17",
+  "action": "shrug",
+  "place": "school",
+  "camera": "CAM-17",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1151,
+    1180
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1151,
+      "hero_bounds_xy": [
+        0.221,
+        0.679,
+        0.15,
+        0.654
+      ],
+      "ray_front_m": 3.53,
+      "ray_object": "LINH torse",
+      "torso_uv": [
+        0.437,
+        0.493
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1165,
+      "hero_bounds_xy": [
+        0.194,
+        0.686,
+        0.123,
+        0.661
+      ],
+      "ray_front_m": 3.268,
+      "ray_object": "LINH tay áo.001",
+      "torso_uv": [
+        0.426,
+        0.491
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1179,
+      "hero_bounds_xy": [
+        0.169,
+        0.698,
+        0.092,
+        0.668
+      ],
+      "ray_front_m": 3.074,
+      "ray_object": "LINH torse",
+      "torso_uv": [
+        0.418,
+        0.487
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.63,
+    1.63
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1151,
+    1165,
+    1180
+  ],
+  "hashes": {
+    "1151": "29767dccba3b219e7bc4c40a66dde0719ee22c4566551fa4f83fc135ea9e7556",
+    "1165": "15615180f16f3f487f9257a8d7acb03b776d93defe21c58fc3cb2012115bf43f",
+    "1180": "98d70d868ace71427a5c3e318668fe4eb119bbf5cda253c4b9dbcd86076c2e63"
+  }
+}

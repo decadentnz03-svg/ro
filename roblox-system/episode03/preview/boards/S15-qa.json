@@ -1,0 +1,101 @@
+{
+  "shot": "S15",
+  "action": "crack",
+  "place": "school",
+  "camera": "CAM-15",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1016,
+    1065
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1016,
+      "hero_bounds_xy": [
+        -0.705,
+        0.116,
+        0.184,
+        1.006
+      ],
+      "ray_front_m": 3.218,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        -0.454,
+        0.708
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1040,
+      "hero_bounds_xy": [
+        -0.805,
+        0.09,
+        0.169,
+        1.07
+      ],
+      "ray_front_m": 3.059,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        -0.53,
+        0.739
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1064,
+      "hero_bounds_xy": [
+        -0.915,
+        0.068,
+        0.152,
+        1.147
+      ],
+      "ray_front_m": 2.906,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        -0.611,
+        0.775
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.04,
+    0.91
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1016,
+    1040,
+    1065
+  ],
+  "hashes": {
+    "1016": "8ec6001388808acdeb8a74790b9d682dc3ff66cc900581b9f7cf284e486843bd",
+    "1040": "61e3b5553f25854351fca7db461b677000fc764326f0e8910676c3bf575b414d",
+    "1065": "7af305bea139567677fa3e37e468ebc675e56dadbf376d998d38495e808d194e"
+  }
+}

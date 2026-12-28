@@ -1,0 +1,101 @@
+{
+  "shot": "S05",
+  "action": "split",
+  "place": "school",
+  "camera": "CAM-05",
+  "lens_mm": 27,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "CÔ",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    238,
+    368
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 238,
+      "hero_bounds_xy": [
+        0.12,
+        0.401,
+        0.298,
+        0.538
+      ],
+      "ray_front_m": 31.323,
+      "ray_object": "Nguồn CC BY row • facade14Low.Ready.085_3",
+      "torso_uv": [
+        0.232,
+        0.46
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 302,
+      "hero_bounds_xy": [
+        0.094,
+        0.391,
+        0.286,
+        0.539
+      ],
+      "ray_front_m": 31.087,
+      "ray_object": "Nguồn CC BY row • facade14Low.Ready.085_3",
+      "torso_uv": [
+        0.213,
+        0.457
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 367,
+      "hero_bounds_xy": [
+        0.068,
+        0.383,
+        0.272,
+        0.542
+      ],
+      "ray_front_m": 6.337,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        0.195,
+        0.455
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.93,
+    1.86
+  ],
+  "fov_vertical_degrees": 67.38,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    238,
+    303,
+    368
+  ],
+  "hashes": {
+    "238": "e0c03dcc6238ea2394e4ef4ed2ecdcbab0f8a71345aa3d65a624b1b87e1d7a58",
+    "303": "0be10b7ad5a06dd148705718b924d140fd262d5f47cc2163f2c2ffa655002d89",
+    "368": "c20050a0f3059a97d498c897e745c79719af0e820b3b519d854fb43af415dd2d"
+  }
+}

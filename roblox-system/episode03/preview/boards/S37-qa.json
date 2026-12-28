@@ -1,0 +1,104 @@
+{
+  "shot": "S37",
+  "action": "run",
+  "place": "road",
+  "camera": "CAM-37",
+  "lens_mm": 31,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    2601,
+    2703
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 2601,
+      "hero_bounds_xy": [
+        0.178,
+        0.329,
+        0.316,
+        0.586
+      ],
+      "ray_front_m": 10.94,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.251,
+        0.5
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2651,
+      "hero_bounds_xy": [
+        0.228,
+        0.41,
+        0.283,
+        0.589
+      ],
+      "ray_front_m": 10.617,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.313,
+        0.493
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2702,
+      "hero_bounds_xy": [
+        0.302,
+        0.534,
+        0.238,
+        0.595
+      ],
+      "ray_front_m": 4.529,
+      "ray_object": "LINH tay áo.001",
+      "torso_uv": [
+        0.409,
+        0.483
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.85,
+    1.78
+  ],
+  "fov_vertical_degrees": 60.28,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    2601,
+    2652,
+    2703
+  ],
+  "hashes": {
+    "2601": "d7953d5ea755c505e7eac6b7a2740188da2318ad1f9764593237d0126f76ed7c",
+    "2652": "9b3485334f3168966045ad0ca681e257603106675b8322ff388cee772fda6603",
+    "2703": "b07419d704f855807288914cd5ce47cf9e66f162787fd1f2d98a5e95c7861d0d"
+  }
+}

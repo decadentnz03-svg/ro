@@ -1,0 +1,104 @@
+{
+  "shot": "S11",
+  "action": "gray",
+  "place": "road",
+  "camera": "CAM-11",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    695,
+    768
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 695,
+      "hero_bounds_xy": [
+        -1.186,
+        0.047,
+        0.258,
+        1.648
+      ],
+      "ray_front_m": 3.016,
+      "ray_object": "Nền nhân vật",
+      "torso_uv": [
+        -0.814,
+        1.034
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 731,
+      "hero_bounds_xy": [
+        -1.47,
+        -0.055,
+        0.235,
+        1.794
+      ],
+      "ray_front_m": 2.216,
+      "ray_object": "Bàn tay cầm phấn",
+      "torso_uv": [
+        -1.014,
+        1.087
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 767,
+      "hero_bounds_xy": [
+        -1.83,
+        -0.163,
+        0.209,
+        1.984
+      ],
+      "ray_front_m": 2.762,
+      "ray_object": "Nền nhân vật",
+      "torso_uv": [
+        -1.245,
+        1.152
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    0.79,
+    0.69
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    695,
+    731,
+    768
+  ],
+  "hashes": {
+    "695": "3d8989bf64c4afa11af434b1ee66bab50cb3ce38072a28cefba666d5841b29a3",
+    "731": "814c4af07528395b4b9666d6f00909ec15e53fb260d1e7fe7606aa2961e71a5c",
+    "768": "44c37e3459d050fff5cf2fca342944c2806c3074aeca1df568de437df042dc1a"
+  }
+}

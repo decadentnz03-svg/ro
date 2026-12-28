@@ -1,0 +1,101 @@
+{
+  "shot": "S45",
+  "action": "door",
+  "place": "class",
+  "camera": "CAM-45",
+  "lens_mm": 31,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "TÙNG",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    3276,
+    3337
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 3276,
+      "hero_bounds_xy": [
+        0.144,
+        0.366,
+        0.317,
+        0.587
+      ],
+      "ray_front_m": 20.318,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.251,
+        0.501
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 3306,
+      "hero_bounds_xy": [
+        0.119,
+        0.353,
+        0.308,
+        0.589
+      ],
+      "ray_front_m": 20.522,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.231,
+        0.501
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 3336,
+      "hero_bounds_xy": [
+        0.094,
+        0.342,
+        0.298,
+        0.593
+      ],
+      "ray_front_m": 20.738,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.213,
+        0.5
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.85,
+    1.78
+  ],
+  "fov_vertical_degrees": 60.28,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    3276,
+    3306,
+    3337
+  ],
+  "hashes": {
+    "3276": "37708ce8102ec8999f5680d16d57d2066088a54c91e4c370238392f9fd55a702",
+    "3306": "7c89065ad08470c00dee761e47c6e57c0a158ff886257bc2ed39eb5702a3f30e",
+    "3337": "8482ea075217dd091b7c3571527972b87a6b7c4392cd2548642d32f25b5c8c4e"
+  }
+}

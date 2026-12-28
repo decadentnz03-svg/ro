@@ -1,0 +1,104 @@
+{
+  "shot": "S29",
+  "action": "call",
+  "place": "maze",
+  "camera": "CAM-29",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "CHÚ",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    2051,
+    2089
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 2051,
+      "hero_bounds_xy": [
+        0.204,
+        0.8,
+        0.143,
+        0.696
+      ],
+      "ray_front_m": 3.501,
+      "ray_object": "CHÚ torse",
+      "torso_uv": [
+        0.437,
+        0.491
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2069,
+      "hero_bounds_xy": [
+        0.177,
+        0.812,
+        0.117,
+        0.707
+      ],
+      "ray_front_m": 3.283,
+      "ray_object": "CHÚ torse",
+      "torso_uv": [
+        0.426,
+        0.489
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2088,
+      "hero_bounds_xy": [
+        0.149,
+        0.827,
+        0.084,
+        0.72
+      ],
+      "ray_front_m": 3.044,
+      "ray_object": "CHÚ torse",
+      "torso_uv": [
+        0.418,
+        0.485
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.63,
+    1.63
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    2051,
+    2070,
+    2089
+  ],
+  "hashes": {
+    "2051": "436a52a23a75aa3837276eb6c152a6d7a8d80c20bd232ad250fd29d14ef21a4c",
+    "2070": "1fbee32d340d720335788e97d45ba510d8f0496cbf93dd76bc59dd2522358c23",
+    "2089": "4c5e263d9b567cb3e1af8828db95371f3d337cc3e423d0fbca160da7cef501c7"
+  }
+}

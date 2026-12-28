@@ -1,0 +1,101 @@
+{
+  "shot": "S07",
+  "action": "wash",
+  "place": "school",
+  "camera": "CAM-07",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    453,
+    502
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 453,
+      "hero_bounds_xy": [
+        -0.705,
+        -0.153,
+        0.184,
+        1.007
+      ],
+      "ray_front_m": 3.218,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        -0.454,
+        0.708
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 477,
+      "hero_bounds_xy": [
+        -0.82,
+        -0.199,
+        0.169,
+        1.073
+      ],
+      "ray_front_m": 3.059,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        -0.53,
+        0.739
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 501,
+      "hero_bounds_xy": [
+        -0.953,
+        -0.246,
+        0.152,
+        1.155
+      ],
+      "ray_front_m": 7.362,
+      "ray_object": "Sân tập",
+      "torso_uv": [
+        -0.611,
+        0.775
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.04,
+    0.91
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    453,
+    477,
+    502
+  ],
+  "hashes": {
+    "453": "b666c076abd495518665930d8b5205b1b7d46f5fbc12fff5f4fef89a9dae89bb",
+    "477": "da93f4c49cb9b8b59dbe0034f486d8d0188f8e918c1746b88804bcab3d2e785f",
+    "502": "719f57894b519a2b35f618e066bf5fe9b718e87fbc8b0e66b49c702969a27a4d"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "shot": "S26",
+  "action": "wait",
+  "place": "sweet",
+  "camera": "CAM-26",
+  "lens_mm": 32,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "MI",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1865,
+    1922
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1865,
+      "hero_bounds_xy": [
+        0.128,
+        0.364,
+        0.316,
+        0.586
+      ],
+      "ray_front_m": 6.059,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.241,
+        0.536
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1893,
+      "hero_bounds_xy": [
+        0.105,
+        0.355,
+        0.293,
+        0.575
+      ],
+      "ray_front_m": 5.844,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.225,
+        0.523
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1921,
+      "hero_bounds_xy": [
+        0.084,
+        0.349,
+        0.269,
+        0.563
+      ],
+      "ray_front_m": 5.641,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.212,
+        0.511
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.22,
+    1.28
+  ],
+  "fov_vertical_degrees": 58.72,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1865,
+    1893,
+    1922
+  ],
+  "hashes": {
+    "1865": "baae5f84e7c7bfc95c5d884b55f972cb299d6a43d26a7a937f21029520679e37",
+    "1893": "65d5cdae9e0ab1c0ff36c4d680bad0291d8ebca4e4d13b96e03768f2a61bb01a",
+    "1922": "161a9424ff5d4a9541d20d49b770feea7dcc28577119a173256e0822494a32a6"
+  }
+}

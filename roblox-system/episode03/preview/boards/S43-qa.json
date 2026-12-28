@@ -1,0 +1,104 @@
+{
+  "shot": "S43",
+  "action": "newsign",
+  "place": "shop",
+  "camera": "CAM-43",
+  "lens_mm": 30,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "BA",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    3136,
+    3207
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 3136,
+      "hero_bounds_xy": [
+        0.165,
+        0.458,
+        0.305,
+        0.565
+      ],
+      "ray_front_m": 10.706,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.277,
+        0.47
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 3171,
+      "hero_bounds_xy": [
+        0.109,
+        0.419,
+        0.294,
+        0.57
+      ],
+      "ray_front_m": 10.425,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.227,
+        0.469
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 3206,
+      "hero_bounds_xy": [
+        0.05,
+        0.38,
+        0.282,
+        0.576
+      ],
+      "ray_front_m": 9.978,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.176,
+        0.468
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.93,
+    1.82
+  ],
+  "fov_vertical_degrees": 61.93,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    3136,
+    3171,
+    3207
+  ],
+  "hashes": {
+    "3136": "af714f4d72d6099f4bdd98bdf4a72e923d1f1fd3ea79dcffbd02cd8792ad6c4b",
+    "3171": "178520110e0309a484fa0d2ca74816190efcbbe5973f2b1d86778a6f40ce13cd",
+    "3207": "0faaf8c0111dd7028bb9fc169636001ed9ee719622aae648ab3cf2e24cdbad82"
+  }
+}

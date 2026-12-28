@@ -1,0 +1,104 @@
+{
+  "shot": "S23",
+  "action": "wind",
+  "place": "kitchen",
+  "camera": "CAM-23",
+  "lens_mm": 31,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "BÁC",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1582,
+    1655
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1582,
+      "hero_bounds_xy": [
+        0.136,
+        0.376,
+        0.315,
+        0.608
+      ],
+      "ray_front_m": 20.318,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.251,
+        0.5
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1618,
+      "hero_bounds_xy": [
+        0.11,
+        0.363,
+        0.305,
+        0.611
+      ],
+      "ray_front_m": 20.522,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.231,
+        0.499
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1654,
+      "hero_bounds_xy": [
+        0.084,
+        0.352,
+        0.295,
+        0.615
+      ],
+      "ray_front_m": 20.738,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.213,
+        0.499
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.85,
+    1.78
+  ],
+  "fov_vertical_degrees": 60.28,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1582,
+    1618,
+    1655
+  ],
+  "hashes": {
+    "1582": "9161212c22e2ff0230e5cfc376048e54688b83caeb05cf534d1366bcd51e0969",
+    "1618": "dcae04b0a1ae3b135e6f5f8166a052c9964ba960f617dfb1fa2cbd37e2321dbb",
+    "1655": "539fe5ba1a5612503312c9d76f184239a7ffb43e03706c6a9698c9e8f155e170"
+  }
+}

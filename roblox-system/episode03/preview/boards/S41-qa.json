@@ -1,0 +1,104 @@
+{
+  "shot": "S41",
+  "action": "cotton_end",
+  "place": "sweet",
+  "camera": "CAM-41",
+  "lens_mm": 31,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "MI",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    2930,
+    2993
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 2930,
+      "hero_bounds_xy": [
+        0.164,
+        0.406,
+        0.319,
+        0.54
+      ],
+      "ray_front_m": 20.318,
+      "ray_object": "Đường ngang phố",
+      "torso_uv": [
+        0.251,
+        0.5
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2961,
+      "hero_bounds_xy": [
+        0.212,
+        0.49,
+        0.286,
+        0.537
+      ],
+      "ray_front_m": 11.63,
+      "ray_object": "Mê cung phấn.004",
+      "torso_uv": [
+        0.314,
+        0.493
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2992,
+      "hero_bounds_xy": [
+        0.285,
+        0.61,
+        0.244,
+        0.535
+      ],
+      "ray_front_m": 11.303,
+      "ray_object": "Mê cung phấn.004",
+      "torso_uv": [
+        0.409,
+        0.483
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.85,
+    1.78
+  ],
+  "fov_vertical_degrees": 60.28,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    2930,
+    2961,
+    2993
+  ],
+  "hashes": {
+    "2930": "6bfdeafe20de9aa11636f1730cd4f3babfeb7936ca8e4fa5e9c2dbba66ca77d5",
+    "2961": "501681db8c501573c150ea80f532ec78b550b0b955fafff2ca0011d45225fa6c",
+    "2993": "dc7697b333b48b0046b50632d5e68a8b163f172e171d71c67feda298f86e84c4"
+  }
+}

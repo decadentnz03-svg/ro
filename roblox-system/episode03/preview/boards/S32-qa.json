@@ -1,0 +1,104 @@
+{
+  "shot": "S32",
+  "action": "draw_gray",
+  "place": "maze",
+  "camera": "CAM-32",
+  "lens_mm": 34,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    2311,
+    2372
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 2311,
+      "hero_bounds_xy": [
+        -1.186,
+        0.047,
+        0.258,
+        1.648
+      ],
+      "ray_front_m": 3.016,
+      "ray_object": "Nền nhân vật",
+      "torso_uv": [
+        -0.814,
+        1.034
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2341,
+      "hero_bounds_xy": [
+        -1.47,
+        -0.055,
+        0.235,
+        1.794
+      ],
+      "ray_front_m": 2.213,
+      "ray_object": "Bàn tay cầm phấn",
+      "torso_uv": [
+        -1.014,
+        1.087
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 2371,
+      "hero_bounds_xy": [
+        -1.83,
+        -0.163,
+        0.209,
+        1.984
+      ],
+      "ray_front_m": 2.762,
+      "ray_object": "Nền nhân vật",
+      "torso_uv": [
+        -1.245,
+        1.152
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    0.79,
+    0.69
+  ],
+  "fov_vertical_degrees": 55.79,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    2311,
+    2341,
+    2372
+  ],
+  "hashes": {
+    "2311": "4dd40ee4f4bc5e83f32970fec75ce11f520175722c195578198beb669ca25539",
+    "2341": "828c54f3ed88035c375e552e1be8bbaae03f1cb704b3f08ae6c3fe775fffdfc3",
+    "2372": "3d014f8601c6c71097bad74c464ddc34127318462606e56eef09193138507ee7"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "shot": "S10",
+  "action": "give",
+  "place": "road",
+  "camera": "CAM-10",
+  "lens_mm": 31,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "BA",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    599,
+    694
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 599,
+      "hero_bounds_xy": [
+        0.136,
+        0.455,
+        0.315,
+        0.609
+      ],
+      "ray_front_m": 10.94,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.251,
+        0.5
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 646,
+      "hero_bounds_xy": [
+        0.11,
+        0.444,
+        0.305,
+        0.613
+      ],
+      "ray_front_m": 10.612,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.231,
+        0.499
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 693,
+      "hero_bounds_xy": [
+        0.084,
+        0.436,
+        0.295,
+        0.618
+      ],
+      "ray_front_m": 9.673,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.213,
+        0.499
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.85,
+    1.78
+  ],
+  "fov_vertical_degrees": 60.28,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    599,
+    646,
+    694
+  ],
+  "hashes": {
+    "599": "ea30bb549a26706ee41e7aff032d4d6627a85820a58a8bdabe8d4d8946ed24ad",
+    "646": "d1539876d0879db30a6021ab16be5e900943db51eaa6a28eae9b8da30578a0b3",
+    "694": "90e9b3d904da722898382ba77efa3fe632bfcfe594f52edb6e0e49841637d3c3"
+  }
+}

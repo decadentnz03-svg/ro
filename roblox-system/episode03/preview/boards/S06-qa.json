@@ -1,0 +1,101 @@
+{
+  "shot": "S06",
+  "action": "push",
+  "place": "school",
+  "camera": "CAM-06",
+  "lens_mm": 32,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "TÙNG",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    369,
+    452
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 369,
+      "hero_bounds_xy": [
+        0.118,
+        0.481,
+        0.314,
+        0.648
+      ],
+      "ray_front_m": 6.059,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.241,
+        0.537
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 410,
+      "hero_bounds_xy": [
+        0.094,
+        0.474,
+        0.291,
+        0.639
+      ],
+      "ray_front_m": 5.844,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.225,
+        0.525
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 451,
+      "hero_bounds_xy": [
+        0.072,
+        0.47,
+        0.266,
+        0.631
+      ],
+      "ray_front_m": 5.641,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.212,
+        0.512
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.22,
+    1.28
+  ],
+  "fov_vertical_degrees": 58.72,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    369,
+    410,
+    452
+  ],
+  "hashes": {
+    "369": "046a5ed42cb6afcb1c480be55221a2c5022aa0000459dd75d1fdfee791aa1c49",
+    "410": "b3f2ad58f70b0a81c02ad9f2a185ea8de8eb1ef497e1a2cf4270654694b72d3a",
+    "452": "076aeff8ee77806baaec4ee1c86490a9c811faafaff6f935865176a147be0b19"
+  }
+}

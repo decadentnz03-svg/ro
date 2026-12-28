@@ -1,0 +1,104 @@
+{
+  "shot": "S04",
+  "action": "flowers",
+  "place": "flower",
+  "camera": "CAM-04",
+  "lens_mm": 30,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "548d4a0e62b54efcab4483fb6d0c3611",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07",
+    "98fad9fbc0104380811244b1e9962fcf"
+  ],
+  "hero": "BÁC",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    194,
+    237
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 194,
+      "hero_bounds_xy": [
+        0.165,
+        0.466,
+        0.305,
+        0.568
+      ],
+      "ray_front_m": 10.706,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.277,
+        0.47
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 215,
+      "hero_bounds_xy": [
+        0.109,
+        0.428,
+        0.294,
+        0.573
+      ],
+      "ray_front_m": 10.425,
+      "ray_object": "Nguồn CC BY shop • storefront 1.001",
+      "torso_uv": [
+        0.227,
+        0.469
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 236,
+      "hero_bounds_xy": [
+        0.05,
+        0.389,
+        0.282,
+        0.579
+      ],
+      "ray_front_m": 6.648,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        0.176,
+        0.468
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.93,
+    1.82
+  ],
+  "fov_vertical_degrees": 61.93,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    194,
+    215,
+    237
+  ],
+  "hashes": {
+    "194": "45889817dab694c7a874ea701ec93cb2c698a440ac6fe7256d13a5ccf5915d73",
+    "215": "6b712f32813df696973282b87d9a96a66750664bb1c30ee95ad015c1e89e1c1c",
+    "237": "bdfdf50b1b3393ad6d8742806d5a528e04e62fae9953b25bbd20eee2836b94be"
+  }
+}

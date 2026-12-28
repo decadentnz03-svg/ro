@@ -1,0 +1,101 @@
+{
+  "shot": "S16",
+  "action": "cross",
+  "place": "school",
+  "camera": "CAM-16",
+  "lens_mm": 30,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0"
+  ],
+  "hero": "CÔ",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1066,
+    1150
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1066,
+      "hero_bounds_xy": [
+        0.173,
+        0.386,
+        0.307,
+        0.547
+      ],
+      "ray_front_m": 7.476,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.276,
+        0.471
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1107,
+      "hero_bounds_xy": [
+        0.193,
+        0.44,
+        0.278,
+        0.549
+      ],
+      "ray_front_m": 7.062,
+      "ray_object": "Tường phấn hai mét",
+      "torso_uv": [
+        0.312,
+        0.464
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1149,
+      "hero_bounds_xy": [
+        0.233,
+        0.526,
+        0.239,
+        0.555
+      ],
+      "ray_front_m": 6.648,
+      "ray_object": "Tường phấn hai mét.001",
+      "torso_uv": [
+        0.374,
+        0.457
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.93,
+    1.82
+  ],
+  "fov_vertical_degrees": 61.93,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1066,
+    1108,
+    1150
+  ],
+  "hashes": {
+    "1066": "f7b6ff5d8ad95dbc2c821a2683cf312d1518d5fa637123d8822de0f0d0536611",
+    "1108": "193491ff9b0fd70a28a9057b30ffa846f2417df49286ca6265d629eec9f2dd7a",
+    "1150": "566dcc5fa260c08af446cab0a4ab7bc8430618a0e8906866bc1ec675314d8231"
+  }
+}
