@@ -1,0 +1,73 @@
+name: EP03 • phim chính thức 1080×1920
+on:
+  push:
+    branches: [roblox/episode-03-chalk]
+    paths: ['roblox-system/episode03/approval.json']
+permissions:
+  contents: read
+env:
+  LIBGL_ALWAYS_SOFTWARE: '1'
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, fetch-depth: 0}
+      - name: Chặn nếu thiếu người duyệt, sai phiên bản pipeline/clock/hình hoặc thiếu 138 still và hook
+        run: |
+          cd roblox-system
+          python3 - <<'PY'
+          import json,hashlib,subprocess,re
+          from pathlib import Path
+          e=Path('episode03');a=json.loads((e/'approval.json').read_text())
+          assert a['approved_by']=='Decade' and a['approval_text'].strip() and a['reviewed_run_id']>0
+          h=a['reviewed_source_commit'];assert re.fullmatch('[0-9a-f]{40}',h)
+          subprocess.run(['git','diff','--exit-code',h,'HEAD','--','episode03/render_episode.py','episode03/scene_parts.py','episode03/actors.py','episode03/shotmap.py','episode03/voice_clock.py','episode03/media.py','episode03/prepare.py','episode03/data/plan.json','episode03/cache','04_blender/scripts','02_script/resolve_plan.py'],check=True)
+          assert a['plan_sha256']==hashlib.sha256((e/'data/plan.json').read_bytes()).hexdigest()
+          assert len(list((e/'preview/boards').glob('S*/*.png')))==138
+          m=json.loads((e/'preview/hook/ep03-hook.json').read_text());assert int(m['run'])==a['reviewed_run_id'] and m['source_commit']==h
+          PY
+  render:
+    needs: gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shot: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46]
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Render tất cả các frame của cú máy lên runner GitHub
+        working-directory: roblox-system
+        env: {SHOT: '${{ matrix.shot }}'}
+        run: |
+          /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/render_episode.py -- --shots "$SHOT" --mode final --out /tmp/ep03-final
+          python3 episode03/finalizer/finish.py segment /tmp/ep03-final "$SHOT" /tmp/parts
+      - uses: actions/upload-artifact@v4
+        with: {name: 'ep03-segment-${{ matrix.shot }}', path: /tmp/parts, retention-days: 5, if-no-files-found: error}
+  deliver:
+    needs: render
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'ep03-segment-*', merge-multiple: true, path: /tmp/parts}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m pip -q install --break-system-packages pillow
+          cd roblox-system
+          python3 episode03/prepare.py
+          python3 episode03/finalizer/finish.py finish /tmp/parts episode03/final
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f episode03/final/kiem-tra.json
+          if [ "$(stat -c%s episode03/final/*.mp4)" -lt 95000000 ]; then git add -f episode03/final/*.mp4; fi
+          git commit -m "Tập 3: thành phẩm kiểm đủ 3.405 frame, run ${GITHUB_RUN_ID}"
+          git push origin HEAD:roblox/episode-03-chalk
+      - uses: actions/upload-artifact@v4
+        with: {name: ep03-phim-1080x1920, path: roblox-system/episode03/final, if-no-files-found: error}
