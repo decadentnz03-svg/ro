@@ -1,0 +1,66 @@
+name: 'EP02 | Publish the reviewed native film on its own public branch'
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/publication-receipt.json']
+permissions: {contents: read}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions: {contents: write, actions: read}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: 'roblox/episode-02-door'}
+      - id: resolve
+        working-directory: roblox-system
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          set -euo pipefail
+          r=e2/publication-receipt.json
+          id=$(jq -er '.verified_final_run' "$r")
+          sha=$(jq -er '.verified_final_commit' "$r")
+          aid=$(jq -er '.verified_final_artifact' "$r")
+          jq -e '.visual_inspection == "PASS" and .source_native_run==52374600953 and .review_authority=="user_delegated_one_round" and .owner_personally_reviewed==false' "$r" >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" | jq -e --arg s "$sha" '.head_sha==$s and .path==".github/workflows/episode02-verified-master.yml" and .head_branch=="roblox/episode-02-door" and .conclusion=="success"' >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$aid" | jq -e --argjson id "$id" '.workflow_run.id==$id and .name=="EP02-complete-native-verified" and .expired==false' >/dev/null
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ steps.resolve.outputs.id }}
+          github-token: ${{ github.token }}
+          name: EP02-complete-native-verified
+          path: /tmp/final
+      - name: Publish film, author/asset credits and verifiable digest only
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          r=e2/publication-receipt.json
+          d=e2/published
+          mkdir -p "$d"
+          mp=/tmp/final/canh-cua-nho-duong-1080.mp4
+          (cd /tmp/final && sha256sum -c SHA256SUMS.txt)
+          test "$(sha256sum "$mp" | cut -d' ' -f1)" = "$(jq -er .native_mp4_sha256 "$r")"
+          jq -e '.segments_total==137 and .unchanged_segments==109 and (.verified_replacements|length)==14' /tmp/final/verified-native-replacements.json >/dev/null
+          jq -e '.streams[]|select(.codec_type=="video")|.width==1080 and .height==1920 and .r_frame_rate=="24/1" and .nb_frames=="3879"' /tmp/final/ffprobe.json >/dev/null
+          if [ "$(stat -c %s "$mp")" -lt 96000000 ]; then
+            cp "$mp" "$d/canh-cua-nho-duong-1080.mp4"
+            echo 'Bản MP4 trên nhánh là master gốc, không mã hóa lại.' > "$d/ban-phat.txt"
+          else
+            sudo apt-get update -qq; sudo apt-get install -y ffmpeg
+            ffmpeg -hide_banner -loglevel error -i "$mp" -map 0:v -map 0:a -c:v libx264 -preset fast -b:v 3250k -maxrate 3600k -bufsize 6400k -c:a copy -movflags +faststart "$d/canh-cua-nho-duong-1080.mp4"
+            echo 'Bản MP4 trên nhánh là bản web 1080p cùng 3.879 frame và giọng gốc, nén nhỏ để mở công khai. Master lấy từ run trong receipt.' > "$d/ban-phat.txt"
+          fi
+          test "$(stat -c %s "$d/canh-cua-nho-duong-1080.mp4")" -lt 100000000
+          cp /tmp/final/EP02.md "$d/NGUON-ASSET.md"
+          cp /tmp/final/VOICE.md "$d/GIONG-KE.md"
+          cp /tmp/final/word-clock.srt "$d/phu-de.srt"
+          cp /tmp/final/verified-native-replacements.json "$d/render-evidence.json"
+          cp "$r" "$d/phat-hanh.json"
+          printf '%s\n' '# Cánh cửa nhớ đường' '' 'Tập 2 • phim hoạt hình Roblox độc lập • 2 phút 41,625 giây • tiếng Việt.' '' '[▶ Mở hoặc tải MP4 1080p](https://github.com/decadentnz03-svg/ro/raw/refs/heads/roblox/episode-02-door/roblox-system/e2/published/canh-cua-nho-duong-1080.mp4)' '' 'Thời gian: 24 khung hình/giây, 59 cảnh. Bản hình này dựng trực tiếp bằng Blender trên GitHub Actions. Không dùng lại âm thanh và khung hình từ video tham khảo.' '' 'Xem NGUON-ASSET.md, GIONG-KE.md và render-evidence.json để kiểm nguồn, quyền sử dụng, cách dựng và những thay thế kỹ thuật. PBR wood: Dimitrios Savva – Poly Haven (CC0) theo [nguồn ghim riêng](../golden-wood.json).' > "$d/README.md"
+          (cd "$d" && sha256sum canh-cua-nho-duong-1080.mp4 > SHA256SUMS.txt)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$d/canh-cua-nho-duong-1080.mp4" "$d/ban-phat.txt" "$d/NGUON-ASSET.md" "$d/GIONG-KE.md" "$d/phu-de.srt" "$d/render-evidence.json" "$d/phat-hanh.json" "$d/README.md" "$d/SHA256SUMS.txt"
+          git diff --cached --quiet || git commit -m 'EP2: publish checked film and asset credits on the episode branch'
+          git push origin HEAD:refs/heads/roblox/episode-02-door
