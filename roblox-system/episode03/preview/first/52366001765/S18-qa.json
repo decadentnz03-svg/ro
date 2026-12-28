@@ -1,0 +1,100 @@
+{
+  "shot": "S18",
+  "action": "fair",
+  "place": "fair",
+  "camera": "CAM-18",
+  "lens_mm": 27,
+  "foot_ground_error_m": 0.001,
+  "bones": [
+    "Head",
+    "Upperarm.L",
+    "Lowerarm.L",
+    "Hand.L",
+    "Upperarm.R",
+    "Lowerarm.R",
+    "Hand.R",
+    "Upperleg.L",
+    "Lowerleg.L",
+    "Foot.L",
+    "Upperleg.R",
+    "Lowerleg.R",
+    "Foot.R"
+  ],
+  "source_assets": [
+    "370ca970f4cd4c638f95fe17617d0bc1",
+    "9d14f5bc63d94f49b23e94128bf797c0",
+    "ffaabf87bb024b48b240909632e0b524",
+    "98fad9fbc0104380811244b1e9962fcf",
+    "6cdfd5e2e5ec4ff5a2b18b8820dd5f07"
+  ],
+  "hero": "LINH",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "actual_resolution_pct": 25,
+  "frames": [
+    1181,
+    1267
+  ],
+  "camera_ground_samples": [
+    {
+      "frame": 1181,
+      "hero_bounds_xy": [
+        0.12,
+        0.348,
+        0.297,
+        0.534
+      ],
+      "ray_front_m": 11.443,
+      "ray_object": "Mê cung phấn.004",
+      "torso_uv": [
+        0.232,
+        0.459
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1223,
+      "hero_bounds_xy": [
+        0.094,
+        0.336,
+        0.285,
+        0.534
+      ],
+      "ray_front_m": 11.104,
+      "ray_object": "Mê cung phấn.004",
+      "torso_uv": [
+        0.213,
+        0.456
+      ],
+      "feet_m": 0.001
+    },
+    {
+      "frame": 1266,
+      "hero_bounds_xy": [
+        0.068,
+        0.326,
+        0.271,
+        0.537
+      ],
+      "ray_front_m": 10.763,
+      "ray_object": "Mê cung phấn.004",
+      "torso_uv": [
+        0.195,
+        0.454
+      ],
+      "feet_m": 0.001
+    }
+  ],
+  "cam_eye_z_range_m": [
+    1.93,
+    1.86
+  ],
+  "fov_vertical_degrees": 67.38,
+  "dof": false,
+  "visual_review": "required: ray checks do not establish artistic approval",
+  "rendered": [
+    1224
+  ],
+  "hashes": {
+    "1224": "41f5c8d5a0c852035c31779009414759e86fb170368f184fdbebbd0a6b1b9272"
+  }
+}
