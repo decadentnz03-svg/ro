@@ -1,0 +1,571 @@
+{
+  "source_native_run": 52374600953,
+  "source_native_commit": "088c4f28c9b35c22da3d997c389a231980d0aa53",
+  "look_revision": 2,
+  "scope": [
+    9,
+    10,
+    18,
+    19,
+    20,
+    26,
+    28,
+    29,
+    32,
+    34,
+    37,
+    38,
+    51
+  ],
+  "source_example_native_artifact": 18085324726,
+  "source_material_values": {
+    "wall": {
+      "alpha": 0.25,
+      "transmission": 0.8369518840438371
+    },
+    "roof": {
+      "alpha": 0.08380977922980336
+    }
+  },
+  "reason": "The four existing glTF walls and ceiling were transparent showroom materials allowing the sky and clouds to show through the entire classroom. Keep the actual window objects, desks, student action, camera, narration and local look. Replace a source geography-board flag print with an authored Vietnamese valley map on the same original surface. Real comparison from native source, not a new look iteration.",
+  "frame_ranges": {
+    "9": [
+      676,
+      761
+    ],
+    "10": [
+      762,
+      793
+    ],
+    "18": [
+      1298,
+      1390
+    ],
+    "19": [
+      1391,
+      1465
+    ],
+    "20": [
+      1466,
+      1492
+    ],
+    "26": [
+      1889,
+      1938
+    ],
+    "28": [
+      1970,
+      2031
+    ],
+    "29": [
+      2032,
+      2095
+    ],
+    "32": [
+      2262,
+      2309
+    ],
+    "34": [
+      2365,
+      2403
+    ],
+    "37": [
+      2571,
+      2612
+    ],
+    "38": [
+      2613,
+      2620
+    ],
+    "51": [
+      3318,
+      3379
+    ]
+  },
+  "original_camera_native_surface_coverage": [
+    {
+      "shot": 9,
+      "setup": "classmates",
+      "frame_in": 676,
+      "frame_out": 761,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 64.06,
+            "wall": 17.63
+          }
+        },
+        {
+          "frame": 43,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 65.4,
+            "wall": 16.29
+          }
+        },
+        {
+          "frame": 86,
+          "pct": {
+            "Material.048": 18.08,
+            "other": 70.09,
+            "wall": 11.83
+          }
+        }
+      ],
+      "affected_pct": [
+        35.93,
+        34.59,
+        29.91
+      ]
+    },
+    {
+      "shot": 10,
+      "setup": "minh",
+      "frame_in": 762,
+      "frame_out": 793,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 18.75,
+            "wall": 14.06,
+            "other": 64.73,
+            "Material.034": 2.46
+          }
+        },
+        {
+          "frame": 16,
+          "pct": {
+            "Material.048": 18.08,
+            "other": 65.4,
+            "wall": 13.84,
+            "Material.034": 2.68
+          }
+        },
+        {
+          "frame": 32,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 67.41,
+            "wall": 12.5,
+            "Material.034": 1.79
+          }
+        }
+      ],
+      "affected_pct": [
+        35.27,
+        34.6,
+        32.59
+      ]
+    },
+    {
+      "shot": 18,
+      "setup": "classmates",
+      "frame_in": 1298,
+      "frame_out": 1390,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 64.06,
+            "wall": 17.63
+          }
+        },
+        {
+          "frame": 47,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 65.85,
+            "wall": 15.85
+          }
+        },
+        {
+          "frame": 93,
+          "pct": {
+            "Material.048": 18.08,
+            "other": 70.09,
+            "wall": 11.83
+          }
+        }
+      ],
+      "affected_pct": [
+        35.93,
+        34.15,
+        29.91
+      ]
+    },
+    {
+      "shot": 19,
+      "setup": "binh",
+      "frame_in": 1391,
+      "frame_out": 1465,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 17.63,
+            "wall": 15.4,
+            "other": 66.96
+          }
+        },
+        {
+          "frame": 38,
+          "pct": {
+            "Material.048": 17.86,
+            "wall": 16.52,
+            "Material.034": 0.45,
+            "other": 65.18
+          }
+        },
+        {
+          "frame": 75,
+          "pct": {
+            "Material.048": 18.08,
+            "other": 64.96,
+            "Material.034": 0.89,
+            "wall": 16.07
+          }
+        }
+      ],
+      "affected_pct": [
+        33.03,
+        34.83,
+        35.04
+      ]
+    },
+    {
+      "shot": 20,
+      "setup": "minh",
+      "frame_in": 1466,
+      "frame_out": 1492,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 18.75,
+            "wall": 14.06,
+            "other": 64.73,
+            "Material.034": 2.46
+          }
+        },
+        {
+          "frame": 14,
+          "pct": {
+            "Material.048": 18.08,
+            "other": 65.4,
+            "wall": 13.84,
+            "Material.034": 2.68
+          }
+        },
+        {
+          "frame": 27,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 67.41,
+            "wall": 12.5,
+            "Material.034": 1.79
+          }
+        }
+      ],
+      "affected_pct": [
+        35.27,
+        34.6,
+        32.59
+      ]
+    },
+    {
+      "shot": 26,
+      "setup": "crowd",
+      "frame_in": 1889,
+      "frame_out": 1938,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 64.06,
+            "wall": 17.63
+          }
+        },
+        {
+          "frame": 25,
+          "pct": {
+            "Material.048": 18.08,
+            "other": 65.4,
+            "wall": 16.52
+          }
+        },
+        {
+          "frame": 50,
+          "pct": {
+            "Material.048": 17.86,
+            "other": 68.53,
+            "wall": 13.62
+          }
+        }
+      ],
+      "affected_pct": [
+        35.93,
+        34.6,
+        31.48
+      ]
+    },
+    {
+      "shot": 28,
+      "setup": "heater",
+      "frame_in": 1970,
+      "frame_out": 2031,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 63.39,
+            "wall": 18.3
+          }
+        },
+        {
+          "frame": 31,
+          "pct": {
+            "Material.048": 18.08,
+            "other": 64.29,
+            "wall": 17.63
+          }
+        },
+        {
+          "frame": 62,
+          "pct": {
+            "Material.048": 17.63,
+            "other": 63.84,
+            "wall": 18.53
+          }
+        }
+      ],
+      "affected_pct": [
+        36.6,
+        35.71,
+        36.16
+      ]
+    },
+    {
+      "shot": 29,
+      "setup": "teacher",
+      "frame_in": 2032,
+      "frame_out": 2095,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 0.67,
+            "wall": 25.67,
+            "other": 73.66
+          }
+        },
+        {
+          "frame": 32,
+          "pct": {
+            "Material.048": 0.67,
+            "wall": 23.88,
+            "other": 75.45
+          }
+        },
+        {
+          "frame": 64,
+          "pct": {
+            "Material.048": 0.89,
+            "wall": 24.11,
+            "other": 75.0
+          }
+        }
+      ],
+      "affected_pct": [
+        26.34,
+        24.55,
+        25.0
+      ]
+    },
+    {
+      "shot": 32,
+      "setup": "cold",
+      "frame_in": 2262,
+      "frame_out": 2309,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 18.3,
+            "other": 63.84,
+            "wall": 17.86
+          }
+        },
+        {
+          "frame": 24,
+          "pct": {
+            "Material.048": 18.75,
+            "other": 63.84,
+            "wall": 17.41
+          }
+        },
+        {
+          "frame": 48,
+          "pct": {
+            "Material.048": 19.87,
+            "wall": 16.29,
+            "other": 63.84
+          }
+        }
+      ],
+      "affected_pct": [
+        36.16,
+        36.16,
+        36.16
+      ]
+    },
+    {
+      "shot": 34,
+      "setup": "knob",
+      "frame_in": 2365,
+      "frame_out": 2403,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "wall": 13.39,
+            "other": 86.61
+          }
+        },
+        {
+          "frame": 20,
+          "pct": {
+            "wall": 10.49,
+            "other": 89.51
+          }
+        },
+        {
+          "frame": 39,
+          "pct": {
+            "wall": 7.37,
+            "other": 92.63
+          }
+        }
+      ],
+      "affected_pct": [
+        13.39,
+        10.49,
+        7.37
+      ]
+    },
+    {
+      "shot": 37,
+      "setup": "portal",
+      "frame_in": 2571,
+      "frame_out": 2612,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "wall": 13.39,
+            "other": 86.61
+          }
+        },
+        {
+          "frame": 21,
+          "pct": {
+            "wall": 10.27,
+            "other": 89.73
+          }
+        },
+        {
+          "frame": 42,
+          "pct": {
+            "wall": 20.31,
+            "other": 79.69
+          }
+        }
+      ],
+      "affected_pct": [
+        13.39,
+        10.27,
+        20.31
+      ]
+    },
+    {
+      "shot": 38,
+      "setup": "click",
+      "frame_in": 2613,
+      "frame_out": 2620,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "wall": 13.39,
+            "other": 86.61
+          }
+        },
+        {
+          "frame": 4,
+          "pct": {
+            "wall": 11.38,
+            "other": 88.62
+          }
+        },
+        {
+          "frame": 8,
+          "pct": {
+            "wall": 7.37,
+            "other": 92.63
+          }
+        }
+      ],
+      "affected_pct": [
+        13.39,
+        11.38,
+        7.37
+      ]
+    },
+    {
+      "shot": 51,
+      "setup": "snowdesks",
+      "frame_in": 3318,
+      "frame_out": 3379,
+      "samples": [
+        {
+          "frame": 1,
+          "pct": {
+            "Material.048": 30.13,
+            "Material.034": 0.45,
+            "wall": 13.39,
+            "other": 56.03
+          }
+        },
+        {
+          "frame": 31,
+          "pct": {
+            "Material.048": 30.58,
+            "Material.034": 0.89,
+            "wall": 13.39,
+            "other": 55.13
+          }
+        },
+        {
+          "frame": 62,
+          "pct": {
+            "Material.048": 30.58,
+            "Material.034": 1.34,
+            "wall": 12.72,
+            "other": 55.36
+          }
+        }
+      ],
+      "affected_pct": [
+        43.97,
+        44.86,
+        44.64
+      ]
+    }
+  ],
+  "scope_filter": "Re-render only classroom shots whose existing wall/roof/flag surface covers at least 0.8% of a native camera sample, measured using actual scene ray casting at start, midpoint and end."
+}

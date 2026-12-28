@@ -1,0 +1,81 @@
+name: EP02 | Scoped native fix for translucent classroom walls and roof
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/school-technical-request.json']
+permissions: {contents: read}
+concurrency: {group: episode02-opaque-classroom-repair, cancel-in-progress: false}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.mk.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: mk
+        working-directory: roblox-system
+        run: |
+          python3 - <<'PYPLAN' >> "$GITHUB_OUTPUT"
+          import json
+          p=json.load(open('e2/cue/plan.json'))['shots'];r=json.load(open('e2/school-technical-request.json'));parts=[]
+          for i in r['scope']:
+            s=p[i-1];n=s['frame_out']-s['frame_in']+1
+            for j in range(1,n+1,72):parts.append({'part':len(parts),'shot':i,'frames':n,'first':j,'last':min(n,j+71)})
+          assert len(parts)>0; print('matrix='+json.dumps({'include':parts},separators=(',',':')))
+          PYPLAN
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    env: {LIBGL_ALWAYS_SOFTWARE: '1', LP_NUM_THREADS: '4', EP02_PRODUCTION: '1', EP02_REPAIR_SCHOOL: '1'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/cache/restore@v4
+        with: {path: '~/.cache/ep02-runtime', key: 'ep02-ubuntu-blender-4.3.2-sky-v1', fail-on-cache-miss: true}
+      - name: Native EEVEE 1080x1920 / 24 actual frames per second
+        working-directory: roblox-system
+        env:
+          SHOT: ${{ matrix.shot }}
+          FIRST: ${{ matrix.first }}
+          LAST: ${{ matrix.last }}
+          N: ${{ matrix.frames }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb ffmpeg fonts-dejavu-core
+          python3 -m pip install -q --break-system-packages -r requirements.txt pillow
+          python3 e2/unpack.py
+          mkdir -p /tmp/e2blender /tmp/ep02-native /tmp/e2-part /tmp/ep02-prod-wood
+          tar -xJf ~/.cache/ep02-runtime/blender.tar.xz -C /tmp/e2blender --strip-components=1
+          export EP02_GOLDEN_SKY="$HOME/.cache/ep02-runtime/day.hdr" EP02_WORK_TEXTURES=/tmp/ep02-prod-wood
+          python3 -c "import json; r=json.load(open('e2/school-technical-request.json'));assert int('$SHOT') in r['scope'] and r['source_native_run']==52374600953 and r['look_revision']==2"
+          /tmp/e2blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P e2/school_qa.py -- --out /tmp/e2-part/classroom-opaque-proof.json
+          /tmp/e2blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P e2/direct.py -- --shot "$SHOT" --mode final --approval --first "$FIRST" --last "$LAST" --out /tmp/ep02-native
+          test "$(find /tmp/ep02-native -name '*-f_*.png' | wc -l)" -eq "$((LAST-FIRST+1))"
+          for ((low=FIRST;low<=LAST;low+=36)); do
+            high=$((low+35)); if [ "$high" -gt "$LAST" ]; then high="$LAST"; fi
+            python3 e2/production_part.py /tmp/ep02-native /tmp/e2-part "$SHOT" "$low" "$high" "$N"
+          done
+      - uses: actions/upload-artifact@v4
+        with: {name: 'EP02-classroom-part-${{ matrix.part }}', path: '/tmp/e2-part', if-no-files-found: error, retention-days: 21}
+  replacements:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'EP02-classroom-part-*', path: '/tmp/ep2-replacement', merge-multiple: true}
+      - name: Check the replacement contract and preserve exact native stream identities
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          python3 e2/school_receipts.py /tmp/ep2-replacement
+      - uses: actions/upload-artifact@v4
+        with: {name: EP02-repair-classroom-complete, path: /tmp/ep2-replacement, if-no-files-found: error, retention-days: 30}
