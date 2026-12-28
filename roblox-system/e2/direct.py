@@ -57,11 +57,19 @@ def stage(sh,n):
     focus=(.30,-4.9,1.55);eye=(-.63,-7.69,1.83);lens=34
     for f,ang in [(1,0),(max(2,n//3),0),(n,96 if k not in ('both','reverse') else 48)]:door.rotation_euler.z=RAD(ang);door.keyframe_insert('rotation_euler',frame=f)
    return focus,eye,lens,actors
-  if k in ('arrival','rails','light-snow','spring','amber'):
+  if k in ('openwide','queue','last','unhook','warehouse'):
+   origin,knob=portal_station(n,k);px,py,z=origin
+   if k in ('last','queue','openwide'):
+    for j in range(3 if k=='queue' else 2):person(['MINH','BÌNH','LỚP 1A'][j],px+1.04+j*.68,py+.19+(j%2)*.23,155-j*13,['#c96837','#537fa4','#d5a246'][j],walk=(.65,-.21),scale=1 if j<2 else .8)
+   else:
+    boy=person('MINH',px-.82,py-.59,-45,'#c96837',gesture='offer')
+    if k=='unhook':addprop(boy,'knob')
+   focus=(px,py,1.58);eye=(px-1.32,py-3.06,1.85);lens=35
+  elif k in ('arrival','rails','light-snow','spring','amber'):
    focus=(.40,9.3,2.75);eye=(-6.2,-.8,2.54);lens=31
    if k=='rails':eye=(-4.0,2.51,1.14);focus=(8.3,3.21,.65)
   elif k in ('clock','clockwork'):
-   focus=(-2.05,5.52,2.88);eye=(-2.9,3.55,2.89);lens=46
+   focus=(-2.05,5.423,2.88);eye=(-2.9,3.55,2.89);lens=46
    if k=='clockwork':
     hand=[x for x in bpy.data.objects if x.name.startswith('Stopped at 4:20')][-1];pivot=empty('Clock works again',(-2.05,5.48,2.90));bpy.context.view_layer.update();parent(hand,pivot);pivot.rotation_euler.y=0;pivot.keyframe_insert('rotation_euler',frame=1);pivot.rotation_euler.y=RAD(12);pivot.keyframe_insert('rotation_euler',frame=n)
   elif k=='sign':
@@ -132,11 +140,18 @@ def do(args):
  focus,eye,lens,actors=stage(sh,n);cam=pick_cam(sh,focus,eye,n,lens);s.camera=cam;plan={'fps':24,'frames':n,'shots':[{'shot':sh['shot'],'camera':cam.name,'frame_in':1}]};mark_shots(s,plan);args.out.mkdir(parents=True,exist_ok=True)
  qa={'shot':sh,'global_frame_in':sh['frame_in'],'global_frame_out':sh['frame_out'],'frame_count':n,'focus':list(focus),'eyes':list(eye),'blender':bpy.app.version_string,'engine':s.render.engine,'actors':[a.name for a in actors],'samples':[]};skips=tuple(c.name for c in bpy.data.collections if c.name.startswith('Actor • '))
  for f in sorted(set((1,max(1,n//2),n))):
-  s.frame_set(f);v=world_to_camera_view(s,cam,Vector(focus));vis=camera_clear(cam,Vector(focus),skips);qa['samples'].append({'f':f,'center_uv':[round(v.x,3),round(v.y,3)],'visibility_ray_to_center':vis})
+  s.frame_set(f);v=world_to_camera_view(s,cam,Vector(focus));vis=camera_clear(cam,Vector(focus),skips)
+  di=Vector(focus)-cam.location;hit=s.ray_cast(bpy.context.evaluated_depsgraph_get(),cam.location,di.normalized(),distance=di.length);first=hit[4].name if hit[0] else None
+  intended={'avalanche':('Snow drifts',),'darkcase':('Gelato crest',),'window':('EP2 • Valley house 0',),'rescue':('EP02 • Rescue car',)}
+  surface_seen=bool(first and any(first.startswith(k) for k in intended.get(sh['setup'],())))
+  qa['samples'].append({'f':f,'center_uv':[round(v.x,3),round(v.y,3)],'visibility_ray_to_center':vis,'first_surface':first,'expected_subject_surface':surface_seen,'camera_path_clear_to_subject':bool(vis or surface_seen)})
   if args.mode=='stills':
    s.render.filepath=str(args.out/(sh['shot']+'-'+str(f).zfill(4)+'.png'));bpy.ops.render.render(write_still=True)
  (args.out/(sh['shot']+'.json')).write_text(json.dumps(qa,ensure_ascii=False,indent=2))
- if args.mode in ('motion','final'):s.render.filepath=str(args.out/(sh['shot']+'-f_'));bpy.ops.render.render(animation=True)
+ if args.mode in ('motion','final'):
+  first=getattr(args,'first',None) or 1;last=getattr(args,'last',None) or n
+  if not 1<=first<=last<=n:raise ValueError('Frame chunk outside the approved shot')
+  s.frame_start=first;s.frame_end=last;s.render.filepath=str(args.out/(sh['shot']+'-f_'));bpy.ops.render.render(animation=True)
  print('EP02_STAGED',sh['shot'],sh['setup'],n,qa['samples'],flush=True)
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('--shot',type=int,required=True);p.add_argument('--mode',choices=['check','stills','motion','final'],default='check');p.add_argument('--out',type=Path,required=True);p.add_argument('--approval',action='store_true',help='Only after actual approval, logged per episode');do(p.parse_args(sys.argv[sys.argv.index('--')+1:]))
+ p=argparse.ArgumentParser();p.add_argument('--shot',type=int,required=True);p.add_argument('--mode',choices=['check','stills','motion','final'],default='check');p.add_argument('--out',type=Path,required=True);p.add_argument('--first',type=int);p.add_argument('--last',type=int);p.add_argument('--approval',action='store_true',help='Only after actual approval, logged per episode');do(p.parse_args(sys.argv[sys.argv.index('--')+1:]))

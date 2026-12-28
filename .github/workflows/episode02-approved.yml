@@ -1,0 +1,104 @@
+name: EP02 | Approved places and final render
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/review-request.json']
+permissions: {contents: read}
+concurrency:
+  group: episode02-approved-pipeline
+  cancel-in-progress: false
+jobs:
+  verify-approval:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.gate.outputs.matrix }}
+      phase: ${{ steps.gate.outputs.phase }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: gate
+        run: python3 roblox-system/e2/request_gate.py >> "$GITHUB_OUTPUT"
+  render:
+    needs: verify-approval
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.verify-approval.outputs.matrix) }}
+    timeout-minutes: 330
+    env: {LIBGL_ALWAYS_SOFTWARE: '1', LP_NUM_THREADS: '4'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Verify licensed assets and shared 14-test pipeline
+        working-directory: roblox-system
+        run: |
+          python3 e2/unpack.py
+          python3 -m pip install --break-system-packages -r requirements.txt
+          python3 -m unittest discover -s tests -v
+          python3 e2/clock.py e2/cue
+      - name: Install pinned official Blender and FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 ffmpeg fonts-dejavu-core
+          curl -fsSL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/ep2blender.tar.xz
+          mkdir -p /tmp/ep2blender
+          tar -xJf /tmp/ep2blender.tar.xz -C /tmp/ep2blender --strip-components=1
+      - name: Render real episode shots
+        working-directory: roblox-system
+        env:
+          PHASE: ${{ needs.verify-approval.outputs.phase }}
+          SHOTS: ${{ matrix.shots }}
+          FIRST: ${{ matrix.first }}
+          LAST: ${{ matrix.last }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/e2-delivery
+          for shot in ${SHOTS//,/ }; do
+            tag=$(printf 'EP2_S%02d' "$shot")
+            mkdir "/tmp/$tag"
+            if [ "$PHASE" = place-qa ]; then
+              /tmp/ep2blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P e2/direct.py -- --shot "$shot" --mode stills --out "/tmp/$tag"
+              cp /tmp/"$tag"/*.png /tmp/e2-delivery/
+            else
+              /tmp/ep2blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P e2/direct.py -- --shot "$shot" --mode final --approval --first "$FIRST" --last "$LAST" --out "/tmp/$tag"
+              part="$tag-$(printf '%04d' "$FIRST")"
+              test "$(find "/tmp/$tag" -name '*-f_*.png' | wc -l)" -eq "$((LAST-FIRST+1))"
+              ffmpeg -v error -framerate 24 -start_number "$FIRST" -i "/tmp/$tag/$tag-f_%04d.png" -c:v libx264 -preset medium -crf 16 -pix_fmt yuv420p "/tmp/e2-delivery/$part.mp4"
+            fi
+            cp "/tmp/$tag/$tag.json" /tmp/e2-delivery/
+          done
+          cp e2/EP02.md /tmp/e2-delivery/credits.md
+          echo "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /tmp/e2-delivery/run.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EP02-set-${{ matrix.group }}
+          path: /tmp/e2-delivery
+          if-no-files-found: error
+          retention-days: 30
+  assemble-final:
+    if: needs.verify-approval.outputs.phase == 'final'
+    needs: [verify-approval, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'EP02-set-*', path: '/tmp/ep02-segments', merge-multiple: true}
+      - name: Verify complete cut and assemble VN voiced final
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          python3 e2/unpack.py
+          sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+          mkdir -p /tmp/ep02-final
+          python3 e2/verify_segments.py /tmp/ep02-segments /tmp/episode02-concat.txt
+          python3 e2/captions_ass.py e2/cue/words.json /tmp/ep02-final/captions.ass
+          ffmpeg -v error -f concat -safe 0 -i /tmp/episode02-concat.txt -i e2/ep02-vi.ogg -map 0:v -map 1:a -vf 'ass=/tmp/ep02-final/captions.ass' -c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p -c:a aac -metadata:s:a:0 language=vie -shortest -movflags +faststart /tmp/ep02-final/canh-cua-nho-duong-1080.mp4
+          ffprobe -v error -show_streams -show_format -of json /tmp/ep02-final/canh-cua-nho-duong-1080.mp4 > /tmp/ep02-final/ffprobe.json
+          python3 -c 'import json;d=json.load(open("/tmp/ep02-final/ffprobe.json"));v=d["streams"][0];p=json.load(open("e2/cue/plan.json"));assert (v["width"],v["height"],v["r_frame_rate"],int(v["nb_frames"]))==(1080,1920,"24/1",p["frames"])'
+          cp e2/{EP02.md,review-request.json} /tmp/ep02-final/
+          cp e2/cue/word-clock.srt /tmp/ep02-final/
+          cd /tmp/ep02-final && sha256sum *.mp4 > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: 'EP02-final', path: '/tmp/ep02-final', retention-days: 30, if-no-files-found: error}

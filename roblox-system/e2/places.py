@@ -137,3 +137,35 @@ def rotate_about(obs,at,degrees):
  v=Vector(at);mt=Matrix.Translation(v)@Matrix.Rotation(RAD(degrees),4,'Z')@Matrix.Translation(-v)
  for o in obs:o.matrix_world=mt@o.matrix_world
  bpy.context.view_layer.update()
+def portal_station(n,setup):
+ # Reversible doorway on station platform, district-school cues IN opening; relays on true 3D geometry.
+ px=-.74;py=4.46;z=.35;wood=mat('Warehouse oak','#956341');cream=mat('Shelter trim','#d9c49e');enamel=mat('Door to class teal','#527980');sky=mat('School board echo','#2e5558')
+ for side in (-1,1):block('Platform return door jamb',(.135,.19,2.52),(px+side*.78,py,z+1.26),wood,bev=.02)
+ block('Lintel above passage',(1.71,.20,.16),(px,py,z+2.55),wood,bev=.025)
+ hinge=empty('Platform door hinge',(px-.71,py,0))
+ for o in [block('Swinging warehouse door',(1.42,.078,2.42),(px,py,z+1.23),wood,bev=.025),block('Warehouse panel',(.99,.043,1.59),(px,py-.067,z+1.29),mat('Grain door dark','#81553c'),bev=.025)]:
+  bpy.context.view_layer.update();parent(o,hinge)
+ knob=sphere('Removable station-side grip',(px+.51,py-.151,z+1.02),(.095,.084,.094),mat('Original brass knob','#cca057',.28,.7));bpy.context.view_layer.update();parent(knob,hinge)
+ for f,val in [(1,96 if setup!='openwide' else 30),(max(2,n//2),84 if setup=='warehouse' else 95),(n,0 if setup=='warehouse' else 105)]:
+  hinge.rotation_euler.z=RAD(val);hinge.keyframe_insert('rotation_euler',frame=f)
+ # School through portal, built to camera sightline only; enclosing side walls and actual scaled desks instanced from licensed class.
+ # Door to station remains visible in reverse views; no photographic source or compositor key.
+ if setup in ('last','unhook','warehouse','openwide','queue'):
+  curtain=block('Return classroom wall',(2.64,.09,2.48),(px,py+2.5,z+1.24),cream)
+  board=block('Class board in doorway',(1.55,.07,.71),(px,py+2.44,z+1.5),sky)
+  portalitems=[curtain,board]
+  for dx in (-1.16,1.16):portalitems.append(block('School side wall',(.08,2.19,2.46),(px+dx,py+1.33,z+1.23),enamel))
+  # Seats in the reverse view are from the exact shared classroom mesh. Isolate TWO desks; do not import a flat illustration.
+  obs=gltf(SCHOOL,'EP02 • Repeat classroom desks through door');keep=[o for o in obs if o.name.endswith(' • Desk') or o.name.endswith(' • Desk.001')];others=[o for o in obs if o not in keep]
+  for o in others:bpy.data.objects.remove(o,do_unlink=True)
+  if keep:
+   move_to(keep,(px,py+1.46,z),.82);portalitems+=keep
+   lo,hi=bbox(keep);portalitems.append(block('Snowbank on desks',(min(.98,(hi-lo).x*.85),min(.54,(hi-lo).y*.83),.04),(px,py+1.46,hi.z+.022),mat('Cold white','#e8f4f9'),bev=.018))
+  if setup=='warehouse':
+   for o in portalitems:
+    o.hide_render=False;o.keyframe_insert('hide_render',frame=1);o.hide_render=True;o.keyframe_insert('hide_render',frame=n)
+ if setup=='unhook':
+  # Camera side removable knob detaches from the hinge and travels towards Minh's palm.
+  for f,scale in [(1,1),(max(2,int(n*.68)),1),(n,.04)]:
+   knob.scale=(.095*scale,.084*scale,.094*scale);knob.keyframe_insert('scale',frame=f)
+ return (px,py,z),knob
