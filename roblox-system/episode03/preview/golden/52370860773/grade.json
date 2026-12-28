@@ -1,0 +1,74 @@
+{
+  "variant": "grade",
+  "renderer": "4.3.2",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "resolution": [
+    270,
+    480
+  ],
+  "samples": 6,
+  "source_commit": "8f9ace64a942b5c4c53206d77435ccbfe221791e",
+  "github_run": "52370860773",
+  "entry": "roblox-system/episode03/golden/render.py → market.build_market, common.gltf/ground, reference_world.pbr/surface, build_full.render_settings, animation.camera_path/mark_shots",
+  "reference": "STYLE-SPEC 1.0 / BAO-124 (private; no reference pixels in Git)",
+  "eye": [
+    1.192,
+    -3.5566,
+    1.62
+  ],
+  "lens": 29,
+  "vfov": 63.655,
+  "dof": false,
+  "actor_count": 0,
+  "contacts": {
+    "cart": 0.0,
+    "poteau": -2.384185791015625e-07,
+    "table": 0.0,
+    "table_avant": 0.0
+  },
+  "anchors_uv_0bottom": {
+    "cart": [
+      0.3748,
+      0.4624,
+      4.483
+    ],
+    "tray": [
+      0.548,
+      0.4201,
+      3.399
+    ],
+    "canopy": [
+      0.2735,
+      0.6963,
+      3.265
+    ],
+    "tree": [
+      0.6668,
+      0.7322,
+      13.449
+    ],
+    "prep": [
+      1.176,
+      0.22,
+      2.108
+    ]
+  },
+  "scales_m": {
+    "cart_height": 1.94,
+    "service_counter": 0.9,
+    "near_pickup_table": 0.72,
+    "front_canopy_height": 2.2
+  },
+  "meshes_source": [
+    "tree",
+    "shop",
+    "row",
+    "cart"
+  ],
+  "texture_hero_wood": 1024,
+  "texture_hero_stone": 1024,
+  "sky": "clear physical-direction gradient, no clouds/no artificial noise",
+  "sun": 3.25,
+  "gate": "technical only; visual/ROI and approval required",
+  "sha256": "ef40dab6331eedeb01c23859f94ee89477f72dea919387f33e68a3027c74e013"
+}
