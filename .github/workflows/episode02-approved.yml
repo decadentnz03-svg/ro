@@ -9,6 +9,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify-approval:
+    permissions: {contents: read, actions: read}
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.gate.outputs.matrix }}
@@ -17,6 +18,7 @@ jobs:
       - uses: actions/checkout@v4
         with: {persist-credentials: false}
       - id: gate
+        env: {GITHUB_TOKEN: '${{ github.token }}'}
         run: python3 roblox-system/e2/request_gate.py >> "$GITHUB_OUTPUT"
   render:
     needs: verify-approval
