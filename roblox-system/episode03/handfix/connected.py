@@ -37,9 +37,9 @@ def setup(i,draft):
   pb.rotation_mode='QUATERNION';pb.bone.inherit_scale='NONE';pb.matrix_basis=Matrix.Identity(4)
  bpy.context.view_layer.update();inv=actor.matrix_world.inverted();yawn=actor.matrix_world.to_3x3()
  def setbone(n,h,t,f):
-  pb=actor.pose.bones[n];pb.matrix=bone_matrix(pb,h,t)
+  pb=actor.pose.bones[n];goal=bone_matrix(pb,h,t);pb.matrix=goal
   for key in ('location','rotation_quaternion','scale'):pb.keyframe_insert(key,frame=f,group=n)
-  return pb.matrix.copy()
+  return goal.copy()
  def fromroot(n,mroot):
   return mroot@actor.data.bones['Root'].matrix_local.inverted()@actor.data.bones[n].head_local
  # Discrete poses of the actual root and 13 named FK joints. Shoes/knee remain on the sidewalk.
@@ -71,6 +71,14 @@ def setup(i,draft):
   report=[f,round((tip.xy-pt.xy).length,4),round(tip.z-p0.z-lifts[f],4),round((palm-tool.matrix_world.translation).length,4),round(max(errors),4)]
   assert report[1]<.035 and abs(report[2])<.025 and report[3]<.115 and report[4]<.015,(i,report)
   audits.append(report)
+ # Validate the actual full chain in every native frame, including shoulder and neck links to the bent torso.
+ root_contract=actor.data.bones['Root'].matrix_local.inverted();frame_attach=[]
+ for f in range(a,b+1):
+  sc.frame_set(f);bpy.context.view_layer.update();rootpose=actor.pose.bones['Root'].matrix.copy()
+  errs={name:round((actor.pose.bones[name].head-(rootpose@root_contract@actor.data.bones[name].head_local)).length,5) for name in ('Head','Upperarm.R','Upperarm.L','Upperleg.R','Upperleg.L')}
+  assert max(errs.values())<.035,(i,f,errs)
+  frame_attach.append([f,max(errs.values())])
+ q['pose_head_shoulder_seat_every_frame']=frame_attach;q['bodylink_verified']=True
  q.update(handfix='actual shared 13-FK kneeling actor, prop bone-parented Hand.R, shoulders/elbows/wrists contiguous',hand_checks='frame, chalk/stroke XY m, signed height error m, palm/chalk distance m, max chain gap m',hand_samples=audits)
  sc.frame_set(a);return sc,row,q
 picture.setup=setup

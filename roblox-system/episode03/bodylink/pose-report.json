@@ -1,0 +1,107 @@
+{
+  "old_source": "dd4a063873897bf411f9e3e75549acb4eb189e40",
+  "old_pose_meters": {
+    "S01": {
+      "frames": [
+        1,
+        71
+      ],
+      "first_chunk_ends": 35,
+      "max_all": 0.7170852216290827,
+      "max_after_first_chunk": 0.024409631153737704,
+      "frames_over_35mm": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "f1": 0.7170852216290827
+    },
+    "S11": {
+      "frames": [
+        695,
+        768
+      ],
+      "first_chunk_ends": 731,
+      "max_all": 0.7170852216290827,
+      "max_after_first_chunk": 0.02540421136729839,
+      "frames_over_35mm": [
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705
+      ],
+      "f1": 0.7170852216290827
+    },
+    "S14": {
+      "frames": [
+        911,
+        1015
+      ],
+      "first_chunk_ends": 945,
+      "max_all": 0.7170852216290827,
+      "max_after_first_chunk": 0.026435036890940067,
+      "frames_over_35mm": [
+        911,
+        912,
+        913,
+        914,
+        915,
+        916,
+        917,
+        918,
+        919,
+        920,
+        921,
+        922,
+        923,
+        924,
+        925,
+        926
+      ],
+      "f1": 0.7170852216290827
+    },
+    "S32": {
+      "frames": [
+        2311,
+        2372
+      ],
+      "first_chunk_ends": 2341,
+      "max_all": 0.7170852216290827,
+      "max_after_first_chunk": 0.02741640488504753,
+      "frames_over_35mm": [
+        2311,
+        2312,
+        2313,
+        2314,
+        2315,
+        2316,
+        2317,
+        2318,
+        2319
+      ],
+      "f1": 0.7170852216290827
+    }
+  },
+  "max_after_fix_meters": {
+    "S32": 0.0,
+    "S14": 0.0,
+    "S11": 0.0,
+    "S01": 0.0
+  },
+  "note": "geometric pose preflight, NOT an artistic pass; inspect actual GitHub-rendered images"
+}
