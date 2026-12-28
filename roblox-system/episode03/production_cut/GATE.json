@@ -1,0 +1,17 @@
+{
+ "episode":3,
+ "snapshot":"G4 — cổng duyệt từ một vòng sửa, không nói rằng người dùng đã xem ảnh",
+ "approved_by":"Dot: delegated self-review",
+ "strategy":"SOURCE > write scene code > render GitHub > inspect STYLE-SPEC > localized fixes > accept. No new look iteration. 3 stills per shot extracted from the same remote native frames.",
+ "independent_review":"Environment reviewer confirmed no blocking composition, staging, lighting, contact, depth or localized material issue. FR005 not applicable for this booth. Remaining G4 palette variation legitimate; see QA.md.",
+ "renderer":"EEVEE Blender 4.3.2",
+ "still_run":52373264397,
+ "still_sha256":"43c597cd0f62b575697370b080d88dd3b2d17266701d7d6244b3d5f68279cba5",
+ "source":"1eecd3a4f14d17876fe6d19a3c130140953eeca2",
+ "motion_run":52373264436,
+ "motion_frames":24,
+ "measured_ab_run":52373639056,
+ "rgb_mae_clay_base_light_material_grade":[48.592,5.178,1.648,6.643],
+ "full_render_source":"episode03/production_cut/picture.py > episode03/render_episode.buildshot and golden.market.build_market. No reused golden images.",
+ "plan_sha256":"2c7f63eefad92222f4b0e4c62db7ec656f6dc6332adbce252d39ee3c1d422f79"
+}

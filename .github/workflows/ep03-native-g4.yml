@@ -1,0 +1,132 @@
+name: EP03 • tập phim thật G4 1080 × 1920 · 24fps
+on:
+  push:
+    branches: [roblox/episode-03-chalk]
+    paths: ['roblox-system/episode03/production_cut/GATE.json']
+permissions: {contents: read}
+env: {LIBGL_ALWAYS_SOFTWARE: '1', OMP_NUM_THREADS: '4'}
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      first: ${{ steps.plan.outputs.first }}
+      others: ${{ steps.plan.outputs.others }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: plan
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          python3 - <<'PYCODE'
+          import hashlib,json
+          from pathlib import Path
+          e=Path('episode03');a=json.loads((e/'production_cut/GATE.json').read_text())
+          assert a['approved_by']=='Dot: delegated self-review'
+          assert hashlib.sha256((e/'data/plan.json').read_bytes()).hexdigest()==a['plan_sha256']
+          d=e/'preview/golden-motion'/str(a['motion_run'])
+          assert hashlib.sha256((d/'golden-mai-quay.mp4').read_bytes()).hexdigest()=='b04d490728eb104ce022b431e53094f41b0ae86d2692cb3215b51a8655d2dfcf'
+          assert int(json.loads((d/'ffprobe.json').read_text())['streams'][0]['nb_frames'])==24 and len(list(d.glob('*.png')))==3
+          assert (e/'production_cut/QA.md').is_file() and min(a['rgb_mae_clay_base_light_material_grade'])>1
+          PYCODE
+          python3 episode03/production_cut/matrix.py >> "$GITHUB_OUTPUT"
+
+  opening:
+    needs: gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.gate.outputs.first) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Từng khung Blender native, không dùng hình tĩnh hay nội suy
+        working-directory: roblox-system
+        env: {SHOT: '${{ matrix.shot }}', LO: '${{ matrix.lo }}', HI: '${{ matrix.hi }}'}
+        run: |
+          set -euo pipefail
+          python3 episode03/golden/fetch_materials.py
+          /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/production_cut/picture.py -- --shots "$SHOT" --mode production --lo "$LO" --hi "$HI" --out /tmp/out
+          python3 episode03/production_cut/assemble.py seg /tmp/out "$SHOT" "$LO" "$HI" /tmp/parts
+      - uses: actions/upload-artifact@v4
+        with: {name: 'native-${{ matrix.label }}', path: /tmp/parts, retention-days: 5, if-no-files-found: error}
+
+  picture:
+    needs: gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix: ${{ fromJSON(needs.gate.outputs.others) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: Từng khung Blender native, không dùng hình tĩnh hay nội suy
+        working-directory: roblox-system
+        env: {SHOT: '${{ matrix.shot }}', LO: '${{ matrix.lo }}', HI: '${{ matrix.hi }}'}
+        run: |
+          set -euo pipefail
+          python3 episode03/golden/fetch_materials.py
+          /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/production_cut/picture.py -- --shots "$SHOT" --mode production --lo "$LO" --hi "$HI" --out /tmp/out
+          python3 episode03/production_cut/assemble.py seg /tmp/out "$SHOT" "$LO" "$HI" /tmp/parts
+      - uses: actions/upload-artifact@v4
+        with: {name: 'native-${{ matrix.label }}', path: /tmp/parts, retention-days: 5, if-no-files-found: error}
+
+  deliver-opening:
+    needs: opening
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'native-S01-*', path: /tmp/parts, merge-multiple: true}
+      - name: Kiểm và xuất video thật cùng lời đọc/phụ đề
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          sudo apt-get -qq update && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m pip -q install --break-system-packages pillow
+          python3 episode03/prepare.py
+          d="episode03/preview/production/${GITHUB_RUN_ID}/mo-canh"
+          python3 episode03/production_cut/assemble.py finish /tmp/parts "$d" 71
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$d/kiem-tra.json" "$d/phu-de.ass"
+          if compgen -G "$d/*.jpg" > /dev/null; then git add -f "$d"/*.jpg; fi
+          for f in "$d"/*.mp4; do if [ "$(stat -c%s "$f")" -lt 95000000 ]; then git add -f "$f"; fi; done
+          git commit -m "Tập 3: mo-canh 1080×1920 đã kiểm, run ${GITHUB_RUN_ID}"
+          git pull --rebase origin roblox/episode-03-chalk;git push origin HEAD:roblox/episode-03-chalk
+      - uses: actions/upload-artifact@v4
+        with: {name: 'ep03-mo-canh-1080', path: 'roblox-system/episode03/preview/production/${{ github.run_id }}/mo-canh', retention-days: 10, if-no-files-found: error}
+
+  deliver-film:
+    needs: [opening, picture]
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'native-S*', path: /tmp/parts, merge-multiple: true}
+      - name: Kiểm và xuất video thật cùng lời đọc/phụ đề
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          sudo apt-get -qq update && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m pip -q install --break-system-packages pillow
+          python3 episode03/prepare.py
+          d="episode03/preview/production/${GITHUB_RUN_ID}/phim"
+          python3 episode03/production_cut/assemble.py finish /tmp/parts "$d" 
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$d/kiem-tra.json" "$d/phu-de.ass"
+          if compgen -G "$d/*.jpg" > /dev/null; then git add -f "$d"/*.jpg; fi
+          for f in "$d"/*.mp4; do if [ "$(stat -c%s "$f")" -lt 95000000 ]; then git add -f "$f"; fi; done
+          git commit -m "Tập 3: phim 1080×1920 đã kiểm, run ${GITHUB_RUN_ID}"
+          git pull --rebase origin roblox/episode-03-chalk;git push origin HEAD:roblox/episode-03-chalk
+      - uses: actions/upload-artifact@v4
+        with: {name: 'ep03-phim-1080', path: 'roblox-system/episode03/preview/production/${{ github.run_id }}/phim', retention-days: 10, if-no-files-found: error}

@@ -1,0 +1,43 @@
+"""Đóng đoạn thật H264 24fps; 3 still chọn từ chính frame native. Không nội suy/nhân đôi, không upscale."""
+import os,sys,json,hashlib,shutil,subprocess
+from pathlib import Path
+from PIL import Image
+E=Path(__file__).resolve().parent.parent;sys.path.insert(0,str(E));from media import P,subtitles
+def run(*args):subprocess.run(list(map(str,args)),check=True)
+def probe(file):return json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(file)]))
+def verify(file,n):
+ s=probe(file)['streams'][0];assert s['codec_name']=='h264' and (s['width'],s['height'],s['r_frame_rate'],int(s['nb_frames']))==(1080,1920,'24/1',n);return s
+def getsha(file):return hashlib.sha256(file.read_bytes()).hexdigest()
+def seg(d,i,lo,hi,out):
+ out.mkdir(parents=True,exist_ok=True);row=P['shots'][i-1];shot=row['shot'];q=json.loads((d/f'{shot}-{lo:05}-qa.json').read_text());frames=range(lo,hi+1);files=list(sorted((d/shot).glob('p_*.png')));assert [int(x.stem[2:]) for x in files]==list(frames)
+ assert all(q['hashes'][str(f)]==getsha(p) for f,p in zip(frames,files));name=out/f'{shot}-{lo:05}.mp4'
+ with Image.open(files[0]) as im:assert im.size==(1080,1920)
+ run('ffmpeg','-y','-nostdin','-loglevel','error','-framerate','24','-start_number',lo,'-i',d/shot/'p_%04d.png','-frames:v',len(files),'-an','-c:v','libx264','-pix_fmt','yuv420p','-crf','16','-preset','veryfast','-movflags','+faststart',name);verify(name,len(files))
+ q['encoded_sha256']=getsha(name);(out/(name.stem+'.json')).write_text(json.dumps(q,ensure_ascii=False))
+ a,b=row['frame_in'],row['frame_out']
+ for f in {a,(a+b)//2,b}:
+  if f not in frames:continue
+  with Image.open(files[f-lo]) as im:im.convert('RGB').resize((270,480),Image.Resampling.LANCZOS).save(out/f'{shot}-{f:05}.jpg',quality=91)
+def finish(d,out,limit=None):
+ out.mkdir(parents=True,exist_ok=True);n=0;segments=[];hashes=[];shots=set();stills=list(d.glob('S*.jpg'));seen=set()
+ for file in sorted(d.glob('S*.mp4')):
+  meta=json.loads(file.with_suffix('.json').read_text());fs=meta['rendered']
+  if limit and fs[0]>limit:continue
+  assert fs==list(range(n+1,n+len(fs)+1)),('frame gap',n,fs[:2],file);assert getsha(file)==meta['encoded_sha256'];verify(file,len(fs));n+=len(fs);segments.append(file.resolve());shots.add(meta['shot']);seen.add(meta['source']);hashes.append(dict(part=file.name,sha256=meta['encoded_sha256'],frame_in=fs[0],frame_out=fs[-1]))
+ assert len(seen)==1 and n==(limit or P['frames']),(n,len(segments));assert limit or (len(shots)==46 and len(stills)==138),(len(shots),len(stills))
+ file=out/('tap-03-cay-phan-ve-loi-thoat.mp4' if not limit else 'tap-03-mo-canh-1080.mp4');ls=out/'concat.txt';ls.write_text(''.join("file '"+str(f)+"'\n" for f in segments));ass=out/'phu-de.ass';subtitles(ass)
+ run('ffmpeg','-y','-nostdin','-loglevel','error','-f','concat','-safe','0','-i',ls,'-i',E/'data/voice.ogg','-filter:v','setpts=N/(24*TB),ass='+str(ass),'-c:v','libx264','-preset','veryfast','-crf','18','-c:a','aac','-b:a','128k','-af','apad','-t',str(n/24),'-movflags','+faststart',file)
+ verify(file,n);v=probe(file);assert any(s['codec_type']=='audio' and int(s['channels'])>=1 for s in v['streams']);ls.unlink()
+ (out/'kiem-tra.json').write_text(json.dumps(dict(sha256=getsha(file),source_commit=seen.pop(),run=os.getenv('GITHUB_RUN_ID'),native_resolution=[1080,1920],fps=24,frame_count=n,shots=len(shots),voice_clock_words=len(P['captions']),music=False,preview=bool(limit),stills=len(stills),segments=hashes),ensure_ascii=False,indent=2))
+ if not limit:
+  from PIL import ImageDraw
+  tiled=Image.new('RGB',(3*135*3,16*(240+20)),(35,43,45));pen=ImageDraw.Draw(tiled)
+  for j,row in enumerate(P['shots']):
+   files=sorted(d.glob(row['shot']+'-*.jpg'));assert len(files)==3
+   for k,f in enumerate(files):
+    tiled.paste(Image.open(f).resize((135,240),Image.Resampling.LANCZOS),((j%3)*405+k*135,(j//3)*260))
+   pen.text(((j%3)*405+2,(j//3)*260+242),row['shot']+' | start / mid / end',fill='white')
+  tiled.save(out/'138-khung-tren-phim.jpg',quality=88)
+if __name__=='__main__':
+ if sys.argv[1]=='seg':seg(Path(sys.argv[2]),*map(int,sys.argv[3:6]),Path(sys.argv[6]))
+ else:finish(Path(sys.argv[2]),Path(sys.argv[3]),int(sys.argv[4]) if len(sys.argv)>4 else None)
