@@ -1,0 +1,86 @@
+name: WildCraft · Native app proof
+on:
+  push:
+    branches: [wildcraft-render-gallery]
+    paths:
+      - '.github/workflows/wildcraft-ui-proof.yml'
+      - 'wildcraft-ui-check/render-native.mjs'
+permissions:
+  contents: read
+jobs:
+  render-native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: 3rj4n/Wildcraft3s
+          ref: 2eaa43c71cfe33105897f6dca8e00e75a55da471
+          path: upstream
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install original app as README specifies
+        working-directory: upstream
+        run: npm install --no-audit --no-fund
+      - name: Verify lint and production build separately
+        shell: bash
+        working-directory: upstream
+        run: |
+          mkdir -p ../wildcraft-ui-check/results
+          set +e
+          npm run lint > ../wildcraft-ui-check/results/upstream-lint.log 2>&1
+          LINT=$?
+          npm run build > ../wildcraft-ui-check/results/upstream-build.log 2>&1
+          BUILD=$?
+          set -e
+          printf 'npm run lint exit=%s\nnpm run build exit=%s\n' "$LINT" "$BUILD" | tee ../wildcraft-ui-check/results/upstream-checks.txt
+          git diff --exit-code
+          test "$(git rev-parse HEAD)" = 2eaa43c71cfe33105897f6dca8e00e75a55da471
+      - name: Install the test driver
+        working-directory: wildcraft-gallery
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Run upstream actual studio and capture original canvas
+        shell: bash
+        run: |
+          set -eu
+          (cd upstream && NODE_ENV=development DISABLE_HMR=true npm run dev) > wildcraft-ui-check/results/studio.log 2>&1 &
+          STUDIO=$!
+          trap 'kill $STUDIO 2>/dev/null || true' EXIT
+          CHROME_BIN="$(command -v google-chrome)" node wildcraft-ui-check/render-native.mjs
+          (cd upstream && git diff --exit-code)
+          cat wildcraft-ui-check/results/manifest.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wildcraft-native-app-proof
+          path: wildcraft-ui-check/results/
+          retention-days: 14
+          if-no-files-found: error
+  publish-native:
+    needs: render-native
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wildcraft-render-gallery
+      - uses: actions/download-artifact@v4
+        with:
+          name: wildcraft-native-app-proof
+          path: wildcraft-ui-check/results
+      - name: Publish verified outputs to the dedicated branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- wildcraft-ui-check/results/*.png wildcraft-ui-check/results/*.json wildcraft-ui-check/results/upstream-checks.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish PNGs from native WildCraft React app and MCP proof"
+            git push origin HEAD:wildcraft-render-gallery
+          fi
