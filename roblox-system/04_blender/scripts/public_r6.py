@@ -65,8 +65,19 @@ def make_actor(name,skin,shirt,pants,hair,height=1.8,monster=False):
   part('Original collar',(.20,.009,.075),(0,.185,1.385),stripe,coll,arm,'Root')
  part('Head',(.45,.425,.43),(0,0,1.65),sk,coll,arm,'Head',.055)
  if not monster:
-  part('Hair cap',(.47,.44,.17),(0,-.015,1.865),hr,coll,arm,'Head',.06)
-  part('Hair fringe',(.39,.055,.12),(.015,.195,1.79),hr,coll,arm,'Head',.025)
+  variant={'AN':1,'BA':0,'MA':3,'NGOAI':2,'CO':2,'GUARD':0,'CHILD':3}.get(name,sum(ord(c) for c in name)%4)
+  if variant==0:
+   part('Hair short',(.47,.43,.12),(0,-.016,1.855),hr,coll,arm,'Head',.045)
+   part('Hair side part',(.23,.085,.10),(.09,.182,1.80),hr,coll,arm,'Head',.025)
+  elif variant==1:
+   part('Hair swept cap',(.46,.43,.17),(0,-.012,1.87),hr,coll,arm,'Head',.065)
+   part('Hair swept lock',(.29,.07,.12),(-.095,.197,1.815),hr,coll,arm,'Head',.033)
+  elif variant==2:
+   part('Hair neat',(.47,.44,.13),(0,-.025,1.86),hr,coll,arm,'Head',.047)
+   part('Hair temple',(.10,.24,.16),(-.18,.025,1.785),hr,coll,arm,'Head',.037)
+  else:
+   part('Hair rounded',(.48,.44,.19),(0,-.012,1.86),hr,coll,arm,'Head',.07)
+   part('Hair curl',(.19,.11,.105),(.10,.194,1.825),hr,coll,arm,'Head',.04)
  for side,sgn in [('L',1),('R',-1)]:
   xx=sgn*.45;lx=sgn*.17
   part('Upperarm '+side,(.26,.32,.30),(xx,0,1.30),top,coll,arm,'Upperarm.'+side,.009)

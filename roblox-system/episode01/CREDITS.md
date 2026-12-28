@@ -17,3 +17,4 @@ CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Poly Haven CC0: Asphalt 02, Concrete Pavement 02, Leafy Grass, Brick Wall 001, Kloofendal 48d Partly Cloudy Pure Sky. https://polyhaven.com/license
 Narration: nguyên tác tiếng Việt, Piper neural vi_VN-vais1000-medium dataset CC BY 4.0, https://huggingface.co/rhasspy/piper-voices/blob/main/vi/vi_VN/vais1000/medium/MODEL_CARD . No cloned reference actor, no reference audio/music.
 Public cast: nguyên tác geometry/2D printed face/13 FK, không dùng rig/HD face/catalog upload hạn chế quyền phân phối.
+Wood Floor (sàn gym, chỉnh nắng bake sai cảnh đêm): Dimitrios Savva, CC0. https://polyhaven.com/a/wood_floor . Maps source SHA trong source.json.

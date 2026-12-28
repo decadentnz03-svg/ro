@@ -1,0 +1,14 @@
+# Audit Episode 01 — proof V1 and corrections
+Không công bố PASS toàn bộ chỉ vì renderer chạy.
+| Nguồn/yêu cầu | Trạng thái | Bằng chứng/phạm vi |
+|---|---|---|
+| 4 ZIP gốc đã tích hợp baseline | PASS baseline, public scope khác | 7 rigs/377 faces local inventory và 2 guide nguồn private. Không phân phối file rig sửa/face PNG quyền chưa rõ. EP01 public dùng 13 FK nguyên tác public_r6.py và face 2D procedural; private workflow vẫn dùng supplied assets. |
+| Kreelux 01/02 original story, 10 beat, voice tags | PASS | 10 SRT private đã phân tích; script Nhà nào tắt đèn nguyên tác user duyệt, 59 câu. |
+| Kreelux 03 voice clock | PASS timing; independent ASR retry | Piper offline CC BY dataset, 151.121587s, 690 strict phoneme-aligned syllables theo đúng sample PCM (digits đọc thành tiếng Việt). resolve_plan.py tạo 59 shots/3627 frames 24fps/SRT one word. Không fake timestamp; không có ElevenLabs key, không clone voice reference. |
+| Kreelux 04/06 real CC BY/CC0 / script rebuild | PASS implementation | 10 CC BY model derivative có hash/credit + Poly Haven CC0 PBR; private API token không public. ep01_world.py dùng common.gltf/ground, reference_world material/text, real pine Geometry Nodes; scene mới ven sông/đồi, không map cũ. |
+| Kreelux 05 rigs, face, wardrobe | PARTIAL/N/A public | Public 20 R6 nguyên tác, 13 FK tương thích, pose/face 2D mỗi frame; không phát hành rig/face/catalog gốc, wardrobe đơn giản theo user. Không coi là Blocky imported gốc. |
+| Kreelux 08 animation + In This Town pure frame | PASS code/selected QA; PARTIAL all shots | ep01_render.py apply_frame resets state every frame, moved cinema/demo house/gym + actors, mood, rain, action/cam tied plan, physical ground 52 anchors. 15/15 checks selected preview start/mid/end after adjustment; full 59-shot QA and final motion pending. |
+| Camera/scale user feedback | PASS numeric proof V1, FAIL aesthetic | Perspective, no DOF/ortho; lower camera 2.5m near 1.7–1.9m R6, lenses 27–34; 5 GH stills success, selected main actor bbox 100%, sightline clear. But these V1 images not delivered as approved: storefront day underlit, mask/pane awkward; gym baked sunlight wrong for night; cinema side/reveal incorrect; ridge near building/tree/bench. |
+| Corrections V2 | IMPLEMENTED / awaiting image QA | Day sun toward actual facade + bounce, flat print readable, actual licensed atlas window mask not fake pane. Wood Floor CC0 gym, physical white court lines, night panes/soft cast shadows; cinema front camera+warm sign, ridge actors/camera clear plaza, varied original hair & crowd angles. Recheck true GitHub images before forwarding. |
+| GitHub render | PASS runtime/proof | run 52365949906 commit 10a459e2ba5b1169975771c24352b2d8d7d6626a; five actual EEVEE stills 648x1152, 8 samples, hashes in QA. Not yet finished story video. |
+| Full video + final QA | PENDING | 1080x1920/24fps/16 samples/raytrace final only after visual and full shot/motion QA. No music/source audio. |

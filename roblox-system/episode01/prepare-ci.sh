@@ -9,6 +9,7 @@ echo 'f8a721c64a552bc6c0da7e38258c5dbf41af71d50a377bdb67d23944f5ba1800  episode0
 python3 04_blender/scripts/fetch_assets.py polyhaven kloofendal_48d_partly_cloudy_puresky --resolution 2k
 for u in asphalt_02 concrete_pavement_02 leafy_grass; do python3 04_blender/scripts/fetch_tex.py "$u" --resolution 2k; done
 python3 04_blender/scripts/fetch_tex.py brick_wall_001 --resolution 1k
+python3 04_blender/scripts/fetch_tex.py wood_floor --resolution 2k
 python3 - <<'PY'
 import json
 from pathlib import Path

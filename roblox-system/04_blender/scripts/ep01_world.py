@@ -1,7 +1,7 @@
 """Episode 01 only: distinct river neighbourhood, old cinema, school sports hall, safe ridge.
 Real licensed glTF, PBR textures, named anchors. No prior town map used.
 """
-import bpy,math,random
+import bpy,math,random,numpy as np
 from mathutils import Vector,Matrix
 from common import ROOT,AS,collection,material,lm,gltf,bbox,move_to,ground,camera
 from reference_world import pbr,surface,text,cyl,rotate
@@ -116,7 +116,7 @@ def clone(obs,at,name,angle=0,height=None):
   dst=o.copy();dst.data=o.data;dst.name=name+' • '+o.name;collection(name).objects.link(dst);dst.matrix_world=tr@o.matrix_world;out.append(dst)
  bpy.context.view_layer.update();return out
 def sign(label,loc,width,angle=180,group='03 • Signs',color='#2176a7',size=.28):
- board=mat('Sign enamel '+color,color,.53);letter=mat('Flat printed ivory','#fff5df',.77)
+ board=mat('Sign enamel '+color,color,.53);letter=mat('Flat printed ivory','#fff5df',.77);pr=letter.node_tree.nodes.get('Principled BSDF');pr.inputs['Emission Color'].default_value=lm('#fff5df');pr.inputs['Emission Strength'].default_value=.17
  box(label+' plate',(width,.08,.50),loc,board,group,angle)
  a=math.radians(angle);at=Vector(loc)+Vector((math.sin(a)*.041,-math.cos(a)*.041,0))
  obj=text(label,at,size,letter,(math.pi/2,0,a),group);obj.data.extrude=0;obj.data.bevel_depth=0
@@ -128,6 +128,24 @@ def point(n,loc,energy,col=(1,.66,.32),shadow=False):
  o=bpy.data.objects.new(n,d);collection('Lighting').objects.link(o);o.location=loc;LIGHTS[n]=(o,energy);return o
 def bookmark(name,objs):
  bpy.context.view_layer.update();DYNAMIC[name]=[(o,o.matrix_world.copy()) for o in objs]
+def shop_window_material():
+ # Same glass regions identified in original CC-BY atlas; generated mask has no source pixels.
+ N=512;a=np.zeros((N,N,4),dtype=np.float32);a[:,:,3]=1
+ def fill(x0,y0,x1,y1,f):
+  a[N-round(y1*N/1024):N-round(y0*N/1024),round(x0*N/1024):round(x1*N/1024),:3]=f
+ for x0,x1 in [(169,225),(239,296),(438,493),(512,567),(721,778),(790,853)]:
+  for y0,y1 in [(619,688),(703,767)]:fill(x0,y0,x1,y1,1)
+ for x0,x1 in [(91,220),(236,348),(671,793),(810,934)]:
+  for y0,y1 in [(222,384),(402,443)]:fill(x0,y0,x1,y1,.67)
+ im=bpy.data.images.new('Original window-only UV mask',width=N,height=N,alpha=True);im.colorspace_settings.name='Non-Color';im.pixels.foreach_set(a.flatten());im.pack()
+ for m in bpy.data.materials:
+  if not m.use_nodes or 'storefront_1' not in m.name or 'side' in m.name:continue
+  n=m.node_tree.nodes;l=m.node_tree.links;pr=next((x for x in n if x.type=='BSDF_PRINCIPLED'),None)
+  if not pr or not pr.inputs['Base Color'].is_linked:continue
+  src=pr.inputs['Base Color'].links[0].from_socket;mask=n.new('ShaderNodeTexImage');mask.image=im;mask.name='Glass UV mask'
+  mul=n.new('ShaderNodeMath');mul.operation='MULTIPLY';mul.name='Window mood factor';mul.inputs[1].default_value=.65;l.new(mask.outputs[0],mul.inputs[0])
+  mx=n.new('ShaderNodeMixRGB');mx.inputs[2].default_value=lm('#ffd972');l.new(src,mx.inputs[1]);l.new(mul.outputs[0],mx.inputs[0]);l.new(mx.outputs[0],pr.inputs['Base Color'])
+  pr.inputs['Emission Color'].default_value=lm('#ffd271');l.new(mul.outputs[0],pr.inputs['Emission Strength'])
 def buildings():
  pale=mat('Clean warm stone','#c5b6a0');steel=mat('Painted navy metal','#37495b',.48);wood=mat('Warm wood','#765332')
  villa=import_at(UID['villa'],'03 • An family house',(-30,-22,.18),6.2,180)
@@ -178,23 +196,65 @@ def buildings():
  bpy.context.view_layer.update()
  # Story clues printed on flat surfaces. Selectively lit façades at night.
  lam=emissive('Home window glass','#f7bb61',.10,1.6)
- box('Family lit window',(1.10,.035,.85),(-30.4,-18.05,2.2),lam,'03 • Home light')
- box('Grocery lit display',(1.6,.035,.90),(-6.4,-16.08,1.8),lam,'03 • Grocery light')
- # Small real display objects in front of electricity shop: boxes of batteries (original labels).
- for i in range(4):
-  box('Battery pack',(.32,.18,.38),(4.2+i*.39,-17.7,1.05),mat('Battery paper','#f2c24f'),'03 • Shop props')
-  sign('PIN',(4.2+i*.39,-17.59,1.07),.30,180,'03 • Shop props','#244c68',.10)
- box('Shop product display',(2.0,.52,.82),(4.9,-17.75,.72),wood,'03 • Shop props')
+ shop_window_material()
+ # Original small battery/candy props in front of actual grocery façade; print at physical scale.
+ for xx,yy,label in [(-2.75,-15.30,'PIN'),(5.7,-17.95,'PIN')]:
+  box('Product stand',(1.2,.47,.77),(xx,yy,.56),wood,'03 • Shop props')
+  for i in range(4):
+   x0=xx-.44+i*.28
+   box('Battery box',(.24,.19,.30),(x0,yy,1.10),mat('Battery paper','#f2c24f'),'03 • Shop props')
+   t=text(label,(x0,yy+.097,1.12),.087,steel,(math.pi/2,0,math.pi),'03 • Shop props');t.data.extrude=0;t.data.bevel_depth=0
  return villa,cottage,cinema,shop
 def gym():
  obs=gltf(UID['gym'],GYM);floor=next(o for o in obs if 'Floor_38' in o.name);flo,fhi=bbox([floor])
  center=Vector(((flo.x+fhi.x)/2,(flo.y+fhi.y)/2,flo.z));tr=Matrix.Translation(GYM_BASE)@Matrix.Scale(.05,4)@Matrix.Translation(-center)
  for o in obs:o.matrix_world=tr@o.matrix_world
  bpy.context.view_layer.update()
+ # The source anime asset has baked daytime sunlight and skyline. Keep actual hoops,
+ # beams, court dimensions and walls; replace incompatible baked surfaces with CC0 wood and physical panes.
+ woodfloor=pbr('wood_floor','Real gym hardwood • CC0',tint=(.93,.82,.67,1));wall=mat('Gym warm neutral plaster','#d3c5b1');panel=mat('Gym warm wood lower panel','#95613d')
+ metal=mat('Gym mullion dark blue','#506778');glass=emissive('Inside window blue glass','#8baec4',.08,.16)
+ for ob in obs:
+  if 'Floor_38' in ob.name:
+   ob.data.materials.clear();ob.data.materials.append(woodfloor);uv=ob.data.uv_layers.active or ob.data.uv_layers.new()
+   for poly in ob.data.polygons:poly.material_index=0
+   for li in ob.data.loops:
+    v=ob.matrix_world@ob.data.vertices[li.vertex_index].co;uv.data[li.index].uv=(v.x/1.7,v.y/1.7)
+  if any(x in ob.name for x in ['Wall_Far_39','Wall_Near_40','Wall_Left_41','Wall_Right_42']):
+   ob.data.materials.clear();ob.data.materials.append(wall)
+   for poly in ob.data.polygons:poly.material_index=0
+ x,y,z=GYM_BASE;cream=mat('Court painted ivory','#f2edd6');blue=mat('Court painted blue','#367d99')
+ # Physical sports markings, not sunlight baked into an image.
+ for dx in [-6.9,6.9]:box('Side line',(.055,21.0,.006),(x+dx,y,z+.005),cream,GYM)
+ for dy in [-10.5,10.5,0]:box('End center line',(13.8,.055,.006),(x,y+dy,z+.005),cream,GYM)
+ for dy in [-8.6,8.6]:
+  box('Key line',(3.5,.055,.006),(x,y+dy,z+.006),blue,GYM)
+  for dx in [-1.75,1.75]:box('Key boundary',(.055,3.6,.006),(x+dx,y+math.copysign(8.75,dy),z+.006),blue,GYM)
+ for i in range(48):
+  a=i*math.pi*2/48;b=(i+1)*math.pi*2/48;v1=Vector((x+1.65*math.cos(a),y+1.65*math.sin(a),z+.006));v2=Vector((x+1.65*math.cos(b),y+1.65*math.sin(b),z+.006));d=v2-v1
+  box('Center circle paint',(d.length,.044,.006),(v1+v2)*.5,blue,GYM,math.degrees(math.atan2(d.y,d.x)))
+ # Side walls gain actual paneling and window mullions. Leave north reveal wall camera opening.
+ for side in [-1,1]:
+  xx=x+side*7.46
+  box('Interior wood wainscot',(.055,22.8,1.34),(xx,y,z+.67),panel,GYM)
+  for j in range(5):
+   yy=y-8.4+j*4.2
+   box('Interior night window',(.035,3.1,2.05),(xx-side*.055,yy,z+4.75),glass,GYM)
+   for dz in [-1.02,0,1.02]:box('Window horizontal steel',(.055,3.16,.050),(xx-side*.087,yy,z+4.75+dz),metal,GYM)
+   for off in [-1.53,-.77,0,.77,1.53]:box('Window vertical steel',(.055,.045,2.08),(xx-side*.087,yy+off,z+4.75),metal,GYM)
+ for signv in [-1,1]:
+  yy=y+signv*11.25
+  box('Interior end wood base',(14.9,.055,1.34),(x,yy,z+.67),panel,GYM)
+  if signv<0:
+   for j in range(4):
+    xx=x-5.4+j*3.5
+    box('End cool night pane',(2.85,.035,2.05),(xx,yy+.06,z+4.6),glass,GYM)
+    for dx in [-1.43,0,1.43]:box('End steel frame',(.05,.055,2.07),(xx+dx,yy+.085,z+4.6),metal,GYM)
+    for dz in [-1.025,0,1.025]:box('End steel cross',(2.9,.055,.05),(xx,yy+.085,z+4.6+dz),metal,GYM)
  # Model is actual detailed indoor basketball court. Exterior cladding is bespoke architecture around it.
  brick=pbr('brick_wall_001','Gym masonry CC0',tint=(.84,.79,.71,1))
  pale=mat('Gym concrete trim','#adb6bc');steel=mat('Gym blue steel','#35566e');roof=mat('Gym standing seam roof','#566b78',.58)
- win=emissive('Gym golden window interior','#ffc775',.15,1.30)
+ win=emissive('Gym golden window interior','#82a6be',.08,1.30)
  x,y,z=GYM_BASE;group=GYMOUT
  # Outside four wall sides clad, upper bands of clean windows (the source interior remains intact).
  for side in [-1,1]:
@@ -238,7 +298,10 @@ def gym():
  # Amber lamps in the windows put warm pools on the real indoor hardwood.
  for i,yy in enumerate([y-8.8,y-4,y+1,y+7.8]):
   point('Gym window %02d'%i,(x-6.6,yy,z+3.1),110,(1,.67,.35));point('Gym window right %02d'%i,(x+6.6,yy,z+3.1),110,(1,.67,.35))
- for i,yy in enumerate([y-6,y+2,y+8]):point('Gym ceiling %02d'%i,(x,yy,z+6.0),620,(1,.85,.66))
+ for i,yy in enumerate([y-6,y+2,y+8]):point('Gym ceiling %02d'%i,(x,yy,z+6.0),230,(1,.86,.72),True)
+ for i,yy in enumerate([y-5,y+4]):
+  d=bpy.data.lights.new('Gym soft ceiling '+str(i),'AREA');d.energy=0;d.color=(1,.91,.79);d.size=5.0
+  o=bpy.data.objects.new(d.name,d);collection('Lighting').objects.link(o);o.location=(x,yy,z+6.5);LIGHTS[d.name]=(o,460)
  # Digital wall clock authored flat print; update text body from pure frame function.
  clock=sign('09:40',(x-1.8,y+10.9,z+5.5),2.5,0,GYM,'#152c46',.45)[0];DYNAMIC['clock']=clock
  DYNAMIC['gym_window_wall']=next(o for o in obs if 'Wall_Far_39' in o.name)
@@ -295,14 +358,14 @@ def lighting():
  mx=n.new('ShaderNodeMixRGB');mx.name='DAY_NIGHT';mx.inputs[1].default_value=(.015,.034,.095,1);l.new(hue.outputs[0],mx.inputs[2])
  bg=n.new('ShaderNodeBackground');bg.inputs['Strength'].default_value=.83;l.new(mx.outputs[0],bg.inputs[0]);out=n.new('ShaderNodeOutputWorld');l.new(bg.outputs[0],out.inputs['Surface'])
  for name,angles,color,energy,shadow in [('Day key',(31,-36,-29),(1,.94,.86),3.8,True),('Day bounce',(-23,35,148),(.80,.90,1),.82,False)]:
-  d=bpy.data.lights.new(name,'SUN');d.energy=energy;d.color=color;d.angle=math.radians(1.0);d.use_shadow=shadow;o=bpy.data.objects.new(name,d);collection('Lighting').objects.link(o);o.rotation_euler=tuple(map(math.radians,angles))
+  d=bpy.data.lights.new(name,'SUN');d.energy=energy;d.color=color;d.angle=math.radians(1.0);d.use_shadow=shadow;o=bpy.data.objects.new(name,d);collection('Lighting').objects.link(o);o.rotation_euler=Vector((.38,-.50,-.78) if name=='Day key' else (-.22,-.45,-.86)).to_track_quat('-Z','Y').to_euler()
  s.view_settings.view_transform='Standard';s.view_settings.look='None';s.view_settings.exposure=.16
  # Camera-relative fill for readable night faces, not a permanent relighting of all city lights.
  d=bpy.data.lights.new('Shot face fill','AREA');d.energy=0;d.color=(.77,.87,1);d.size=4.3;d.use_shadow=False;o=bpy.data.objects.new('Shot face fill',d);collection('Lighting').objects.link(o)
- for n,p,e in [('Home glow',(-30,-17.7,2.2),100),('Grocery glow',(-4,-15.7,2.1),120),('Cinema forecourt',(-15,-15.8,3.1),80),('Dad shop glow',(5.4,-18.0,2.3),130)]:point(n,p,e)
+ for n,p,e in [('Home glow',(-30,-17.7,2.2),100),('Grocery glow',(-4,-15.7,2.1),120),('Cinema forecourt',(-15,-15.8,3.1),80),('Dad shop glow',(5.4,-18.0,2.3),130),('Cinema hill sign',(-19,36.0,12.9),250),('Cinema hill doorway',(-19,35.8,9.3),180)]:point(n,p,e)
 def set_lighting(mood,eye,target,gymdark=False,flash=0):
- s=bpy.context.scene;night=mood in ('night','storm','dawnnight','interior');d=bpy.data.lights['Day key'];d.energy=(.58+flash if night else 3.8);d.color=(.49,.65,1) if night else (1,.94,.86)
- b=bpy.data.lights['Day bounce'];b.energy=.26 if night else .82;b.color=(.45,.61,.92) if night else (.80,.90,1)
+ s=bpy.context.scene;night=mood in ('night','storm','dawnnight','interior');d=bpy.data.lights['Day key'];d.energy=((.22 if mood=='interior' else .70)+flash if night else 4.10);d.color=(.49,.65,1) if night else (1,.94,.86)
+ b=bpy.data.lights['Day bounce'];b.energy=(.10 if mood=='interior' else .37) if night else 1.05;b.color=(.45,.61,.92) if night else (.80,.90,1)
  mix=s.world.node_tree.nodes['DAY_NIGHT'];mix.inputs[0].default_value=0 if night else 1
  for o,e in LIGHTS.values():
   o.data.energy=e if night else 0
@@ -310,11 +373,15 @@ def set_lighting(mood,eye,target,gymdark=False,flash=0):
  for m in bpy.data.materials:
   if not m.use_nodes or 'night_strength' not in m:continue
   p=m.node_tree.nodes.get('Principled BSDF');p.inputs['Emission Strength'].default_value=m['night_strength'] if night and not (gymdark and m.name.startswith('Gym')) else .03
+  if m.name=='Gym golden window interior':
+   p.inputs['Base Color'].default_value=lm('#d6a256' if night and not gymdark else '#829fb2');p.inputs['Emission Color'].default_value=lm('#ffd27d' if night else '#829fb2')
+ for m in bpy.data.materials:
+  if m.use_nodes and 'Window mood factor' in m.node_tree.nodes:m.node_tree.nodes['Window mood factor'].inputs[1].default_value=1.05 if night else .58
  f=bpy.data.objects['Shot face fill'];f.location=Vector(eye)+Vector((0,0,.50));f.rotation_euler=(Vector(target)-f.location).to_track_quat('-Z','Y').to_euler();f.data.energy=(175 if mood=='interior' else 100) if night else 35
 def anchors():
  # Stage coordinates measured against terrain and actual gym-floor geometry.
  a={'street':(-31,-15),'an_home':(-31,-15.7),'dad_home':(-28.5,-15.4),'grocery':(-5.7,-14.5),'grocery_friend':(-4.0,-14.8),'electric':(5.1,-17.2),'electric_dad':(6.4,-17.4),
- 'cinema':(-15.4,-14.6),'cinema_dad':(-14.2,-14.8),'empty_plot':(-15,-19),'empty_dad':(-16.1,-18.2),'grandma':(20,-18.4),'child_school':(18.8,-18.4),'school_entrance':(13,-16.8),'guard':(15,-17.7),'ridge':(-12,28),'ridge_dad':(-10.2,28.6),'ridge_friend':(-9,29.1),'ridge_customer':(-9.3,31.2),
+ 'cinema':(-15.4,-14.6),'cinema_dad':(-14.2,-14.8),'empty_plot':(-15,-19),'empty_dad':(-16.1,-18.2),'grandma':(20,-18.4),'child_school':(18.8,-18.4),'school_entrance':(13,-16.8),'guard':(15,-17.7),'ridge':(-2.5,34.8),'ridge_dad':(-.7,34.9),'ridge_friend':(-4.1,36.5),'ridge_customer':(-3,39),
  'rescue':(5.5,10.2),'river_bank':(2,-8),'demo_giant':(-43,-12.0),'giant_bridge':(4,8.6)}
  for k,(x,y) in a.items():
   try:z=ground(x,y,z_start=12,collection_name=GROUND)+.012

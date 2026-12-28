@@ -109,6 +109,7 @@ def apply_frame(s,cam,f):
   if action=='sit':p.z-=.32
   he=orient(p,eye)
   if action=='walk':he=180 if n==23 else he
+  if action=='sit':he=he+52 if int(role[1:])%2 else he-30
   if role=='GIANT' and n<=2:he=-90
   pv=pose(action,f/22+(sum(ord(c) for c in role)%7)*.16,role)
   set_actor(a,p,he,expression,pv,True)

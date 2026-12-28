@@ -32,7 +32,7 @@ CAM={
  'cry':((8.0,-25.8,3.15),(10.3,-29.7,1.8),38,True),
  'balcony':((10.3,-25.6,5.9),(13.0,-20.4,4.85),30,True),
  'viewhill':((13.0,-19.1,5.55),(-19,31,10.4),30,True),
- 'cinemahill':((-24.5,24.0,9.3),(-19,32,11.3),34,False),
+ 'cinemahill':((-23.5,42.0,9.55),(-19,33.0,11.0),28,False),
  'hillwide':((-35,16,12.5),(-8,37,9.0),28,False),
  'riverclue':((-25,5,8.2),(-17,-20,3.0),28,False),
  'gymdad':((9.5,-25.4,3.05),(12.7,-28.7,2.05),31,True),
@@ -44,10 +44,10 @@ CAM={
  'lifttrack':((-5,-5,22),(13,-8,9.5),26,False),
  'cup':((14.0,-31.7,2.7),(16.8,-34,1.98),53,True),
  'floodmorning':((-6,-1.0,10.0),(15,-22,3.0),29,False),
- 'ridgeday':((-18.4,24.8,9.40),(-10.8,29.7,8.65),30,False),
+ 'ridgeday':((3.8,37.7,9.55),(-2.5,34.0,8.75),28,False),
  'ridgecommunity':((-29,17,12.0),(1,36,9.0),27,False),
- 'ridgehomes':((-17,27,9.45),(-8,36,8.9),29,False),
- 'endservice':((-15.6,24.8,9.35),(-10.3,29.7,8.65),32,False)
+ 'ridgehomes':((1,39.0,9.6),(-5.0,33.5,9.0),28,False),
+ 'endservice':((3.6,36.8,9.35),(-2.0,34.8,8.65),29,False)
 }
 # actors values: role, measured anchor, expression, simple acting cue. Extra characters are staged as local life.
 def A(role,anchor,face='smile',action='idle'):return [role,anchor,face,action]
@@ -68,7 +68,7 @@ R(7,'hotel','night',[],'Rooftop 48 bóng đèn thật; shot môi trường')
 R(8,'cinema','night',[],'Rạp Bình Minh tối, nhận diện biển 2D')
 R(9,'empty','day',[],'Match cut cùng lô đất, không còn rạp')
 R(10,'emptydetail','day',[],'Nền sạch, cây mang đi; vắng có lý do')
-R(11,'home','day',[AN,BA],'Giới thiệu An giữa phố có nhà thật')
+R(11,'home','day',[A('AN','an_home','smile','gesture'),A('BA','dad_home','smile','repair')],'Giới thiệu An giữa phố có nhà thật')
 R(12,'dad','day',[A('BA','electric_dad','smile','repair'),A('AN','electric')],'Ba sửa đèn trước tiệm')
 R(13,'twoshot_home','day',[A('AN','an_home','concern'),A('C0','dad_home','smile','gesture')],'Bạn trêu An')
 R(14,'empty','day',[A('AN','cinema','concern')],'Quay lại địa điểm đã thấy')
