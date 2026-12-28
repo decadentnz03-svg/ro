@@ -1,0 +1,64 @@
+name: EP03 • kiểm parallax golden một giây
+on:
+  push:
+    branches: [roblox/episode-03-chalk]
+    paths: ['roblox-system/episode03/golden_motion/request.json']
+permissions:
+  contents: read
+env: {LIBGL_ALWAYS_SOFTWARE: '1', OMP_NUM_THREADS: '4'}
+jobs:
+  chunk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include: [{lo: 1, hi: 6}, {lo: 7, hi: 12}, {lo: 13, hi: 18}, {lo: 19, hi: 24}]
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/ep03-setup
+      - name: 6 frame Blender thật/chunk, 24 fps
+        working-directory: roblox-system
+        env: {LO: '${{ matrix.lo }}', HI: '${{ matrix.hi }}'}
+        run: |
+          set -euo pipefail
+          python3 episode03/golden/fetch_materials.py
+          /tmp/ep03-blender/blender -b -t 4 --factory-startup --disable-autoexec --python-exit-code 2 -P episode03/golden_motion/sequence.py -- "$LO" "$HI" /tmp/seg
+      - uses: actions/upload-artifact@v4
+        with: {name: 'ep03-golden-frames-${{ matrix.lo }}', path: /tmp/seg, retention-days: 3}
+  assemble:
+    needs: chunk
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: roblox/episode-03-chalk}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'ep03-golden-frames-*', merge-multiple: true, path: /tmp/all}
+      - name: Kiểm từng checksum, ghép MP4 và giữ ảnh đầu/giữa/cuối
+        run: |
+          set -euo pipefail
+          sudo apt-get -qq update && sudo apt-get install -y -qq ffmpeg
+          d="roblox-system/episode03/preview/golden-motion/${GITHUB_RUN_ID}"
+          mkdir -p "$d"
+          cd /tmp/all
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          records=[json.loads(f.read_text()) for f in Path('.').glob('check-*.json')];hashes={int(k):v for r in records for k,v in r['frames'].items()}
+          assert set(hashes)==set(range(1,25)) and len(list(Path('.').glob('f_*.png')))==24
+          for i,h in hashes.items():assert hashlib.sha256(Path(f'f_{i:04}.png').read_bytes()).hexdigest()==h
+          PY
+          cd "$GITHUB_WORKSPACE"
+          ffmpeg -nostdin -loglevel error -framerate 24 -start_number 1 -i /tmp/all/f_%04d.png -frames:v 24 -c:v libx264 -pix_fmt yuv420p -crf 16 -movflags +faststart "$d/golden-mai-quay.mp4"
+          cp /tmp/all/f_0001.png "$d/dau.png"; cp /tmp/all/f_0012.png "$d/giua.png"; cp /tmp/all/f_0024.png "$d/cuoi.png"
+          ffprobe -v error -show_streams -show_format -of json "$d/golden-mai-quay.mp4" > "$d/ffprobe.json"
+          test "$(jq -r '.streams[0].nb_frames' "$d/ffprobe.json")" = 24
+          (cd "$d"; sha256sum *.png *.mp4 > SHA256SUMS.txt)
+          git config user.name 'github-actions[bot]';git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$d";git commit -m "Tập 3: kiểm parallax bối cảnh, 24 frame thật, chưa phải video tập"
+          git pull --rebase origin roblox/episode-03-chalk;git push origin HEAD:roblox/episode-03-chalk
+      - uses: actions/upload-artifact@v4
+        with: {name: ep03-golden-triple-motion, path: 'roblox-system/episode03/preview/golden-motion/${{ github.run_id }}'}

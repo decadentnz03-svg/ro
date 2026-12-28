@@ -65,14 +65,31 @@ def bowl(n,at,r,metal):
    k=j*segments+i;k2=j*segments+(i+1)%segments;fs.append((k,k2,k2+segments,k+segments))
  return mesh(n,vs,fs,[metal])
 def loaf(n,x,y,z,t,shade):
- o=ico(n,(x,y,z),(.14,.061,.052),shade);o.rotation_euler.z=t
- for off in (-.059,-.012,.045):
-  px=x+off*math.cos(t);py=y+off*math.sin(t)
-  line('Entaille de pain',[(px-.010,py-.022,z+.041),(px+.010,py+.023,z+.044)],.0045,'#f0cb85')
+ # Bánh mì dài có rãnh, không dùng quả cầu faceted trông như cục gỗ.
+ sx,sy,sz=.198,.071,.061
+ nr,ns=12,22;v=[];f=[]
+ for j in range(nr+1):
+  u=math.pi*j/nr;xx=-sx*math.cos(u);radius=max(.008,math.sin(u)**.68)
+  for i in range(ns):
+   a=2*math.pi*i/ns;yy=sy*radius*math.cos(a);zz=sz*radius*math.sin(a)
+   v.append((x+xx*math.cos(t)-yy*math.sin(t),y+xx*math.sin(t)+yy*math.cos(t),z+max(-sz*.63,zz)))
+ for j in range(nr):
+  for i in range(ns):k=j*ns+i;k2=j*ns+(i+1)%ns;f.append((k,k2,k2+ns,k+ns))
+ crust=material('Vỏ bánh nướng '+n+str(t),shade,.88);nd=crust.node_tree.nodes;l=crust.node_tree.links;noise=nd.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=5;noise.inputs['Detail'].default_value=2;coord=nd.new('ShaderNodeTexCoord');l.new(coord.outputs['Generated'],noise.inputs['Vector']);ramp=nd.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].color=lm('#9c5523');ramp.color_ramp.elements[1].color=lm(shade);l.new(noise.outputs['Fac'],ramp.inputs[0]);l.new(ramp.outputs[0],nd.get('Principled BSDF').inputs['Base Color'])
+ o=mesh(n,v,f,[crust])
+ for poly in o.data.polygons:poly.use_smooth=True
+ for off in (-.10,-.03,.041,.102):
+  pts=[]
+  for k in range(6):
+   dx=off+(k-2.5)*.006;dy=(k-2.5)*.013;h=sz*((max(.001,1-(dx/sx)**2))**.34)*max(0,1-(dy/sy)**2)**.5
+   pts.append((x+dx*math.cos(t)-dy*math.sin(t),y+dx*math.sin(t)+dy*math.cos(t),z+h+.001))
+  line('Đường rạch vỏ bánh',pts,.0065,'#f5cb84')
 def cotton(x,y,z,col):
  line('Bâton de barbe à papa',[(x,y,z),(x+.012,y+.005,z+.36)],.006,'#b89869')
- for j in range(4):
-  a=j*2.5;ico('Kẹo bông trong ly',(x+math.cos(a)*.025,y+math.sin(a)*.027,z+.29+j*.044),(.078-j*.007,.072-j*.007,.10),col)
+ for j in range(3):
+  a=j*2.5;bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=1.0,location=(x+math.cos(a)*.02,y+math.sin(a)*.024,z+.29+j*.052));puff=bpy.context.object;puff.name='Kẹo bông trên que';puff.scale=(.080-j*.007,.078-j*.007,.089)
+  c=material('Kẹo bông mịn '+str(j),col,.94);puff.data.materials.append(c)
+  for poly in puff.data.polygons:poly.use_smooth=True
 def build_market():
  world();stone=pbr('cobblestone_pavement','Đá tự nhiên • quầy hội',tint=(.83,.89,.91,1));wood=pbr('wood_table','Bàn gỗ thật • Poly Haven',tint=(.95,.86,.73,1));grass=pbr('leafy_grass','Vạt cỏ ven chợ',tint=(.44,.83,.42,1));asphalt=pbr('asphalt_02','Đường asphalt')
  # Sàn chống see-through, đá nhìn cận chỉ chiếm vùng hoạt động. Xa hơn là lối qua đường và triền vườn.
@@ -97,18 +114,33 @@ def build_market():
   bm=bmesh.new();bm.from_mesh(ob.data);upper=[v for v in bm.verts if (ob.matrix_world@v.co).z>.873]
   if upper:bmesh.ops.delete(bm,geom=upper,context='VERTS');bm.to_mesh(ob.data);ob.data.update()
   bm.free()
+ # Giữ kính nhưng không để dither xanh biến thức ăn bên trong thành khối sữa đục ban ngày.
+ for ob in st.P['cart'].objects:
+  if ob.type!='MESH':continue
+  for m in ob.data.materials:
+   if not m or 'glass' not in m.name.lower() or not m.use_nodes:continue
+   pr=m.node_tree.nodes.get('Principled BSDF')
+   if pr is not None:
+    for lnk in list(pr.inputs['Alpha'].links):m.node_tree.links.remove(lnk)
+    pr.inputs['Alpha'].default_value=.19;pr.inputs['Roughness'].default_value=.23
+    if 'Transmission Weight' in pr.inputs:pr.inputs['Transmission Weight'].default_value=0.0
+    m.surface_render_method='BLENDED'
  canopy()
  for x in (-1.55,-.10):block('Đế chân đỡ sàn',(.10,.10,.027),(x,-.50,.0135),'#777a68',.01)
  metal=material('Thép khay bán hàng','#b6c0ba',.31);metal.node_tree.nodes.get('Principled BSDF').inputs['Metallic'].default_value=.64
  table('Quầy giao bánh',.47,-.28,1.14,.52,.90,wood,frame='#495b4e')
  # Trục ngang quầy: khay bánh trái; kẹo bông, menu và dụng cụ mua hàng bên phải.
- bowl('Khay bánh nướng',(.23,-.32,.906),.297,metal)
- for i,(xx,yy,zz,t) in enumerate([(.12,-.40,.991,.1),(.24,-.32,.994,-.30),(.05,-.29,1.002,.32),(.15,-.32,1.046,-.5),(.26,-.38,1.05,.43)]):loaf('Bánh giòn',xx,yy,zz,t,['#bd802e','#d69c4b','#bb7235'][i%3])
+ bowl('Khay bánh nướng',(.26,-.34,.906),.365,metal)
+ for i,(xx,yy,zz,t) in enumerate([(.22,-.48,.995,.06),(.30,-.34,1.001,-.19),(.20,-.20,1.004,.12),(.23,-.39,1.087,-.35),(.30,-.25,1.093,-.17)]):loaf('Bánh giòn',xx,yy,zz,t,['#e7b267','#efbe73','#dba255'][i%3])
  for k in range(3):
   x=.67+k*.068;y=-.41+(k%2)*.06
   block('Ly đứng đựng que',(.085,.095,.13),(x,y,.971),'#ebd7b7',.008);cotton(x,y,.98,['#e8a1aa','#d9c3a7','#dfa79b'][k])
  # Bảng in không tự phát sáng; nằm ở sát quầy, giữ mặt tiền cart gốc.
- block('Thẻ giá gỗ',(.43,.035,.23),(.55,-.635,1.01),'#38594c',.006);textflat('BÁNH NÓNG',(.55,-.656,1.044),.063,'#fff2cf');textflat('KẸO BÔNG',(.55,-.656,.975),.046,'#edce99')
+ # Mảng yếm nằm DƯỚI mặt bàn; bảng giá không chắn khay bánh và không giả phát sáng.
+ block('Yếm quầy gỗ sơn mịn',(.99,.034,.392),(.49,-.53,.651),'#ac5143',.005)
+ block('Gờ yếm',(.99,.045,.023),(.49,-.533,.849),'#99724e',.003)
+ block('Thẻ giá gỗ',(.45,.018,.174),(.70,-.556,.687),'#365447',.004)
+ textflat('BÁNH NÓNG',(.70,-.567,.711),.062,'#fff2cf');textflat('KẸO BÔNG',(.70,-.567,.657),.043,'#edce99')
  # Cạnh gần: góc bàn nhận đồ tạo overlap chứ không hàng cờ chạy ngang framing.
  table('Bàn nhận đồ',1.17,-1.23,.62,.53,.72,wood,frame='#776747')
  for j in range(3):block('Giấy gói',(.23,.16,.004),(1.05+j*.025,-1.29+j*.018,.731+j*.005),'#e5cfa1')
