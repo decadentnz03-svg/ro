@@ -144,6 +144,9 @@ def stage(sh,n):
    else:focus=(-1.1,11.0,1.9);eye=(-7.30,-3.40,4.10);lens=29
   settinglight(s,'mountain')
  elif loc=='bakery':
+  if os.getenv('EP02_REPAIR_BAKERY')=='1':
+   from bakery_repair import newstage
+   return newstage(n,person)
   obs=bakery();settinglight(s,loc);focus=(0,2.45,1.8);eye=(-3.8,-3.6,2.55);lens=31
  elif loc=='golf':
   golf();settinglight(s,loc);person('ÔNG HÀNG XÓM',.72,2.01,166,'#598272',gesture='point');focus=(.30,2.6,1.24);eye=(-2.07,-1.65,1.73);lens=32
