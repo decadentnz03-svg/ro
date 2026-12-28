@@ -1,4 +1,4 @@
-name: EP01 golden environment A02 - 4 controlled passes
+name: EP01 golden environment A03 - 4 controlled passes
 on:
   push:
     branches: [roblox/episode-01-lights]
@@ -42,10 +42,10 @@ jobs:
       - name: Render no-actor environment via EP01 integrated pipeline
         working-directory: roblox-system
         run: |
-          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P 04_blender/scripts/ep01_golden.py -- --out 05_output/golden-A02-${{ matrix.pass }} --pass ${{ matrix.pass }} --resolution 60 --samples 8
-          cat 05_output/golden-A02-${{ matrix.pass }}/qa.json
-          printf '%s\n' "$GITHUB_SHA" > 05_output/golden-A02-${{ matrix.pass }}/commit.txt
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P 04_blender/scripts/ep01_golden.py -- --out 05_output/golden-A03-${{ matrix.pass }} --pass ${{ matrix.pass }} --resolution 60 --samples 8
+          cat 05_output/golden-A03-${{ matrix.pass }}/qa.json
+          printf '%s\n' "$GITHUB_SHA" > 05_output/golden-A03-${{ matrix.pass }}/commit.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: ep01-golden-A02-${{ matrix.pass }}
-          path: roblox-system/05_output/golden-A02-${{ matrix.pass }}/
+          name: ep01-golden-A03-${{ matrix.pass }}
+          path: roblox-system/05_output/golden-A03-${{ matrix.pass }}/

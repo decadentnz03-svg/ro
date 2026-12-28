@@ -163,6 +163,18 @@ def opening_neighborhood():
    x=start+i*length/5;W.box('Garden fence post',(.073,.075,.98),(x,y,.65),rail,G)
   for i in range(1,15):
    x=start+i*length/15;W.box('Garden fence picket',(.036,.036,.59),(x,y,.71),rail,G)
+ # Licensed cottage and villa instances form a depth layer rather than a flat green horizon.
+ # They remain actual geometry in the same EP01 world, offset/oriented away from hero.
+ cottage=list(collection('03 • School neighbor').objects)
+ villa=list(collection('03 • An family house').objects)
+ W.clone(cottage,(10.8,-33.1,.15),'07 • Distant neighborhood cottage',-22,5.2)
+ W.clone(villa,(16.1,-40.4,.15),'07 • Distant garden home',17,6.1)
+ W.clone(cottage,(-12.9,-39.1,.15),'07 • Side lane background home',25,5.8)
+ W.ribbon('Garden approach into distant side lane',[(8.45,-17.8),(8.9,-22.1),(10.8,-27.3),(11.0,-30.0)],1.35,.08,W.MATS['pav'],False)
+ # Real street post contributes human scale beside curb, away from the doorway.
+ lamppost=bpy.data.collections.get('05 • Street lamp 3')
+ if lamppost:
+  obs=list(lamppost.objects);W.move_to(obs,(6.3,-16.6,.18),3.4)
  bpy.context.view_layer.update()
 def foliage_and_layers():
  # Real licensed CC-BY broadleaf replaces intrusive near pine silhouette in golden.
@@ -174,8 +186,26 @@ def foliage_and_layers():
    if m and m.use_nodes:
     p=P(m);p.inputs['Metallic'].default_value=0;p.inputs['Roughness'].default_value=.92;p.inputs['Specular IOR Level'].default_value=.15
  # Flanking trees and neighborhood depth, original source new layout; do not line up.
- for i,(x,y,h,ang) in enumerate([(-3.0,-22.9,8.4,32),(7.7,-23.7,9.1,-43),(-8.7,-24.5,8.9,82),(13.8,-28.4,10.0,123),(-19.0,-36.5,9.3,210),(26.2,-35.6,10.4,270),(-5.2,-19.9,5.1,5),(10.0,-19.4,5.8,145),(2.5,-32.5,10.6,224)]):
-  zz=.15;W.clone(src,(x,y,zz),'07 • CC BY broadleaf %02d'%i,ang,h)
+ for i,(x,y,h,ang) in enumerate([(-3.0,-22.9,8.4,32),(7.7,-23.7,8.6,-43),(-8.7,-24.5,8.9,82),(13.8,-28.4,9.1,123),(-19.0,-36.5,9.3,210),(26.2,-35.6,10.4,270),(-5.2,-20.1,5.1,5),(10.0,-20.8,5.8,145),(2.5,-32.5,10.6,224),
+   (8.7,-29.1,5.7,68),(6.7,-35.2,8.1,114),(12.4,-36.7,8.3,255),(20.7,-42.8,9.1,96),(-5.0,-32.4,7.3,87),(-15.5,-31.1,6.3,37)]):
+  zz=.15;obs=W.clone(src,(x,y,zz),'07 • CC BY broadleaf %02d'%i,ang,h)
+  # Width shaping only, retain real lobed tree source mesh/texture.
+  pivot=Vector((x,y,zz));T=Matrix.Translation(pivot)@Matrix.Diagonal((.77,.77,1,1))@Matrix.Translation(-pivot)
+  for o in obs:
+   o.matrix_world=T@o.matrix_world
+   if i in (0,2,6,13,14):
+    # Actual sun-facing green leaves in A02 clipped too bright (R04 qualitative).
+    # Preserve bark, texture and deep foliage shadows; local leaf-only value reduction.
+    o.data=o.data.copy()
+    for k,m in enumerate(o.data.materials):
+     if m is None or not m.use_nodes:continue
+     nm=m.copy();nm.name='Sun-facing source leaf albedo '+str(i);o.data.materials[k]=nm;p=P(nm);nodes=nm.node_tree.nodes;links=nm.node_tree.links
+     if not p.inputs['Base Color'].is_linked:continue
+     rgb=p.inputs['Base Color'].links[0].from_socket;sep=nodes.new('ShaderNodeSeparateColor');links.new(rgb,sep.inputs[0])
+     dif=nodes.new('ShaderNodeMath');dif.operation='SUBTRACT';links.new(sep.outputs['Green'],dif.inputs[0]);links.new(sep.outputs['Blue'],dif.inputs[1])
+     gate=nodes.new('ShaderNodeMapRange');gate.clamp=True;gate.inputs['From Min'].default_value=.055;gate.inputs['From Max'].default_value=.19;links.new(dif.outputs[0],gate.inputs[0])
+     hues=nodes.new('ShaderNodeHueSaturation');hues.inputs['Value'].default_value=.67;hues.inputs['Saturation'].default_value=.93;links.new(rgb,hues.inputs['Color'])
+     blend=nodes.new('ShaderNodeMixRGB');links.new(gate.outputs[0],blend.inputs[0]);links.new(rgb,blend.inputs[1]);links.new(hues.outputs[0],blend.inputs[2]);links.new(blend.outputs[0],p.inputs['Base Color'])
  for o in src:o.hide_render=True;o.hide_viewport=True
  # A small patch of sward at the near/medium left reveals material edges; no new decorative toy blocks.
  # Licensed bench redesigned placement along curb, not face-on across the path.

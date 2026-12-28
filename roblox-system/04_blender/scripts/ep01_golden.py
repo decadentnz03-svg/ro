@@ -25,7 +25,16 @@ pts=[world_to_camera_view(s,cam,Vector((x,y,z))) for x in [lo.x,hi.x] for y in [
 try:meta['camera_ground_m']=ground(cam.location.x,cam.location.y,3,W.GROUND)
 except ValueError:meta['camera_ground_m']=None
 if a.mode=='clay':
- s.view_layers[0].material_override=material('A · Neutral clay','#b6b6b6',.83)
+ # Eevee NEXT does not honor all view-layer material overrides. Assign actual neutral
+ # material slots to all scene geometry, including the instanced tree source, in diagnostic only.
+ clay=material('A · Neutral clay','#b6b6b6',.83);seen=set()
+ for ob in bpy.data.objects:
+  if ob.type not in ('MESH','FONT','CURVE','SURFACE','META') or ob.data in seen:continue
+  seen.add(ob.data);ob.data.materials.clear();ob.data.materials.append(clay)
+  if ob.type=='MESH':
+   for poly in ob.data.polygons:poly.material_index=0
+ meta['actual_clay_geometry_data_count']=len(seen)
+ assert meta['actual_clay_geometry_data_count']>30
 elif a.mode=='albedo':
  # Preserve material's base colour texture path while disabling shading, only in diagnostic.
  for m in list(bpy.data.materials):
