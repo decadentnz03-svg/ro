@@ -235,13 +235,13 @@
           "AN",
           "an_home",
           "smile",
-          "idle"
+          "gesture"
         ],
         [
           "BA",
           "dad_home",
           "smile",
-          "idle"
+          "repair"
         ]
       ],
       "action": "Giới thiệu An giữa phố có nhà thật",
@@ -318,7 +318,7 @@
       "text": "Có một điều lạ mà tôi vẫn nhớ.",
       "spoken": "Có một điều lạ mà tôi vẫn nhớ.",
       "word_index": 181,
-      "camera_key": "empty",
+      "camera_key": "empty_an",
       "mood": "day",
       "cast": [
         [
@@ -1396,6 +1396,12 @@
           "idle"
         ],
         [
+          "GIANT",
+          "giant_bridge",
+          "concern",
+          "giantcrouch"
+        ],
+        [
           "C0",
           "gym_crowd0",
           "concern",
@@ -1460,6 +1466,12 @@
           "gym_teacher",
           "concern",
           "idle"
+        ],
+        [
+          "GIANT",
+          "giant_bridge",
+          "concern",
+          "giantcrouch"
         ],
         [
           "C0",
@@ -1715,7 +1727,7 @@
         ]
       ],
       "action": "Cốc trên bàn đứng nguyên, gym đặt nhẹ xuống",
-      "qa_target": "CO",
+      "qa_target": false,
       "frame_in": 3045,
       "frame_out": 3169,
       "last_pose_frame": 3168

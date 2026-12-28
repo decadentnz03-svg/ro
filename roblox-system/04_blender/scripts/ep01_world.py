@@ -364,8 +364,8 @@ def lighting():
  d=bpy.data.lights.new('Shot face fill','AREA');d.energy=0;d.color=(.77,.87,1);d.size=4.3;d.use_shadow=False;o=bpy.data.objects.new('Shot face fill',d);collection('Lighting').objects.link(o)
  for n,p,e in [('Home glow',(-30,-17.7,2.2),100),('Grocery glow',(-4,-15.7,2.1),120),('Cinema forecourt',(-15,-15.8,3.1),80),('Dad shop glow',(5.4,-18.0,2.3),130),('Cinema hill sign',(-19,36.0,12.9),250),('Cinema hill doorway',(-19,35.8,9.3),180)]:point(n,p,e)
 def set_lighting(mood,eye,target,gymdark=False,flash=0):
- s=bpy.context.scene;night=mood in ('night','storm','dawnnight','interior');d=bpy.data.lights['Day key'];d.energy=((.22 if mood=='interior' else .70)+flash if night else 4.10);d.color=(.49,.65,1) if night else (1,.94,.86)
- b=bpy.data.lights['Day bounce'];b.energy=(.10 if mood=='interior' else .37) if night else 1.05;b.color=(.45,.61,.92) if night else (.80,.90,1)
+ s=bpy.context.scene;night=mood in ('night','storm','dawnnight','interior');rev=s.get('ep01_style_A04',False);d=bpy.data.lights['Day key'];d.energy=((.22 if mood=='interior' else .70)+flash if night else (3.45 if rev else 4.10));d.color=(.49,.65,1) if night else ((1,.97,.92) if rev else (1,.94,.86))
+ b=bpy.data.lights['Day bounce'];b.energy=(.10 if mood=='interior' else .37) if night else (.72 if rev else 1.05);b.color=(.45,.61,.92) if night else ((.84,.91,1) if rev else (.80,.90,1))
  mix=s.world.node_tree.nodes['DAY_NIGHT'];mix.inputs[0].default_value=0 if night else 1
  for o,e in LIGHTS.values():
   o.data.energy=e if night else 0

@@ -13,10 +13,11 @@ CAM={
  'hotel':((-47,-23.4,9.8),(-39,-31.0,5.0),32,False),
  'cinema':((-19.1,-11.5,2.75),(-15.1,-17.1,3.8),29,False),
  'empty':((-19.8,-13.0,2.65),(-15.4,-18.1,1.55),27,False),
+ 'empty_an':((-19.9,-10.7,2.80),(-15.4,-15.8,1.55),29,False),
  'emptydetail':((-17.8,-15.4,2.5),(-15.8,-18.4,.95),33,False),
  'home':((-34.2,-12.8,2.55),(-30,-15.7,1.57),30,False),
  'dad':((2.0,-14.0,2.55),(5.9,-17.5,1.55),29,False),
- 'twoshot_home':((-31.0,-11.8,2.55),(-29.8,-15.4,1.55),30,False),
+ 'twoshot_home':((-30.1,-10.2,2.65),(-29.8,-15.5,1.60),26,False),
  'dadplot':((-19.9,-15.4,3.1),(-15.6,-18.5,1.45),31,False),
  'rainwide':((3,-4,9.5),(18,-22,3.6),27,False),
  'schoolgeo':((7,-4,11.2),(26,-27,3.9),27,False),
@@ -36,9 +37,9 @@ CAM={
  'hillwide':((-35,16,12.5),(-8,37,9.0),28,False),
  'riverclue':((-25,5,8.2),(-17,-20,3.0),28,False),
  'gymdad':((9.5,-25.4,3.05),(12.7,-28.7,2.05),31,True),
- 'gymwindow':((15.4,-28.0,4.1),(12.5,-19.7,4.5),28,True),
+ 'gymwindow':((10.0,-33.5,3.4),(13.0,-27.5,3.0),27,True),
  'gymdark':((8.4,-25.6,3.15),(13.1,-31.6,2.05),27,True),
- 'giantwindow':((8.0,-29.0,3.8),(13,-19.3,5.6),27,True),
+ 'giantwindow':((9.4,-34.3,3.5),(12.6,-25.0,3.8),25,True),
  'crowdhug':((8.1,-25.6,3.45),(11.9,-29.7,1.9),29,True),
  'liftwide':((-6.0,-3.6,21.0),(13,-30,6.5),31,False),
  'lifttrack':((-5,-5,22),(13,-8,9.5),26,False),
@@ -57,7 +58,7 @@ crowd=[A('C%d'%i,'gym_crowd%d'%i,'concern','sit') for i in range(12)]
 ridgeA=A('AN','ridge','smile');ridgeD=A('BA','ridge_dad','smile');ridgeC=A('C0','ridge_customer','smile')
 rows={}
 def R(n,cam,mood,actors,action,target=None):
- rows[f'L{n:03}']={'camera_key':cam,'mood':mood,'cast':actors,'action':action,'qa_target':target or (actors[0][0] if actors and actors[0][0]!='GIANT' else None)}
+ rows[f'L{n:03}']={'camera_key':cam,'mood':mood,'cast':actors,'action':action,'qa_target':target if target is not None else (actors[0][0] if actors and actors[0][0]!='GIANT' else None)}
 R(1,'opening','night',[G],'Hook: nhà tối và silhouette bên bờ sông')
 R(2,'monsterbank','night',[G],'Người Gác Đêm đi dọc bờ')
 R(3,'pickup','night',[A('GIANT','demo_giant','concern','lift')],'Nhấc nguyên căn nhà thực')
@@ -71,7 +72,7 @@ R(10,'emptydetail','day',[],'Nền sạch, cây mang đi; vắng có lý do')
 R(11,'home','day',[A('AN','an_home','smile','gesture'),A('BA','dad_home','smile','repair')],'Giới thiệu An giữa phố có nhà thật')
 R(12,'dad','day',[A('BA','electric_dad','smile','repair'),A('AN','electric')],'Ba sửa đèn trước tiệm')
 R(13,'twoshot_home','day',[A('AN','an_home','concern'),A('C0','dad_home','smile','gesture')],'Bạn trêu An')
-R(14,'empty','day',[A('AN','cinema','concern')],'Quay lại địa điểm đã thấy')
+R(14,'empty_an','day',[A('AN','cinema','concern')],'Quay lại địa điểm đã thấy')
 R(15,'dadplot','day',[A('BA','empty_dad','concern','lookdown'),A('AN','empty_plot','concern')],'Ba xem nền sạch')
 R(16,'emptydetail','day',[],'Insert nền gạch sạch, không rubble')
 R(17,'dadplot','day',[A('BA','empty_dad','concern','gesture'),A('AN','empty_plot','concern')],'Hai cha con, câu chìa khóa')
@@ -105,12 +106,12 @@ R(44,'gymdad','interior',[gymD,gymA]+crowd[0:6],'Ba suy nghĩ')
 R(45,'gymdad','interior',[A('BA','gym_dad','concern','nod'),gymA]+crowd[0:5],'Ba gật đầu')
 R(46,'gymwindow','interior',[gymD,gymA]+crowd[0:6],'Đèn từng cửa tắt')
 R(47,'clock','interior',[],'Insert 10:00')
-R(48,'giantwindow','interior',[gymA,gymD]+crowd[0:4],'Bàn tay khổng lồ ngoài cửa')
-R(49,'crowdhug','interior',[gymA,gymD,child,teacher]+crowd,'Mọi người ôm nhau')
+R(48,'giantwindow','interior',[gymA,gymD,A('GIANT','giant_bridge','concern','giantcrouch')]+crowd[0:4],'Bàn tay khổng lồ ngoài cửa')
+R(49,'crowdhug','interior',[gymA,gymD,child,teacher,A('GIANT','giant_bridge','concern','giantcrouch')]+crowd,'Mọi người ôm nhau')
 R(50,'gymwide','interior',[gymA,gymD,teacher]+crowd,'Gym rung nhẹ')
 R(51,'liftwide','storm',[A('GIANT','giant_bridge','concern','lift')],'Nhà thể chất được nâng thực trên địa hình')
 R(52,'lifttrack','storm',[A('GIANT','giant_bridge','concern','lift')],'Người Gác Đêm đi lên đồi')
-R(53,'cup','interior',[teacher],'Cốc trên bàn đứng nguyên, gym đặt nhẹ xuống')
+R(53,'cup','interior',[teacher],'Cốc trên bàn đứng nguyên, gym đặt nhẹ xuống',False)
 R(54,'floodmorning','day',[],'Sáng, sông phủ con đường cũ')
 R(55,'ridgeday','day',[ridgeA,ridgeD,A('C0','ridge_friend')],'Gia đình an toàn')
 R(56,'ridgecommunity','day',[ridgeA,ridgeD],'Khu phố trên đồi có thật')

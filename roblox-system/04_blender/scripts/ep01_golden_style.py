@@ -228,7 +228,7 @@ def golden_sky(s):
  rgba=n.new('ShaderNodeSeparateColor');l.new(env.outputs[0],rgba.inputs[0]);div=n.new('ShaderNodeMath');div.operation='DIVIDE';l.new(rgba.outputs['Red'],div.inputs[0]);l.new(rgba.outputs['Blue'],div.inputs[1])
  clouds=n.new('ShaderNodeMapRange');clouds.clamp=True;clouds.inputs['From Min'].default_value=.55;clouds.inputs['From Max'].default_value=.85;l.new(div.outputs[0],clouds.inputs['Value'])
  mx=n.new('ShaderNodeMixRGB');mx.name='Blue sky + licensed cloud shapes';l.new(clouds.outputs[0],mx.inputs[0]);l.new(gradient.outputs[0],mx.inputs[1]);l.new(env.outputs[0],mx.inputs[2])
- bg=next(x for x in n if x.type=='BACKGROUND');l.new(mx.outputs[0],bg.inputs['Color']);bg.inputs['Strength'].default_value=1.0
+ bg=next(x for x in n if x.type=='BACKGROUND');daynight=n.get('DAY_NIGHT');l.new(mx.outputs[0],daynight.inputs[2]);l.new(daynight.outputs[0],bg.inputs['Color']);bg.inputs['Strength'].default_value=1.0
 def golden_light(s):
  W.set_lighting('day',EYE,TARGET)
  # Physically separated light vs material; no photographic AGX squeeze/global saturation.
