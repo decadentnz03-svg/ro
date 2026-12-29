@@ -1,0 +1,67 @@
+{
+  "asset": "alpine",
+  "title": "Swiss Alpine Village",
+  "source": "https://vinish.dev/free-3d-models/europe-cities/swiss-alpine-village",
+  "license": "CC BY 4.0",
+  "author": "vinish.dev",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "model_sha256": "6439246dcc66fdbb6e56469f9efa5e4af37a565f4a5525aa97d1347ce51adba9",
+  "mesh_objects": 647,
+  "images": 32,
+  "materials": 43,
+  "bbox": [
+    [
+      -260.7227783203125,
+      -160.0030059814453,
+      0.0
+    ],
+    [
+      258.92144775390625,
+      320.00299072265625,
+      379.3056640625
+    ]
+  ],
+  "source_geometry_unchanged": true,
+  "render_engine": "CYCLES",
+  "blender": "4.3.2",
+  "samples": 16,
+  "eye_height_m": 1.65,
+  "ground_cast_z": 14.735491752624512,
+  "run_id": "52472227409",
+  "source_commit": "052667e82fcb685abdf815de7c837007ecf9d75a",
+  "scope": "Asset inspection only; not a stylistic pass or final production environment",
+  "cameras": {
+    "ground": {
+      "location": [
+        -35.0,
+        -26.0,
+        16.3854923248291
+      ],
+      "rotation": [
+        1.7510145902633667,
+        -7.834545812102078e-08,
+        -0.5247958302497864
+      ],
+      "lens": 24.0,
+      "width": 540,
+      "height": 960,
+      "sha256": "84cb6b282748385543214fd903f62021ce99b5606c82f16e592696149523f0eb"
+    },
+    "overview": {
+      "location": [
+        728.9854736328125,
+        -1541.9691162109375,
+        1325.03125
+      ],
+      "rotation": [
+        1.0026581287384033,
+        1.3836125134503163e-08,
+        0.4228539764881134
+      ],
+      "lens": 48.0,
+      "width": 960,
+      "height": 540,
+      "sha256": "16d1bb81e155019f3a0b9473b4dd07d0351e9f12e9a70c2ec00c1b324c8be663"
+    }
+  }
+}

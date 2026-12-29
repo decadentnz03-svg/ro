@@ -1,0 +1,67 @@
+{
+  "asset": "lake",
+  "title": "Mountain Lake Jetty",
+  "source": "https://vinish.dev/free-3d-models/coast-and-water-scenes/mountain-lake-jetty",
+  "license": "CC BY 4.0",
+  "author": "vinish.dev",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "model_sha256": "2277f1aa9a36772f9a3c330acde0b986be7cefdd9f148b006c49fc530173b16e",
+  "mesh_objects": 1424,
+  "images": 56,
+  "materials": 63,
+  "bbox": [
+    [
+      -90.73218536376953,
+      -90.0,
+      0.0
+    ],
+    [
+      90.41804504394531,
+      90.0,
+      86.41680908203125
+    ]
+  ],
+  "source_geometry_unchanged": true,
+  "render_engine": "CYCLES",
+  "blender": "4.3.2",
+  "samples": 16,
+  "eye_height_m": 1.65,
+  "ground_cast_z": 11.093009948730469,
+  "run_id": "52472227409",
+  "source_commit": "052667e82fcb685abdf815de7c837007ecf9d75a",
+  "scope": "Asset inspection only; not a stylistic pass or final production environment",
+  "cameras": {
+    "ground": {
+      "location": [
+        8.0,
+        48.0,
+        12.743009567260742
+      ],
+      "rotation": [
+        1.6554464101791382,
+        2.0287465929413884e-08,
+        1.0691925287246704
+      ],
+      "lens": 24.0,
+      "width": 540,
+      "height": 960,
+      "sha256": "10b2e790cd6b241d439d45c18230ae1f8233592c61e2f167df92684f5d434b96"
+    },
+    "overview": {
+      "location": [
+        340.23846435546875,
+        -472.77154541015625,
+        492.34136962890625
+      ],
+      "rotation": [
+        0.9140167236328125,
+        4.042321322117459e-08,
+        0.6240230798721313
+      ],
+      "lens": 48.0,
+      "width": 960,
+      "height": 540,
+      "sha256": "75dfaaf9a7a5b737e37e9942b98ff66d34428b65d29d2894e109c2570c027e8c"
+    }
+  }
+}

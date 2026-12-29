@@ -1,0 +1,67 @@
+{
+  "asset": "park",
+  "title": "Neighbourhood Park",
+  "source": "https://vinish.dev/free-3d-models/town-and-suburb-scenes/neighbourhood-park",
+  "license": "CC BY 4.0",
+  "author": "vinish.dev",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "model_sha256": "90cadf58aa788c65e657e13ccbeaf3f88b29c10405a4fc8fa4f26d25b4dd8ee1",
+  "mesh_objects": 229,
+  "images": 51,
+  "materials": 104,
+  "bbox": [
+    [
+      -55.0,
+      -50.381832122802734,
+      0.0
+    ],
+    [
+      55.90026092529297,
+      50.0,
+      11.6683349609375
+    ]
+  ],
+  "source_geometry_unchanged": true,
+  "render_engine": "CYCLES",
+  "blender": "4.3.2",
+  "samples": 16,
+  "eye_height_m": 1.65,
+  "ground_cast_z": 2.150005340576172,
+  "run_id": "52472227409",
+  "source_commit": "052667e82fcb685abdf815de7c837007ecf9d75a",
+  "scope": "Asset inspection only; not a stylistic pass or final production environment",
+  "cameras": {
+    "ground": {
+      "location": [
+        8.0,
+        -12.0,
+        3.8000054359436035
+      ],
+      "rotation": [
+        1.4978203773498535,
+        -1.9959980335215732e-09,
+        -2.3906636238098145
+      ],
+      "lens": 24.0,
+      "width": 540,
+      "height": 960,
+      "sha256": "bd5394548d27006f87735df654cc8348d5217fe4d272f2e862c5da00f5115c27"
+    },
+    "overview": {
+      "location": [
+        160.79969787597656,
+        -222.8986358642578,
+        217.406494140625
+      ],
+      "rotation": [
+        0.9140166640281677,
+        5.937245362019894e-09,
+        0.6240230202674866
+      ],
+      "lens": 48.0,
+      "width": 960,
+      "height": 540,
+      "sha256": "d6f87267f8eb3ee6ed0175af126b352835db64f5b73d906c188a3deb658bd827"
+    }
+  }
+}

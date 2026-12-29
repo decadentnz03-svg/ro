@@ -1,0 +1,67 @@
+{
+  "asset": "mainstreet",
+  "title": "Small-Town Main Street",
+  "source": "https://vinish.dev/free-3d-models/town-and-suburb-scenes/small-town-main-street",
+  "license": "CC BY 4.0",
+  "author": "vinish.dev",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "model_sha256": "8ad9400e06dd75805f3f999cec914e4a8e4849e112e9f893d3a6d0566102291c",
+  "mesh_objects": 224,
+  "images": 109,
+  "materials": 244,
+  "bbox": [
+    [
+      -60.568363189697266,
+      -42.0,
+      0.0
+    ],
+    [
+      60.0,
+      43.527313232421875,
+      14.076000213623047
+    ]
+  ],
+  "source_geometry_unchanged": true,
+  "render_engine": "CYCLES",
+  "blender": "4.3.2",
+  "samples": 16,
+  "eye_height_m": 1.65,
+  "ground_cast_z": 2.0,
+  "run_id": "52472227409",
+  "source_commit": "052667e82fcb685abdf815de7c837007ecf9d75a",
+  "scope": "Asset inspection only; not a stylistic pass or final production environment",
+  "cameras": {
+    "ground": {
+      "location": [
+        -23.0,
+        4.0,
+        3.6500000953674316
+      ],
+      "rotation": [
+        1.558670163154602,
+        1.0620308898978692e-07,
+        -1.3258178234100342
+      ],
+      "lens": 24.0,
+      "width": 540,
+      "height": 960,
+      "sha256": "d7a4f5471820e4226bbadfc1e6e4d1e605cfb49ed9a1a68de88e398ebbdeaaf6"
+    },
+    "overview": {
+      "location": [
+        152.63563537597656,
+        -211.6249542236328,
+        208.8071746826172
+      ],
+      "rotation": [
+        0.914016842842102,
+        -6.039582700623214e-08,
+        0.6240232586860657
+      ],
+      "lens": 48.0,
+      "width": 960,
+      "height": 540,
+      "sha256": "8c910806a37a23ef22e44f6b3ae498eda538c422925cfbbb961f6b63f54c00c2"
+    }
+  }
+}

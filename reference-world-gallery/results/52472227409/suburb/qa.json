@@ -1,0 +1,67 @@
+{
+  "asset": "suburb",
+  "title": "American Suburb Street",
+  "source": "https://vinish.dev/free-3d-models/town-and-suburb-scenes/american-suburb-street",
+  "license": "CC BY 4.0",
+  "author": "vinish.dev",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "model_sha256": "f9a79e40833c596c83116f01e49ce42fe8692b6b0b9fd9d0379f54e431d40c23",
+  "mesh_objects": 269,
+  "images": 72,
+  "materials": 106,
+  "bbox": [
+    [
+      -90.0,
+      -106.0,
+      0.0
+    ],
+    [
+      90.0,
+      88.0,
+      15.859999656677246
+    ]
+  ],
+  "source_geometry_unchanged": true,
+  "render_engine": "CYCLES",
+  "blender": "4.3.2",
+  "samples": 16,
+  "eye_height_m": 1.65,
+  "ground_cast_z": 2.0000038146972656,
+  "run_id": "52472227409",
+  "source_commit": "052667e82fcb685abdf815de7c837007ecf9d75a",
+  "scope": "Asset inspection only; not a stylistic pass or final production environment",
+  "cameras": {
+    "ground": {
+      "location": [
+        -28.0,
+        43.0,
+        3.6500039100646973
+      ],
+      "rotation": [
+        1.553604245185852,
+        1.708623642571183e-08,
+        -0.8124186992645264
+      ],
+      "lens": 24.0,
+      "width": 540,
+      "height": 960,
+      "sha256": "3857f6fe9707c5a9561bf6fb4696eff9e5f41f2c2ec2d9a87e5caf1ee46f101c"
+    },
+    "overview": {
+      "location": [
+        280.50262451171875,
+        -398.58697509765625,
+        378.03759765625
+      ],
+      "rotation": [
+        0.9140167236328125,
+        4.042321322117459e-08,
+        0.6240230798721313
+      ],
+      "lens": 48.0,
+      "width": 960,
+      "height": 540,
+      "sha256": "7e8b9bff8f93e192f9560173c4a560fad7f25693c99a84563824c41c136b58a0"
+    }
+  }
+}
