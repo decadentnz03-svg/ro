@@ -27,3 +27,5 @@ Bản kiểm môi trường Blender, thế giới mới tự quy hoạch. CC BY 
 - **River Small Rocks** — Rob Tuytel, Rico Cilliers · [CC0](https://polyhaven.com/license) · [Nguồn](https://polyhaven.com/a/river_small_rocks) · Tệp và checksum: polyhaven-pins.json.
 
 - **Rock Face** — Greg Zaal, Dario Barresi · [CC0](https://polyhaven.com/license) · [Nguồn](https://polyhaven.com/a/rock_face) · Tệp và checksum: polyhaven-pins.json.
+
+- **Low-Poly Stylized Tree, FREE 3D Model game asset** — Kostas3D · [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) · [Nguồn](https://sketchfab.com/3d-models/low-poly-stylized-tree-free-3d-model-game-asset-0adf522a14634f4fab0252233ab5f48a) · ZIP source SHA256 `adefb7ce901549c8e9a32367f306746445570480fbf91e8bd962252e302fa835`. Asset thật đã tải qua API được tái sử dụng riêng, không tái sử dụng map cũ; B dự kiến dùng 3 LOD decimation giữ UV và texture, màu thay đổi tại từng vật liệu. Derived 512px, xem asset-extra-provenance.json.
