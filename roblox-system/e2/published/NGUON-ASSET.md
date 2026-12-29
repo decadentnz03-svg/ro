@@ -1,4 +1,18 @@
 # Cánh cửa nhớ đường • riêng tập 2
+
+## Hiện trạng phát hành (cập nhật sau khi render xong)
+
+**Tập 2 đã phát hành, không còn là bản thử 270×480.** Phim hoàn chỉnh dài 161,625 giây (2:41,625), 59 cảnh, 3.879 khung hình Blender gốc, 1080×1920 dọc, 24fps; có lời kể tiếng Việt, phụ đề bám theo word-clock và hiệu ứng môi trường tự tạo nhẹ, không sử dụng nhạc hay âm thanh của video tham khảo. Toàn bộ ảnh động được render bằng Blender EEVEE trên GitHub Actions; chạy pipeline chung, không phải ảnh dựng cục bộ.
+
+- [Master native đã xác minh](https://github.com/decadentnz03-svg/ro/actions/runs/52417356660): artifact `EP02-complete-native-verified` (ID 18101475873), 120.995.598 byte; SHA256 `ffb25380afd071288f7eed99db45f32ce48bc603658e6a6b7c7c76d78f9a82be`.
+- [Bản MP4 1080p công khai tải không cần đăng nhập](https://github.com/decadentnz03-svg/ro/raw/refs/heads/roblox/episode-02-door/roblox-system/e2/published/canh-cua-nho-duong-1080.mp4): 67.708.624 byte, nén nhỏ từ master để phát công khai; giữ nguyên 3.879 khung hình và AAC gốc, SHA riêng tại [SHA256SUMS.txt](SHA256SUMS.txt). Xác minh bằng cách tải lại toàn bộ file từ URL công khai. [Run phát hành](https://github.com/decadentnz03-svg/ro/actions/runs/52417907823).
+- [Manifest phát hành](phat-hanh.json), [receipt thay đúng các cảnh lỗi kỹ thuật](../final-replacement-receipt.json) và [bằng chứng ghép](render-evidence.json): 85 gói render nguồn, 137 đoạn native, 106 đoạn giữ nguyên byte; sửa đúng 15 cảnh, đối chiếu 177 ảnh mốc đầu/giữa/cuối và kiểm đủ 3.879 khung hình. Không phát tán asset/rig/face/video tư liệu riêng của người dùng. Giữ nguyên ghi công CC BY/CC0 bên dưới và [nguồn texture gỗ](../golden-wood.json).
+- **Quyền nghiệm thu thực tế:** người dùng đã giao agent tự kiểm, tự duyệt sau đúng một vòng thử–đối chiếu–sửa theo đặc tả; không yêu cầu chủ dự án duyệt riêng từng ảnh trước khi render cuối. Receipt ghi `review_authority: user_delegated_one_round`, `owner_personally_reviewed: false` (không giả định người dùng đã xem trực tiếp). Các lần render sửa kỹ thuật sau đó giới hạn đúng những cảnh có lỗi, không phải vòng chỉnh phong cách mới.
+
+## Ghi công nguồn và nhật ký staging lịch sử
+
+Các đoạn tiếng Anh bên dưới được giữ nguyên làm **lịch sử lúc dựng thử** (bao gồm preview 270×480, QA PNG 540×960, workflow thử chưa kích hoạt, quy trình duyệt từng ảnh ban đầu và thời lượng staging 2:41,85). Chúng không mô tả trạng thái hiện tại của bản phát hành. Thông số, quy trình duyệt và chứng từ hiện hành là phần cập nhật bên trên. Tên tác giả, giấy phép, URL nguồn và các thay đổi asset trong lịch sử vẫn có giá trị ghi công.
+
 Branch: roblox/episode-02-door; production uses the shared roblox-system source (no Blender copy, alternate engine or old town). First place technical and art review only: an independently authored birthday door opens onto a licensed, individual train station with functional perspective and moving camera/hinge. Station is a narrative location, not a claim of Vietnamese architectural provenance. Original place-name sign is flat, genuinely Typeset Vietnamese, and reads 840 m; clock reads 4:20.
 
 Public sources / changes:
