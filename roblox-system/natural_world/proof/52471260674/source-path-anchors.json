@@ -1,0 +1,144 @@
+{
+  "source_curve": "path",
+  "spline_index": 2,
+  "author_curve_world_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      110.935417
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -18.831057
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "actual_ground_mesh": {
+    "vertices": 263169,
+    "faces": 262144,
+    "lo": [
+      -102.940979,
+      -100.000015,
+      -11.088908
+    ],
+    "hi": [
+      100.000015,
+      100.000015,
+      6.694275
+    ]
+  },
+  "ground_raycast": [
+    {
+      "id": "P01",
+      "frame": 1,
+      "zone": "bank",
+      "eye": [
+        2.36721,
+        -24.166725,
+        1.486192
+      ],
+      "target": [
+        26.947565,
+        -20.712181,
+        -1.492438
+      ],
+      "fov": 68,
+      "why": "look over the original winding river from the trail bank",
+      "ground": [
+        2.36721,
+        -24.166725,
+        -0.293808
+      ],
+      "source_spline": 2,
+      "source_control_index": 1
+    },
+    {
+      "id": "P02",
+      "frame": 1,
+      "zone": "bank",
+      "eye": [
+        -2.342949,
+        -34.871674,
+        1.501655
+      ],
+      "target": [
+        0.251648,
+        -59.557617,
+        -1.476975
+      ],
+      "fov": 68,
+      "why": "look along downstream river and layered conifer forest",
+      "ground": [
+        -2.342949,
+        -34.871674,
+        -0.278345
+      ],
+      "source_spline": 2,
+      "source_control_index": 2
+    },
+    {
+      "id": "P03",
+      "frame": 1,
+      "zone": "ruin",
+      "eye": [
+        -20.155983,
+        -36.413193,
+        4.664556
+      ],
+      "target": [
+        -43.480957,
+        -27.923595,
+        1.685925
+      ],
+      "fov": 68,
+      "why": "climbing the same trail toward the native scanned stone ruins",
+      "ground": [
+        -20.155983,
+        -36.413193,
+        2.884556
+      ],
+      "source_spline": 2,
+      "source_control_index": 3
+    },
+    {
+      "id": "P04",
+      "frame": 1,
+      "zone": "ruin",
+      "eye": [
+        -28.548668,
+        -32.045574,
+        6.861203
+      ],
+      "target": [
+        -25.523636,
+        -7.408672,
+        3.882573
+      ],
+      "fov": 68,
+      "why": "return view over the sloping woodland from the original ruin approach",
+      "ground": [
+        -28.548668,
+        -32.045574,
+        5.081203
+      ],
+      "source_spline": 2,
+      "source_control_index": 4
+    }
+  ],
+  "meters_per_unit": 1.0,
+  "avatar_calibration_m": 1.85
+}

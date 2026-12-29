@@ -1,0 +1,243 @@
+{
+  "avatar_height_units": 1.85,
+  "fps": 24,
+  "frames": 1,
+  "places": [
+    {
+      "id": "pine",
+      "family": "natural_source_forest",
+      "layout": [
+        {
+          "object": "terrain_main",
+          "role": "terrain",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:terrain_main",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        },
+        {
+          "object": "terrain_main::path-region",
+          "role": "path",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:terrain_main::path-region",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        },
+        {
+          "object": "terrain_main::far-terrain",
+          "role": "horizon",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:terrain_main::far-terrain",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        },
+        {
+          "object": "terrain_main::native-vegetation",
+          "role": "vegetation",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:terrain_main::native-vegetation",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        },
+        {
+          "object": "river_water",
+          "role": "water",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:river_water",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        },
+        {
+          "object": "montaigle_ruins_03",
+          "role": "landmark",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:montaigle_ruins_03",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        },
+        {
+          "object": "montaigle_ruins_02",
+          "role": "landmark",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:montaigle_ruins_02",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        },
+        {
+          "object": "montaigle_ruins_01",
+          "role": "landmark",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:montaigle_ruins_01",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        },
+        {
+          "object": "montaigle_ruins_01.001",
+          "role": "landmark",
+          "asset_key": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb:montaigle_ruins_01.001",
+          "source_url": "https://polyhaven.com/collections/pine_forest/",
+          "license": "CC0-1.0",
+          "author": "Rob Tuytel and Poly Haven contributors"
+        }
+      ],
+      "zones": [
+        {
+          "id": "bank",
+          "purpose": "original near-river path approach",
+          "anchor_object": "path:spline2:control1"
+        },
+        {
+          "id": "ruin",
+          "purpose": "continuing genuine path into the elevated Montaigle ruins",
+          "anchor_object": "path:spline2:control4"
+        }
+      ],
+      "ground_objects": [
+        "terrain_main"
+      ],
+      "environment": {
+        "kind": "outdoor",
+        "biome": "temperate pine/fir woodland with authored natural river and scanned ruins",
+        "terrain_reason": "native uneven 200 metre terrain distorted by source path and river modifiers; no relief or water rebuilt",
+        "required_features": [
+          "terrain",
+          "horizon",
+          "vegetation",
+          "path",
+          "water"
+        ],
+        "connections": [
+          {
+            "from": "bank",
+            "to": "ruin",
+            "object": "terrain_main::path-region"
+          }
+        ],
+        "panoramas": [
+          {
+            "id": "P01",
+            "frame": 1,
+            "zone": "bank",
+            "eye": [
+              2.36721,
+              -24.166725,
+              1.486192
+            ],
+            "target": [
+              26.947565,
+              -20.712181,
+              -1.492438
+            ],
+            "fov": 68,
+            "why": "look over the original winding river from the trail bank"
+          },
+          {
+            "id": "P02",
+            "frame": 1,
+            "zone": "bank",
+            "eye": [
+              -2.342949,
+              -34.871674,
+              1.501655
+            ],
+            "target": [
+              0.251648,
+              -59.557617,
+              -1.476975
+            ],
+            "fov": 68,
+            "why": "look along downstream river and layered conifer forest"
+          },
+          {
+            "id": "P03",
+            "frame": 1,
+            "zone": "ruin",
+            "eye": [
+              -20.155983,
+              -36.413193,
+              4.664556
+            ],
+            "target": [
+              -43.480957,
+              -27.923595,
+              1.685925
+            ],
+            "fov": 68,
+            "why": "climbing the same trail toward the native scanned stone ruins"
+          },
+          {
+            "id": "P04",
+            "frame": 1,
+            "zone": "ruin",
+            "eye": [
+              -28.548668,
+              -32.045574,
+              6.861203
+            ],
+            "target": [
+              -25.523636,
+              -7.408672,
+              3.882573
+            ],
+            "fov": 68,
+            "why": "return view over the sloping woodland from the original ruin approach"
+          }
+        ],
+        "precedents": [
+          {
+            "id": "USFS-contour",
+            "title": "US Forest Service Trail Maintenance and Construction Notebook, contour trail",
+            "url": "https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/trail-maintenance-notebook.pdf#page=65",
+            "observed_on": "2026-12-29",
+            "kind": "terrain",
+            "decisions": [
+              {
+                "id": "contour-path",
+                "observation": "A contour trail follows the natural hillside shape rather than an arbitrary straight ribbon.",
+                "design": "Use source spline 2 and its terrain path deformation, following bank to elevated ruin approach.",
+                "objects": [
+                  "terrain_main::path-region",
+                  "terrain_main"
+                ],
+                "zones": [
+                  "bank",
+                  "ruin"
+                ],
+                "connections": [
+                  {
+                    "from": "bank",
+                    "to": "ruin"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Hoh-rainforest",
+            "title": "NPS Hoh Rain Forest Area brochure, natural river and layered forests",
+            "url": "https://www.nps.gov/olym/planyourvisit/hoh-rain-forest-area-brochure.htm",
+            "observed_on": "2026-12-29",
+            "kind": "observational",
+            "decisions": [
+              {
+                "id": "river-forest-layer",
+                "observation": "A natural river meanders, cutting forest banks and leaving gravel bars; logs, existing capes and tree layers supply depth.",
+                "design": "Preserve the source river flow, existing uneven terrain and native artist tree/ground scatter on both sides.",
+                "objects": [
+                  "river_water",
+                  "terrain_main::native-vegetation",
+                  "terrain_main::far-terrain"
+                ],
+                "zones": [
+                  "bank",
+                  "ruin"
+                ],
+                "connections": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

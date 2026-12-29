@@ -1,0 +1,91 @@
+APPEND_AUTHORED_MAIN_SCENE polyhaven_pine_fir_forest.blend
+NATIVE_SOURCE_APPENDED main_scene 147 CYCLES
+ACTIVATE_NATIVE_SCENE main_scene density controls 34 render pins 48
+NATIVE_EVALUATION_READY main_scene
+NATIVE_PATH_TRANSFORM [110.935417, -18.831057, 0.0] basis [110.935417, -18.831057, 0.0] evaluated_matrix_world [0.0, 0.0, 0.0]
+ACTUAL_TERRAIN_MESH 263169 262144 [-102.940979, -100.000015, -11.088908] [100.000015, 100.000015, 6.694275] native xform [0.0, 0.0, 0.0]
+ACTUAL_SOURCE_GROUND [2.36721, -24.166725, -0.293808] [0.097511, -0.172907, 0.980099]
+ACTUAL_SOURCE_GROUND [-2.342949, -34.871674, -0.278345] [0.27099, -0.03895, 0.961794]
+ACTUAL_SOURCE_GROUND [-20.155983, -36.413193, 2.884556] [0.305849, 0.008115, 0.952045]
+ACTUAL_SOURCE_GROUND [-28.548668, -32.045574, 5.081203] [0.26762, 0.013244, 0.963434]
+ACTUAL_AUTHORED_PATH_STATIONS [('P01', [2.36721, -24.166725, 1.486192], 'bank'), ('P02', [-2.342949, -34.871674, 1.501655], 'bank'), ('P03', [-20.155983, -36.413193, 4.664556], 'ruin'), ('P04', [-28.548668, -32.045574, 6.861203], 'ruin')]
+ACTUAL_NATIVE_RENDER_BEGIN P01 [2.36721, -24.166725, 1.486192]
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)
+Fra:1 Mem:7317.05M (Peak 7352.22M) | Time:00:03.31 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | terrain_main
+Fra:1 Mem:7317.05M (Peak 7352.22M) | Time:00:03.31 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_02_rock10_lod1
+Fra:1 Mem:7329.48M (Peak 7352.22M) | Time:00:03.31 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_02_rock07_lod1
+Fra:1 Mem:7331.70M (Peak 7352.22M) | Time:00:03.31 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_02_rock13_lod1
+Fra:1 Mem:7335.88M (Peak 7352.22M) | Time:00:03.31 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_02_rock09_lod1
+Fra:1 Mem:7336.05M (Peak 7352.22M) | Time:00:03.31 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_02_rock11_lod1
+Fra:1 Mem:7339.21M (Peak 7352.22M) | Time:00:03.32 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_02_rock12_lod1
+Fra:1 Mem:7339.38M (Peak 7352.22M) | Time:00:03.32 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_02_rock08_lod1
+Fra:1 Mem:7339.55M (Peak 7352.22M) | Time:00:03.32 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_03_lod0
+Fra:1 Mem:7340.23M (Peak 7352.22M) | Time:00:03.32 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_02_lod0
+Fra:1 Mem:7341.00M (Peak 7352.22M) | Time:00:03.32 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_01_lod0
+Fra:1 Mem:7342.81M (Peak 7352.22M) | Time:00:03.32 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_02_lod1
+Fra:1 Mem:7347.95M (Peak 7352.22M) | Time:00:03.32 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_03_lod1
+Fra:1 Mem:7348.07M (Peak 7352.22M) | Time:00:03.32 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_01_lod1
+Fra:1 Mem:7350.25M (Peak 7352.22M) | Time:00:03.33 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | pine_cover_01
+Fra:1 Mem:7350.28M (Peak 7352.22M) | Time:00:03.33 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | pine_cover_02
+Fra:1 Mem:7350.33M (Peak 7352.22M) | Time:00:03.34 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | silver_fir_04
+Fra:1 Mem:7410.40M (Peak 7413.09M) | Time:00:03.43 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | silver_fir_03
+Fra:1 Mem:7422.84M (Peak 7424.15M) | Time:00:03.54 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | silver_fir_01
+Fra:1 Mem:8222.89M (Peak 8352.90M) | Time:00:05.70 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | silver_fir_05
+Fra:1 Mem:8242.17M (Peak 8352.90M) | Time:00:05.77 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | silver_fir_02
+Fra:1 Mem:8261.18M (Peak 8352.90M) | Time:00:05.84 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | silver_fir_06
+Fra:1 Mem:8274.84M (Peak 8352.90M) | Time:00:06.44 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_01_c_lod1
+Fra:1 Mem:8274.88M (Peak 8352.90M) | Time:00:06.44 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_01_b_lod1
+Fra:1 Mem:8274.93M (Peak 8352.90M) | Time:00:06.44 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_01_a_lod1
+Fra:1 Mem:8274.95M (Peak 8352.90M) | Time:00:06.44 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_01_d_lod1
+Fra:1 Mem:8274.96M (Peak 8352.90M) | Time:00:06.45 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_01_a_lod0
+Fra:1 Mem:8275.09M (Peak 8352.90M) | Time:00:06.45 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_01_c_lod0
+Fra:1 Mem:8275.47M (Peak 8352.90M) | Time:00:06.45 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_01_d_lod0
+Fra:1 Mem:8275.60M (Peak 8352.90M) | Time:00:06.45 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_01_b_lod0
+Fra:1 Mem:8276.00M (Peak 8352.90M) | Time:00:06.45 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_b_lod0
+Fra:1 Mem:8277.81M (Peak 8352.90M) | Time:00:06.46 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_a_lod0
+Fra:1 Mem:8279.62M (Peak 8352.90M) | Time:00:06.46 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_c_lod0
+Fra:1 Mem:8280.45M (Peak 8352.90M) | Time:00:06.47 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_d_lod0
+Fra:1 Mem:8282.68M (Peak 8352.90M) | Time:00:06.47 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_e_lod0
+Fra:1 Mem:8285.41M (Peak 8352.90M) | Time:00:06.48 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_f_lod0
+Fra:1 Mem:8286.90M (Peak 8352.90M) | Time:00:06.49 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_f_lod1
+Fra:1 Mem:8287.04M (Peak 8352.90M) | Time:00:06.49 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_a_lod1
+Fra:1 Mem:8287.23M (Peak 8352.90M) | Time:00:06.49 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_b_lod1
+Fra:1 Mem:8287.40M (Peak 8352.90M) | Time:00:06.49 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_d_lod1
+Fra:1 Mem:8287.63M (Peak 8352.90M) | Time:00:06.49 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_c_lod1
+Fra:1 Mem:8287.71M (Peak 8352.90M) | Time:00:06.49 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_e_lod1
+Fra:1 Mem:8287.98M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_rock06_lod1
+Fra:1 Mem:8288.13M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_rock02_lod1
+Fra:1 Mem:8288.31M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | cover_01_lod1
+Fra:1 Mem:8288.32M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | dry_branches_medium_02_a_lod1
+Fra:1 Mem:8288.41M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_02_b_lod1
+Fra:1 Mem:8288.46M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_05_lod1
+Fra:1 Mem:8288.60M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | cover_02_lod1
+Fra:1 Mem:8288.60M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_large_a_lod1
+Fra:1 Mem:8289.05M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_mid_c_lod1
+Fra:1 Mem:8289.18M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_02_d_lod1
+Fra:1 Mem:8289.19M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_rock03_lod1
+Fra:1 Mem:8289.28M (Peak 8352.90M) | Time:00:06.50 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_large_b_lod1
+Fra:1 Mem:8289.74M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_small_a_lod1
+Fra:1 Mem:8289.87M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | dry_branches_medium_02_b_lod1
+Fra:1 Mem:8289.96M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_mid_a_lod1
+Fra:1 Mem:8290.21M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_04_lod1
+Fra:1 Mem:8290.36M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_rock05_lod1
+Fra:1 Mem:8290.63M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | dry_branches_medium_02_c_lod1
+Fra:1 Mem:8290.72M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_06_lod1
+Fra:1 Mem:8290.84M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_rock01_lod1
+Fra:1 Mem:8291.03M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_small_b_lod1
+Fra:1 Mem:8291.10M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_large_c_lod1
+Fra:1 Mem:8291.55M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_mid_b_lod1
+Fra:1 Mem:8291.68M (Peak 8352.90M) | Time:00:06.51 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | rock_moss_set_01_rock04_lod1
+Fra:1 Mem:8291.91M (Peak 8352.90M) | Time:00:06.52 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_02_a_lod1
+Fra:1 Mem:8291.92M (Peak 8352.90M) | Time:00:06.52 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_02_c_lod1
+Fra:1 Mem:8291.97M (Peak 8352.90M) | Time:00:06.52 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_02_c_lod0
+Fra:1 Mem:8292.34M (Peak 8352.90M) | Time:00:06.52 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | fern_02_a_lod0
+Fra:1 Mem:8292.47M (Peak 8352.90M) | Time:00:06.52 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_small_b_lod0
+Fra:1 Mem:8292.59M (Peak 8352.90M) | Time:00:06.52 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | moss_patch_04_lod0
+Fra:1 Mem:8293.40M (Peak 8352.90M) | Time:00:06.52 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | grass_medium_01_large_b_lod0
+Fra:1 Mem:8294.28M (Peak 8352.90M) | Time:00:06.52 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | dry_branches_medium_02_b_lod0
+Fra:1 Mem:8295.16M (Peak 8352.90M) | Time:00:06.53 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | pine_04
+Fra:1 Mem:8932.17M (Peak 9044.20M) | Time:00:08.19 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | pine_02
+Fra:1 Mem:9289.27M (Peak 9354.83M) | Time:00:09.12 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | pine_01
+Fra:1 Mem:9921.17M (Peak 10032.33M) | Time:00:10.83 | Mem:0.00M, Peak:0.00M | main_scene, main_scene | Synchronizing object | pine_05

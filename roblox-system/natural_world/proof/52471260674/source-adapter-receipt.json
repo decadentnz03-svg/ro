@@ -1,0 +1,2073 @@
+{
+  "source": {
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Scenes/pine_forest.zip",
+    "archive_sha256": "9d08c4883a0b0eac2bd001ef874795d5120889b59e97c52f482cf1da77e42c33",
+    "archive_bytes": 2746288533,
+    "scene_file": "polyhaven_pine_fir_forest.blend",
+    "native_header": "BLENDER-v305",
+    "source_archive_receipt_run": 52468556405,
+    "scene_sha256": "fdce77741081f462f11e5cefe8bf79a0bc796727dbb6e51d12fc6cf20e9c9cfb",
+    "scene_bytes": 437538814,
+    "source_file_count": 99,
+    "archive_receipt_run": 52469043345
+  },
+  "source_scene": "main_scene",
+  "original_scene_object_count": 148,
+  "engine": "CYCLES",
+  "version": "4.3.2",
+  "source_native_geometry": [
+    "terrain_main",
+    "path",
+    "river_bed",
+    "river_water",
+    "montaigle_ruins_01",
+    "montaigle_ruins_02",
+    "montaigle_ruins_03"
+  ],
+  "source_collections": [
+    "fog",
+    "camera_light",
+    "terrain",
+    "nature",
+    "proxy_models",
+    "hand_placed_assets"
+  ],
+  "derived_node_edits": {
+    "density": [
+      {
+        "artist_socket": "cover_render",
+        "key": "Input_3",
+        "source": 50.0,
+        "adapted": 0.28
+      },
+      {
+        "artist_socket": "cover_VP",
+        "key": "Input_4",
+        "source": 1.0,
+        "adapted": 0.28
+      },
+      {
+        "artist_socket": "rocks_render",
+        "key": "Input_5",
+        "source": 0.8399999737739563,
+        "adapted": 0.14
+      },
+      {
+        "artist_socket": "rocks_VP",
+        "key": "Input_6",
+        "source": 0.10000000149011612,
+        "adapted": 0.14
+      },
+      {
+        "artist_socket": "branches_render",
+        "key": "Input_7",
+        "source": 0.8700000047683716,
+        "adapted": 0.12
+      },
+      {
+        "artist_socket": "branches_VP",
+        "key": "Input_8",
+        "source": 0.8699999451637268,
+        "adapted": 0.12
+      },
+      {
+        "artist_socket": "moss_render",
+        "key": "Input_9",
+        "source": 120.0,
+        "adapted": 0.32
+      },
+      {
+        "artist_socket": "moss_VP",
+        "key": "Input_10",
+        "source": 1.0,
+        "adapted": 0.32
+      },
+      {
+        "artist_socket": "fern_render",
+        "key": "Input_11",
+        "source": 2.5,
+        "adapted": 0.28
+      },
+      {
+        "artist_socket": "fern_VP",
+        "key": "Input_12",
+        "source": 1.0,
+        "adapted": 0.28
+      },
+      {
+        "artist_socket": "fir_render",
+        "key": "Input_15",
+        "source": 0.009999999776482582,
+        "adapted": 0.006
+      },
+      {
+        "artist_socket": "fir_VP",
+        "key": "Input_16",
+        "source": 0.009999999776482582,
+        "adapted": 0.006
+      },
+      {
+        "artist_socket": "fir_tree_M_render",
+        "key": "Input_36",
+        "source": 0.024000000208616257,
+        "adapted": 0.008
+      },
+      {
+        "artist_socket": "fir_tree_M_VP",
+        "key": "Input_37",
+        "source": 0.024000000208616257,
+        "adapted": 0.008
+      },
+      {
+        "artist_socket": "fir_tree_S_render",
+        "key": "Input_42",
+        "source": 0.029999999329447746,
+        "adapted": 0.008
+      },
+      {
+        "artist_socket": "fir_tree_S_VP",
+        "key": "Input_43",
+        "source": 0.029999999329447746,
+        "adapted": 0.008
+      },
+      {
+        "artist_socket": "pine_render",
+        "key": "Input_17",
+        "source": 0.014999999664723873,
+        "adapted": 0.009
+      },
+      {
+        "artist_socket": "pine_VP",
+        "key": "Input_18",
+        "source": 0.014999999664723873,
+        "adapted": 0.009
+      },
+      {
+        "artist_socket": "pine_trees_M_render",
+        "key": "Input_38",
+        "source": 0.06199999898672104,
+        "adapted": 0.014
+      },
+      {
+        "artist_socket": "pine_trees_M_VP",
+        "key": "Input_39",
+        "source": 0.06200000271201134,
+        "adapted": 0.014
+      },
+      {
+        "artist_socket": "pine_tree_S_render",
+        "key": "Input_40",
+        "source": 0.10000000149011612,
+        "adapted": 0.014
+      },
+      {
+        "artist_socket": "pine_tree_S_VP",
+        "key": "Input_41",
+        "source": 0.10000000149011612,
+        "adapted": 0.014
+      },
+      {
+        "artist_socket": "tree_trunk_render",
+        "key": "Input_19",
+        "source": 0.4000000059604645,
+        "adapted": 0.12
+      },
+      {
+        "artist_socket": "tree_trunk_VP",
+        "key": "Input_20",
+        "source": 0.10000000149011612,
+        "adapted": 0.12
+      },
+      {
+        "artist_socket": "dead_tree_render",
+        "key": "Input_21",
+        "source": 0.05000000074505806,
+        "adapted": 0.04
+      },
+      {
+        "artist_socket": "dead_tree_VP",
+        "key": "Input_22",
+        "source": 0.05000000074505806,
+        "adapted": 0.04
+      },
+      {
+        "artist_socket": "grass_render",
+        "key": "Input_24",
+        "source": 20.0,
+        "adapted": 0.24
+      },
+      {
+        "artist_socket": "grass_VP",
+        "key": "Input_25",
+        "source": 1.0,
+        "adapted": 0.24
+      },
+      {
+        "artist_socket": "river_rocks_s_render",
+        "key": "Input_28",
+        "source": 45.0,
+        "adapted": 0.48
+      },
+      {
+        "artist_socket": "river_rocks_s_VP",
+        "key": "Input_29",
+        "source": 1.0,
+        "adapted": 0.48
+      },
+      {
+        "artist_socket": "river_rocks_b_render",
+        "key": "Input_31",
+        "source": 0.8999999761581421,
+        "adapted": 0.24
+      },
+      {
+        "artist_socket": "river_rocks_b_VP",
+        "key": "Input_32",
+        "source": 0.8999999761581421,
+        "adapted": 0.24
+      },
+      {
+        "artist_socket": "tree_roots_render",
+        "key": "Input_33",
+        "source": 2.0,
+        "adapted": 0.28
+      },
+      {
+        "artist_socket": "tree_roots_VP",
+        "key": "Input_34",
+        "source": 1.2000000476837158,
+        "adapted": 0.28
+      }
+    ],
+    "viewport_render_branch": [
+      {
+        "group": "NodeGroup",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.001",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.002",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.002",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.002",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.003",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.003",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.003",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.004",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.004",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.004",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.005",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.005",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.005",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.006",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.006",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.006",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.007",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.007",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.007",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.021",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.021",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.021",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.022",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.023",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.023",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.023",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.027",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.027",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.027",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.028",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.028",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.028",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.030",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.030",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.030",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.032",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.032",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.032",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.033",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.033",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.033",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.034",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.034",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.034",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.035",
+        "node": "Switch:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.035",
+        "node": "Switch.002:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      },
+      {
+        "group": "NodeGroup.035",
+        "node": "Switch.001:Switch",
+        "source": "Is Viewport",
+        "pinned_render_branch": false
+      }
+    ],
+    "twig_lod": [
+      {
+        "group": "pine_sapling_medium",
+        "node": "Collection Info.002",
+        "source_collection": "pine_twigs.001",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "pine_sapling_medium",
+        "node": "Collection Info",
+        "source_collection": "pine_twigs.001",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "pine_sapling_medium_c",
+        "node": "Collection Info",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "pine_sapling_medium_c",
+        "node": "Collection Info.002",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_01",
+        "node": "Collection Info.002",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_01",
+        "node": "Collection Info",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_02",
+        "node": "Collection Info.002",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_02",
+        "node": "Collection Info",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_03",
+        "node": "Collection Info.002",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_03",
+        "node": "Collection Info",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_04",
+        "node": "Collection Info.002",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_04",
+        "node": "Collection Info",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_05",
+        "node": "Collection Info",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      },
+      {
+        "group": "scots_pine_05",
+        "node": "Collection Info.002",
+        "source_collection": "pine_twigs",
+        "real_baked_source_meshes": [
+          "pine_twig_02",
+          "pine_twig_03",
+          "pine_twig_04",
+          "pine_twig_05",
+          "pine_twig_06",
+          "pine_twig_07"
+        ]
+      }
+    ],
+    "texture_repair": [
+      {
+        "image": "dead_tree_diff.png",
+        "source_path": "/tmp/pine-source/textures/dead_tree_diff.png",
+        "original": "textures/dead_tree_diff.png",
+        "derived": "dead_tree_diff.png"
+      },
+      {
+        "image": "dead_tree_disp.png",
+        "source_path": "/tmp/pine-source/textures/dead_tree_disp.png",
+        "original": "textures/dead_tree_disp.png",
+        "derived": "dead_tree_disp.png"
+      },
+      {
+        "image": "dead_tree_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/dead_tree_nor_gl.png",
+        "original": "textures/dead_tree_nor_gl.png",
+        "derived": "dead_tree_nor_gl.png"
+      },
+      {
+        "image": "dead_tree_rough.png",
+        "source_path": "/tmp/pine-source/textures/dead_tree_rough.png",
+        "original": "textures/dead_tree_rough.png",
+        "derived": "dead_tree_rough.png"
+      },
+      {
+        "image": "dead_tree_tiled_diff.png",
+        "source_path": "/tmp/pine-source/textures/dead_tree_tiled_diff.png",
+        "original": "textures/dead_tree_tiled_diff.png",
+        "derived": "dead_tree_tiled_diff.png"
+      },
+      {
+        "image": "dead_tree_tiled_disp.png",
+        "source_path": "/tmp/pine-source/textures/dead_tree_tiled_disp.png",
+        "original": "textures/dead_tree_tiled_disp.png",
+        "derived": "dead_tree_tiled_disp.png"
+      },
+      {
+        "image": "dead_tree_tiled_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/dead_tree_tiled_nor_gl.png",
+        "original": "textures/dead_tree_tiled_nor_gl.png",
+        "derived": "dead_tree_tiled_nor_gl.png"
+      },
+      {
+        "image": "dead_tree_tiled_rough.png",
+        "source_path": "/tmp/pine-source/textures/dead_tree_tiled_rough.png",
+        "original": "textures/dead_tree_tiled_rough.png",
+        "derived": "dead_tree_tiled_rough.png"
+      },
+      {
+        "image": "dry_branches_medium_01_diff.png",
+        "source_path": "/tmp/pine-source/textures/dry_branches_medium_01_diff.png",
+        "original": "textures/dry_branches_medium_01_diff.png",
+        "derived": "dry_branches_medium_01_diff.png"
+      },
+      {
+        "image": "dry_branches_medium_01_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/dry_branches_medium_01_nor_gl.png",
+        "original": "textures/dry_branches_medium_01_nor_gl.png",
+        "derived": "dry_branches_medium_01_nor_gl.png"
+      },
+      {
+        "image": "dry_branches_medium_01_rough.png",
+        "source_path": "/tmp/pine-source/textures/dry_branches_medium_01_rough.png",
+        "original": "textures/dry_branches_medium_01_rough.png",
+        "derived": "dry_branches_medium_01_rough.png"
+      },
+      {
+        "image": "evening_road_01_puresky_8k.exr",
+        "source_path": "/tmp/pine-source/textures/evening_road_01_puresky_8k.exr",
+        "original": "textures/evening_road_01_puresky_8k.exr",
+        "derived": "evening_road_01_puresky_8k.exr"
+      },
+      {
+        "image": "fern_02_alpha.png",
+        "source_path": "/tmp/pine-source/textures/fern_02_alpha.png",
+        "original": "textures/fern_02_alpha.png",
+        "derived": "fern_02_alpha.png"
+      },
+      {
+        "image": "fern_02_diff.png",
+        "source_path": "/tmp/pine-source/textures/fern_02_diff.png",
+        "original": "textures/fern_02_diff.png",
+        "derived": "fern_02_diff.png"
+      },
+      {
+        "image": "fern_02_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/fern_02_nor_gl.png",
+        "original": "textures/fern_02_nor_gl.png",
+        "derived": "fern_02_nor_gl.png"
+      },
+      {
+        "image": "fern_02_rough.png",
+        "source_path": "/tmp/pine-source/textures/fern_02_rough.png",
+        "original": "textures/fern_02_rough.png",
+        "derived": "fern_02_rough.png"
+      },
+      {
+        "image": "fir_bark_diff.png",
+        "source_path": "/tmp/pine-source/textures/fir_bark_diff.png",
+        "original": "textures/fir_bark_diff.png",
+        "derived": "fir_bark_diff.png"
+      },
+      {
+        "image": "fir_bark_diff.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_bark_diff.png",
+        "original": "textures/fir_bark_diff.png",
+        "derived": "fir_bark_diff.png"
+      },
+      {
+        "image": "fir_bark_diff.png.002",
+        "source_path": "/tmp/pine-source/textures/fir_bark_diff.png",
+        "original": "textures/fir_bark_diff.png",
+        "derived": "fir_bark_diff.png"
+      },
+      {
+        "image": "fir_bark_diff.png.003",
+        "source_path": "/tmp/pine-source/textures/fir_bark_diff.png",
+        "original": "textures/fir_bark_diff.png",
+        "derived": "fir_bark_diff.png"
+      },
+      {
+        "image": "fir_bark_disp.png",
+        "source_path": "/tmp/pine-source/textures/fir_bark_disp.png",
+        "original": "textures/fir_bark_disp.png",
+        "derived": "fir_bark_disp.png"
+      },
+      {
+        "image": "fir_bark_disp.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_bark_disp.png",
+        "original": "textures/fir_bark_disp.png",
+        "derived": "fir_bark_disp.png"
+      },
+      {
+        "image": "fir_bark_disp.png.002",
+        "source_path": "/tmp/pine-source/textures/fir_bark_disp.png",
+        "original": "textures/fir_bark_disp.png",
+        "derived": "fir_bark_disp.png"
+      },
+      {
+        "image": "fir_bark_disp.png.003",
+        "source_path": "/tmp/pine-source/textures/fir_bark_disp.png",
+        "original": "textures/fir_bark_disp.png",
+        "derived": "fir_bark_disp.png"
+      },
+      {
+        "image": "fir_bark_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/fir_bark_nor_gl.png",
+        "original": "textures/fir_bark_nor_gl.png",
+        "derived": "fir_bark_nor_gl.png"
+      },
+      {
+        "image": "fir_bark_nor_gl.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_bark_nor_gl.png",
+        "original": "textures/fir_bark_nor_gl.png",
+        "derived": "fir_bark_nor_gl.png"
+      },
+      {
+        "image": "fir_bark_nor_gl.png.002",
+        "source_path": "/tmp/pine-source/textures/fir_bark_nor_gl.png",
+        "original": "textures/fir_bark_nor_gl.png",
+        "derived": "fir_bark_nor_gl.png"
+      },
+      {
+        "image": "fir_bark_nor_gl.png.003",
+        "source_path": "/tmp/pine-source/textures/fir_bark_nor_gl.png",
+        "original": "textures/fir_bark_nor_gl.png",
+        "derived": "fir_bark_nor_gl.png"
+      },
+      {
+        "image": "fir_bark_rough.png",
+        "source_path": "/tmp/pine-source/textures/fir_bark_rough.png",
+        "original": "textures/fir_bark_rough.png",
+        "derived": "fir_bark_rough.png"
+      },
+      {
+        "image": "fir_bark_rough.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_bark_rough.png",
+        "original": "textures/fir_bark_rough.png",
+        "derived": "fir_bark_rough.png"
+      },
+      {
+        "image": "fir_bark_rough.png.002",
+        "source_path": "/tmp/pine-source/textures/fir_bark_rough.png",
+        "original": "textures/fir_bark_rough.png",
+        "derived": "fir_bark_rough.png"
+      },
+      {
+        "image": "fir_bark_rough.png.003",
+        "source_path": "/tmp/pine-source/textures/fir_bark_rough.png",
+        "original": "textures/fir_bark_rough.png",
+        "derived": "fir_bark_rough.png"
+      },
+      {
+        "image": "fir_trunk_01_diff.png",
+        "source_path": "/tmp/pine-source/textures/fir_trunk_01_diff.png",
+        "original": "textures/fir_trunk_01_diff.png",
+        "derived": "fir_trunk_01_diff.png"
+      },
+      {
+        "image": "fir_trunk_01_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/fir_trunk_01_nor_gl.png",
+        "original": "textures/fir_trunk_01_nor_gl.png",
+        "derived": "fir_trunk_01_nor_gl.png"
+      },
+      {
+        "image": "fir_trunk_01_rough.png",
+        "source_path": "/tmp/pine-source/textures/fir_trunk_01_rough.png",
+        "original": "textures/fir_trunk_01_rough.png",
+        "derived": "fir_trunk_01_rough.png"
+      },
+      {
+        "image": "fir_trunk_03_diff.png",
+        "source_path": "/tmp/pine-source/textures/fir_trunk_03_diff.png",
+        "original": "textures/fir_trunk_03_diff.png",
+        "derived": "fir_trunk_03_diff.png"
+      },
+      {
+        "image": "fir_trunk_03_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/fir_trunk_03_nor_gl.png",
+        "original": "textures/fir_trunk_03_nor_gl.png",
+        "derived": "fir_trunk_03_nor_gl.png"
+      },
+      {
+        "image": "fir_trunk_03_rough.png",
+        "source_path": "/tmp/pine-source/textures/fir_trunk_03_rough.png",
+        "original": "textures/fir_trunk_03_rough.png",
+        "derived": "fir_trunk_03_rough.png"
+      },
+      {
+        "image": "fir_twig_alpha.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_twig_alpha.png",
+        "original": "textures/fir_twig_alpha.png",
+        "derived": "fir_twig_alpha.png"
+      },
+      {
+        "image": "fir_twig_diff.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_twig_diff.png",
+        "original": "textures/fir_twig_diff.png",
+        "derived": "fir_twig_diff.png"
+      },
+      {
+        "image": "fir_twig_mask01.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_twig_mask01.png",
+        "original": "textures/fir_twig_mask01.png",
+        "derived": "fir_twig_mask01.png"
+      },
+      {
+        "image": "fir_twig_nor_gl.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_twig_nor_gl.png",
+        "original": "textures/fir_twig_nor_gl.png",
+        "derived": "fir_twig_nor_gl.png"
+      },
+      {
+        "image": "fir_twig_rough.png.001",
+        "source_path": "/tmp/pine-source/textures/fir_twig_rough.png",
+        "original": "textures/fir_twig_rough.png",
+        "derived": "fir_twig_rough.png"
+      },
+      {
+        "image": "forest_ground_04_diff.png",
+        "source_path": "/tmp/pine-source/textures/forest_ground_04_diff.png",
+        "original": "textures/forest_ground_04_diff.png",
+        "derived": "forest_ground_04_diff.png"
+      },
+      {
+        "image": "forest_ground_04_disp.png",
+        "source_path": "/tmp/pine-source/textures/forest_ground_04_disp.png",
+        "original": "textures/forest_ground_04_disp.png",
+        "derived": "forest_ground_04_disp.png"
+      },
+      {
+        "image": "forest_ground_04_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/forest_ground_04_nor_gl.png",
+        "original": "textures/forest_ground_04_nor_gl.png",
+        "derived": "forest_ground_04_nor_gl.png"
+      },
+      {
+        "image": "forest_ground_04_rough.png",
+        "source_path": "/tmp/pine-source/textures/forest_ground_04_rough.png",
+        "original": "textures/forest_ground_04_rough.png",
+        "derived": "forest_ground_04_rough.png"
+      },
+      {
+        "image": "forest_leaves_04_diff.png",
+        "source_path": "/tmp/pine-source/textures/forest_leaves_04_diff.png",
+        "original": "textures/forest_leaves_04_diff.png",
+        "derived": "forest_leaves_04_diff.png"
+      },
+      {
+        "image": "forest_leaves_04_disp.png",
+        "source_path": "/tmp/pine-source/textures/forest_leaves_04_disp.png",
+        "original": "textures/forest_leaves_04_disp.png",
+        "derived": "forest_leaves_04_disp.png"
+      },
+      {
+        "image": "forest_leaves_04_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/forest_leaves_04_nor_gl.png",
+        "original": "textures/forest_leaves_04_nor_gl.png",
+        "derived": "forest_leaves_04_nor_gl.png"
+      },
+      {
+        "image": "forest_leaves_04_rough.png",
+        "source_path": "/tmp/pine-source/textures/forest_leaves_04_rough.png",
+        "original": "textures/forest_leaves_04_rough.png",
+        "derived": "forest_leaves_04_rough.png"
+      },
+      {
+        "image": "grass_medium_01_alpha.png",
+        "source_path": "/tmp/pine-source/textures/grass_medium_01_alpha.png",
+        "original": "textures/grass_medium_01_alpha.png",
+        "derived": "grass_medium_01_alpha.png"
+      },
+      {
+        "image": "grass_medium_01_diff.png",
+        "source_path": "/tmp/pine-source/textures/grass_medium_01_diff.png",
+        "original": "textures/grass_medium_01_diff.png",
+        "derived": "grass_medium_01_diff.png"
+      },
+      {
+        "image": "grass_medium_01_dry_diff.png",
+        "source_path": "/tmp/pine-source/textures/grass_medium_01_dry_diff.png",
+        "original": "textures/grass_medium_01_dry_diff.png",
+        "derived": "grass_medium_01_dry_diff.png"
+      },
+      {
+        "image": "grass_medium_01_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/grass_medium_01_nor_gl.png",
+        "original": "textures/grass_medium_01_nor_gl.png",
+        "derived": "grass_medium_01_nor_gl.png"
+      },
+      {
+        "image": "grass_medium_01_rough.png",
+        "source_path": "/tmp/pine-source/textures/grass_medium_01_rough.png",
+        "original": "textures/grass_medium_01_rough.png",
+        "derived": "grass_medium_01_rough.png"
+      },
+      {
+        "image": "montaigle_ruins_01_diff.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_01_diff.jpg",
+        "original": "textures/montaigle_ruins_01_diff.jpg",
+        "derived": "montaigle_ruins_01_diff.jpg"
+      },
+      {
+        "image": "montaigle_ruins_01_nor_gl.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_01_nor_gl.jpg",
+        "original": "textures/montaigle_ruins_01_nor_gl.jpg",
+        "derived": "montaigle_ruins_01_nor_gl.jpg"
+      },
+      {
+        "image": "montaigle_ruins_01_rough.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_01_rough.jpg",
+        "original": "textures/montaigle_ruins_01_rough.jpg",
+        "derived": "montaigle_ruins_01_rough.jpg"
+      },
+      {
+        "image": "montaigle_ruins_02_diff.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_02_diff.jpg",
+        "original": "textures/montaigle_ruins_02_diff.jpg",
+        "derived": "montaigle_ruins_02_diff.jpg"
+      },
+      {
+        "image": "montaigle_ruins_02_nor_gl.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_02_nor_gl.jpg",
+        "original": "textures/montaigle_ruins_02_nor_gl.jpg",
+        "derived": "montaigle_ruins_02_nor_gl.jpg"
+      },
+      {
+        "image": "montaigle_ruins_02_rough.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_02_rough.jpg",
+        "original": "textures/montaigle_ruins_02_rough.jpg",
+        "derived": "montaigle_ruins_02_rough.jpg"
+      },
+      {
+        "image": "montaigle_ruins_03_diff.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_03_diff.jpg",
+        "original": "textures/montaigle_ruins_03_diff.jpg",
+        "derived": "montaigle_ruins_03_diff.jpg"
+      },
+      {
+        "image": "montaigle_ruins_03_nor_gl.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_03_nor_gl.jpg",
+        "original": "textures/montaigle_ruins_03_nor_gl.jpg",
+        "derived": "montaigle_ruins_03_nor_gl.jpg"
+      },
+      {
+        "image": "montaigle_ruins_03_rough.jpg",
+        "source_path": "/tmp/pine-source/textures/montaigle_ruins_03_rough.jpg",
+        "original": "textures/montaigle_ruins_03_rough.jpg",
+        "derived": "montaigle_ruins_03_rough.jpg"
+      },
+      {
+        "image": "moss_diff.png",
+        "source_path": "/tmp/pine-source/textures/moss_diff.png",
+        "original": "textures/moss_diff.png",
+        "derived": "moss_diff.png"
+      },
+      {
+        "image": "moss_mask.png",
+        "source_path": "/tmp/pine-source/textures/moss_mask.png",
+        "original": "textures/moss_mask.png",
+        "derived": "moss_mask.png"
+      },
+      {
+        "image": "moss_rough.png",
+        "source_path": "/tmp/pine-source/textures/moss_rough.png",
+        "original": "textures/moss_rough.png",
+        "derived": "moss_rough.png"
+      },
+      {
+        "image": "pine_bark_diff.png",
+        "source_path": "/tmp/pine-source/textures/pine_bark_diff.png",
+        "original": "textures/pine_bark_diff.png",
+        "derived": "pine_bark_diff.png"
+      },
+      {
+        "image": "pine_bark_diff.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_bark_diff.png",
+        "original": "textures/pine_bark_diff.png",
+        "derived": "pine_bark_diff.png"
+      },
+      {
+        "image": "pine_bark_diff.png.002",
+        "source_path": "/tmp/pine-source/textures/pine_bark_diff.png",
+        "original": "textures/pine_bark_diff.png",
+        "derived": "pine_bark_diff.png"
+      },
+      {
+        "image": "pine_bark_disp.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_bark_disp.png",
+        "original": "textures/pine_bark_disp.png",
+        "derived": "pine_bark_disp.png"
+      },
+      {
+        "image": "pine_bark_disp.png.002",
+        "source_path": "/tmp/pine-source/textures/pine_bark_disp.png",
+        "original": "textures/pine_bark_disp.png",
+        "derived": "pine_bark_disp.png"
+      },
+      {
+        "image": "pine_bark_disp.png.003",
+        "source_path": "/tmp/pine-source/textures/pine_bark_disp.png",
+        "original": "textures/pine_bark_disp.png",
+        "derived": "pine_bark_disp.png"
+      },
+      {
+        "image": "pine_bark_nor_gl.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_bark_nor_gl.png",
+        "original": "textures/pine_bark_nor_gl.png",
+        "derived": "pine_bark_nor_gl.png"
+      },
+      {
+        "image": "pine_bark_nor_gl.png.002",
+        "source_path": "/tmp/pine-source/textures/pine_bark_nor_gl.png",
+        "original": "textures/pine_bark_nor_gl.png",
+        "derived": "pine_bark_nor_gl.png"
+      },
+      {
+        "image": "pine_bark_nor_gl.png.003",
+        "source_path": "/tmp/pine-source/textures/pine_bark_nor_gl.png",
+        "original": "textures/pine_bark_nor_gl.png",
+        "derived": "pine_bark_nor_gl.png"
+      },
+      {
+        "image": "pine_bark_rough.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_bark_rough.png",
+        "original": "textures/pine_bark_rough.png",
+        "derived": "pine_bark_rough.png"
+      },
+      {
+        "image": "pine_bark_rough.png.002",
+        "source_path": "/tmp/pine-source/textures/pine_bark_rough.png",
+        "original": "textures/pine_bark_rough.png",
+        "derived": "pine_bark_rough.png"
+      },
+      {
+        "image": "pine_bark_rough.png.003",
+        "source_path": "/tmp/pine-source/textures/pine_bark_rough.png",
+        "original": "textures/pine_bark_rough.png",
+        "derived": "pine_bark_rough.png"
+      },
+      {
+        "image": "pine_cover_01_diffuse.png",
+        "source_path": "/tmp/pine-source/textures/pine_cover_01_diffuse.png",
+        "original": "textures/pine_cover_01_diffuse.png",
+        "derived": "pine_cover_01_diffuse.png"
+      },
+      {
+        "image": "pine_cover_01_diffuse_normal.png",
+        "source_path": "/tmp/pine-source/textures/pine_cover_01_diffuse_normal.png",
+        "original": "textures/pine_cover_01_diffuse_normal.png",
+        "derived": "pine_cover_01_diffuse_normal.png"
+      },
+      {
+        "image": "pine_cover_01_mask.png",
+        "source_path": "/tmp/pine-source/textures/pine_cover_01_mask.png",
+        "original": "textures/pine_cover_01_mask.png",
+        "derived": "pine_cover_01_mask.png"
+      },
+      {
+        "image": "pine_cover_01_rough.png",
+        "source_path": "/tmp/pine-source/textures/pine_cover_01_rough.png",
+        "original": "textures/pine_cover_01_rough.png",
+        "derived": "pine_cover_01_rough.png"
+      },
+      {
+        "image": "pine_trunk_01_diff.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_01_diff.png",
+        "original": "textures/pine_trunk_01_diff.png",
+        "derived": "pine_trunk_01_diff.png"
+      },
+      {
+        "image": "pine_trunk_01_diff.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_01_diff.png",
+        "original": "textures/pine_trunk_01_diff.png",
+        "derived": "pine_trunk_01_diff.png"
+      },
+      {
+        "image": "pine_trunk_01_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_01_nor_gl.png",
+        "original": "textures/pine_trunk_01_nor_gl.png",
+        "derived": "pine_trunk_01_nor_gl.png"
+      },
+      {
+        "image": "pine_trunk_01_nor_gl.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_01_nor_gl.png",
+        "original": "textures/pine_trunk_01_nor_gl.png",
+        "derived": "pine_trunk_01_nor_gl.png"
+      },
+      {
+        "image": "pine_trunk_01_rough.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_01_rough.png",
+        "original": "textures/pine_trunk_01_rough.png",
+        "derived": "pine_trunk_01_rough.png"
+      },
+      {
+        "image": "pine_trunk_01_rough.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_01_rough.png",
+        "original": "textures/pine_trunk_01_rough.png",
+        "derived": "pine_trunk_01_rough.png"
+      },
+      {
+        "image": "pine_trunk_02_diff.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_02_diff.png",
+        "original": "textures/pine_trunk_02_diff.png",
+        "derived": "pine_trunk_02_diff.png"
+      },
+      {
+        "image": "pine_trunk_02_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_02_nor_gl.png",
+        "original": "textures/pine_trunk_02_nor_gl.png",
+        "derived": "pine_trunk_02_nor_gl.png"
+      },
+      {
+        "image": "pine_trunk_02_rough.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_02_rough.png",
+        "original": "textures/pine_trunk_02_rough.png",
+        "derived": "pine_trunk_02_rough.png"
+      },
+      {
+        "image": "pine_trunk_03_diff.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_03_diff.png",
+        "original": "textures/pine_trunk_03_diff.png",
+        "derived": "pine_trunk_03_diff.png"
+      },
+      {
+        "image": "pine_trunk_03_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_03_nor_gl.png",
+        "original": "textures/pine_trunk_03_nor_gl.png",
+        "derived": "pine_trunk_03_nor_gl.png"
+      },
+      {
+        "image": "pine_trunk_03_rough.png",
+        "source_path": "/tmp/pine-source/textures/pine_trunk_03_rough.png",
+        "original": "textures/pine_trunk_03_rough.png",
+        "derived": "pine_trunk_03_rough.png"
+      },
+      {
+        "image": "pine_twig_alpha.png",
+        "source_path": "/tmp/pine-source/textures/pine_twig_alpha.png",
+        "original": "textures/pine_twig_alpha.png",
+        "derived": "pine_twig_alpha.png"
+      },
+      {
+        "image": "pine_twig_alpha.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_twig_alpha.png",
+        "original": "textures/pine_twig_alpha.png",
+        "derived": "pine_twig_alpha.png"
+      },
+      {
+        "image": "pine_twig_diff.png",
+        "source_path": "/tmp/pine-source/textures/pine_twig_diff.png",
+        "original": "textures/pine_twig_diff.png",
+        "derived": "pine_twig_diff.png"
+      },
+      {
+        "image": "pine_twig_diff.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_twig_diff.png",
+        "original": "textures/pine_twig_diff.png",
+        "derived": "pine_twig_diff.png"
+      },
+      {
+        "image": "pine_twig_mask.png",
+        "source_path": "/tmp/pine-source/textures/pine_twig_mask.png",
+        "original": "textures/pine_twig_mask.png",
+        "derived": "pine_twig_mask.png"
+      },
+      {
+        "image": "pine_twig_mask.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_twig_mask.png",
+        "original": "textures/pine_twig_mask.png",
+        "derived": "pine_twig_mask.png"
+      },
+      {
+        "image": "pine_twig_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/pine_twig_nor_gl.png",
+        "original": "textures/pine_twig_nor_gl.png",
+        "derived": "pine_twig_nor_gl.png"
+      },
+      {
+        "image": "pine_twig_nor_gl.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_twig_nor_gl.png",
+        "original": "textures/pine_twig_nor_gl.png",
+        "derived": "pine_twig_nor_gl.png"
+      },
+      {
+        "image": "pine_twig_rough.png",
+        "source_path": "/tmp/pine-source/textures/pine_twig_rough.png",
+        "original": "textures/pine_twig_rough.png",
+        "derived": "pine_twig_rough.png"
+      },
+      {
+        "image": "pine_twig_rough.png.001",
+        "source_path": "/tmp/pine-source/textures/pine_twig_rough.png",
+        "original": "textures/pine_twig_rough.png",
+        "derived": "pine_twig_rough.png"
+      },
+      {
+        "image": "rock_moss_set_01_diff.png",
+        "source_path": "/tmp/pine-source/textures/rock_moss_set_01_diff.png",
+        "original": "textures/rock_moss_set_01_diff.png",
+        "derived": "rock_moss_set_01_diff.png"
+      },
+      {
+        "image": "rock_moss_set_01_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/rock_moss_set_01_nor_gl.png",
+        "original": "textures/rock_moss_set_01_nor_gl.png",
+        "derived": "rock_moss_set_01_nor_gl.png"
+      },
+      {
+        "image": "rock_moss_set_01_rough.png",
+        "source_path": "/tmp/pine-source/textures/rock_moss_set_01_rough.png",
+        "original": "textures/rock_moss_set_01_rough.png",
+        "derived": "rock_moss_set_01_rough.png"
+      },
+      {
+        "image": "rock_moss_set_02_diff.png",
+        "source_path": "/tmp/pine-source/textures/rock_moss_set_02_diff.png",
+        "original": "textures/rock_moss_set_02_diff.png",
+        "derived": "rock_moss_set_02_diff.png"
+      },
+      {
+        "image": "rock_moss_set_02_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/rock_moss_set_02_nor_gl.png",
+        "original": "textures/rock_moss_set_02_nor_gl.png",
+        "derived": "rock_moss_set_02_nor_gl.png"
+      },
+      {
+        "image": "rock_moss_set_02_rough.png",
+        "source_path": "/tmp/pine-source/textures/rock_moss_set_02_rough.png",
+        "original": "textures/rock_moss_set_02_rough.png",
+        "derived": "rock_moss_set_02_rough.png"
+      },
+      {
+        "image": "rocky_trail_diff.png",
+        "source_path": "/tmp/pine-source/textures/rocky_trail_diff.png",
+        "original": "textures/rocky_trail_diff.png",
+        "derived": "rocky_trail_diff.png"
+      },
+      {
+        "image": "rocky_trail_disp.png",
+        "source_path": "/tmp/pine-source/textures/rocky_trail_disp.png",
+        "original": "textures/rocky_trail_disp.png",
+        "derived": "rocky_trail_disp.png"
+      },
+      {
+        "image": "rocky_trail_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/rocky_trail_nor_gl.png",
+        "original": "textures/rocky_trail_nor_gl.png",
+        "derived": "rocky_trail_nor_gl.png"
+      },
+      {
+        "image": "rocky_trail_rough.png",
+        "source_path": "/tmp/pine-source/textures/rocky_trail_rough.png",
+        "original": "textures/rocky_trail_rough.png",
+        "derived": "rocky_trail_rough.png"
+      },
+      {
+        "image": "tree_roots_01_diff.png",
+        "source_path": "/tmp/pine-source/textures/tree_roots_01_diff.png",
+        "original": "textures/tree_roots_01_diff.png",
+        "derived": "tree_roots_01_diff.png"
+      },
+      {
+        "image": "tree_roots_01_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/tree_roots_01_nor_gl.png",
+        "original": "textures/tree_roots_01_nor_gl.png",
+        "derived": "tree_roots_01_nor_gl.png"
+      },
+      {
+        "image": "tree_roots_01_rough.png",
+        "source_path": "/tmp/pine-source/textures/tree_roots_01_rough.png",
+        "original": "textures/tree_roots_01_rough.png",
+        "derived": "tree_roots_01_rough.png"
+      },
+      {
+        "image": "tree_roots_02_diff.png",
+        "source_path": "/tmp/pine-source/textures/tree_roots_02_diff.png",
+        "original": "textures/tree_roots_02_diff.png",
+        "derived": "tree_roots_02_diff.png"
+      },
+      {
+        "image": "tree_roots_02_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/tree_roots_02_nor_gl.png",
+        "original": "textures/tree_roots_02_nor_gl.png",
+        "derived": "tree_roots_02_nor_gl.png"
+      },
+      {
+        "image": "tree_roots_02_rough.png",
+        "source_path": "/tmp/pine-source/textures/tree_roots_02_rough.png",
+        "original": "textures/tree_roots_02_rough.png",
+        "derived": "tree_roots_02_rough.png"
+      },
+      {
+        "image": "tree_trunk_diff.png",
+        "source_path": "/tmp/pine-source/textures/tree_trunk_diff.png",
+        "original": "textures/tree_trunk_diff.png",
+        "derived": "tree_trunk_diff.png"
+      },
+      {
+        "image": "tree_trunk_disp.png",
+        "source_path": "/tmp/pine-source/textures/tree_trunk_disp.png",
+        "original": "textures/tree_trunk_disp.png",
+        "derived": "tree_trunk_disp.png"
+      },
+      {
+        "image": "tree_trunk_nor_gl.png",
+        "source_path": "/tmp/pine-source/textures/tree_trunk_nor_gl.png",
+        "original": "textures/tree_trunk_nor_gl.png",
+        "derived": "tree_trunk_nor_gl.png"
+      },
+      {
+        "image": "tree_trunk_rough.png",
+        "source_path": "/tmp/pine-source/textures/tree_trunk_rough.png",
+        "original": "textures/tree_trunk_rough.png",
+        "derived": "tree_trunk_rough.png"
+      }
+    ],
+    "static_lod_anchor": [
+      {
+        "group": "NodeGroup.008",
+        "node": "Object Info.001",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.009",
+        "node": "Object Info.001",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.010",
+        "node": "Object Info.001",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.011",
+        "node": "Object Info.001",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.012",
+        "node": "Object Info.001",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.013",
+        "node": "Object Info.001",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.014",
+        "node": "Object Info.001",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.015",
+        "node": "Object Info.002",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.016",
+        "node": "Object Info.002",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.017",
+        "node": "Object Info.002",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.018",
+        "node": "Object Info.002",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.019",
+        "node": "Object Info.002",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      },
+      {
+        "group": "NodeGroup.020",
+        "node": "Object Info.002",
+        "source_reference": "Camera1",
+        "frozen_anchor": "SOURCE_STATIC_LOD_ANCHOR",
+        "anchor_xyz": [
+          -13.0,
+          -31.0,
+          2.2
+        ]
+      }
+    ],
+    "native_tree_lod": [
+      {
+        "native_twig": "pine_twig_02",
+        "source_faces": 3554,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "pine_twig"
+        ]
+      },
+      {
+        "native_twig": "pine_twig_03",
+        "source_faces": 3882,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "pine_twig"
+        ]
+      },
+      {
+        "native_twig": "pine_twig_04",
+        "source_faces": 1141,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "pine_twig"
+        ]
+      },
+      {
+        "native_twig": "pine_twig_05",
+        "source_faces": 1142,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "pine_twig"
+        ]
+      },
+      {
+        "native_twig": "pine_twig_06",
+        "source_faces": 4320,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "pine_twig"
+        ]
+      },
+      {
+        "native_twig": "pine_twig_07",
+        "source_faces": 4793,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "pine_twig"
+        ]
+      },
+      {
+        "native_twig": "fir_twig_main_a",
+        "source_faces": 3318,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "fir_twig"
+        ]
+      },
+      {
+        "native_twig": "fir_twig_main_b",
+        "source_faces": 1175,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "fir_twig"
+        ]
+      },
+      {
+        "native_twig": "fir_twig_main_c",
+        "source_faces": 2470,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "fir_twig"
+        ]
+      },
+      {
+        "native_twig": "fir_twig_tip_d",
+        "source_faces": 1758,
+        "decimate_ratio": 0.28,
+        "source_materials": [
+          "fir_twig"
+        ]
+      },
+      {
+        "native_tree": "fir_sapling_medium_a",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "branch_density",
+        "before": 0.05299997329711914,
+        "after": 0.03815998077392578
+      },
+      {
+        "native_tree": "fir_sapling_medium_a",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "fir_sapling_medium_a",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      },
+      {
+        "native_tree": "fir_sapling_medium_b",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "branch_density",
+        "before": 0.06499996781349182,
+        "after": 0.04679997682571411
+      },
+      {
+        "native_tree": "fir_sapling_medium_b",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "fir_sapling_medium_b",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      },
+      {
+        "native_tree": "fir_sapling_medium_c",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "branch_density",
+        "before": 0.0469999685883522,
+        "after": 0.033839977383613586
+      },
+      {
+        "native_tree": "fir_sapling_medium_c",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "fir_sapling_medium_c",
+        "source_group": "fir_sapling_medium",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      },
+      {
+        "native_tree": "pine_01",
+        "source_group": "scots_pine_01",
+        "artist_socket": "branch_density",
+        "before": 0.15199996531009674,
+        "after": 0.10943997502326964
+      },
+      {
+        "native_tree": "pine_01",
+        "source_group": "scots_pine_01",
+        "artist_socket": "branch_res",
+        "before": 23,
+        "after": 16
+      },
+      {
+        "native_tree": "pine_01",
+        "source_group": "scots_pine_01",
+        "artist_socket": "trunk_circle_res",
+        "before": 14,
+        "after": 12
+      },
+      {
+        "native_tree": "pine_02",
+        "source_group": "scots_pine_02",
+        "artist_socket": "branch_density",
+        "before": 0.15199996531009674,
+        "after": 0.10943997502326964
+      },
+      {
+        "native_tree": "pine_02",
+        "source_group": "scots_pine_02",
+        "artist_socket": "branch_res",
+        "before": 23,
+        "after": 16
+      },
+      {
+        "native_tree": "pine_02",
+        "source_group": "scots_pine_02",
+        "artist_socket": "trunk_circle_res",
+        "before": 14,
+        "after": 12
+      },
+      {
+        "native_tree": "pine_03",
+        "source_group": "scots_pine_03",
+        "artist_socket": "branch_density",
+        "before": 0.11700000613927841,
+        "after": 0.08424000442028046
+      },
+      {
+        "native_tree": "pine_03",
+        "source_group": "scots_pine_03",
+        "artist_socket": "branch_res",
+        "before": 23,
+        "after": 16
+      },
+      {
+        "native_tree": "pine_03",
+        "source_group": "scots_pine_03",
+        "artist_socket": "trunk_circle_res",
+        "before": 14,
+        "after": 12
+      },
+      {
+        "native_tree": "pine_04",
+        "source_group": "scots_pine_04",
+        "artist_socket": "branch_density",
+        "before": 0.11700000613927841,
+        "after": 0.08424000442028046
+      },
+      {
+        "native_tree": "pine_04",
+        "source_group": "scots_pine_04",
+        "artist_socket": "branch_res",
+        "before": 23,
+        "after": 16
+      },
+      {
+        "native_tree": "pine_04",
+        "source_group": "scots_pine_04",
+        "artist_socket": "trunk_circle_res",
+        "before": 14,
+        "after": 12
+      },
+      {
+        "native_tree": "pine_05",
+        "source_group": "scots_pine_05",
+        "artist_socket": "branch_density",
+        "before": 0.11700000613927841,
+        "after": 0.08424000442028046
+      },
+      {
+        "native_tree": "pine_05",
+        "source_group": "scots_pine_05",
+        "artist_socket": "branch_res",
+        "before": 23,
+        "after": 16
+      },
+      {
+        "native_tree": "pine_05",
+        "source_group": "scots_pine_05",
+        "artist_socket": "trunk_circle_res",
+        "before": 14,
+        "after": 12
+      },
+      {
+        "native_tree": "pine_sapling_medium_a",
+        "source_group": "pine_sapling_medium",
+        "artist_socket": "branch_density",
+        "before": 0.13899996876716614,
+        "after": 0.10007997751235961
+      },
+      {
+        "native_tree": "pine_sapling_medium_a",
+        "source_group": "pine_sapling_medium",
+        "artist_socket": "branch_res",
+        "before": 23,
+        "after": 16
+      },
+      {
+        "native_tree": "pine_sapling_medium_a",
+        "source_group": "pine_sapling_medium",
+        "artist_socket": "trunk_circle_res",
+        "before": 14,
+        "after": 12
+      },
+      {
+        "native_tree": "pine_sapling_medium_b",
+        "source_group": "pine_sapling_medium",
+        "artist_socket": "branch_density",
+        "before": 0.1629999727010727,
+        "after": 0.11735998034477234
+      },
+      {
+        "native_tree": "pine_sapling_medium_b",
+        "source_group": "pine_sapling_medium",
+        "artist_socket": "branch_res",
+        "before": 23,
+        "after": 16
+      },
+      {
+        "native_tree": "pine_sapling_medium_b",
+        "source_group": "pine_sapling_medium",
+        "artist_socket": "trunk_circle_res",
+        "before": 14,
+        "after": 12
+      },
+      {
+        "native_tree": "pine_sapling_medium_c",
+        "source_group": "pine_sapling_medium_c",
+        "artist_socket": "branch_density",
+        "before": 0.12999996542930603,
+        "after": 0.09359997510910034
+      },
+      {
+        "native_tree": "pine_sapling_medium_c",
+        "source_group": "pine_sapling_medium_c",
+        "artist_socket": "branch_res",
+        "before": 23,
+        "after": 16
+      },
+      {
+        "native_tree": "pine_sapling_medium_c",
+        "source_group": "pine_sapling_medium_c",
+        "artist_socket": "trunk_circle_res",
+        "before": 14,
+        "after": 12
+      },
+      {
+        "native_tree": "silver_fir_01",
+        "source_group": "silver_fir",
+        "artist_socket": "branch_density",
+        "before": 0.06899996101856232,
+        "after": 0.04967997193336487
+      },
+      {
+        "native_tree": "silver_fir_01",
+        "source_group": "silver_fir",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "silver_fir_01",
+        "source_group": "silver_fir",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      },
+      {
+        "native_tree": "silver_fir_02",
+        "source_group": "silver_fir_b",
+        "artist_socket": "branch_density",
+        "before": 0.08899996429681778,
+        "after": 0.0640799742937088
+      },
+      {
+        "native_tree": "silver_fir_02",
+        "source_group": "silver_fir_b",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "silver_fir_02",
+        "source_group": "silver_fir_b",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      },
+      {
+        "native_tree": "silver_fir_03",
+        "source_group": "silver_fir_c",
+        "artist_socket": "branch_density",
+        "before": 0.08899996429681778,
+        "after": 0.0640799742937088
+      },
+      {
+        "native_tree": "silver_fir_03",
+        "source_group": "silver_fir_c",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "silver_fir_03",
+        "source_group": "silver_fir_c",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      },
+      {
+        "native_tree": "silver_fir_04",
+        "source_group": "silver_fir_d",
+        "artist_socket": "branch_density",
+        "before": 0.08899996429681778,
+        "after": 0.0640799742937088
+      },
+      {
+        "native_tree": "silver_fir_04",
+        "source_group": "silver_fir_d",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "silver_fir_04",
+        "source_group": "silver_fir_d",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      },
+      {
+        "native_tree": "silver_fir_05",
+        "source_group": "silver_fir_e",
+        "artist_socket": "branch_density",
+        "before": 0.08899996429681778,
+        "after": 0.0640799742937088
+      },
+      {
+        "native_tree": "silver_fir_05",
+        "source_group": "silver_fir_e",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "silver_fir_05",
+        "source_group": "silver_fir_e",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      },
+      {
+        "native_tree": "silver_fir_06",
+        "source_group": "silver_fir_f",
+        "artist_socket": "branch_density",
+        "before": 0.08899996429681778,
+        "after": 0.0640799742937088
+      },
+      {
+        "native_tree": "silver_fir_06",
+        "source_group": "silver_fir_f",
+        "artist_socket": "branch_res",
+        "before": 13,
+        "after": 9
+      },
+      {
+        "native_tree": "silver_fir_06",
+        "source_group": "silver_fir_f",
+        "artist_socket": "trunk_circle_res",
+        "before": 12,
+        "after": 10
+      }
+    ]
+  },
+  "render": {
+    "size": [
+      270,
+      480
+    ],
+    "samples": 12,
+    "native_camera": "Camera1",
+    "texture_max_dimension": 1536,
+    "source_surface_subdiv": 1,
+    "original_lighting": "belfast_sunset_puresky",
+    "view_transform": "Filmic",
+    "source_look": "Medium High Contrast"
+  },
+  "scope": "environment-only; native source scene; no characters/audio"
+}
