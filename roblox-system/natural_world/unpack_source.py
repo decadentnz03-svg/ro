@@ -34,6 +34,10 @@ with zipfile.ZipFile(Z) as z:
   blends.append({'path':p.as_posix(),'bytes':m.file_size,'sha256':sha(f),'header':h.decode('ascii','replace') if h.startswith(b'BLENDER') else h.hex()})
  blends.sort(key=lambda e:-e['bytes'])
  assert blends,'No Blender native scene in source'
+ if pin.is_file():
+  pinned=json.loads(pin.read_text())
+  if 'scene_sha256' in pinned:
+   assert any(x['path']==pinned['scene_file'] and x['sha256']==pinned['scene_sha256'] and x['bytes']==pinned['scene_bytes'] for x in blends),'Original native .blend hash/path changed'
  ext={}
  for r in rows:
   k=Path(r['path']).suffix.lower(); ext[k]=ext.get(k,0)+1
