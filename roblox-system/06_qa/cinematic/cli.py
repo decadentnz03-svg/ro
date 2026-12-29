@@ -8,6 +8,7 @@ from media import actual_media,make_sheets
 from world_gate import verify_world
 from captions import verify as verify_captions
 from prop_policy import verify_prop_evidence
+from reference_review import REVIEW_VERSION,scope_template,pair_template,verify_scope,verify_pairs
 REVIEW_SHOT=['three_actual_frames','motion_between_frames','scene_story_action','camera_route_cut','face_subject_visibility','contact_collision','state_continuity','asset_color_depth','physical_prop_source_and_semantics']
 WORLD_REVIEW=['actual_environment_only_views','terrain_horizon_biome','connected_paths_zones','foreground_midground_background','no_isolated_empty_backdrop','licensed_asset_variation','real_world_precedent_link_and_mapping','story_wide_and_camera_route','physical_prop_inventory_and_online_license']
 REVIEW_OVERALL=['watched_every_frame_in_sequence','opening_strip','whole_video_rhythm','camera_diversity','environment_diversity','word_sync','audio_caption','all_issues_resolved','every_physical_prop_is_actual_online_model']
@@ -45,12 +46,13 @@ def all_checks(m,w,t,x,binding,paths,preview_run,out):
  verify_world(m,world,pathlib.Path(paths['world']).parent,r)
  return r
 def review_template(m,binding,evidence):
- return {'version':'cinematic-review/1','binding_digest':digest(binding),'evidence_digest':digest(evidence),'reviewer':'','authority':'pending','overall':{k:'pending' for k in REVIEW_OVERALL},'shots':[{'id':s['id'],'frames':[s['start'],(s['start']+s['end'])//2,s['end']],'checks':{k:'pending' for k in REVIEW_SHOT},'observation':''} for s in m['shots']],'exceptions':[{'id':e['id'],'status':'pending','observation':''} for e in m['exceptions']],'places':[{'id':p['id'],'panoramas':[q['id'] for q in p['environment']['panoramas']],'checks':{k:'pending' for k in WORLD_REVIEW},'observation':''} for p in m['places']],'approval':'pending'}
+ return {'version':REVIEW_VERSION,'change_scope':scope_template(),'binding_digest':digest(binding),'evidence_digest':digest(evidence),'reviewer':'','authority':'pending','overall':{k:'pending' for k in REVIEW_OVERALL},'shots':[{'id':s['id'],'frames':[s['start'],(s['start']+s['end'])//2,s['end']],'checks':{k:'pending' for k in REVIEW_SHOT},'observation':''} for s in m['shots']],'exceptions':[{'id':e['id'],'status':'pending','observation':''} for e in m['exceptions']],'places':[{'id':p['id'],'panoramas':[q['id'] for q in p['environment']['panoramas']],'checks':{k:'pending' for k in WORLD_REVIEW},'reference_comparisons':[pair_template()],'observation':''} for p in m['places']],'approval':'pending'}
 def validate_review(m,review,binding,evidence,r):
- if review.get('version')!='cinematic-review/1' or review.get('binding_digest')!=digest(binding) or review.get('evidence_digest')!=digest(evidence):r.bad('REVIEW_HASH','review','review stale or not bound to actual same artifact/evidence')
+ if review.get('version')!=REVIEW_VERSION or review.get('binding_digest')!=digest(binding) or review.get('evidence_digest')!=digest(evidence):r.bad('REVIEW_HASH','review','review stale or not bound to actual same artifact/evidence')
  if review.get('approval')!='approved' or review.get('authority') not in ('owner','authorized_self') or not text(review.get('reviewer')):
   r.bad('REVIEW_AUTHORITY','review','explicit owner or user-authorized self-review required; no default PASS')
  if any(review.get('overall',{}).get(k)!='pass' for k in REVIEW_OVERALL):r.bad('REVIEW_WHOLE','review','must watch actual complete animatic and verify every named check')
+ verify_scope(review,r)
  seen=set();actual=set(evidence['actual_frame_numbers']);rows=review.get('shots',[])
  if not isinstance(rows,list):r.bad('REVIEW_SHOTS','review','complete explicit shot review required');return
  by=idx(m['shots'])
@@ -65,6 +67,8 @@ def validate_review(m,review,binding,evidence,r):
  for p in m['places']:
   q=pr.get(p['id'],{})
   if q.get('panoramas')!=[x['id'] for x in p['environment']['panoramas']] or any(q.get('checks',{}).get(k)!='pass' for k in WORLD_REVIEW) or not text(q.get('observation')):r.bad('REVIEW_WORLD',p['id'],'review actual no-actor coverage and story route, not only golden hero angle')
+  allowed={f for f in actual if any(x['place']==p['id'] and x['start']<=f<=x['end'] for x in m['shots'])}
+  verify_pairs(p['id'],q.get('reference_comparisons'),evidence.get('actual_frame_rgb_sha256',{}),allowed,binding.get('files',{}).get('preview'),PREVIEW,r)
  er={e.get('id'):e for e in review.get('exceptions',[])}
  for e in m['exceptions']:
   item=er.get(e['id'],{})
@@ -91,6 +95,8 @@ def main():
    receipt=load(a.receipt);review=load(a.review)
    if not (receipt.get('kind')=='authorized-native-v1' and receipt.get('status')=='PASS' and receipt.get('policy_version')==VERSION and receipt.get('binding')==binding and receipt.get('review_sha256')==sha(a.review) and receipt.get('report',{}).get('pass') is True and not receipt.get('report',{}).get('errors') and t.get('producer')=='blender-evaluated-v1' and review.get('approval')=='approved'):
     raise ValueError('Native render blocked: missing/invalid/stale actual gate receipt')
+   rr=Report();validate_review(m,review,binding,receipt.get('evidence',{}),rr)
+   if rr.errors:raise ValueError('Native render blocked: missing or invalid actual reference-comparison review')
    if a.preview_run and str(receipt.get('preview_run'))!=str(a.preview_run):raise ValueError('Native render blocked: wrong preview run')
    pp=verify_prop_evidence(m,t.get('prop_proof'),'animatic',range(1,m['frames']+1),Report())
    if pp.errors:raise ValueError('Native render blocked: mandatory imported physical prop evidence missing')

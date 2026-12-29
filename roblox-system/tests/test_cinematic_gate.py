@@ -63,14 +63,46 @@ class Gate(unittest.TestCase):
  def test_stale_review_and_pending_visual_gate_fail(self):
   ev={'actual_frame_numbers':required_frames(self.m),'files':[]};bd={'test':'a'};v=review_template(self.m,bd,ev);r=Report();validate_review(self.m,v,{'test':'changed'},ev,r)
   self.assertIn('REVIEW_HASH',codes(r));self.assertIn('REVIEW_AUTHORITY',codes(r));self.assertIn('REVIEW_SHOT',codes(r))
- def test_complete_explicit_review_test_only(self):
+ def _complete_test_review(self):
   from cli import REVIEW_OVERALL,REVIEW_SHOT,WORLD_REVIEW
-  ev={'actual_frame_numbers':required_frames(self.m),'files':[]};bd={'test':'a'};v=review_template(self.m,bd,ev)
-  v.update(reviewer='synthetic test reviewer',authority='authorized_self',approval='approved')
+  from reference_review import REFERENCE_FIELDS
+  ev={'actual_frame_numbers':required_frames(self.m),'actual_frame_rgb_sha256':{str(f):hashlib.sha256(('synthetic RGB fixture '+str(f)).encode()).hexdigest() for f in required_frames(self.m)},'files':[]};bd={'files':{'preview':'a'*64}};v=review_template(self.m,bd,ev)
+  v.update(reviewer='synthetic test reviewer',authority='authorized_self',approval='approved',change_scope=dict(decision='explicitly_authorized',approved_changes='test-only rendering',unchanged_items='fixture source geometry unchanged',authority_basis='explicit unit-test-only fixture approval'))
   v['overall']={k:'pass' for k in REVIEW_OVERALL}
   for q in v['shots']:q.update(observation='synthetic fixture review',checks={k:'pass' for k in REVIEW_SHOT})
-  for q in v['places']:q.update(observation='fixture place coverage',checks={k:'pass' for k in WORLD_REVIEW})
-  r=Report();validate_review(self.m,v,bd,ev,r);self.assertFalse(r.errors,r.obj())
+  for q in v['places']:
+   q.update(observation='fixture place coverage',checks={k:'pass' for k in WORLD_REVIEW})
+   f=next(s['start'] for s in self.m['shots'] if s['place']==q['id'])
+   q['reference_comparisons']=[dict(reference_id='TEST-ONLY',source_video_sha256='b'*64,source_frame=181,source_time_ms=6000,source_size=[1080,1920],before_source_rgb_sha256='c'*64,after_source_rgb_sha256='c'*64,render_frame=f,render_size=[270,480],render_frame_rgb_sha256=ev['actual_frame_rgb_sha256'][str(f)],render_media_sha256='a'*64,private_comparison_sha256='d'*64,before_observation='test exact source pose and warm shadow',observations={k:'synthetic paired-frame observation '+k for k in REFERENCE_FIELDS},decision='pass')]
+  return ev,bd,v
+ def test_complete_explicit_review_test_only(self):
+  ev,bd,v=self._complete_test_review();r=Report();validate_review(self.m,v,bd,ev,r);self.assertFalse(r.errors,r.obj())
+ def test_legacy_review_named_pass_without_reference_fails(self):
+  ev,bd,v=self._complete_test_review();v['version']='cinematic-review/1';del v['change_scope']
+  for q in v['places']:del q['reference_comparisons']
+  r=Report();validate_review(self.m,v,bd,ev,r);self.assertTrue({'REVIEW_HASH','REVIEW_SCOPE','REFERENCE_COMPARISON'}<=codes(r))
+ def test_reference_review_binds_actual_matching_frames(self):
+  ev,bd,v=self._complete_test_review()
+  for key,bad in [('render_frame_rgb_sha256','f'*64),('after_source_rgb_sha256','e'*64),('source_size',[1920,1080]),('render_frame',99999),('private_comparison_sha256',''),('source_time_ms',None),('render_media_sha256','e'*64)]:
+   x=copy.deepcopy(v);x['places'][0]['reference_comparisons'][0][key]=bad;r=Report();validate_review(self.m,x,bd,ev,r);self.assertIn('REFERENCE_COMPARISON',codes(r),key)
+  x=copy.deepcopy(v);x['places'][0]['reference_comparisons'][0]['observations']['camera']='PASS';r=Report();validate_review(self.m,x,bd,ev,r);self.assertIn('REFERENCE_COMPARISON',codes(r))
+ def test_visible_minor_actor_intersection_not_hard_collision(self):
+  # Two actors can overlap a little at an internal frame. No camera/world waiver.
+  q=next(x for x in self.t['samples'] if 20<x['frame']<35);a=q['entities']['actor-one'];b=q['entities']['actor-two']
+  b['pos']=[a['pos'][0]+.35,a['pos'][1],a['pos'][2]]
+  b['bbox']=[.49,.2,.76,.7]
+  self.assertFalse(evaluate(self.m,self.w,self.t).errors)
+  q['camera_collision']=True;q['camera_collision_detail'].update(blocked=True,reason='mesh_sphere_clearance')
+  self.assertIn('CAMERA_COLLISION',codes(evaluate(self.m,self.w,self.t)))
+ def test_secondary_actor_already_enters_at_story_cut(self):
+  # The secondary actor is simply present/active at the next cue. No extra door/travel route.
+  shot=self.m['shots'][1];f=shot['start'];eid='actor-two';event=dict(id='actor-already-at-scene',entity=eid,kind='enter',word=shot['transition']['word'],frame=f,why='intentional stylized omission of secondary actor exit and walk')
+  self.m['events'].append(event);at(self.m['beats'],f)['events'].append(event['id']);shot['transition']['reason']='state_event'
+  for q in self.t['samples']:
+   if q['frame']<f:q['entities'][eid].update(active=False,visible=False,head_visible=False,head_bbox=None,bbox=None)
+  r=evaluate(self.m,self.w,self.t);self.assertFalse(r.errors,r.obj())
+  del self.m['events'][:];at(self.m['beats'],f)['events']=[];shot['transition']['reason']='reaction'
+  r=evaluate(self.m,self.w,self.t);self.assertIn('STATE_POP',codes(r))
  def test_short_ray_boolean_without_actual_volume_proof_fails(self):
   del self.t['samples'][0]['camera_collision_detail'];self.assertIn('COLLISION_PROOF_VERSION',codes(evaluate(self.m,self.w,self.t)))
  def test_context_collision_cannot_disable_on_player_wide(self):

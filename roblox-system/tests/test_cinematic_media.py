@@ -36,6 +36,22 @@ class ActualMediaTest(unittest.TestCase):
   self.assertFalse(r.errors,r.obj());self.assertEqual(r.metrics['frames_decoded'],480)
   e=load(self.p/'evidence/evidence.json');self.assertEqual(e['preview_sha256'],sha(self.clip));self.assertEqual(len(e['actual_frame_numbers']),len(set(e['actual_frame_numbers'])))
   self.assertTrue(all(sha(self.p/'evidence'/x['file'])==x['sha256'] for x in e['files']))
+  from media import decode
+  f=e['actual_frame_numbers'][0];self.assertEqual(e['actual_frame_rgb_sha256'][str(f)],hashlib.sha256(decode(self.clip,270,480,[f])[0].tobytes()).hexdigest())
+ def test_private_pair_reopens_exact_reference_and_matches_actual_rgb(self):
+  from reference_review import before,after
+  p=self.p/'private-test-only';orig=self.p/'synthetic-original.mp4'
+  subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-f','lavfi','-i','testsrc2=size=270x480:rate=30','-frames:v','12','-c:v','libx264','-pix_fmt','yuv420p','-threads','2',str(orig)],check=True)
+  a=before(orig,'TEST-ONLY',7,p);self.assertEqual(a['source_time_ms'],200);self.assertEqual(a['decision'],'pending')
+  with self.assertRaises(ValueError):after(orig,self.clip,1,p)
+  a['before_observation']='test-only source color bars inspected';write(p/'reference-before.json',a)
+  b=after(orig,self.clip,1,p);self.assertEqual(b['before_source_rgb_sha256'],b['after_source_rgb_sha256'])
+  from media import decode
+  self.assertEqual(b['render_frame_rgb_sha256'],hashlib.sha256(decode(self.clip,270,480,[1])[0].tobytes()).hexdigest());self.assertEqual(b['private_comparison_sha256'],sha(p/'private-original-left-render-right.png'));self.assertEqual(b['decision'],'pending')
+  with self.assertRaises(ValueError):after(self.clip,self.clip,1,p)
+  git=self.p/'test-private-export-block';git.mkdir();(git/'.git').mkdir()
+  with self.assertRaises(ValueError):before(orig,'TEST-ONLY',7,git/'unsafe')
+
  def test_truncated_or_no_audio_media_fails(self):
   p=self.p/'incomplete.mp4';subprocess.run(['ffmpeg','-v','error','-i',str(self.clip),'-t','1','-an','-c:v','copy',str(p)],check=True)
   self.assertIn('MEDIA_FORMAT',{q['code'] for q in actual_media(self.m,p,Report()).errors})

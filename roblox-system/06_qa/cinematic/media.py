@@ -109,4 +109,4 @@ def make_sheets(m,path,out):
  if stations:
   for i in range(0,len(stations),18):sheet([[(f,'station/event') for f in stations[k:k+6]] for k in range(i,min(i+18,len(stations)),6)],f'cues-{i//18:03d}.jpg')
  sheet([[(f,'opening') for f in opening[k:k+6]] for k in range(0,len(opening),6)],'opening-025s.jpg')
- write(out/'evidence.json',{'preview_sha256':sha(path),'actual_frame_numbers':sel,'files':files})
+ write(out/'evidence.json',{'preview_sha256':sha(path),'actual_frame_numbers':sel,'actual_frame_rgb_sha256':{str(f):hashlib.sha256(x.tobytes()).hexdigest() for f,x in zip(sel,frames)},'files':files})
