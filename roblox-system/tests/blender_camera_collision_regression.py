@@ -62,6 +62,16 @@ s,c=reset((3.35,0,0),(0,1,0));v,f=cube_data(5);vi,fi=cube_data(4);n=len(v)
 mesh('closed hollow shell',v+vi,f+[tuple(n+k for k in reversed(q)) for q in fi])
 r=report(s,c);assert not r['blocked'],r
 print('VALID_HOLLOW_NEAR_WALL_PASS',r,flush=True)
+# Legitimate outward-sided room with an offset doorway: rays in finite
+# axis/diagonal directions may all exit via backfaces while missing the
+# architectural opening. Evaluated large boundary aperture keeps it a room.
+s,c=reset((0,0,0),(0,1,0));v,f=cube_data(4);vf=list(v);ff=[q for i,q in enumerate(f) if i!=2]
+# Front wall y=-4 with asymmetric doorway x=2..3,z=-3.5..-1.5.
+for xa,xb,za,zb in [(-4,2,-4,4),(3,4,-4,4),(2,3,-4,-3.5),(2,3,-1.5,4)]:
+ n=len(vf);vf.extend([(xa,-4,za),(xb,-4,za),(xb,-4,zb),(xa,-4,zb)]);ff.append((n,n+1,n+2,n+3))
+mesh('open room with actual offset doorway',vf,ff)
+r=report(s,c);assert not r['blocked'],r
+print('VALID_OFFSET_DOORROOM_PASS',r,flush=True)
 # Actual near diagonal surface 0.42m < 1.2stud; axes can miss a small prop.
 s,c=reset((0,0,0),(0,1,0));center=Vector((.30,.30,0));u=Vector((1,-1,0)).normalized()*.07;z=Vector((0,0,.07))
 mesh('diagonal nearby prop',[center-u-z,center+u-z,center+u+z,center-u+z],[(0,1,2,3)])
@@ -76,4 +86,4 @@ print('VALID_NEAR_WALL_LOOKING_AWAY_PASS',r,flush=True)
 s,c=reset((0,0,0),(0,1,0));v,f=cube_data(5);o=mesh('hidden source solid',v,f);o.hide_render=True
 r=report(s,c);assert not r['blocked'],r
 print('HIDDEN_SOURCE_PASS',r,flush=True)
-print('BLENDER_COLLISION_REGRESSION_PASS 8 physical/frustum cases + intentional insert',bpy.app.version_string,flush=True)
+print('BLENDER_COLLISION_REGRESSION_PASS 9 physical/frustum cases + intentional insert',bpy.app.version_string,flush=True)

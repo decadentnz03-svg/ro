@@ -86,12 +86,28 @@ def _weld_components(verts,triangles,eps):
   for ti,_ in li[1:]:union(li[0][0],ti)
  groups=defaultdict(list)
  for i,(tri,w) in enumerate(valid):groups[find(i)].append(tri)
- status={k:[True,True] for k in groups}
- for li in edges.values():
+ status={k:[True,True] for k in groups};boundary=defaultdict(lambda:defaultdict(set))
+ for edge,li in edges.items():
   k=find(li[0][0])
   if len(li)!=2:status[k][0]=False;status[k][1]=False
   elif li[0][1]==li[1][1]:status[k][1]=False
- return [(v,*status[k]) for k,v in groups.items()]
+  if len(li)==1:
+   a,b=edge;boundary[k][a].add(b);boundary[k][b].add(a)
+ # Find each real opening boundary separately. A large doorway/open wall rules
+ # out the 'almost closed solid' fallback, even if finite direction rays miss it.
+ apertures={}
+ for k,g in boundary.items():
+  visited=set();span=0.0
+  for seed in g:
+   if seed in visited:continue
+   todo=[seed];component=[]
+   while todo:
+    i=todo.pop()
+    if i in visited:continue
+    visited.add(i);component.append(canonical[i]);todo.extend(g[i]-visited)
+   if component:span=max(span,_diag(*_bounds(component)))
+  apertures[k]=span
+ return [(v,*status[k],apertures.get(k,0.0)) for k,v in groups.items()]
 
 def _winding(verts,triangles,point):
  # Signed solid angle of actual evaluated triangles. ±1 for inside an oriented
@@ -127,11 +143,16 @@ def _component_contains(verts,triangles,point,eps,oriented):
  votes=[_parity(bvh,point,u,limit,eps*8) for u in PARITY_DIRS]
  return (1.,(lo,hi),False) if sum(votes)>=3 else None
 
-def _inside(verts,triangles,eye,eps):
+def _inside(verts,triangles,eye,eps,stud):
  components=_weld_components(verts,triangles,eps)
  contained=[];opened=[]
- for tri,closed,oriented in components:
-  if not closed:opened.extend(tri);continue
+ for tri,closed,oriented,aperture in components:
+  if not closed:
+   # Large physically open boundary = room/facade, not inferred solid. A nearby
+   # surface still fails sphere clearance; a wall filling context still fails
+   # the screen grid. Only tiny seams use the near-closed fallback.
+   if aperture<2.0*stud:opened.extend(tri)
+   continue
   hit=_component_contains(verts,tri,eye,eps,oriented)
   if hit:contained.append(hit)
  if contained:
@@ -209,7 +230,7 @@ def collision_report(scene,deps,eye,stud,cam=None,require_context=True,visible_f
   if near is not None and dist is not None and dist<=radius+eps:
    out.update(blocked=True,reason='mesh_sphere_clearance',object=orig.name,nearest_distance_studs=round(float(dist/stud),5),nearest_world=[round(float(x),5) for x in near]);return out
   if _box_contains(eye,lo,hi):
-   hit=_inside(verts,tris,eye,eps)
+   hit=_inside(verts,tris,eye,eps,stud)
    if hit:
     out.update(blocked=True,object=orig.name,**hit);return out
  if require_context:
