@@ -1,0 +1,127 @@
+{
+  "scope": "environment-only, NOT episode authorization",
+  "pass": true,
+  "errors": [],
+  "metrics": {
+    "world_places": {
+      "ben-mai-valley": {
+        "panoramas": 6,
+        "visible_features": [
+          "bridge",
+          "building",
+          "foreground",
+          "horizon",
+          "landmark",
+          "path",
+          "terrain",
+          "vegetation",
+          "water"
+        ],
+        "azimuths": [
+          6.7,
+          26.4,
+          65.0,
+          176.8,
+          260.9,
+          310.0
+        ],
+        "views": [
+          {
+            "id": "P01",
+            "visible_roles": [
+              "bridge",
+              "building",
+              "horizon",
+              "landmark",
+              "path",
+              "terrain",
+              "vegetation"
+            ],
+            "non_ground_coverage": 0.4261,
+            "far_context_coverage": 0.4032,
+            "depth_span_studs": 1157.64,
+            "far_objects": 28
+          },
+          {
+            "id": "P02",
+            "visible_roles": [
+              "bridge",
+              "building",
+              "horizon",
+              "path",
+              "terrain",
+              "vegetation",
+              "water"
+            ],
+            "non_ground_coverage": 0.9043,
+            "far_context_coverage": 0.4271,
+            "depth_span_studs": 805.101,
+            "far_objects": 72
+          },
+          {
+            "id": "P03",
+            "visible_roles": [
+              "bridge",
+              "building",
+              "foreground",
+              "path",
+              "terrain",
+              "vegetation",
+              "water"
+            ],
+            "non_ground_coverage": 0.8339,
+            "far_context_coverage": 0.5864,
+            "depth_span_studs": 278.594,
+            "far_objects": 17
+          },
+          {
+            "id": "P04",
+            "visible_roles": [
+              "bridge",
+              "building",
+              "foreground",
+              "horizon",
+              "path",
+              "terrain",
+              "vegetation",
+              "water"
+            ],
+            "non_ground_coverage": 0.7704,
+            "far_context_coverage": 0.3868,
+            "depth_span_studs": 1134.056,
+            "far_objects": 44
+          },
+          {
+            "id": "P05",
+            "visible_roles": [
+              "building",
+              "foreground",
+              "horizon",
+              "path",
+              "terrain",
+              "vegetation"
+            ],
+            "non_ground_coverage": 0.8179,
+            "far_context_coverage": 0.7625,
+            "depth_span_studs": 882.182,
+            "far_objects": 20
+          },
+          {
+            "id": "P06",
+            "visible_roles": [
+              "horizon",
+              "path",
+              "terrain",
+              "vegetation"
+            ],
+            "non_ground_coverage": 0.2186,
+            "far_context_coverage": 0.2186,
+            "depth_span_studs": 1061.664,
+            "far_objects": 22
+          }
+        ]
+      }
+    }
+  },
+  "used_reviewed_exceptions": []
+}
