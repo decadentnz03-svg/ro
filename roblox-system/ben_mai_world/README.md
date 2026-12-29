@@ -5,5 +5,5 @@
 - `benmai_scene.py`: địa hình liên tục, sông uốn, cầu, hai bờ, nhà từ kit modular, cây phân tầng và đường liên kết vật lý. Không phông phẳng để diễn giả.
 - `prepare.py`: phục hồi dữ liệu đã lọc, xác minh checksum từng phần; không API token trong repo.
 - `render_world.py`: một scene, 6 camera panorama ở 6 zone, actual raycast projection/collision, camera route 336 frames native 24fps gồm 1 đoạn glide và 1 cut reveal có lý do.
-- Test A: [GitHub Actions 52463686669](https://github.com/decadentnz03-svg/ro/actions/runs/52463686669). Chỉ 270×480 để audit; chưa có art approval/1080 hero hoặc clip đã giao. Không xem metric-only là đẹp.
+- Test A: [GitHub Actions 52463686669](https://github.com/decadentnz03-svg/ro/actions/runs/52463686669), EEVEE kỹ thuật đạt nhưng visual không đạt. Đã thực hiện một lần sửa B và đang kiểm [52465575483](https://github.com/decadentnz03-svg/ro/actions/runs/52465575483). Xem [REVIEW.md](REVIEW.md). Chưa có art approval/1080 hero hoặc clip đã giao.
 - Tham khảo layout ngoài đời: [DESIGN-PRECEDENTS](DESIGN-PRECEDENTS.md). Các map/ảnh tham khảo chỉ để nghiên cứu; không đưa pixel/map vào asset hoặc hình render.
