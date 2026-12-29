@@ -1,0 +1,65 @@
+name: EP01 | Publish independently verified original native master (legacy technical release)
+on:
+  push:
+    branches: ['roblox/episode-01-lights']
+    paths: ['roblox-system/episode01/publication-receipt.json']
+permissions: {contents: read, actions: read}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions: {contents: write, actions: read}
+    env: {GH_TOKEN: '${{ github.token }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: 'roblox/episode-01-lights'}
+      - name: Bind exact successful native render and artifact
+        run: |
+          set -euo pipefail
+          r=roblox-system/episode01/publication-receipt.json
+          id=$(jq -er .native_render_run "$r")
+          commit=$(jq -er .native_render_commit "$r")
+          aid=$(jq -er .artifact_id "$r")
+          digest=$(jq -er .artifact_digest "$r")
+          jq -e '.release_kind=="original_v1_technical_not_new_style_approved" and .owner_personally_approved_new_style==false' "$r" >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" | jq -e --arg s "$commit" '.head_sha==$s and .head_branch=="roblox/episode-01-lights" and .conclusion=="success"' >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$aid" | jq -e --argjson id "$id" --arg d "$digest" '.name=="EP01-full-native-film" and .workflow_run.id==$id and .digest==$d and .expired==false' >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52375603143
+          name: EP01-full-native-film
+          github-token: ${{ github.token }}
+          path: /tmp/ep01-source
+      - name: Publish exact source MP4, not another encode, including verified receipt/credits
+        working-directory: roblox-system/episode01
+        run: |
+          set -euo pipefail
+          r=publication-receipt.json
+          s=/tmp/ep01-source
+          m="$s/EP01-Nha-nao-tat-den.mp4"
+          test "$(sha256sum "$m"|cut -d' ' -f1)" = "$(jq -er .mp4_sha256 "$r")"
+          test "$(stat -c %s "$m")" = "67327497"
+          test "$(stat -c %s "$m")" -lt 100000000
+          jq -e '.frames==3627 and .fps==24 and .seconds==151.125 and .parts==123 and .sampled_actual_png_frames==177 and .commit=="bba9ac12d016fc3b743da94faa0a276cc645eb60"' "$s/EP01-production-receipt.json" >/dev/null
+          mkdir -p published
+          cp "$m" "$s/EP01-production-receipt.json" "$s/EP01-contact-sheet.jpg" published/
+          cp CREDITS.md published/NGUON-ASSET.md
+          cp cache/captions.srt published/phu-de.srt
+          cp "$r" published/phat-hanh.json
+          (cd published && sha256sum EP01-Nha-nao-tat-den.mp4 > SHA256SUMS.txt)
+          cat > published/README.md <<'MD'
+          # Tập 1: Nhà nào tắt đèn
+          
+          **Bản gốc v1 kỹ thuật đã render; chưa được nghiệm thu theo hệ thống camera/world mới.**
+          
+          [Mở/tải MP4 nguyên bản 1080×1920/24fps](https://github.com/decadentnz03-svg/ro/raw/refs/heads/roblox/episode-01-lights/roblox-system/episode01/published/EP01-Nha-nao-tat-den.mp4) — 2:31,125; 59 cảnh; 3.627 khung hình, 67,3 MB. Không mã hóa lại, giữ nguyên byte của artifact.
+          
+          [Run native](https://github.com/decadentnz03-svg/ro/actions/runs/52375603143); [subtitles SRT](phu-de.srt); [tác giả và giấy phép](NGUON-ASSET.md); [production receipt](EP01-production-receipt.json); [kiểm tra độc lập](phat-hanh.json); [59 khung mẫu native](EP01-contact-sheet.jpg); [SHA256](SHA256SUMS.txt).
+          
+          Người làm đã tự nghiệm thu kỹ thuật theo ủy quyền ban đầu, không tuyên bố chủ dự án duyệt toàn bộ phong cách. Sau khi xem ba tập, user nhận xét camera/chuyển cảnh/bối cảnh còn lặp và chưa đúng mẫu. Bản này giữ đúng phim v1 (có một số cảnh ít chi tiết/tối, chưa sửa style). Quy trình mới ở [pin hệ thống 040415dd](https://github.com/decadentnz03-svg/ro/tree/040415ddf89e2b8793c16fe22f1dd7683b45bac2/roblox-system), không nói tập v1 đã tuân thủ các cổng mới.
+          MD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- published/EP01-Nha-nao-tat-den.mp4 published/EP01-production-receipt.json published/EP01-contact-sheet.jpg published/NGUON-ASSET.md published/phu-de.srt published/phat-hanh.json published/SHA256SUMS.txt published/README.md
+          git diff --cached --quiet || git commit -m 'EP01 publish original verified native MP4 and technical-only status'
+          git push origin HEAD:refs/heads/roblox/episode-01-lights
