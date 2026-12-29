@@ -34,6 +34,10 @@ class PhysicalProps(unittest.TestCase):
   self.m['world_look']['night_ranges']=[[1,480]]
   self.inv['objects'].append({'object':'warm house glass','class':'structure','semantic':'glazing_surface','physical_item':'house glass','purpose':'fixed shell glass'})
   self.assertIn('LIGHT_BIND',codes(self.plan()))
+ def test_unexplained_middle_night_gap(self):
+  self.m['world_look']={'night_ranges':[[1,480]],'lighting':[{'object':'warm house glass','kind':'window_glow','active_ranges':[[1,2],[479,480]],'why':'warm house window'}]}
+  self.inv['objects'].append({'object':'warm house glass','class':'structure','semantic':'glazing_surface','physical_item':'house glass','purpose':'fixed shell glass'})
+  self.assertIn('LIGHT_DARK_REASON',codes(self.plan()))
  def test_missing_actual_receipt(self):
   self.assertIn('PROP_PROOF_MISSING',codes(verify_prop_evidence(self.m,None,'animatic',range(1,481),Report())))
  def test_unknown_visible_mesh(self):

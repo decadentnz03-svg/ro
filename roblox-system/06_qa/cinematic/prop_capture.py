@@ -134,7 +134,7 @@ class PropAudit:
   # The source can live in a hidden/unlinked collection instanced in the visible world.
   actual={}
   for o in scene.objects:
-   if o.type in GEOMETRY_TYPES and hierarchy_visible(o,collections) and o.show_instancer_for_render:
+   if o.type in GEOMETRY_TYPES and hierarchy_visible(o,collections) and (o.show_instancer_for_render or o.instance_type=='NONE'):
     actual[o.name]=o
   for di in deps.object_instances:
    if not di.is_instance:continue
@@ -158,9 +158,9 @@ class PropAudit:
    # A mismatched modifier render/viewport branch cannot be audited by viewport depsgraph.
    if (o.hide_viewport and o.modifiers) or any(mod.show_render!=mod.show_viewport for mod in o.modifiers):raise RuntimeError('PROP_RENDER_GEOMETRY_DIVERGENCE '+name+' (render and viewport modifier geometry differ)')
    key=(o.as_pointer(),o.data.as_pointer() if o.data else 0)
-   # Imported small props are re-hashed each frame; authored geometry/static imported environments
-   # cache only immutable mesh data and refresh on evaluated geometry updates.
-   static=cl!='small_prop' and o.type=='MESH' and not o.modifiers and not getattr(o.data,'shape_keys',None)
+   # All imported geometry is re-hashed each frame. Only authored static mesh data may be cached;
+   # imported source evidence must not go stale after a builder's own depsgraph refresh.
+   static=cl not in IMPORTED and o.type=='MESH' and not o.modifiers and not getattr(o.data,'shape_keys',None)
    if static and key in self.static_cache and not (set(key)&dirty):sig=self.static_cache[key]
    else:
     try:sig=object_geometry(o,deps)

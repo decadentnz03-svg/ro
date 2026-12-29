@@ -39,6 +39,9 @@ with tempfile.TemporaryDirectory(prefix='prop-regression-') as td:
  victim=mesh[0];orig_data=victim.data
  bpy.ops.mesh.primitive_cube_add();cube=bpy.context.object;cube.name='Handmade sofa'
  expect_fail(lambda:PropAudit(m,td,catalog=audit.catalog).scan(scene,1),'PROP_UNCLASSIFIED')
+ cube.show_instancer_for_render=False # ordinary mesh is not a verified hidden instancer
+ expect_fail(lambda:PropAudit(m,td,catalog=audit.catalog).scan(scene,1),'PROP_UNCLASSIFIED')
+ cube.show_instancer_for_render=True
  cube.hide_render=True
  victim.data=cube.data
  expect_fail(lambda:PropAudit(m,td,catalog=audit.catalog).scan(scene,1),'PROP_MESH_MISMATCH')

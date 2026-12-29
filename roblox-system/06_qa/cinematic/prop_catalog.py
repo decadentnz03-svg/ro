@@ -9,6 +9,7 @@ file=a.model.resolve();ext=file.suffix.lower()
 bpy.ops.wm.read_factory_settings(use_empty=True)
 if ext=='.blend':
  bpy.ops.wm.open_mainfile(filepath=str(file),load_ui=False,use_scripts=False)
+ if bpy.data.libraries:raise RuntimeError('Source blend links external geometry libraries; exact independently pinned source model files required')
 elif ext=='.glb':bpy.ops.import_scene.gltf(filepath=str(file))
 elif ext=='.fbx':bpy.ops.import_scene.fbx(filepath=str(file))
 elif ext=='.obj':bpy.ops.wm.obj_import(filepath=str(file))

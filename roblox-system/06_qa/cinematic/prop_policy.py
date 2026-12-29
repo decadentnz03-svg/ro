@@ -142,7 +142,7 @@ def check_lighting_plan(m,objects,r):
   name=q['object'];lights[name]=q
   if q['kind']=='fixture_light' and not text(q.get('light_object')):r.bad('LIGHT_BIND',name,'streetlamp/fixture requires actual Blender light object')
   if not q['active_ranges'] and not text(q.get('dark_reason')):r.bad('LIGHT_BIND',name,'always-unlit fixture requires narrative reason')
-  if night and not all(any(a<=f<=b for a,b in q['active_ranges']) for a,b in night for f in (a,b)) and not text(q.get('dark_reason')):
+  if night and not all(any(a<=f<=b for a,b in q['active_ranges']) for a,b in night for f in range(a,b+1)) and not text(q.get('dark_reason')):
    r.bad('LIGHT_DARK_REASON',name,'why is window/lamp off at night? explicit narrative reason required')
  if night:
   for name,o in objects.items():
