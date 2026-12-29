@@ -91,6 +91,11 @@ def verify_world(m,world,root,r,verify_images=True,allow_fixture=False):
   key=(e.get('place'),e.get('id'));q=want.get(key)
   if not q or key in seen:r.bad('WORLD_PANO_ID',key,'unique planned panorama required');continue
   seen[key]=e;pid=key[0];p=pmap[pid];cam=e.get('camera',{});ctx=e.get('context');expected={o['object']:o['role'] for o in p['layout']}
+  if not valid_collision_detail(e.get('camera_collision_detail'),e.get('camera_collision'),True):
+   r.bad('WORLD_COLLISION_PROOF',key,'current evaluated volume/sphere and near context frustum proof required; old short-center-ray boolean insufficient')
+  elif e['camera_collision']:
+   r.bad('WORLD_CAMERA_BLOCKED',key,str(e['camera_collision_detail'].get('reason')))
+
   if not (e.get('frame')==q['frame'] and e.get('zone')==q['zone'] and e.get('actor_count')==0 and text(e.get('scene_token')) and e.get('camera_collision') is False and vec(cam.get('pos'),3) and vec(cam.get('forward'),3) and norm(cam['forward'])>.5 and finite(cam.get('fov')) and isinstance(ctx,list) and set(x.get('object') for x in ctx)==set(expected)):
    r.bad('WORLD_PANO_EVAL',key,'actual zero-actor camera, all evaluated context meshes and collision evidence required');continue
   stud=m['avatar_height_units']/5

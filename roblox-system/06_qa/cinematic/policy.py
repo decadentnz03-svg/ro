@@ -2,6 +2,7 @@
 No reference images or source video are embedded in this module.
 """
 VERSION='cinematic-gate/1.0'
+COLLISION_METHOD='evaluated-volume-frustum-v2'
 FPS=24
 PREVIEW=(270,480)
 PLAYER={'fov':[55,70],'height_studs':[7,13],'pitch':[-30,-15],'distance_studs':[9,16]}

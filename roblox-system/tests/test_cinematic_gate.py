@@ -71,6 +71,14 @@ class Gate(unittest.TestCase):
   for q in v['shots']:q.update(observation='synthetic fixture review',checks={k:'pass' for k in REVIEW_SHOT})
   for q in v['places']:q.update(observation='fixture place coverage',checks={k:'pass' for k in WORLD_REVIEW})
   r=Report();validate_review(self.m,v,bd,ev,r);self.assertFalse(r.errors,r.obj())
+ def test_short_ray_boolean_without_actual_volume_proof_fails(self):
+  del self.t['samples'][0]['camera_collision_detail'];self.assertIn('COLLISION_PROOF_VERSION',codes(evaluate(self.m,self.w,self.t)))
+ def test_context_collision_cannot_disable_on_player_wide(self):
+  self.t['samples'][0]['camera_collision_detail']['context_required']=False
+  self.assertIn('COLLISION_PROOF_VERSION',codes(evaluate(self.m,self.w,self.t)))
+ def test_old_world_pano_short_ray_boolean_fails(self):
+  world=world_fixture(self.m,self.t);del world['panoramas'][0]['camera_collision_detail']
+  self.assertIn('WORLD_COLLISION_PROOF',codes(verify_world(self.m,world,'.',Report(),verify_images=False,allow_fixture=True)))
  def test_missing_real_world_precedent_fails(self):
   del self.m['places'][0]['environment']['precedents'];self.assertIn('REAL_WORLD_PRECEDENT',codes(validate_plan(self.m,self.w)))
  def test_precedent_not_geometry_mapped_fails(self):

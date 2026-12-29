@@ -54,17 +54,7 @@ def camera_height(scene,deps,eye,ground_names):
    if p.z<=eye.z+.001 and n.z>.1:vals.append(p.z)
  if not vals:raise RuntimeError('No evaluated ground under camera at '+str(rounded(eye)))
  return eye.z-max(vals)
-def collision(scene,deps,eye,stud):
- # Conservative six-ray near-camera test. Hidden render geometry skipped.
- for d in ((1,0,0),(-1,0,0),(0,1,0),(0,-1,0),(0,0,1),(0,0,-1)):
-  u=Vector(d);pos=eye.copy()
-  for _ in range(12):
-   hit,loc,_,_,x,_=scene.ray_cast(deps,pos,u,distance=1.2*stud-(pos-eye).length)
-   if not hit:break
-   if render_visible(getattr(x,'original',x)):return True
-   pos=loc+u*.02
-   if (pos-eye).length>=1.2*stud:break
- return False
+from collision import collision,collision_report
 def face_sig(x,deps):
  e=x.evaluated_get(deps);out=[]
  if hasattr(e.data,'materials'):
@@ -153,7 +143,10 @@ class Collector:
    states[eid]={'instance':str(root.as_pointer()),'pos':rounded(root_eval.matrix_world.translation),'quat':rounded(root_eval.matrix_world.to_quaternion()),'active':bool(render_visible(root) and render_visible(pr)),'visible':bool(visible),'bbox':bb,'head_visible':bool(hv),'head_bbox':hb,'parent':root.parent.name if root.parent else '', 'pose_sig':ps,'face_sig':fs}
   # Actual place label from active director, not inferred by manifest alone.
   if scene.get('cinematic_place')!=p:raise RuntimeError('Adapter has not activated actual owning place '+p)
-  self.samples.append({'frame':frame,'place':p,'scene_token':str(scene.as_pointer()),'camera_collision':collision(scene,deps,eye,self.m['avatar_height_units']/5),'camera':{'pos':rounded(eye),'forward':rounded(forward),'height':round(camera_height(scene,deps,eye,pdef['ground_objects']),6),'fov':round(fov,6),'perspective':cam.data.type=='PERSP','dof':bool(cam.data.dof.use_dof)},'entities':states,'visible_layout':visible_layout,'context':environment_snapshot(scene,deps,cam,pdef,self.m['avatar_height_units']/5)})
+  shot=at(self.m['shots'],frame);route=next(r for r in self.m['routes'] if r['id']==shot['route']);station=max((q for q in route['stations'] if q['frame']<=frame),key=lambda q:q['frame'],default=route['stations'][0])
+  need_context=shot['kind'] not in ('insert','reaction') and station['size'] in ('wide','full','medium','drone')
+  check=collision_report(scene,deps,eye,self.m['avatar_height_units']/5,cam,need_context,render_visible)
+  self.samples.append({'frame':frame,'place':p,'scene_token':str(scene.as_pointer()),'camera_collision':check['blocked'],'camera_collision_detail':check,'camera':{'pos':rounded(eye),'forward':rounded(forward),'height':round(camera_height(scene,deps,eye,pdef['ground_objects']),6),'fov':round(fov,6),'perspective':cam.data.type=='PERSP','dof':bool(cam.data.dof.use_dof)},'entities':states,'visible_layout':visible_layout,'context':environment_snapshot(scene,deps,cam,pdef,self.m['avatar_height_units']/5)})
  def finish(self,path):
   if set(x['frame'] for x in self.samples)!=self.required:raise RuntimeError('Not all required actual evaluated frames captured')
   write(path,{'producer':'blender-evaluated-v1','blender_version':bpy.app.version_string,'manifest_digest':digest(self.m),'source_commit':self.source_commit,'samples':self.samples,'layouts':self.layouts})

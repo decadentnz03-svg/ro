@@ -33,4 +33,6 @@ jobs:
           curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
           mkdir -p /tmp/blender && tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
       - working-directory: roblox-system
-        run: /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 2 -P tests/blender_cinematic_capture_smoke.py
+        run: |
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 2 -P tests/blender_cinematic_capture_smoke.py
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 2 -P tests/blender_camera_collision_regression.py

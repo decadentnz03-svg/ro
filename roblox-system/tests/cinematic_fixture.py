@@ -64,7 +64,7 @@ def fixture():
    if e==A[1] and actor and visible:hb=[.63,.29,.75,.29+share]
    bb=[.38,.2,.65,.7] if visible else None
    states[e]={'instance':e+'-instance','pos':pos,'quat':[1.,0.,0.,0.],'active':True,'visible':visible,'head_visible':bool(actor and visible),'head_bbox':hb,'bbox':bb,'parent':'','pose_sig':'pose-a' if f<25 or s!=shots[0] else 'pose-b','face_sig':'face-smile'}
-  samples.append({'frame':f,'place':p,'scene_token':'one-persistent-scene','camera_collision':False,'camera':{'pos':eye,'forward':forward,'height':eye[2],'fov':fov,'perspective':True,'dof':False},'entities':states,'visible_layout':[x['object'] for x in layouts[p]][:2],'context':context_rows(places[pi])})
+  samples.append({'frame':f,'place':p,'scene_token':'one-persistent-scene','camera_collision':False,'camera_collision_detail':{'method':COLLISION_METHOD,'blocked':False,'reason':'clear','clearance_studs':1.2,'context_required':s['kind'] not in ('insert','reaction') and size in ('wide','full','medium','drone'),'evaluated_candidates':0},'camera':{'pos':eye,'forward':forward,'height':eye[2],'fov':fov,'perspective':True,'dof':False},'entities':states,'visible_layout':[x['object'] for x in layouts[p]][:2],'context':context_rows(places[pi])})
  t={'producer':'synthetic-unit-test','manifest_digest':digest(m),'source_commit':'fixture-only','samples':samples,'layouts':layouts}
  return m,words,t
 
@@ -76,5 +76,5 @@ def world_fixture(m,t):
  for i,p in enumerate(m['places']):
   layouts[p['id']]=dict(objects=t['layouts'][p['id']],zone_positions={'zone-main':[i*100,0,0],'zone-back':[i*100+10,0,0]})
   for q in p['environment']['panoramas']:
-   d=sub(q['target'],q['eye']);rows.append(dict(id=q['id'],place=p['id'],zone=q['zone'],frame=q['frame'],actor_count=0,scene_token='one-persistent-scene',camera_collision=False,camera=dict(pos=q['eye'],forward=[x/norm(d) for x in d],fov=q['fov']),context=context_rows(p),image='synthetic.png',sha256='test-only'))
+   d=sub(q['target'],q['eye']);rows.append(dict(id=q['id'],place=p['id'],zone=q['zone'],frame=q['frame'],actor_count=0,scene_token='one-persistent-scene',camera_collision=False,camera_collision_detail=dict(method=COLLISION_METHOD,blocked=False,reason='clear',clearance_studs=1.2,context_required=True,evaluated_candidates=0),camera=dict(pos=q['eye'],forward=[x/norm(d) for x in d],fov=q['fov']),context=context_rows(p),image='synthetic.png',sha256='test-only'))
  return dict(producer='synthetic-unit-test',manifest_digest=digest(m),panoramas=rows,layouts=layouts)

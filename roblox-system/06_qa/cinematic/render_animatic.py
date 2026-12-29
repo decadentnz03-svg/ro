@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from gate import *
 from captions import emit
-from capture import Collector,environment_snapshot,world_layout,collision,rounded,ob
+from capture import Collector,environment_snapshot,world_layout,collision_report,rounded,ob
 from mathutils import Vector
 import math
 import bpy
@@ -53,7 +53,8 @@ for pdef in m['places']:
   bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get();eye=cam.matrix_world.translation;fw=(cam.matrix_world.to_3x3()@Vector((0,0,-1))).normalized();stud=m['avatar_height_units']/5
   context=environment_snapshot(scene,deps,cam,pdef,stud);layouts[pdef['id']]=world_layout(pdef,deps)
   file=panodir/(pdef['id']+'-'+q['id']+'.png');scene.render.filepath=str(file);bpy.ops.render.render(write_still=True)
-  panos.append(dict(id=q['id'],place=pdef['id'],zone=q['zone'],frame=f,actor_count=sum(not bpy.data.objects[x].hide_render for x in hidden),scene_token=str(scene.as_pointer()),camera_collision=collision(scene,deps,eye,stud),camera=dict(pos=rounded(eye),forward=rounded(fw),fov=q['fov']),context=context,image=str(file.relative_to(out)),sha256=sha(file)))
+  check=collision_report(scene,deps,eye,stud,cam,True)
+  panos.append(dict(id=q['id'],place=pdef['id'],zone=q['zone'],frame=f,actor_count=sum(not bpy.data.objects[x].hide_render for x in hidden),scene_token=str(scene.as_pointer()),camera_collision=check['blocked'],camera_collision_detail=check,camera=dict(pos=rounded(eye),forward=rounded(fw),fov=q['fov']),context=context,image=str(file.relative_to(out)),sha256=sha(file)))
   scene.camera=original_camera;bpy.data.objects.remove(cam,do_unlink=True)
   for name,value in hidden.items():bpy.data.objects[name].hide_render=value
 write(out/'world.json',{'producer':'blender-environment-v1','source_commit':commit,'manifest_digest':digest(m),'panoramas':panos,'layouts':layouts})

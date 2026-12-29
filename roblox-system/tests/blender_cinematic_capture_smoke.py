@@ -26,7 +26,7 @@ data=bpy.data.cameras.new('actual-camera');cam=bpy.data.objects.new('actual-came
 c=Collector(m,'test-actual-blender');s.frame_set(1);c.capture(s,1);a=c.samples[0]
 assert abs(a['camera']['height']-8)<.05,a
 assert 55<a['camera']['fov']<70,a
-assert a['camera_collision'] is False
+assert a['camera_collision'] is False and a['camera_collision_detail']['method']=='evaluated-volume-frustum-v2' and a['camera_collision_detail']['context_required'] is True
 assert a['entities']['actor-one']['active'] and a['entities']['actor-one']['head_visible'],a['entities']['actor-one']
 assert len(a['visible_layout'])>=1 and len(a['context'])==len(p['layout'])
 rootobj=bpy.data.objects['actor-one-root'];old=rootobj.as_pointer();rootobj.location.x+=.7;s.frame_set(2);c.capture(s,2);b=c.samples[1]

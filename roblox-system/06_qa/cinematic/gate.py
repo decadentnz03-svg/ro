@@ -23,6 +23,14 @@ def finite(x):return isinstance(x,(int,float)) and not isinstance(x,bool) and ma
 def at(arr,frame):return next((x for x in arr if x['start']<=frame<=x['end']),None)
 def idx(items,key='id'):return {o[key]:o for o in items}
 def frame_word(words,i,fps):return int(math.floor(float(words[i].get('s',words[i].get('start')))*fps+1e-9))+1
+def valid_collision_detail(detail,blocked,require_context):
+ if not isinstance(detail,dict):return False
+ reasons={'clear','mesh_sphere_clearance','inside_watertight_solid','near_closed_outward_hull','near_frustum_obstruction'}
+ return (detail.get('method')==COLLISION_METHOD and isinstance(blocked,bool) and detail.get('blocked') is blocked
+         and detail.get('context_required') is bool(require_context) and detail.get('clearance_studs')==1.2
+         and isinstance(detail.get('evaluated_candidates'),int) and detail['evaluated_candidates']>=0
+         and detail.get('reason') in reasons and ((detail['reason']=='clear')==(not blocked))
+         and (detail['reason']!='near_frustum_obstruction' or require_context))
 def role_share(box):
  return max(0,min(1,box[3])-max(0,box[1])) if box and vec(box,4) else 0
 def box_visible(box):return bool(box and vec(box,4) and min(1,box[2])>max(0,box[0]) and min(1,box[3])>max(0,box[1]))
@@ -239,9 +247,12 @@ def validate_telemetry(m,words,t,r=None,allow_fixture=False):
     cx=(bb[0]+bb[2])/2;cy=(bb[1]+bb[3])/2
     if not (.111<=cx<=.833 and .125<=cy<=.656) or role_share(bb)<.045:r.bad('KEY_SAFE_BOX',f'{fr}:{eid}','important face/object must be legible in guide safe region, not cropped by captions/UI')
   if not v['visible_layout'] and shot['kind']!='insert':r.bad('EMPTY_SET',fr,'non-insert needs an actually visible environment object')
-  if v.get('camera_collision') is not False:r.bad('CAMERA_COLLISION',fr,'evaluated camera collision evidence required')
+  if v.get('camera_collision') is not False:r.bad('CAMERA_COLLISION',fr,'actual camera blocked: '+str(v.get('camera_collision_detail',{}).get('reason','missing physical result')))
   # A station owns framing until next station. Validate actual, calibrated height and distance.
   stations=routes[shot['route']]['stations'];st=max((q for q in stations if q['frame']<=fr),key=lambda q:q['frame'],default=stations[0])
+  need_context=shot['kind'] not in ('insert','reaction') and st['size'] in ('wide','full','medium','drone')
+  if not valid_collision_detail(v.get('camera_collision_detail'),v.get('camera_collision'),need_context):r.bad('COLLISION_PROOF_VERSION',fr,'current physical volume/sphere and context-frustum evaluated evidence required; short-ray boolean insufficient')
+
   if shot['kind']!='insert':
    noninsert+=wt
    if st['camera_style']=='player':
