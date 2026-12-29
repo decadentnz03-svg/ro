@@ -196,6 +196,8 @@ def validate_telemetry(m,words,t,r=None,allow_fixture=False):
  if r.errors:return r
  if not r.require(t.get('producer')=='blender-evaluated-v1' or (allow_fixture and t.get('producer')=='synthetic-unit-test'),'TELEMETRY_PRODUCER','telemetry','actual Blender evaluated capture required'):return r
  if not r.require(t.get('manifest_digest')==digest(m) and isinstance(t.get('samples'),list) and isinstance(t.get('layouts'),dict),'TELEMETRY_BIND','telemetry','actual samples & layouts must bind exact plan'):return r
+ from prop_policy import verify_prop_evidence
+ verify_prop_evidence(m,t.get('prop_proof'),'animatic',range(1,m['frames']+1),r,allow_fixture=allow_fixture)
  n=m['frames'];stud=m['avatar_height_units']/5;places=idx(m['places']);ents=idx(m['entities']);routes=idx(m['routes']);evs=idx(m['events'])
  samples={};layout={}
  for p in places:

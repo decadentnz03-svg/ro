@@ -5,6 +5,8 @@ import sys,argparse,pathlib,importlib.util,os,subprocess
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from gate import *
+from prop_capture import PropAudit
+from prop_policy import verify_prop_evidence
 import bpy
 p=argparse.ArgumentParser()
 for k in ['packet','receipt','review','source-root','out']:p.add_argument('--'+k,type=Path,required=True)
@@ -20,6 +22,9 @@ if gitsha!=binding['source']['commit']:raise RuntimeError('Native render blocked
 for name,v in binding['source']['files'].items():
  f=(root/name).resolve()
  if root not in f.parents or sha(f)!=v:raise RuntimeError('Native render blocked: changed approved source')
+if receipt.get('policy_version')!=VERSION:raise RuntimeError('Native render blocked: old policy receipt')
+prop_check=verify_prop_evidence(m,load(packet/'telemetry.json').get('prop_proof'),'animatic',range(1,m['frames']+1),Report())
+if prop_check.errors:raise RuntimeError('Native render blocked: mandatory physical prop provenance missing')
 if not 1<=a.first<=a.last<=m['frames']:raise RuntimeError('Incorrect native shard range')
 adapter=(root/m['adapter']).resolve()
 if root not in adapter.parents or m['adapter'] not in binding['source']['files']:raise RuntimeError('Native adapter not approved')
@@ -34,10 +39,13 @@ if hasattr(scene.render,'use_lock_interface'):scene.render.use_lock_interface=Tr
 if hasattr(scene.eevee,'volumetric_tile_size'):scene.eevee.volumetric_tile_size='8'
 if hasattr(scene.eevee,'volumetric_samples'):scene.eevee.volumetric_samples=64
 scene.render.image_settings.file_format='PNG';scene.render.use_overwrite=False;scene.render.use_placeholder=False;scene.render.use_persistent_data=True
+props=PropAudit(m,root)
+if props.catalog!=load(packet/'telemetry.json')['prop_proof']['catalog']:raise RuntimeError('Native render blocked: independent model catalog changed since approved preview')
 out=a.out.resolve();out.mkdir(parents=True,exist_ok=False)
 for f in range(a.first,a.last+1):
  scene.frame_set(f);module.pose(scene,f,at(m['beats'],f),at(m['shots'],f));bpy.context.view_layer.update()
  if bpy.context.scene!=scene:raise RuntimeError('Native adapter recreated scene')
+ props.scan(scene,f)
  scene.render.filepath=str(out/('f_%06d.png'%f));bpy.ops.render.render(write_still=True)
  if not (out/('f_%06d.png'%f)).is_file():raise RuntimeError('Missing actual native frame')
-write(out/'native-shard.json',dict(source_commit=gitsha,receipt_sha256=sha(a.receipt),first=a.first,last=a.last,frames=a.last-a.first+1,fps=24,resolution=[1080,1920],engine=scene.render.engine,sha256_frames={str(f):sha(out/('f_%06d.png'%f)) for f in range(a.first,a.last+1)}))
+write(out/'native-shard.json',dict(source_commit=gitsha,receipt_sha256=sha(a.receipt),first=a.first,last=a.last,frames=a.last-a.first+1,fps=24,resolution=[1080,1920],engine=scene.render.engine,prop_proof=props.finish('native-shard',range(a.first,a.last+1),require_all=False),sha256_frames={str(f):sha(out/('f_%06d.png'%f)) for f in range(a.first,a.last+1)}))

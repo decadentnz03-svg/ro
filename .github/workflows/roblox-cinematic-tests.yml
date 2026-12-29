@@ -36,3 +36,7 @@ jobs:
         run: |
           /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 2 -P tests/blender_cinematic_capture_smoke.py
           /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 2 -P tests/blender_camera_collision_regression.py
+          # Actual CC0 online source model; pinned original bytes and source license in README.vi.md.
+          curl -fL --retry 3 https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/4995a638c96dbc94376d3d6164e70fee3ac7f7a2/Models/ToyCar/glTF-Binary/ToyCar.glb -o /tmp/propqa-toycar.glb
+          echo '01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c  /tmp/propqa-toycar.glb' | sha256sum -c -
+          PROP_TEST_MODEL=/tmp/propqa-toycar.glb /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 2 -P tests/blender_physical_prop_regression.py

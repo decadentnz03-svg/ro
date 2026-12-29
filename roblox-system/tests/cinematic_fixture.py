@@ -1,6 +1,7 @@
 """Synthetic *test-only* complete plan. No user story, media or real asset copied."""
 import math,copy
 from gate import *
+from prop_policy import PROP_VERSION,METHOD
 def fixture():
  n=480;P=['place-a','place-b','place-c'];A=['actor-one','actor-two'];PROP='prop-box'
  places=[];layouts={}
@@ -51,6 +52,22 @@ def fixture():
    yaw=math.pi*j/2;eye=[a+5,0,8];target=[eye[0]+10*math.cos(yaw),10*math.sin(yaw),3]
    p['environment']['panoramas'].append(dict(id=f'pano-{j+1}',zone='zone-main' if j%2==0 else 'zone-back',frame=f,eye=eye,target=target,fov=63,why='four actual landscape directions')) 
  m={'version':VERSION,'episode':'positive fixture only','profile':'BAO','fps':24,'frames':n,'resolution':[1080,1920],'avatar_height_units':5.,'places':places,'entities':entities,'shots':shots,'beats':beats,'routes':routes,'events':[],'exceptions':[],'adapter':'fixture_adapter.py','source_files':['fixture_adapter.py']}
+ # Explicit synthetic provenance only. Real production independently hashes actual downloads;
+ # this fixture is never usable as a source catalog or native authorization.
+ src=dict(id='fixture-source-model',title='Synthetic fixture model (test only)',author='fixture',license='CC0-1.0',license_url='https://creativecommons.org/publicdomain/zero/1.0/',source_url='https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar',download_url='https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb',download_file='fixture.glb',model_file='fixture.glb',download_sha256='a'*64,model_sha256='a'*64)
+ inventory=[]
+ for p in places:
+  for x in p['layout']:
+   role=x['role'];cl,sem={'terrain':('terrain','terrain_surface'),'path':('path','path_surface'),'horizon':('terrain','hill'),'building':('structure','wall_shell'),'vegetation':('imported_environment','tree_canopy')}[role]
+   o=dict(object=x['object'],physical_item=x['object'],purpose='test stage geometry',class_=cl,semantic=sem)
+   o['class']=o.pop('class_')
+   if cl=='imported_environment':
+    o.update(source_id=src['id'],source_object='Tree fixture geometry')
+    x.update(source_url=src['source_url'],author=src['author'],license=src['license'])
+   inventory.append(o)
+ inventory.append({'object':'prop-mesh','class':'small_prop','semantic':'toy','physical_item':'test toy box','purpose':'test story item','source_id':src['id'],'source_object':'Toy geometry'})
+ m['prop_provenance']={'version':PROP_VERSION,'sources':[src],'objects':inventory}
+ m['world_look']={'night_ranges':[],'lighting':[]}
  samples=[]
  for f in required_frames(m):
   s=at(shots,f);p=s['place'];pi=P.index(p);eid=s['subject'];eye,goal,fov,size=station_by_shot[s['id']];eye=eye.copy()
@@ -65,8 +82,15 @@ def fixture():
    bb=[.38,.2,.65,.7] if visible else None
    states[e]={'instance':e+'-instance','pos':pos,'quat':[1.,0.,0.,0.],'active':True,'visible':visible,'head_visible':bool(actor and visible),'head_bbox':hb,'bbox':bb,'parent':'','pose_sig':'pose-a' if f<25 or s!=shots[0] else 'pose-b','face_sig':'face-smile'}
   samples.append({'frame':f,'place':p,'scene_token':'one-persistent-scene','camera_collision':False,'camera_collision_detail':{'method':COLLISION_METHOD,'blocked':False,'reason':'clear','clearance_studs':1.2,'context_required':s['kind'] not in ('insert','reaction') and size in ('wide','full','medium','drone'),'evaluated_candidates':0},'camera':{'pos':eye,'forward':forward,'height':eye[2],'fov':fov,'perspective':True,'dof':False},'entities':states,'visible_layout':[x['object'] for x in layouts[p]][:2],'context':context_rows(places[pi])})
- t={'producer':'synthetic-unit-test','manifest_digest':digest(m),'source_commit':'fixture-only','samples':samples,'layouts':layouts}
+ t={'producer':'synthetic-unit-test','manifest_digest':digest(m),'source_commit':'fixture-only','samples':samples,'layouts':layouts,'prop_proof':prop_fixture(m,'animatic',range(1,n+1))}
  return m,words,t
+
+def prop_fixture(m,scope,frames):
+ inv=m['prop_provenance'];names=[o['object'] for o in inv['objects']];src=inv['sources'][0]
+ return {'method':METHOD,'producer':'synthetic-unit-test','scope':scope,'manifest_digest':digest(m),
+ 'catalog':{src['id']:{'download_sha256':src['download_sha256'],'model_sha256':src['model_sha256'],'geometry':{'Tree fixture geometry':['b'*64],'Toy geometry':['b'*64]}}},
+ 'objects':{o['object']:{**{k:o.get(k) for k in ('class','semantic','physical_item','source_id','source_object','inspiration_source_id','inspiration_object')},'geometry':['b'*64],**({'tree_shape':{'flat_fraction':1.0,'sphere_components':0}} if o['semantic']=='tree_canopy' else {})} for o in inv['objects']},
+ 'scans':{str(f):names for f in frames},'lighting':{str(f):{} for f in frames}}
 
 def context_rows(p):
  boxes=[[0,.55,1,1],[.1,.58,.8,.93],[0,.13,1,.51],[.02,.15,.32,.65],[.30,.22,.78,.78]]
@@ -77,4 +101,4 @@ def world_fixture(m,t):
   layouts[p['id']]=dict(objects=t['layouts'][p['id']],zone_positions={'zone-main':[i*100,0,0],'zone-back':[i*100+10,0,0]})
   for q in p['environment']['panoramas']:
    d=sub(q['target'],q['eye']);rows.append(dict(id=q['id'],place=p['id'],zone=q['zone'],frame=q['frame'],actor_count=0,scene_token='one-persistent-scene',camera_collision=False,camera_collision_detail=dict(method=COLLISION_METHOD,blocked=False,reason='clear',clearance_studs=1.2,context_required=True,evaluated_candidates=0),camera=dict(pos=q['eye'],forward=[x/norm(d) for x in d],fov=q['fov']),context=context_rows(p),image='synthetic.png',sha256='test-only'))
- return dict(producer='synthetic-unit-test',manifest_digest=digest(m),panoramas=rows,layouts=layouts)
+ return dict(producer='synthetic-unit-test',manifest_digest=digest(m),panoramas=rows,layouts=layouts,prop_proof=prop_fixture(m,'world',[p['id']+':'+q['id'] for p in m['places'] for q in p['environment']['panoramas']]))

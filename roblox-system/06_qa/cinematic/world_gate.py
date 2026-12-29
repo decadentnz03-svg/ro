@@ -8,6 +8,8 @@ ROLES={'terrain','horizon','vegetation','path','water','bridge','building','land
 OUTDOOR={'terrain','horizon','vegetation','path'}
 INDOOR={'interior','floor','path'}
 def check_world_plan(m,r):
+ from prop_policy import check_prop_plan
+ check_prop_plan(m,r)
  pmap=idx(m['places'])
  for p in m['places']:
   pid=p['id'];env=p.get('environment')
@@ -78,6 +80,8 @@ def verify_world(m,world,root,r,verify_images=True,allow_fixture=False):
  if world.get('producer')!='blender-environment-v1' and not (allow_fixture and world.get('producer')=='synthetic-unit-test'):
   r.bad('WORLD_PRODUCER','world','actual no-actor Blender panorama rendering required');return r
  if world.get('manifest_digest')!=digest(m):r.bad('WORLD_BIND','world','must bind same manifest');return r
+ from prop_policy import verify_prop_evidence
+ verify_prop_evidence(m,world.get('prop_proof'),'world',[p['id']+':'+q['id'] for p in m['places'] for q in p['environment']['panoramas']],r,allow_fixture=allow_fixture,require_all=False)
  pmap=idx(m['places']);rows=world.get('panoramas');layouts=world.get('layouts')
  if world.get('producer')=='blender-environment-v1':
   for p in m['places']:

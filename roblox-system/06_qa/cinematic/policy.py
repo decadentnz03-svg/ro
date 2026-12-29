@@ -1,7 +1,7 @@
 """Numerical acceptance defaults. Guide-derived versus team-derived thresholds are explicit.
 No reference images or source video are embedded in this module.
 """
-VERSION='cinematic-gate/1.0'
+VERSION='cinematic-gate/1.1'
 COLLISION_METHOD='evaluated-volume-frustum-v2'
 FPS=24
 PREVIEW=(270,480)

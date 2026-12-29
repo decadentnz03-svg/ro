@@ -8,6 +8,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from gate import *
 from captions import emit
 from capture import Collector,environment_snapshot,world_layout,collision_report,rounded,ob
+from prop_capture import PropAudit
 from mathutils import Vector
 import math
 import bpy
@@ -28,14 +29,18 @@ if not isinstance(scene,bpy.types.Scene) or scene!=bpy.context.scene:raise Runti
 n=m['frames'];out=a.out.resolve();out.mkdir(parents=True,exist_ok=False);raw=out/'frames';raw.mkdir()
 scene.render.engine='BLENDER_EEVEE_NEXT';scene.render.resolution_x=1080;scene.render.resolution_y=1920;scene.render.resolution_percentage=25;scene.render.fps=24
 scene.eevee.taa_render_samples=2;scene.eevee.use_raytracing=False;scene.render.use_motion_blur=False;scene.render.image_settings.file_format='PNG';scene.render.use_overwrite=False;scene.render.use_placeholder=False
+props=PropAudit(m,root)
 c=Collector(m,commit)
 for f in range(1,n+1):
  scene.frame_set(f);module.pose(scene,f,at(m['beats'],f),at(m['shots'],f));bpy.context.view_layer.update()
+ props.scan(scene,f)
  c.capture(scene,f);scene.render.filepath=str(raw/('f_%06d.png'%f));bpy.ops.render.render(write_still=True)
  if not (raw/('f_%06d.png'%f)).is_file():raise RuntimeError('missing actual rendered frame')
 c.finish(out/'telemetry.json')
+tel=load(out/'telemetry.json');tel['prop_proof']=props.finish('animatic',range(1,n+1));write(out/'telemetry.json',tel)
 # World-level actual environment-only panoramas from same physical map and pose adapter.
 panodir=out/'panoramas';panodir.mkdir();panos=[];layouts={}
+world_props=PropAudit(m,root,catalog=props.catalog)
 for pdef in m['places']:
  for q in pdef['environment']['panoramas']:
   f=q['frame'];scene.frame_set(f);module.pose(scene,f,at(m['beats'],f),at(m['shots'],f));bpy.context.view_layer.update()
@@ -51,13 +56,14 @@ for pdef in m['places']:
   data=bpy.data.cameras.new('World-pano-'+q['id']);cam=bpy.data.objects.new(data.name,data);scene.collection.objects.link(cam)
   cam.location=q['eye'];cam.rotation_euler=(Vector(q['target'])-cam.location).to_track_quat('-Z','Y').to_euler();data.sensor_fit='VERTICAL';data.sensor_height=36;data.lens=18/math.tan(math.radians(q['fov']/2));data.dof.use_dof=False;scene.camera=cam
   bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get();eye=cam.matrix_world.translation;fw=(cam.matrix_world.to_3x3()@Vector((0,0,-1))).normalized();stud=m['avatar_height_units']/5
+  world_props.scan(scene,pdef['id']+':'+q['id'])
   context=environment_snapshot(scene,deps,cam,pdef,stud);layouts[pdef['id']]=world_layout(pdef,deps)
   file=panodir/(pdef['id']+'-'+q['id']+'.png');scene.render.filepath=str(file);bpy.ops.render.render(write_still=True)
   check=collision_report(scene,deps,eye,stud,cam,True)
   panos.append(dict(id=q['id'],place=pdef['id'],zone=q['zone'],frame=f,actor_count=sum(not bpy.data.objects[x].hide_render for x in hidden),scene_token=str(scene.as_pointer()),camera_collision=check['blocked'],camera_collision_detail=check,camera=dict(pos=rounded(eye),forward=rounded(fw),fov=q['fov']),context=context,image=str(file.relative_to(out)),sha256=sha(file)))
   scene.camera=original_camera;bpy.data.objects.remove(cam,do_unlink=True)
   for name,value in hidden.items():bpy.data.objects[name].hide_render=value
-write(out/'world.json',{'producer':'blender-environment-v1','source_commit':commit,'manifest_digest':digest(m),'panoramas':panos,'layouts':layouts})
+write(out/'world.json',{'producer':'blender-environment-v1','source_commit':commit,'manifest_digest':digest(m),'panoramas':panos,'layouts':layouts,'prop_proof':world_props.finish('world',[p['id']+':'+q['id'] for p in m['places'] for q in p['environment']['panoramas']],require_all=False)})
 # Same voice clock, every frame; no generated/added music.
 emit(w,out/'captions.srt')
 # Word captions occupy lower third; motion metrics crop upper 73%.
