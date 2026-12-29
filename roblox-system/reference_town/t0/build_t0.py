@@ -42,23 +42,33 @@ def raster_material(name,diff,normal,low,high,scale=1.0,strength=.16):
  # Use height-like luminance bump conservatively (continuous world coordinates, no fake tiles).
  bump=n.new('ShaderNodeBump');bump.inputs['Strength'].default_value=strength;bump.inputs['Distance'].default_value=.022;l.new(t.outputs['Color'],bump.inputs['Height']);l.new(bump.outputs[0],b.inputs['Normal'])
  return m
-grass=raster_material('T0 grass | tuned CC0 leafy_grass','leafy_grass_diff_1k.jpg','leafy_grass_nor_gl_1k.jpg',(.078,.235,.04),(.31,.55,.105),.82,.18)
-asphalt=raster_material('T0 blue gray asphalt CC0','asphalt_02_diff_1k.jpg','asphalt_02_nor_gl_1k.jpg',(.12,.145,.18),(.34,.38,.43),.75,.12)
+grass=raster_material('T0 grass | tuned CC0 leafy_grass','leafy_grass_diff_1k.jpg','leafy_grass_nor_gl_1k.jpg',(.119,.345,.069),(.41,.70,.15),.82,.18)
+asphalt=raster_material('T0 blue gray asphalt CC0','asphalt_02_diff_1k.jpg','asphalt_02_nor_gl_1k.jpg',(.14,.166,.20),(.37,.415,.47),.75,.12)
 pave=mat('T0 clean warm concrete',(.58,.60,.57),.86);curb=mat('T0 concrete curb',(.40,.44,.43),.86);mark=mat('T0 painted yellow line',(.86,.61,.035),.8);crossmat=mat('T0 light road marking',(.74,.77,.72),.85)
 trailmat=mat('T0 park warm gravel',(.39,.36,.26),.94);deckmat=mat('T0 bridge stone structure',(.36,.40,.41),.89)
-water=mat('T0 cyan canal water',(.018,.34,.51),.34);wn=water.node_tree.nodes;wl=water.node_tree.links;wb=wn.get('Principled BSDF');wb.inputs['IOR'].default_value=1.333;wb.inputs['Specular IOR Level'].default_value=.24
-noise=wn.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=2.4;noise.inputs['Detail'].default_value=2.;bump=wn.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.11;bump.inputs['Distance'].default_value=.027;wl.new(noise.outputs['Fac'],bump.inputs['Height']);wl.new(bump.outputs[0],wb.inputs['Normal']);wb.inputs['Emission Color'].default_value=(.014,.19,.26,1);wb.inputs['Emission Strength'].default_value=.12
+water=mat('T0 cyan canal water',(.052,.50,.68),.36);wn=water.node_tree.nodes;wl=water.node_tree.links;wb=wn.get('Principled BSDF');wb.inputs['IOR'].default_value=1.333;wb.inputs['Specular IOR Level'].default_value=.24
+noise=wn.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=2.4;noise.inputs['Detail'].default_value=2.;bump=wn.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.11;bump.inputs['Distance'].default_value=.027;wl.new(noise.outputs['Fac'],bump.inputs['Height']);wl.new(bump.outputs[0],wb.inputs['Normal']);wb.inputs['Emission Color'].default_value=(.022,.24,.33,1);wb.inputs['Emission Strength'].default_value=.10
 # One material across hills, gradual elevation and actual slope; no random tile colors.
 hill=mat('T0 coherent foothill rock and snow',(.16,.27,.22),.89);hn=hill.node_tree.nodes;hl=hill.node_tree.links;hb=hn.get('Principled BSDF');g=hn.new('ShaderNodeNewGeometry');sep=hn.new('ShaderNodeSeparateXYZ');hl.new(g.outputs['Position'],sep.inputs[0]);mapr=hn.new('ShaderNodeMapRange');mapr.inputs['From Min'].default_value=0;mapr.inputs['From Max'].default_value=225;hl.new(sep.outputs['Z'],mapr.inputs['Value']);rc=hn.new('ShaderNodeValToRGB');rc.color_ramp.elements.remove(rc.color_ramp.elements[1]);rc.color_ramp.elements[0].position=0;rc.color_ramp.elements[0].color=(.14,.34,.09,1)
-for v,co in [(.15,(.10,.26,.105,1)),(.34,(.12,.19,.17,1)),(.55,(.18,.235,.27,1)),(.71,(.27,.34,.40,1)),(.82,(.62,.72,.79,1)),(.98,(.83,.90,.92,1))]:rc.color_ramp.elements.new(v).color=co
+for v,co in [(.15,(.10,.26,.105,1)),(.34,(.12,.20,.24,1)),(.55,(.16,.25,.32,1)),(.71,(.22,.33,.41,1)),(.82,(.51,.65,.75,1)),(.98,(.69,.81,.88,1))]:rc.color_ramp.elements.new(v).color=co
 hl.new(mapr.outputs[0],rc.inputs[0]);hl.new(rc.outputs[0],hb.inputs['Base Color'])
 # All terrain partitions share one shader; global position blends actual grass map into distant rock/snow.
 gn=grass.node_tree.nodes;gl=grass.node_tree.links;gb=gn.get('Principled BSDF');old=gb.inputs['Base Color'].links[0].from_socket
 gg=gn.new('ShaderNodeNewGeometry');gz=gn.new('ShaderNodeSeparateXYZ');gl.new(gg.outputs['Position'],gz.inputs[0])
 height=gn.new('ShaderNodeMapRange');height.inputs['From Min'].default_value=0;height.inputs['From Max'].default_value=225;gl.new(gz.outputs['Z'],height.inputs['Value'])
 rock=gn.new('ShaderNodeValToRGB');rock.color_ramp.elements.remove(rock.color_ramp.elements[1]);rock.color_ramp.elements[0].position=0;rock.color_ramp.elements[0].color=(.14,.34,.09,1)
-for v,co in [(.15,(.10,.26,.105,1)),(.34,(.12,.19,.17,1)),(.55,(.18,.235,.27,1)),(.71,(.27,.34,.40,1)),(.82,(.62,.72,.79,1)),(.98,(.83,.90,.92,1))]:rock.color_ramp.elements.new(v).color=co
-gl.new(height.outputs[0],rock.inputs[0])
+for v,co in [(.15,(.10,.26,.105,1)),(.34,(.12,.20,.24,1)),(.55,(.16,.25,.32,1)),(.71,(.22,.33,.41,1)),(.82,(.51,.65,.75,1)),(.98,(.69,.81,.88,1))]:rock.color_ramp.elements.new(v).color=co
+# Broken snow line: altitude modified locally by real slope and world-space rock noise.
+surface=gn.new('ShaderNodeSeparateXYZ');gl.new(gg.outputs['True Normal'],surface.inputs[0])
+noise3=gn.new('ShaderNodeTexNoise');noise3.inputs['Scale'].default_value=.026;noise3.inputs['Detail'].default_value=2;gl.new(gg.outputs['Position'],noise3.inputs['Vector'])
+def op(kind,a0,b0):
+ z=gn.new('ShaderNodeMath');z.operation=kind
+ for j,v in enumerate((a0,b0)):
+  if isinstance(v,(float,int)):z.inputs[j].default_value=v
+  else:gl.new(v,z.inputs[j])
+ return z.outputs[0]
+bias=op('ADD',op('MULTIPLY',op('SUBTRACT',surface.outputs['Z'],.73),.19),op('MULTIPLY',op('SUBTRACT',noise3.outputs['Fac'],.5),.15))
+gl.new(op('ADD',height.outputs[0],bias),rock.inputs[0])
 blend=gn.new('ShaderNodeMapRange');blend.inputs['From Min'].default_value=9;blend.inputs['From Max'].default_value=52;gl.new(gz.outputs['Z'],blend.inputs['Value'])
 gmx=gn.new('ShaderNodeMixRGB');gl.new(blend.outputs[0],gmx.inputs[0]);gl.new(old,gmx.inputs[1]);gl.new(rock.outputs[0],gmx.inputs[2]);gl.new(gmx.outputs[0],gb.inputs['Base Color'])
 def make_mesh(name,vs,fs,materials,col,indices=None,smooth=False):
@@ -81,7 +91,7 @@ def smoothstep(a,b,x):
  t=max(0,min(1,(x-a)/(b-a)));return t*t*(3-2*t)
 def cx(y):return 167+7.5*sin(y*.044)+3*sin(y*.013+.6)
 def halfw(y):return 4.4+1.15*sin(y*.034+.8)
-LAKE=(143,-81,41,31);ISLAND=(143,-82,15,11)
+LAKE=(143,-81,41,31);ISLAND=(143,-82,35.0,24.5)
 def ell(x,y,c):
  X,Y,A,B=c;return (sqrt(((x-X)/A)**2+((y-Y)/B)**2)-1)*min(A,B)
 def wetdist(x,y):
@@ -95,9 +105,15 @@ def bare_h(x,y):
  h=(1.4*sin(x*.027)+1.6*sin(y*.032+x*.009)+1.35*cos(x*.014-y*.020))*core_f
  north=smoothstep(105,255,y);h+=north*(8+10*sin(x*.011+.5)**2+6*sin(y*.029+x*.021)**2)
  # Non-identical merged peaks, broad valleys, far behind canopy, asymmetry.
- for X,Y,H,WX,WY in [(-530,575,149,135,100),(-355,660,190,116,121),(-170,615,158,115,108),(18,690,218,131,125),(207,587,166,109,115),(400,650,222,125,138),(590,551,151,132,111)]:
-  h+=H*exp(-((x-X)/WX)**2-((y-Y)/WY)**2)
- h+=12*north*abs(sin(x*.052+sin(y*.04))*sin(y*.061))
+ for X,Y,H,WX,WY in [(-530,575,128,96,92),(-355,660,174,87,111),(-170,615,149,91,96),(18,690,195,91,116),(207,587,147,90,100),(400,650,184,97,125),(590,551,137,105,103)]:
+  h+=H*exp(-abs((x-X)/WX)**1.65-abs((y-Y)/WY)**1.68)
+ h+=7*north*abs(sin(x*.052+sin(y*.04))*sin(y*.061))
+ # Continuous craggy relief on steep mountain slopes (not scattered prop boulders).
+ rocky=smoothstep(40,95,h)*smoothstep(280,400,y)
+ # Two continuous rock shelves and fractured spurs under irregular summit caps.
+ h+=43*exp(-((y-426-26*sin(.018*x))/82)**2)*(.47+.53*abs(sin(.020*x+sin(.008*y))))
+ h+=rocky*(10.2*sin(x*.061+y*.028)+8.6*cos(x*.089-y*.047)+5.8*abs(sin(x*.131+y*.102)))
+ h+=smoothstep(110,154,h)*(14*abs(sin(.040*x+.033*y))-7)
  side=smoothstep(220,470,abs(x));h+=side*(14+18*sin(y*.012+x*.009)**2)
  south=smoothstep(180,570,-y);h+=south*(12+22*sin(x*.015+y*.01)**2)
  # Keep the connected water valley level, let adjacent hills rise gradually away from banks.
@@ -143,7 +159,7 @@ for k,cells in groups.items():
   aa,bb,cc,dd=vid(i,j),vid(i+1,j),vid(i+1,j+1),vid(i,j+1)
   if (i+j)%2:f.extend([(aa,bb,dd),(bb,cc,dd)])
   else:f.extend([(aa,bb,cc),(aa,cc,dd)])
- o=make_mesh(k,v,f,[grass],worldcol,smooth=True);tag(o,'terrain','terrain_surface',k,'shared coordinate continuous land and graded banks');grounds.append(o.name);terrain_objs[k]=o
+ o=make_mesh(k,v,f,[grass],worldcol,smooth=k not in ('North snow ridge','North woodland hills'));tag(o,'terrain','terrain_surface',k,'shared coordinate continuous land and graded banks');grounds.append(o.name);terrain_objs[k]=o
  lay(o,'terrain' if k=='Town continuous ground' else 'horizon')
 # strip helper creates real solid thickness, continuous track and usable surface.
 def densify(coords,step=2):
@@ -221,7 +237,7 @@ park_loop=strip('Park oval walking loop',ellipse_points(-12,-52,49,31),2.35,trai
 park_entry=strip('Park entrance from main sidewalk',[(-12,-6.2),(-12,-21)],2.7,pave,'path_surface',None,.09,'path')
 park_link=strip('Park to lake pedestrian connector',[(37,-52),(60,-52),(85,-58),(91,-58),(97,-64),(99,-82)],2.5,trailmat,'path_surface',lambda x,y:max(hz(x,y)+.055,.24*smoothstep(94,99,x)),.09,'path')
 lake_loop=strip('Lake shoreline walking loop',ellipse_points(143,-81,45,35),2.0,trailmat,'path_surface',None,.09,'path')
-island_loop=strip('Island perimeter path',ellipse_points(143,-82,11.8,8.0),1.85,trailmat,'path_surface',None,.07,'path')
+island_loop=strip('Island perimeter path',ellipse_points(143,-82,31.8,21.4),1.85,trailmat,'path_surface',None,.07,'path')
 # Water surfaces match the actual excavated banks, two connected separate surface pieces.
 def ring_water(name,outer,inner):
  v=[];f=[];n=100
@@ -230,7 +246,7 @@ def ring_water(name,outer,inner):
   for X,Y,A,B in [inner,outer]:v.append((X+A*cos(th),Y+B*sin(th),-.43))
  for i in range(n):f.append((2*i,2*((i+1)%n),2*((i+1)%n)+1,2*i+1))
  o=make_mesh(name,v,f,[water],watercol);tag(o,'water','water_surface',name,'connected physical water surface and town lake');lay(o,'water');return o
-lake=ring_water('Lake connected island water', (143,-81,42.5,32.5),(143,-82,13.5,9.5))
+lake=ring_water('Lake connected island water', (143,-81,42.5,32.5),(143,-82,33.5,23))
 def channel_surface():
  vv=[];ff=[]
  for i in range(160):
@@ -249,18 +265,18 @@ yc=89;xx=cx(yc)
 forestpath=strip('Forest connection trail',[(91,89),(125,89),(xx-8,89),(xx+8,89),(207,95),(219,114),(221,134)],2.7,trailmat,'path_surface',lambda x,y:max(.25,hz(x,y)+.12),.12,'path')
 forestbridge=strip('North footbridge deck',[(xx-8.5,yc),(xx+8.5,yc)],3.1,deckmat,'bridge_deck',.28,.48,'bridge',track=False)
 for s in (-1,1):strip(f'North footbridge parapet {s}',[(xx-8.5,yc+s*1.48),(xx+8.5,yc+s*1.48)],.18,deckmat,'bridge_support',.96,.65,track=False)
-isbridge=strip('Island walk bridge deck',[(99,-82),(132,-82)],2.65,deckmat,'bridge_deck',.24,.48,'bridge')
-for s in (-1,1):strip(f'Island bridge parapet {s}',[(99,-82+s*1.23),(132,-82+s*1.23)],.18,deckmat,'bridge_support',.91,.66,track=False)
+isbridge=strip('Island walk bridge deck',[(99,-82),(111.2,-82)],2.65,deckmat,'bridge_deck',.24,.48,'bridge')
+for s in (-1,1):strip(f'Island bridge parapet {s}',[(99,-82+s*1.23),(111.2,-82+s*1.23)],.18,deckmat,'bridge_support',.91,.66,track=False)
 # Direct path reaches island loop at western arc.
-strip('Island bridge landing path',[(132,-82),(133.5,-82)],2.3,trailmat,'path_surface',lambda x,y:max(.24,hz(x,y)+.07),.08)
+strip('Island bridge landing path',[(111.2,-82),(112.8,-82)],2.3,trailmat,'path_surface',lambda x,y:max(.24,hz(x,y)+.07),.08)
 # Low-poly original tree variants. Actual downloaded Quaternius Tree1/Tree4 are independently
 # imported for geometric reference, not reused as generated mesh. Original angular crowns.
 bark=mat('T0 bark chestnut',(.17,.068,.026),.94)
 leafpal=[
- [( .18,.57,.055),(.12,.42,.052),(.24,.63,.07)],
- [( .025,.35,.14),(.018,.26,.105),(.055,.44,.16)],
- [( .105,.46,.065),(.075,.34,.058),(.16,.53,.08)],
- [( .25,.46,.075),(.16,.34,.058),(.30,.52,.096)],
+ [( .24,.68,.045),(.14,.49,.035),(.32,.74,.056)],
+ [( .032,.43,.12),(.019,.31,.083),(.061,.52,.14)],
+ [( .12,.54,.065),(.075,.39,.056),(.18,.61,.09)],
+ [( .25,.51,.074),(.17,.38,.056),(.32,.59,.10)],
  [( .045,.31,.15),(.025,.23,.13),(.065,.39,.19)],
  [( .055,.39,.22),(.032,.27,.18),(.10,.47,.23)],
  [( .026,.29,.17),(.014,.21,.13),(.046,.35,.19)],
@@ -334,26 +350,36 @@ def pathnear(x,y,dist=1.):
 def tree(x,y,var,scale,group,layout_sample=False):
  if wetdist(x,y)<3.4:return
  z=hz(x,y);i=len(tree_records);baseName=f'{group} tree {i:04d}';tr,cr=variants[var];ang=R.uniform(0,2*pi);srcid='q_tree1' if var<=3 else 'q_tree4';ref='Tree1' if var<=3 else 'Tree4'
+ side=1.55 if var<=3 else 1.26; sx=scale*side*R.uniform(.96,1.05);sy=scale*side*R.uniform(.96,1.05)
  for data,part in [(tr,'trunk'),(cr,'canopy')]:
-  o=bpy.data.objects.new(baseName+' '+part,data);vegcol.objects.link(o);o.location=(x,y,z-.025);o.rotation_euler.z=ang;o.scale=(scale*R.uniform(.94,1.06),scale*R.uniform(.94,1.06),scale)
+  o=bpy.data.objects.new(baseName+' '+part,data);vegcol.objects.link(o);o.location=(x,y,z-.025);o.rotation_euler.z=ang;o.scale=(sx,sy,scale)
   tag(o,'authored_tree','tree_'+part,baseName,'original faceted forest and shade geometry',inspiration_source_id=srcid,inspiration_object=ref,modeling_decision='Independent polygon modeling after actual sourced tree structure study; asymmetric crowns and original tier geometry')
   if part=='canopy' and layout_sample:lay(o,'vegetation',f't0-tree-variant-{var}')
  tree_records.append(dict(x=x,y=y,z=z,variant=var,scale=scale,zone=group))
 # street park foreground, irregular placement with unobstructed paths/driveway access, never fill lots.
-for i,(x,y,var,scale) in enumerate([(-199,9,2,.9),(-176,-8,0,1.02),(-157,14,1,.95),(-134,9,0,.88),(-106,11,3,.76),(-83,-9,1,.95),(-66,13,2,.84),(-46,8.5,0,.85),(-25,14,1,.98),(0,11,2,.9),(23,15,3,.8),(54,11,0,.9),(76,14,1,.95),(105,12,2,.84),(133,-10,1,.9),(151,11,2,.83),(197,15,0,.97),(204,-12,1,.9),(-58,-36,1,1.15),(-43,-74,0,1.09),(-15,-75,2,1.05),(15,-67,1,1.13),(32,-35,0,1.12),(2,-25,2,.92),(-38,-29,3,.92),(113,-111,0,1.02),(157,-117,1,1.1),(182,-89,2,.97),(180,-55,1,1.05),(129,-51,0,1.05),(135,-75,1,.58),(148,-87,0,.64),(153,-76,3,.63)]):
+for i,(x,y,var,scale) in enumerate([(-199,9,2,.9),(-176,-8,0,1.02),(-157,14,1,.95),(-134,9,0,.88),(-106,11,3,.76),(-83,-9,1,.95),(-66,13,2,.84),(-46,8.5,0,.85),(-25,14,1,.98),(0,11,2,.9),(23,15,3,.8),(54,11,0,.9),(76,14,1,.95),(105,12,2,.84),(133,-10,1,.9),(151,11,2,.83),(197,15,0,.97),(204,-12,1,.9),(-58,-36,1,1.15),(-43,-74,0,1.09),(-15,-75,2,1.05),(15,-67,1,1.13),(32,-35,0,1.12),(2,-25,2,.92),(-38,-29,3,.92),(113,-111,0,1.02),(157,-117,1,1.1),(182,-89,2,.97),(180,-55,1,1.05),(129,-51,0,1.05),(117,-70,1,.96),(128,-63,0,1.0),(145,-63,2,.92),(162,-70,1,.98),(167,-91,0,.89),(151,-101,2,.92),(130,-100,1,.95),(-53,-57,2,1.05),(-43,-38,1,1.12),(21,-45,0,.96)]):
  if not pathnear(x,y,1.):tree(x,y,var,scale,'Town park',True)
+# Foreground planting stays outside every actual circulation strip; no lot plinths.
+for x,y,var,scale in [(-52.1,-44.7,0,1.38),(-49,-32,1,1.2),(-61,-36,2,1.04),(-43,-48,1,.94),(-69,-21,0,1.1),(-113,-49,0,1.03),(-132,-34,1,1.12),(-110,-24,2,1.1),(-133,27,0,1.11),(-114,43,1,.96),(-131,62,2,1.21)]:
+ if not pathnear(x,y,1.1):tree(x,y,var,scale,'Park and avenue shade',True)
+# Compact external grove behind the island's far shore. A continuous lawn stays open in the middle.
+for iy,y0 in enumerate(range(-48,-23,6)):
+ for ix,x0 in enumerate(range(103,190,7)):
+  x=x0+R.uniform(-2.2,2.2);y=y0+R.uniform(-2.2,2.2)
+  if R.random()<.86 and wetdist(x,y)>4. and not pathnear(x,y,1.7):
+   tree(x,y,R.choice([0,0,1,1,2,3]),R.uniform(.93,1.38),'Far lake bank',ix%4==0 and iy%2==0)
 # greenbelt broadleaf; dense clustered canopy with meadow gaps, not identical grid.
-for iy,y0 in enumerate(range(109,222,8)):
- for ix,x0 in enumerate(range(-285,286,8)):
-  x=x0+R.uniform(-2.9,2.9);y=y0+R.uniform(-2.9,2.9);density=.52+.18*sin(x*.038+y*.019)+.11*cos(y*.043-x*.018)
+for iy,y0 in enumerate(range(109,222,7)):
+ for ix,x0 in enumerate(range(-285,286,7)):
+  x=x0+R.uniform(-2.9,2.9);y=y0+R.uniform(-2.9,2.9);density=.71+.18*sin(x*.038+y*.019)+.12*cos(y*.043-x*.018)
   if R.random()>density or wetdist(x,y)<4.0 or pathnear(x,y,2.0):continue
-  var=R.choices([0,1,2,3,4],[.27,.30,.24,.12,.07])[0];tree(x,y,var,R.uniform(.72,1.36),'Lower woodland',(ix%9==0 and iy%4==0))
+  var=R.choices([0,1,2,3,4],[.27,.30,.24,.12,.07])[0];tree(x,y,var,R.uniform(.85,1.45),'Lower woodland',(ix%9==0 and iy%4==0))
 # tall mid montane forest, variable age and elevation; distinct far silhouettes.
-for iy,y0 in enumerate(range(178,405,12)):
- for ix,x0 in enumerate(range(-356,357,12)):
-  x=x0+R.uniform(-4.2,4.2);y=y0+R.uniform(-4.2,4.2);density=.57+.17*sin(x*.023-y*.017)+.10*cos(y*.049+x*.016)
+for iy,y0 in enumerate(range(178,405,10)):
+ for ix,x0 in enumerate(range(-356,357,11)):
+  x=x0+R.uniform(-4.2,4.2);y=y0+R.uniform(-4.2,4.2);density=.68+.16*sin(x*.023-y*.017)+.10*cos(y*.049+x*.016)
   if R.random()>density or wetdist(x,y)<4.5 or pathnear(x,y,2.3) or bare_h(x,y)>100:continue
-  var=R.choices([4,5,6,1],[.37,.32,.24,.07])[0];tree(x,y,var,R.uniform(.72,1.34),'Montane forest',(ix%10==0 and iy%5==0))
+  var=R.choices([4,5,6,1],[.37,.32,.24,.07])[0];tree(x,y,var,R.uniform(.79,1.36),'Montane forest',(ix%10==0 and iy%5==0))
 # Sparse snow treeline on middle slopes, not entire ridge white.
 for y0 in range(399,688,30):
  for x0 in range(-520,521,26):
@@ -406,11 +432,11 @@ def lantern(x,y,i):
 lampcoords=[]
 for x in [-199,-174,-150,-104,-80,-55,-30,-4,23,49,74,110,136,157,183,202]:
  lampcoords.append((x,-6.7 if x%2 else 6.7))
-lampcoords += [(-62,-52),(-12,-83),(36,-51),(-12,-20),(102,-85),(143,-45),(185,-81),(143,-117),(121,-88),(154,-89),(143,-73),(cx(89)-10,91)]
+lampcoords += [(-62,-52),(-12,-83),(36,-51),(-12,-20),(102,-85),(143,-45),(185,-81),(143,-117),(116,-82),(143,-62),(170,-81),(143,-102),(cx(89)-10,91)]
 for i,(x,y) in enumerate(lampcoords):
  if wetdist(x,y)>2.1:lantern(x,y,i)
 # Bench actual model facing park/lake lawn. Small practical groups, no fixed hard count rule.
-benchcoords=[(-57,-51,pi/2),(-34,-78,0),(16,-77,.2),(34,-52,-pi/2),(-37,-26,pi), (106,-91,pi/2),(165,-48,pi),(180,-91,-pi/2),(136,-111,0),(136,-75,pi),(149,-89,0)]
+benchcoords=[(-57,-51,pi/2),(-34,-78,0),(16,-77,.2),(34,-52,-pi/2),(-37,-26,pi), (106,-91,pi/2),(165,-48,pi),(180,-91,-pi/2),(136,-111,0),(115,-82,pi/2),(130,-63,pi),(157,-64,pi),(168,-82,-pi/2),(149,-101,0),(132,-99,0)]
 for i,(x,y,ang) in enumerate(benchcoords):
  if wetdist(x,y)>2.7:prop_copy(bench0,benchM,benchLo,benchHi,'q_park_bench',benchSource,f'Park seating model {i:02d}',x,y,ang,.92,'bench',True)
 # Remove seed objects; actual duplicate objects preserve source base/evaluated geometry.
@@ -420,15 +446,15 @@ world=bpy.data.worlds.new('T0 sky world');scene.world=world;world.use_nodes=True
 env=nn.new('ShaderNodeTexEnvironment');env.image=bpy.data.images.load(str(cache/'kloofendal_48d_partly_cloudy_puresky_1k.hdr'),check_existing=True)
 # Mild sky recolor to reference blue-cyan, retaining actual real clouds. Separate authored daytime backdrop from illumination.
 tc=nn.new('ShaderNodeTexCoord');sep=nn.new('ShaderNodeSeparateXYZ');ll.new(tc.outputs['Normal'],sep.inputs[0]);absn=nn.new('ShaderNodeMath');absn.operation='ABSOLUTE';ll.new(sep.outputs['Z'],absn.inputs[0])
-ramp=nn.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].color=(.53,.74,.75,1);ramp.color_ramp.elements[1].color=(.13,.50,.65,1);ll.new(absn.outputs[0],ramp.inputs[0])
-bw=nn.new('ShaderNodeRGBToBW');ll.new(env.outputs[0],bw.inputs[0]);cloud=nn.new('ShaderNodeValToRGB');cloud.color_ramp.elements[0].position=.35;cloud.color_ramp.elements[0].color=(0,0,0,1);cloud.color_ramp.elements[1].position=.92;cloud.color_ramp.elements[1].color=(.37,.37,.37,1);ll.new(bw.outputs[0],cloud.inputs[0])
+ramp=nn.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].color=(.285,.715,.82,1);ramp.color_ramp.elements[1].color=(.067,.56,.76,1);ll.new(absn.outputs[0],ramp.inputs[0])
+bw=nn.new('ShaderNodeRGBToBW');ll.new(env.outputs[0],bw.inputs[0]);cloud=nn.new('ShaderNodeValToRGB');cloud.color_ramp.elements[0].position=.35;cloud.color_ramp.elements[0].color=(0,0,0,1);cloud.color_ramp.elements[1].position=.92;cloud.color_ramp.elements[1].color=(.24,.24,.24,1);ll.new(bw.outputs[0],cloud.inputs[0])
 mix=nn.new('ShaderNodeMixRGB');mix.blend_type='MIX';ll.new(cloud.outputs[0],mix.inputs[0]);ll.new(ramp.outputs[0],mix.inputs[1]);mix.inputs[2].default_value=(.77,.85,.84,1);ll.new(mix.outputs[0],bg.inputs['Color'])
-sunD=bpy.data.lights.new('T0 afternoon sun','SUN');sunD.energy=2.2;sunD.color=(1,.92,.79);sunD.angle=math.radians(8);sun=bpy.data.objects.new(sunD.name,sunD);camcol.objects.link(sun);sun.rotation_euler=(math.radians(24),math.radians(-28),math.radians(-27))
+sunD=bpy.data.lights.new('T0 afternoon sun','SUN');sunD.energy=2.2;sunD.color=(1,.92,.79);sunD.angle=math.radians(4);sun=bpy.data.objects.new(sunD.name,sunD);camcol.objects.link(sun);sun.rotation_euler=(math.radians(24),math.radians(-28),math.radians(-27))
 # Dusk uses same exact geometry, real lamp light and no emissive ground/walls.
 def lighting(frame):
  scene.frame_set(frame)
  if frame==1:
-  sunD.energy=2.2;sunD.color=(1,.94,.83);bg.inputs['Strength'].default_value=.78
+  sunD.energy=2.65;sunD.color=(1,.94,.85);bg.inputs['Strength'].default_value=.72
   for b in lamp_glow:b.inputs['Emission Strength'].default_value=.46
   for _,o in lights:o.data.energy=0
  else:
@@ -449,7 +475,7 @@ zones=[
  anchor('forest-bank',(xx+7.5,89,.28),'north walkway crossing'),
  anchor('park-east',(37,-52,.06),'park to lake connector'),
  anchor('lake-bank',(99,-82,.24),'actual western lake bridge access'),
- anchor('island',(132,-82,.24),'island bridge landing')
+ anchor('island',(111.2,-82,.24),'island bridge landing')
 ]
 connections=[
  {'from':'west-road','to':'park-gate','object':main.name},{'from':'park-gate','to':'east-road','object':main.name},{'from':'east-road','to':'canal-bridge','object':main.name},
@@ -478,17 +504,17 @@ merge_path_parts(park_entry,entrycross)
 def P(id,zone,eye,target,fov,why,frame=1):return dict(id=id,zone=zone,frame=frame,eye=list(eye),target=list(target),fov=fov,why=why)
 panos=[
  P('P01-street','west-road',(-95,-5.4,1.87),(45,0,3.6),65,'street-level road and lots, visible lane width and forest setting'),
- P('P02-park-front','park-gate',(6,-7.3,1.84),(-19,-48,3.2),67,'park frontage and lawn from sidewalk, matching reference ground level 46.20s'),
+ P('P02-park-front','park-gate',(-56.8,-55.8,1.65),(-55.0,-40.0,2.5),65,'park frontage and lawn from sidewalk, matching reference ground level 46.20s'),
  P('P03-lawn','park-lawn',(-37,-65,1.86),(-12,-24,3.1),63,'usable park lawn and shade, seating and route'),
  P('P04-reverse-road','east-road',(78,5.15,1.92),(-94,1.8,4.5),66,'reverse street, lot access and west depth'),
  P('P05-main-canal','canal-bridge',(xc-8,-4.7,2.05),(cx(48),48,3.2),68,'existing bridge and meander to north forest'),
  P('P06-forest-connection','forest-junction',(119,90,2.05),(xx+23,104,5),66,'walking connection toward footbridge and forest'),
  P('P07-forest-bank','forest-bank',(xx+8,89,2.08),(xx-11,69,4.4),68,'reverse bridge through actual greenbelt and forest terrain'),
  P('P08-lake-route','park-east',(49,-50,1.9),(110,-76,3.4),65,'park path leads to water park across neighborhood'),
- P('P09-island-water','lake-bank',(99,-96,12.0),(143,-76,1.4),66,'elevated shore view with connected water, source 48.70s framing'),
- P('P10-island','island',(134,-84,1.78),(104,-100,2.4),67,'shore reverse from island, actual bridge and trees'),
- P('P11-aerial-town','east-road',(-154,-70,55),(61,77,9),66,'aerial road and core open lots beyond park into wooded slopes, source 46.65s'),
- P('P12-aerial-forest','forest-bank',(167,78,48),(146,210,8),66,'layered broadleaf, tall pine, rocky snow ridge, source 47.55s'),
+ P('P09-island-water','lake-bank',(142,-126,15.6),(144,-80,-7.2),54,'elevated shore view with connected water, source 48.70s framing'),
+ P('P10-island','island',(118,-83,1.78),(102,-100,2.4),67,'shore reverse from island, actual bridge and trees'),
+ P('P11-aerial-town','east-road',(-134,-63,25),(-102,93,7.5),60,'aerial road and core open lots beyond park into wooded slopes, source 46.65s'),
+ P('P12-aerial-forest','forest-bank',(188,114,32.5),(129,248,10),59,'layered broadleaf, tall pine, rocky snow ridge, source 47.55s'),
  P('P13-night-lamps','park-lawn',(-27,-77,2.04),(-8,-60,2.1),64,'same geometry dusk warm actual fixture and path lighting',2)
 ]
 # Attach representative actual spatial layout meshes, not every tree (full inventory verifies all).
@@ -541,11 +567,11 @@ mapcam=make_cam(dict(id='T0-top-map',eye=(0,-22,490),target=(0,-21,0),fov=60),Tr
 scene.render.resolution_x=900 if a.preview_only else 1200;scene.render.resolution_y=700 if a.preview_only else 940;scene.render.resolution_percentage=100;scene.render.filepath=str(out/'T0-top-map.png');bpy.ops.render.render(write_still=True)
 # Original camera framing hero at 540x960, same scene no new geometry.
 scene.render.resolution_x=1080;scene.render.resolution_y=1920;scene.render.resolution_percentage=50
-for hero in (['P11-aerial-town'] if a.preview_only else (['P12-aerial-forest','P09-island-water','P02-park-front'] if a.hero else [])):
+for hero in (['P11-aerial-town','P12-aerial-forest','P09-island-water','P02-park-front'] if a.hero else []):
  scene.camera=camobjs[hero];scene.render.filepath=str(out/(hero+'-540.png'));bpy.ops.render.render(write_still=True)
 lighting(1);scene.camera=camobjs['P11-aerial-town'];scene.render.resolution_percentage=50
 if a.preview_only:
- write(out/'render-finish.json',dict(kind='actual Blender native PRIORITY STILL subset',variant=a.variant,scope='T0 A priority subset; not world-gate PASS and not film',source_commit=os.getenv('GITHUB_SHA','local'),run_id=os.getenv('GITHUB_RUN_ID','local'),images={f.name:sha(f) for f in out.glob('*.png')}))
+ write(out/'render-finish.json',dict(kind='actual Blender native PRIORITY STILL subset',variant=a.variant,scope='T0 priority subset; not world-gate PASS and not film',source_commit=os.getenv('GITHUB_SHA','local'),run_id=os.getenv('GITHUB_RUN_ID','local'),images={f.name:sha(f) for f in out.glob('*.png')}))
  print('T0_PRIORITY_RENDER_COMPLETE',flush=True);sys.exit()
 # Save native .blend for continued editing, with only licensed source asset materials/textures.
 bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(out/'T0-infrastructure.blend'))
