@@ -1,0 +1,89 @@
+name: Natural world source inventory
+on:
+  push:
+    branches: [roblox/natural-world-proof]
+    paths: ['roblox-system/natural_world/source-request.json']
+permissions:
+  contents: read
+jobs:
+  inspect-native-scene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v4
+        id: pine-cache
+        with:
+          path: ~/.cache/natural-world/pine_forest.zip
+          key: pine-forest-official-2746288533-v1
+      - name: Obtain only the official CC0 scene archive (not committed)
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.cache/natural-world" /tmp/pine-evidence
+          df -h
+          p="$HOME/.cache/natural-world/pine_forest.zip"
+          if test ! -s "$p"; then
+            time curl --fail --location --retry 2 --connect-timeout 30 --max-time 1500 --user-agent 'NaturalWorldStudy/1.0 (Blender environment)' https://dl.polyhaven.org/file/ph-assets/Scenes/pine_forest.zip -o "$p.part"
+            mv "$p.part" "$p"
+          fi
+          test "$(stat -c %s "$p")" = 2746288533
+          time python3 roblox-system/natural_world/unpack_source.py "$p" /tmp/pine-source /tmp/pine-evidence
+          du -sh /tmp/pine-source
+          df -h
+      - name: Install Blender 4.3.2 (source compatibility test)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb fonts-dejavu-core
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender
+          tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+          /tmp/blender/blender --version
+      - name: Open original scene files safely in Blender (no render)
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json,pathlib,subprocess,os
+          E=pathlib.Path('/tmp/pine-evidence');S=pathlib.Path('/tmp/pine-source')
+          a=json.loads((E/'archive-inventory.json').read_text());status=[]
+          for i,b in enumerate(a['blends'][:3]):
+            src=S/b['path'];o=E/f'blend-inventory-{i:02}.json'
+            print('OPEN_NATIVE',src.name,b['header'],flush=True)
+            cmd=['/tmp/blender/blender','-b','--disable-autoexec',str(src),'--python-exit-code','2','-t','4','-P','roblox-system/natural_world/inventory_blend.py','--',str(o)]
+            r=subprocess.run(cmd);status.append({'path':b['path'],'sha256':b['sha256'],'exit_code':r.returncode,'inventory':o.name if o.is_file() else None})
+          (E/'open-status.json').write_text(json.dumps({'runtime':'4.3.2','run':os.environ['GITHUB_RUN_ID'],'source_commit':os.environ['GITHUB_SHA'],'status':status},indent=2))
+          assert any(x['exit_code']==0 and x['inventory'] for x in status),'No native Blender scene could open'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pine-native-source-inventory
+          path: /tmp/pine-evidence/
+          if-no-files-found: warn
+  publish-inventory:
+    needs: inspect-native-scene
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: roblox/natural-world-proof
+      - uses: actions/download-artifact@v4
+        with:
+          name: pine-native-source-inventory
+          path: /tmp/inventory
+      - name: Publish only original source inventory, no archive
+        run: |
+          p=roblox-system/natural_world/proof/${GITHUB_RUN_ID}/inventory
+          mkdir -p "$p"
+          cp -a /tmp/inventory/. "$p/"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$p"
+          git commit -m "Inventory official Pine Forest original scene (no render)"
+          git push origin HEAD:roblox/natural-world-proof
