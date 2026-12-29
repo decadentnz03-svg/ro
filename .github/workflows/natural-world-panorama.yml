@@ -39,6 +39,8 @@ jobs:
           mkdir -p /tmp/blender
           tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
           /tmp/blender/blender --version
+      - name: Derive texture sampling LOD without modifying source
+        run: /usr/bin/python3 roblox-system/natural_world/prepare_textures.py /tmp/pine-source/textures /tmp/pine-lod-textures /tmp/pine-output/texture-lod.json
       - name: Actual one-scene Blender camera proofs
         shell: bash
         run: |
