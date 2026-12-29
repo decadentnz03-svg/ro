@@ -219,7 +219,7 @@ def ellipse_points(X,Y,A,B,n=64):
  return [(X+A*cos(2*pi*i/n),Y+B*sin(2*pi*i/n)) for i in range(n+1)]
 park_loop=strip('Park oval walking loop',ellipse_points(-12,-52,49,31),2.35,trailmat,'path_surface',None,.09,'landmark')
 park_entry=strip('Park entrance from main sidewalk',[(-12,-6.2),(-12,-21)],2.7,pave,'path_surface',None,.09,'path')
-park_link=strip('Park to lake pedestrian connector',[(37,-52),(60,-52),(85,-58),(91,-58),(97,-64),(102,-81)],2.5,trailmat,'path_surface',None,.09,'path')
+park_link=strip('Park to lake pedestrian connector',[(37,-52),(60,-52),(85,-58),(91,-58),(97,-64),(99,-82)],2.5,trailmat,'path_surface',lambda x,y:max(hz(x,y)+.055,.24*smoothstep(94,99,x)),.09,'path')
 lake_loop=strip('Lake shoreline walking loop',ellipse_points(143,-81,45,35),2.0,trailmat,'path_surface',None,.09,'path')
 island_loop=strip('Island perimeter path',ellipse_points(143,-82,11.8,8.0),1.85,trailmat,'path_surface',None,.07,'path')
 # Water surfaces match the actual excavated banks, two connected separate surface pieces.
@@ -230,16 +230,16 @@ def ring_water(name,outer,inner):
   for X,Y,A,B in [inner,outer]:v.append((X+A*cos(th),Y+B*sin(th),-.43))
  for i in range(n):f.append((2*i,2*((i+1)%n),2*((i+1)%n)+1,2*i+1))
  o=make_mesh(name,v,f,[water],watercol);tag(o,'water','water_surface',name,'connected physical water surface and town lake');lay(o,'water');return o
-lake=ring_water('Lake connected island water', (143,-81,40.6,30.6),(143,-82,15.4,11.4))
+lake=ring_water('Lake connected island water', (143,-81,42.5,32.5),(143,-82,13.5,9.5))
 def channel_surface():
  vv=[];ff=[]
  for i in range(160):
-  y=-56+i*(301/159);x=cx(y);w=halfw(y)-.1;vv.extend([(x-w,y,-.428),(x+w,y,-.428)])
+  y=-56+i*(301/159);x=cx(y);w=halfw(y)+1.35;vv.extend([(x-w,y,-.428),(x+w,y,-.428)])
  for i in range(159):ff.append((2*i,2*i+1,2*i+3,2*i+2))
  o=make_mesh('Meandering canal water',vv,ff,[water],watercol);tag(o,'water','water_surface','Meandering canal','connected actual water from lake into north greenbelt');lay(o,'water');return o
 canal=channel_surface()
 # Culminating forest wetland, meshes overlap only a tiny authored water seam at same level.
-vv=[(cx(244),244,-.426)]+[(cx(244)+14.6*cos(2*pi*i/64),244+10.6*sin(2*pi*i/64),-.426) for i in range(64)]
+vv=[(cx(244),244,-.426)]+[(cx(244)+16.1*cos(2*pi*i/64),244+12.1*sin(2*pi*i/64),-.426) for i in range(64)]
 po=make_mesh('North wetland pool',vv,[(0,1+i,1+(i+1)%64) for i in range(64)],[water],watercol);tag(po,'water','water_surface','North wetland','connected canal headwater basin');lay(po,'water')
 # Functional bridges (structural decks + low continuous concrete parapets, no made-up furniture).
 xc=cx(0)
@@ -249,10 +249,10 @@ yc=89;xx=cx(yc)
 forestpath=strip('Forest connection trail',[(91,89),(125,89),(xx-8,89),(xx+8,89),(207,95),(219,114),(221,134)],2.7,trailmat,'path_surface',lambda x,y:max(.25,hz(x,y)+.12),.12,'path')
 forestbridge=strip('North footbridge deck',[(xx-8.5,yc),(xx+8.5,yc)],3.1,deckmat,'bridge_deck',.28,.48,'bridge',track=False)
 for s in (-1,1):strip(f'North footbridge parapet {s}',[(xx-8.5,yc+s*1.48),(xx+8.5,yc+s*1.48)],.18,deckmat,'bridge_support',.96,.65,track=False)
-isbridge=strip('Island walk bridge deck',[(102,-82),(129,-82)],2.65,deckmat,'bridge_deck',.24,.48,'bridge')
-for s in (-1,1):strip(f'Island bridge parapet {s}',[(102,-82+s*1.23),(129,-82+s*1.23)],.18,deckmat,'bridge_support',.91,.66,track=False)
+isbridge=strip('Island walk bridge deck',[(99,-82),(132,-82)],2.65,deckmat,'bridge_deck',.24,.48,'bridge')
+for s in (-1,1):strip(f'Island bridge parapet {s}',[(99,-82+s*1.23),(132,-82+s*1.23)],.18,deckmat,'bridge_support',.91,.66,track=False)
 # Direct path reaches island loop at western arc.
-strip('Island bridge landing path',[(129,-82),(131.5,-82)],2.3,trailmat,'path_surface',lambda x,y:max(.24,hz(x,y)+.07),.08)
+strip('Island bridge landing path',[(132,-82),(133.5,-82)],2.3,trailmat,'path_surface',lambda x,y:max(.24,hz(x,y)+.07),.08)
 # Low-poly original tree variants. Actual downloaded Quaternius Tree1/Tree4 are independently
 # imported for geometric reference, not reused as generated mesh. Original angular crowns.
 bark=mat('T0 bark chestnut',(.17,.068,.026),.94)
@@ -448,8 +448,8 @@ zones=[
  anchor('forest-junction',(91,89,.15),'north branch to forest trail'),
  anchor('forest-bank',(xx+7.5,89,.28),'north walkway crossing'),
  anchor('park-east',(37,-52,.06),'park to lake connector'),
- anchor('lake-bank',(102,-82,.24),'actual western lake bridge access'),
- anchor('island',(129,-82,.24),'island bridge landing')
+ anchor('lake-bank',(99,-82,.24),'actual western lake bridge access'),
+ anchor('island',(132,-82,.24),'island bridge landing')
 ]
 connections=[
  {'from':'west-road','to':'park-gate','object':main.name},{'from':'park-gate','to':'east-road','object':main.name},{'from':'east-road','to':'canal-bridge','object':main.name},
