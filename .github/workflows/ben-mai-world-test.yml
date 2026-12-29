@@ -46,7 +46,7 @@ jobs:
           p=pathlib.Path('/tmp/benmai-proof')
           r=json.loads((p/'route-actual.json').read_text())
           assert len(r['samples'])==336 and not any(x['collision'] for x in r['samples'])
-          (p/'source.json').write_text(json.dumps({'run':os.environ['GITHUB_RUN_ID'],'sha':os.environ['GITHUB_SHA'],'scope':'world environment proof only, preview 270x480, no episode approval','shared_gate_commit':'24066cdf0bd4b403a3d78431378d8225102714e1'},indent=2))
+          (p/'source.json').write_text(json.dumps({'run':os.environ['GITHUB_RUN_ID'],'sha':os.environ['GITHUB_SHA'],'scope':'world environment proof only, preview 270x480, no episode approval','shared_gate_commit':'8d7f6598a690543153a05994327ce8f4d8e8a919'},indent=2))
           PY
       - uses: actions/upload-artifact@v4
         if: always()
