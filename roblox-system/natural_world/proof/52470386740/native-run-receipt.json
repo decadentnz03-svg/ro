@@ -1,0 +1,24 @@
+{
+  "command_args": [
+    "/tmp/blender/blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "2",
+    "-t",
+    "4",
+    "-P",
+    "/home/runner/work/ro/ro/roblox-system/natural_world/native_panorama.py",
+    "--",
+    "/tmp/pine-source/polyhaven_pine_fir_forest.blend",
+    "/tmp/pine-output",
+    "/home/runner/work/ro/ro/roblox-system/natural_world/test-request.json"
+  ],
+  "run": "52470386740",
+  "commit": "b5adbf7d39c7f61abe2cbd625a1155046dfd5785",
+  "exit_code": 2,
+  "memory_peak_rss_mib": 10284,
+  "technical_stop": null,
+  "elapsed_seconds": 14.0
+}

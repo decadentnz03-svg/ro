@@ -1,0 +1,17 @@
+APPEND_AUTHORED_MAIN_SCENE polyhaven_pine_fir_forest.blend
+NATIVE_SOURCE_APPENDED main_scene 147 CYCLES
+ACTIVATE_NATIVE_SCENE main_scene density controls 34 render pins 48
+NATIVE_EVALUATION_READY main_scene
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)
+Traceback (most recent call last):
+  File "/home/runner/work/ro/ro/roblox-system/natural_world/native_panorama.py", line 129, in <module>
+    p=path.matrix_world@raw[idx].co;g=ground_at(p.x,p.y)
+                                      ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ro/ro/roblox-system/natural_world/native_panorama.py", line 124, in ground_at
+    assert hit,'No actual ground under authored path station'
+           ^^^
+AssertionError: No actual ground under authored path station
+
+Error: script failed, file: '/home/runner/work/ro/ro/roblox-system/natural_world/native_panorama.py', exiting.
+
+Blender quit

@@ -1,0 +1,1370 @@
+{
+  "scope": "texture sampling resolution only; original source archive and material nodes retained",
+  "max_dimension": 2048,
+  "files": [
+    {
+      "name": "dead_tree_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "fef93a92d6815bc1573b7fa5212c57424ef5a68047ab289ad8771bf3edf85fe9",
+      "derived_sha256": "ada17724248495c8e18afc43a1d468ba98606f9bd5e9b4486b182575f9c1605a"
+    },
+    {
+      "name": "dead_tree_disp.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "9be068052e29d8ba4565e41197257d15d01394057df9c32ee8aa2776d9c1fe7f",
+      "derived_sha256": "c5cd8571b58a3e0a3d2c9c40d7e001f48eec92561d9685e2c6957182b75a7162"
+    },
+    {
+      "name": "dead_tree_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "fa3762098e92874082f25cecfe3ab3e3f90fa3396234449d327da083aae943eb",
+      "derived_sha256": "56ca335db9787eb608ae4ac587d6b359bdcab3ea7a650f122416fcad7a4e2bf6"
+    },
+    {
+      "name": "dead_tree_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "81dee1f8b0bbf4c902af481897a0d95446f9471ea11e7903b4f04d998d221a41",
+      "derived_sha256": "dc344df9761883e90d7ef0779d9f56b4c42f7af8a77fb1c60d64a4d385a42ab1"
+    },
+    {
+      "name": "dead_tree_tiled_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "73ab11bf93493503942c6277b259685edc25b97c88c9b5bef71cfe4e8063c567",
+      "derived_sha256": "9f5b094dd7b5e14d10828c221231abc59ee9db5c571cc63707f7623dcd49a2c0"
+    },
+    {
+      "name": "dead_tree_tiled_disp.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "c3787001c5eca62061bd1cbab9c77d071adbe62d00a44844620ca4089062c132",
+      "derived_sha256": "334d85d2d211e1797ca0e8d6ca210cfa80a438a863241343382e927db6ae9da3"
+    },
+    {
+      "name": "dead_tree_tiled_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "a563462ab242ea6c698787e70d2641186258bc9a1c941e57b7da2973319971e4",
+      "derived_sha256": "cff81dac12d735e62a30b2a8e2af00d7fd6566003d856c1ee42e5e8625921307"
+    },
+    {
+      "name": "dead_tree_tiled_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "f4c92ac3eabb6f3a19264021517e9dae163790d8e09949011ddd00b399695b2b",
+      "derived_sha256": "e1e0ca574f23e0063186693bdff1932bc04d042f028fc8c79d56a7a83ab72107"
+    },
+    {
+      "name": "dry_branches_medium_01_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "3709e767644369e8ebb2ebcde54abcd43d3a816c248dbb00764f70a88ef7c7d5",
+      "derived_sha256": "e8da3737f559c03507d5b43839f9ce907725db1e73c523bebc919a901eabb5d1"
+    },
+    {
+      "name": "dry_branches_medium_01_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "52fcfca3d7db702b3b425a8b247e857378cffcce892e3ef7d1eb5ea311a336f7",
+      "derived_sha256": "1f708b05a5a09c41a2db3aebcd8d62713f46f76f7978a0c1214f613c0e075f07"
+    },
+    {
+      "name": "dry_branches_medium_01_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "3fc0d30ed7c38708fe45fc96f5f169926e64d9c46f09b3d1c27e42a93d901966",
+      "derived_sha256": "26d3822754b8a4770284a466f39f9476175eb6cf192f548827f49e10d221e596"
+    },
+    {
+      "name": "evening_road_01_puresky_8k.exr",
+      "kind": "original HDRI",
+      "source_sha256": "e57654257584cf93f7de0037f4a591ec05cec4c8c8381ff5203ab0c0b0751fb5",
+      "derived_sha256": "e57654257584cf93f7de0037f4a591ec05cec4c8c8381ff5203ab0c0b0751fb5"
+    },
+    {
+      "name": "fern_02_alpha.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "50dd262282e9787ae8abf4475b5d2071df8a88f5242f480602a0672347bd7ff9",
+      "derived_sha256": "aaa7c2331e4d524d0458c29c153ed246fb39e5c7ce0344227f62de4255ba8bcc"
+    },
+    {
+      "name": "fern_02_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "dc7431dfa4f51bd286890e491340a78e8489d2ccfe0108041b56b4db924a7451",
+      "derived_sha256": "fc47868b9018b0042f1793e6a4f9350d7496d51be09f74b3832c6473d9edd7b3"
+    },
+    {
+      "name": "fern_02_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "a67f2742adba0ce2358823e73b7514a1dde04c950fe38f3637e660d3f750b308",
+      "derived_sha256": "457ede7e80c25abc42c5b695db7488012b3b46934efecd0bf6a3cfb399400fcb"
+    },
+    {
+      "name": "fern_02_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "b750260425f3b8f3fbb2b3ea0736017cb3c77e21777ea5f05c5cce6a6164e1b3",
+      "derived_sha256": "00ae4c2cb7715a33b6d1ef0a78237290bc4331f5e5ab3d9e4957f25feb9dfa63"
+    },
+    {
+      "name": "fir_bark_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "e84609c8d62e2ef4ab35247ee42b4bb69089aa3a6c1758a36ee0faf3770f4295",
+      "derived_sha256": "bcac8eb7d0d064cd91c8721a2b085bd7ca7dc9e1406ec3a4b51f5c2f3a0e6ac2"
+    },
+    {
+      "name": "fir_bark_disp.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "3592dc8852faf1db8addcf829234b18564b30e97ce21d19a3796e038378fb9c1",
+      "derived_sha256": "f672134ed99884c5430b025f1dcbda66db29e831b2b35366c39ccff7b572d296"
+    },
+    {
+      "name": "fir_bark_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "b40683161ff13e1f1c3d6960882a62b2f864863701617b7df623cec846bc0dc0",
+      "derived_sha256": "9eb541e0062511667c3a7d5e8c8b5af8801fb1d7937d34c2227625f27701e069"
+    },
+    {
+      "name": "fir_bark_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "96453b31b4755c7731a3e7f36c3a6c54248a9037e5cb4598f8dd4585d4eade7a",
+      "derived_sha256": "c9a211616dbdce19e25b13794764c36cf13ad54e8a7c259ad780aa98b7e586e4"
+    },
+    {
+      "name": "fir_trunk_01_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "a3b59ab3886a43603c0800bbf29d328e720871c5ad34793aa93223213ac8cbd2",
+      "derived_sha256": "d57c69d289a729581d34e01b400b8e1c019f40654bc94a4732595a12917884ba"
+    },
+    {
+      "name": "fir_trunk_01_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "e6502a44704a9457a3d0017ee06f6a15eee4444a86e7e5bca7fbed456b619b13",
+      "derived_sha256": "24622231c7cb61f1043317310569c9787f6ae47a7e2b5e2eb9e2852889c3ea1a"
+    },
+    {
+      "name": "fir_trunk_01_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "c3cc508b2733348676b0179f13366a3f3b7d65692ffc69b82601a40ea7cda0a3",
+      "derived_sha256": "551ea773274d80ade52b9f31c836a980af5458c81918604bc2a52a48d0a43f83"
+    },
+    {
+      "name": "fir_trunk_03_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "e39ec4dbef894eb0d27294af0f3cfb64d1cb8725f9dc495d6a99a15f01d2df47",
+      "derived_sha256": "ff33dd01d20d1e95fe180d62b02a78061bbdef74d88cd92fef45fedce0b25118"
+    },
+    {
+      "name": "fir_trunk_03_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "6c2013b2a3aeed9c95176f5c23e7f808dd513889062472882234f641f14269e5",
+      "derived_sha256": "520ac73e2422ff3de50c2c5cbcf1cccc1666ce1b0a015164d4bcdaa887ec8d86"
+    },
+    {
+      "name": "fir_trunk_03_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "bd3c8c3090252e8106658170c5025074d34bd20c852e840f7b99bce1c4359f9e",
+      "derived_sha256": "973927acd58e968632159f2f01cafa6de663424b5d0893f2e2a3878321d537a8"
+    },
+    {
+      "name": "fir_twig_alpha.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "0333a4b43672fb6d9fec95358fde9fd1d73b96a1bd270734c7284695bb96e81d",
+      "derived_sha256": "3552e84fc22d5faa4bf71783706c69d769ea564c783e0e55d0d394f1bfdcde3e"
+    },
+    {
+      "name": "fir_twig_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "d65405869494eb2fcb220f8668e03d3b1fc6644e6aab8c41e19c398f364cfb9d",
+      "derived_sha256": "a02af0ff68a3303a6380919fe6064af504cd5e33b154dab4f262e38830ce6187"
+    },
+    {
+      "name": "fir_twig_mask01.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "f78187695385cdfd0d350f7c6f47cde7cd68754ad9f59c51d78fa7655ca01e28",
+      "derived_sha256": "6b177e71195b8580f1ef5d0bdb6dfb60123ca1669bd39c33a0f5357dba5ddc1f"
+    },
+    {
+      "name": "fir_twig_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "5edb618579c0f4382c363b227658bb24a48f4477a83c195ebc0312629508094d",
+      "derived_sha256": "45eddd02a71b3f06cf32e2a2629f7e69f18ff9a47946d18a9f7c86ee9ff2af7b"
+    },
+    {
+      "name": "fir_twig_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "716d10a74752c594b4055e708969dd06bb629146e1fa64aaa93f34d0d7fdb41a",
+      "derived_sha256": "47af6943e22c3bd000773cb1c64c2315b26d926fcb508964e80f69bb59000631"
+    },
+    {
+      "name": "forest_ground_04_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "513e883ddbc02560a3c1f14bc371b4bf08bfde1c7359c80acae585484b53306a",
+      "derived_sha256": "c189d2a410c29f5c21276955ce1a30cd24148503a6baa0443382d24c70de73e1"
+    },
+    {
+      "name": "forest_ground_04_disp.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "190bdb770451274bf6a1307994c40034b2b76f22c5ff17746f5b9c75d64d63df",
+      "derived_sha256": "b2648291baa3daf708c86c4dd75c78b264d1d82a823c21fea5df2e9861e9384d"
+    },
+    {
+      "name": "forest_ground_04_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "ae4eabed90f201ce809df53cc534b0539a7bbba51c5253cd9ec3f5b5df274a2c",
+      "derived_sha256": "a601723d1c38cfd88e5aba5a91e37d6133d65e4b5e31a8df9bb3b3d0647e0f1a"
+    },
+    {
+      "name": "forest_ground_04_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "L",
+      "source_sha256": "0374e3d76340097e66e6579f513329a5e183775a5b1376d4b773ac9a0c097213",
+      "derived_sha256": "fae02c19002a6f9609ec26d4ddc0591f92e8b8b53167aa3907798a2da379a264"
+    },
+    {
+      "name": "forest_leaves_04_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "08dd99205c44e6bcd61cda072b2524b97f5c445ff428f42fbd78463368d6900a",
+      "derived_sha256": "61362156cb854f1cbe7084c68d75cf9125db8d924739fedd65355251835dc619"
+    },
+    {
+      "name": "forest_leaves_04_disp.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "3e0a069f1438b66b31485f39d7142b193b5a7afd2fa09a54893d2d9a3f8ec7f5",
+      "derived_sha256": "5994bc73faee5cc70f9d5737ad8d2baf5740c1a23fb396d967828e4d2e38ef48"
+    },
+    {
+      "name": "forest_leaves_04_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "892cefc697aab39e301f8266bd14e115566c571492bbe7e150b9f0bc7d4b1506",
+      "derived_sha256": "1a50b1006b010e5c31980ec23943b157ef03facc94e5c16eee0a9ef91fb8fb9f"
+    },
+    {
+      "name": "forest_leaves_04_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "0e12b901172bc01c615b7c4ff8904b1a82599298f4e81f0859bdf9c10cf377bf",
+      "derived_sha256": "a2ac8d8fccb61f7e4a02da222e815b6f4417aa7782829db8a2831a2805aaa4a8"
+    },
+    {
+      "name": "grass_medium_01_alpha.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "d78b5c4c99dde0b1fa4af08a7071fbe91ef0e49f0951715e66f28353c5869cc7",
+      "derived_sha256": "a7f1b3d8e3a71b8fbcae45240b1d81dde4c290fd6a37781103ae8295cfc5b175"
+    },
+    {
+      "name": "grass_medium_01_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "3fcc0424242f27aa4072c91f82b2689e7c3514a08a387e34a0b99a670dbf3b3c",
+      "derived_sha256": "b77fed645bc4fb8995cf4164597e2e920216e586a2888bfc45af883223c6d074"
+    },
+    {
+      "name": "grass_medium_01_dry_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "7d838c2df9a1e41bf130654c3d5421d3324e88df013c2453a72d4a0380d9e7d5",
+      "derived_sha256": "5fb00fdcfcfb2dd149442e5aefd935412bc76f6c213329861390ac1321c510bb"
+    },
+    {
+      "name": "grass_medium_01_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "60a3ea296866874cb652323e05d5b87ae5ff23b33a5a259aefc5f1a68429159c",
+      "derived_sha256": "edd9c15a047e1c3ee599facfc39b66574af57829781f491d8f12f3e31a1c45c5"
+    },
+    {
+      "name": "grass_medium_01_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "a84425fb4b6acc8569be390241ad95007370513192957e42645e1a324c49e0cd",
+      "derived_sha256": "e3a69b54912267f7bf654c7144cf963527b0efce290bcbead89d249f76460a08"
+    },
+    {
+      "name": "montaigle_ruins_01_diff.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "d6c341c6eb94456bf6dc37f244b41ae36693d81c1b305b232dee1ec6fd290800",
+      "derived_sha256": "88ba9964ceb21bdd27c560dbef9b4e177961cea9cab4606a94201d56d90b61cd"
+    },
+    {
+      "name": "montaigle_ruins_01_nor_gl.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "0d11dba3d25a25080372a92750d086b6e9c71e469dabc59da2c5ffff542586bf",
+      "derived_sha256": "ed984b1af4827fcd6ccb3bf4218168e418990f5f2ee5355f23c531a24aab8beb"
+    },
+    {
+      "name": "montaigle_ruins_01_rough.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "L",
+      "source_sha256": "447569a3fd89eecfba09f4bc006992340d7cb72638efc052accb7eff442222a2",
+      "derived_sha256": "13b25632f992bbc3520a091e0a71cf725abf3eaa481cfe7e61c29d2691205c18"
+    },
+    {
+      "name": "montaigle_ruins_02_diff.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "619ce352055f9fc66aea9459852381237d733c26aa608615667082cca03664bf",
+      "derived_sha256": "656feb4410c11be4d89e3bc031a71959dddfbc4d179721366a169e964691debd"
+    },
+    {
+      "name": "montaigle_ruins_02_nor_gl.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "6b0063159e5568fd5f655a79de9285f624da00991d23e238719a1e73c4036a71",
+      "derived_sha256": "7be8aacf57f3aea08dc4b2e8118617fa94ee303e8aa2174c2a9dcb921d29a981"
+    },
+    {
+      "name": "montaigle_ruins_02_rough.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "L",
+      "source_sha256": "4cbc096fd627e76765c8ac32e28450e6d11bc95f2db60aa60b31af78de614830",
+      "derived_sha256": "eb4782aa57b9950ef4711933feca8ee60e8b93b2bf58778ab81ec3f6cf69d20f"
+    },
+    {
+      "name": "montaigle_ruins_03_diff.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "b59ce9cb205a610cc44343734a06650d96893f7fa81332d386b0a7ca22fec113",
+      "derived_sha256": "5ec2dfc48cc6c6a4255eade9fda1e0674da2caccea3e0cbc1288ace33a9947eb"
+    },
+    {
+      "name": "montaigle_ruins_03_nor_gl.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "cdcc429fabeb491db9778d852c8fac38f6b1e630ee8105cf0f5769e25f2c55a0",
+      "derived_sha256": "e5b3c9ca11c767a17cb40046fe0457dd115878c247806de64dc0caebc3ec9508"
+    },
+    {
+      "name": "montaigle_ruins_03_rough.jpg",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "L",
+      "source_sha256": "2cf54ae16e3d1b734d2f38c339162b1bccaa415667a9775a9af714c5a494cb7d",
+      "derived_sha256": "ad96b02cf468ce0c52ec21ffaa80dc842e7ad530b849ff3d8645f7212ad43d64"
+    },
+    {
+      "name": "moss_diff.png",
+      "source_size": [
+        3854,
+        4096
+      ],
+      "derived_size": [
+        1927,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "c27d46fb3ad43de2660a7746551f0853d11b71c630f709d9dfa410685bc57609",
+      "derived_sha256": "93829122c156e46d482ccd05c588eb6ac83a61216d5aa6cb45667b8c9ff6fb4c"
+    },
+    {
+      "name": "moss_mask.png",
+      "source_size": [
+        3854,
+        4096
+      ],
+      "derived_size": [
+        1927,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "a055b59617129075699cd08b255fa28469391bc6a7db70052da49a2f2249e5f2",
+      "derived_sha256": "f6d66f592c1baa6162fbc2ed1df4265415d2513b66b0ee30bbe57273c5822d2a"
+    },
+    {
+      "name": "moss_rough.png",
+      "source_size": [
+        3854,
+        4096
+      ],
+      "derived_size": [
+        1927,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "d40a9d43e3b56233d3ff6bf4e3fd6a3113e5acf424dd518d650e2711ee608b0f",
+      "derived_sha256": "4510e1a6de090c4827de689cb4c05ae54c785b23358d0aea4759520a2489b0e1"
+    },
+    {
+      "name": "pine_bark_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "899aa3f47cbd08b74eeab5a8560bc4ae4188add9826f87675837758410712efb",
+      "derived_sha256": "045b3c4fcbcff9bad43d8c5fbe5c2ce4326b20467ab12d4308db5e3807aec302"
+    },
+    {
+      "name": "pine_bark_disp.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "03b47f072222af15cb1b82489cb3974b281928edac81e11b335da8de65229caf",
+      "derived_sha256": "11a556dcaab8a44d434f15e316fb9286533960a675ede2f7bb966cd661e99480"
+    },
+    {
+      "name": "pine_bark_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "531e4ed9838dccd1b80c5f94285ffd6b5195f045dd4e24ff98f6421489b26c21",
+      "derived_sha256": "de565c6514fc882af7236bcc0c8ea72db684119476433fb6411b313b8235459b"
+    },
+    {
+      "name": "pine_bark_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "5133f3894c310cc3d5558f3ab9074085dc3be71f658f1ddc3aa0b8d4c238f41c",
+      "derived_sha256": "c37181758ab078d96912553fa6a740836b5fb3613d2afe12956d8322d3c830fa"
+    },
+    {
+      "name": "pine_cover_01_diffuse.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "b59e1d31fa805733ec7e658fefcda73137fc98f4d4e2ab1fd756cfe599fecb69",
+      "derived_sha256": "aab862661ce183095491dadb37df24c9b80d5326f3a18fe9f29791af84f3c76d"
+    },
+    {
+      "name": "pine_cover_01_diffuse_normal.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "0c8f12a94256920a9da28b7b2374101ce0a7df357dac3caa428dc0cce57e4f2f",
+      "derived_sha256": "527d05723cefc2c595e3aa29b705dce9643d3b1db478a38b440c800f00b05f97"
+    },
+    {
+      "name": "pine_cover_01_mask.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "7faf6b7f7ccd4e09d0be9aea5adaf9aaa7a53e379149fd33d67fe24bbda1c7ca",
+      "derived_sha256": "7df91df32c3aa8ea505d02eebeb19075c71bde3d1fe9a75a6c2508b5b7d2c8c1"
+    },
+    {
+      "name": "pine_cover_01_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "ecf5f2e37ac9e4f008a5ef9ceac72c5406ccf0f03b305f57e3d1e277c6da2b93",
+      "derived_sha256": "9e6a69c66a01b8ad1180ee2e36f482f4de1b424a74f8d063c85f66de79933cd5"
+    },
+    {
+      "name": "pine_trunk_01_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "06289ca7af2a9403afaba0f4b7678bc33321486455d1e34296ab714c824c01ba",
+      "derived_sha256": "c20c5d383b16a5cd09a11088ab68d624d178240a2a74ea4eae6bad484484d77f"
+    },
+    {
+      "name": "pine_trunk_01_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "15c59d0681a098a050433ebbcfe3f73aeed2cc87b4783c17aff7bf8d20b8050b",
+      "derived_sha256": "7e2c2a77bfc8541a333bb8907966b57288b3d92f9d21b648a536aad4944ee5f7"
+    },
+    {
+      "name": "pine_trunk_01_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "d25177dd8c447d960f9503370302f1ffcdb8d6668c8f07b8b4ccff6f05ce7e8d",
+      "derived_sha256": "2ba31253d4324087821697878f5cd72037d73585ec1241c1803fae3f8b9a231a"
+    },
+    {
+      "name": "pine_trunk_02_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "a3b59ab3886a43603c0800bbf29d328e720871c5ad34793aa93223213ac8cbd2",
+      "derived_sha256": "d57c69d289a729581d34e01b400b8e1c019f40654bc94a4732595a12917884ba"
+    },
+    {
+      "name": "pine_trunk_02_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "e6502a44704a9457a3d0017ee06f6a15eee4444a86e7e5bca7fbed456b619b13",
+      "derived_sha256": "24622231c7cb61f1043317310569c9787f6ae47a7e2b5e2eb9e2852889c3ea1a"
+    },
+    {
+      "name": "pine_trunk_02_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "c3cc508b2733348676b0179f13366a3f3b7d65692ffc69b82601a40ea7cda0a3",
+      "derived_sha256": "551ea773274d80ade52b9f31c836a980af5458c81918604bc2a52a48d0a43f83"
+    },
+    {
+      "name": "pine_trunk_03_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "e39ec4dbef894eb0d27294af0f3cfb64d1cb8725f9dc495d6a99a15f01d2df47",
+      "derived_sha256": "ff33dd01d20d1e95fe180d62b02a78061bbdef74d88cd92fef45fedce0b25118"
+    },
+    {
+      "name": "pine_trunk_03_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "6c2013b2a3aeed9c95176f5c23e7f808dd513889062472882234f641f14269e5",
+      "derived_sha256": "520ac73e2422ff3de50c2c5cbcf1cccc1666ce1b0a015164d4bcdaa887ec8d86"
+    },
+    {
+      "name": "pine_trunk_03_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "bd3c8c3090252e8106658170c5025074d34bd20c852e840f7b99bce1c4359f9e",
+      "derived_sha256": "973927acd58e968632159f2f01cafa6de663424b5d0893f2e2a3878321d537a8"
+    },
+    {
+      "name": "pine_twig_alpha.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "3f7a726f4b9d733de6be7884053726be28771e08e2148de14f9500c1415fd667",
+      "derived_sha256": "9e0cb21548284f4a4e36aa09246c0fad4d7585d73e4b94c9eb1c04f912b30a15"
+    },
+    {
+      "name": "pine_twig_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "e79ab68ede42e8f39d068760ed18ceacb5fcf2ea8e725884de796e33dc555b87",
+      "derived_sha256": "94401b21b5105fb401666203ce2e3b9ca1ad2bd7d8946e1e833063197ce6e664"
+    },
+    {
+      "name": "pine_twig_mask.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "4e7adcfd1196c88652264be2facc2fb8b33f250f894e6d005b84d9cf3f9f32bf",
+      "derived_sha256": "6f670aed0b60d3cda59388a8a1392fecef04763dd4f84300232e2fbe01f191e0"
+    },
+    {
+      "name": "pine_twig_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "6c64d9db99796de65f8c1563050e194285b23b16f32159742d0ddc9fb824371d",
+      "derived_sha256": "3f0366af5a4061b3f9d2f065bd53ab3af855feb5d960314760a3e38148571bf9"
+    },
+    {
+      "name": "pine_twig_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "3dfc9ab97406ca7e80658c74d61f493da4ae8d75696de4f9c57acd07fcaae5b2",
+      "derived_sha256": "114007ce0adaf6838ac9764f5d85e6a61c21df9ab604b0febcac7144db6a8134"
+    },
+    {
+      "name": "rock_moss_set_01_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "4059b26e8522956491dec01aed070a5bf5328796db63be5f7375753da1d9a973",
+      "derived_sha256": "ab06febd5b8c1195f34b6eaf436e269d1838f7811998ab1619f583eae308e4ed"
+    },
+    {
+      "name": "rock_moss_set_01_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "47967d5b37cbedd3dafc6605066b11d2ced8fbc0f50550b9e51aac9e77c62ee5",
+      "derived_sha256": "7fc50753cdc6507e0089e6fe18b1db2e5d7ee71db86a0d1da87fd996315fc24f"
+    },
+    {
+      "name": "rock_moss_set_01_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "d0f04398620a89f44d366011f333a037a7c919c1fe21a1e9e81da2601b73e658",
+      "derived_sha256": "ed123d9290ae86f95da28e3625fe8cf53560072b31f46bcc4d1f45d85abcc5ce"
+    },
+    {
+      "name": "rock_moss_set_02_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "035ed243091f021d7b6f879204b3b1d1dc1f363bd77a84612df366ec455ecc34",
+      "derived_sha256": "806360ca253c5cf48d8648cae1167b067f32b03a3c1fc73d8a14ac20005577f3"
+    },
+    {
+      "name": "rock_moss_set_02_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "94cd62a2ff9d2499ef9b1025e02d611dbe403308a574251147db1efa4c1f3101",
+      "derived_sha256": "7aa50d811dd6c05669cba14ce3ec07fabd6cf336a979fee4e2449f2072e1b2ef"
+    },
+    {
+      "name": "rock_moss_set_02_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "L",
+      "source_sha256": "45a2675c5864c61045ca0701362b558c876282bf9d38458981212c409d589e40",
+      "derived_sha256": "4c4cdb7444aae9101cff3bc83a4b47733f75d07d011996f7c5db6fcbae2aa5d8"
+    },
+    {
+      "name": "rocky_trail_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "c779752f68a6d5dd4930b4036f6c4ceef679c86870f921652523967b9d1a460c",
+      "derived_sha256": "0cc220061016fa04f3a4ff36001f7fe39128559c6cb06458d398523e5529a85a"
+    },
+    {
+      "name": "rocky_trail_disp.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "ba0117dce6f0c651b40f3ff6d855fab91d6c00a23dd3456a45b284453860679a",
+      "derived_sha256": "5b3ce88f10529679d5eadc95e13ffb22110aca99ccd315721393b61d42a288cc"
+    },
+    {
+      "name": "rocky_trail_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "b176d423b2f61d013869d2d928b466f0a4e500430770db806768fbcb6003b9ef",
+      "derived_sha256": "176c6f9e2c0fc4d185a9a274b19f1031cbad0789b5621f72b908dee7a241716e"
+    },
+    {
+      "name": "rocky_trail_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "I;16",
+      "source_sha256": "cab941c520fb7d281c0e4fbc7b58eb7e9b1187dd95f533bbfdf133adbe80771d",
+      "derived_sha256": "6a5d3e357faad2b10e584398524d791bccc54307c1e380c5a4e219dbdcc856f4"
+    },
+    {
+      "name": "tree_roots_01_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "5d22a2e3d18cd323fd42e29228ecace743f44036766e417fd52b5e962289381e",
+      "derived_sha256": "7dd4aab34107ae9a513f9e1e9dab1512aa97a8e2649bea8c7fcfd0a6950b42c7"
+    },
+    {
+      "name": "tree_roots_01_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "c5922c2b747a0addcacad9cf1a3e31f9289c10dc5de8247eb183b818329fa790",
+      "derived_sha256": "7f53e428bb45f6b466bee1a5194ce75a773689131793188b6782f60d4565cebe"
+    },
+    {
+      "name": "tree_roots_01_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "5cee4e4b247a5940afdd03406a6d421cb20541a00127fed3a674b537822e2e96",
+      "derived_sha256": "c46afbe2b4608fe27b86a7ea2ac30753e196e75f5c6f54f78d9d294c7f9a4f7b"
+    },
+    {
+      "name": "tree_roots_02_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "c3e6efea4dc4a4a599adaa00f6067be422110179b312f3b63fe43fcb93697a2e",
+      "derived_sha256": "ec4cb6150d823708d433eedc9ef9461a59ac29ed8535bd303f8ebe56ac8f1322"
+    },
+    {
+      "name": "tree_roots_02_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "28800bfc8e989f0d9c0b4b0f7187ffc7902242b7be14a37d8b435e1deb239126",
+      "derived_sha256": "5699f5915ac82db1b1191eabd78cb6c27a0b3aa6d08658c104bd0ba4c79c96fe"
+    },
+    {
+      "name": "tree_roots_02_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "9f3ea5088e6ed734e0323369cbfe8574632123928ded9a6b447e322f04728c96",
+      "derived_sha256": "47443421d9d7f40e4d09138a7cff6c7b3aeb8187f65c9bea270db1e32c2b8321"
+    },
+    {
+      "name": "tree_trunk_diff.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "9d76732eeb592903513fdae1fab1dd6dc4ae753430a414b6004aa899ef26cbc9",
+      "derived_sha256": "867dbe2f0d6eb331bc484bf96b0ffab63a6c32282355441fb1c5708c1aee4525"
+    },
+    {
+      "name": "tree_trunk_disp.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "c6b4b55971c72285f16737b52def19e925c887d07f9a7d43e1ab164c003d365e",
+      "derived_sha256": "38b9b25d7294d195bb115316b36dac70a801f813846ea4de80107d52f1e44757"
+    },
+    {
+      "name": "tree_trunk_nor_gl.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGBA",
+      "source_sha256": "9aee3940e42fba2d17c9c80a34865b9402c52d8344d1d0f74994d2aeb6f51026",
+      "derived_sha256": "aacce7ae631fa4dcaf99c29bd2c0e6ae6bf063bab93db7b6c9d2ab2938766fd6"
+    },
+    {
+      "name": "tree_trunk_rough.png",
+      "source_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "source_mode": "RGB",
+      "source_sha256": "b8b9d35e0a7617c97cb07740820b3c3433f87d6397722105a76719ea567f4a52",
+      "derived_sha256": "e59776d84a0148e3404f1f45af2c68e9fb86d2b2ef6d5516b97e516ecef71def"
+    }
+  ]
+}
