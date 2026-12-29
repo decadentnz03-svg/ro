@@ -1,0 +1,210 @@
+{
+  "scope": "environment-only, NOT episode authorization",
+  "pass": true,
+  "errors": [],
+  "metrics": {
+    "physical_prop_provenance_world": {
+      "sources": 18,
+      "scans": 12,
+      "observed_geometry": 124,
+      "verified_physical_prop_meshes": 20,
+      "physical_items": 18
+    },
+    "world_places": {
+      "H01_outdoor": {
+        "panoramas": 5,
+        "visible_features": [
+          "building",
+          "horizon",
+          "path",
+          "terrain",
+          "vegetation"
+        ],
+        "azimuths": [
+          90.0,
+          103.9,
+          140.6,
+          270.0,
+          355.8
+        ],
+        "views": [
+          {
+            "id": "P01",
+            "visible_roles": [
+              "building",
+              "path",
+              "terrain",
+              "vegetation"
+            ],
+            "non_ground_coverage": 0.3868,
+            "far_context_coverage": 0.3868,
+            "depth_span_studs": 48.699,
+            "far_objects": 11
+          },
+          {
+            "id": "P02",
+            "visible_roles": [
+              "building",
+              "horizon",
+              "path",
+              "terrain",
+              "vegetation"
+            ],
+            "non_ground_coverage": 0.7204,
+            "far_context_coverage": 0.5993,
+            "depth_span_studs": 182.962,
+            "far_objects": 9
+          },
+          {
+            "id": "P03",
+            "visible_roles": [
+              "building",
+              "terrain",
+              "vegetation"
+            ],
+            "non_ground_coverage": 0.3571,
+            "far_context_coverage": 0.3571,
+            "depth_span_studs": 43.852,
+            "far_objects": 4
+          },
+          {
+            "id": "P04",
+            "visible_roles": [
+              "building",
+              "path",
+              "terrain",
+              "vegetation"
+            ],
+            "non_ground_coverage": 0.3343,
+            "far_context_coverage": 0.3343,
+            "depth_span_studs": 41.84,
+            "far_objects": 2
+          },
+          {
+            "id": "P05",
+            "visible_roles": [
+              "building",
+              "path",
+              "terrain"
+            ],
+            "non_ground_coverage": 0.8143,
+            "far_context_coverage": 0.8143,
+            "depth_span_studs": 29.106,
+            "far_objects": 7
+          }
+        ]
+      },
+      "H01_interior": {
+        "panoramas": 7,
+        "visible_features": [
+          "exit",
+          "floor",
+          "interior",
+          "path",
+          "prop"
+        ],
+        "azimuths": [
+          56.9,
+          77.3,
+          137.5,
+          140.8,
+          153.5,
+          214.2,
+          299.0
+        ],
+        "views": [
+          {
+            "id": "I01",
+            "visible_roles": [
+              "floor",
+              "interior",
+              "path",
+              "prop"
+            ],
+            "non_ground_coverage": 0.9861,
+            "far_context_coverage": 0.0,
+            "depth_span_studs": 9.318,
+            "far_objects": 0
+          },
+          {
+            "id": "I02",
+            "visible_roles": [
+              "floor",
+              "interior",
+              "path",
+              "prop"
+            ],
+            "non_ground_coverage": 0.77,
+            "far_context_coverage": 0.0,
+            "depth_span_studs": 9.967,
+            "far_objects": 0
+          },
+          {
+            "id": "I03",
+            "visible_roles": [
+              "floor",
+              "interior",
+              "prop"
+            ],
+            "non_ground_coverage": 0.9936,
+            "far_context_coverage": 0.0,
+            "depth_span_studs": 5.97,
+            "far_objects": 0
+          },
+          {
+            "id": "I04",
+            "visible_roles": [
+              "exit",
+              "floor",
+              "interior",
+              "prop"
+            ],
+            "non_ground_coverage": 0.9432,
+            "far_context_coverage": 0.0,
+            "depth_span_studs": 9.924,
+            "far_objects": 0
+          },
+          {
+            "id": "I05",
+            "visible_roles": [
+              "floor",
+              "interior",
+              "path",
+              "prop"
+            ],
+            "non_ground_coverage": 0.7739,
+            "far_context_coverage": 0.0,
+            "depth_span_studs": 16.665,
+            "far_objects": 0
+          },
+          {
+            "id": "I06",
+            "visible_roles": [
+              "floor",
+              "interior",
+              "prop"
+            ],
+            "non_ground_coverage": 0.7554,
+            "far_context_coverage": 0.0,
+            "depth_span_studs": 4.896,
+            "far_objects": 0
+          },
+          {
+            "id": "I07",
+            "visible_roles": [
+              "floor",
+              "interior",
+              "path",
+              "prop"
+            ],
+            "non_ground_coverage": 0.9764,
+            "far_context_coverage": 0.0,
+            "depth_span_studs": 8.114,
+            "far_objects": 0
+          }
+        ]
+      }
+    }
+  },
+  "used_reviewed_exceptions": []
+}

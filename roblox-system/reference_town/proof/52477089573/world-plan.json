@@ -1,0 +1,2655 @@
+{
+  "version": "cinematic-gate/1.1",
+  "avatar_height_units": 1.85,
+  "fps": 24,
+  "frames": 12,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "places": [
+    {
+      "id": "H01_outdoor",
+      "family": "reference_house_plot",
+      "mood": "bright game daylight and dusk check",
+      "layout": [
+        {
+          "object": "H01_terrain",
+          "role": "terrain",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_terrain"
+        },
+        {
+          "object": "H01_entry_walk",
+          "role": "path",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_entry_walk"
+        },
+        {
+          "object": "H01_entry_path_link",
+          "role": "path",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_entry_path_link"
+        },
+        {
+          "object": "H01_sidewalk",
+          "role": "path",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_sidewalk"
+        },
+        {
+          "object": "H01_road",
+          "role": "path",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_road"
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_front_wall"
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_back_wall"
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_west_wall"
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_east_wall"
+        },
+        {
+          "object": "H01_gable_front",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_gable_front"
+        },
+        {
+          "object": "H01_gable_back",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_gable_back"
+        },
+        {
+          "object": "H01_foundation",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_foundation"
+        },
+        {
+          "object": "H01_roof_panel_1_03",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_roof_panel_1_03"
+        },
+        {
+          "object": "H01_roof_panel_-1_03",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_roof_panel_-1_03"
+        },
+        {
+          "object": "H01_ridge_north",
+          "role": "horizon",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_ridge_north"
+        },
+        {
+          "object": "H01_ridge_east",
+          "role": "horizon",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_ridge_east"
+        },
+        {
+          "object": "H01_ridge_south",
+          "role": "horizon",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_ridge_south"
+        },
+        {
+          "object": "H01_ridge_west",
+          "role": "horizon",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_ridge_west"
+        },
+        {
+          "object": "H01_lime_A_canopy",
+          "role": "vegetation",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_lime_A_canopy"
+        },
+        {
+          "object": "H01_teal_B_canopy",
+          "role": "vegetation",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_teal_B_canopy"
+        },
+        {
+          "object": "H01_lime_C_canopy",
+          "role": "vegetation",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_lime_C_canopy"
+        },
+        {
+          "object": "H01_teal_D_canopy",
+          "role": "vegetation",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_teal_D_canopy"
+        },
+        {
+          "object": "H01_front_left_glazing",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_front_left_glazing"
+        },
+        {
+          "object": "H01_front_right_glazing",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_front_right_glazing"
+        },
+        {
+          "object": "H01_entry_open_panel",
+          "role": "building",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_entry_open_panel"
+        },
+        {
+          "object": "H01_walkway_streetlight__Streetlight_Single",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/modularstreets.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_streetlight_single:Streetlight_Single"
+        }
+      ],
+      "zones": [
+        {
+          "id": "street",
+          "purpose": "sidewalk and front street approach",
+          "anchor_object": "H01_anchor_sidewalk"
+        },
+        {
+          "id": "entry",
+          "purpose": "raised entrance and connected surrounding yard",
+          "anchor_object": "H01_anchor_entry"
+        }
+      ],
+      "ground_objects": [
+        "H01_terrain",
+        "H01_road",
+        "H01_sidewalk",
+        "H01_entry_walk",
+        "H01_porch_landing",
+        "H01_porch_step"
+      ],
+      "environment": {
+        "kind": "outdoor",
+        "biome": "bright suburban grass and tiered conifer/deciduous foothills",
+        "terrain_reason": "actual authored one house plot with connected pedestrian path, road and green terrain to mountainous wooded backdrop",
+        "water_reason": "H01 house module only; neighborhood river/water is later town-wide geography phase",
+        "required_features": [
+          "terrain",
+          "horizon",
+          "vegetation",
+          "path"
+        ],
+        "connections": [
+          {
+            "from": "street",
+            "to": "entry",
+            "object": "H01_entry_path_link"
+          }
+        ],
+        "panoramas": [
+          {
+            "id": "P01",
+            "frame": 1,
+            "zone": "street",
+            "eye": [
+              0,
+              -14.2,
+              1.8
+            ],
+            "target": [
+              0,
+              -2.8,
+              2.4
+            ],
+            "fov": 68,
+            "why": "full front human-scale original house and approach, visible roof/entry and landscape"
+          },
+          {
+            "id": "P02",
+            "frame": 2,
+            "zone": "entry",
+            "eye": [
+              8.9,
+              -9.0,
+              1.8
+            ],
+            "target": [
+              0,
+              -1.7,
+              2.35
+            ],
+            "fov": 68,
+            "why": "three-quarter side showing cyan panel slopes and deep wall window geometry"
+          },
+          {
+            "id": "P03",
+            "frame": 3,
+            "zone": "entry",
+            "eye": [
+              0,
+              13.2,
+              1.83
+            ],
+            "target": [
+              0,
+              2.2,
+              2.35
+            ],
+            "fov": 66,
+            "why": "rear elevation and actual bedroom/bath openings, surrounding wooded horizon"
+          },
+          {
+            "id": "P04",
+            "frame": 4,
+            "zone": "street",
+            "eye": [
+              -13.7,
+              1.0,
+              1.8
+            ],
+            "target": [
+              0,
+              0,
+              2.35
+            ],
+            "fov": 68,
+            "why": "opposite long wall, roof seams, real yard connections and distant tree canopy"
+          },
+          {
+            "id": "P05",
+            "frame": 5,
+            "zone": "entry",
+            "eye": [
+              1.2,
+              -9.6,
+              1.78
+            ],
+            "target": [
+              -0.12,
+              -4.25,
+              1.92
+            ],
+            "fov": 63,
+            "why": "dusk close approach showing actual warm window and lantern light, same architecture"
+          }
+        ],
+        "precedents": [
+          {
+            "id": "frontage",
+            "title": "Sacramento County residential orientation and streetside design",
+            "url": "https://landuse.saccounty.gov/spa/508-300-b/",
+            "observed_on": "2026-12-29",
+            "kind": "planning",
+            "decisions": [
+              {
+                "id": "entry-sequence",
+                "observation": "Front entries address public sidewalks through a clear landscaped transition.",
+                "design": "Actual sidewalk, front walkway and house entrance are connected with real ground and raised landing.",
+                "objects": [
+                  "H01_entry_path_link",
+                  "H01_front_wall"
+                ],
+                "zones": [
+                  "street",
+                  "entry"
+                ],
+                "connections": [
+                  {
+                    "from": "street",
+                    "to": "entry"
+                  }
+                ]
+              },
+              {
+                "id": "lawns-and-building",
+                "observation": "Active residential frontage and setbacks create a readable relationship from the street.",
+                "design": "One correctly scaled independent structural home, yard and mature canopy behind, not a row of duplicated town blocks.",
+                "objects": [
+                  "H01_terrain",
+                  "H01_front_wall",
+                  "H01_lime_A_canopy"
+                ],
+                "zones": [
+                  "street",
+                  "entry"
+                ],
+                "connections": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "H01_interior",
+      "family": "reference_house_rooms",
+      "mood": "bright game interior daylight and bedroom dusk view",
+      "layout": [
+        {
+          "object": "H01_hall_floor",
+          "role": "path",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_hall_floor"
+        },
+        {
+          "object": "H01_living_floor",
+          "role": "floor",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_living_floor"
+        },
+        {
+          "object": "H01_kitchen_floor",
+          "role": "floor",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_kitchen_floor"
+        },
+        {
+          "object": "H01_bedroom_floor",
+          "role": "floor",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_bedroom_floor"
+        },
+        {
+          "object": "H01_bath_floor",
+          "role": "floor",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_bath_floor"
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "interior",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_front_wall"
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "interior",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_west_wall"
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "interior",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_east_wall"
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "interior",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_back_wall"
+        },
+        {
+          "object": "H01_room_divider",
+          "role": "interior",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_room_divider"
+        },
+        {
+          "object": "H01_bath_partition",
+          "role": "interior",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_bath_partition"
+        },
+        {
+          "object": "H01_ceiling",
+          "role": "interior",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_ceiling"
+        },
+        {
+          "object": "H01_bed_access_open_panel",
+          "role": "exit",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_bed_access_open_panel"
+        },
+        {
+          "object": "H01_bath_access_open_panel",
+          "role": "exit",
+          "source_url": "https://github.com/decadentnz03-svg/ro/tree/roblox/reference-town-production/roblox-system/04_blender/scripts",
+          "license": "authored project",
+          "author": "In This Town original authored environment",
+          "asset_key": "authored:H01_bath_access_open_panel"
+        },
+        {
+          "object": "H01_living_sofa__Couch_Medium1",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_couch_medium1:Couch_Medium1"
+        },
+        {
+          "object": "H01_living_rug__Carpet_1",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_carpet_1:Carpet_1"
+        },
+        {
+          "object": "H01_living_table__Table",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatefurniture.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_table:Table"
+        },
+        {
+          "object": "H01_living_plant__Houseplant_1",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_houseplant_1:Houseplant_1"
+        },
+        {
+          "object": "H01_bed__Bed_Single",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_bed_single:Bed_Single"
+        },
+        {
+          "object": "H01_bedroom_rug__Carpet_Round",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_carpet_round:Carpet_Round"
+        },
+        {
+          "object": "H01_bedside__BottomDrawer",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatefurniture.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_nightstand:BottomDrawer"
+        },
+        {
+          "object": "H01_bedside__Nightstand",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatefurniture.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_nightstand:Nightstand"
+        },
+        {
+          "object": "H01_bedside__TopDrawer",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatefurniture.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_nightstand:TopDrawer"
+        },
+        {
+          "object": "H01_bedside_light__Light_Desk",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_light_desk:Light_Desk"
+        },
+        {
+          "object": "H01_bedroom_drawer__Drawer_1",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_drawer_1:Drawer_1"
+        },
+        {
+          "object": "H01_kitchen_sink__Kitchen_Sink",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_kitchen_sink:Kitchen_Sink"
+        },
+        {
+          "object": "H01_kitchen_oven__Kitchen_Oven",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_kitchen_oven:Kitchen_Oven"
+        },
+        {
+          "object": "H01_kitchen_fridge__Kitchen_Fridge",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_kitchen_fridge:Kitchen_Fridge"
+        },
+        {
+          "object": "H01_bath_sink__Bathroom_Sink",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_bathroom_sink:Bathroom_Sink"
+        },
+        {
+          "object": "H01_bath_toilet__Bathroom_Toilet",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_bathroom_toilet:Bathroom_Toilet"
+        },
+        {
+          "object": "H01_living_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_light_ceilingsingle:Light_CeilingSingle"
+        },
+        {
+          "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_light_ceilingsingle:Light_CeilingSingle"
+        },
+        {
+          "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+          "license": "CC0-1.0",
+          "author": "Quaternius",
+          "asset_key": "q_light_ceilingsingle:Light_CeilingSingle"
+        }
+      ],
+      "zones": [
+        {
+          "id": "common",
+          "purpose": "living and linked open kitchen",
+          "anchor_object": "H01_anchor_common"
+        },
+        {
+          "id": "bed_access",
+          "purpose": "entry to private sleeping room",
+          "anchor_object": "H01_anchor_bed_access"
+        },
+        {
+          "id": "bath_access",
+          "purpose": "entry to private bathroom",
+          "anchor_object": "H01_anchor_bath_access"
+        }
+      ],
+      "ground_objects": [
+        "H01_hall_floor",
+        "H01_living_floor",
+        "H01_kitchen_floor",
+        "H01_bedroom_floor",
+        "H01_bath_floor"
+      ],
+      "environment": {
+        "kind": "indoor",
+        "biome": "actual connected residential interior",
+        "terrain_reason": "house interior floor slab, wall partitions, doors and functional rooms aligned with exterior openings",
+        "required_features": [
+          "interior",
+          "floor",
+          "path"
+        ],
+        "connections": [
+          {
+            "from": "common",
+            "to": "bed_access",
+            "object": "H01_hall_floor"
+          },
+          {
+            "from": "common",
+            "to": "bath_access",
+            "object": "H01_hall_floor"
+          }
+        ],
+        "panoramas": [
+          {
+            "id": "I01",
+            "frame": 6,
+            "zone": "common",
+            "eye": [
+              0.4,
+              -3.94,
+              2.0
+            ],
+            "target": [
+              -2.1,
+              -1.65,
+              1.45
+            ],
+            "fov": 66,
+            "why": "living wide from actual entry area, textured hardwood/sofa/rug/window geometry"
+          },
+          {
+            "id": "I02",
+            "frame": 7,
+            "zone": "common",
+            "eye": [
+              -0.78,
+              0.3,
+              2.01
+            ],
+            "target": [
+              1.05,
+              -3.0,
+              1.43
+            ],
+            "fov": 68,
+            "why": "reverse of living showing linked kitchen/entry, same actual furnishings"
+          },
+          {
+            "id": "I03",
+            "frame": 8,
+            "zone": "bed_access",
+            "eye": [
+              -0.04,
+              1.66,
+              2.0
+            ],
+            "target": [
+              -2.05,
+              3.3,
+              1.35
+            ],
+            "fov": 66,
+            "why": "bedroom warm fixture at dusk, lavender wall, oak, bed/rug and real window"
+          },
+          {
+            "id": "I04",
+            "frame": 9,
+            "zone": "bed_access",
+            "eye": [
+              0.03,
+              2.98,
+              1.98
+            ],
+            "target": [
+              -2.18,
+              1.48,
+              1.37
+            ],
+            "fov": 66,
+            "why": "other bedroom view, actual open room divider passage and furniture"
+          },
+          {
+            "id": "I05",
+            "frame": 10,
+            "zone": "common",
+            "eye": [
+              1.03,
+              -3.65,
+              2.0
+            ],
+            "target": [
+              2.95,
+              -0.7,
+              1.3
+            ],
+            "fov": 66,
+            "why": "kitchen with actual sourced appliance meshes and walkable common room"
+          },
+          {
+            "id": "I06",
+            "frame": 11,
+            "zone": "bath_access",
+            "eye": [
+              2.07,
+              1.49,
+              1.99
+            ],
+            "target": [
+              2.6,
+              3.85,
+              1.2
+            ],
+            "fov": 66,
+            "why": "actual separate bathroom, source basin and toilet, complete walls and ceiling"
+          },
+          {
+            "id": "I07",
+            "frame": 12,
+            "zone": "common",
+            "eye": [
+              0.67,
+              -2.85,
+              1.82
+            ],
+            "target": [
+              -1.6,
+              -1.72,
+              1.13
+            ],
+            "fov": 60,
+            "why": "readable living furniture/material insert at real human height"
+          }
+        ],
+        "precedents": [
+          {
+            "id": "cottage",
+            "title": "City of Eugene The Grange cottage example",
+            "url": "https://www.eugene-or.gov/5154/The-Grange-by-Willard-C-Dixon-Architect",
+            "observed_on": "2026-12-29",
+            "kind": "architecture",
+            "decisions": [
+              {
+                "id": "open-common-private",
+                "observation": "An open common living area leads to more private sleeping and bathing rooms.",
+                "design": "Original front common living kitchen and actual rear two room enclosure, physical passage through open panels.",
+                "objects": [
+                  "H01_room_divider",
+                  "H01_hall_floor",
+                  "H01_bedroom_floor"
+                ],
+                "zones": [
+                  "common",
+                  "bed_access"
+                ],
+                "connections": [
+                  {
+                    "from": "common",
+                    "to": "bed_access"
+                  }
+                ]
+              },
+              {
+                "id": "private-bath",
+                "observation": "A separate bathroom and sleeping area connect through a short practical interior approach.",
+                "design": "H01 bathroom partition and physical open doorway connect to the same common hall floor, not a rebuilt stage set.",
+                "objects": [
+                  "H01_bath_partition",
+                  "H01_hall_floor",
+                  "H01_bath_floor"
+                ],
+                "zones": [
+                  "common",
+                  "bath_access"
+                ],
+                "connections": [
+                  {
+                    "from": "common",
+                    "to": "bath_access"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "entities": [],
+  "prop_provenance": {
+    "version": "physical-props/1",
+    "sources": [
+      {
+        "id": "q_bed_single",
+        "title": "Bed_Single",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1sgmwNraONKrnuJ8ApmjCaKABl05TK9nj&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Bed_Single.fbx",
+        "download_sha256": "fc66e91a3f41c7a77b6a01b40a9c74408bb29cfdda1b9bc92593ec52882e211b",
+        "model_file": "roblox-system/reference_town/assets/source/Bed_Single.fbx",
+        "model_sha256": "fc66e91a3f41c7a77b6a01b40a9c74408bb29cfdda1b9bc92593ec52882e211b",
+        "bytes": 28012,
+        "blender_source_geometry": [
+          "Bed_Single"
+        ],
+        "source_bbox_m": [
+          1.97915,
+          3.94,
+          1.35458
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Bed_Single",
+            "vertices": 282,
+            "faces": 272,
+            "material_names": [
+              "White",
+              "Red",
+              "Wood",
+              "Grey",
+              "DarkRed"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_couch_medium1",
+        "title": "Couch_Medium1",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1zhlcTsIzXdRDcs8QKplhkuAjarfAopT6&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Couch_Medium1.fbx",
+        "download_sha256": "97234d176b72176d4d0dd9fd16b405f0d625b30d0910e096f91147dc65e926b5",
+        "model_file": "roblox-system/reference_town/assets/source/Couch_Medium1.fbx",
+        "model_sha256": "97234d176b72176d4d0dd9fd16b405f0d625b30d0910e096f91147dc65e926b5",
+        "bytes": 35132,
+        "blender_source_geometry": [
+          "Couch_Medium1"
+        ],
+        "source_bbox_m": [
+          4.68814,
+          2.20346,
+          1.91003
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Couch_Medium1",
+            "vertices": 532,
+            "faces": 510,
+            "material_names": [
+              "Couch_Blue",
+              "Black"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_carpet_1",
+        "title": "Carpet_1",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1xue_5RppcDra6mKJvZv7qn7kKtPk46Ct&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Carpet_1.fbx",
+        "download_sha256": "c1f44563d12a15dfffe7cd10a51b5d31a346a09811d113b20e934091cc7d8a1f",
+        "model_file": "roblox-system/reference_town/assets/source/Carpet_1.fbx",
+        "model_sha256": "c1f44563d12a15dfffe7cd10a51b5d31a346a09811d113b20e934091cc7d8a1f",
+        "bytes": 18044,
+        "blender_source_geometry": [
+          "Carpet_1"
+        ],
+        "source_bbox_m": [
+          2.13123,
+          3.09321,
+          0.03666
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Carpet_1",
+            "vertices": 66,
+            "faces": 54,
+            "material_names": [
+              "DarkRed",
+              "LightOrange"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_carpet_round",
+        "title": "Carpet_Round",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1z_R8jULjhrDuc4l6sJLKMhrcMpm_KXjg&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Carpet_Round.fbx",
+        "download_sha256": "a48f48665276158b4d9d4880db95cca96ea8d9c5d23f20330918762d1b9138dc",
+        "model_file": "roblox-system/reference_town/assets/source/Carpet_Round.fbx",
+        "model_sha256": "a48f48665276158b4d9d4880db95cca96ea8d9c5d23f20330918762d1b9138dc",
+        "bytes": 18044,
+        "blender_source_geometry": [
+          "Carpet_Round"
+        ],
+        "source_bbox_m": [
+          2.49273,
+          2.53119,
+          0.01574
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Carpet_Round",
+            "vertices": 78,
+            "faces": 61,
+            "material_names": [
+              "DarkRed",
+              "LightOrange"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_drawer_1",
+        "title": "Drawer_1",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1sCeA2nhtk7BW5pNOSgUz3ysHhKEVaUxT&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Drawer_1.fbx",
+        "download_sha256": "1b7874fc04d6064e03eaf821095030db54369ab7f1d272810a34001cbf51bb3d",
+        "model_file": "roblox-system/reference_town/assets/source/Drawer_1.fbx",
+        "model_sha256": "1b7874fc04d6064e03eaf821095030db54369ab7f1d272810a34001cbf51bb3d",
+        "bytes": 22924,
+        "blender_source_geometry": [
+          "Drawer_1"
+        ],
+        "source_bbox_m": [
+          2.79406,
+          1.11861,
+          1.35292
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Drawer_1",
+            "vertices": 232,
+            "faces": 202,
+            "material_names": [
+              "Wood",
+              "Wood_Dark",
+              "Wood_Light"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_bathroom_sink",
+        "title": "Bathroom_Sink",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1-pAUpZvUdMQjtMmJXecR5ft5LLoq7jhS&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Bathroom_Sink.fbx",
+        "download_sha256": "5c845efc13e012e19c45406440058172fb41c54940ca30c0f528764342de52e6",
+        "model_file": "roblox-system/reference_town/assets/source/Bathroom_Sink.fbx",
+        "model_sha256": "5c845efc13e012e19c45406440058172fb41c54940ca30c0f528764342de52e6",
+        "bytes": 23036,
+        "blender_source_geometry": [
+          "Bathroom_Sink"
+        ],
+        "source_bbox_m": [
+          1.3895,
+          0.81526,
+          1.44683
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Bathroom_Sink",
+            "vertices": 188,
+            "faces": 169,
+            "material_names": [
+              "White",
+              "Grey"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_bathroom_toilet",
+        "title": "Bathroom_Toilet",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=11H5ZEZ97_uK3OniEw0NKaXD_bralf75k&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Bathroom_Toilet.fbx",
+        "download_sha256": "2bcd3d5e4543b904becbbadca78c50c134e0f4a87f85a6182e8e64519f60aac5",
+        "model_file": "roblox-system/reference_town/assets/source/Bathroom_Toilet.fbx",
+        "model_sha256": "2bcd3d5e4543b904becbbadca78c50c134e0f4a87f85a6182e8e64519f60aac5",
+        "bytes": 22268,
+        "blender_source_geometry": [
+          "Bathroom_Toilet"
+        ],
+        "source_bbox_m": [
+          1.19667,
+          1.6914,
+          1.90067
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Bathroom_Toilet",
+            "vertices": 216,
+            "faces": 199,
+            "material_names": [
+              "White"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_table",
+        "title": "Table",
+        "source_url": "https://quaternius.com/packs/ultimatefurniture.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1qbOiqKjYsVrGYomRdz6yDt61Vam5PtEr&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Table.fbx",
+        "download_sha256": "b927cbd99a0d72ec78e8fd8f34094e24033a231b4277e5418525b6cd317e1da9",
+        "model_file": "roblox-system/reference_town/assets/source/Table.fbx",
+        "model_sha256": "b927cbd99a0d72ec78e8fd8f34094e24033a231b4277e5418525b6cd317e1da9",
+        "bytes": 27884,
+        "blender_source_geometry": [
+          "Table"
+        ],
+        "source_bbox_m": [
+          1.4183,
+          2.78023,
+          0.82443
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Table",
+            "vertices": 582,
+            "faces": 558,
+            "material_names": [
+              "DarkWood",
+              "Wood"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_nightstand",
+        "title": "NightStand",
+        "source_url": "https://quaternius.com/packs/ultimatefurniture.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=12WaPVprdwiCYrJMoJBx43M0J5581ANnY&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/NightStand.fbx",
+        "download_sha256": "df2f1c5f86ceb3a9fd585e7df07e1b9e166459101d62be4ea46b42cc2a740de2",
+        "model_file": "roblox-system/reference_town/assets/source/NightStand.fbx",
+        "model_sha256": "df2f1c5f86ceb3a9fd585e7df07e1b9e166459101d62be4ea46b42cc2a740de2",
+        "bytes": 44844,
+        "blender_source_geometry": [
+          "BottomDrawer",
+          "TopDrawer",
+          "Nightstand"
+        ],
+        "source_bbox_m": [
+          0.58771,
+          0.50665,
+          0.51174
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "BottomDrawer",
+            "vertices": 168,
+            "faces": 156,
+            "material_names": [
+              "Wood",
+              "DarkWood"
+            ],
+            "flat_face_fraction": 0
+          },
+          {
+            "name": "TopDrawer",
+            "vertices": 168,
+            "faces": 156,
+            "material_names": [
+              "Wood",
+              "DarkWood"
+            ],
+            "flat_face_fraction": 0
+          },
+          {
+            "name": "Nightstand",
+            "vertices": 714,
+            "faces": 674,
+            "material_names": [
+              "Wood",
+              "DarkWood"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_tree1",
+        "title": "Tree1",
+        "source_url": "https://quaternius.com/packs/simplenature.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1ZuckOXPZR6OPbCDOSp5cThq1_OqpbJQb&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Tree1.fbx",
+        "download_sha256": "9f3514873c2116d0b14032eecb00236657aec7d515166cedc737dcf97faf4abd",
+        "model_file": "roblox-system/reference_town/assets/source/Tree1.fbx",
+        "model_sha256": "9f3514873c2116d0b14032eecb00236657aec7d515166cedc737dcf97faf4abd",
+        "bytes": 24476,
+        "blender_source_geometry": [
+          "Tree1"
+        ],
+        "source_bbox_m": [
+          2.06727,
+          2.98777,
+          4.09914
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Tree1",
+            "vertices": 195,
+            "faces": 261,
+            "material_names": [
+              "Leaves",
+              "Tree"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_tree4",
+        "title": "Tree4",
+        "source_url": "https://quaternius.com/packs/simplenature.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1GvV5w2SrA5VSTrRkjDTBKc0t3wlDf-_o&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Tree4.fbx",
+        "download_sha256": "d8ce7f62b58f659dc8cb7491da92a84fc251a199725176da145b3ba5ff9aad1e",
+        "model_file": "roblox-system/reference_town/assets/source/Tree4.fbx",
+        "model_sha256": "d8ce7f62b58f659dc8cb7491da92a84fc251a199725176da145b3ba5ff9aad1e",
+        "bytes": 33020,
+        "blender_source_geometry": [
+          "Tree4"
+        ],
+        "source_bbox_m": [
+          3.7686,
+          7.96406,
+          6.84984
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Tree4",
+            "vertices": 374,
+            "faces": 500,
+            "material_names": [
+              "Tree",
+              "Leaves"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_light_desk",
+        "title": "Light_Desk",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1uAYX6uQnM3zAw0OplfSS5kg2hTKK-rCC&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Light_Desk.fbx",
+        "download_sha256": "ed95943d36507187b90a1b0965632697e3d427b77030a812d3498fe88c713f85",
+        "model_file": "roblox-system/reference_town/assets/source/Light_Desk.fbx",
+        "model_sha256": "ed95943d36507187b90a1b0965632697e3d427b77030a812d3498fe88c713f85",
+        "bytes": 24172,
+        "blender_source_geometry": [
+          "Light_Desk"
+        ],
+        "source_bbox_m": [
+          0.25153,
+          0.45317,
+          0.5732
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Light_Desk",
+            "vertices": 184,
+            "faces": 166,
+            "material_names": [
+              "Black",
+              "LightMetal",
+              "White"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_light_ceilingsingle",
+        "title": "Light_CeilingSingle",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=16JoCjEz8JQtmSAYBzmh9lxjVpTIvBOWL&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Light_CeilingSingle.fbx",
+        "download_sha256": "3aa61fcdefe7a78037963f4a0d93bf4cf9b7589644e42d6a39dbf06c469106cc",
+        "model_file": "roblox-system/reference_town/assets/source/Light_CeilingSingle.fbx",
+        "model_sha256": "3aa61fcdefe7a78037963f4a0d93bf4cf9b7589644e42d6a39dbf06c469106cc",
+        "bytes": 19436,
+        "blender_source_geometry": [
+          "Light_CeilingSingle"
+        ],
+        "source_bbox_m": [
+          0.26423,
+          0.27783,
+          0.47838
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Light_CeilingSingle",
+            "vertices": 124,
+            "faces": 98,
+            "material_names": [
+              "Grey",
+              "Light",
+              "LightMetal"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_houseplant_1",
+        "title": "Houseplant_1",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1MRG3ecffL9Q2hEYgJSQfXWfEIIQ-6Adn&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Houseplant_1.fbx",
+        "download_sha256": "20029d8f49768d4276968a9b610c49da4d7fb5c7c4e4a8cbeab8a148ae5e1182",
+        "model_file": "roblox-system/reference_town/assets/source/Houseplant_1.fbx",
+        "model_sha256": "20029d8f49768d4276968a9b610c49da4d7fb5c7c4e4a8cbeab8a148ae5e1182",
+        "bytes": 23324,
+        "blender_source_geometry": [
+          "Houseplant_1"
+        ],
+        "source_bbox_m": [
+          0.76904,
+          0.69426,
+          0.71736
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Houseplant_1",
+            "vertices": 195,
+            "faces": 120,
+            "material_names": [
+              "Black",
+              "Brown",
+              "Plant_Green"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_kitchen_sink",
+        "title": "Kitchen_Sink",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1I84whoB0PKq2Y-a4-ZbiM4vVOhbhGy32&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Kitchen_Sink.fbx",
+        "download_sha256": "c20d9c1a4785890f887a781fb3befd626508e1b813333293e7c4001a35125350",
+        "model_file": "roblox-system/reference_town/assets/source/Kitchen_Sink.fbx",
+        "model_sha256": "c20d9c1a4785890f887a781fb3befd626508e1b813333293e7c4001a35125350",
+        "bytes": 23468,
+        "blender_source_geometry": [
+          "Kitchen_Sink"
+        ],
+        "source_bbox_m": [
+          1.01081,
+          1.12043,
+          1.9244
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Kitchen_Sink",
+            "vertices": 236,
+            "faces": 210,
+            "material_names": [
+              "Kitchen",
+              "White",
+              "LightMetal",
+              "Glass",
+              "KitchenTop"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_kitchen_fridge",
+        "title": "Kitchen_Fridge",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=19H7xQggbdDdivPE3JsfnnDMCOMPZHYIU&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Kitchen_Fridge.fbx",
+        "download_sha256": "e7a6c73a6188f67a99be2ad8fe6225d4c85dc6bf3110c3a4be24c2d3c110c534",
+        "model_file": "roblox-system/reference_town/assets/source/Kitchen_Fridge.fbx",
+        "model_sha256": "e7a6c73a6188f67a99be2ad8fe6225d4c85dc6bf3110c3a4be24c2d3c110c534",
+        "bytes": 22972,
+        "blender_source_geometry": [
+          "Kitchen_Fridge"
+        ],
+        "source_bbox_m": [
+          1.29759,
+          1.30186,
+          3.30844
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Kitchen_Fridge",
+            "vertices": 212,
+            "faces": 202,
+            "material_names": [
+              "White",
+              "Black"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_kitchen_oven",
+        "title": "Kitchen_Oven",
+        "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1GdQcn4Pltx4FY4m7OX8nhuEjN_NQPEAN&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Kitchen_Oven.fbx",
+        "download_sha256": "3eda5c3c3f1f0bb37f6cc916ad15ae712f5d32c2de333a6ce8e043f8b1c6a6d1",
+        "model_file": "roblox-system/reference_town/assets/source/Kitchen_Oven.fbx",
+        "model_sha256": "3eda5c3c3f1f0bb37f6cc916ad15ae712f5d32c2de333a6ce8e043f8b1c6a6d1",
+        "bytes": 26556,
+        "blender_source_geometry": [
+          "Kitchen_Oven"
+        ],
+        "source_bbox_m": [
+          1.01081,
+          1.12043,
+          1.61719
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Kitchen_Oven",
+            "vertices": 300,
+            "faces": 254,
+            "material_names": [
+              "Kitchen",
+              "White",
+              "LightMetal",
+              "DarkMetal",
+              "Glass",
+              "KitchenTop"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      },
+      {
+        "id": "q_streetlight_single",
+        "title": "Streetlight_Single",
+        "source_url": "https://quaternius.com/packs/modularstreets.html",
+        "download_url": "https://drive.usercontent.google.com/download?id=1KLsleHMYXqpCkLXKyIF-O2jk3ws0QAqj&export=download&confirm=t",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download_file": "roblox-system/reference_town/assets/source/Streetlight_Single.fbx",
+        "download_sha256": "1b16a2de3ffe15c3e064f1438766a8c0399032358e4663b28f942b89b802e59b",
+        "model_file": "roblox-system/reference_town/assets/source/Streetlight_Single.fbx",
+        "model_sha256": "1b16a2de3ffe15c3e064f1438766a8c0399032358e4663b28f942b89b802e59b",
+        "bytes": 31740,
+        "blender_source_geometry": [
+          "Streetlight_Single"
+        ],
+        "source_bbox_m": [
+          0.13171,
+          0.13171,
+          1.09038
+        ],
+        "original_mesh_objects": [
+          {
+            "name": "Streetlight_Single",
+            "vertices": 513,
+            "faces": 514,
+            "material_names": [
+              "Green",
+              "Glass",
+              "Light"
+            ],
+            "flat_face_fraction": 0
+          }
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "object": "H01_terrain",
+        "class": "terrain",
+        "semantic": "terrain_surface",
+        "physical_item": "residential land",
+        "purpose": "continuous textured terrain supporting lawn and road"
+      },
+      {
+        "object": "H01_road",
+        "class": "path",
+        "semantic": "road_surface",
+        "physical_item": "approach street",
+        "purpose": "connected two-lane residential roadway"
+      },
+      {
+        "object": "H01_sidewalk",
+        "class": "path",
+        "semantic": "sidewalk_surface",
+        "physical_item": "approach street",
+        "purpose": "continuous walkable concrete sidewalk"
+      },
+      {
+        "object": "H01_road_curb",
+        "class": "path",
+        "semantic": "curb",
+        "physical_item": "approach street",
+        "purpose": "physical curb separation"
+      },
+      {
+        "object": "H01_road_lane_marks",
+        "class": "path",
+        "semantic": "road_marking",
+        "physical_item": "approach street",
+        "purpose": "authored painted road center marking"
+      },
+      {
+        "object": "H01_entry_walk",
+        "class": "path",
+        "semantic": "path_surface",
+        "physical_item": "house entry route",
+        "purpose": "actual sidewalk-to-entry walkway"
+      },
+      {
+        "object": "H01_entry_path_link",
+        "class": "path",
+        "semantic": "path_surface",
+        "physical_item": "house entry route",
+        "purpose": "continuous lower entry path substrate"
+      },
+      {
+        "object": "H01_side_walk",
+        "class": "path",
+        "semantic": "path_surface",
+        "physical_item": "house side access",
+        "purpose": "residential side footway"
+      },
+      {
+        "object": "H01_foundation",
+        "class": "structure",
+        "semantic": "foundation",
+        "physical_item": "H01 architecture",
+        "purpose": "raised actual house base"
+      },
+      {
+        "object": "H01_foundation_insets",
+        "class": "structure",
+        "semantic": "foundation",
+        "physical_item": "H01 architecture",
+        "purpose": "small contrasting structural masonry insets"
+      },
+      {
+        "object": "H01_hall_floor",
+        "class": "structure",
+        "semantic": "floor_slab",
+        "physical_item": "H01 architecture",
+        "purpose": "open common floor route to bedroom and bathroom thresholds"
+      },
+      {
+        "object": "H01_living_floor",
+        "class": "structure",
+        "semantic": "floor_slab",
+        "physical_item": "H01 architecture",
+        "purpose": "living room actual floor slab"
+      },
+      {
+        "object": "H01_kitchen_floor",
+        "class": "structure",
+        "semantic": "floor_slab",
+        "physical_item": "H01 architecture",
+        "purpose": "kitchen actual floor slab"
+      },
+      {
+        "object": "H01_bedroom_floor",
+        "class": "structure",
+        "semantic": "floor_slab",
+        "physical_item": "H01 architecture",
+        "purpose": "bedroom actual oak floor"
+      },
+      {
+        "object": "H01_bath_floor",
+        "class": "structure",
+        "semantic": "floor_slab",
+        "physical_item": "H01 architecture",
+        "purpose": "bathroom actual floor"
+      },
+      {
+        "object": "H01_bed_threshold_left",
+        "class": "structure",
+        "semantic": "floor_slab",
+        "physical_item": "H01 architecture",
+        "purpose": "continuous threshold surface"
+      },
+      {
+        "object": "H01_bath_threshold_right",
+        "class": "structure",
+        "semantic": "floor_slab",
+        "physical_item": "H01 architecture",
+        "purpose": "continuous threshold surface"
+      },
+      {
+        "object": "H01_front_wall",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "complete wall enclosure around actual door and glazing openings"
+      },
+      {
+        "object": "H01_back_wall",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "complete wall enclosure around actual door and glazing openings"
+      },
+      {
+        "object": "H01_west_wall",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "complete wall enclosure around actual door and glazing openings"
+      },
+      {
+        "object": "H01_east_wall",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "complete wall enclosure around actual door and glazing openings"
+      },
+      {
+        "object": "H01_entry_jamb",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "physical passage jamb and header"
+      },
+      {
+        "object": "H01_entry_open_panel",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "hinged architectural access panel held open for physical walkthrough"
+      },
+      {
+        "object": "H01_front_left_frame",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "recessed four-light sash with physical mullions"
+      },
+      {
+        "object": "H01_front_left_slate_trim",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "structural exterior sash border"
+      },
+      {
+        "object": "H01_front_left_glazing",
+        "class": "structure",
+        "semantic": "glazing_surface",
+        "physical_item": "H01 architecture",
+        "purpose": "physical glazing plane seated in opened wall; exterior warm luminous panes"
+      },
+      {
+        "object": "H01_front_right_frame",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "recessed four-light sash with physical mullions"
+      },
+      {
+        "object": "H01_front_right_slate_trim",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "structural exterior sash border"
+      },
+      {
+        "object": "H01_front_right_glazing",
+        "class": "structure",
+        "semantic": "glazing_surface",
+        "physical_item": "H01 architecture",
+        "purpose": "physical glazing plane seated in opened wall; exterior warm luminous panes"
+      },
+      {
+        "object": "H01_rear_bed_frame",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "recessed four-light sash with physical mullions"
+      },
+      {
+        "object": "H01_rear_bed_slate_trim",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "structural exterior sash border"
+      },
+      {
+        "object": "H01_rear_bed_glazing",
+        "class": "structure",
+        "semantic": "glazing_surface",
+        "physical_item": "H01 architecture",
+        "purpose": "physical glazing plane seated in opened wall; exterior warm luminous panes"
+      },
+      {
+        "object": "H01_rear_bath_frame",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "recessed four-light sash with physical mullions"
+      },
+      {
+        "object": "H01_rear_bath_slate_trim",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "structural exterior sash border"
+      },
+      {
+        "object": "H01_rear_bath_glazing",
+        "class": "structure",
+        "semantic": "glazing_surface",
+        "physical_item": "H01 architecture",
+        "purpose": "physical glazing plane seated in opened wall; exterior warm luminous panes"
+      },
+      {
+        "object": "H01_west_living_frame",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "recessed four-light sash with physical mullions"
+      },
+      {
+        "object": "H01_west_living_slate_trim",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "structural exterior sash border"
+      },
+      {
+        "object": "H01_west_living_glazing",
+        "class": "structure",
+        "semantic": "glazing_surface",
+        "physical_item": "H01 architecture",
+        "purpose": "physical glazing plane seated in opened wall; exterior warm luminous panes"
+      },
+      {
+        "object": "H01_west_bed_frame",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "recessed four-light sash with physical mullions"
+      },
+      {
+        "object": "H01_west_bed_slate_trim",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "structural exterior sash border"
+      },
+      {
+        "object": "H01_west_bed_glazing",
+        "class": "structure",
+        "semantic": "glazing_surface",
+        "physical_item": "H01 architecture",
+        "purpose": "physical glazing plane seated in opened wall; exterior warm luminous panes"
+      },
+      {
+        "object": "H01_east_kitchen_frame",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "recessed four-light sash with physical mullions"
+      },
+      {
+        "object": "H01_east_kitchen_slate_trim",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "structural exterior sash border"
+      },
+      {
+        "object": "H01_east_kitchen_glazing",
+        "class": "structure",
+        "semantic": "glazing_surface",
+        "physical_item": "H01 architecture",
+        "purpose": "physical glazing plane seated in opened wall; exterior warm luminous panes"
+      },
+      {
+        "object": "H01_east_bath_frame",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "recessed four-light sash with physical mullions"
+      },
+      {
+        "object": "H01_east_bath_slate_trim",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "structural exterior sash border"
+      },
+      {
+        "object": "H01_east_bath_glazing",
+        "class": "structure",
+        "semantic": "glazing_surface",
+        "physical_item": "H01 architecture",
+        "purpose": "physical glazing plane seated in opened wall; exterior warm luminous panes"
+      },
+      {
+        "object": "H01_room_divider",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "complete wall enclosure around actual door and glazing openings"
+      },
+      {
+        "object": "H01_rear_partition_finish_0",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "interior upper painted partition finish"
+      },
+      {
+        "object": "H01_rear_partition_finish_2",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "interior upper painted partition finish"
+      },
+      {
+        "object": "H01_rear_partition_finish_3",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "interior upper painted partition finish"
+      },
+      {
+        "object": "H01_rear_partition_finish_4",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "interior upper painted partition finish"
+      },
+      {
+        "object": "H01_rear_partition_finish_6",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "interior upper painted partition finish"
+      },
+      {
+        "object": "H01_bath_partition",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "complete wall enclosure around actual door and glazing openings"
+      },
+      {
+        "object": "H01_bed_access_jamb",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "physical passage jamb and header"
+      },
+      {
+        "object": "H01_bed_access_open_panel",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "hinged architectural access panel held open for physical walkthrough"
+      },
+      {
+        "object": "H01_bath_access_jamb",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "physical passage jamb and header"
+      },
+      {
+        "object": "H01_bath_access_open_panel",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "hinged architectural access panel held open for physical walkthrough"
+      },
+      {
+        "object": "H01_ceiling",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "physical ceiling covers all rooms"
+      },
+      {
+        "object": "H01_timber_posts",
+        "class": "structure",
+        "semantic": "structural_column",
+        "physical_item": "H01 architecture",
+        "purpose": "corner timber trim and load-bearing silhouette"
+      },
+      {
+        "object": "H01_timber_base",
+        "class": "structure",
+        "semantic": "opening_frame",
+        "physical_item": "H01 architecture",
+        "purpose": "clean timber base trim"
+      },
+      {
+        "object": "H01_gable_front",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "original gable triangular structural wall"
+      },
+      {
+        "object": "H01_gable_back",
+        "class": "structure",
+        "semantic": "wall_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "original gable triangular structural wall"
+      },
+      {
+        "object": "H01_roof_under_-1",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_00",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_01",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_02",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_03",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_04",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_05",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_06",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_07",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_-1_08",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_under_1",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_00",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_01",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_02",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_03",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_04",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_05",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_06",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_07",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_roof_panel_1_08",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "architectural roof form"
+      },
+      {
+        "object": "H01_ridge_cap",
+        "class": "structure",
+        "semantic": "roof_shell",
+        "physical_item": "H01 architecture",
+        "purpose": "physical narrow ridge cap"
+      },
+      {
+        "object": "H01_porch_landing",
+        "class": "structure",
+        "semantic": "stair_structure",
+        "physical_item": "H01 architecture",
+        "purpose": "raised entrance landing"
+      },
+      {
+        "object": "H01_porch_step",
+        "class": "structure",
+        "semantic": "stair_structure",
+        "physical_item": "H01 architecture",
+        "purpose": "lower physical approach step"
+      },
+      {
+        "object": "H01_living_sofa__Couch_Medium1",
+        "class": "small_prop",
+        "semantic": "sofa",
+        "physical_item": "H01_living_sofa",
+        "purpose": "seating in common room",
+        "source_id": "q_couch_medium1",
+        "source_object": "Couch_Medium1"
+      },
+      {
+        "object": "H01_living_rug__Carpet_1",
+        "class": "small_prop",
+        "semantic": "decoration",
+        "physical_item": "H01_living_rug",
+        "purpose": "rug under common living seating",
+        "source_id": "q_carpet_1",
+        "source_object": "Carpet_1"
+      },
+      {
+        "object": "H01_living_table__Table",
+        "class": "small_prop",
+        "semantic": "table",
+        "physical_item": "H01_living_table",
+        "purpose": "wood coffee table in open common room",
+        "source_id": "q_table",
+        "source_object": "Table"
+      },
+      {
+        "object": "H01_living_plant__Houseplant_1",
+        "class": "small_prop",
+        "semantic": "plant_pot",
+        "physical_item": "H01_living_plant",
+        "purpose": "one planted pot in the corner",
+        "source_id": "q_houseplant_1",
+        "source_object": "Houseplant_1"
+      },
+      {
+        "object": "H01_bed__Bed_Single",
+        "class": "small_prop",
+        "semantic": "furniture",
+        "physical_item": "H01_bed",
+        "purpose": "bed in separate sleeping room",
+        "source_id": "q_bed_single",
+        "source_object": "Bed_Single"
+      },
+      {
+        "object": "H01_bedroom_rug__Carpet_Round",
+        "class": "small_prop",
+        "semantic": "decoration",
+        "physical_item": "H01_bedroom_rug",
+        "purpose": "round bedroom rug",
+        "source_id": "q_carpet_round",
+        "source_object": "Carpet_Round"
+      },
+      {
+        "object": "H01_bedside__BottomDrawer",
+        "class": "small_prop",
+        "semantic": "cabinet",
+        "physical_item": "H01_bedside",
+        "purpose": "bedside storage",
+        "source_id": "q_nightstand",
+        "source_object": "BottomDrawer"
+      },
+      {
+        "object": "H01_bedside__Nightstand",
+        "class": "small_prop",
+        "semantic": "cabinet",
+        "physical_item": "H01_bedside",
+        "purpose": "bedside storage",
+        "source_id": "q_nightstand",
+        "source_object": "Nightstand"
+      },
+      {
+        "object": "H01_bedside__TopDrawer",
+        "class": "small_prop",
+        "semantic": "cabinet",
+        "physical_item": "H01_bedside",
+        "purpose": "bedside storage",
+        "source_id": "q_nightstand",
+        "source_object": "TopDrawer"
+      },
+      {
+        "object": "H01_bedside_light__Light_Desk",
+        "class": "small_prop",
+        "semantic": "lamp_fixture",
+        "physical_item": "H01_bedside_light",
+        "purpose": "actual licensed bedside light",
+        "source_id": "q_light_desk",
+        "source_object": "Light_Desk"
+      },
+      {
+        "object": "H01_bedroom_drawer__Drawer_1",
+        "class": "small_prop",
+        "semantic": "cabinet",
+        "physical_item": "H01_bedroom_drawer",
+        "purpose": "bedroom storage",
+        "source_id": "q_drawer_1",
+        "source_object": "Drawer_1"
+      },
+      {
+        "object": "H01_kitchen_sink__Kitchen_Sink",
+        "class": "small_prop",
+        "semantic": "appliance",
+        "physical_item": "H01_kitchen_sink",
+        "purpose": "kitchen sink for functional kitchen",
+        "source_id": "q_kitchen_sink",
+        "source_object": "Kitchen_Sink"
+      },
+      {
+        "object": "H01_kitchen_oven__Kitchen_Oven",
+        "class": "small_prop",
+        "semantic": "appliance",
+        "physical_item": "H01_kitchen_oven",
+        "purpose": "kitchen cooking fixture",
+        "source_id": "q_kitchen_oven",
+        "source_object": "Kitchen_Oven"
+      },
+      {
+        "object": "H01_kitchen_fridge__Kitchen_Fridge",
+        "class": "small_prop",
+        "semantic": "appliance",
+        "physical_item": "H01_kitchen_fridge",
+        "purpose": "refrigerator along kitchen wall",
+        "source_id": "q_kitchen_fridge",
+        "source_object": "Kitchen_Fridge"
+      },
+      {
+        "object": "H01_bath_sink__Bathroom_Sink",
+        "class": "small_prop",
+        "semantic": "appliance",
+        "physical_item": "H01_bath_sink",
+        "purpose": "bathroom basin",
+        "source_id": "q_bathroom_sink",
+        "source_object": "Bathroom_Sink"
+      },
+      {
+        "object": "H01_bath_toilet__Bathroom_Toilet",
+        "class": "small_prop",
+        "semantic": "appliance",
+        "physical_item": "H01_bath_toilet",
+        "purpose": "bathroom toilet",
+        "source_id": "q_bathroom_toilet",
+        "source_object": "Bathroom_Toilet"
+      },
+      {
+        "object": "H01_living_ceiling_light__Light_CeilingSingle",
+        "class": "small_prop",
+        "semantic": "lamp_fixture",
+        "physical_item": "H01_living_ceiling_light",
+        "purpose": "actual licensed ceiling lighting fixture",
+        "source_id": "q_light_ceilingsingle",
+        "source_object": "Light_CeilingSingle"
+      },
+      {
+        "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+        "class": "small_prop",
+        "semantic": "lamp_fixture",
+        "physical_item": "H01_bed_ceiling_light",
+        "purpose": "actual licensed ceiling lighting fixture",
+        "source_id": "q_light_ceilingsingle",
+        "source_object": "Light_CeilingSingle"
+      },
+      {
+        "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+        "class": "small_prop",
+        "semantic": "lamp_fixture",
+        "physical_item": "H01_bath_ceiling_light",
+        "purpose": "actual licensed ceiling lighting fixture",
+        "source_id": "q_light_ceilingsingle",
+        "source_object": "Light_CeilingSingle"
+      },
+      {
+        "object": "H01_lime_A_trunk",
+        "class": "authored_tree",
+        "semantic": "tree_trunk",
+        "physical_item": "H01_lime_A",
+        "purpose": "original varied tapering trunk and branch connections",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Measured source height/branch shape; authored independent taper with irregular Y connections, no mesh duplication"
+      },
+      {
+        "object": "H01_lime_A_canopy",
+        "class": "authored_tree",
+        "semantic": "tree_canopy",
+        "physical_item": "H01_lime_A",
+        "purpose": "original non-spherical angular canopy in layered foliage silhouette",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Source tree geometry and reference proportions inform independent irregular planar rings/tier overlaps with varied silhouette; no copied mesh, no sphere"
+      },
+      {
+        "object": "H01_teal_B_trunk",
+        "class": "authored_tree",
+        "semantic": "tree_trunk",
+        "physical_item": "H01_teal_B",
+        "purpose": "original varied tapering trunk and branch connections",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Measured source height/branch shape; authored independent taper with irregular Y connections, no mesh duplication"
+      },
+      {
+        "object": "H01_teal_B_canopy",
+        "class": "authored_tree",
+        "semantic": "tree_canopy",
+        "physical_item": "H01_teal_B",
+        "purpose": "original non-spherical angular canopy in layered foliage silhouette",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Source tree geometry and reference proportions inform independent irregular planar rings/tier overlaps with varied silhouette; no copied mesh, no sphere"
+      },
+      {
+        "object": "H01_lime_C_trunk",
+        "class": "authored_tree",
+        "semantic": "tree_trunk",
+        "physical_item": "H01_lime_C",
+        "purpose": "original varied tapering trunk and branch connections",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Measured source height/branch shape; authored independent taper with irregular Y connections, no mesh duplication"
+      },
+      {
+        "object": "H01_lime_C_canopy",
+        "class": "authored_tree",
+        "semantic": "tree_canopy",
+        "physical_item": "H01_lime_C",
+        "purpose": "original non-spherical angular canopy in layered foliage silhouette",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Source tree geometry and reference proportions inform independent irregular planar rings/tier overlaps with varied silhouette; no copied mesh, no sphere"
+      },
+      {
+        "object": "H01_teal_D_trunk",
+        "class": "authored_tree",
+        "semantic": "tree_trunk",
+        "physical_item": "H01_teal_D",
+        "purpose": "original varied tapering trunk and branch connections",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Measured source height/branch shape; authored independent taper with irregular Y connections, no mesh duplication"
+      },
+      {
+        "object": "H01_teal_D_canopy",
+        "class": "authored_tree",
+        "semantic": "tree_canopy",
+        "physical_item": "H01_teal_D",
+        "purpose": "original non-spherical angular canopy in layered foliage silhouette",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Source tree geometry and reference proportions inform independent irregular planar rings/tier overlaps with varied silhouette; no copied mesh, no sphere"
+      },
+      {
+        "object": "H01_GN_broad_0_trunk",
+        "class": "authored_tree",
+        "semantic": "tree_trunk",
+        "physical_item": "H01_GN_broad_0",
+        "purpose": "original varied tapering trunk and branch connections",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Measured source height/branch shape; authored independent taper with irregular Y connections, no mesh duplication"
+      },
+      {
+        "object": "H01_GN_broad_0_canopy",
+        "class": "authored_tree",
+        "semantic": "tree_canopy",
+        "physical_item": "H01_GN_broad_0",
+        "purpose": "original non-spherical angular canopy in layered foliage silhouette",
+        "inspiration_source_id": "q_tree1",
+        "inspiration_object": "Tree1",
+        "modeling_decision": "Source tree geometry and reference proportions inform independent irregular planar rings/tier overlaps with varied silhouette; no copied mesh, no sphere"
+      },
+      {
+        "object": "H01_GN_pine_1_trunk",
+        "class": "authored_tree",
+        "semantic": "tree_trunk",
+        "physical_item": "H01_GN_pine_1",
+        "purpose": "original varied tapering trunk and branch connections",
+        "inspiration_source_id": "q_tree4",
+        "inspiration_object": "Tree4",
+        "modeling_decision": "Measured source height/branch shape; authored independent taper with irregular Y connections, no mesh duplication"
+      },
+      {
+        "object": "H01_GN_pine_1_canopy",
+        "class": "authored_tree",
+        "semantic": "tree_canopy",
+        "physical_item": "H01_GN_pine_1",
+        "purpose": "original non-spherical angular canopy in layered foliage silhouette",
+        "inspiration_source_id": "q_tree4",
+        "inspiration_object": "Tree4",
+        "modeling_decision": "Source tree geometry and reference proportions inform independent irregular planar rings/tier overlaps with varied silhouette; no copied mesh, no sphere"
+      },
+      {
+        "object": "H01_GN_pine_2_trunk",
+        "class": "authored_tree",
+        "semantic": "tree_trunk",
+        "physical_item": "H01_GN_pine_2",
+        "purpose": "original varied tapering trunk and branch connections",
+        "inspiration_source_id": "q_tree4",
+        "inspiration_object": "Tree4",
+        "modeling_decision": "Measured source height/branch shape; authored independent taper with irregular Y connections, no mesh duplication"
+      },
+      {
+        "object": "H01_GN_pine_2_canopy",
+        "class": "authored_tree",
+        "semantic": "tree_canopy",
+        "physical_item": "H01_GN_pine_2",
+        "purpose": "original non-spherical angular canopy in layered foliage silhouette",
+        "inspiration_source_id": "q_tree4",
+        "inspiration_object": "Tree4",
+        "modeling_decision": "Source tree geometry and reference proportions inform independent irregular planar rings/tier overlaps with varied silhouette; no copied mesh, no sphere"
+      },
+      {
+        "object": "H01_ridge_north",
+        "class": "terrain",
+        "semantic": "hill",
+        "physical_item": "distant landform",
+        "purpose": "original faceted landscape ridge with varied slope and snow-cap palette"
+      },
+      {
+        "object": "H01_ridge_east",
+        "class": "terrain",
+        "semantic": "hill",
+        "physical_item": "distant landform",
+        "purpose": "original faceted landscape ridge with varied slope and snow-cap palette"
+      },
+      {
+        "object": "H01_ridge_south",
+        "class": "terrain",
+        "semantic": "hill",
+        "physical_item": "distant landform",
+        "purpose": "original faceted landscape ridge with varied slope and snow-cap palette"
+      },
+      {
+        "object": "H01_ridge_west",
+        "class": "terrain",
+        "semantic": "hill",
+        "physical_item": "distant landform",
+        "purpose": "original faceted landscape ridge with varied slope and snow-cap palette"
+      },
+      {
+        "object": "H01_walkway_streetlight__Streetlight_Single",
+        "class": "small_prop",
+        "semantic": "streetlight",
+        "physical_item": "H01_walkway_streetlight",
+        "purpose": "real licensed walkway lantern that illuminates the house approach",
+        "source_id": "q_streetlight_single",
+        "source_object": "Streetlight_Single"
+      }
+    ]
+  },
+  "world_look": {
+    "night_ranges": [
+      [
+        5,
+        5
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "lighting": [
+      {
+        "object": "H01_front_left_glazing",
+        "kind": "window_glow",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "reference-style visible yellow exterior panes with real connected emission"
+      },
+      {
+        "object": "H01_front_right_glazing",
+        "kind": "window_glow",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "reference-style visible yellow exterior panes with real connected emission"
+      },
+      {
+        "object": "H01_rear_bed_glazing",
+        "kind": "window_glow",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "reference-style visible yellow exterior panes with real connected emission"
+      },
+      {
+        "object": "H01_rear_bath_glazing",
+        "kind": "window_glow",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "reference-style visible yellow exterior panes with real connected emission"
+      },
+      {
+        "object": "H01_west_living_glazing",
+        "kind": "window_glow",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "reference-style visible yellow exterior panes with real connected emission"
+      },
+      {
+        "object": "H01_west_bed_glazing",
+        "kind": "window_glow",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "reference-style visible yellow exterior panes with real connected emission"
+      },
+      {
+        "object": "H01_east_kitchen_glazing",
+        "kind": "window_glow",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "reference-style visible yellow exterior panes with real connected emission"
+      },
+      {
+        "object": "H01_east_bath_glazing",
+        "kind": "window_glow",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "reference-style visible yellow exterior panes with real connected emission"
+      },
+      {
+        "object": "H01_bedside_light__Light_Desk",
+        "kind": "fixture_light",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "positive warm physical light belongs to actual imported fixture",
+        "light_object": "H01_bedside_light_real_light"
+      },
+      {
+        "object": "H01_living_ceiling_light__Light_CeilingSingle",
+        "kind": "fixture_light",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "positive warm physical light belongs to actual imported fixture",
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      {
+        "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+        "kind": "fixture_light",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "positive warm physical light belongs to actual imported fixture",
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      {
+        "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+        "kind": "fixture_light",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "positive warm physical light belongs to actual imported fixture",
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      {
+        "object": "H01_walkway_streetlight__Streetlight_Single",
+        "kind": "fixture_light",
+        "active_ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "why": "positive warm physical light belongs to actual imported fixture",
+        "light_object": "H01_walkway_streetlight_real_light"
+      }
+    ]
+  }
+}
