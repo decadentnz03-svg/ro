@@ -1,0 +1,1139 @@
+{
+  "commit": "bba9ac12d016fc3b743da94faa0a276cc645eb60",
+  "frames": 3627,
+  "fps": 24,
+  "seconds": 151.125,
+  "native_1080x1920": true,
+  "video_sha256": "f085dfaf8a4c66436a41d3747ecb4b1ae8713c6e51eb66d71b52754bcd39d256",
+  "parts": 123,
+  "who_approved_look": "self-review authorized by user; A04 static and independent A03 still review; moving native frames verified",
+  "native_qa_warnings": 0,
+  "aggregate_render_seconds": 241620.701849623,
+  "audio_codec": "aac",
+  "video_probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1080,
+        "height": 1920,
+        "coded_width": 1088,
+        "coded_height": 1920,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "9:16",
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 4,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1857024,
+        "duration": "151.125000",
+        "bit_rate": "3398510",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "3627",
+        "nb_read_frames": "3627",
+        "extradata_size": 48,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc62.11.100 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 7254000,
+        "duration": "151.125000",
+        "bit_rate": "159966",
+        "nb_frames": "7085",
+        "nb_read_frames": "7084",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "filename": "05_output/ep01-final/EP01-Nha-nao-tat-den.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "151.125000",
+      "size": "67327497",
+      "bit_rate": "3564069",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf62.3.100"
+      }
+    }
+  },
+  "sampled_actual_png_frames": 177,
+  "source_parts": [
+    {
+      "index": 0,
+      "start": 1,
+      "end": 8,
+      "count": 8,
+      "sha256": "a45d165dfac6c8fa6c02bd1918dbf3dfc30183df1944a608914cbe972849ae04",
+      "render_wall_seconds": 435.496728793
+    },
+    {
+      "index": 1,
+      "start": 9,
+      "end": 48,
+      "count": 40,
+      "sha256": "f2fee178458c8168ce489db6b68776b6a947147da3fab9d8648b7982e65c65e3",
+      "render_wall_seconds": 1900.120104666
+    },
+    {
+      "index": 2,
+      "start": 49,
+      "end": 88,
+      "count": 40,
+      "sha256": "5d6e84c05de792f3779ca9b6b5a1b1e51260931e349452837daaa1545d675989",
+      "render_wall_seconds": 1208.8264655639998
+    },
+    {
+      "index": 3,
+      "start": 89,
+      "end": 92,
+      "count": 4,
+      "sha256": "431555d34824a3971a6df4e8098bc596dce3cd659315bdece2017fad1b25bffd",
+      "render_wall_seconds": 260.901514602
+    },
+    {
+      "index": 4,
+      "start": 93,
+      "end": 132,
+      "count": 40,
+      "sha256": "4f3586e9e3444e8b3f0f90914626bfdc67def073782e9d7d5c215d45f238801b",
+      "render_wall_seconds": 1731.252031708
+    },
+    {
+      "index": 5,
+      "start": 133,
+      "end": 159,
+      "count": 27,
+      "sha256": "e1c3b1b9a4da6393f4bf6626da3b28c33b8ccd3d262d761a6a68e0f7857a7b93",
+      "render_wall_seconds": 681.409628052
+    },
+    {
+      "index": 6,
+      "start": 160,
+      "end": 199,
+      "count": 40,
+      "sha256": "60ffe37a7cb845f7a7c6761075c06d2e0725808ef6fb7057a7f71240df870896",
+      "render_wall_seconds": 1874.349586162
+    },
+    {
+      "index": 7,
+      "start": 200,
+      "end": 239,
+      "count": 40,
+      "sha256": "edea2c8a3c16666d42ba0f4ec28a59fe646e790a7e06866094266fe5856ce43a",
+      "render_wall_seconds": 2383.290464947
+    },
+    {
+      "index": 8,
+      "start": 240,
+      "end": 266,
+      "count": 27,
+      "sha256": "f31d63afab2e0a1ff2fa891d8835e98f455311e9965276bd8ac681afe47465c5",
+      "render_wall_seconds": 1210.4331035750001
+    },
+    {
+      "index": 9,
+      "start": 267,
+      "end": 306,
+      "count": 40,
+      "sha256": "367e87f241e831989940242fead7d0366c3727343c34e16cbff3711deb5f336c",
+      "render_wall_seconds": 758.047479384
+    },
+    {
+      "index": 10,
+      "start": 307,
+      "end": 309,
+      "count": 3,
+      "sha256": "cf3aefd8f7efbebea27109cbeaa64180df4db107b1e75ba5b6da26bf5a1199e2",
+      "render_wall_seconds": 82.33519152000001
+    },
+    {
+      "index": 11,
+      "start": 310,
+      "end": 349,
+      "count": 40,
+      "sha256": "e3af9ccff7bf88c1e138759b7d00dd48abda6b321f8b7f41007caced41993e92",
+      "render_wall_seconds": 898.9650231609999
+    },
+    {
+      "index": 12,
+      "start": 350,
+      "end": 354,
+      "count": 5,
+      "sha256": "69bacef8a9919b808f92c630150c9e868036ef0d036b0db2ef0eff79a4accd43",
+      "render_wall_seconds": 200.482996388
+    },
+    {
+      "index": 13,
+      "start": 355,
+      "end": 394,
+      "count": 40,
+      "sha256": "b0d252aaccc5001d23e3157692183da8d394719af4fe50c757399fbe20fd9c20",
+      "render_wall_seconds": 893.7627409019999
+    },
+    {
+      "index": 14,
+      "start": 395,
+      "end": 434,
+      "count": 40,
+      "sha256": "f03e66ffeb9163c72e7e456e4ab69c1db6ce161844c3caec67c29c0b6ca1f0fa",
+      "render_wall_seconds": 875.712749027
+    },
+    {
+      "index": 15,
+      "start": 435,
+      "end": 444,
+      "count": 10,
+      "sha256": "f3c42d1febd82238e42c66a03f80f7205468b01455bd436c0c0c6be87883868e",
+      "render_wall_seconds": 174.636027603
+    },
+    {
+      "index": 16,
+      "start": 445,
+      "end": 484,
+      "count": 40,
+      "sha256": "53633253be77cb28f12c6212ce6e70067aa896dc618b613ccb3bbdd191080a79",
+      "render_wall_seconds": 2307.638585763
+    },
+    {
+      "index": 17,
+      "start": 485,
+      "end": 524,
+      "count": 40,
+      "sha256": "d70c8bad09c08d400cfe974787741250ebf6d4871e6f9dccc2a895543cb52074",
+      "render_wall_seconds": 1212.306477283
+    },
+    {
+      "index": 18,
+      "start": 525,
+      "end": 564,
+      "count": 40,
+      "sha256": "528af8efdd71599cf7196219eb9d6a8fd4cb829cbf5d17ffdc340362a0de4eb6",
+      "render_wall_seconds": 2587.810875007
+    },
+    {
+      "index": 19,
+      "start": 565,
+      "end": 581,
+      "count": 17,
+      "sha256": "90b5e4235ba3dc8fee6d76c3da3824ee8c0e8f7a46c64e3b6ca96e8ae0e78561",
+      "render_wall_seconds": 942.333132976
+    },
+    {
+      "index": 20,
+      "start": 582,
+      "end": 621,
+      "count": 40,
+      "sha256": "2f88ab451025bdd736ddb2309e04feeae4f41d769068b92a6153347d85d6b7b7",
+      "render_wall_seconds": 1257.835276975
+    },
+    {
+      "index": 21,
+      "start": 622,
+      "end": 646,
+      "count": 25,
+      "sha256": "0a6584f08eb253c3f1e9cd98b26061e727ba296fa8c8493c31874703c0348879",
+      "render_wall_seconds": 1005.570019582
+    },
+    {
+      "index": 22,
+      "start": 647,
+      "end": 686,
+      "count": 40,
+      "sha256": "81e2a515ebff6516dbd94ada1a9a8873a3fedefb1f8e5cbd7953998995360e72",
+      "render_wall_seconds": 799.856017049
+    },
+    {
+      "index": 23,
+      "start": 687,
+      "end": 715,
+      "count": 29,
+      "sha256": "536b9b8f4140726099b36a50e9cb5d621c026b014e3d549c5025a42edfa0071b",
+      "render_wall_seconds": 577.6163405049999
+    },
+    {
+      "index": 24,
+      "start": 716,
+      "end": 755,
+      "count": 40,
+      "sha256": "45f077d1ca800501f72fd7f0809966fe21d9a8131cba2dc6ddfb9fa48e7aa0f3",
+      "render_wall_seconds": 862.8042249439999
+    },
+    {
+      "index": 25,
+      "start": 756,
+      "end": 767,
+      "count": 12,
+      "sha256": "3a3deb6ada8126f41faa29bcbe9c1b7998625f73b64aabbb9d79405109b001f3",
+      "render_wall_seconds": 176.845240312
+    },
+    {
+      "index": 26,
+      "start": 768,
+      "end": 807,
+      "count": 40,
+      "sha256": "a0fed4389d5e0b11ea0361b4bb6970587b12ddeea38744c2d7658c8c9631d6dd",
+      "render_wall_seconds": 1563.1848700360001
+    },
+    {
+      "index": 27,
+      "start": 808,
+      "end": 810,
+      "count": 3,
+      "sha256": "5d039d92d9b8b77dadb4d42077b2d46363d6cd89956f5084de7c8b00dddcf42e",
+      "render_wall_seconds": 172.925074965
+    },
+    {
+      "index": 28,
+      "start": 811,
+      "end": 850,
+      "count": 40,
+      "sha256": "d898640288a70c87ac701f4ca4a0df12c475a2d01ad074c9eaa533a60b6306fb",
+      "render_wall_seconds": 1112.1838204760002
+    },
+    {
+      "index": 29,
+      "start": 851,
+      "end": 890,
+      "count": 40,
+      "sha256": "d451401e04418e80647d3a6a9d363a133183d416e84f4a21dcef2b3306361599",
+      "render_wall_seconds": 1166.395624303
+    },
+    {
+      "index": 30,
+      "start": 891,
+      "end": 898,
+      "count": 8,
+      "sha256": "c324854790ad63ee0a3bf59ebddc1dd3068a98ef339dc32e969fdf8883036a89",
+      "render_wall_seconds": 375.093701371
+    },
+    {
+      "index": 31,
+      "start": 899,
+      "end": 938,
+      "count": 40,
+      "sha256": "d5962622204e5f67b1827e284fd7a477aa5ae1a8346c45bee98f594e06c5c699",
+      "render_wall_seconds": 872.684941246
+    },
+    {
+      "index": 32,
+      "start": 939,
+      "end": 958,
+      "count": 20,
+      "sha256": "ae8dddf866101c81c4381b2c67ae0b52fe088faccd1d10fe22c3cc3456b2e756",
+      "render_wall_seconds": 462.73143409999994
+    },
+    {
+      "index": 33,
+      "start": 959,
+      "end": 998,
+      "count": 40,
+      "sha256": "6ea888f238eabab9d4d841dd772809625de30d81a9a19ed59f36793e2e823744",
+      "render_wall_seconds": 1027.962147945
+    },
+    {
+      "index": 34,
+      "start": 999,
+      "end": 1038,
+      "count": 40,
+      "sha256": "137d01ff5e7dd8fd326cf5daa05a08f48ea4b4c3d2bf11a4882c1e07c65a8ff1",
+      "render_wall_seconds": 810.3249684350001
+    },
+    {
+      "index": 35,
+      "start": 1039,
+      "end": 1060,
+      "count": 22,
+      "sha256": "a327838d421db39997df63f14f4b128fcc46888196f71f862b27b47b008cbf6e",
+      "render_wall_seconds": 486.75492105499995
+    },
+    {
+      "index": 36,
+      "start": 1061,
+      "end": 1090,
+      "count": 30,
+      "sha256": "2b821160f26219765d011d79e21f0ec0f5da125a056e25857889229a4678f99d",
+      "render_wall_seconds": 404.82377273
+    },
+    {
+      "index": 37,
+      "start": 1091,
+      "end": 1130,
+      "count": 40,
+      "sha256": "0a1c8ff4adfc4520d6fed4c821076271b85ae99daf8bd2c5e1774b1a88f7b5c3",
+      "render_wall_seconds": 803.221574921
+    },
+    {
+      "index": 38,
+      "start": 1131,
+      "end": 1170,
+      "count": 40,
+      "sha256": "fffcb20cc9d6996daa74916789cd46348276c0f17e0fa576e29be6c5628b625a",
+      "render_wall_seconds": 847.683425982
+    },
+    {
+      "index": 39,
+      "start": 1171,
+      "end": 1174,
+      "count": 4,
+      "sha256": "9c6c808799aea087ddd21cd08796548fb29ba9352f2dc114aa56f3494995a0c1",
+      "render_wall_seconds": 133.559734567
+    },
+    {
+      "index": 40,
+      "start": 1175,
+      "end": 1201,
+      "count": 27,
+      "sha256": "9917ccd598ef3db33605fd19500ca64b80c5df1b2c4f44f9343b20a24b785f12",
+      "render_wall_seconds": 796.512272396
+    },
+    {
+      "index": 41,
+      "start": 1202,
+      "end": 1241,
+      "count": 40,
+      "sha256": "d15b3c56cbeba8a183daa2a276ea52f3b9134a297051e5f8a1e8f9e3095c3d5e",
+      "render_wall_seconds": 722.851390112
+    },
+    {
+      "index": 42,
+      "start": 1242,
+      "end": 1281,
+      "count": 40,
+      "sha256": "ef55c5ccbee8c1c426aebed27fc270ac09199e20e51472e5055bcc7ecb8fc255",
+      "render_wall_seconds": 705.179441648
+    },
+    {
+      "index": 43,
+      "start": 1282,
+      "end": 1287,
+      "count": 6,
+      "sha256": "a8b2717e7f2b9bf5e29e5250a6b9c8cc4db020a36ce53094d7f5843811097f98",
+      "render_wall_seconds": 170.61075997900002
+    },
+    {
+      "index": 44,
+      "start": 1288,
+      "end": 1327,
+      "count": 40,
+      "sha256": "0e67efb10cc1ff92f11d62bf3beb2310e871f8fdf695cbdfcea97b13fde64369",
+      "render_wall_seconds": 2957.270729102
+    },
+    {
+      "index": 45,
+      "start": 1328,
+      "end": 1367,
+      "count": 40,
+      "sha256": "84ea3ee4ead38b1fe1cc86d1af3aebab54b865e20b3658cf828bba24434ad932",
+      "render_wall_seconds": 2964.68307094
+    },
+    {
+      "index": 46,
+      "start": 1368,
+      "end": 1377,
+      "count": 10,
+      "sha256": "5093e5e57d5fa2c0c6ea848b29fc89994613c364afc8115bf7e8fe6b90720d1b",
+      "render_wall_seconds": 442.642275537
+    },
+    {
+      "index": 47,
+      "start": 1378,
+      "end": 1407,
+      "count": 30,
+      "sha256": "114a9f416e7435dc10c6352e2a08a923d7d0ea17e227541239ad360616f5b22a",
+      "render_wall_seconds": 1565.1535651989998
+    },
+    {
+      "index": 48,
+      "start": 1408,
+      "end": 1447,
+      "count": 40,
+      "sha256": "149cc8561450014c5e1615fefc65df6196a563756ad7bb9f65832e1ae5654bc7",
+      "render_wall_seconds": 2759.038245871
+    },
+    {
+      "index": 49,
+      "start": 1448,
+      "end": 1487,
+      "count": 40,
+      "sha256": "6b359f11c9d3b6325e3c1dbe2dc75cb7d279d4bccd287b5b2e89abe7e2334bb3",
+      "render_wall_seconds": 2027.5169352780001
+    },
+    {
+      "index": 50,
+      "start": 1488,
+      "end": 1517,
+      "count": 30,
+      "sha256": "c79b0e3e9be84bfbf9be7c108fbcdec8b204189789fe8cd351eee201a3afeb15",
+      "render_wall_seconds": 2092.4265148669997
+    },
+    {
+      "index": 51,
+      "start": 1518,
+      "end": 1556,
+      "count": 39,
+      "sha256": "9e77e4e0a6c7f09af1454dfc766071aa30e6978be49f56fb221f243deab397d1",
+      "render_wall_seconds": 3874.443217961
+    },
+    {
+      "index": 52,
+      "start": 1557,
+      "end": 1596,
+      "count": 40,
+      "sha256": "de7c35af13f0b9c927dfcb3b02cdbe3711612cf412ee98a831168d74af60345c",
+      "render_wall_seconds": 9019.908717954
+    },
+    {
+      "index": 53,
+      "start": 1597,
+      "end": 1636,
+      "count": 40,
+      "sha256": "86e668ce3d355e54ee63308a6cec5f3d76d42f38afdef2090a380f9677be619a",
+      "render_wall_seconds": 8640.8127838
+    },
+    {
+      "index": 54,
+      "start": 1637,
+      "end": 1649,
+      "count": 13,
+      "sha256": "09c07a5405f07cbbb5dfedbee908e21aa6879ecf4bea4dfaac8f2c86645fe032",
+      "render_wall_seconds": 4079.2853491369997
+    },
+    {
+      "index": 55,
+      "start": 1650,
+      "end": 1672,
+      "count": 23,
+      "sha256": "32a36a359e98c87b924834c6b5108d16cd2d3079b15d2101fd6c1693533cb79f",
+      "render_wall_seconds": 1507.255779178
+    },
+    {
+      "index": 56,
+      "start": 1673,
+      "end": 1697,
+      "count": 25,
+      "sha256": "fdbc244fde64f93bdefa1d8e7b738c778a65417d99c600c75f280948616707a6",
+      "render_wall_seconds": 1715.830769071
+    },
+    {
+      "index": 57,
+      "start": 1698,
+      "end": 1737,
+      "count": 40,
+      "sha256": "d4023bf1909927804335b1d3989b2ebe13aacbac99ee9fd99cff455bfa1f4939",
+      "render_wall_seconds": 4535.117458254001
+    },
+    {
+      "index": 58,
+      "start": 1738,
+      "end": 1764,
+      "count": 27,
+      "sha256": "ca0dee1fd82841be5d189ec62cacd76b927eb51922fdaf3c344a19f116cd739a",
+      "render_wall_seconds": 4307.698442216
+    },
+    {
+      "index": 59,
+      "start": 1765,
+      "end": 1804,
+      "count": 40,
+      "sha256": "e2f03fd9c6c6ce12add344c59fba557ada89139b88da21a940a99698743ccc50",
+      "render_wall_seconds": 1867.1635242159998
+    },
+    {
+      "index": 60,
+      "start": 1805,
+      "end": 1812,
+      "count": 8,
+      "sha256": "e376e88724588bb7fd88f69b1a63bd53521a6a133742d4d5be8889539a5916af",
+      "render_wall_seconds": 404.196825983
+    },
+    {
+      "index": 61,
+      "start": 1813,
+      "end": 1840,
+      "count": 28,
+      "sha256": "f35979f75d596e4db8f87c4aa1684d680cdecf8796c90795a6d5e17d3ea6be79",
+      "render_wall_seconds": 1354.1637886820001
+    },
+    {
+      "index": 62,
+      "start": 1841,
+      "end": 1878,
+      "count": 38,
+      "sha256": "e8144ec1a0fa97535330cb1d0f9b7323c0bc70b560e5764a13ddf9c662ea2c87",
+      "render_wall_seconds": 4520.142928425001
+    },
+    {
+      "index": 63,
+      "start": 1879,
+      "end": 1918,
+      "count": 40,
+      "sha256": "7024d72bf0cbb24110f0a6dbb701f357a2ee713061654ec94dc5e1f2f57ece28",
+      "render_wall_seconds": 9966.230226597
+    },
+    {
+      "index": 64,
+      "start": 1919,
+      "end": 1942,
+      "count": 24,
+      "sha256": "b56a8d1712d982a578c7adc53338b4b2694b7bddfa4c202d036602a56c296043",
+      "render_wall_seconds": 3123.835672516
+    },
+    {
+      "index": 65,
+      "start": 1943,
+      "end": 1982,
+      "count": 40,
+      "sha256": "57b1053212d3af89c73e7277b7ca397a3049c40fc167c2665e0cab3a8f922fcb",
+      "render_wall_seconds": 5660.252230591
+    },
+    {
+      "index": 66,
+      "start": 1983,
+      "end": 2022,
+      "count": 40,
+      "sha256": "99fca09617adc2f0831ff9a0ef1a6bd2d45be2c98403755b2b253f77160e1395",
+      "render_wall_seconds": 6526.235846429
+    },
+    {
+      "index": 67,
+      "start": 2023,
+      "end": 2039,
+      "count": 17,
+      "sha256": "824296a966cc4ef6fa959068ac71bc9d517ce92ea4aabf0e2220192e486ed1f1",
+      "render_wall_seconds": 3404.145834491
+    },
+    {
+      "index": 68,
+      "start": 2040,
+      "end": 2066,
+      "count": 27,
+      "sha256": "330a86d8cc95758a7d68fcec6a131d933522d4b5bf45c68d27a0a3f7225a0ecb",
+      "render_wall_seconds": 2061.7401377250003
+    },
+    {
+      "index": 69,
+      "start": 2067,
+      "end": 2106,
+      "count": 40,
+      "sha256": "af3b1004c41fea65db5da914865914c402212438c170d0c9549966e2aa345a75",
+      "render_wall_seconds": 1560.8447553689998
+    },
+    {
+      "index": 70,
+      "start": 2107,
+      "end": 2119,
+      "count": 13,
+      "sha256": "bf79420f6a8370a8cc4e27d0f859e62a563c540c0da57d222b2eac47594971f1",
+      "render_wall_seconds": 490.27818845400003
+    },
+    {
+      "index": 71,
+      "start": 2120,
+      "end": 2159,
+      "count": 40,
+      "sha256": "0b7ef99df7c559b99396b4cbf18dbc75d9331856a0de653fef40c0e47f14f57f",
+      "render_wall_seconds": 1427.925592493
+    },
+    {
+      "index": 72,
+      "start": 2160,
+      "end": 2168,
+      "count": 9,
+      "sha256": "6a005343bad7f179f5cb2dee695d7669fe833fc3a8862ea8dbb1baec89c43b75",
+      "render_wall_seconds": 343.991872589
+    },
+    {
+      "index": 73,
+      "start": 2169,
+      "end": 2208,
+      "count": 40,
+      "sha256": "33e20a3ada1db9ee8cec82ee133ddd077f4781fee72bf5935fa93fac519cebd0",
+      "render_wall_seconds": 860.1010552529999
+    },
+    {
+      "index": 74,
+      "start": 2209,
+      "end": 2248,
+      "count": 40,
+      "sha256": "a9e5d96761fa9ce5228c740224d7b1b854282dc549fcccefb62bec6414501865",
+      "render_wall_seconds": 1083.4361731259999
+    },
+    {
+      "index": 75,
+      "start": 2249,
+      "end": 2267,
+      "count": 19,
+      "sha256": "0a0a61b01ddc0b770b3fea84f6331558bb7a89d3e97d1d549913d2d438bfa3cb",
+      "render_wall_seconds": 531.359893015
+    },
+    {
+      "index": 76,
+      "start": 2268,
+      "end": 2307,
+      "count": 40,
+      "sha256": "191c4df8635ca8299229d870c5b783ec3b71ac919987c2087b28b7550074df6e",
+      "render_wall_seconds": 1412.6627363540001
+    },
+    {
+      "index": 77,
+      "start": 2308,
+      "end": 2345,
+      "count": 38,
+      "sha256": "4e0df8ed0d3992c29e3138a0be812d11e4de06b7e21b1107b3643b1c8b7fcbfb",
+      "render_wall_seconds": 2374.5528108689996
+    },
+    {
+      "index": 78,
+      "start": 2346,
+      "end": 2385,
+      "count": 40,
+      "sha256": "4f180e175c8213eb9b9c1f11cd84017e4a6f9cf66e6777674f44372020e0f10a",
+      "render_wall_seconds": 2168.728893856
+    },
+    {
+      "index": 79,
+      "start": 2386,
+      "end": 2393,
+      "count": 8,
+      "sha256": "a12dba2239158fa27dabde800f21b0be54edbfec691e45db677ca99f0c217715",
+      "render_wall_seconds": 409.714508521
+    },
+    {
+      "index": 80,
+      "start": 2394,
+      "end": 2430,
+      "count": 37,
+      "sha256": "88ab571e50cfac2c29142380891abcfc7a88f5303268059fe79e24147208e6d1",
+      "render_wall_seconds": 1302.0846738579999
+    },
+    {
+      "index": 81,
+      "start": 2431,
+      "end": 2470,
+      "count": 40,
+      "sha256": "57327a94271917a631a8ef57b672eca130abcf5deadefacaeaa53fff679f24ab",
+      "render_wall_seconds": 8884.378963518
+    },
+    {
+      "index": 82,
+      "start": 2471,
+      "end": 2475,
+      "count": 5,
+      "sha256": "6febaa083a32d540a36a18739b208a04bef351905c3185933df3176bc83d3c89",
+      "render_wall_seconds": 606.622815131
+    },
+    {
+      "index": 83,
+      "start": 2476,
+      "end": 2515,
+      "count": 40,
+      "sha256": "84cf38aa04784ebeb2fe6cfb238bd2c9e484b07cd9ec208afdf6ecca1e5618f5",
+      "render_wall_seconds": 8904.801978632
+    },
+    {
+      "index": 84,
+      "start": 2516,
+      "end": 2520,
+      "count": 5,
+      "sha256": "fe447355f5b4e4263b9fe3fc7313d41b97828cca8632561ca94d95a6a9feb75a",
+      "render_wall_seconds": 636.435837801
+    },
+    {
+      "index": 85,
+      "start": 2521,
+      "end": 2560,
+      "count": 40,
+      "sha256": "324460b7369592390bc58ee23b63c728da276352c772e070556e5d61d513c550",
+      "render_wall_seconds": 7865.142576311
+    },
+    {
+      "index": 86,
+      "start": 2561,
+      "end": 2572,
+      "count": 12,
+      "sha256": "5bd076af856f50a41503875f9e0d8a9cf820e1fb4b83e9419eac1e7d414ed9ae",
+      "render_wall_seconds": 1736.207816623
+    },
+    {
+      "index": 87,
+      "start": 2573,
+      "end": 2612,
+      "count": 40,
+      "sha256": "fc0731cd8b08f1b5a3fabdcfff80506c0d44484410d3f38e87e6e162c5d987ff",
+      "render_wall_seconds": 3280.749577474
+    },
+    {
+      "index": 88,
+      "start": 2613,
+      "end": 2624,
+      "count": 12,
+      "sha256": "9136c540d7449d20b2ad4d33d946f8e93968d330b158bd74c8b2f865aee62ea4",
+      "render_wall_seconds": 1431.04583874
+    },
+    {
+      "index": 89,
+      "start": 2625,
+      "end": 2664,
+      "count": 40,
+      "sha256": "d1fefc47667794791626667cd54a0216de0f9b72db315a87b3484dfbe77a4453",
+      "render_wall_seconds": 6523.364468103
+    },
+    {
+      "index": 90,
+      "start": 2665,
+      "end": 2670,
+      "count": 6,
+      "sha256": "f48faa13c54aa3f192fda3b72084605c9ac61f4846d148d0b3f5823f7b8e57ef",
+      "render_wall_seconds": 963.427209821
+    },
+    {
+      "index": 91,
+      "start": 2671,
+      "end": 2686,
+      "count": 16,
+      "sha256": "0559d83d93326fe7d20faa254043c182410520b7ad4881c6c6cc7f90eca31ac8",
+      "render_wall_seconds": 2487.501920795
+    },
+    {
+      "index": 92,
+      "start": 2687,
+      "end": 2726,
+      "count": 40,
+      "sha256": "aceedc51b9f7c649431675f4b37d83aeeba1b2f86c3c77dc0c9ab6305234162f",
+      "render_wall_seconds": 5420.061146122
+    },
+    {
+      "index": 93,
+      "start": 2727,
+      "end": 2732,
+      "count": 6,
+      "sha256": "d7030ca4d2fb61e3c8e803deb036c63bf86f3f54d94d02418f284c3e6dd5653d",
+      "render_wall_seconds": 614.211119862
+    },
+    {
+      "index": 94,
+      "start": 2733,
+      "end": 2760,
+      "count": 28,
+      "sha256": "34675356c3bd8efc452dd51c722aac8d2a80adc70667d20ce018a08fb91de76c",
+      "render_wall_seconds": 1013.8395773459999
+    },
+    {
+      "index": 95,
+      "start": 2761,
+      "end": 2800,
+      "count": 40,
+      "sha256": "aae7cb56a0bef7327f52246adce51929c5dc341914cda59d0239e5034da82399",
+      "render_wall_seconds": 7290.2252401900005
+    },
+    {
+      "index": 96,
+      "start": 2801,
+      "end": 2815,
+      "count": 15,
+      "sha256": "564a9a8c60c227fed52cbd63b113fbae5aa49ac409371a35be3a6a48c3087ba5",
+      "render_wall_seconds": 3266.7712510769998
+    },
+    {
+      "index": 97,
+      "start": 2816,
+      "end": 2851,
+      "count": 36,
+      "sha256": "0855ba4417113bb83cf7bec95964bb468cdf03ffcdf2939ad88198059ec884d0",
+      "render_wall_seconds": 4123.6186523569995
+    },
+    {
+      "index": 98,
+      "start": 2852,
+      "end": 2881,
+      "count": 30,
+      "sha256": "4ea549b953479479938770ae0da98806fc8f50950bcce594b8e6d4e2dc6915ec",
+      "render_wall_seconds": 4166.971039719
+    },
+    {
+      "index": 99,
+      "start": 2882,
+      "end": 2921,
+      "count": 40,
+      "sha256": "c779bf46c48f7d4859a4aec7b55fa91a9c6cdab754eafd78fac8686fe222541f",
+      "render_wall_seconds": 1979.200136187
+    },
+    {
+      "index": 100,
+      "start": 2922,
+      "end": 2961,
+      "count": 40,
+      "sha256": "ff2e92a73ff01ba5148ecc9deaded87c44becdc6878bd1401802ac064c9c7a47",
+      "render_wall_seconds": 2391.85603324
+    },
+    {
+      "index": 101,
+      "start": 2962,
+      "end": 2975,
+      "count": 14,
+      "sha256": "593071e831950c9c76a7e043719c1b5ad8695cdc783bb79916b8ea18492ae2d5",
+      "render_wall_seconds": 456.702233435
+    },
+    {
+      "index": 102,
+      "start": 2976,
+      "end": 3015,
+      "count": 40,
+      "sha256": "415ad9ab5003d9dc8216d878d2695a8fe8b643f967a35cb02a72de09c3f38b80",
+      "render_wall_seconds": 1889.303788143
+    },
+    {
+      "index": 103,
+      "start": 3016,
+      "end": 3044,
+      "count": 29,
+      "sha256": "a10db2a662b9ad36fffb8bac55c6247b6156f91eb2117486168ebe63873d71ed",
+      "render_wall_seconds": 1097.4131329049999
+    },
+    {
+      "index": 104,
+      "start": 3045,
+      "end": 3084,
+      "count": 40,
+      "sha256": "136a0cc83abca4d4f765b172593e43143dd8a11e9593c72f51542f1c6dc778b3",
+      "render_wall_seconds": 1665.2106941410002
+    },
+    {
+      "index": 105,
+      "start": 3085,
+      "end": 3124,
+      "count": 40,
+      "sha256": "e4bf3cf6f53a378c722ed6cd1e2f37652b0cc30e218379f2c4dead903936309b",
+      "render_wall_seconds": 873.660921767
+    },
+    {
+      "index": 106,
+      "start": 3125,
+      "end": 3164,
+      "count": 40,
+      "sha256": "c62cddecdafdffe00155fd075c59561ff23bb2770599437b9c90d139cbaff95b",
+      "render_wall_seconds": 1325.464313113
+    },
+    {
+      "index": 107,
+      "start": 3165,
+      "end": 3169,
+      "count": 5,
+      "sha256": "873b91ef0a3885c83ff74e69eff660c5ea0fd9f6adfe2953fe32b7b97243efb9",
+      "render_wall_seconds": 200.714790026
+    },
+    {
+      "index": 108,
+      "start": 3170,
+      "end": 3209,
+      "count": 40,
+      "sha256": "7e73204094f1e237ac5428756d3ce92ebbe6a7b74425da1763db57ddb369c97c",
+      "render_wall_seconds": 887.157565269
+    },
+    {
+      "index": 109,
+      "start": 3210,
+      "end": 3234,
+      "count": 25,
+      "sha256": "1011cff12c094436470d52465e8938d19cc844dd7bbea9a65aafb7e970d4c60a",
+      "render_wall_seconds": 609.618245785
+    },
+    {
+      "index": 110,
+      "start": 3235,
+      "end": 3274,
+      "count": 40,
+      "sha256": "ecd279924e4081c3f654d160889d81f00d6ccf2d99bd51a8a5098585f14823b6",
+      "render_wall_seconds": 1385.974142456
+    },
+    {
+      "index": 111,
+      "start": 3275,
+      "end": 3290,
+      "count": 16,
+      "sha256": "7131bd80f79cb49b3149520ab9269d6243df5d4b21ffea5c82c2ba4bed954502",
+      "render_wall_seconds": 613.542180078
+    },
+    {
+      "index": 112,
+      "start": 3291,
+      "end": 3330,
+      "count": 40,
+      "sha256": "ba6e3347805ec312bcf1ad1ec6fa827fdcd5288c55c5dc3d939d350e9d6d6e59",
+      "render_wall_seconds": 1294.620382748
+    },
+    {
+      "index": 113,
+      "start": 3331,
+      "end": 3343,
+      "count": 13,
+      "sha256": "0e6b9e10d76c4072c0f9dccff5a65385d3321f508e2873f90a59a15c1f715262",
+      "render_wall_seconds": 341.851177184
+    },
+    {
+      "index": 114,
+      "start": 3344,
+      "end": 3383,
+      "count": 40,
+      "sha256": "3f54b850dfbee94822309e8fb5140183c439c3b755bd5a4672185361c0f1f185",
+      "render_wall_seconds": 879.667858788
+    },
+    {
+      "index": 115,
+      "start": 3384,
+      "end": 3423,
+      "count": 40,
+      "sha256": "37e5f03be4268708c0bf4d55966fddfe36f3714a083b6c712bf932bdb6e82bea",
+      "render_wall_seconds": 1072.918563996
+    },
+    {
+      "index": 116,
+      "start": 3424,
+      "end": 3451,
+      "count": 28,
+      "sha256": "ccf7d60fa0e7f834af13b44d2e3cc1c1107c35804251a5df2f19398fdf92e47d",
+      "render_wall_seconds": 1064.27532772
+    },
+    {
+      "index": 117,
+      "start": 3452,
+      "end": 3491,
+      "count": 40,
+      "sha256": "45e71952eb86506d2b5aa13cced78681887198055e010252ad77a19ee13b8e3b",
+      "render_wall_seconds": 1329.401664729
+    },
+    {
+      "index": 118,
+      "start": 3492,
+      "end": 3498,
+      "count": 7,
+      "sha256": "e4ba7412673732cedfb965a9592f956eb6da192d56c1f746b4d120aa36b6f985",
+      "render_wall_seconds": 376.713222213
+    },
+    {
+      "index": 119,
+      "start": 3499,
+      "end": 3538,
+      "count": 40,
+      "sha256": "102bc5659c0812b4f3bf8314e48c947cbb704c9e7ef677acf7f1c1f6ac272ba2",
+      "render_wall_seconds": 1485.336414865
+    },
+    {
+      "index": 120,
+      "start": 3539,
+      "end": 3578,
+      "count": 40,
+      "sha256": "e417af50ee94d52af2e502216a3e0f9b9e2a47dd14f8b86fbbb771bd6c6b6890",
+      "render_wall_seconds": 1841.931756435
+    },
+    {
+      "index": 121,
+      "start": 3579,
+      "end": 3618,
+      "count": 40,
+      "sha256": "d3b7996795d273995685873955b81c5e22c6e50a6abf117f99438c0f708ae37c",
+      "render_wall_seconds": 1745.594187346
+    },
+    {
+      "index": 122,
+      "start": 3619,
+      "end": 3627,
+      "count": 9,
+      "sha256": "47161198a92f3a6c2d547933754ce7bbb49c47634b87ef262306da614559c200",
+      "render_wall_seconds": 319.00216093800003
+    }
+  ]
+}
