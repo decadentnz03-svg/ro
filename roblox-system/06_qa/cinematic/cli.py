@@ -7,9 +7,10 @@ from gate import *
 from media import actual_media,make_sheets
 from world_gate import verify_world
 from captions import verify as verify_captions
-REVIEW_SHOT=['three_actual_frames','motion_between_frames','scene_story_action','camera_route_cut','face_subject_visibility','contact_collision','state_continuity','asset_color_depth']
-WORLD_REVIEW=['actual_environment_only_views','terrain_horizon_biome','connected_paths_zones','foreground_midground_background','no_isolated_empty_backdrop','licensed_asset_variation','real_world_precedent_link_and_mapping','story_wide_and_camera_route']
-REVIEW_OVERALL=['watched_every_frame_in_sequence','opening_strip','whole_video_rhythm','camera_diversity','environment_diversity','word_sync','audio_caption','all_issues_resolved']
+from prop_policy import verify_prop_evidence
+REVIEW_SHOT=['three_actual_frames','motion_between_frames','scene_story_action','camera_route_cut','face_subject_visibility','contact_collision','state_continuity','asset_color_depth','physical_prop_source_and_semantics']
+WORLD_REVIEW=['actual_environment_only_views','terrain_horizon_biome','connected_paths_zones','foreground_midground_background','no_isolated_empty_backdrop','licensed_asset_variation','real_world_precedent_link_and_mapping','story_wide_and_camera_route','physical_prop_inventory_and_online_license']
+REVIEW_OVERALL=['watched_every_frame_in_sequence','opening_strip','whole_video_rhythm','camera_diversity','environment_diversity','word_sync','audio_caption','all_issues_resolved','every_physical_prop_is_actual_online_model']
 def git_commit(root):
  return subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip()
 def source_binding(m,root):
@@ -88,9 +89,11 @@ def main():
   if a.mode=='guard':
    # Gate artifact must be produced by successful same-workflow authorize dependency.
    receipt=load(a.receipt);review=load(a.review)
-   if not (receipt.get('kind')=='authorized-native-v1' and receipt.get('status')=='PASS' and receipt.get('binding')==binding and receipt.get('review_sha256')==sha(a.review) and receipt.get('report',{}).get('pass') is True and not receipt.get('report',{}).get('errors') and t.get('producer')=='blender-evaluated-v1' and review.get('approval')=='approved'):
+   if not (receipt.get('kind')=='authorized-native-v1' and receipt.get('status')=='PASS' and receipt.get('policy_version')==VERSION and receipt.get('binding')==binding and receipt.get('review_sha256')==sha(a.review) and receipt.get('report',{}).get('pass') is True and not receipt.get('report',{}).get('errors') and t.get('producer')=='blender-evaluated-v1' and review.get('approval')=='approved'):
     raise ValueError('Native render blocked: missing/invalid/stale actual gate receipt')
    if a.preview_run and str(receipt.get('preview_run'))!=str(a.preview_run):raise ValueError('Native render blocked: wrong preview run')
+   pp=verify_prop_evidence(m,t.get('prop_proof'),'animatic',range(1,m['frames']+1),Report())
+   if pp.errors:raise ValueError('Native render blocked: mandatory imported physical prop evidence missing')
    wr=verify_world(m,load(a.world),pathlib.Path(a.world).parent,Report())
    if wr.errors:raise ValueError('Native render blocked: world panorama evidence missing/stale')
    if not verify_captions(w,a.captions):raise ValueError('Native render blocked: caption clock changed')

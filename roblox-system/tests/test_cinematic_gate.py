@@ -6,7 +6,7 @@ from world_gate import verify_world
 from cli import review_template,validate_review
 def codes(r):return {i['code'] for i in r.errors}
 def evaluate(m,w,t,synthetic=True):
- t['manifest_digest']=digest(m);r=validate_plan(m,w)
+ t['manifest_digest']=digest(m);t['prop_proof']['manifest_digest']=digest(m);r=validate_plan(m,w)
  return validate_telemetry(m,w,t,r,allow_fixture=synthetic)
 class Gate(unittest.TestCase):
  def setUp(self):self.m,self.w,self.t=fixture()
