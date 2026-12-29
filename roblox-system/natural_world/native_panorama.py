@@ -148,7 +148,7 @@ marker('NATIVE_EVALUATION_READY',s.name)
 spline=path.data.splines[2];assert spline.type=='BEZIER'
 raw=[p for p in spline.bezier_points]
 # The authoring curve is an input-only object and may not have an evaluated matrix_world in this
-# view layer. Earlier A queried its local coordinates without the stored 110.935m translation.
+# view layer. A raycast missed; an input-only curve may have an unevaluated world matrix. Explicitly use authored basis.
 # Native inventory confirmed path is unparented; matrix_basis is the true authored local/world transform.
 assert path.parent is None
 path_xform=path.matrix_basis.copy()
@@ -249,7 +249,7 @@ def terrain_regions():
 def collect_vegetation():
  # Aggregate actual evaluated authored-render GN instances by real vegetation source names.
  # Never use hidden library proxy objects as evidence.
- rng=random.Random(8209);count=0;pts=[];examples=[];sig=hashlib.sha256();lo=[float('inf')]*3;hi=[-float('inf')]*3
+ rng=random.Random(8209);count=0;pts=[];examples=[];sig_xor=0;sig_sum=0;lo=[float('inf')]*3;hi=[-float('inf')]*3
  for inst in deps.object_instances:
   e=inst.object;name=real_original(e).name
   if not inst.is_instance or e.type not in ('MESH','CURVE') or not is_plant(name):continue
@@ -260,7 +260,8 @@ def collect_vegetation():
   blo,bhi=bounds(bb);dim=[bhi[i]-blo[i] for i in range(3)]
   if max(dim)<.55:continue
   count+=1
-  sig.update(json.dumps([name,list(inst.persistent_id),[vv(row) for row in inst.matrix_world]],separators=(',',':')).encode())
+  entry_hash=int.from_bytes(hashlib.sha256(json.dumps([name,list(inst.persistent_id),[vv(row) for row in inst.matrix_world]],separators=(',',':')).encode()).digest(),'big')
+  sig_xor^=entry_hash;sig_sum=(sig_sum+entry_hash)%(2**256)
   for i in range(3):lo[i]=min(lo[i],blo[i]);hi[i]=max(hi[i],bhi[i])
   c=sum(bb,Vector())/len(bb)
   # Deterministic reservoir of actual source geometry world points.
@@ -270,7 +271,7 @@ def collect_vegetation():
    if h<933:pts[h*3:h*3+3]=[c,bb[0],bb[6]]
   if len(examples)<20:examples.append({'native_object':name,'persistent_id':list(inst.persistent_id),'parent':parent.name,'bounds':[vv(blo),vv(bhi)]})
  assert count>10,'No actual authored-render vegetation instances captured'
- return pts,[lo,hi],count,examples,sig.hexdigest()
+ return pts,[lo,hi],count,examples,f'{count}:{sig_xor:064x}:{sig_sum:064x}'
 def ray_visible(eye,p,allowed):
  d=p-eye;length=d.length
  if length<.006:return True
