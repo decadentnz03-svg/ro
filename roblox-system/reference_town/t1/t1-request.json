@@ -1,8 +1,9 @@
 {
-  "variant": "B",
+  "variant": "C",
   "scope": "T1 detached house structures and four-pane yellow windows on exact T0 B; no film or furniture",
   "baseline_commit": "2c09123c8acdbcf2e05a1e6c24b490e3d8783c4d",
   "gate_pin": "65bafae965fd535e98daf0b8eff945e5c0ad9d0b",
   "method_pin": "040415ddf89e2b8793c16fe22f1dd7683b45bac2",
-  "art_correction": "A real render at a7751240/run 52629760454: all roofs/trim too thin, cyan shadow wall too dark, park and aerial houses small. One correction only: brighter local sage and timber, thicker cyan panel lips and gable pitch, actual timber fascia, tighter side/park/aerial/street cameras. Exact same T0 B mesh and 26 house placements; all pane emissions and active lamps preserved."
+  "art_correction": "B actual visual: overlapping panel lip edges, shallow perspective, too light/cyan wall and roof, generic two-storey window grids. C uses clean thick staggered actual panel solids with correct outward face winding and blue fascia, lower local cyan roof and warmer olive wall color, deeper staggered slate foundation, larger recessed yellow cross windows, more varied upper window rhythm, stronger real civic entrance canopy, and seven distinct anchor cameras including park at human height. No T0 or lot geometry changes. Residential window warmth preserved on all houses; civic-only secondary glazing gets muted blue, and recessed entry illumination creates subtle real dusk spill. Optics preview avoided excessive crop; extra native 540p roof/material witness.",
+  "owner_style_iteration_override": "2026-12-30 05:57 VN: continue targeted style corrections until achieved; no arbitrary one-round limit. Technical green is not aesthetic approval."
 }
