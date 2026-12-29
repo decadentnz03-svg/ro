@@ -1,0 +1,79 @@
+name: Bến Mai world proof test
+on:
+  push:
+    branches: [roblox/ben-mai-world-proof]
+    paths: ['roblox-system/ben_mai_world/test-request.json']
+permissions:
+  contents: read
+concurrency:
+  group: ben-mai-world-test
+  cancel-in-progress: false
+jobs:
+  evaluate-world:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore checksum-pinned public assets and test shared baseline
+        run: |
+          set -euo pipefail
+          test ! -d roblox-system/local
+          python3 -m pip install --break-system-packages -r roblox-system/requirements.txt Pillow
+          python3 roblox-system/ben_mai_world/prepare.py
+          cd roblox-system
+          python3 -m unittest discover -s tests -v
+      - name: Blender 4.3.2 / Mesa
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb fonts-dejavu-core
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender
+          tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+      - name: Render actual six environment panoramas from one scene in EEVEE
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/benmai-proof
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P roblox-system/ben_mai_world/render_world.py -- --mode panoramas --out /tmp/benmai-proof
+      - name: Verify same-scene world and real panorama PNG bytes with shared gate
+        run: |
+          python3 roblox-system/06_qa/cinematic/world_gate.py --manifest /tmp/benmai-proof/world-plan.json --world /tmp/benmai-proof/world-actual.json --root /tmp/benmai-proof --report /tmp/benmai-proof/world-gate.json
+          python3 - <<'PY'
+          import json,os,pathlib
+          p=pathlib.Path('/tmp/benmai-proof')
+          r=json.loads((p/'route-actual.json').read_text())
+          assert len(r['samples'])==336 and not any(x['collision'] for x in r['samples'])
+          (p/'source.json').write_text(json.dumps({'run':os.environ['GITHUB_RUN_ID'],'sha':os.environ['GITHUB_SHA'],'scope':'world environment proof only, preview 270x480, no episode approval','shared_gate_commit':'24066cdf0bd4b403a3d78431378d8225102714e1'},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benmai-test-panoramas
+          path: /tmp/benmai-proof/
+          if-no-files-found: warn
+  publish-test-evidence:
+    needs: evaluate-world
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: roblox/ben-mai-world-proof
+      - uses: actions/download-artifact@v4
+        with:
+          name: benmai-test-panoramas
+          path: /tmp/proof
+      - name: Publish world test evidence only
+        run: |
+          p=roblox-system/ben_mai_world/proof/${GITHUB_RUN_ID}/test
+          mkdir -p "$p"
+          cp -a /tmp/proof/. "$p/"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$p"
+          git commit -m "Bến Mai: actual EEVEE world test evidence"
+          git push origin HEAD:roblox/ben-mai-world-proof
