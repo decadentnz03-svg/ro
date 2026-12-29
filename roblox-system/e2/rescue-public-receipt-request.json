@@ -1,0 +1,16 @@
+{
+  "source_native_run": 52374600953,
+  "source_native_commit": "088c4f28c9b35c22da3d997c389a231980d0aa53",
+  "global_range": [
+    3144,
+    3231
+  ],
+  "look_revision": 2,
+  "scope": [
+    49
+  ],
+  "reason": "Remove only the separate 1751-vertex source showroom platform from the CC BY rescue truck, retain the entire vehicle and lights. Normalize against the actual 1.53 m vehicle height, place all four wheel contact patches on the existing 0.35 m station service pavement. Preserve original camera, lighting, actor-free staging, same 88 frames, word cue and all other native shots.",
+  "native_render_run": 52413118287,
+  "native_render_commit": "50fef0facdf2d1fd5d88236749c27453071b958a",
+  "note": "All three Blender render jobs succeeded. Source packaging erroneously required stage=school for the station rescue shot; this workflow validates station and repackages the unchanged native streams without rendering."
+}

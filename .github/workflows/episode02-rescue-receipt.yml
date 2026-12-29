@@ -1,0 +1,35 @@
+name: 'EP02 | Verify and pack existing successful S49 native renders only'
+on:
+  push:
+    branches: ['roblox/episode-02-door']
+    paths: ['roblox-system/e2/rescue-public-receipt-request.json']
+permissions: {contents: read, actions: read}
+jobs:
+  receipts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Verify real successful native Blender shards, not the known failing old packer
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          set -euo pipefail
+          gh api repos/$GITHUB_REPOSITORY/actions/runs/52413118287 | jq -e '.head_sha=="50fef0facdf2d1fd5d88236749c27453071b958a" and .head_branch=="roblox/episode-02-door"' >/dev/null
+          gh api repos/$GITHUB_REPOSITORY/actions/runs/52413118287/jobs | jq -e '[.jobs[] | select(.name|startswith("render (")) | select(.conclusion=="success")] | length==3' >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52413118287
+          github-token: ${{ github.token }}
+          pattern: 'EP02-rescue-contact-part-*'
+          path: '/tmp/e2-rescue'
+          merge-multiple: true
+      - name: Verify three MP4s and three PNGs against the station shot (not a classroom)
+        working-directory: roblox-system
+        run: |
+          set -euo pipefail
+          python3 e2/school_receipts.py /tmp/e2-rescue rescue-public-receipt-request.json
+          jq -e '.four_wheel_contact | length==4' /tmp/e2-rescue/four-wheel-contact-proof.json >/dev/null
+          jq -e '.native_render_run==52413118287 and .global_frame_in==3144 and .global_frame_out==3231 and (.sha256|length)==6' /tmp/e2-rescue/replacement-manifests/EP2_S49.json >/dev/null
+      - uses: actions/upload-artifact@v4
+        with: {name: EP02-repair-rescue-contact-complete, path: /tmp/e2-rescue, if-no-files-found: error, retention-days: 30}
