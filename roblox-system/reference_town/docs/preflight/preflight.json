@@ -1,0 +1,5575 @@
+{
+  "version": "4.3.2",
+  "scene_token": "140685537886240",
+  "object_count": 164,
+  "sources": 18,
+  "physical_mesh_objects": 124,
+  "scale_m": {
+    "foundation": [
+      6.8,
+      9.4,
+      0.3
+    ],
+    "door_width": 1.08,
+    "door_height": 2.15,
+    "avatar_m": 1.85,
+    "ceiling_clear_m": 2.57,
+    "ridge_cap_m": 5.17
+  },
+  "source_model_bounds": {
+    "H01_living_sofa": {
+      "objects": [
+        "H01_living_sofa__Couch_Medium1"
+      ],
+      "lo": [
+        -3.159848213195801,
+        -3.148595094680786,
+        0.3400000035762787
+      ],
+      "hi": [
+        -2.0801517963409424,
+        -0.8514050245285034,
+        1.2759143114089966
+      ],
+      "source_id": "q_couch_medium1",
+      "target_center": [
+        -2.62,
+        -2,
+        0.34
+      ],
+      "scale": [
+        0.49000000953674316,
+        0.49000000953674316,
+        0.49000000953674316
+      ],
+      "yaw": 90
+    },
+    "H01_living_rug": {
+      "objects": [
+        "H01_living_rug__Carpet_1"
+      ],
+      "lo": [
+        -1.8397098779678345,
+        -3.2074103355407715,
+        0.3449999988079071
+      ],
+      "hi": [
+        0.09970986843109131,
+        -0.392589807510376,
+        0.37835925817489624
+      ],
+      "source_id": "q_carpet_1",
+      "target_center": [
+        -0.87,
+        -1.8,
+        0.34500000000000003
+      ],
+      "scale": [
+        0.9100000262260437,
+        0.9100000262260437,
+        0.9100000262260437
+      ],
+      "yaw": 0
+    },
+    "H01_living_table": {
+      "objects": [
+        "H01_living_table__Table"
+      ],
+      "lo": [
+        -1.0771244764328003,
+        -2.7284631729125977,
+        0.3659999966621399
+      ],
+      "hi": [
+        -0.28287550806999207,
+        -1.1715368032455444,
+        0.8276803493499756
+      ],
+      "source_id": "q_table",
+      "target_center": [
+        -0.68,
+        -1.95,
+        0.36600000000000005
+      ],
+      "scale": [
+        0.5600000023841858,
+        0.5600000023841858,
+        0.5600000023841858
+      ],
+      "yaw": 0
+    },
+    "H01_living_plant": {
+      "objects": [
+        "H01_living_plant__Houseplant_1"
+      ],
+      "lo": [
+        2.542384147644043,
+        -4.157703876495361,
+        0.3400000035762787
+      ],
+      "hi": [
+        3.157615900039673,
+        -3.6022958755493164,
+        0.913886547088623
+      ],
+      "source_id": "q_houseplant_1",
+      "target_center": [
+        2.85,
+        -3.88,
+        0.34
+      ],
+      "scale": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "yaw": 0
+    },
+    "H01_bed": {
+      "objects": [
+        "H01_bed__Bed_Single"
+      ],
+      "lo": [
+        -2.6145777702331543,
+        2.095600128173828,
+        0.3399999737739563
+      ],
+      "hi": [
+        -1.585422158241272,
+        4.144400119781494,
+        1.0443792343139648
+      ],
+      "source_id": "q_bed_single",
+      "target_center": [
+        -2.1,
+        3.12,
+        0.34
+      ],
+      "scale": [
+        0.5199999809265137,
+        0.5199999809265137,
+        0.5199999809265137
+      ],
+      "yaw": 180
+    },
+    "H01_bedroom_rug": {
+      "objects": [
+        "H01_bedroom_rug__Carpet_Round"
+      ],
+      "lo": [
+        -1.6472384929656982,
+        1.5881487131118774,
+        0.3449999988079071
+      ],
+      "hi": [
+        0.24723845720291138,
+        3.5118510723114014,
+        0.3569597005844116
+      ],
+      "source_id": "q_carpet_round",
+      "target_center": [
+        -0.7,
+        2.55,
+        0.34500000000000003
+      ],
+      "scale": [
+        0.7599999904632568,
+        0.7599999904632568,
+        0.7599999904632568
+      ],
+      "yaw": 0
+    },
+    "H01_bedside": {
+      "objects": [
+        "H01_bedside__BottomDrawer",
+        "H01_bedside__Nightstand",
+        "H01_bedside__TopDrawer"
+      ],
+      "lo": [
+        -1.6138547658920288,
+        3.766674280166626,
+        0.3399999737739563
+      ],
+      "hi": [
+        -1.026145339012146,
+        4.2733259201049805,
+        0.8517394065856934
+      ],
+      "source_id": "q_nightstand",
+      "target_center": [
+        -1.32,
+        4.02,
+        0.34
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "yaw": 0
+    },
+    "H01_bedside_light": {
+      "objects": [
+        "H01_bedside_light__Light_Desk"
+      ],
+      "lo": [
+        -1.4331881999969482,
+        3.8160715103149414,
+        0.8517394065856934
+      ],
+      "hi": [
+        -1.2068119049072266,
+        4.223928451538086,
+        1.3676226139068604
+      ],
+      "source_id": "q_light_desk",
+      "target_center": [
+        -1.32,
+        4.02,
+        0.8517394065856934
+      ],
+      "scale": [
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "yaw": 0
+    },
+    "H01_bedroom_drawer": {
+      "objects": [
+        "H01_bedroom_drawer__Drawer_1"
+      ],
+      "lo": [
+        -0.5924853086471558,
+        3.66475510597229,
+        0.3400000035762787
+      ],
+      "hi": [
+        0.8324852585792542,
+        4.2352447509765625,
+        1.0299869775772095
+      ],
+      "source_id": "q_drawer_1",
+      "target_center": [
+        0.12,
+        3.95,
+        0.34
+      ],
+      "scale": [
+        0.5099999904632568,
+        0.5099999904632568,
+        0.5099999904632568
+      ],
+      "yaw": 0
+    },
+    "H01_kitchen_sink": {
+      "objects": [
+        "H01_kitchen_sink__Kitchen_Sink"
+      ],
+      "lo": [
+        2.588689088821411,
+        -2.5128111839294434,
+        0.3400000035762787
+      ],
+      "hi": [
+        3.171311140060425,
+        -1.9871890544891357,
+        1.3406857252120972
+      ],
+      "source_id": "q_kitchen_sink",
+      "target_center": [
+        2.88,
+        -2.25,
+        0.34
+      ],
+      "scale": [
+        0.5199999809265137,
+        0.5199999809265137,
+        0.5199999809265137
+      ],
+      "yaw": 90
+    },
+    "H01_kitchen_oven": {
+      "objects": [
+        "H01_kitchen_oven__Kitchen_Oven"
+      ],
+      "lo": [
+        2.577484607696533,
+        -1.5229191780090332,
+        0.3400000035762787
+      ],
+      "hi": [
+        3.1825153827667236,
+        -0.977080762386322,
+        1.2132813930511475
+      ],
+      "source_id": "q_kitchen_oven",
+      "target_center": [
+        2.88,
+        -1.25,
+        0.34
+      ],
+      "scale": [
+        0.5400000214576721,
+        0.5400000214576721,
+        0.5400000214576721
+      ],
+      "yaw": 90
+    },
+    "H01_kitchen_fridge": {
+      "objects": [
+        "H01_kitchen_fridge__Kitchen_Fridge"
+      ],
+      "lo": [
+        2.4154789447784424,
+        -0.5833258628845215,
+        0.3399999737739563
+      ],
+      "hi": [
+        3.1445207595825195,
+        0.14332586526870728,
+        2.1927285194396973
+      ],
+      "source_id": "q_kitchen_fridge",
+      "target_center": [
+        2.78,
+        -0.22,
+        0.34
+      ],
+      "scale": [
+        0.5600000023841858,
+        0.5600000023841858,
+        0.5600000023841858
+      ],
+      "yaw": 90
+    },
+    "H01_bath_sink": {
+      "objects": [
+        "H01_bath_sink__Bathroom_Sink"
+      ],
+      "lo": [
+        2.6117260456085205,
+        1.6309401988983154,
+        0.3400000035762787
+      ],
+      "hi": [
+        3.0682737827301025,
+        2.409059762954712,
+        1.150225043296814
+      ],
+      "source_id": "q_bathroom_sink",
+      "target_center": [
+        2.84,
+        2.02,
+        0.34
+      ],
+      "scale": [
+        0.5600000023841858,
+        0.5600000023841858,
+        0.5600000023841858
+      ],
+      "yaw": 90
+    },
+    "H01_bath_toilet": {
+      "objects": [
+        "H01_bath_toilet__Bathroom_Toilet"
+      ],
+      "lo": [
+        2.286816120147705,
+        3.4956064224243164,
+        0.3400000035762787
+      ],
+      "hi": [
+        2.8731837272644043,
+        4.3243937492370605,
+        1.2713298797607422
+      ],
+      "source_id": "q_bathroom_toilet",
+      "target_center": [
+        2.58,
+        3.91,
+        0.34
+      ],
+      "scale": [
+        0.49000000953674316,
+        0.49000000953674316,
+        0.49000000953674316
+      ],
+      "yaw": 180
+    },
+    "H01_living_ceiling_light": {
+      "objects": [
+        "H01_living_ceiling_light__Light_CeilingSingle"
+      ],
+      "lo": [
+        -0.9990873336791992,
+        -2.0041866302490234,
+        2.5512125492095947
+      ],
+      "hi": [
+        -0.800912618637085,
+        -1.7958133220672607,
+        2.9099998474121094
+      ],
+      "source_id": "q_light_ceilingsingle",
+      "target_center": [
+        -0.9,
+        -1.9,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "yaw": 0
+    },
+    "H01_bed_ceiling_light": {
+      "objects": [
+        "H01_bed_ceiling_light__Light_CeilingSingle"
+      ],
+      "lo": [
+        -1.3990873098373413,
+        2.4958136081695557,
+        2.5512125492095947
+      ],
+      "hi": [
+        -1.200912594795227,
+        2.7041866779327393,
+        2.9099998474121094
+      ],
+      "source_id": "q_light_ceilingsingle",
+      "target_center": [
+        -1.3,
+        2.6,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "yaw": 0
+    },
+    "H01_bath_ceiling_light": {
+      "objects": [
+        "H01_bath_ceiling_light__Light_CeilingSingle"
+      ],
+      "lo": [
+        1.9009126424789429,
+        2.6958134174346924,
+        2.5512125492095947
+      ],
+      "hi": [
+        2.0990872383117676,
+        2.904186487197876,
+        2.9099998474121094
+      ],
+      "source_id": "q_light_ceilingsingle",
+      "target_center": [
+        2,
+        2.8,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "yaw": 0
+    },
+    "H01_walkway_streetlight": {
+      "objects": [
+        "H01_walkway_streetlight__Streetlight_Single"
+      ],
+      "lo": [
+        3.4287753105163574,
+        -9.971224784851074,
+        0.11999999731779099
+      ],
+      "hi": [
+        3.7712244987487793,
+        -9.628775596618652,
+        2.954991102218628
+      ],
+      "source_id": "q_streetlight_single",
+      "target_center": [
+        3.6,
+        -9.8,
+        0.12
+      ],
+      "scale": [
+        2.5999999046325684,
+        2.5999999046325684,
+        2.5999999046325684
+      ],
+      "yaw": 0
+    }
+  },
+  "hdri_brightest_pixel": [
+    609,
+    392,
+    1024,
+    512
+  ],
+  "sun_altitude_deg": 43,
+  "sun_azimuth_deg": -60,
+  "cameras": [
+    {
+      "id": "P01",
+      "place": "H01_outdoor",
+      "ground": {
+        "object": "H01_road",
+        "point": [
+          0,
+          -14.2,
+          0.048
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.752
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 0
+      },
+      "context_roles": [
+        "building",
+        "path",
+        "terrain",
+        "vegetation"
+      ],
+      "context": [
+        {
+          "object": "H01_terrain",
+          "role": "terrain",
+          "visible": true,
+          "bbox": [
+            0,
+            0.7,
+            1,
+            0.8
+          ],
+          "depth_studs": 20.5849,
+          "actual_first_hit_grid_count": 16
+        },
+        {
+          "object": "H01_entry_walk",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            0.25,
+            0.7,
+            0.666667,
+            0.8
+          ],
+          "depth_studs": 15.2556,
+          "actual_first_hit_grid_count": 8
+        },
+        {
+          "object": "H01_entry_path_link",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            0.256429,
+            0.69021,
+            0.657605,
+            0.829552
+          ],
+          "depth_studs": 18.9026
+        },
+        {
+          "object": "H01_sidewalk",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            0,
+            0.8,
+            1,
+            0.95
+          ],
+          "depth_studs": 11.4064,
+          "actual_first_hit_grid_count": 36
+        },
+        {
+          "object": "H01_road",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            0,
+            0.95,
+            1,
+            1
+          ],
+          "depth_studs": 9.6998,
+          "actual_first_hit_grid_count": 12
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.45,
+            1,
+            0.65
+          ],
+          "depth_studs": 26.0889,
+          "actual_first_hit_grid_count": 30
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.260231,
+            0.491702,
+            0.739769,
+            0.59701
+          ],
+          "depth_studs": 51.0823
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.014118,
+            0.446801,
+            0.269711,
+            0.652856
+          ],
+          "depth_studs": 39.4647
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.730289,
+            0.446801,
+            0.985882,
+            0.652856
+          ],
+          "depth_studs": 39.4647
+        },
+        {
+          "object": "H01_gable_front",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.083333,
+            0.3,
+            0.916667,
+            0.45
+          ],
+          "depth_studs": 26.4225,
+          "actual_first_hit_grid_count": 18
+        },
+        {
+          "object": "H01_gable_back",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.260615,
+            0.416724,
+            0.739385,
+            0.491976
+          ],
+          "depth_studs": 51.1152
+        },
+        {
+          "object": "H01_foundation",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.65,
+            1,
+            0.7
+          ],
+          "depth_studs": 26.6922,
+          "actual_first_hit_grid_count": 9
+        },
+        {
+          "object": "H01_roof_panel_1_03",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.5,
+            0.345184,
+            0.892852,
+            0.474803
+          ],
+          "depth_studs": 36.22
+        },
+        {
+          "object": "H01_roof_panel_-1_03",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.107148,
+            0.345184,
+            0.5,
+            0.474803
+          ],
+          "depth_studs": 36.22
+        },
+        {
+          "object": "H01_ridge_north",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -0.322935,
+            0.333704,
+            1.322935,
+            0.55137
+          ],
+          "depth_studs": 232.7485
+        },
+        {
+          "object": "H01_ridge_east",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            1.43296,
+            0.291995,
+            2.49858,
+            0.553538
+          ],
+          "depth_studs": 169.5715
+        },
+        {
+          "object": "H01_ridge_south",
+          "role": "horizon",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_ridge_west",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -1.498175,
+            0.296931,
+            -0.433292,
+            0.550671
+          ],
+          "depth_studs": 169.5411
+        },
+        {
+          "object": "H01_lime_A_canopy",
+          "role": "vegetation",
+          "visible": true,
+          "bbox": [
+            -0.427535,
+            0.355539,
+            0.107006,
+            0.495082
+          ],
+          "depth_studs": 40.5755
+        },
+        {
+          "object": "H01_teal_B_canopy",
+          "role": "vegetation",
+          "visible": true,
+          "bbox": [
+            0.982336,
+            0.414391,
+            0.999998,
+            0.480099
+          ],
+          "depth_studs": 55.8637,
+          "actual_surface_samples": 8
+        },
+        {
+          "object": "H01_lime_C_canopy",
+          "role": "vegetation",
+          "visible": true,
+          "bbox": [
+            0.002012,
+            0.476599,
+            0.00814,
+            0.504833
+          ],
+          "depth_studs": 58.3984,
+          "actual_surface_samples": 8
+        },
+        {
+          "object": "H01_teal_D_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            1.3873,
+            0.208302,
+            2.661632,
+            0.473569
+          ],
+          "depth_studs": 31.5111
+        },
+        {
+          "object": "H01_front_left_glazing",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.147564,
+            0.49718,
+            0.290655,
+            0.574001
+          ],
+          "depth_studs": 26.25
+        },
+        {
+          "object": "H01_front_right_glazing",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.706581,
+            0.49718,
+            0.849644,
+            0.574001
+          ],
+          "depth_studs": 26.2388
+        },
+        {
+          "object": "H01_entry_open_panel",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.406524,
+            0.488714,
+            0.435076,
+            0.652782
+          ],
+          "depth_studs": 27.0885
+        },
+        {
+          "object": "H01_walkway_streetlight__Streetlight_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.476855,
+            0.338868,
+            1.702003,
+            0.840632
+          ],
+          "depth_studs": 15.3814
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "place": "H01_outdoor",
+      "ground": {
+        "object": "H01_terrain",
+        "point": [
+          8.9,
+          -9,
+          -0.012
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.812
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 0
+      },
+      "context_roles": [
+        "building",
+        "horizon",
+        "path",
+        "terrain",
+        "vegetation"
+      ],
+      "context": [
+        {
+          "object": "H01_terrain",
+          "role": "terrain",
+          "visible": true,
+          "bbox": [
+            0,
+            0.7,
+            1,
+            1
+          ],
+          "depth_studs": 12.3748,
+          "actual_first_hit_grid_count": 66
+        },
+        {
+          "object": "H01_entry_walk",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            -0.738285,
+            0.665321,
+            0.072544,
+            0.753871
+          ],
+          "depth_studs": 25.1857
+        },
+        {
+          "object": "H01_entry_path_link",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -0.738481,
+            0.670686,
+            0.119969,
+            0.75636
+          ],
+          "depth_studs": 25.286
+        },
+        {
+          "object": "H01_sidewalk",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -0.680033,
+            0.570148,
+            -0.60261,
+            0.573482
+          ],
+          "depth_studs": 24.7083
+        },
+        {
+          "object": "H01_road",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -1.043321,
+            0.572706,
+            -0.682504,
+            0.578682
+          ],
+          "depth_studs": 28.2024
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.4,
+            0.416667,
+            0.65
+          ],
+          "depth_studs": 25.0956,
+          "actual_first_hit_grid_count": 10
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.696391,
+            0.466457,
+            1.232995,
+            0.620156
+          ],
+          "depth_studs": 44.1557
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.022417,
+            0.462811,
+            0.703829,
+            0.624683
+          ],
+          "depth_studs": 41.1936
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.5,
+            0.4,
+            1,
+            0.7
+          ],
+          "depth_studs": 21.9331,
+          "actual_first_hit_grid_count": 23
+        },
+        {
+          "object": "H01_gable_front",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.083333,
+            0.3,
+            0.333333,
+            0.45
+          ],
+          "depth_studs": 26.3828,
+          "actual_first_hit_grid_count": 7
+        },
+        {
+          "object": "H01_gable_back",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.690001,
+            0.357557,
+            1.221129,
+            0.486582
+          ],
+          "depth_studs": 44.2881
+        },
+        {
+          "object": "H01_foundation",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.25,
+            0.65,
+            0.916667,
+            0.75
+          ],
+          "depth_studs": 23.847,
+          "actual_first_hit_grid_count": 4
+        },
+        {
+          "object": "H01_roof_panel_1_03",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.666667,
+            0.35,
+            0.916667,
+            0.45
+          ],
+          "depth_studs": 26.8435,
+          "actual_first_hit_grid_count": 2
+        },
+        {
+          "object": "H01_roof_panel_-1_03",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.285885,
+            0.324815,
+            0.593125,
+            0.477558
+          ],
+          "depth_studs": 36.5828
+        },
+        {
+          "object": "H01_ridge_north",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            0.753275,
+            -0.404027,
+            6.972013,
+            0.594887
+          ],
+          "depth_studs": 220.0852
+        },
+        {
+          "object": "H01_ridge_east",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            9.161903,
+            -1.03407,
+            10.197166,
+            0.636813
+          ],
+          "depth_studs": 143.4766
+        },
+        {
+          "object": "H01_ridge_south",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -8.19849,
+            -0.828507,
+            -7.402692,
+            0.59998
+          ],
+          "depth_studs": 180.5035
+        },
+        {
+          "object": "H01_ridge_west",
+          "role": "horizon",
+          "visible": true,
+          "bbox": [
+            -3.636135,
+            -0.196365,
+            0.645532,
+            0.571817
+          ],
+          "depth_studs": 190.5463
+        },
+        {
+          "object": "H01_lime_A_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            0.061429,
+            0.386526,
+            0.430608,
+            0.501564
+          ],
+          "depth_studs": 47.3041
+        },
+        {
+          "object": "H01_teal_B_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            1.288182,
+            0.209688,
+            2.119277,
+            0.469755
+          ],
+          "depth_studs": 39.3361
+        },
+        {
+          "object": "H01_lime_C_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            0.441286,
+            0.437443,
+            0.739551,
+            0.514417
+          ],
+          "depth_studs": 59.8651
+        },
+        {
+          "object": "H01_teal_D_canopy",
+          "role": "vegetation",
+          "visible": true,
+          "bbox": [
+            0.583333,
+            0,
+            1,
+            0.35
+          ],
+          "depth_studs": 7.5847,
+          "actual_first_hit_grid_count": 27
+        },
+        {
+          "object": "H01_front_left_glazing",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.049224,
+            0.498585,
+            0.102057,
+            0.566191
+          ],
+          "depth_studs": 31.7195
+        },
+        {
+          "object": "H01_front_right_glazing",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.25,
+            0.5,
+            0.333333,
+            0.6
+          ],
+          "depth_studs": 22.8693,
+          "actual_first_hit_grid_count": 2
+        },
+        {
+          "object": "H01_entry_open_panel",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.139837,
+            0.48768,
+            0.267909,
+            0.643219
+          ],
+          "depth_studs": 28.7663
+        },
+        {
+          "object": "H01_walkway_streetlight__Streetlight_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.115645,
+            0.28338,
+            -0.842837,
+            0.917215
+          ],
+          "depth_studs": 14.5039
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "place": "H01_outdoor",
+      "ground": {
+        "object": "H01_terrain",
+        "point": [
+          0,
+          13.2,
+          -0.012
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.842
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 0
+      },
+      "context_roles": [
+        "building",
+        "terrain",
+        "vegetation"
+      ],
+      "context": [
+        {
+          "object": "H01_terrain",
+          "role": "terrain",
+          "visible": true,
+          "bbox": [
+            0,
+            0.7,
+            1,
+            1
+          ],
+          "depth_studs": 13.801,
+          "actual_first_hit_grid_count": 72
+        },
+        {
+          "object": "H01_entry_walk",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            0.459942,
+            0.594391,
+            0.561907,
+            0.610632
+          ],
+          "depth_studs": 56.4174
+        },
+        {
+          "object": "H01_entry_path_link",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            0.459247,
+            0.597987,
+            0.562982,
+            0.612755
+          ],
+          "depth_studs": 56.0011
+        },
+        {
+          "object": "H01_sidewalk",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -1.814901,
+            0.591219,
+            2.814901,
+            0.598832
+          ],
+          "depth_studs": 63.3286
+        },
+        {
+          "object": "H01_road",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -1.659426,
+            0.581606,
+            2.659426,
+            0.594959
+          ],
+          "depth_studs": 74.0799
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.23707,
+            0.485804,
+            0.76293,
+            0.601283
+          ],
+          "depth_studs": 48.3803
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.45,
+            1,
+            0.65
+          ],
+          "depth_studs": 22.9629,
+          "actual_first_hit_grid_count": 35
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.752631,
+            0.432207,
+            1.063231,
+            0.671036
+          ],
+          "depth_studs": 36.8427
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            -0.063231,
+            0.432207,
+            0.247369,
+            0.671036
+          ],
+          "depth_studs": 36.8427
+        },
+        {
+          "object": "H01_gable_front",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.237303,
+            0.403496,
+            0.762697,
+            0.486115
+          ],
+          "depth_studs": 48.4213
+        },
+        {
+          "object": "H01_gable_back",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.3,
+            1,
+            0.45
+          ],
+          "depth_studs": 23.7371,
+          "actual_first_hit_grid_count": 24
+        },
+        {
+          "object": "H01_foundation",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            -0.053755,
+            0.602621,
+            1.053755,
+            0.704237
+          ],
+          "depth_studs": 35.9635
+        },
+        {
+          "object": "H01_roof_panel_1_03",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.12854,
+            0.354536,
+            0.5,
+            0.476815
+          ],
+          "depth_studs": 39.4966
+        },
+        {
+          "object": "H01_roof_panel_-1_03",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.5,
+            0.354536,
+            0.87146,
+            0.476815
+          ],
+          "depth_studs": 39.4966
+        },
+        {
+          "object": "H01_ridge_north",
+          "role": "horizon",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_ridge_east",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -1.614157,
+            0.275178,
+            -0.488466,
+            0.552192
+          ],
+          "depth_studs": 168.9691
+        },
+        {
+          "object": "H01_ridge_south",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -0.328499,
+            0.307677,
+            1.328499,
+            0.546744
+          ],
+          "depth_studs": 238.4156
+        },
+        {
+          "object": "H01_ridge_west",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            1.488788,
+            0.280415,
+            2.613764,
+            0.54916
+          ],
+          "depth_studs": 168.9387
+        },
+        {
+          "object": "H01_lime_A_canopy",
+          "role": "vegetation",
+          "visible": true,
+          "bbox": [
+            0.894609,
+            0.355736,
+            1.42177,
+            0.493815
+          ],
+          "depth_studs": 41.8692
+        },
+        {
+          "object": "H01_teal_B_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            -1.520046,
+            0.110562,
+            -0.121176,
+            0.445612
+          ],
+          "depth_studs": 28.9993
+        },
+        {
+          "object": "H01_lime_C_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            1.325411,
+            0.179814,
+            2.779021,
+            0.477985
+          ],
+          "depth_studs": 27.6694
+        },
+        {
+          "object": "H01_teal_D_canopy",
+          "role": "vegetation",
+          "visible": true,
+          "bbox": [
+            -0.287344,
+            0.415879,
+            0.082194,
+            0.506881
+          ],
+          "depth_studs": 57.653
+        },
+        {
+          "object": "H01_front_left_glazing",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.615681,
+            0.514629,
+            0.693777,
+            0.556925
+          ],
+          "depth_studs": 48.6855
+        },
+        {
+          "object": "H01_front_right_glazing",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.307757,
+            0.514629,
+            0.385846,
+            0.556925
+          ],
+          "depth_studs": 48.6794
+        },
+        {
+          "object": "H01_entry_open_panel",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.539592,
+            0.508369,
+            0.554326,
+            0.603874
+          ],
+          "depth_studs": 47.076
+        },
+        {
+          "object": "H01_walkway_streetlight__Streetlight_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            0.272828,
+            0.498458,
+            0.297694,
+            0.594403
+          ],
+          "depth_studs": 62.924
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "place": "H01_outdoor",
+      "ground": {
+        "object": "H01_terrain",
+        "point": [
+          -13.7,
+          1,
+          -0.012
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.812
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 0
+      },
+      "context_roles": [
+        "building",
+        "path",
+        "terrain",
+        "vegetation"
+      ],
+      "context": [
+        {
+          "object": "H01_terrain",
+          "role": "terrain",
+          "visible": true,
+          "bbox": [
+            0,
+            0.65,
+            1,
+            1
+          ],
+          "depth_studs": 13.5731,
+          "actual_first_hit_grid_count": 83
+        },
+        {
+          "object": "H01_entry_walk",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            1.008772,
+            0.612843,
+            1.431067,
+            0.629556
+          ],
+          "depth_studs": 43.6248
+        },
+        {
+          "object": "H01_entry_path_link",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            0.980911,
+            0.618096,
+            1.431122,
+            0.630863
+          ],
+          "depth_studs": 43.4145
+        },
+        {
+          "object": "H01_sidewalk",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            0.666308,
+            0.553501,
+            0.7054,
+            0.555118
+          ],
+          "depth_studs": 47.9954
+        },
+        {
+          "object": "H01_road",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            0.706636,
+            0.554305,
+            0.861731,
+            0.555203
+          ],
+          "depth_studs": 55.4131
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.826174,
+            0.446628,
+            1.125492,
+            0.631741
+          ],
+          "depth_studs": 40.1055
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            -0.103871,
+            0.440969,
+            0.122115,
+            0.63877
+          ],
+          "depth_studs": 38.3552
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.45,
+            1,
+            0.65
+          ],
+          "depth_studs": 27.9562,
+          "actual_first_hit_grid_count": 36
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.117836,
+            0.47643,
+            0.830863,
+            0.594883
+          ],
+          "depth_studs": 46.2965
+        },
+        {
+          "object": "H01_gable_front",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.816679,
+            0.31648,
+            1.106275,
+            0.47882
+          ],
+          "depth_studs": 40.4107
+        },
+        {
+          "object": "H01_gable_back",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            -0.082596,
+            0.302411,
+            0.132541,
+            0.476802
+          ],
+          "depth_studs": 38.7157
+        },
+        {
+          "object": "H01_foundation",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            -0.089642,
+            0.593651,
+            1.113135,
+            0.66425
+          ],
+          "depth_studs": 37.3924
+        },
+        {
+          "object": "H01_roof_panel_1_03",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.522758,
+            0.352807,
+            0.657537,
+            0.479944
+          ],
+          "depth_studs": 42.9158
+        },
+        {
+          "object": "H01_roof_panel_-1_03",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.554758,
+            0.287769,
+            0.750922,
+            0.466567
+          ],
+          "depth_studs": 33.0336
+        },
+        {
+          "object": "H01_ridge_north",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -2.194978,
+            0.248897,
+            -0.872685,
+            0.546588
+          ],
+          "depth_studs": 195.4481
+        },
+        {
+          "object": "H01_ridge_east",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -0.634493,
+            0.259916,
+            1.380518,
+            0.545491
+          ],
+          "depth_studs": 201.9127
+        },
+        {
+          "object": "H01_ridge_south",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            1.63019,
+            0.275799,
+            2.520918,
+            0.540757
+          ],
+          "depth_studs": 208.9819
+        },
+        {
+          "object": "H01_ridge_west",
+          "role": "horizon",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_lime_A_canopy",
+          "role": "vegetation",
+          "visible": true,
+          "bbox": [
+            0.416667,
+            0.25,
+            1,
+            0.45
+          ],
+          "depth_studs": 18.9842,
+          "actual_first_hit_grid_count": 19
+        },
+        {
+          "object": "H01_teal_B_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            -0.052908,
+            0.386664,
+            0.272133,
+            0.489896
+          ],
+          "depth_studs": 56.8642
+        },
+        {
+          "object": "H01_lime_C_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            -1.756463,
+            0.073533,
+            -0.152595,
+            0.466109
+          ],
+          "depth_studs": 22.7685
+        },
+        {
+          "object": "H01_teal_D_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            0.712059,
+            0.427428,
+            0.972483,
+            0.504339
+          ],
+          "depth_studs": 63.1163
+        },
+        {
+          "object": "H01_front_left_glazing",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            1.000407,
+            0.495378,
+            1.059048,
+            0.558309
+          ],
+          "depth_studs": 35.1262
+        },
+        {
+          "object": "H01_front_right_glazing",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.856266,
+            0.5042,
+            0.890121,
+            0.550928
+          ],
+          "depth_studs": 45.1426
+        },
+        {
+          "object": "H01_entry_open_panel",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.864095,
+            0.493852,
+            0.967937,
+            0.610285
+          ],
+          "depth_studs": 38.129
+        },
+        {
+          "object": "H01_walkway_streetlight__Streetlight_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.174353,
+            0.481782,
+            1.217766,
+            0.599796
+          ],
+          "depth_studs": 55.1245
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "place": "H01_outdoor",
+      "ground": {
+        "object": "H01_sidewalk",
+        "point": [
+          1.2,
+          -9.6,
+          0.12
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.66
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 0
+      },
+      "context_roles": [
+        "building",
+        "path",
+        "terrain"
+      ],
+      "context": [
+        {
+          "object": "H01_terrain",
+          "role": "terrain",
+          "visible": true,
+          "bbox": [
+            0,
+            0.8,
+            1,
+            1
+          ],
+          "depth_studs": 11.2551,
+          "actual_first_hit_grid_count": 16
+        },
+        {
+          "object": "H01_entry_walk",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            0,
+            0.85,
+            0.583333,
+            1
+          ],
+          "depth_studs": 10.2073,
+          "actual_first_hit_grid_count": 20
+        },
+        {
+          "object": "H01_entry_path_link",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -4.755143,
+            0.83609,
+            0.630977,
+            7.522154
+          ],
+          "depth_studs": 8.3793
+        },
+        {
+          "object": "H01_sidewalk",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -6.431653,
+            0.662475,
+            -5.267526,
+            0.700594
+          ],
+          "depth_studs": 5.8596
+        },
+        {
+          "object": "H01_road",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -30.476532,
+            0.697781,
+            -6.475122,
+            1.298243
+          ],
+          "depth_studs": 13.5745
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.3,
+            1,
+            0.75
+          ],
+          "depth_studs": 13.3238,
+          "actual_first_hit_grid_count": 56
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.5,
+            0.45,
+            0.583333,
+            0.6
+          ],
+          "depth_studs": 39.3137,
+          "actual_surface_samples": 11,
+          "actual_first_hit_grid_count": 2
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            -0.321696,
+            0.353903,
+            0.406396,
+            0.719895
+          ],
+          "depth_studs": 28.7723
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            1.091896,
+            0.291314,
+            1.668783,
+            0.795797
+          ],
+          "depth_studs": 26.6202
+        },
+        {
+          "object": "H01_gable_front",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.05,
+            1,
+            0.35
+          ],
+          "depth_studs": 14.8419,
+          "actual_first_hit_grid_count": 50
+        },
+        {
+          "object": "H01_gable_back",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.392836,
+            0.328076,
+            1.106738,
+            0.454398
+          ],
+          "depth_studs": 38.9325
+        },
+        {
+          "object": "H01_foundation",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.75,
+            1,
+            0.85
+          ],
+          "depth_studs": 14.0834,
+          "actual_first_hit_grid_count": 4
+        },
+        {
+          "object": "H01_roof_panel_1_03",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.632177,
+            0.141483,
+            1.391473,
+            0.412604
+          ],
+          "depth_studs": 23.7887
+        },
+        {
+          "object": "H01_roof_panel_-1_03",
+          "role": "building",
+          "visible": false,
+          "bbox": [
+            0.027418,
+            0.183667,
+            0.659205,
+            0.422342
+          ],
+          "depth_studs": 25.1325
+        },
+        {
+          "object": "H01_ridge_north",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -0.051268,
+            0.220751,
+            2.052734,
+            0.538325
+          ],
+          "depth_studs": 220.4091
+        },
+        {
+          "object": "H01_ridge_east",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            2.281546,
+            0.008767,
+            5.055029,
+            0.550179
+          ],
+          "depth_studs": 164.0341
+        },
+        {
+          "object": "H01_ridge_south",
+          "role": "horizon",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_ridge_west",
+          "role": "horizon",
+          "visible": false,
+          "bbox": [
+            -0.968722,
+            0.268693,
+            -0.176346,
+            0.53245
+          ],
+          "depth_studs": 170.3471
+        },
+        {
+          "object": "H01_lime_A_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            -0.675737,
+            0.233194,
+            0.118059,
+            0.460919
+          ],
+          "depth_studs": 31.9696
+        },
+        {
+          "object": "H01_teal_B_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            1.180775,
+            0.255999,
+            1.949305,
+            0.456122
+          ],
+          "depth_studs": 43.2442
+        },
+        {
+          "object": "H01_lime_C_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            -0.09502,
+            0.381053,
+            0.328245,
+            0.490576
+          ],
+          "depth_studs": 48.3768
+        },
+        {
+          "object": "H01_teal_D_canopy",
+          "role": "vegetation",
+          "visible": false,
+          "bbox": [
+            3.068013,
+            -5.261003,
+            23.184729,
+            0.320826
+          ],
+          "depth_studs": 21.9576
+        },
+        {
+          "object": "H01_front_left_glazing",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0,
+            0.45,
+            0.083333,
+            0.6
+          ],
+          "depth_studs": 15.47,
+          "actual_first_hit_grid_count": 3
+        },
+        {
+          "object": "H01_front_right_glazing",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.916667,
+            0.4,
+            1,
+            0.6
+          ],
+          "depth_studs": 13.2335,
+          "actual_first_hit_grid_count": 4
+        },
+        {
+          "object": "H01_entry_open_panel",
+          "role": "building",
+          "visible": true,
+          "bbox": [
+            0.333333,
+            0.4,
+            0.416667,
+            0.75
+          ],
+          "depth_studs": 15.0818,
+          "actual_first_hit_grid_count": 7
+        },
+        {
+          "object": "H01_walkway_streetlight__Streetlight_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        }
+      ]
+    },
+    {
+      "id": "I01",
+      "place": "H01_interior",
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          0.4,
+          -3.94,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.66
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 1
+      },
+      "context_roles": [
+        "floor",
+        "interior",
+        "path",
+        "prop"
+      ],
+      "context": [
+        {
+          "object": "H01_hall_floor",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            -1.280198,
+            0.632832,
+            3.725886,
+            1.387521
+          ],
+          "depth_studs": 7.5904
+        },
+        {
+          "object": "H01_living_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            0,
+            0.6,
+            1,
+            0.9
+          ],
+          "depth_studs": 10.4239,
+          "actual_first_hit_grid_count": 23
+        },
+        {
+          "object": "H01_kitchen_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            3.858534,
+            1.026013,
+            5.656643,
+            1.294394
+          ],
+          "depth_studs": 9.7814
+        },
+        {
+          "object": "H01_bedroom_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            0.784871,
+            0.527683,
+            2.044078,
+            0.759372
+          ],
+          "depth_studs": 19.2799
+        },
+        {
+          "object": "H01_bath_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            2.088762,
+            0.607082,
+            5.277776,
+            1.199164
+          ],
+          "depth_studs": 19.2366
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -1.667775,
+            -0.009945,
+            -1.10458,
+            0.903215
+          ],
+          "depth_studs": 2.4866
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0.2,
+            0.75,
+            0.6
+          ],
+          "depth_studs": 13.1945,
+          "actual_first_hit_grid_count": 42
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            3.430613,
+            0.136085,
+            4.019256,
+            0.726046
+          ],
+          "depth_studs": 13.4138
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            1.0845,
+            0.141809,
+            3.904563,
+            0.718591
+          ],
+          "depth_studs": 23.3934
+        },
+        {
+          "object": "H01_room_divider",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.75,
+            0.25,
+            1,
+            0.6
+          ],
+          "depth_studs": 15.396,
+          "actual_first_hit_grid_count": 21
+        },
+        {
+          "object": "H01_bath_partition",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            2.03188,
+            0.140896,
+            2.376686,
+            0.77133
+          ],
+          "depth_studs": 18.2701
+        },
+        {
+          "object": "H01_ceiling",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0,
+            1,
+            0.25
+          ],
+          "depth_studs": 8.548,
+          "actual_first_hit_grid_count": 52
+        },
+        {
+          "object": "H01_bed_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            1.181054,
+            0.301823,
+            1.349025,
+            0.644891
+          ],
+          "depth_studs": 15.2424
+        },
+        {
+          "object": "H01_bath_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            2.564194,
+            0.233382,
+            3.148512,
+            0.865137
+          ],
+          "depth_studs": 14.7773
+        },
+        {
+          "object": "H01_living_sofa__Couch_Medium1",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0,
+            0.5,
+            0.666667,
+            0.8
+          ],
+          "depth_studs": 10.0925,
+          "actual_first_hit_grid_count": 35
+        },
+        {
+          "object": "H01_living_rug__Carpet_1",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0,
+            0.7,
+            1,
+            1
+          ],
+          "depth_studs": 7.2871,
+          "actual_first_hit_grid_count": 24
+        },
+        {
+          "object": "H01_living_table__Table",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.416667,
+            0.65,
+            1,
+            1
+          ],
+          "depth_studs": 6.0778,
+          "actual_first_hit_grid_count": 29
+        },
+        {
+          "object": "H01_living_plant__Houseplant_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bed__Bed_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.009664,
+            0.47143,
+            1.40496,
+            0.60086
+          ],
+          "depth_studs": 20.5484
+        },
+        {
+          "object": "H01_bedroom_rug__Carpet_Round",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.177623,
+            0.565757,
+            1.881335,
+            0.69289
+          ],
+          "depth_studs": 18.3405
+        },
+        {
+          "object": "H01_bedside__BottomDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.384234,
+            0.527354,
+            1.510802,
+            0.558871
+          ],
+          "depth_studs": 22.2862
+        },
+        {
+          "object": "H01_bedside__Nightstand",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.361229,
+            0.500784,
+            1.540804,
+            0.576081
+          ],
+          "depth_studs": 22.3348
+        },
+        {
+          "object": "H01_bedside__TopDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.387805,
+            0.510263,
+            1.514618,
+            0.539045
+          ],
+          "depth_studs": 22.2116
+        },
+        {
+          "object": "H01_bedside_light__Light_Desk",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.416892,
+            0.446802,
+            1.506026,
+            0.512364
+          ],
+          "depth_studs": 22.1412
+        },
+        {
+          "object": "H01_bedroom_drawer__Drawer_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.615449,
+            0.494651,
+            2.144402,
+            0.63295
+          ],
+          "depth_studs": 21.6317
+        },
+        {
+          "object": "H01_kitchen_sink__Kitchen_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_oven__Kitchen_Oven",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            8.123385,
+            1.563109,
+            73.570084,
+            8.435081
+          ],
+          "depth_studs": 10.4267
+        },
+        {
+          "object": "H01_kitchen_fridge__Kitchen_Fridge",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            4.433992,
+            -0.34253,
+            28.786446,
+            2.933153
+          ],
+          "depth_studs": 12.0992
+        },
+        {
+          "object": "H01_bath_sink__Bathroom_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            3.425847,
+            0.615303,
+            4.739386,
+            1.010422
+          ],
+          "depth_studs": 17.7331
+        },
+        {
+          "object": "H01_bath_toilet__Bathroom_Toilet",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.790879,
+            0.508717,
+            3.490588,
+            0.753331
+          ],
+          "depth_studs": 22.2545
+        },
+        {
+          "object": "H01_living_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.833333,
+            0.1,
+            0.916667,
+            0.2
+          ],
+          "depth_studs": 6.6474,
+          "actual_first_hit_grid_count": 2
+        },
+        {
+          "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.376682,
+            0.241438,
+            1.458996,
+            0.299016
+          ],
+          "depth_studs": 18.3695
+        },
+        {
+          "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.952504,
+            0.141756,
+            3.218228,
+            0.247989
+          ],
+          "depth_studs": 18.8263
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "place": "H01_interior",
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          -0.78,
+          0.3,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.67
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 1
+      },
+      "context_roles": [
+        "floor",
+        "interior",
+        "path",
+        "prop"
+      ],
+      "context": [
+        {
+          "object": "H01_hall_floor",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            0,
+            0.6,
+            1,
+            1
+          ],
+          "depth_studs": 9.3196,
+          "actual_first_hit_grid_count": 67
+        },
+        {
+          "object": "H01_living_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            1.468032,
+            0.696792,
+            2.299329,
+            0.781751
+          ],
+          "depth_studs": 8.4583
+        },
+        {
+          "object": "H01_kitchen_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            0,
+            0.6,
+            0.25,
+            0.7
+          ],
+          "depth_studs": 14.7053,
+          "actual_first_hit_grid_count": 3
+        },
+        {
+          "object": "H01_bedroom_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            -8.219034,
+            5.440451,
+            -8.010218,
+            5.443339
+          ],
+          "depth_studs": 8.2383
+        },
+        {
+          "object": "H01_bath_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            -6.725901,
+            1.243695,
+            -2.9608,
+            4.267303
+          ],
+          "depth_studs": 11.0635
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.25,
+            0.25,
+            1,
+            0.65
+          ],
+          "depth_studs": 14.7693,
+          "actual_first_hit_grid_count": 46
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            2.336207,
+            0.117805,
+            2.765863,
+            0.780923
+          ],
+          "depth_studs": 7.1863
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0.25,
+            0.25,
+            0.6
+          ],
+          "depth_studs": 15.7296,
+          "actual_surface_samples": 6,
+          "actual_first_hit_grid_count": 21
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_room_divider",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -3.842985,
+            -0.165716,
+            -2.431949,
+            1.20032
+          ],
+          "depth_studs": 2.9277
+        },
+        {
+          "object": "H01_bath_partition",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -117.928848,
+            -32.636589,
+            -5.185036,
+            4.234476
+          ],
+          "depth_studs": 7.971
+        },
+        {
+          "object": "H01_ceiling",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0,
+            1,
+            0.25
+          ],
+          "depth_studs": 7.9457,
+          "actual_first_hit_grid_count": 60
+        },
+        {
+          "object": "H01_bed_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bath_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            -95.680656,
+            -0.239828,
+            -3.180895,
+            33.64801
+          ],
+          "depth_studs": 7.1551
+        },
+        {
+          "object": "H01_living_sofa__Couch_Medium1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.917796,
+            0.609029,
+            32.647343,
+            11.960732
+          ],
+          "depth_studs": 8.598
+        },
+        {
+          "object": "H01_living_rug__Carpet_1",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.583333,
+            0.75,
+            0.916667,
+            1
+          ],
+          "depth_studs": 7.2422,
+          "actual_first_hit_grid_count": 9
+        },
+        {
+          "object": "H01_living_table__Table",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.75,
+            0.7,
+            1,
+            1
+          ],
+          "depth_studs": 5.763,
+          "actual_first_hit_grid_count": 12
+        },
+        {
+          "object": "H01_living_plant__Houseplant_1",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.123355,
+            0.525227,
+            0.328042,
+            0.62603
+          ],
+          "depth_studs": 15.4225
+        },
+        {
+          "object": "H01_bed__Bed_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bedroom_rug__Carpet_Round",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bedside__BottomDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bedside__Nightstand",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bedside__TopDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bedside_light__Light_Desk",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bedroom_drawer__Drawer_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_sink__Kitchen_Sink",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            -0.278331,
+            0.49945,
+            0.015166,
+            0.711764
+          ],
+          "depth_studs": 12.4636
+        },
+        {
+          "object": "H01_kitchen_oven__Kitchen_Oven",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -0.700443,
+            0.55222,
+            -0.286447,
+            0.808202
+          ],
+          "depth_studs": 11.2477
+        },
+        {
+          "object": "H01_kitchen_fridge__Kitchen_Fridge",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.723822,
+            0.302466,
+            -0.723327,
+            1.038103
+          ],
+          "depth_studs": 9.9293
+        },
+        {
+          "object": "H01_bath_sink__Bathroom_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -92.602669,
+            1.167844,
+            -5.076242,
+            22.568417
+          ],
+          "depth_studs": 11.3587
+        },
+        {
+          "object": "H01_bath_toilet__Bathroom_Toilet",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_living_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.287977,
+            -0.043913,
+            1.514083,
+            0.172366
+          ],
+          "depth_studs": 6.2652
+        },
+        {
+          "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "place": "H01_interior",
+      "ground": {
+        "object": "H01_bedroom_floor",
+        "point": [
+          -0.04,
+          1.66,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.66
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 1
+      },
+      "context_roles": [
+        "floor",
+        "interior",
+        "prop"
+      ],
+      "context": [
+        {
+          "object": "H01_hall_floor",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -1.098932,
+            1.430938,
+            -1.085782,
+            1.448553
+          ],
+          "depth_studs": 10.215
+        },
+        {
+          "object": "H01_living_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            -1.599641,
+            0.888366,
+            -1.070941,
+            1.618649
+          ],
+          "depth_studs": 12.1574
+        },
+        {
+          "object": "H01_kitchen_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bedroom_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            0.083333,
+            0.75,
+            1,
+            1
+          ],
+          "depth_studs": 7.4779,
+          "actual_first_hit_grid_count": 14
+        },
+        {
+          "object": "H01_bath_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            2.978139,
+            1.189053,
+            2.994266,
+            1.204465
+          ],
+          "depth_studs": 7.7585
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0.05,
+            0.583333,
+            0.65
+          ],
+          "depth_studs": 10.496,
+          "actual_first_hit_grid_count": 69
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.583333,
+            0.05,
+            1,
+            0.65
+          ],
+          "depth_studs": 10.6546,
+          "actual_first_hit_grid_count": 43
+        },
+        {
+          "object": "H01_room_divider",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -1.661819,
+            -0.105562,
+            -0.940467,
+            0.888366
+          ],
+          "depth_studs": 2.2523
+        },
+        {
+          "object": "H01_bath_partition",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            2.702891,
+            -0.412286,
+            4.549858,
+            1.15095
+          ],
+          "depth_studs": 3.872
+        },
+        {
+          "object": "H01_ceiling",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0,
+            1,
+            0.1
+          ],
+          "depth_studs": 8.4024,
+          "actual_first_hit_grid_count": 20
+        },
+        {
+          "object": "H01_bed_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            -4.184195,
+            -0.519943,
+            -0.10758,
+            1.758037
+          ],
+          "depth_studs": 3.9507
+        },
+        {
+          "object": "H01_bath_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_living_sofa__Couch_Medium1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -25.66621,
+            0.893103,
+            -3.938892,
+            3.702679
+          ],
+          "depth_studs": 12.524
+        },
+        {
+          "object": "H01_living_rug__Carpet_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -7.151148,
+            2.944389,
+            -7.02612,
+            2.954658
+          ],
+          "depth_studs": 10.5871
+        },
+        {
+          "object": "H01_living_table__Table",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_living_plant__Houseplant_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bed__Bed_Single",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0,
+            0.6,
+            0.833333,
+            1
+          ],
+          "depth_studs": 6.6377,
+          "actual_first_hit_grid_count": 48
+        },
+        {
+          "object": "H01_bedroom_rug__Carpet_Round",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.166667,
+            0.85,
+            1,
+            1
+          ],
+          "depth_studs": 6.5652,
+          "actual_first_hit_grid_count": 23
+        },
+        {
+          "object": "H01_bedside__BottomDrawer",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.845831,
+            0.669981,
+            1.155095,
+            0.796783
+          ],
+          "depth_studs": 8.1938
+        },
+        {
+          "object": "H01_bedside__Nightstand",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.916667,
+            0.6,
+            1,
+            0.8
+          ],
+          "depth_studs": 7.7912,
+          "actual_first_hit_grid_count": 4
+        },
+        {
+          "object": "H01_bedside__TopDrawer",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.851042,
+            0.632266,
+            1.164562,
+            0.74952
+          ],
+          "depth_studs": 7.9895
+        },
+        {
+          "object": "H01_bedside_light__Light_Desk",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.9082,
+            0.488089,
+            1.156756,
+            0.674855
+          ],
+          "depth_studs": 7.6447
+        },
+        {
+          "object": "H01_bedroom_drawer__Drawer_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.304684,
+            0.652311,
+            4.059584,
+            1.655569
+          ],
+          "depth_studs": 7.1501
+        },
+        {
+          "object": "H01_kitchen_sink__Kitchen_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_oven__Kitchen_Oven",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_fridge__Kitchen_Fridge",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bath_sink__Bathroom_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bath_toilet__Bathroom_Toilet",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            17.270163,
+            4.87325,
+            78.301971,
+            9.605905
+          ],
+          "depth_studs": 9.8763
+        },
+        {
+          "object": "H01_living_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.279388,
+            -0.313503,
+            0.579622,
+            0.020718
+          ],
+          "depth_studs": 4.6851
+        },
+        {
+          "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "place": "H01_interior",
+      "ground": {
+        "object": "H01_bedroom_floor",
+        "point": [
+          0.03,
+          2.98,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.64
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 1
+      },
+      "context_roles": [
+        "exit",
+        "floor",
+        "interior",
+        "prop"
+      ],
+      "context": [
+        {
+          "object": "H01_hall_floor",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            -3.579142,
+            0.551399,
+            0.146636,
+            0.848483
+          ],
+          "depth_studs": 13.4433
+        },
+        {
+          "object": "H01_living_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            -0.773256,
+            0.508171,
+            0.513394,
+            0.799626
+          ],
+          "depth_studs": 15.1477
+        },
+        {
+          "object": "H01_kitchen_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            -5.195523,
+            0.837807,
+            -3.564786,
+            1.01612
+          ],
+          "depth_studs": 15.6245
+        },
+        {
+          "object": "H01_bedroom_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            0,
+            0.65,
+            1,
+            1
+          ],
+          "depth_studs": 7.0713,
+          "actual_first_hit_grid_count": 25
+        },
+        {
+          "object": "H01_bath_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            -3.065811,
+            2.016673,
+            -3.02479,
+            2.038008
+          ],
+          "depth_studs": 6.9712
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -8.810512,
+            -0.347661,
+            -0.315875,
+            1.047213
+          ],
+          "depth_studs": 20.7738
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.583333,
+            0.05,
+            1,
+            0.7
+          ],
+          "depth_studs": 9.9188,
+          "actual_surface_samples": 6,
+          "actual_first_hit_grid_count": 54
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -9.63071,
+            -0.40135,
+            -5.393124,
+            1.084895
+          ],
+          "depth_studs": 12.1872
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            2.481811,
+            -0.199681,
+            3.562324,
+            0.932233
+          ],
+          "depth_studs": 4.7242
+        },
+        {
+          "object": "H01_room_divider",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.083333,
+            0,
+            0.583333,
+            0.7
+          ],
+          "depth_studs": 10.0366,
+          "actual_first_hit_grid_count": 9
+        },
+        {
+          "object": "H01_bath_partition",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -10.668395,
+            -2.417892,
+            -2.369555,
+            1.914285
+          ],
+          "depth_studs": 2.207
+        },
+        {
+          "object": "H01_ceiling",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.166667,
+            0,
+            1,
+            0.1
+          ],
+          "depth_studs": 8.0057,
+          "actual_first_hit_grid_count": 17
+        },
+        {
+          "object": "H01_bed_access_open_panel",
+          "role": "exit",
+          "visible": true,
+          "bbox": [
+            0,
+            0.1,
+            0.416667,
+            0.95
+          ],
+          "depth_studs": 5.6483,
+          "actual_first_hit_grid_count": 71
+        },
+        {
+          "object": "H01_bath_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            -17.754988,
+            4.524471,
+            -10.808089,
+            6.904295
+          ],
+          "depth_studs": 6.2198
+        },
+        {
+          "object": "H01_living_sofa__Couch_Medium1",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            -0.520045,
+            0.41554,
+            0.12525,
+            0.635137
+          ],
+          "depth_studs": 15.572
+        },
+        {
+          "object": "H01_living_rug__Carpet_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.414628,
+            0.564987,
+            -0.140642,
+            0.923551
+          ],
+          "depth_studs": 13.8544
+        },
+        {
+          "object": "H01_living_table__Table",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.21272,
+            0.53704,
+            -0.592296,
+            0.766036
+          ],
+          "depth_studs": 13.9712
+        },
+        {
+          "object": "H01_living_plant__Houseplant_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -6.978602,
+            0.721573,
+            -3.958212,
+            1.219842
+          ],
+          "depth_studs": 20.3768
+        },
+        {
+          "object": "H01_bed__Bed_Single",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.583333,
+            0.6,
+            1,
+            0.95
+          ],
+          "depth_studs": 6.1327,
+          "actual_first_hit_grid_count": 26
+        },
+        {
+          "object": "H01_bedroom_rug__Carpet_Round",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.166667,
+            0.95,
+            0.833333,
+            1
+          ],
+          "depth_studs": 6.3363,
+          "actual_first_hit_grid_count": 8
+        },
+        {
+          "object": "H01_bedside__BottomDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.335201,
+            1.282081,
+            4.559866,
+            2.348179
+          ],
+          "depth_studs": 5.9842
+        },
+        {
+          "object": "H01_bedside__Nightstand",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.209355,
+            1.101347,
+            6.262814,
+            2.868829
+          ],
+          "depth_studs": 5.9336
+        },
+        {
+          "object": "H01_bedside__TopDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.397851,
+            1.19747,
+            4.834538,
+            2.242592
+          ],
+          "depth_studs": 5.7056
+        },
+        {
+          "object": "H01_bedside_light__Light_Desk",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.627507,
+            0.88726,
+            5.709047,
+            1.893393
+          ],
+          "depth_studs": 5.1717
+        },
+        {
+          "object": "H01_bedroom_drawer__Drawer_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            3.046901,
+            2.539058,
+            72.469688,
+            28.742157
+          ],
+          "depth_studs": 4.3797
+        },
+        {
+          "object": "H01_kitchen_sink__Kitchen_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -24.017467,
+            0.789216,
+            -5.757359,
+            2.675908
+          ],
+          "depth_studs": 16.3897
+        },
+        {
+          "object": "H01_kitchen_oven__Kitchen_Oven",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -80.322197,
+            1.36614,
+            -8.60046,
+            6.829447
+          ],
+          "depth_studs": 14.1637
+        },
+        {
+          "object": "H01_kitchen_fridge__Kitchen_Fridge",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -14.479679,
+            3.629784,
+            -14.479679,
+            3.629784
+          ],
+          "depth_studs": 11.5655
+        },
+        {
+          "object": "H01_bath_sink__Bathroom_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bath_toilet__Bathroom_Toilet",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_living_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.06831,
+            0.085536,
+            -0.891863,
+            0.192708
+          ],
+          "depth_studs": 13.579
+        },
+        {
+          "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            0.851809,
+            -0.459817,
+            1.216833,
+            -0.025359
+          ],
+          "depth_studs": 4.2534
+        },
+        {
+          "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        }
+      ]
+    },
+    {
+      "id": "I05",
+      "place": "H01_interior",
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          1.03,
+          -3.65,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.66
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 1
+      },
+      "context_roles": [
+        "floor",
+        "interior",
+        "path",
+        "prop"
+      ],
+      "context": [
+        {
+          "object": "H01_hall_floor",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            0,
+            0.6,
+            0.833333,
+            1
+          ],
+          "depth_studs": 7.4869,
+          "actual_first_hit_grid_count": 47
+        },
+        {
+          "object": "H01_living_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            -4.125596,
+            0.837029,
+            -1.857193,
+            1.097327
+          ],
+          "depth_studs": 11.343
+        },
+        {
+          "object": "H01_kitchen_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            0.333333,
+            0.7,
+            1,
+            1
+          ],
+          "depth_studs": 8.0113,
+          "actual_first_hit_grid_count": 10
+        },
+        {
+          "object": "H01_bedroom_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            -3.738995,
+            0.538415,
+            -0.4552,
+            1.019587
+          ],
+          "depth_studs": 19.0273
+        },
+        {
+          "object": "H01_bath_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            0,
+            0.5,
+            0.083333,
+            0.6
+          ],
+          "depth_studs": 18.6062,
+          "actual_first_hit_grid_count": 2
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            4.676325,
+            -6.229167,
+            30.531199,
+            2.388672
+          ],
+          "depth_studs": 4.0741
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -2.237862,
+            0.157695,
+            -1.820986,
+            0.626021
+          ],
+          "depth_studs": 15.5391
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.333333,
+            0.05,
+            1,
+            0.6
+          ],
+          "depth_studs": 8.8483,
+          "actual_surface_samples": 38,
+          "actual_first_hit_grid_count": 46
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0.25,
+            0.083333,
+            0.5
+          ],
+          "depth_studs": 23.1095,
+          "actual_first_hit_grid_count": 5
+        },
+        {
+          "object": "H01_room_divider",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0.2,
+            0.333333,
+            0.3
+          ],
+          "depth_studs": 13.1664,
+          "actual_first_hit_grid_count": 6
+        },
+        {
+          "object": "H01_bath_partition",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -0.631734,
+            0.151736,
+            -0.417646,
+            0.67669
+          ],
+          "depth_studs": 17.4847
+        },
+        {
+          "object": "H01_ceiling",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0,
+            1,
+            0.2
+          ],
+          "depth_studs": 8.1831,
+          "actual_first_hit_grid_count": 35
+        },
+        {
+          "object": "H01_bed_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            -2.080503,
+            0.210867,
+            -1.386104,
+            0.807815
+          ],
+          "depth_studs": 15.1417
+        },
+        {
+          "object": "H01_bath_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            -0.261726,
+            0.263973,
+            -0.119978,
+            0.644518
+          ],
+          "depth_studs": 13.7372
+        },
+        {
+          "object": "H01_living_sofa__Couch_Medium1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -33.958397,
+            1.077699,
+            -5.391187,
+            3.752083
+          ],
+          "depth_studs": 11.2952
+        },
+        {
+          "object": "H01_living_rug__Carpet_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -7.162132,
+            0.856846,
+            -0.898198,
+            7.325549
+          ],
+          "depth_studs": 8.4247
+        },
+        {
+          "object": "H01_living_table__Table",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -7.231753,
+            0.935441,
+            -1.529825,
+            3.778031
+          ],
+          "depth_studs": 7.54
+        },
+        {
+          "object": "H01_living_plant__Houseplant_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.949797,
+            0.96055,
+            4.002141,
+            2.167919
+          ],
+          "depth_studs": 6.193
+        },
+        {
+          "object": "H01_bed__Bed_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -2.362279,
+            0.491302,
+            -1.154275,
+            0.767659
+          ],
+          "depth_studs": 20.4658
+        },
+        {
+          "object": "H01_bedroom_rug__Carpet_Round",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.686083,
+            0.569686,
+            -0.578417,
+            0.753343
+          ],
+          "depth_studs": 17.9587
+        },
+        {
+          "object": "H01_bedside__BottomDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.193844,
+            0.540715,
+            -0.983405,
+            0.585141
+          ],
+          "depth_studs": 21.9639
+        },
+        {
+          "object": "H01_bedside__Nightstand",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.24692,
+            0.506785,
+            -0.942375,
+            0.607192
+          ],
+          "depth_studs": 22.0105
+        },
+        {
+          "object": "H01_bedside__TopDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.204384,
+            0.519297,
+            -0.992304,
+            0.55995
+          ],
+          "depth_studs": 21.8882
+        },
+        {
+          "object": "H01_bedside_light__Light_Desk",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.199501,
+            0.438824,
+            -1.03553,
+            0.525607
+          ],
+          "depth_studs": 21.814
+        },
+        {
+          "object": "H01_bedroom_drawer__Drawer_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -0.87285,
+            0.462862,
+            -0.412555,
+            0.585169
+          ],
+          "depth_studs": 20.9903
+        },
+        {
+          "object": "H01_kitchen_sink__Kitchen_Sink",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.75,
+            0.6,
+            1,
+            0.95
+          ],
+          "depth_studs": 6.4448,
+          "actual_first_hit_grid_count": 20
+        },
+        {
+          "object": "H01_kitchen_oven__Kitchen_Oven",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.416667,
+            0.5,
+            0.75,
+            0.8
+          ],
+          "depth_studs": 8.3223,
+          "actual_first_hit_grid_count": 19
+        },
+        {
+          "object": "H01_kitchen_fridge__Kitchen_Fridge",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.166667,
+            0.3,
+            0.5,
+            0.7
+          ],
+          "depth_studs": 9.7831,
+          "actual_first_hit_grid_count": 28
+        },
+        {
+          "object": "H01_bath_sink__Bathroom_Sink",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.047875,
+            0.453836,
+            0.221179,
+            0.583334
+          ],
+          "depth_studs": 16.4398
+        },
+        {
+          "object": "H01_bath_toilet__Bathroom_Toilet",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            -0.112274,
+            0.421327,
+            0.051661,
+            0.536561
+          ],
+          "depth_studs": 21.1058
+        },
+        {
+          "object": "H01_living_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -39.101463,
+            -7.607279,
+            -7.47251,
+            -0.64306
+          ],
+          "depth_studs": 7.3129
+        },
+        {
+          "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.563101,
+            0.147052,
+            -1.362125,
+            0.236556
+          ],
+          "depth_studs": 18.1354
+        },
+        {
+          "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -0.18613,
+            0.21711,
+            -0.118153,
+            0.272939
+          ],
+          "depth_studs": 17.7387
+        }
+      ]
+    },
+    {
+      "id": "I06",
+      "place": "H01_interior",
+      "ground": {
+        "object": "H01_bath_floor",
+        "point": [
+          2.07,
+          1.49,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.65
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 3
+      },
+      "context_roles": [
+        "floor",
+        "interior",
+        "prop"
+      ],
+      "context": [
+        {
+          "object": "H01_hall_floor",
+          "role": "path",
+          "visible": false,
+          "bbox": [
+            2.977528,
+            6.05163,
+            3.115216,
+            6.229152
+          ],
+          "depth_studs": 10.6494
+        },
+        {
+          "object": "H01_living_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            10.815871,
+            8.681995,
+            164.993591,
+            341.7276
+          ],
+          "depth_studs": 10.2006
+        },
+        {
+          "object": "H01_bedroom_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            -3.10787,
+            0.695547,
+            -0.430413,
+            0.869501
+          ],
+          "depth_studs": 10.6752
+        },
+        {
+          "object": "H01_bath_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            0,
+            0.65,
+            0.916667,
+            1
+          ],
+          "depth_studs": 6.8037,
+          "actual_first_hit_grid_count": 69
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -5.489802,
+            -0.336063,
+            -3.061404,
+            0.849118
+          ],
+          "depth_studs": 15.3468
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.666667,
+            0,
+            1,
+            0.8
+          ],
+          "depth_studs": 7.3221,
+          "actual_first_hit_grid_count": 49
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0,
+            0.75,
+            0.65
+          ],
+          "depth_studs": 8.7429,
+          "actual_surface_samples": 45,
+          "actual_first_hit_grid_count": 82
+        },
+        {
+          "object": "H01_room_divider",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            5.952369,
+            4.728876,
+            11.670569,
+            9.164584
+          ],
+          "depth_studs": 5.8908
+        },
+        {
+          "object": "H01_bath_partition",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -0.723818,
+            -0.056608,
+            -0.335992,
+            0.680796
+          ],
+          "depth_studs": 5.1733
+        },
+        {
+          "object": "H01_ceiling",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -5.3421,
+            -0.379736,
+            0.718655,
+            -0.025552
+          ],
+          "depth_studs": 7.3894
+        },
+        {
+          "object": "H01_bed_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            -37.900379,
+            9.774242,
+            -32.715702,
+            11.020544
+          ],
+          "depth_studs": 9.3606
+        },
+        {
+          "object": "H01_bath_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            -19.984186,
+            -7.890818,
+            -0.46377,
+            2.189775
+          ],
+          "depth_studs": 2.1593
+        },
+        {
+          "object": "H01_living_sofa__Couch_Medium1",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_living_rug__Carpet_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_living_table__Table",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_living_plant__Houseplant_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bed__Bed_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -65.054527,
+            0.63262,
+            -2.065963,
+            13.856843
+          ],
+          "depth_studs": 12.5988
+        },
+        {
+          "object": "H01_bedroom_rug__Carpet_Round",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -10.781999,
+            0.909028,
+            -1.015586,
+            6.305425
+          ],
+          "depth_studs": 9.1585
+        },
+        {
+          "object": "H01_bedside__BottomDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -2.54429,
+            0.735577,
+            -1.680047,
+            0.9129
+          ],
+          "depth_studs": 12.0378
+        },
+        {
+          "object": "H01_bedside__Nightstand",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -2.800211,
+            0.65113,
+            -1.52939,
+            0.968382
+          ],
+          "depth_studs": 12.0374
+        },
+        {
+          "object": "H01_bedside__TopDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -2.629801,
+            0.688525,
+            -1.731269,
+            0.855616
+          ],
+          "depth_studs": 11.9006
+        },
+        {
+          "object": "H01_bedside_light__Light_Desk",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -2.8167,
+            0.49487,
+            -1.854897,
+            0.766156
+          ],
+          "depth_studs": 11.6774
+        },
+        {
+          "object": "H01_bedroom_drawer__Drawer_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -1.890199,
+            0.549163,
+            -0.384096,
+            0.92529
+          ],
+          "depth_studs": 9.1881
+        },
+        {
+          "object": "H01_kitchen_sink__Kitchen_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_oven__Kitchen_Oven",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_fridge__Kitchen_Fridge",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bath_sink__Bathroom_Sink",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.916667,
+            0.85,
+            1,
+            1
+          ],
+          "depth_studs": 3.8472,
+          "actual_first_hit_grid_count": 3
+        },
+        {
+          "object": "H01_bath_toilet__Bathroom_Toilet",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.333333,
+            0.5,
+            0.666667,
+            0.75
+          ],
+          "depth_studs": 6.1683,
+          "actual_first_hit_grid_count": 15
+        },
+        {
+          "object": "H01_living_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -136.359787,
+            -12.358401,
+            -16.989079,
+            -1.431308
+          ],
+          "depth_studs": 9.7961
+        },
+        {
+          "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            -0.23662,
+            -0.685819,
+            0.163037,
+            -0.149
+          ],
+          "depth_studs": 4.0716
+        }
+      ]
+    },
+    {
+      "id": "I07",
+      "place": "H01_interior",
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          0.67,
+          -2.85,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 1.48
+      },
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": true,
+        "evaluated_candidates": 1
+      },
+      "context_roles": [
+        "floor",
+        "interior",
+        "path",
+        "prop"
+      ],
+      "context": [
+        {
+          "object": "H01_hall_floor",
+          "role": "path",
+          "visible": true,
+          "bbox": [
+            -1.873731,
+            0.59819,
+            12.047469,
+            2.592605
+          ],
+          "depth_studs": 5.1593
+        },
+        {
+          "object": "H01_living_floor",
+          "role": "floor",
+          "visible": true,
+          "bbox": [
+            0,
+            0.5,
+            1,
+            0.75
+          ],
+          "depth_studs": 10.0754,
+          "actual_first_hit_grid_count": 22
+        },
+        {
+          "object": "H01_kitchen_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            13.668368,
+            3.103015,
+            13.963926,
+            3.115738
+          ],
+          "depth_studs": 7.5763
+        },
+        {
+          "object": "H01_bedroom_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            1.016792,
+            0.457802,
+            3.335769,
+            0.909404
+          ],
+          "depth_studs": 16.6175
+        },
+        {
+          "object": "H01_bath_floor",
+          "role": "floor",
+          "visible": false,
+          "bbox": [
+            3.302815,
+            0.652791,
+            9.116528,
+            1.250875
+          ],
+          "depth_studs": 16.1745
+        },
+        {
+          "object": "H01_front_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            -1.824887,
+            -0.183835,
+            -1.14464,
+            0.698225
+          ],
+          "depth_studs": 5.3332
+        },
+        {
+          "object": "H01_west_wall",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0,
+            0,
+            1,
+            0.5
+          ],
+          "depth_studs": 12.483,
+          "actual_first_hit_grid_count": 81
+        },
+        {
+          "object": "H01_east_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            9.59836,
+            -2.163801,
+            28.477745,
+            1.435095
+          ],
+          "depth_studs": 10.6741
+        },
+        {
+          "object": "H01_back_wall",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            1.55046,
+            -1.729453,
+            23.330978,
+            1.344624
+          ],
+          "depth_studs": 20.4896
+        },
+        {
+          "object": "H01_room_divider",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.963338,
+            0.06333,
+            1.068428,
+            0.514722
+          ],
+          "depth_studs": 10.3925
+        },
+        {
+          "object": "H01_bath_partition",
+          "role": "interior",
+          "visible": false,
+          "bbox": [
+            3.068853,
+            -0.473071,
+            4.778875,
+            0.953499
+          ],
+          "depth_studs": 15.2827
+        },
+        {
+          "object": "H01_ceiling",
+          "role": "interior",
+          "visible": true,
+          "bbox": [
+            0.666667,
+            0,
+            1,
+            0.05
+          ],
+          "depth_studs": 12.828,
+          "actual_first_hit_grid_count": 4
+        },
+        {
+          "object": "H01_bed_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            1.507001,
+            0.095928,
+            1.937179,
+            0.617933
+          ],
+          "depth_studs": 12.734
+        },
+        {
+          "object": "H01_bath_access_open_panel",
+          "role": "exit",
+          "visible": false,
+          "bbox": [
+            4.666859,
+            -0.570772,
+            9.671576,
+            1.376766
+          ],
+          "depth_studs": 11.7092
+        },
+        {
+          "object": "H01_living_sofa__Couch_Medium1",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0,
+            0.4,
+            0.75,
+            0.65
+          ],
+          "depth_studs": 9.2605,
+          "actual_first_hit_grid_count": 39
+        },
+        {
+          "object": "H01_living_rug__Carpet_1",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0.583333,
+            0.9,
+            1,
+            1
+          ],
+          "depth_studs": 5.9,
+          "actual_first_hit_grid_count": 8
+        },
+        {
+          "object": "H01_living_table__Table",
+          "role": "prop",
+          "visible": true,
+          "bbox": [
+            0,
+            0.6,
+            1,
+            1
+          ],
+          "depth_studs": 4.714,
+          "actual_first_hit_grid_count": 68
+        },
+        {
+          "object": "H01_living_plant__Houseplant_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_bed__Bed_Single",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.352478,
+            0.379435,
+            2.068518,
+            0.561943
+          ],
+          "depth_studs": 18.0466
+        },
+        {
+          "object": "H01_bedroom_rug__Carpet_Round",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.553473,
+            0.520739,
+            2.932855,
+            0.761862
+          ],
+          "depth_studs": 15.5716
+        },
+        {
+          "object": "H01_bedside__BottomDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.995051,
+            0.469051,
+            2.239563,
+            0.519756
+          ],
+          "depth_studs": 19.5645
+        },
+        {
+          "object": "H01_bedside__Nightstand",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            1.950596,
+            0.428618,
+            2.309586,
+            0.54703
+          ],
+          "depth_studs": 19.6119
+        },
+        {
+          "object": "H01_bedside__TopDrawer",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.008294,
+            0.443283,
+            2.254529,
+            0.489571
+          ],
+          "depth_studs": 19.4907
+        },
+        {
+          "object": "H01_bedside_light__Light_Desk",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.068577,
+            0.345916,
+            2.269665,
+            0.447611
+          ],
+          "depth_studs": 19.4259
+        },
+        {
+          "object": "H01_bedroom_drawer__Drawer_1",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.395329,
+            0.427544,
+            3.672044,
+            0.699918
+          ],
+          "depth_studs": 18.6918
+        },
+        {
+          "object": "H01_kitchen_sink__Kitchen_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_oven__Kitchen_Oven",
+          "role": "prop",
+          "visible": false,
+          "bbox": null,
+          "depth_studs": 0
+        },
+        {
+          "object": "H01_kitchen_fridge__Kitchen_Fridge",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            32.19062,
+            8.172263,
+            32.19062,
+            8.172263
+          ],
+          "depth_studs": 9.235
+        },
+        {
+          "object": "H01_bath_sink__Bathroom_Sink",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            9.321285,
+            1.055327,
+            252.621292,
+            19.641731
+          ],
+          "depth_studs": 14.6996
+        },
+        {
+          "object": "H01_bath_toilet__Bathroom_Toilet",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            5.795004,
+            0.533078,
+            11.079733,
+            1.358436
+          ],
+          "depth_studs": 19.1824
+        },
+        {
+          "object": "H01_living_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            0.512767,
+            -0.461348,
+            0.808665,
+            -0.121005
+          ],
+          "depth_studs": 5.5367
+        },
+        {
+          "object": "H01_bed_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            2.02758,
+            -0.005263,
+            2.213609,
+            0.099598
+          ],
+          "depth_studs": 15.8547
+        },
+        {
+          "object": "H01_bath_ceiling_light__Light_CeilingSingle",
+          "role": "prop",
+          "visible": false,
+          "bbox": [
+            7.6986,
+            -0.867876,
+            10.481089,
+            -0.274012
+          ],
+          "depth_studs": 15.8795
+        }
+      ]
+    }
+  ],
+  "walk_route": [
+    {
+      "route": "entry_to_common",
+      "sample": 0,
+      "xy": [
+        -0.15,
+        -9.42
+      ],
+      "ground": {
+        "object": "H01_entry_walk",
+        "point": [
+          -0.15,
+          -9.42,
+          0.13
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.37
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 1
+      }
+    },
+    {
+      "route": "entry_to_common",
+      "sample": 1,
+      "xy": [
+        -0.15,
+        -7
+      ],
+      "ground": {
+        "object": "H01_entry_walk",
+        "point": [
+          -0.15,
+          -7,
+          0.13
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.37
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 1
+      }
+    },
+    {
+      "route": "entry_to_common",
+      "sample": 2,
+      "xy": [
+        -0.15,
+        -5.6
+      ],
+      "ground": {
+        "object": "H01_porch_step",
+        "point": [
+          -0.15,
+          -5.6,
+          0.17
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.33
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 1
+      }
+    },
+    {
+      "route": "entry_to_common",
+      "sample": 3,
+      "xy": [
+        -0.15,
+        -5.18
+      ],
+      "ground": {
+        "object": "H01_porch_landing",
+        "point": [
+          -0.15,
+          -5.18,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 1
+      }
+    },
+    {
+      "route": "entry_to_common",
+      "sample": 4,
+      "xy": [
+        -0.15,
+        -4.22
+      ],
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          -0.15,
+          -4.22,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    },
+    {
+      "route": "entry_to_common",
+      "sample": 5,
+      "xy": [
+        -0.15,
+        -3.5
+      ],
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          -0.15,
+          -3.5,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    },
+    {
+      "route": "entry_to_common",
+      "sample": 6,
+      "xy": [
+        -0.15,
+        -0.4
+      ],
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          -0.15,
+          -0.4,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    },
+    {
+      "route": "common_to_bed",
+      "sample": 0,
+      "xy": [
+        -0.15,
+        -0.4
+      ],
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          -0.15,
+          -0.4,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    },
+    {
+      "route": "common_to_bed",
+      "sample": 1,
+      "xy": [
+        -0.85,
+        0.4
+      ],
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          -0.85,
+          0.4,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    },
+    {
+      "route": "common_to_bed",
+      "sample": 2,
+      "xy": [
+        -0.85,
+        1.2
+      ],
+      "ground": {
+        "object": "H01_bedroom_floor",
+        "point": [
+          -0.85,
+          1.2,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 4
+      }
+    },
+    {
+      "route": "common_to_bed",
+      "sample": 3,
+      "xy": [
+        -0.8,
+        1.68
+      ],
+      "ground": {
+        "object": "H01_bedroom_floor",
+        "point": [
+          -0.8,
+          1.68,
+          0.34
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    },
+    {
+      "route": "common_to_bath",
+      "sample": 0,
+      "xy": [
+        0.15,
+        -0.4
+      ],
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          0.15,
+          -0.4,
+          0.340001
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    },
+    {
+      "route": "common_to_bath",
+      "sample": 1,
+      "xy": [
+        1.95,
+        0.35
+      ],
+      "ground": {
+        "object": "H01_hall_floor",
+        "point": [
+          1.95,
+          0.35,
+          0.340001
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    },
+    {
+      "route": "common_to_bath",
+      "sample": 2,
+      "xy": [
+        1.95,
+        1.2
+      ],
+      "ground": {
+        "object": "H01_bath_floor",
+        "point": [
+          1.95,
+          1.2,
+          0.340001
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 4
+      }
+    },
+    {
+      "route": "common_to_bath",
+      "sample": 3,
+      "xy": [
+        2.05,
+        1.68
+      ],
+      "ground": {
+        "object": "H01_bath_floor",
+        "point": [
+          2.05,
+          1.68,
+          0.340001
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "height_m": 6.16
+      },
+      "clear": true,
+      "collision": {
+        "method": "evaluated-volume-frustum-v2",
+        "blocked": false,
+        "reason": "clear",
+        "clearance_studs": 1.2,
+        "context_required": false,
+        "evaluated_candidates": 2
+      }
+    }
+  ]
+}

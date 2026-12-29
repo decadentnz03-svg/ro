@@ -1,0 +1,4188 @@
+{
+  "method": "independent-model-import-geometry-v1",
+  "producer": "blender-independent-import-v1",
+  "manifest_digest": "f74091540569be899bcc97a180f32648a07d6178b651b3a1918f1d6643ec00fb",
+  "scope": "world",
+  "catalog": {
+    "q_bed_single": {
+      "download_sha256": "fc66e91a3f41c7a77b6a01b40a9c74408bb29cfdda1b9bc92593ec52882e211b",
+      "model_sha256": "fc66e91a3f41c7a77b6a01b40a9c74408bb29cfdda1b9bc92593ec52882e211b",
+      "blender": "4.3.2",
+      "geometry": {
+        "Bed_Single": [
+          "731433ca4666f9d597d45763834d562cb9569a5b00dfe6fb79e2b0a36a3bdf0d"
+        ]
+      }
+    },
+    "q_couch_medium1": {
+      "download_sha256": "97234d176b72176d4d0dd9fd16b405f0d625b30d0910e096f91147dc65e926b5",
+      "model_sha256": "97234d176b72176d4d0dd9fd16b405f0d625b30d0910e096f91147dc65e926b5",
+      "blender": "4.3.2",
+      "geometry": {
+        "Couch_Medium1": [
+          "00e58edff1f000051b7b9b8b1e55accfcd4616981d07d1f3c594cc02ceb50098"
+        ]
+      }
+    },
+    "q_carpet_1": {
+      "download_sha256": "c1f44563d12a15dfffe7cd10a51b5d31a346a09811d113b20e934091cc7d8a1f",
+      "model_sha256": "c1f44563d12a15dfffe7cd10a51b5d31a346a09811d113b20e934091cc7d8a1f",
+      "blender": "4.3.2",
+      "geometry": {
+        "Carpet_1": [
+          "94a457f1d4536285d9ac5758853b1695ed9e2684ed16c64b445b0b55c4f0e202"
+        ]
+      }
+    },
+    "q_carpet_round": {
+      "download_sha256": "a48f48665276158b4d9d4880db95cca96ea8d9c5d23f20330918762d1b9138dc",
+      "model_sha256": "a48f48665276158b4d9d4880db95cca96ea8d9c5d23f20330918762d1b9138dc",
+      "blender": "4.3.2",
+      "geometry": {
+        "Carpet_Round": [
+          "0d983f6451c773070f61c6c904af4e12739495c38f6acb525d7c71878cbdaf6b"
+        ]
+      }
+    },
+    "q_drawer_1": {
+      "download_sha256": "1b7874fc04d6064e03eaf821095030db54369ab7f1d272810a34001cbf51bb3d",
+      "model_sha256": "1b7874fc04d6064e03eaf821095030db54369ab7f1d272810a34001cbf51bb3d",
+      "blender": "4.3.2",
+      "geometry": {
+        "Drawer_1": [
+          "0d474580187476ce999ca2b5d3d031d6090da96a56832c255ecf861c279b8d76"
+        ]
+      }
+    },
+    "q_bathroom_sink": {
+      "download_sha256": "5c845efc13e012e19c45406440058172fb41c54940ca30c0f528764342de52e6",
+      "model_sha256": "5c845efc13e012e19c45406440058172fb41c54940ca30c0f528764342de52e6",
+      "blender": "4.3.2",
+      "geometry": {
+        "Bathroom_Sink": [
+          "c3bef5fd61cc5f885cfae253d4cfe667259075b0b95ed5e8e21804e0a829f0ec"
+        ]
+      }
+    },
+    "q_bathroom_toilet": {
+      "download_sha256": "2bcd3d5e4543b904becbbadca78c50c134e0f4a87f85a6182e8e64519f60aac5",
+      "model_sha256": "2bcd3d5e4543b904becbbadca78c50c134e0f4a87f85a6182e8e64519f60aac5",
+      "blender": "4.3.2",
+      "geometry": {
+        "Bathroom_Toilet": [
+          "9bddc6375a3eb16c90136f9a0fc7be6f0dd5bd0f96f3aa0a877b78ba2376f1f8"
+        ]
+      }
+    },
+    "q_table": {
+      "download_sha256": "b927cbd99a0d72ec78e8fd8f34094e24033a231b4277e5418525b6cd317e1da9",
+      "model_sha256": "b927cbd99a0d72ec78e8fd8f34094e24033a231b4277e5418525b6cd317e1da9",
+      "blender": "4.3.2",
+      "geometry": {
+        "Table": [
+          "6ba57ebbf097213420eb62f7fd91ee94954ed07b61735a23056e0994a7480a32"
+        ]
+      }
+    },
+    "q_nightstand": {
+      "download_sha256": "df2f1c5f86ceb3a9fd585e7df07e1b9e166459101d62be4ea46b42cc2a740de2",
+      "model_sha256": "df2f1c5f86ceb3a9fd585e7df07e1b9e166459101d62be4ea46b42cc2a740de2",
+      "blender": "4.3.2",
+      "geometry": {
+        "BottomDrawer": [
+          "84af45b83c97ffbbbb3c7f95b78585c3582b6f1cf85841fcc500abfde8786e37"
+        ],
+        "Nightstand": [
+          "00573c9d29eb2fc858272e8b860366980bd8445dae2d1e96087c2ec770e3e757"
+        ],
+        "TopDrawer": [
+          "21ef97d49e325a29b0d5ef7375da5f63e063683dc11bee119360c111a0d02780"
+        ]
+      }
+    },
+    "q_tree1": {
+      "download_sha256": "9f3514873c2116d0b14032eecb00236657aec7d515166cedc737dcf97faf4abd",
+      "model_sha256": "9f3514873c2116d0b14032eecb00236657aec7d515166cedc737dcf97faf4abd",
+      "blender": "4.3.2",
+      "geometry": {
+        "Tree1": [
+          "cd67f6a2fa3596217d81cdf8118f1a8fca1d3dafb386ff0e481d7dc1afb46b0b"
+        ]
+      }
+    },
+    "q_tree4": {
+      "download_sha256": "d8ce7f62b58f659dc8cb7491da92a84fc251a199725176da145b3ba5ff9aad1e",
+      "model_sha256": "d8ce7f62b58f659dc8cb7491da92a84fc251a199725176da145b3ba5ff9aad1e",
+      "blender": "4.3.2",
+      "geometry": {
+        "Tree4": [
+          "29846f0e580f82bc24d7a91fcbe6dd765e80e5fed6553c4b2ded2b297cf59789"
+        ]
+      }
+    },
+    "q_light_desk": {
+      "download_sha256": "ed95943d36507187b90a1b0965632697e3d427b77030a812d3498fe88c713f85",
+      "model_sha256": "ed95943d36507187b90a1b0965632697e3d427b77030a812d3498fe88c713f85",
+      "blender": "4.3.2",
+      "geometry": {
+        "Light_Desk": [
+          "7e6fa386755c10edc451cc9eb6bdd36bce09f4313af511bc495c0f75bc133191"
+        ]
+      }
+    },
+    "q_light_ceilingsingle": {
+      "download_sha256": "3aa61fcdefe7a78037963f4a0d93bf4cf9b7589644e42d6a39dbf06c469106cc",
+      "model_sha256": "3aa61fcdefe7a78037963f4a0d93bf4cf9b7589644e42d6a39dbf06c469106cc",
+      "blender": "4.3.2",
+      "geometry": {
+        "Light_CeilingSingle": [
+          "11b1cf4b4de174662b838305154c2ce7eccc267c8d8d31ec5cd92fb54af40b3c"
+        ]
+      }
+    },
+    "q_houseplant_1": {
+      "download_sha256": "20029d8f49768d4276968a9b610c49da4d7fb5c7c4e4a8cbeab8a148ae5e1182",
+      "model_sha256": "20029d8f49768d4276968a9b610c49da4d7fb5c7c4e4a8cbeab8a148ae5e1182",
+      "blender": "4.3.2",
+      "geometry": {
+        "Houseplant_1": [
+          "ae69591f87f70e97eb5e1d244c83606b5ffbb9bbfa9df179407df7e553d5eb7a"
+        ]
+      }
+    },
+    "q_kitchen_sink": {
+      "download_sha256": "c20d9c1a4785890f887a781fb3befd626508e1b813333293e7c4001a35125350",
+      "model_sha256": "c20d9c1a4785890f887a781fb3befd626508e1b813333293e7c4001a35125350",
+      "blender": "4.3.2",
+      "geometry": {
+        "Kitchen_Sink": [
+          "8bd70d7329f04fcc7f2dea6e320d376362f3d83acf7b850a47e30c0b55bd3c8a"
+        ]
+      }
+    },
+    "q_kitchen_fridge": {
+      "download_sha256": "e7a6c73a6188f67a99be2ad8fe6225d4c85dc6bf3110c3a4be24c2d3c110c534",
+      "model_sha256": "e7a6c73a6188f67a99be2ad8fe6225d4c85dc6bf3110c3a4be24c2d3c110c534",
+      "blender": "4.3.2",
+      "geometry": {
+        "Kitchen_Fridge": [
+          "01de7ca1a47eb7bd55f6e759e78855dcf50227eb606e8e26f646dca76536916b"
+        ]
+      }
+    },
+    "q_kitchen_oven": {
+      "download_sha256": "3eda5c3c3f1f0bb37f6cc916ad15ae712f5d32c2de333a6ce8e043f8b1c6a6d1",
+      "model_sha256": "3eda5c3c3f1f0bb37f6cc916ad15ae712f5d32c2de333a6ce8e043f8b1c6a6d1",
+      "blender": "4.3.2",
+      "geometry": {
+        "Kitchen_Oven": [
+          "12778450bf4089b21c5b6831c0722d49ce25b25cbe410c9609e184104d39d7ad"
+        ]
+      }
+    },
+    "q_streetlight_single": {
+      "download_sha256": "1b16a2de3ffe15c3e064f1438766a8c0399032358e4663b28f942b89b802e59b",
+      "model_sha256": "1b16a2de3ffe15c3e064f1438766a8c0399032358e4663b28f942b89b802e59b",
+      "blender": "4.3.2",
+      "geometry": {
+        "Streetlight_Single": [
+          "f99c5d59cefc10eec2552705fe010cbebbf58db59acb654d0dc82ec7c26a9353"
+        ]
+      }
+    }
+  },
+  "scans": {
+    "H01_outdoor:P01": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_outdoor:P02": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_outdoor:P03": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_outdoor:P04": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_outdoor:P05": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_interior:I01": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_interior:I02": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_interior:I03": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_interior:I04": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_interior:I05": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_interior:I06": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ],
+    "H01_interior:I07": [
+      "H01_GN_broad_0_canopy",
+      "H01_GN_broad_0_trunk",
+      "H01_GN_pine_1_canopy",
+      "H01_GN_pine_1_trunk",
+      "H01_GN_pine_2_canopy",
+      "H01_GN_pine_2_trunk",
+      "H01_back_wall",
+      "H01_bath_access_jamb",
+      "H01_bath_access_open_panel",
+      "H01_bath_ceiling_light__Light_CeilingSingle",
+      "H01_bath_floor",
+      "H01_bath_partition",
+      "H01_bath_sink__Bathroom_Sink",
+      "H01_bath_threshold_right",
+      "H01_bath_toilet__Bathroom_Toilet",
+      "H01_bed__Bed_Single",
+      "H01_bed_access_jamb",
+      "H01_bed_access_open_panel",
+      "H01_bed_ceiling_light__Light_CeilingSingle",
+      "H01_bed_threshold_left",
+      "H01_bedroom_drawer__Drawer_1",
+      "H01_bedroom_floor",
+      "H01_bedroom_rug__Carpet_Round",
+      "H01_bedside__BottomDrawer",
+      "H01_bedside__Nightstand",
+      "H01_bedside__TopDrawer",
+      "H01_bedside_light__Light_Desk",
+      "H01_ceiling",
+      "H01_east_bath_frame",
+      "H01_east_bath_glazing",
+      "H01_east_bath_slate_trim",
+      "H01_east_kitchen_frame",
+      "H01_east_kitchen_glazing",
+      "H01_east_kitchen_slate_trim",
+      "H01_east_wall",
+      "H01_entry_jamb",
+      "H01_entry_open_panel",
+      "H01_entry_path_link",
+      "H01_entry_walk",
+      "H01_foundation",
+      "H01_foundation_insets",
+      "H01_front_left_frame",
+      "H01_front_left_glazing",
+      "H01_front_left_slate_trim",
+      "H01_front_right_frame",
+      "H01_front_right_glazing",
+      "H01_front_right_slate_trim",
+      "H01_front_wall",
+      "H01_gable_back",
+      "H01_gable_front",
+      "H01_hall_floor",
+      "H01_kitchen_floor",
+      "H01_kitchen_fridge__Kitchen_Fridge",
+      "H01_kitchen_oven__Kitchen_Oven",
+      "H01_kitchen_sink__Kitchen_Sink",
+      "H01_lime_A_canopy",
+      "H01_lime_A_trunk",
+      "H01_lime_C_canopy",
+      "H01_lime_C_trunk",
+      "H01_living_ceiling_light__Light_CeilingSingle",
+      "H01_living_floor",
+      "H01_living_plant__Houseplant_1",
+      "H01_living_rug__Carpet_1",
+      "H01_living_sofa__Couch_Medium1",
+      "H01_living_table__Table",
+      "H01_porch_landing",
+      "H01_porch_step",
+      "H01_rear_bath_frame",
+      "H01_rear_bath_glazing",
+      "H01_rear_bath_slate_trim",
+      "H01_rear_bed_frame",
+      "H01_rear_bed_glazing",
+      "H01_rear_bed_slate_trim",
+      "H01_rear_partition_finish_0",
+      "H01_rear_partition_finish_2",
+      "H01_rear_partition_finish_3",
+      "H01_rear_partition_finish_4",
+      "H01_rear_partition_finish_6",
+      "H01_ridge_cap",
+      "H01_ridge_east",
+      "H01_ridge_north",
+      "H01_ridge_south",
+      "H01_ridge_west",
+      "H01_road",
+      "H01_road_curb",
+      "H01_road_lane_marks",
+      "H01_roof_panel_-1_00",
+      "H01_roof_panel_-1_01",
+      "H01_roof_panel_-1_02",
+      "H01_roof_panel_-1_03",
+      "H01_roof_panel_-1_04",
+      "H01_roof_panel_-1_05",
+      "H01_roof_panel_-1_06",
+      "H01_roof_panel_-1_07",
+      "H01_roof_panel_-1_08",
+      "H01_roof_panel_1_00",
+      "H01_roof_panel_1_01",
+      "H01_roof_panel_1_02",
+      "H01_roof_panel_1_03",
+      "H01_roof_panel_1_04",
+      "H01_roof_panel_1_05",
+      "H01_roof_panel_1_06",
+      "H01_roof_panel_1_07",
+      "H01_roof_panel_1_08",
+      "H01_roof_under_-1",
+      "H01_roof_under_1",
+      "H01_room_divider",
+      "H01_side_walk",
+      "H01_sidewalk",
+      "H01_teal_B_canopy",
+      "H01_teal_B_trunk",
+      "H01_teal_D_canopy",
+      "H01_teal_D_trunk",
+      "H01_terrain",
+      "H01_timber_base",
+      "H01_timber_posts",
+      "H01_walkway_streetlight__Streetlight_Single",
+      "H01_west_bed_frame",
+      "H01_west_bed_glazing",
+      "H01_west_bed_slate_trim",
+      "H01_west_living_frame",
+      "H01_west_living_glazing",
+      "H01_west_living_slate_trim",
+      "H01_west_wall"
+    ]
+  },
+  "lighting": {
+    "H01_outdoor:P01": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_outdoor:P02": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_outdoor:P03": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_outdoor:P04": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_outdoor:P05": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_interior:I01": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_interior:I02": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_interior:I03": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_interior:I04": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_interior:I05": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_interior:I06": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    },
+    "H01_interior:I07": {
+      "H01_bath_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 32,
+        "warm": true,
+        "light_object": "H01_bath_ceiling_light_real_light"
+      },
+      "H01_bed_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_bed_ceiling_light_real_light"
+      },
+      "H01_bedside_light__Light_Desk": {
+        "kind": "fixture_light",
+        "strength": 18,
+        "warm": true,
+        "light_object": "H01_bedside_light_real_light"
+      },
+      "H01_east_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_east_kitchen_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_left_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_front_right_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_living_ceiling_light__Light_CeilingSingle": {
+        "kind": "fixture_light",
+        "strength": 55,
+        "warm": true,
+        "light_object": "H01_living_ceiling_light_real_light"
+      },
+      "H01_rear_bath_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_rear_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_walkway_streetlight__Streetlight_Single": {
+        "kind": "fixture_light",
+        "strength": 42,
+        "warm": true,
+        "light_object": "H01_walkway_streetlight_real_light"
+      },
+      "H01_west_bed_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      },
+      "H01_west_living_glazing": {
+        "kind": "window_glow",
+        "strength": 1.7999999523162842,
+        "warm": true,
+        "material": "House_window_warm_emission"
+      }
+    }
+  },
+  "objects": {
+    "H01_GN_broad_0_canopy": {
+      "class": "authored_tree",
+      "semantic": "tree_canopy",
+      "physical_item": "H01_GN_broad_0",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "tree_shape": {
+        "flat_fraction": 1,
+        "sphere_components": 0
+      },
+      "geometry": [
+        "b6a7236915281286caa752ae4ec8f23b3300c5a596f9f9474846d04766ef5440"
+      ]
+    },
+    "H01_GN_broad_0_trunk": {
+      "class": "authored_tree",
+      "semantic": "tree_trunk",
+      "physical_item": "H01_GN_broad_0",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "geometry": [
+        "1e98180f8c3dc32f7289d7abaa5a79fb69f2743017e8be3894837a4af3b562c9"
+      ]
+    },
+    "H01_GN_pine_1_canopy": {
+      "class": "authored_tree",
+      "semantic": "tree_canopy",
+      "physical_item": "H01_GN_pine_1",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree4",
+      "inspiration_object": "Tree4",
+      "tree_shape": {
+        "flat_fraction": 1,
+        "sphere_components": 0
+      },
+      "geometry": [
+        "4940c0711c99c082bf6e7911dae78a094e17999db914879b1e2db9595e953859"
+      ]
+    },
+    "H01_GN_pine_1_trunk": {
+      "class": "authored_tree",
+      "semantic": "tree_trunk",
+      "physical_item": "H01_GN_pine_1",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree4",
+      "inspiration_object": "Tree4",
+      "geometry": [
+        "06dcf38e8155f8f1eda4d1012e3bc14c08f3b9782274e40ac1b23733fe5ead70"
+      ]
+    },
+    "H01_GN_pine_2_canopy": {
+      "class": "authored_tree",
+      "semantic": "tree_canopy",
+      "physical_item": "H01_GN_pine_2",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree4",
+      "inspiration_object": "Tree4",
+      "tree_shape": {
+        "flat_fraction": 1,
+        "sphere_components": 0
+      },
+      "geometry": [
+        "5b6d360a1306a59f05088f7b704cf422d94d24a5e6d5b6fb6915399771d816a2"
+      ]
+    },
+    "H01_GN_pine_2_trunk": {
+      "class": "authored_tree",
+      "semantic": "tree_trunk",
+      "physical_item": "H01_GN_pine_2",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree4",
+      "inspiration_object": "Tree4",
+      "geometry": [
+        "117628c151a46cdbea171ab1fb72ae4c8069f78c0574981715b5ac67d8dd38da"
+      ]
+    },
+    "H01_back_wall": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "a76a62c0aa6dfd2fa309090298e3e793dc57b7caaffa478111698495c958ca9e"
+      ]
+    },
+    "H01_bath_access_jamb": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "0aa584686fb25bb50ddacbcc61ec8a08d116b16e7e71d4cea762e258f24a6bb8"
+      ]
+    },
+    "H01_bath_access_open_panel": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "f6071e518d38b49fc708529a0d09dc8d481528a8ca33b3e6cc5261b48035b4cc"
+      ]
+    },
+    "H01_bath_ceiling_light__Light_CeilingSingle": {
+      "class": "small_prop",
+      "semantic": "lamp_fixture",
+      "physical_item": "H01_bath_ceiling_light",
+      "source_id": "q_light_ceilingsingle",
+      "source_object": "Light_CeilingSingle",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "11b1cf4b4de174662b838305154c2ce7eccc267c8d8d31ec5cd92fb54af40b3c"
+      ]
+    },
+    "H01_bath_floor": {
+      "class": "structure",
+      "semantic": "floor_slab",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "dc3750bdf0ecb79bcf4e88e1cdede0e08c79eeb8b0dbe871a5851d3d4e724cdb"
+      ]
+    },
+    "H01_bath_partition": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "68aecd2db440be13855dc3be16f9c0ea4e17c2d7f13f5936cd85da45a0951089"
+      ]
+    },
+    "H01_bath_sink__Bathroom_Sink": {
+      "class": "small_prop",
+      "semantic": "appliance",
+      "physical_item": "H01_bath_sink",
+      "source_id": "q_bathroom_sink",
+      "source_object": "Bathroom_Sink",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "c3bef5fd61cc5f885cfae253d4cfe667259075b0b95ed5e8e21804e0a829f0ec"
+      ]
+    },
+    "H01_bath_threshold_right": {
+      "class": "structure",
+      "semantic": "floor_slab",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "5a2c309bc61ff536a0a35f09ee1074476ca6342fd8af348e8c6abb712151cad3"
+      ]
+    },
+    "H01_bath_toilet__Bathroom_Toilet": {
+      "class": "small_prop",
+      "semantic": "appliance",
+      "physical_item": "H01_bath_toilet",
+      "source_id": "q_bathroom_toilet",
+      "source_object": "Bathroom_Toilet",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "9bddc6375a3eb16c90136f9a0fc7be6f0dd5bd0f96f3aa0a877b78ba2376f1f8"
+      ]
+    },
+    "H01_bed__Bed_Single": {
+      "class": "small_prop",
+      "semantic": "furniture",
+      "physical_item": "H01_bed",
+      "source_id": "q_bed_single",
+      "source_object": "Bed_Single",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "731433ca4666f9d597d45763834d562cb9569a5b00dfe6fb79e2b0a36a3bdf0d"
+      ]
+    },
+    "H01_bed_access_jamb": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "1b18d422b62f0a50f8e341c75bd671a3f6202d5899864eca78d479f33ef9db30"
+      ]
+    },
+    "H01_bed_access_open_panel": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "1c6bbd5aba66a9e8092aedec692c859b8cd72d5c179f62e520739e564afb443e"
+      ]
+    },
+    "H01_bed_ceiling_light__Light_CeilingSingle": {
+      "class": "small_prop",
+      "semantic": "lamp_fixture",
+      "physical_item": "H01_bed_ceiling_light",
+      "source_id": "q_light_ceilingsingle",
+      "source_object": "Light_CeilingSingle",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "11b1cf4b4de174662b838305154c2ce7eccc267c8d8d31ec5cd92fb54af40b3c"
+      ]
+    },
+    "H01_bed_threshold_left": {
+      "class": "structure",
+      "semantic": "floor_slab",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "59ca7b88c0c28b92beb772da71fa9cf96e866b2a473fa8c7ee4e8122127de448"
+      ]
+    },
+    "H01_bedroom_drawer__Drawer_1": {
+      "class": "small_prop",
+      "semantic": "cabinet",
+      "physical_item": "H01_bedroom_drawer",
+      "source_id": "q_drawer_1",
+      "source_object": "Drawer_1",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "0d474580187476ce999ca2b5d3d031d6090da96a56832c255ecf861c279b8d76"
+      ]
+    },
+    "H01_bedroom_floor": {
+      "class": "structure",
+      "semantic": "floor_slab",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "3d91165e9042067d6af7732e6213fab5c3805362b1c0a6d066064293c897acb9"
+      ]
+    },
+    "H01_bedroom_rug__Carpet_Round": {
+      "class": "small_prop",
+      "semantic": "decoration",
+      "physical_item": "H01_bedroom_rug",
+      "source_id": "q_carpet_round",
+      "source_object": "Carpet_Round",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "0d983f6451c773070f61c6c904af4e12739495c38f6acb525d7c71878cbdaf6b"
+      ]
+    },
+    "H01_bedside__BottomDrawer": {
+      "class": "small_prop",
+      "semantic": "cabinet",
+      "physical_item": "H01_bedside",
+      "source_id": "q_nightstand",
+      "source_object": "BottomDrawer",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "84af45b83c97ffbbbb3c7f95b78585c3582b6f1cf85841fcc500abfde8786e37"
+      ]
+    },
+    "H01_bedside__Nightstand": {
+      "class": "small_prop",
+      "semantic": "cabinet",
+      "physical_item": "H01_bedside",
+      "source_id": "q_nightstand",
+      "source_object": "Nightstand",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "00573c9d29eb2fc858272e8b860366980bd8445dae2d1e96087c2ec770e3e757"
+      ]
+    },
+    "H01_bedside__TopDrawer": {
+      "class": "small_prop",
+      "semantic": "cabinet",
+      "physical_item": "H01_bedside",
+      "source_id": "q_nightstand",
+      "source_object": "TopDrawer",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "21ef97d49e325a29b0d5ef7375da5f63e063683dc11bee119360c111a0d02780"
+      ]
+    },
+    "H01_bedside_light__Light_Desk": {
+      "class": "small_prop",
+      "semantic": "lamp_fixture",
+      "physical_item": "H01_bedside_light",
+      "source_id": "q_light_desk",
+      "source_object": "Light_Desk",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "7e6fa386755c10edc451cc9eb6bdd36bce09f4313af511bc495c0f75bc133191"
+      ]
+    },
+    "H01_ceiling": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "50820b618de94a48bf6efba35861fa745c374641b22b767000be534ded016b88"
+      ]
+    },
+    "H01_east_bath_frame": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "9672de09a82d9a459dfa07317b35d73638d751fa9117acf7aed2c37fb186132a"
+      ]
+    },
+    "H01_east_bath_glazing": {
+      "class": "structure",
+      "semantic": "glazing_surface",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "88e0de6b0ffe52a9e0801a5ce4815a5fb2e95e9e0383b53f8d91e1983856dff5"
+      ]
+    },
+    "H01_east_bath_slate_trim": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "95cef60e0dd7cf4327e0106abd4c0e1601cc7cea72ceb44123ef3b699601ea01"
+      ]
+    },
+    "H01_east_kitchen_frame": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "5cd18d2bee012c7f4303fe79bbf9f103f4f92c218c000daed65bc4559bc4d622"
+      ]
+    },
+    "H01_east_kitchen_glazing": {
+      "class": "structure",
+      "semantic": "glazing_surface",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "58bc5ea9d020fdd2a4c8548ec820c3636cde6fa58606fe23303320f07149f06a"
+      ]
+    },
+    "H01_east_kitchen_slate_trim": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "1d7028372cafc77863cfba8b9794dc9a3ea7f2aa24895b5df8576ad3a2115b38"
+      ]
+    },
+    "H01_east_wall": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "a8de93efe820aa642144d91aca4a2610732d1c840281993c6f41dd85c9ae7be8"
+      ]
+    },
+    "H01_entry_jamb": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "f958175545a0e16a34cad4e7f1092897a38a412529f11021fcc220f97122d661"
+      ]
+    },
+    "H01_entry_open_panel": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "ba8ac0bc44529bec2ce7089d497cdd5e2b4c4241392362eb7785c4ee394d057e"
+      ]
+    },
+    "H01_entry_path_link": {
+      "class": "path",
+      "semantic": "path_surface",
+      "physical_item": "house entry route",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "f3ed12e73713a38da364f77d4c7e2df705ca484d6768887dc237cc05e87cf4c6"
+      ]
+    },
+    "H01_entry_walk": {
+      "class": "path",
+      "semantic": "path_surface",
+      "physical_item": "house entry route",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "15064fe9fffa2f278aa572a838297af3b49fdb1ec16221bc277c07eb527a4e9d"
+      ]
+    },
+    "H01_foundation": {
+      "class": "structure",
+      "semantic": "foundation",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "9434d682993812a2c37ff5735d739fab0841ae816c6a46951e5e723ed6858161"
+      ]
+    },
+    "H01_foundation_insets": {
+      "class": "structure",
+      "semantic": "foundation",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "5fd41023458d2cedf670e9073a78941be6a367880600cc949161e7719bdc77d4"
+      ]
+    },
+    "H01_front_left_frame": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "7a6c7a0d093b12efd48587f1d9c7a368f3a4deafd1de8d994e4dd0e73b479392"
+      ]
+    },
+    "H01_front_left_glazing": {
+      "class": "structure",
+      "semantic": "glazing_surface",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "8db6d4632ca91e03c2dd7562dd190a73e500c78a488d17e6fcde83e7b0e904dc"
+      ]
+    },
+    "H01_front_left_slate_trim": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "d372643cba58fc7c75dfe0b5d58921bd61e5d410bf4a8c9000f4cdaa5611a43f"
+      ]
+    },
+    "H01_front_right_frame": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "ff526e16197a8ba88a979f8ed444c8298c91ce7d7792ee7b59d6a03462e4b0f0"
+      ]
+    },
+    "H01_front_right_glazing": {
+      "class": "structure",
+      "semantic": "glazing_surface",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "10be000fa53fa37c0f95790f4724622c8308e597fb5a26e732638a3663ba3dd5"
+      ]
+    },
+    "H01_front_right_slate_trim": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "ef4b3dad1d249c36b621e17c54b89c6356e6040c70c7ee9aa9aefd7dd3365a73"
+      ]
+    },
+    "H01_front_wall": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "6b6e13ee5714a8f77c78e5aed76ffde1f93f2d7698b91ae8fda4faa9373dab0b"
+      ]
+    },
+    "H01_gable_back": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "eda2fcaa393d9b154d7a06726a02b89208636a3b3da0a20918a634af64a7b78c"
+      ]
+    },
+    "H01_gable_front": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "6dc4a4592002cd528eff5403559c99bc5ac916383ef029a617a9b66b12ba6f5f"
+      ]
+    },
+    "H01_hall_floor": {
+      "class": "structure",
+      "semantic": "floor_slab",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "ea15095c71c053ac203338864d1fb45407275ab8247f043bf175f9cca28fc0d9"
+      ]
+    },
+    "H01_kitchen_floor": {
+      "class": "structure",
+      "semantic": "floor_slab",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "492156b14d16c4018826210233106a8f8a3b1ca18baedd4560094d18572ea843"
+      ]
+    },
+    "H01_kitchen_fridge__Kitchen_Fridge": {
+      "class": "small_prop",
+      "semantic": "appliance",
+      "physical_item": "H01_kitchen_fridge",
+      "source_id": "q_kitchen_fridge",
+      "source_object": "Kitchen_Fridge",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "01de7ca1a47eb7bd55f6e759e78855dcf50227eb606e8e26f646dca76536916b"
+      ]
+    },
+    "H01_kitchen_oven__Kitchen_Oven": {
+      "class": "small_prop",
+      "semantic": "appliance",
+      "physical_item": "H01_kitchen_oven",
+      "source_id": "q_kitchen_oven",
+      "source_object": "Kitchen_Oven",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "12778450bf4089b21c5b6831c0722d49ce25b25cbe410c9609e184104d39d7ad"
+      ]
+    },
+    "H01_kitchen_sink__Kitchen_Sink": {
+      "class": "small_prop",
+      "semantic": "appliance",
+      "physical_item": "H01_kitchen_sink",
+      "source_id": "q_kitchen_sink",
+      "source_object": "Kitchen_Sink",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "8bd70d7329f04fcc7f2dea6e320d376362f3d83acf7b850a47e30c0b55bd3c8a"
+      ]
+    },
+    "H01_lime_A_canopy": {
+      "class": "authored_tree",
+      "semantic": "tree_canopy",
+      "physical_item": "H01_lime_A",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "tree_shape": {
+        "flat_fraction": 1,
+        "sphere_components": 0
+      },
+      "geometry": [
+        "b329862a3b2297f795c66bfa619f4f95974540abbc0a48db666f80d94550cc8d"
+      ]
+    },
+    "H01_lime_A_trunk": {
+      "class": "authored_tree",
+      "semantic": "tree_trunk",
+      "physical_item": "H01_lime_A",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "geometry": [
+        "3bb6779226bad2848bbbf99ab02e27d1d024dff973901ba888965636fc4f7033"
+      ]
+    },
+    "H01_lime_C_canopy": {
+      "class": "authored_tree",
+      "semantic": "tree_canopy",
+      "physical_item": "H01_lime_C",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "tree_shape": {
+        "flat_fraction": 1,
+        "sphere_components": 0
+      },
+      "geometry": [
+        "8ffd0d48e794cfda4f7eb2acfc2867a2334a072c7bf642aabc33d94d7eef6f60"
+      ]
+    },
+    "H01_lime_C_trunk": {
+      "class": "authored_tree",
+      "semantic": "tree_trunk",
+      "physical_item": "H01_lime_C",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "geometry": [
+        "2a593309e31ff4fc1b67606cf6b828a8fea01af73de6cc9121f69909e65a8d30"
+      ]
+    },
+    "H01_living_ceiling_light__Light_CeilingSingle": {
+      "class": "small_prop",
+      "semantic": "lamp_fixture",
+      "physical_item": "H01_living_ceiling_light",
+      "source_id": "q_light_ceilingsingle",
+      "source_object": "Light_CeilingSingle",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "11b1cf4b4de174662b838305154c2ce7eccc267c8d8d31ec5cd92fb54af40b3c"
+      ]
+    },
+    "H01_living_floor": {
+      "class": "structure",
+      "semantic": "floor_slab",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "3bbbd38aeea706bb9bc9fee32b10056e98a48cbfaf85bf744225ff3ba64949f5"
+      ]
+    },
+    "H01_living_plant__Houseplant_1": {
+      "class": "small_prop",
+      "semantic": "plant_pot",
+      "physical_item": "H01_living_plant",
+      "source_id": "q_houseplant_1",
+      "source_object": "Houseplant_1",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "ae69591f87f70e97eb5e1d244c83606b5ffbb9bbfa9df179407df7e553d5eb7a"
+      ]
+    },
+    "H01_living_rug__Carpet_1": {
+      "class": "small_prop",
+      "semantic": "decoration",
+      "physical_item": "H01_living_rug",
+      "source_id": "q_carpet_1",
+      "source_object": "Carpet_1",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "94a457f1d4536285d9ac5758853b1695ed9e2684ed16c64b445b0b55c4f0e202"
+      ]
+    },
+    "H01_living_sofa__Couch_Medium1": {
+      "class": "small_prop",
+      "semantic": "sofa",
+      "physical_item": "H01_living_sofa",
+      "source_id": "q_couch_medium1",
+      "source_object": "Couch_Medium1",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "00e58edff1f000051b7b9b8b1e55accfcd4616981d07d1f3c594cc02ceb50098"
+      ]
+    },
+    "H01_living_table__Table": {
+      "class": "small_prop",
+      "semantic": "table",
+      "physical_item": "H01_living_table",
+      "source_id": "q_table",
+      "source_object": "Table",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "6ba57ebbf097213420eb62f7fd91ee94954ed07b61735a23056e0994a7480a32"
+      ]
+    },
+    "H01_porch_landing": {
+      "class": "structure",
+      "semantic": "stair_structure",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "095aaf0579e35478185825db3743fe11dba070e64b7d96f3d46f33c5c4f58841"
+      ]
+    },
+    "H01_porch_step": {
+      "class": "structure",
+      "semantic": "stair_structure",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "73eff7ba6c0aa5f8c3fc72b76d10d70f65cc47081c14e4d1938e62b3dcedbb38"
+      ]
+    },
+    "H01_rear_bath_frame": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "5aa0b38b6f4c62a46a0c7af5defcf6dcb13b06297974a67d8b0d5338c8262dbc"
+      ]
+    },
+    "H01_rear_bath_glazing": {
+      "class": "structure",
+      "semantic": "glazing_surface",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "31d6800acc958fe6748d427404e5aa829e1786c2222244808a9dfd5d9eb0b975"
+      ]
+    },
+    "H01_rear_bath_slate_trim": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "4b848a2503718f46d69e8a9aab6946aa496952323f20d91e19eecbc19cc29a93"
+      ]
+    },
+    "H01_rear_bed_frame": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "4c270d3b75e292a51fc726e130dfb1ce7b2567738d31b12c8b3c9655294ada94"
+      ]
+    },
+    "H01_rear_bed_glazing": {
+      "class": "structure",
+      "semantic": "glazing_surface",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "4467e19950f8b857e947938eb78a03dade8d73b12baf7f48aa47a9bcc1007208"
+      ]
+    },
+    "H01_rear_bed_slate_trim": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "b1a36a8f5576b770dfaca82870e29ecb84be6357936b11929e5b25f2fe605388"
+      ]
+    },
+    "H01_rear_partition_finish_0": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "04511fc7d82d8e5126ffe3678fb8734bee1322ac4d2b898cdbf4ff8338ab71cf"
+      ]
+    },
+    "H01_rear_partition_finish_2": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "5a320eb0efbd659ae83246947b90cfac0d996d4ff620ce37633aa30a1a9deacc"
+      ]
+    },
+    "H01_rear_partition_finish_3": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "71e310c435cf1054c6c4b448ab702b8f73c4c790bec7cf1219e15f2f171e6d37"
+      ]
+    },
+    "H01_rear_partition_finish_4": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "fa2855b0ef3ec58f12b99791e0335103b3cae957ac5289d24110fb7f861b8e54"
+      ]
+    },
+    "H01_rear_partition_finish_6": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "79aefaf821f1ac62859fc6459bdc56dfcc048919baf1de880226e4ea916e9c76"
+      ]
+    },
+    "H01_ridge_cap": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "ae9a2da02101a9a0aee3b5ba7c04b7bb01aa5b09ae13662cf1e4007ad69335e9"
+      ]
+    },
+    "H01_ridge_east": {
+      "class": "terrain",
+      "semantic": "hill",
+      "physical_item": "distant landform",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "31cd881ab97d9be29f934fa67906a8ba653fa874a8a3f5a0541d1000a9989fc7"
+      ]
+    },
+    "H01_ridge_north": {
+      "class": "terrain",
+      "semantic": "hill",
+      "physical_item": "distant landform",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "d7dfc0724c534f940af7e3ea79c30fc474e92bf0418ebcbe630fa8148c4b1a19"
+      ]
+    },
+    "H01_ridge_south": {
+      "class": "terrain",
+      "semantic": "hill",
+      "physical_item": "distant landform",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "7d2012f60d980ef51406a4961a2d19022ec4173426948cff44c4b26b4b120815"
+      ]
+    },
+    "H01_ridge_west": {
+      "class": "terrain",
+      "semantic": "hill",
+      "physical_item": "distant landform",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "394c4cb2249f90f75538b25c8bc725a4ebd44d6ea7021530c73109f7a944b73a"
+      ]
+    },
+    "H01_road": {
+      "class": "path",
+      "semantic": "road_surface",
+      "physical_item": "approach street",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "c2051c79ffea188a13df705049258ab6429b02a3bdfdba2b8462feea411c0b27"
+      ]
+    },
+    "H01_road_curb": {
+      "class": "path",
+      "semantic": "curb",
+      "physical_item": "approach street",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "a693ecf6285e95687501cff43cc64cb4f523521a533d8ee57865e9d6eb1c12af"
+      ]
+    },
+    "H01_road_lane_marks": {
+      "class": "path",
+      "semantic": "road_marking",
+      "physical_item": "approach street",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "6e494cb132fd00c21208c4ca345daa764534ec4b7a09094d3a715594db2bde55"
+      ]
+    },
+    "H01_roof_panel_-1_00": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "2aaa70445e4b417bec30980e761614b5cb11cfd53b1606b4a943f99bd9cc38a2"
+      ]
+    },
+    "H01_roof_panel_-1_01": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "0caf7294562c35cee5a201f91e9f8c877b5c358ceefe23c99204bbaf98dc01dc"
+      ]
+    },
+    "H01_roof_panel_-1_02": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "e719e95cbf8b91e62b61a91aca2a6948f386480c78e10702ed10ebd03b36c353"
+      ]
+    },
+    "H01_roof_panel_-1_03": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "3dda44ad78a5173631ef0c56c8aa013699011c0bfc3f41d565f20f8f71ad065e"
+      ]
+    },
+    "H01_roof_panel_-1_04": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "df47fb08beacc3a447b56db9368adbc3fdbb35ce8f143176260bb2c565d39db7"
+      ]
+    },
+    "H01_roof_panel_-1_05": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "d124a4416bb540dfe23454d9d40828b9c35caa0b2be24204490b067b89b8bead"
+      ]
+    },
+    "H01_roof_panel_-1_06": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "81815c0c5072fdb006c2bde082cd354fceea47e62d6d9dda02e75a83a21ace67"
+      ]
+    },
+    "H01_roof_panel_-1_07": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "b8aea1bc7ee6d506788ffce9ee86df18ecbb75841f50d752f527bd911f22733c"
+      ]
+    },
+    "H01_roof_panel_-1_08": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "8b193f1497230cc8df5a8d71f831df81df6490852b06f9e1f3408bdd37c3f731"
+      ]
+    },
+    "H01_roof_panel_1_00": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "3c8ae9aff0e92c3a1334b657336f56c8adca0f0ccc50a8ecc864f5e9bc38385e"
+      ]
+    },
+    "H01_roof_panel_1_01": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "d5694853d8bdd21185fa2301b64f5acbac7a14408d969e9be4fa7ec2200bfd78"
+      ]
+    },
+    "H01_roof_panel_1_02": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "23f28a9b545229cfb81e721a80e3d0502795c5fa41342fccd45d147479722145"
+      ]
+    },
+    "H01_roof_panel_1_03": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "12f766301dc329ff35c60843acb3f3eb0fe483b6137a9ecb7303da9c200b09fb"
+      ]
+    },
+    "H01_roof_panel_1_04": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "838722cdfeb09e8951a7d673a74772d5c6b7a10c42e30b2e55bbdf25866ec00f"
+      ]
+    },
+    "H01_roof_panel_1_05": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "316d8f6c5fdb778990f8236f08574ba1e29d5d44b815235b67cc280d4ba30daf"
+      ]
+    },
+    "H01_roof_panel_1_06": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "4b6984fe92f64a799ed15732d620b891ef3ec06a68e5fe5eb24729f8ee4978a2"
+      ]
+    },
+    "H01_roof_panel_1_07": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "26ac850cf2d2a9efac5a782243ee70b2362bbea431866e4ff213bad42326cb13"
+      ]
+    },
+    "H01_roof_panel_1_08": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "fb4a92dcfa6813bda92f6347efb7e152a26e044e05070f3952459294bd1bd96c"
+      ]
+    },
+    "H01_roof_under_-1": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "497f5ae4bd45b8ae1f8ae6733fa08695d9759b975ef8c64ef322c6c6421e371b"
+      ]
+    },
+    "H01_roof_under_1": {
+      "class": "structure",
+      "semantic": "roof_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "9086d8301dcefdad4e58b4ef49e1fd24a41fbbd86e8d079901e6c41cc6d86ea8"
+      ]
+    },
+    "H01_room_divider": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "bfd893d40302c952851eaec393b9f403f0cd448564d17522ebb1e84f5cb434e0"
+      ]
+    },
+    "H01_side_walk": {
+      "class": "path",
+      "semantic": "path_surface",
+      "physical_item": "house side access",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "04e3b19e8df2bbb4faccdd89a116bc62c003cb26583c6be0a26875143dcb3afd"
+      ]
+    },
+    "H01_sidewalk": {
+      "class": "path",
+      "semantic": "sidewalk_surface",
+      "physical_item": "approach street",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "81ddff1080cf74e0b3fdeeed12020f5d074c06febe9e957cf3221eecbd8c4b3e"
+      ]
+    },
+    "H01_teal_B_canopy": {
+      "class": "authored_tree",
+      "semantic": "tree_canopy",
+      "physical_item": "H01_teal_B",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "tree_shape": {
+        "flat_fraction": 1,
+        "sphere_components": 0
+      },
+      "geometry": [
+        "f46d379b27a3ad6549404acbc57350e9a4ef2873035dd4dc3564fffff76a7ccf"
+      ]
+    },
+    "H01_teal_B_trunk": {
+      "class": "authored_tree",
+      "semantic": "tree_trunk",
+      "physical_item": "H01_teal_B",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "geometry": [
+        "db6a546610bdf5ff30432b00ff1824080b6f11e38d96c6647f2d2de23a0fa11a"
+      ]
+    },
+    "H01_teal_D_canopy": {
+      "class": "authored_tree",
+      "semantic": "tree_canopy",
+      "physical_item": "H01_teal_D",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "tree_shape": {
+        "flat_fraction": 1,
+        "sphere_components": 0
+      },
+      "geometry": [
+        "23e33969ce9427745bfd85ac948b0e8ff6e9fcee189fcf99f9a10010117b9812"
+      ]
+    },
+    "H01_teal_D_trunk": {
+      "class": "authored_tree",
+      "semantic": "tree_trunk",
+      "physical_item": "H01_teal_D",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": "q_tree1",
+      "inspiration_object": "Tree1",
+      "geometry": [
+        "58094d8232362455d2762c4b126de5c9ed87f74fb6e594dd0d01315749956cc0"
+      ]
+    },
+    "H01_terrain": {
+      "class": "terrain",
+      "semantic": "terrain_surface",
+      "physical_item": "residential land",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "b07288f527cb714a2013666a09fdc9251160c98ccac1f58ccc983ea592d741c6"
+      ]
+    },
+    "H01_timber_base": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "afb23a47a05f3f1e52b8ff6258726386818cff4482ddf6549c0a696df29c2aa7"
+      ]
+    },
+    "H01_timber_posts": {
+      "class": "structure",
+      "semantic": "structural_column",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "f653914c3063e7f51ac7e556fbf1277571976cc60f2efd7b29c560ba1685abe1"
+      ]
+    },
+    "H01_walkway_streetlight__Streetlight_Single": {
+      "class": "small_prop",
+      "semantic": "streetlight",
+      "physical_item": "H01_walkway_streetlight",
+      "source_id": "q_streetlight_single",
+      "source_object": "Streetlight_Single",
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "f99c5d59cefc10eec2552705fe010cbebbf58db59acb654d0dc82ec7c26a9353"
+      ]
+    },
+    "H01_west_bed_frame": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "a13ae2798f21725ac61a6be75d7fd3d612594fec6654a5f8da5ef4b8d96454fd"
+      ]
+    },
+    "H01_west_bed_glazing": {
+      "class": "structure",
+      "semantic": "glazing_surface",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "6d55e21fe5407cc46dea2fe84a2df0fbe34f1572c1caddcfa2bc3c08fd8d1c75"
+      ]
+    },
+    "H01_west_bed_slate_trim": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "425a593bf149a702e3cb99e47b0d6bd160cf5d920994ec10931306e3f847921f"
+      ]
+    },
+    "H01_west_living_frame": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "036ce4e99292ea78278a3af5cb975e23690ee2ae4ce09de90cc65aac3c5ad39a"
+      ]
+    },
+    "H01_west_living_glazing": {
+      "class": "structure",
+      "semantic": "glazing_surface",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "4ad81b7870579e4dc4cdef9a4890fff705f534903ccedc443cd7d51f177b09db"
+      ]
+    },
+    "H01_west_living_slate_trim": {
+      "class": "structure",
+      "semantic": "opening_frame",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "faaf92e9a67bb25cdcdfcb4420ae0145760d7286a0822aa0d76fa82c8bf9184b"
+      ]
+    },
+    "H01_west_wall": {
+      "class": "structure",
+      "semantic": "wall_shell",
+      "physical_item": "H01 architecture",
+      "source_id": null,
+      "source_object": null,
+      "inspiration_source_id": null,
+      "inspiration_object": null,
+      "geometry": [
+        "7ac8e3149b52abc4ac31050f8ba3731b16b220484ff0432ac10f9d2ac5633668"
+      ]
+    }
+  }
+}

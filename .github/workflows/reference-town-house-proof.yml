@@ -1,0 +1,116 @@
+name: Reference Town H01 native house proof
+on:
+  push:
+    branches: [roblox/reference-town-production]
+    paths: ['roblox-system/reference_town/house-request.json']
+permissions:
+  contents: read
+concurrency:
+  group: reference-town-house-proof
+  cancel-in-progress: false
+jobs:
+  house-native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify shared canonical gate and licensed props
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git hash-object roblox-system/06_qa/cinematic/world_gate.py)" = e012ba38c5b9a7f453124ad0057e47b6db48c4b9
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_capture.py)" = 0e084dbec38afea152fdf1d52e6bfb910802510e
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_policy.py)" = 70f83d11df44e15ec83cf5c08624f78d5d8b0e8f
+          python3 - <<'PY'
+          import json, pathlib, hashlib
+          m=json.load(open('roblox-system/reference_town/assets/source_manifest.json'))
+          for a in m['sources']:
+            with open(a['model_file'],'rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==a['model_sha256']
+          assert len(m['sources'])==18
+          PY
+      - uses: actions/cache/restore@v4
+        id: maps
+        with:
+          path: roblox-system/reference_town/assets/textures
+          key: h01-cc0-source-texture-manifest-v1-${{ hashFiles('roblox-system/reference_town/assets/texture_manifest.json') }}
+      - name: Fetch exact public texture maps
+        run: python3 roblox-system/reference_town/scripts/fetch_textures.py
+      - uses: actions/cache/save@v4
+        if: steps.maps.outputs.cache-hit != 'true'
+        with:
+          path: roblox-system/reference_town/assets/textures
+          key: h01-cc0-source-texture-manifest-v1-${{ hashFiles('roblox-system/reference_town/assets/texture_manifest.json') }}
+      - name: Official Blender 4.3.2 and software Mesa
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb python3-pil python3-numpy
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender
+          tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+          /tmp/blender/blender --version
+      - name: Actual native H01 Blender environment proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/house-proof
+          mode=$(python3 -c 'import json;print(json.load(open("roblox-system/reference_town/house-request.json"))["mode"])')
+          label=$(python3 -c 'import json;print(json.load(open("roblox-system/reference_town/house-request.json"))["label"])')
+          if test "$mode" = hero; then
+            python3 - <<'PY'
+          import json,pathlib
+          q=json.loads(pathlib.Path('roblox-system/reference_town/house-request.json').read_text())
+          g=json.loads(pathlib.Path(q['approved_gate_report']).read_text())
+          a=json.loads(pathlib.Path(q['approved_review']).read_text())
+          assert g['pass'] is True and a['visual_pass'] is True and a['environment_only'] is True
+          PY
+          else test "$mode" = preview; fi
+          xvfb-run -a timeout 32m /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P roblox-system/04_blender/scripts/reference_town_house.py -- --output /tmp/house-proof --mode "$mode" --label "$label" 2>&1 | tee /tmp/house-proof/blender.log
+      - name: Evaluate actual low-resolution world and physical-prop proof
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          mode=$(python3 -c 'import json;print(json.load(open("roblox-system/reference_town/house-request.json"))["mode"])')
+          if test "$mode" = hero; then
+            test -s /tmp/house-proof/hero-source-import-proof.json
+            echo 'Hero views only; uses prior actual accepted world preview; no new episode authorization'
+          else
+            test -s /tmp/house-proof/world-plan.json
+            test -s /tmp/house-proof/world-actual.json
+            /usr/bin/python3 roblox-system/06_qa/cinematic/world_gate.py --manifest /tmp/house-proof/world-plan.json --world /tmp/house-proof/world-actual.json --root /tmp/house-proof --report /tmp/house-proof/world-gate.json
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: H01-actual-house-proof
+          path: /tmp/house-proof/
+          if-no-files-found: warn
+  publish-proof:
+    needs: house-native
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: roblox/reference-town-production
+      - uses: actions/download-artifact@v4
+        with:
+          name: H01-actual-house-proof
+          path: /tmp/house-proof
+      - name: Publish actual images and receipts only, including honest partial proofs
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=roblox-system/reference_town/proof/${GITHUB_RUN_ID}
+          mkdir -p "$p"
+          find /tmp/house-proof -maxdepth 1 -type f \( -name '*.png' -o -name '*.json' -o -name '*.log' \) -exec cp {} "$p/" \;
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$p"
+          if git diff --cached --quiet; then echo 'No actual proof output'; else git commit -m "Publish H01 native house proof (inspect gate receipt and visual review)"; git push origin HEAD:roblox/reference-town-production; fi
