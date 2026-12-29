@@ -1,0 +1,63 @@
+name: T0 reference town infrastructure proof (NO houses or video)
+on:
+  push:
+    branches: [roblox/reference-town-production]
+    paths: ['roblox-system/reference_town/t0/t0-request.json']
+permissions: {contents: read}
+concurrency:
+  group: reference-town-t0-proof
+  cancel-in-progress: false
+jobs:
+  native-stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [priority, whole-world]
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '4'
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Verify immutable canonical v1.1 gate
+        run: |
+          set -euo pipefail
+          test "$(git hash-object roblox-system/06_qa/cinematic/world_gate.py)" = e012ba38c5b9a7f453124ad0057e47b6db48c4b9
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_capture.py)" = 0e084dbec38afea152fdf1d52e6bfb910802510e
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_policy.py)" = 70f83d11df44e15ec83cf5c08624f78d5d8b0e8f
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_catalog.py)" = a8c065f9d91e4050b4c7a685c2d853ca03baabf4
+          test "$(git hash-object roblox-system/06_qa/cinematic/collision.py)" = 09ce3284aeb5849f27042e0f03b3e24b3d8aba7f
+      - uses: actions/cache@v4
+        with:
+          path: roblox-system/reference_town/t0/cache
+          key: t0-permitted-source-v1-${{ hashFiles('roblox-system/reference_town/t0/fetch_inputs.py','roblox-system/reference_town/assets/texture_manifest.json') }}
+      - name: Download licensed original model and maps (no secret)
+        run: python3 roblox-system/reference_town/t0/fetch_inputs.py --root "$PWD"
+      - name: Prepare Blender 4.3.2 and validator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb python3-pil
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir /tmp/blender; tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+      - name: Render actual same physical world, priority subset or complete proof
+        run: |
+          set -euo pipefail
+          mkdir -p t0-proof
+          extra=()
+          if [[ "$PART" == priority ]]; then extra+=(--preview-only); fi
+          variant=$(python3 -c 'import json; print(json.load(open("roblox-system/reference_town/t0/t0-request.json"))["variant"])')
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P roblox-system/reference_town/t0/build_t0.py -- --root "$PWD" --out "$PWD/t0-proof" --variant "$variant" "${extra[@]}" 2>&1 | tee t0-proof/blender.log
+      - name: Canonical actual world gate (complete 270x480 panorama only)
+        if: matrix.part == 'whole-world'
+        run: |
+          python3 roblox-system/06_qa/cinematic/world_gate.py --manifest t0-proof/world-plan.json --world t0-proof/world-actual.json --root t0-proof --report t0-proof/world-gate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: T0-${{ matrix.part }}-actual-proof
+          path: t0-proof/
+          if-no-files-found: error
+          retention-days: 21

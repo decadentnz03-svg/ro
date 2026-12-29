@@ -16,3 +16,12 @@
 - [ ] W12 verified licensed terrain/asphalt maps coherent color/texture. W13 contiguous three depth layers, hills/snow ridges far; W14 connected water & physically crossable bridges/footbridge; W15 day sky gradient + real warm street lamps night.
 - [ ] W16 actual panorama cameras low street / reverse / park, canal bridge, island / wooded trail / aerial / topdown, no collision/DOF tiny model. Native GH still proof, actual mesh source and world gate, W-ID audit. Art FAIL is not visual approval. Only one targeted correction B if needed, no animatic or film.
 - W03–W08 house/interior deferred by owner. W17 motion/story deferred; W18 report actual scope without claiming full episode authorization.
+
+## Owner review rule (latest)
+Read the exact original corresponding frame before design and after render, not only spec/checklist. Private A/B same vertical aspect/crop: f2772 46.20s → park ground; f2799 46.65s → aerial avenue; f2853 47.55s → forest aerial; f2922 48.70s → water/island. Report visual difference; never publish the private frames. Keep contrast bright but soft; do not self-emit surfaces or blow out white, no invented hard furniture count. If owner requests materials/light only preserve geometry/objects/cameras; ASK before substantial ambiguous changes. No expansion into H01/kitchen or unrelated project.
+
+### Actual source assets for T0
+- Quaternius CC0 Streetlight_Single.fbx; Tree1.fbx + Tree4.fbx reference originals (prior H01 exact public source bytes and license metadata in assets/source_manifest.json, same verified SHA). Actual independent clean imports; lamp mesh transform/recolor, original angular crown geometry for trees with explicit inspiration binding.
+- [Bench by Quaternius](https://poly.pizza/m/jLxjFxFRpw), CC0 model GLB, raw pinned SHA256 `9e923fef29388cca35f8eb473e95bc5ef32fea733682e9e54b6b944e3c055204`, actual original download https://static.poly.pizza/1361c268-20f7-4e73-a931-ce434c6b503e.glb ; geometry unchanged, object transform only. An alternative Bench GLB requiring unsupported meshopt was rejected before use, no procedural replacement.
+- [Leafy grass](https://polyhaven.com/a/leafy_grass) Charlotte Baglioni CC0; [Asphalt 02](https://polyhaven.com/a/asphalt_02) Rob Tuytel CC0; [Kloofendal pure sky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) Greg Zaal/Jarod Guest CC0. Exact actual hashes in existing texture_manifest.json; T0 local material map and exposure adjustments only.
+- No user footage, token, rig/raw private inputs, rejected map, or protected music.
