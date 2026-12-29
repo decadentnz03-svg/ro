@@ -42,16 +42,25 @@ def mat(n,hex,r=.87,em=None):
  return m
 palette={}
 for k,vals in {
- 'cyan':('#B0AA88','#9B3110','#06BCE3','#087FC1','#354B66'),
- 'red':('#F1E9D0','#70391B','#E12C39','#941C30','#384A52'),
+ 'cyan':('#B0AA88','#942C08','#00BCE3','#087FC1','#354B66'),
+ 'red':('#F4E9D5','#58270E','#DF2636','#8C1426','#384A52'),
  'green':('#2A9632','#F0EADB','#243946','#183044','#334755'),
  'brick':('#A32740','#F4E9D7','#29384B','#172C41','#394B5B'),
  'ochre':('#D7BE88','#7B5032','#427F8D','#275365','#344552'),
  'civic':('#9D2546','#EEECE0','#283B38','#182D2B','#3B4655')}.items():palette[k]=[mat(k+' '+str(i),v) for i,v in enumerate(vals)]
-foundation=mat('slate masonry','#34445E');masonry=mat('dark slate inset','#101C32');brickDark=mat('burgundy masonry','#682234');greenDark=mat('green inset','#286C37')
-floorM=mat('natural timber floor','#946641');inner=mat('warm interior paint','#C1C5AA');doorM=mat('timber joinery','#704324');frameDark=mat('dark window frame','#493722');frameEdge=mat('slate surround','#293B51');white=mat('chalk white trim','#F3F0DA')
+foundation=mat('slate masonry','#293950');masonry=mat('dark slate inset','#020612');brickDark=mat('burgundy masonry','#682234');greenDark=mat('green inset','#286C37')
+floorM=mat('natural timber floor','#946641');inner=mat('warm interior paint','#C1C5AA');doorM=mat('timber joinery','#704324');doorDark=mat('deep painted entry panel','#253039');frameDark=mat('dark window frame','#493722');frameEdge=mat('slate surround','#293B51');white=mat('chalk white trim','#F3F0DA')
 glassM=[mat('warm pane '+str(i),'#A98300',.54,em=((.88,.80,.0008),q)) for i,q in enumerate((.96,1.06,1.13))]
 civicGlass=mat('civic cool blue glazing','#396F99',.43)
+# Calibrated paint: restrict dielectric wash on roof paint and yellow glazing.
+# Sage wall stays unchanged (C local RGB already matches reference).
+def spec(material,val):
+ material.node_tree.nodes.get('Principled BSDF').inputs['Specular IOR Level'].default_value=val
+spec(palette['cyan'][2],.045)
+spec(palette['cyan'][3],.18)
+spec(palette['cyan'][1],.08);spec(palette['red'][1],.075)
+spec(foundation,.11);spec(masonry,.015)
+for mm in glassM:spec(mm,.025)
 concrete=bpy.data.materials.get('T0 clean warm concrete');assert concrete
 inventory=m['prop_provenance']['objects'];place=m['places'][0];env=place['environment'];layout=place['layout'];lighting_bindings=m['world_look']['lighting']
 before_names=set(o.name for o in bpy.data.objects);entry_spill=[]
@@ -64,7 +73,7 @@ class House:
   if q.get('axis')=='x':self.angle=-q['front_sign']*math.pi/2
   self.matrix=Matrix.Translation(Vector((*self.c,0)))@Matrix.Rotation(self.angle,4,'Z');self.data={};self.window_count=0;self.wall,self.trim,self.roof,self.roofedge,self.plinth=palette[self.key];self.top=.50 if self.key in ('cyan','red') else .44;self.h=3.15 if self.n==3 else (2.94 if self.n==2 else 2.85)
   self.total=self.top+self.h*self.n;self.stair_y=-self.d/2+.75;self.stair_x=-self.w/2+.55
-  self.grounds=[];self.warm_windows=0
+  self.grounds=[];self.warm_windows=0;self.door_spec=None
  def v(self,x,y,z):return tuple(self.matrix@Vector((x,y,z)))
  def poly(self,sem,vs,fs,ma):
   v,f,mats,mi=self.data.setdefault(sem,([],[],[],[]));k=len(v);v.extend(vs);f.extend(tuple(k+i for i in u) for u in fs)
@@ -104,12 +113,9 @@ class House:
   for U in (u-w/2-.035,u+w/2-.035):self.span(axis,outer,U,U+.07,z-.035,z+h+.035,.105,ma,'opening_frame')
   for Z in (z-.035,z+h-.035):self.span(axis,outer,u-w/2,u+w/2,Z,Z+.07,.105,ma,'opening_frame')
   if door:
-   # openable joinery leaf left ajar; leave true doorway and entry clear
-   if axis=='y':
-    H=u-w/2+.075;Y=c+.075;ang=math.radians(76);pts=[(H,Y),(H+(w-.15)*math.cos(ang),Y+(w-.15)*math.sin(ang))]
-    A,B=pts;dx=(B[0]-A[0]);dy=(B[1]-A[1]);ln=math.hypot(dx,dy);nx=-dy*.045/ln;ny=dx*.045/ln
-    vs=[(A[0]+nx,A[1]+ny,z+.02),(B[0]+nx,B[1]+ny,z+.02),(B[0]-nx,B[1]-ny,z+.02),(A[0]-nx,A[1]-ny,z+.02)]
-    self.prism('opening_frame',vs,(0,0,h-.08),doorM)
+   # Physical doorway opening stays empty wall geometry; create separate
+   # pivoted timber/painted leaf after shell meshing, editable in Blender.
+   if axis=='y':self.door_spec=(u-w/2+.074,c+.035,z+.022,w-.148,h-.072)
    return
   if self.key in ('cyan','red','ochre'):
    for U in (u-w/2-.07,u+w/2+.025):self.span(axis,c+sgn*.108,U,U+.045,z-.065,z+h+.065,.04,frameEdge,'opening_frame')
@@ -172,8 +178,10 @@ class House:
     if self.key=='red' and front:
      # Timber framing on full-height wall strips outside the cutout glass and door.
      for u in (-self.w*.18,self.w*.18):
-      if not any(a-.13<u<b+.13 for a,b,*_ in holes):
-       self.span(axis,c+sgn*.13,u-.09,u+.09,z+.14,top-.13,.16,self.trim,'structural_column')
+      if not any(a-.15<u<b+.15 for a,b,*_ in holes):
+       self.span(axis,c+sgn*.16,u-.126,u+.126,z+.14,top-.13,.22,self.trim,'structural_column')
+     # Actual robust timber head beam above punched windows/door, cream infill retained.
+     self.span(axis,c+sgn*.16,lo,hi,z+2.28,z+2.48,.22,self.trim,'structural_column')
     if self.key in ('brick','green'):
      # Larger staggered colored-inset masonry blocks with rounded-off rhythm,
      # limited to clean bands; avoid openings and corner boards.
@@ -185,7 +193,7 @@ class House:
        self.span(axis,c+sgn*.111,u-.25,u+.25,zz,zz+.16,.012,block,'wall_shell')
   for sx in (-1,1):
    for sy in (-1,1):
-    r=.17 if self.key in ('cyan','red') else .13
+    r=.23 if self.key=='red' else (.17 if self.key=='cyan' else .13)
     self.box('structural_column',sx*w/2-r,sx*w/2+r,sy*d/2-r,sy*d/2+r,.02,self.total+.03,self.trim)
   # lower footing with slate block bond only in sparse bands. Basement is not a placeholder.
   # Broad visible slate footing wraps every elevation. Original dark inserts use two staggered bands.
@@ -194,9 +202,11 @@ class House:
    for row in range(2):
     for i in range(int((hi-lo)/.92)):
      u=lo+.45+i*.92+row*.43
-     if u>hi-.5 or (axis=='y' and sgn<0 and abs(u)<.95):continue
+     # Sparse individual slate inserts. Keep broad blank portions and vary widths/offset.
+     if u>hi-.5 or (axis=='y' and sgn<0 and abs(u)<.95) or (i+2*row+int(self.q['id'][1:]))%5 in (1,3):continue
      zz=.075+row*(self.top-.15)/2
-     self.span(axis,c,u-.24,u+.24,zz,zz+.10,.025,masonry,'foundation')
+     u+=(-.035,.025,.065)[(i+row)%3];half=(.18,.24,.27)[(i+2*row)%3]
+     self.span(axis,c,u-half,u+half,zz,zz+.105,.022,masonry,'foundation')
   # upper levels have an actual stairwell void (L/open-room layout, not solid blocks).
   for level in range(1,self.n):
    z=self.top+level*self.h
@@ -218,7 +228,7 @@ class House:
  def buildroof(self):
   w,d=self.w,self.d;top=self.total;family=self.key
   rise={'cyan':2.78,'red':2.50,'green':1.40,'brick':1.55,'ochre':1.68,'civic':3.25}[family]
-  hip=(family=='green' and int(self.q['id'][1:])%3!=1) or (family=='brick' and int(self.q['id'][1:])%3==1)
+  hip=(family=='green' and int(self.q['id'][1:])%3!=1) or (family=='brick' and int(self.q['id'][1:])%3!=2)
   x=w/2+(.59 if family=='cyan' else .46);y=d/2+(.52 if family=='cyan' else .43)
   if hip:
    # hip roof variation: two sloping long faces + two triangle ends; physical roof thickness
@@ -247,7 +257,7 @@ class House:
      for i in range(segs):
       gap=.045
       y0=-y+2*y*i/segs+gap;y1=-y+2*y*(i+1)/segs-gap
-      xe=x+(.095 if i%3==0 else (-.035 if i%3==1 else .05))
+      xe=x+(.06 if i%3==0 else (-.018 if i%3==1 else .035))
       xi=.035
       self.roof_board([(side*xi,y0,z(xi)+.015),(side*xe,y0,z(xe)+.015),(side*xe,y1,z(xe)+.015),(side*xi,y1,z(xi)+.015)],.26+(i%2)*.018)
     else:
@@ -263,8 +273,9 @@ class House:
    # small gabled porch cover, timber structure and cream fill, chimney penetrates roof.
    sy=-d/2
    for k in (-1,1):
-    self.box('structural_column',k*1.02-.07,k*1.02+.07,sy-.94,sy-.79,self.top,2.77,self.trim)
-    self.prism('roof_shell',[(0,sy-1.05,3.12),(k*1.23,sy-1.05,2.78),(k*1.23,sy+.10,2.78),(0,sy+.10,3.12)],(0,0,.14),self.roof)
+    self.box('structural_column',k*1.08-.11,k*1.08+.11,sy-1.26,sy-1.04,self.top,2.73,self.trim)
+    self.prism('roof_shell',[(0,sy-1.41,3.17),(k*1.38,sy-1.41,2.70),(k*1.38,sy+.09,2.70),(0,sy+.09,3.17)],(0,0,.18),self.roof)
+   self.box('structural_column',-1.20,1.20,sy-1.30,sy-1.03,2.60,2.77,self.trim)
    self.box('wall_shell',w*.25,w*.25+.56,d*.13,d*.13+.58,top+.32,top+rise+.19,self.plinth)
    self.box('roof_shell',w*.25-.07,w*.25+.63,d*.13-.07,d*.13+.65,top+rise+.19,top+rise+.32,self.plinth)
   if family=='civic':
@@ -295,8 +306,32 @@ class House:
   mid=.225+(self.top-.225)/2
   self.box('stair_structure',-.81,.81,front-.67,front+.012,.19,mid,concrete)
   self.box('stair_structure',-.80,.80,front-.35,front+.012,mid,self.top,concrete)
+ def doorleaf(self):
+  assert self.door_spec
+  x,y,z,w,h=self.door_spec
+  # Door is its own architecture mesh with hinge-pivot at local origin. Closed
+  # poses on brick/green, real ajar cyan/red entries can show warm dusk depth.
+  V=[];F=[];mi=[];outer=self.trim if self.key not in ('green','brick','civic') else doorDark
+  mats=[doorDark if self.key in ('brick','green','civic') else doorM,outer]
+  def box(x0,x1,y0,y1,z0,z1,idx=0):
+   k=len(V);V.extend([(xx,yy,zz) for zz in (z0,z1) for yy in (y0,y1) for xx in (x0,x1)])
+   F.extend([tuple(k+i for i in face) for face in [(0,2,3,1),(4,5,7,6),(0,1,5,4),(2,6,7,3),(0,4,6,2),(1,3,7,5)]])
+   mi.extend([idx]*6)
+  box(0,w,-.035,.035,0,h)
+  # Narrow inset timber bands integrated into the door architecture, not separate props.
+  if self.key in ('cyan','red','ochre'):
+   for i in range(4):
+    cx=(i+1)*w/5;box(cx-.022,cx+.022,-.049,-.035,.08,h-.08,1)
+  mesh=bpy.data.meshes.new(self.id+' hinged entry leaf mesh');mesh.from_pydata(V,[],F);mesh.update()
+  for ma in mats:mesh.materials.append(ma)
+  for poly,idx in zip(mesh.polygons,mi):poly.material_index=idx
+  o=bpy.data.objects.new(self.id+' hinged entry leaf',mesh);col.objects.link(o)
+  angle=68 if self.key=='cyan' and self.q['id']=='H02' else (42 if self.key in ('cyan','red') and int(self.q['id'][1:])%3==0 else 0)
+  o.matrix_world=self.matrix@Matrix.Translation(Vector((x,y,z)))@Matrix.Rotation(math.radians(angle),4,'Z')
+  o['door_open_degrees']=angle;o['hinge_pivot']='local origin; rotate local Z to open into real room'
+  inventory.append(dict(object=o.name,semantic='opening_frame',physical_item=self.id+' building',purpose='actual architectural hinged joinery leaf in real doorway',**{'class':'structure'}))
  def finish(self):
-  self.walls();self.buildroof();self.entrance()
+  self.walls();self.buildroof();self.entrance();self.doorleaf()
   for sem,(v,fs,ms,mi) in self.data.items():
    mesh=bpy.data.meshes.new(self.id+' '+sem+' mesh');mesh.from_pydata(v,[],fs);mesh.update()
    for ma in ms:mesh.materials.append(ma)
@@ -339,16 +374,17 @@ for i,h in enumerate(placements):
   assert abs(h['x']-k['x'])>(ww+xw)/2+.9 or abs(h['y']-k['y'])>(dd+yw)/2+.9,('HOUSE_OVERLAP',h,k)
 write(out/'housing-actual.json',dict(scope='T1 architecture addition only',variant=a.variant,T0_B_baseline_sha=sha(base/'T0-infrastructure.blend'),baseline_mesh_count=baseline_count,baseline_geometry_signature=baseline_sig,baseline_geometry_preserved=True,new_buildings=len(house_rows),houses=house_rows,window_openings=sum(x['window_openings'] for x in house_rows),actual_interior_lights=len(new_lights),actual_recessed_entry_lights=len(entry_spill),new_physical_small_props=0))
 print('T1 ACTUAL',len(house_rows),'houses',sum(x['window_openings'] for x in house_rows),'window openings',len(new_lights),'real interior lights',flush=True)
-# Camera plan references local original visual decisions only. All seven new shots in one world.
+# Camera plan references local original visual decisions only. All eight new shots in one world.
 def P(id,zone,eye,target,fov,why,frame=1):return dict(id=id,zone=zone,eye=list(eye),target=list(target),fov=fov,why=why,frame=frame)
 shots=[
  P('S01-cyan-front','west-road',(-181.2,18.5,1.92),(-173.6,20.4,2.05),74,'f0156 human-scale near cyan wall and yellow four-pane windows'),
- P('S02-cyan-oblique','west-road',(-181.1,9.8,2.02),(-170.8,19.5,2.3),64,'f0222 cyan panels, trim, depth, visible front and side'),
+ P('S02-cyan-oblique','west-road',(-181.1,9.8,2.02),(-170.0,17.9,2.5),65,'f0222 cyan panels, trim, depth, visible front and side'),
  P('S03-park-homes','park-gate',(-23,-23.0,5.1),(-23,17,3.0),70,'f2604 park raised perspective across street with distinct green and red homes'),
  P('S04-aerial-houses','west-road',(-8,-9,22.5),(-69,35,5.9),62,'f2799 high street and greenbelt with one taller building and varied detached homes'),
  P('S05-mixed-fronts','park-gate',(5,9.25,2.20),(12,20.7,3.18),64,'f0060 and f2772 detached mixed street facades with low houses and civic'),
- P('S06-cyan-dusk','west-road',(-181.1,9.8,2.02),(-170.8,19.5,2.3),64,'same physical opening and warmer evening interior practicals; no equivalent dusk exterior source',2),
- P('S07-park-ground','park-gate',(-56.3,-43.2,1.85),(-34,18,3.4),50,'f2772 distinct human-eye-level foliage, street fixtures, and glowing residential backdrop')
+ P('S06-cyan-dusk','west-road',(-181.1,9.8,2.02),(-170.0,17.9,2.5),65,'same physical opening and warmer evening interior practicals; no equivalent dusk exterior source',2),
+ P('S07-park-ground','park-gate',(-56.3,-43.2,1.85),(-34,18,3.4),50,'f2772 distinct human-eye-level foliage, street fixtures, and glowing residential backdrop'),
+ P('S08-cyan-approach','west-road',(-176.0,8.6,1.75),(-170.0,17.15,2.18),69,'f0156/f0222 human-height path to actual cyan gable entry, warm four-pane glazing and neighborhood context')
 ]
 oldshots=list(env['panoramas']);env['panoramas']=oldshots+shots;env['required_features']=list(dict.fromkeys(env['required_features']+['building']));m['episode']='T1 town architecture on T0 B (environment-only)'
 # Existing precedents remain intact; specific housing placement derives already documented prior real-world orientation and original visual evidence.
@@ -387,7 +423,7 @@ active=(oldshots+shots) if a.full else shots
 if a.dev_optics:
  assert not os.getenv('GITHUB_ACTIONS'),'dev optics is not a CI proof mode'
  scene.render.resolution_x=1080;scene.render.resolution_y=1920;scene.render.resolution_percentage=20;scene.eevee.taa_render_samples=8
- for q in [x for x in shots if x['id'] in ('S01-cyan-front','S02-cyan-oblique','S03-park-homes','S04-aerial-houses','S07-park-ground')]:
+ for q in [x for x in shots if x['id'] in ('S08-cyan-approach','S03-park-homes')]:
   light(q['frame']);scene.camera=cams[q['id']];scene.render.filepath=str(out/(q['id']+'.png'));bpy.context.view_layer.update();bpy.ops.render.render(write_still=True)
  print('LOCAL INTERNAL OPTICS ONLY - no canonical or Github proof',flush=True);sys.exit(0)
 audit=PropAudit(m,root);rows=[];layouts={}
@@ -408,7 +444,8 @@ for q,row in zip(active,rows):
  light(q['frame']);scene.camera=cams[q['id']];scene.render.filepath=str(out/row['image']);bpy.context.view_layer.update();bpy.ops.render.render(write_still=True);row['sha256']=sha(out/row['image']);print('T1_ACTUAL_RENDER',q['id'],row['sha256'],flush=True)
 write(out/'world-actual.json',proof)
 # Matched native high-detail witness for roofing, grass, and window local material.
-light(1);scene.camera=cams['S01-cyan-front'];scene.render.resolution_percentage=50;scene.render.filepath=str(out/'S01-cyan-front-540.png');bpy.ops.render.render(write_still=True)
+for qid in ('S01-cyan-front','S08-cyan-approach'):
+ light(1);scene.camera=cams[qid];scene.render.resolution_percentage=50;scene.render.filepath=str(out/(qid+'-540.png'));bpy.ops.render.render(write_still=True)
 light(1);scene.camera=bpy.data.objects.get('T0-top-map');assert scene.camera;scene.render.resolution_x=900;scene.render.resolution_y=700;scene.render.resolution_percentage=100;scene.render.filepath=str(out/'T1-top-map.png');bpy.ops.render.render(write_still=True)
 # Preserve daylight states for editable .blend, dusk camera saved as additional camera.
 light(1);scene.camera=cams['S04-aerial-houses'];scene.render.resolution_x=1080;scene.render.resolution_y=1920;scene.render.resolution_percentage=50
