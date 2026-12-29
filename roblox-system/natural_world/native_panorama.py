@@ -95,7 +95,7 @@ if hasattr(s.cycles,'texture_limit_render'):s.cycles.texture_limit_render='2048'
 s.render.use_persistent_data=False;s.render.threads_mode='FIXED';s.render.threads=4
 s.render.resolution_x=270;s.render.resolution_y=480;s.render.resolution_percentage=100
 s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGB'
-cam.animation_data_clear();cam.data.type='PERSP';cam.data.sensor_fit='VERTICAL';cam.data.angle_y=math.radians(68);cam.data.dof.use_dof=False;cam.data.clip_start=.08;cam.data.clip_end=300
+cam.animation_data_clear();cam.data.type='PERSP';cam.data.sensor_fit='VERTICAL';cam.data.lens=cam.data.sensor_height/(2*math.tan(math.radians(68)/2));cam.data.dof.use_dof=False;cam.data.clip_start=.08;cam.data.clip_end=300
 if hasattr(cam.data,'shift_x'):cam.data.shift_x=0;cam.data.shift_y=0
 # Artist world look retained except optional separately recorded B art setting, if ever authorized.
 if request.get('look_adjustments'):raise RuntimeError('Unknown look edit; require explicit separately audited source adapter')
@@ -163,8 +163,13 @@ def sample_even(seq,maximum):
  if len(seq)<=maximum:return seq
  return [seq[round(i*(len(seq)-1)/(maximum-1))] for i in range(maximum)]
 def original_points(o):
- e=o.evaluated_get(deps)
- return [e.matrix_world@Vector(v) for v in e.bound_box]
+ e=o.evaluated_get(deps);me=e.to_mesh()
+ try:
+  if me and len(me.vertices)>0:
+   stride=max(1,len(me.vertices)//2500)
+   return [e.matrix_world@me.vertices[i].co for i in range(0,len(me.vertices),stride)]
+  return [e.matrix_world@Vector(v) for v in e.bound_box]
+ finally:e.to_mesh_clear()
 def terrain_regions():
  eo=terrain.evaluated_get(deps);me=eo.to_mesh();mf=eo.matrix_world
  assert me and len(me.vertices)>1000
@@ -191,7 +196,7 @@ def terrain_regions():
 def collect_vegetation():
  # Aggregate actual evaluated authored-render GN instances by real vegetation source names.
  # Never use hidden library proxy objects as evidence.
- count=0;pts=[];examples=[];lo=[float('inf')]*3;hi=[-float('inf')]*3
+ rng=random.Random(8209);count=0;pts=[];examples=[];lo=[float('inf')]*3;hi=[-float('inf')]*3
  for inst in deps.object_instances:
   e=inst.object;name=real_original(e).name
   if not inst.is_instance or e.type not in ('MESH','CURVE') or not is_plant(name):continue
@@ -207,7 +212,7 @@ def collect_vegetation():
   # Deterministic reservoir of actual source geometry world points.
   if len(pts)<2800:pts.extend([c,bb[0],bb[6]])
   else:
-   h=(count*2654435761)%count
+   h=rng.randrange(count)
    if h<933:pts[h*3:h*3+3]=[c,bb[0],bb[6]]
   if len(examples)<20:examples.append({'native_object':name,'persistent_id':list(inst.persistent_id),'parent':parent.name,'bounds':[vv(blo),vv(bhi)]})
  assert count>10,'No actual authored-render vegetation instances captured'
