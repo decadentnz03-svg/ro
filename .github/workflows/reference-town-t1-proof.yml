@@ -24,7 +24,7 @@ jobs:
           set -euo pipefail
           test "$(git hash-object roblox-system/06_qa/cinematic/world_gate.py)" = e012ba38c5b9a7f453124ad0057e47b6db48c4b9
           test "$(git hash-object roblox-system/06_qa/cinematic/prop_capture.py)" = 0e084dbec38afea152fdf1d52e6bfb910802510e
-          test "$(git hash-object roblox-system/06_qa/cinematic/prop_policy.py)" = 70f83d11df44e15ec83cf5c08624f78d5b8b0e8f
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_policy.py)" = 70f83d11df44e15ec83cf5c08624f78d5d8b0e8f
           test "$(git hash-object roblox-system/06_qa/cinematic/prop_catalog.py)" = a8c065f9d91e4050b4c7a685c2d853ca03baabf4
           test "$(git hash-object roblox-system/06_qa/cinematic/collision.py)" = 09ce3284aeb5849f27042e0f03b3e24b3d8aba7f
       - uses: actions/download-artifact@v4
