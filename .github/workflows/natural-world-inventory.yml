@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         id: pine-cache
         with:
           path: ~/.cache/natural-world/pine_forest.zip
@@ -34,6 +34,15 @@ jobs:
           time python3 roblox-system/natural_world/unpack_source.py "$p" /tmp/pine-source /tmp/pine-evidence
           du -sh /tmp/pine-source
           df -h
+      - uses: actions/cache/save@v4
+        if: steps.pine-cache.outputs.cache-hit != 'true'
+        with:
+          path: ~/.cache/natural-world/pine_forest.zip
+          key: pine-forest-official-2746288533-v1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pine-archive-receipt
+          path: /tmp/pine-evidence/archive-inventory.json
       - name: Install Blender 4.3.2 (source compatibility test)
         run: |
           sudo apt-get update -qq
@@ -46,14 +55,18 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python3 - <<'PY'
+          free -h
+          (while sleep 8; do free -m; ps -o pid,rss,comm -C blender || true; done) &
+          MONITOR=$!
+          trap 'kill "$MONITOR" 2>/dev/null || true' EXIT
+          python3 -u - <<'PY'
           import json,pathlib,subprocess,os
           E=pathlib.Path('/tmp/pine-evidence');S=pathlib.Path('/tmp/pine-source')
           a=json.loads((E/'archive-inventory.json').read_text());status=[]
           for i,b in enumerate(a['blends'][:3]):
             src=S/b['path'];o=E/f'blend-inventory-{i:02}.json'
             print('OPEN_NATIVE',src.name,b['header'],flush=True)
-            cmd=['/tmp/blender/blender','-b','--disable-autoexec',str(src),'--python-exit-code','2','-t','4','-P','roblox-system/natural_world/inventory_blend.py','--',str(o)]
+            cmd=['/usr/bin/time','-v','/tmp/blender/blender','-b','--factory-startup','--disable-autoexec','--python-exit-code','2','-t','4','-P','roblox-system/natural_world/inventory_blend.py','--',str(src),str(o)]
             r=subprocess.run(cmd);status.append({'path':b['path'],'sha256':b['sha256'],'exit_code':r.returncode,'inventory':o.name if o.is_file() else None})
           (E/'open-status.json').write_text(json.dumps({'runtime':'4.3.2','run':os.environ['GITHUB_RUN_ID'],'source_commit':os.environ['GITHUB_SHA'],'status':status},indent=2))
           assert any(x['exit_code']==0 and x['inventory'] for x in status),'No native Blender scene could open'
