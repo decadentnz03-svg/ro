@@ -1,0 +1,23 @@
+{
+  "verified_final_run": 52417356660,
+  "verified_final_commit": "d27b2b223e2bdc73e120a072f05a759f123eab7e",
+  "verified_final_artifact": 18101475873,
+  "final_artifact_digest": "sha256:5fe9d5520730ee56db3ffd1fb4ac0eb2bc629d7001eb00a68176b2a7fbb9ac4d",
+  "native_mp4_sha256": "ffb25380afd071288f7eed99db45f32ce48bc603658e6a6b7c7c76d78f9a82be",
+  "source_native_run": 52374600953,
+  "visual_inspection": "PASS",
+  "review_authority": "user_delegated_one_round",
+  "owner_personally_reviewed": false,
+  "native_frames": 3879,
+  "native_time_seconds": 161.625,
+  "source_shots": 59,
+  "native_chunks": 137,
+  "native_source_unchanged": 106,
+  "corrected_chunks": 31,
+  "verified_native_start_mid_end": 177,
+  "minimum_native_sample_rgb_correlation": 0.99082,
+  "maximum_native_sample_mean_rgb_error": 0.01322,
+  "full_sampled_voice_correlation": 0.99978577,
+  "audio_duration_seconds": 161.625,
+  "extra_note": "Checked every decoded frame for blanks, all 177 native sample images vs master ignoring subtitle region, and representative timed-caption images. MP4 120995598 bytes; publish the separately declared web copy at 1080p with original AAC, native MP4 retained in verified Actions run and Library."
+}
