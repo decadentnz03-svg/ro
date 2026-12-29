@@ -1,0 +1,86 @@
+name: Pine Forest native environment proof
+on:
+  push:
+    branches: [roblox/natural-world-proof]
+    paths: ['roblox-system/natural_world/test-request.json']
+permissions:
+  contents: read
+jobs:
+  native-panorama:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      OMP_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        id: pine-cache
+        with:
+          path: ~/.cache/natural-world/pine_forest.zip
+          key: pine-forest-official-2746288533-v1
+      - name: Restore pinned official CC0 source
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/pine-output "$HOME/.cache/natural-world"
+          p="$HOME/.cache/natural-world/pine_forest.zip"
+          if test ! -s "$p"; then
+            curl -fL --retry 2 --connect-timeout 30 --max-time 1500 https://dl.polyhaven.org/file/ph-assets/Scenes/pine_forest.zip -o "$p.part"
+            mv "$p.part" "$p"
+          fi
+          python3 roblox-system/natural_world/unpack_source.py "$p" /tmp/pine-source /tmp/pine-output
+      - name: Install pinned official Blender 4.3.2
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb fonts-dejavu-core python3-pil
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender
+          tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+          /tmp/blender/blender --version
+      - name: Actual one-scene Blender camera proofs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -u roblox-system/natural_world/run_native.py /tmp/blender/blender /tmp/pine-source/polyhaven_pine_fir_forest.blend /tmp/pine-output roblox-system/natural_world/test-request.json
+      - name: Immutable shared environment-only world gate
+        if: always()
+        run: |
+          if test -f /tmp/pine-output/world-plan.json && test -f /tmp/pine-output/world-actual.json; then
+            /usr/bin/python3 roblox-system/06_qa/cinematic/world_gate.py --manifest /tmp/pine-output/world-plan.json --world /tmp/pine-output/world-actual.json --root /tmp/pine-output --report /tmp/pine-output/world-gate.json
+          else
+            echo 'No complete actual scene/camera proof; not authorized or PASS'
+            exit 2
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pine-native-panoramas
+          path: /tmp/pine-output/
+          if-no-files-found: warn
+  publish-proof:
+    needs: native-panorama
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: roblox/natural-world-proof
+      - uses: actions/download-artifact@v4
+        with:
+          name: pine-native-panoramas
+          path: /tmp/pine-output
+      - name: Publish only render/proof, no source asset archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=roblox-system/natural_world/proof/${GITHUB_RUN_ID}
+          mkdir -p "$p"
+          find /tmp/pine-output -maxdepth 1 -type f \( -name '*.json' -o -name '*.png' -o -name '*.txt' -o -name '*.log' \) -exec cp {} "$p/" \;
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$p"
+          if git diff --cached --quiet; then echo 'No proof output'; else git commit -m "Publish actual Pine Forest source proof (consult world-gate and review)"; git push origin HEAD:roblox/natural-world-proof; fi
