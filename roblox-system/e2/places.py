@@ -123,7 +123,13 @@ def station_additions(setup,part):
   snow_banks([((-4.4,6.71,.35),(1.39,.54,.19)),((3.9,6.54,.35),(.87,.46,.12)),((7.12,7.27,.35),(2.2,1.2,.3)),((-6.3,7.8,.35),(1.4,.8,.45))])
   lamp('Warming station porch practical',(-1,7.33,3.6),(-1,4.9,1.2),200,(1,.69,.30),2.2)
  if setup=='rescue':
-  cc=gltf(CAR,'EP02 • Rescue car');move_to(cc,(-7.4,5.4,.35),1.53);rotate_about(cc,(-7.4,5.4,.35),25)
+  cc=gltf(CAR,'EP02 • Rescue car')
+  import os
+  if os.getenv('EP02_REPAIR_RESCUE')=='1':
+   from rescue_grounding import place
+   place(cc)
+  else:
+   move_to(cc,(-7.4,5.4,.35),1.53);rotate_about(cc,(-7.4,5.4,.35),25)
  if setup in ('spring','clockwork','pastries','binh'):
   block('Shelter board',(.99,.08,.48),(-3.9,7.1,1.93),nav);flat('NƠI TRÚ ẨN',(-3.9,7.04,1.93),.119,wax)
   for i in range(10):

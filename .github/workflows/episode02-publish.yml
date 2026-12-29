@@ -41,7 +41,7 @@ jobs:
           mp=/tmp/final/canh-cua-nho-duong-1080.mp4
           (cd /tmp/final && sha256sum -c SHA256SUMS.txt)
           test "$(sha256sum "$mp" | cut -d' ' -f1)" = "$(jq -er .native_mp4_sha256 "$r")"
-          jq -e '.segments_total==137 and .unchanged_segments==109 and (.verified_replacements|length)==14' /tmp/final/verified-native-replacements.json >/dev/null
+          jq -e '.segments_total==137 and .unchanged_segments==106 and (.verified_replacements|length)==15' /tmp/final/verified-native-replacements.json >/dev/null
           jq -e '.streams[]|select(.codec_type=="video")|.width==1080 and .height==1920 and .r_frame_rate=="24/1" and .nb_frames=="3879"' /tmp/final/ffprobe.json >/dev/null
           if [ "$(stat -c %s "$mp")" -lt 96000000 ]; then
             cp "$mp" "$d/canh-cua-nho-duong-1080.mp4"

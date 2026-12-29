@@ -2,11 +2,11 @@
 import sys,json,hashlib,subprocess,zipfile,os,shutil
 from pathlib import Path
 root,manifest,out=map(Path,sys.argv[1:4]);r=json.loads(manifest.read_text());before={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in root.glob('EP2_*.mp4')};assert len(before)==137
-expected_shots={3}|set(json.loads((Path(__file__).parent/'school-technical-request.json').read_text())['scope'])
+expected_shots={3,49}|set(json.loads((Path(__file__).parent/'school-technical-request.json').read_text())['scope'])
 assert {x['shot'] for x in r['repairs']}==expected_shots and len(r['repairs'])==len(expected_shots),('Refuse obsolete partial receipt: missing verified technical fixes',expected_shots)
 plan=json.loads((Path(__file__).parent/'cue/plan.json').read_text());used=set();records=[]
 for fix in r['repairs']:
- assert fix['artifact_name']=={3:'EP02-repair-S03-complete',51:'EP02-repair-snow-contact-complete'}.get(fix['shot'],'EP02-repair-classroom-complete'),('Refuse superseded native repair',fix['shot'])
+ assert fix['artifact_name']=={3:'EP02-repair-S03-complete',49:'EP02-repair-rescue-contact-complete',51:'EP02-repair-snow-contact-complete'}.get(fix['shot'],'EP02-repair-classroom-complete'),('Refuse superseded native repair',fix['shot'])
  assert fix.get('reviewed_by') and fix.get('native_visual_qc')=='PASS' and fix.get('reason') and fix.get('owner_personally_reviewed') is False
  rid=fix['run_id'];aid=fix['artifact_id'];repo=os.environ['GITHUB_REPOSITORY'];assert repo=='decadentnz03-svg/ro'
  run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/{rid}']));assert run['head_branch']=='roblox/episode-02-door' and run['head_sha']==fix['commit'] and run['conclusion']=='success'
