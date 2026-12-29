@@ -1,0 +1,69 @@
+name: Reference world asset gallery
+on:
+  push:
+    branches: [roblox/reference-world-asset-gallery]
+    paths: ['reference-world-gallery/manifest.json','reference-world-gallery/render_asset.py','reference-world-gallery/get_model.py','.github/workflows/reference-world-gallery.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        id: [suburb, alpine, park, lake, mainstreet]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download original open-license source and validate SHA
+        shell: bash
+        run: |
+          SLUG="$(python -c 'import json; print(json.load(open("reference-world-gallery/manifest.json"))["${{ matrix.id }}"]["slug"])')"
+          curl --fail --location --retry 2 --connect-timeout 20 "https://vinish-locations.pages.dev/$SLUG/$SLUG.glb" -o /tmp/model.glb
+          python reference-world-gallery/get_model.py "${{ matrix.id }}" /tmp/model.glb
+      - name: Install official Blender
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender && tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+      - name: Render original geometry without extra models
+        run: /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P reference-world-gallery/render_asset.py -- "${{ matrix.id }}" /tmp/model.glb "review-${{ matrix.id }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-${{ matrix.id }}
+          path: review-${{ matrix.id }}/
+          if-no-files-found: warn
+          retention-days: 14
+  publish:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: roblox/reference-world-asset-gallery
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: review-*
+          path: /tmp/gallery
+      - name: Publish actual rendered files
+        shell: bash
+        run: |
+          DEST="reference-world-gallery/results/$GITHUB_RUN_ID"
+          mkdir -p "$DEST"
+          for f in /tmp/gallery/review-*; do
+            [ -d "$f" ] || continue
+            id="$(basename "$f" | sed 's/^review-//')"
+            mkdir -p "$DEST/$id"
+            cp "$f"/*.png "$f"/qa.json "$DEST/$id/" || true
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$DEST"
+          if git diff --cached --quiet; then echo "No rendered images"; exit 1; fi
+          git commit -m "Publish reference asset renders from Actions run $GITHUB_RUN_ID"
+          git push origin HEAD:roblox/reference-world-asset-gallery
