@@ -1,0 +1,91 @@
+name: Mandatory cinematic native authorization
+on:
+  workflow_call:
+    inputs:
+      preview_run: {type: string, required: true}
+      source_sha: {type: string, required: true}
+      review_path: {type: string, required: true}
+    outputs:
+      gate_pass:
+        value: ${{ jobs.authorize.outputs.gate_pass }}
+      receipt_sha:
+        value: ${{ jobs.authorize.outputs.receipt_sha }}
+permissions:
+  contents: read
+  actions: read
+jobs:
+  authorize:
+    runs-on: ubuntu-latest
+    outputs:
+      gate_pass: ${{ steps.gate.outputs.gate_pass }}
+      receipt_sha: ${{ steps.gate.outputs.receipt_sha }}
+    env:
+      PREVIEW_RUN: ${{ inputs.preview_run }}
+      SOURCE_SHA: ${{ inputs.source_sha }}
+      REVIEW_PATH: ${{ inputs.review_path }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: review-checkout, persist-credentials: false}
+      - name: Confirm prior preview workflow truly completed with success and correct frozen source
+        run: |
+          python - <<'PY'
+          import os,re
+          assert re.fullmatch(r'[0-9]+',os.environ['PREVIEW_RUN'])
+          assert re.fullmatch(r'[a-f0-9]{40}',os.environ['SOURCE_SHA'])
+          PY
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PREVIEW_RUN" > /tmp/preview-run.json
+          python - <<'PY'
+          import json,os
+          j=json.load(open('/tmp/preview-run.json'))
+          assert j['status']=='completed' and j['conclusion']=='success' and j['head_sha']==os.environ['SOURCE_SHA']
+          assert j['head_repository']['full_name']==os.environ['GITHUB_REPOSITORY']
+          print('VERIFIED_COMPLETED_PREVIEW',j['id'])
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_sha }}
+          path: source
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: cinematic-preview-packet
+          path: packet
+          run-id: ${{ inputs.preview_run }}
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install numpy Pillow
+      - id: gate
+        name: Recompute actual full animatic/world/route gates; bind complete reviewed artifact
+        run: |
+          python - <<'PY'
+          import pathlib,os
+          root=pathlib.Path('review-checkout').resolve()
+          p=(root/os.environ['REVIEW_PATH']).resolve()
+          assert root in p.parents and p.is_file()
+          PY
+          # upload-artifact may preserve common ancestor directory; find one unambiguous packet.
+          pkt=$(find packet -name execution.json -printf '%h\n')
+          test "$(printf '%s\n' "$pkt" | wc -l)" = 1
+          python source/roblox-system/06_qa/cinematic/cli.py authorize --manifest "$pkt/manifest.json" --words "$pkt/words.json" --telemetry "$pkt/telemetry.json" --world "$pkt/world.json" --captions "$pkt/captions.srt" --preview "$pkt/animatic.mp4" --execution "$pkt/execution.json" --source-root "$PWD/source" --review "review-checkout/$REVIEW_PATH" --preview-run "$PREVIEW_RUN" --out gate
+          test -s gate/native-receipt.json
+          cp "review-checkout/$REVIEW_PATH" gate/review.json
+          echo "receipt_sha=$(sha256sum gate/native-receipt.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "gate_pass=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: cinematic-native-receipt
+          path: |
+            gate/native-receipt.json
+            gate/review.json
+            gate/gate-report.json
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cinematic-native-blocker
+          path: gate/

@@ -1,0 +1,77 @@
+name: Mandatory full low-resolution cinematic animatic
+on:
+  workflow_call:
+    inputs:
+      manifest: {type: string, required: true}
+      words: {type: string, required: true}
+      voice: {type: string, required: true}
+      setup_script: {type: string, required: false, default: ''}
+  workflow_dispatch:
+    inputs:
+      manifest: {type: string, required: true}
+      words: {type: string, required: true}
+      voice: {type: string, required: true}
+      setup_script: {type: string, required: false, default: ''}
+permissions: {contents: read}
+jobs:
+  actual-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '4'
+      MANIFEST: ${{ inputs.manifest }}
+      WORDS: ${{ inputs.words }}
+      VOICE: ${{ inputs.voice }}
+      SETUP: ${{ inputs.setup_script }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Install actual EEVEE preview renderer and media inspectors
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb
+          python -m pip install numpy Pillow
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender && tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+      - name: Restore authorized assets and word clock (committed setup only)
+        run: |
+          python - <<'PY'
+          import os,pathlib
+          root=pathlib.Path.cwd().resolve()
+          for k in ('MANIFEST','WORDS','VOICE','SETUP'):
+           v=os.environ[k]
+           if not v and k=='SETUP': continue
+           f=(root/v).resolve()
+           assert root in f.parents and not pathlib.Path(v).is_absolute(),k
+          PY
+          if test -n "$SETUP"; then git ls-files --error-unmatch "$SETUP"; bash "$SETUP"; fi
+      - name: Fail before any rendering if route/world/word-clock is incomplete
+        run: python roblox-system/06_qa/cinematic/cli.py plan --manifest "$MANIFEST" --words "$WORDS" --out plan-check
+      - name: Render every actual frame and geography panoramas with same persistent place adapter
+        run: |
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P roblox-system/06_qa/cinematic/render_animatic.py -- --manifest "$MANIFEST" --words "$WORDS" --voice "$VOICE" --source-root "$PWD" --out cinematic-packet
+          cp "$MANIFEST" cinematic-packet/manifest.json
+          cp "$WORDS" cinematic-packet/words.json
+      - name: Independently measure actual whole animatic and world proof
+        run: |
+          python roblox-system/06_qa/cinematic/cli.py inspect --manifest cinematic-packet/manifest.json --words cinematic-packet/words.json --telemetry cinematic-packet/telemetry.json --world cinematic-packet/world.json --captions cinematic-packet/captions.srt --preview cinematic-packet/animatic.mp4 --execution cinematic-packet/execution.json --source-root "$PWD" --preview-run "$GITHUB_RUN_ID" --out cinematic-packet/inspection
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cinematic-preview-packet
+          path: |
+            cinematic-packet/manifest.json
+            cinematic-packet/words.json
+            cinematic-packet/animatic.mp4
+            cinematic-packet/telemetry.json
+            cinematic-packet/world.json
+            cinematic-packet/captions.srt
+            cinematic-packet/execution.json
+            cinematic-packet/panoramas/
+            cinematic-packet/inspection/
+            plan-check/
+          if-no-files-found: error
+          retention-days: 30

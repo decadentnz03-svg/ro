@@ -30,6 +30,7 @@ def qa(s,marks,actors,plan):
  return rows
 def main():
  p=argparse.ArgumentParser();p.add_argument('--plan',type=Path,required=True);p.add_argument('--world',choices=['reference','legacy'],default='reference');p.add_argument('--grade',choices=['game','agx'],default='game');p.add_argument('--style',choices=['bright','natural','film'],required=True);p.add_argument('--hero',type=int,choices=[0,1,2],required=True);p.add_argument('--warm-grade',action='store_true');p.add_argument('--mode',choices=['check','stills','hook','preview','final'],default='check');p.add_argument('--label',required=True);p.add_argument('--only-frames',type=int,nargs='*',help='Only QA selected stills; numeric report always covers all six QA times.');a=p.parse_args(sys.argv[sys.argv.index('--')+1:])
+ if a.mode=='final':raise RuntimeError('CINEMATIC_GATE_REQUIRED: legacy APPROVED.md does not authorize native production. Use 06_qa/cinematic/render_native.py with verified full-animatic receipt.')
  if not a.label.replace('-','').replace('_','').isalnum():raise ValueError('Tên phiên chỉ được chữ/số/gạch.')
  if a.world=='reference' and a.style!='bright':raise ValueError('Reference world uses --style bright by user reference; choose legacy for old look tests.')
  plan=json.loads(a.plan.read_text());s,marks,actors,cams=build_reference_scene(a.grade,a.hero) if a.world=='reference' else build_full(a.style,a.hero,'shot')

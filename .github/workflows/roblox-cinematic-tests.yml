@@ -1,0 +1,36 @@
+name: Cinematic system acceptance tests (NO episode render)
+on:
+  push:
+    branches: [roblox/pipeline-cinematic-gates]
+    paths:
+      - 'roblox-system/06_qa/cinematic/**'
+      - 'roblox-system/tests/**'
+      - '.github/workflows/roblox-cinematic-*.yml'
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  gate-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install numpy Pillow
+      - working-directory: roblox-system
+        run: python -m unittest discover -s tests -v
+  evaluated-blender-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender && tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+      - working-directory: roblox-system
+        run: /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 2 -P tests/blender_cinematic_capture_smoke.py

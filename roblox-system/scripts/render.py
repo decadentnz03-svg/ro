@@ -4,7 +4,9 @@ from mathutils import Vector, Matrix
 P=pathlib.Path;ROOT=P(__file__).resolve().parents[1]
 ap=argparse.ArgumentParser();ap.add_argument('scene',type=P);ap.add_argument('camera');ap.add_argument('frame',type=int);ap.add_argument('--draft',action='store_true');ap.add_argument('--cast',action='store_true');ap.add_argument('--save-scene',action='store_true')
 ap.add_argument('--sequence',action='store_true');ap.add_argument('--until',type=int,default=0)
-a=ap.parse_args(sys.argv[sys.argv.index('--')+1:]);D=json.loads(a.scene.read_text(encoding='utf8'));bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene
+a=ap.parse_args(sys.argv[sys.argv.index('--')+1:])
+if a.sequence and not a.draft:raise RuntimeError('CINEMATIC_GATE_REQUIRED: use approved same-adapter native entrypoint for full sequence, not legacy prototype.')
+D=json.loads(a.scene.read_text(encoding='utf8'));bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene
 def color(h):
  def lin(x):return x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4
  return tuple(lin(int(h[i:i+2],16)/255) for i in (1,3,5))+(1,)

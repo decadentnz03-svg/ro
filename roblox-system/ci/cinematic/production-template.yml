@@ -1,0 +1,70 @@
+# Copy to .github/workflows/<episode>-native.yml in the future episode branch.
+# Never use this to rerun old EP1/2/3. This requires an explicitly reviewed complete preview.
+name: Episode native production after mandatory gate
+on:
+  workflow_dispatch:
+    inputs:
+      preview_run: {type: string, required: true}
+      source_sha: {type: string, required: true}
+      review_path: {type: string, required: true}
+      setup_script: {type: string, required: true}
+      first_frame: {type: string, default: '1'}
+      last_frame: {type: string, required: true}
+permissions: {contents: read, actions: read}
+jobs:
+  authorize:
+    uses: ./.github/workflows/roblox-cinematic-authorize.yml
+    with:
+      preview_run: ${{ inputs.preview_run }}
+      source_sha: ${{ inputs.source_sha }}
+      review_path: ${{ inputs.review_path }}
+  # Replicate this gated worker into a frame matrix; every worker verifies its exact receipt.
+  native:
+    needs: authorize
+    if: needs.authorize.result == 'success' && needs.authorize.outputs.gate_pass == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '4'
+      PREVIEW_RUN: ${{ inputs.preview_run }}
+      RECEIPT_SHA: ${{ needs.authorize.outputs.receipt_sha }}
+      SETUP: ${{ inputs.setup_script }}
+      FIRST: ${{ inputs.first_frame }}
+      LAST: ${{ inputs.last_frame }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_sha }}
+          path: source
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: cinematic-native-receipt
+          path: gate
+      - uses: actions/download-artifact@v4
+        with:
+          name: cinematic-preview-packet
+          path: packet
+          run-id: ${{ inputs.preview_run }}
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 xvfb
+          python -m pip install numpy Pillow
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender && tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+      - name: Fail closed before scene build; exact approved source and artifact
+        run: |
+          pkt=$(find packet -name execution.json -printf '%h\n'); test "$(printf '%s\n' "$pkt" | wc -l)" = 1
+          test "$(sha256sum gate/native-receipt.json | cut -d' ' -f1)" = "$RECEIPT_SHA"
+          python source/roblox-system/06_qa/cinematic/cli.py guard --manifest "$pkt/manifest.json" --words "$pkt/words.json" --telemetry "$pkt/telemetry.json" --world "$pkt/world.json" --captions "$pkt/captions.srt" --preview "$pkt/animatic.mp4" --execution "$pkt/execution.json" --source-root "$PWD/source" --review gate/review.json --preview-run "$PREVIEW_RUN" --receipt gate/native-receipt.json --out native-guard
+          cd source; git ls-files --error-unmatch "$SETUP"; bash "$SETUP"
+      - name: Render the same frozen adapter, native 1080x1920/24fps
+        run: |
+          pkt=$(find packet -name execution.json -printf '%h\n')
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P source/roblox-system/06_qa/cinematic/render_native.py -- --packet "$PWD/$pkt" --receipt "$PWD/gate/native-receipt.json" --review "$PWD/gate/review.json" --source-root "$PWD/source" --first "$FIRST" --last "$LAST" --out "$PWD/native-frames"
+      - uses: actions/upload-artifact@v4
+        with: {name: native-verified-frames, path: native-frames/}
