@@ -9,6 +9,10 @@ def fixture():
   ls=[dict(object=f'{p}-mesh-{j}',asset_key=f'fixture-asset-{i}-{j}',source_url='https://example.invalid/test-only',license='test-only',author='fixture',role=role) for j,role in enumerate(roles)]
   a=i*100
   places.append(dict(id=p,family='family-'+p,mood='daylight',life='two actors and a prop',zones=[dict(id='zone-main',purpose='meaningful stage',anchor_object=p+'-anchor'),dict(id='zone-back',purpose='connected second zone',anchor_object=p+'-anchor-back')],layout=ls,ground_objects=[p+'-ground'],environment=dict(kind='outdoor',biome='test valley',terrain_reason='nonflat test terrain',water_reason='dry synthetic fixture',required_features=['terrain','path','horizon','vegetation'],connections=[{'from':'zone-main','to':'zone-back','object':ls[1]['object']}],panoramas=[])))
+  # Explicitly test-only mock precedents. Production cannot authorize synthetic producer.
+  places[-1]['environment']['precedents']=[dict(id='precedent-test',title='synthetic test reference',url='https://example.invalid/synthetic-only',observed_on='2026-12-29',kind='map',decisions=[
+   dict(id='observed-route',observation='test path follows local terrain',design='connected path reaches both zone anchors',objects=[ls[1]['object'],ls[0]['object']],zones=['zone-main','zone-back'],connections=[{'from':'zone-main','to':'zone-back'}]),
+   dict(id='observed-skyline',observation='test valley horizon includes tree layers',design='distant canopy and terrain surround place',objects=[ls[2]['object'],ls[3]['object']],zones=['zone-back'],connections=[])])]
   layouts[p]=[dict(object=q['object'],asset_key=q['asset_key'],lo=[a+j*3,0,0] if j!=1 else [a-1,-3,0],hi=[a+j*3+2,2,2+i+j] if j!=1 else [a+12,4,.2]) for j,q in enumerate(ls)]
  entities=[dict(id=e,kind='actor',root_object=e+'-root',projection_object=e+'-body',head_object=e+'-head',pose_object=e+'-arm',face_object=e+'-face',source='synthetic test fixture',places=P) for e in A]
  entities.append(dict(id=PROP,kind='prop',root_object='prop-root',projection_object='prop-mesh',source='synthetic test fixture',places=P))

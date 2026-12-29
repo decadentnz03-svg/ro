@@ -1,0 +1,491 @@
+{
+  "fixture_kind": "actual-public-legacy-plan-structural-extract",
+  "episode": "EP3",
+  "source_commit": "a36c9691a625eab6cadd68110e064774f738b7be",
+  "source_path": "roblox-system/episode03/data/plan.json",
+  "source_sha256": "2c7f63eefad92222f4b0e4c62db7ec656f6dc6332adbce252d39ee3c1d422f79",
+  "original_top_keys": [
+    "captions",
+    "fps",
+    "frames",
+    "shots"
+  ],
+  "original_shot_keys": [
+    "act",
+    "actor",
+    "camera",
+    "cut_on_word",
+    "frame_in",
+    "frame_out",
+    "last_pose_frame",
+    "occurrence",
+    "offset_s",
+    "place",
+    "shot",
+    "view",
+    "word_index"
+  ],
+  "fps": 24,
+  "frames": 3405,
+  "shots": [
+    {
+      "shot": "S01",
+      "frame_in": 1,
+      "frame_out": 71,
+      "place": "shop",
+      "view": "insert",
+      "camera": "CAM-01",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S02",
+      "frame_in": 72,
+      "frame_out": 128,
+      "place": "shop",
+      "view": "rise",
+      "camera": "CAM-02",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S03",
+      "frame_in": 129,
+      "frame_out": 193,
+      "place": "garden",
+      "view": "side",
+      "camera": "CAM-03",
+      "actor": "MẸ"
+    },
+    {
+      "shot": "S04",
+      "frame_in": 194,
+      "frame_out": 237,
+      "place": "flower",
+      "view": "street",
+      "camera": "CAM-04",
+      "actor": "BÁC"
+    },
+    {
+      "shot": "S05",
+      "frame_in": 238,
+      "frame_out": 368,
+      "place": "school",
+      "view": "wide",
+      "camera": "CAM-05",
+      "actor": "CÔ"
+    },
+    {
+      "shot": "S06",
+      "frame_in": 369,
+      "frame_out": 452,
+      "place": "school",
+      "view": "low",
+      "camera": "CAM-06",
+      "actor": "TÙNG"
+    },
+    {
+      "shot": "S07",
+      "frame_in": 453,
+      "frame_out": 502,
+      "place": "school",
+      "view": "detail",
+      "camera": "CAM-07",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S08",
+      "frame_in": 503,
+      "frame_out": 588,
+      "place": "shop",
+      "view": "medium",
+      "camera": "CAM-08",
+      "actor": "TÙNG"
+    },
+    {
+      "shot": "S09",
+      "frame_in": 589,
+      "frame_out": 598,
+      "place": "shop",
+      "view": "medium",
+      "camera": "CAM-09",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S10",
+      "frame_in": 599,
+      "frame_out": 694,
+      "place": "road",
+      "view": "side",
+      "camera": "CAM-10",
+      "actor": "BA"
+    },
+    {
+      "shot": "S11",
+      "frame_in": 695,
+      "frame_out": 768,
+      "place": "road",
+      "view": "insert",
+      "camera": "CAM-11",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S12",
+      "frame_in": 769,
+      "frame_out": 860,
+      "place": "class",
+      "view": "side",
+      "camera": "CAM-12",
+      "actor": "TÙNG"
+    },
+    {
+      "shot": "S13",
+      "frame_in": 861,
+      "frame_out": 910,
+      "place": "class",
+      "view": "medium",
+      "camera": "CAM-13",
+      "actor": "TÙNG"
+    },
+    {
+      "shot": "S14",
+      "frame_in": 911,
+      "frame_out": 1015,
+      "place": "school",
+      "view": "side",
+      "camera": "CAM-14",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S15",
+      "frame_in": 1016,
+      "frame_out": 1065,
+      "place": "school",
+      "view": "detail",
+      "camera": "CAM-15",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S16",
+      "frame_in": 1066,
+      "frame_out": 1150,
+      "place": "school",
+      "view": "street",
+      "camera": "CAM-16",
+      "actor": "CÔ"
+    },
+    {
+      "shot": "S17",
+      "frame_in": 1151,
+      "frame_out": 1180,
+      "place": "school",
+      "view": "medium",
+      "camera": "CAM-17",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S18",
+      "frame_in": 1181,
+      "frame_out": 1267,
+      "place": "fair",
+      "view": "wide",
+      "camera": "CAM-18",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S19",
+      "frame_in": 1268,
+      "frame_out": 1396,
+      "place": "fair",
+      "view": "street",
+      "camera": "CAM-19",
+      "actor": "MI"
+    },
+    {
+      "shot": "S20",
+      "frame_in": 1397,
+      "frame_out": 1448,
+      "place": "road",
+      "view": "side",
+      "camera": "CAM-20",
+      "actor": "BA"
+    },
+    {
+      "shot": "S21",
+      "frame_in": 1449,
+      "frame_out": 1528,
+      "place": "sweet",
+      "view": "medium",
+      "camera": "CAM-21",
+      "actor": "MI"
+    },
+    {
+      "shot": "S22",
+      "frame_in": 1529,
+      "frame_out": 1581,
+      "place": "fair",
+      "view": "sky",
+      "camera": "CAM-22",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S23",
+      "frame_in": 1582,
+      "frame_out": 1655,
+      "place": "kitchen",
+      "view": "side",
+      "camera": "CAM-23",
+      "actor": "BÁC"
+    },
+    {
+      "shot": "S24",
+      "frame_in": 1656,
+      "frame_out": 1738,
+      "place": "kitchen",
+      "view": "wide",
+      "camera": "CAM-24",
+      "actor": "BÁC"
+    },
+    {
+      "shot": "S25",
+      "frame_in": 1739,
+      "frame_out": 1864,
+      "place": "maze",
+      "view": "wide",
+      "camera": "CAM-25",
+      "actor": "BA"
+    },
+    {
+      "shot": "S26",
+      "frame_in": 1865,
+      "frame_out": 1922,
+      "place": "sweet",
+      "view": "low",
+      "camera": "CAM-26",
+      "actor": "MI"
+    },
+    {
+      "shot": "S27",
+      "frame_in": 1923,
+      "frame_out": 1993,
+      "place": "maze",
+      "view": "street",
+      "camera": "CAM-27",
+      "actor": "BA"
+    },
+    {
+      "shot": "S28",
+      "frame_in": 1994,
+      "frame_out": 2050,
+      "place": "maze",
+      "view": "side",
+      "camera": "CAM-28",
+      "actor": "CHÚ"
+    },
+    {
+      "shot": "S29",
+      "frame_in": 2051,
+      "frame_out": 2089,
+      "place": "maze",
+      "view": "medium",
+      "camera": "CAM-29",
+      "actor": "CHÚ"
+    },
+    {
+      "shot": "S30",
+      "frame_in": 2090,
+      "frame_out": 2201,
+      "place": "fair",
+      "view": "sky",
+      "camera": "CAM-30",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S31",
+      "frame_in": 2202,
+      "frame_out": 2310,
+      "place": "maze",
+      "view": "detail",
+      "camera": "CAM-31",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S32",
+      "frame_in": 2311,
+      "frame_out": 2372,
+      "place": "maze",
+      "view": "insert",
+      "camera": "CAM-32",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S33",
+      "frame_in": 2373,
+      "frame_out": 2430,
+      "place": "maze",
+      "view": "low",
+      "camera": "CAM-33",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S34",
+      "frame_in": 2431,
+      "frame_out": 2528,
+      "place": "maze",
+      "view": "rise",
+      "camera": "CAM-34",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S35",
+      "frame_in": 2529,
+      "frame_out": 2549,
+      "place": "maze",
+      "view": "medium",
+      "camera": "CAM-35",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S36",
+      "frame_in": 2550,
+      "frame_out": 2600,
+      "place": "maze",
+      "view": "street",
+      "camera": "CAM-36",
+      "actor": "BA"
+    },
+    {
+      "shot": "S37",
+      "frame_in": 2601,
+      "frame_out": 2703,
+      "place": "road",
+      "view": "side",
+      "camera": "CAM-37",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S38",
+      "frame_in": 2704,
+      "frame_out": 2810,
+      "place": "maze",
+      "view": "medium",
+      "camera": "CAM-38",
+      "actor": "TÙNG"
+    },
+    {
+      "shot": "S39",
+      "frame_in": 2811,
+      "frame_out": 2842,
+      "place": "maze",
+      "view": "side",
+      "camera": "CAM-39",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S40",
+      "frame_in": 2843,
+      "frame_out": 2929,
+      "place": "maze",
+      "view": "wide",
+      "camera": "CAM-40",
+      "actor": "TÙNG"
+    },
+    {
+      "shot": "S41",
+      "frame_in": 2930,
+      "frame_out": 2993,
+      "place": "sweet",
+      "view": "side",
+      "camera": "CAM-41",
+      "actor": "MI"
+    },
+    {
+      "shot": "S42",
+      "frame_in": 2994,
+      "frame_out": 3135,
+      "place": "fair",
+      "view": "wide",
+      "camera": "CAM-42",
+      "actor": "LINH"
+    },
+    {
+      "shot": "S43",
+      "frame_in": 3136,
+      "frame_out": 3207,
+      "place": "shop",
+      "view": "street",
+      "camera": "CAM-43",
+      "actor": "BA"
+    },
+    {
+      "shot": "S44",
+      "frame_in": 3208,
+      "frame_out": 3275,
+      "place": "shop",
+      "view": "sign",
+      "camera": "CAM-44",
+      "actor": "BA"
+    },
+    {
+      "shot": "S45",
+      "frame_in": 3276,
+      "frame_out": 3337,
+      "place": "class",
+      "view": "side",
+      "camera": "CAM-45",
+      "actor": "TÙNG"
+    },
+    {
+      "shot": "S46",
+      "frame_in": 3338,
+      "frame_out": 3405,
+      "place": "class",
+      "view": "medium",
+      "camera": "CAM-46",
+      "actor": "TÙNG"
+    }
+  ],
+  "caption_count": 701,
+  "geometry_source_path": "roblox-system/episode03/preview/boards/S01-qa.json",
+  "geometry_source_sha256": "7da3634aa1f56b99ea58d3d20f1ec3ce0a0bca7bf5dca380a7154bad75d865b0",
+  "geometry_top_keys": [
+    "action",
+    "actual_resolution_pct",
+    "bones",
+    "cam_eye_z_range_m",
+    "camera",
+    "camera_ground_samples",
+    "dof",
+    "engine",
+    "foot_ground_error_m",
+    "fov_vertical_degrees",
+    "frames",
+    "hashes",
+    "hero",
+    "lens_mm",
+    "place",
+    "rendered",
+    "shot",
+    "source_assets",
+    "visual_review"
+  ],
+  "geometry_row": {
+    "shot": "S01",
+    "place": "shop",
+    "camera": "CAM-01",
+    "lens_mm": 34,
+    "cam_eye_z_range_m": [
+      0.79,
+      0.69
+    ],
+    "fov_vertical_degrees": 55.79,
+    "dof": false
+  },
+  "source_family_evidence": "production_cut/picture.py station(place,act): market.build_market() for fair,maze,kitchen,sweet",
+  "known_shared_source_family": {
+    "market": [
+      "fair",
+      "maze",
+      "kitchen",
+      "sweet"
+    ]
+  }
+}

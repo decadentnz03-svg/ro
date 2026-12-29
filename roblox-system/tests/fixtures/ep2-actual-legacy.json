@@ -1,0 +1,1344 @@
+{
+  "fixture_kind": "actual-public-legacy-plan-structural-extract",
+  "episode": "EP2",
+  "source_commit": "87e0ce1172473135a10a7dacd3c6f6febde71c11",
+  "source_path": "roblox-system/e2/cue/plan.json",
+  "source_sha256": "287745cb3ac6037e08c6b549afd6075e77a7903738fb4d8bda4d228bd913214e",
+  "original_top_keys": [
+    "captions",
+    "fps",
+    "frames",
+    "shots"
+  ],
+  "original_shot_keys": [
+    "cut_on_word",
+    "frame_in",
+    "frame_out",
+    "last_pose_frame",
+    "occurrence",
+    "offset_s",
+    "place",
+    "sentence",
+    "shot",
+    "spoken"
+  ],
+  "fps": 24,
+  "frames": 3879,
+  "shots": [
+    {
+      "shot": "EP2_S01",
+      "frame_in": 1,
+      "frame_out": 105,
+      "place": "birthday-home"
+    },
+    {
+      "shot": "EP2_S02",
+      "frame_in": 106,
+      "frame_out": 253,
+      "place": "closed-door"
+    },
+    {
+      "shot": "EP2_S03",
+      "frame_in": 254,
+      "frame_out": 319,
+      "place": "bakery-golf-game"
+    },
+    {
+      "shot": "EP2_S04",
+      "frame_in": 320,
+      "frame_out": 397,
+      "place": "bakery-golf-game"
+    },
+    {
+      "shot": "EP2_S05",
+      "frame_in": 398,
+      "frame_out": 476,
+      "place": "bakery-golf-game"
+    },
+    {
+      "shot": "EP2_S06",
+      "frame_in": 477,
+      "frame_out": 507,
+      "place": "door-rules"
+    },
+    {
+      "shot": "EP2_S07",
+      "frame_in": 508,
+      "frame_out": 563,
+      "place": "door-rules"
+    },
+    {
+      "shot": "EP2_S08",
+      "frame_in": 564,
+      "frame_out": 675,
+      "place": "door-rules"
+    },
+    {
+      "shot": "EP2_S09",
+      "frame_in": 676,
+      "frame_out": 761,
+      "place": "minh-bedroom"
+    },
+    {
+      "shot": "EP2_S10",
+      "frame_in": 762,
+      "frame_out": 793,
+      "place": "minh-bedroom"
+    },
+    {
+      "shot": "EP2_S11",
+      "frame_in": 794,
+      "frame_out": 887,
+      "place": "minh-bedroom"
+    },
+    {
+      "shot": "EP2_S12",
+      "frame_in": 888,
+      "frame_out": 931,
+      "place": "abandoned-station"
+    },
+    {
+      "shot": "EP2_S13",
+      "frame_in": 932,
+      "frame_out": 957,
+      "place": "clock-benches"
+    },
+    {
+      "shot": "EP2_S14",
+      "frame_in": 958,
+      "frame_out": 1072,
+      "place": "clock-benches"
+    },
+    {
+      "shot": "EP2_S15",
+      "frame_in": 1073,
+      "frame_out": 1136,
+      "place": "grandpa-memory"
+    },
+    {
+      "shot": "EP2_S16",
+      "frame_in": 1137,
+      "frame_out": 1206,
+      "place": "grandpa-memory"
+    },
+    {
+      "shot": "EP2_S17",
+      "frame_in": 1207,
+      "frame_out": 1297,
+      "place": "grandpa-memory"
+    },
+    {
+      "shot": "EP2_S18",
+      "frame_in": 1298,
+      "frame_out": 1390,
+      "place": "classmates"
+    },
+    {
+      "shot": "EP2_S19",
+      "frame_in": 1391,
+      "frame_out": 1465,
+      "place": "classmates"
+    },
+    {
+      "shot": "EP2_S20",
+      "frame_in": 1466,
+      "frame_out": 1492,
+      "place": "classmates"
+    },
+    {
+      "shot": "EP2_S21",
+      "frame_in": 1493,
+      "frame_out": 1544,
+      "place": "840-sign"
+    },
+    {
+      "shot": "EP2_S22",
+      "frame_in": 1545,
+      "frame_out": 1632,
+      "place": "840-sign"
+    },
+    {
+      "shot": "EP2_S23",
+      "frame_in": 1633,
+      "frame_out": 1739,
+      "place": "840-sign"
+    },
+    {
+      "shot": "EP2_S24",
+      "frame_in": 1740,
+      "frame_out": 1794,
+      "place": "snow-cut"
+    },
+    {
+      "shot": "EP2_S25",
+      "frame_in": 1795,
+      "frame_out": 1888,
+      "place": "snow-cut"
+    },
+    {
+      "shot": "EP2_S26",
+      "frame_in": 1889,
+      "frame_out": 1938,
+      "place": "stranded-school"
+    },
+    {
+      "shot": "EP2_S27",
+      "frame_in": 1939,
+      "frame_out": 1969,
+      "place": "stranded-school"
+    },
+    {
+      "shot": "EP2_S28",
+      "frame_in": 1970,
+      "frame_out": 2031,
+      "place": "stranded-school"
+    },
+    {
+      "shot": "EP2_S29",
+      "frame_in": 2032,
+      "frame_out": 2095,
+      "place": "failed-doors"
+    },
+    {
+      "shot": "EP2_S30",
+      "frame_in": 2096,
+      "frame_out": 2169,
+      "place": "failed-doors"
+    },
+    {
+      "shot": "EP2_S31",
+      "frame_in": 2170,
+      "frame_out": 2261,
+      "place": "failed-doors"
+    },
+    {
+      "shot": "EP2_S32",
+      "frame_in": 2262,
+      "frame_out": 2309,
+      "place": "cold-classroom"
+    },
+    {
+      "shot": "EP2_S33",
+      "frame_in": 2310,
+      "frame_out": 2364,
+      "place": "cold-classroom"
+    },
+    {
+      "shot": "EP2_S34",
+      "frame_in": 2365,
+      "frame_out": 2403,
+      "place": "geographic-clue"
+    },
+    {
+      "shot": "EP2_S35",
+      "frame_in": 2404,
+      "frame_out": 2430,
+      "place": "geographic-clue"
+    },
+    {
+      "shot": "EP2_S36",
+      "frame_in": 2431,
+      "frame_out": 2570,
+      "place": "geographic-clue"
+    },
+    {
+      "shot": "EP2_S37",
+      "frame_in": 2571,
+      "frame_out": 2612,
+      "place": "classroom-door"
+    },
+    {
+      "shot": "EP2_S38",
+      "frame_in": 2613,
+      "frame_out": 2620,
+      "place": "door-opens"
+    },
+    {
+      "shot": "EP2_S39",
+      "frame_in": 2621,
+      "frame_out": 2663,
+      "place": "door-opens"
+    },
+    {
+      "shot": "EP2_S40",
+      "frame_in": 2664,
+      "frame_out": 2744,
+      "place": "door-opens"
+    },
+    {
+      "shot": "EP2_S41",
+      "frame_in": 2745,
+      "frame_out": 2801,
+      "place": "teacher"
+    },
+    {
+      "shot": "EP2_S42",
+      "frame_in": 2802,
+      "frame_out": 2846,
+      "place": "teacher"
+    },
+    {
+      "shot": "EP2_S43",
+      "frame_in": 2847,
+      "frame_out": 2862,
+      "place": "minh-route"
+    },
+    {
+      "shot": "EP2_S44",
+      "frame_in": 2863,
+      "frame_out": 2911,
+      "place": "minh-route"
+    },
+    {
+      "shot": "EP2_S45",
+      "frame_in": 2912,
+      "frame_out": 2943,
+      "place": "evacuation"
+    },
+    {
+      "shot": "EP2_S46",
+      "frame_in": 2944,
+      "frame_out": 2990,
+      "place": "evacuation"
+    },
+    {
+      "shot": "EP2_S47",
+      "frame_in": 2991,
+      "frame_out": 3091,
+      "place": "evacuation"
+    },
+    {
+      "shot": "EP2_S48",
+      "frame_in": 3092,
+      "frame_out": 3143,
+      "place": "rescue-arrives"
+    },
+    {
+      "shot": "EP2_S49",
+      "frame_in": 3144,
+      "frame_out": 3231,
+      "place": "rescue-arrives"
+    },
+    {
+      "shot": "EP2_S50",
+      "frame_in": 3232,
+      "frame_out": 3317,
+      "place": "unhook-knob"
+    },
+    {
+      "shot": "EP2_S51",
+      "frame_in": 3318,
+      "frame_out": 3379,
+      "place": "unhook-knob"
+    },
+    {
+      "shot": "EP2_S52",
+      "frame_in": 3380,
+      "frame_out": 3423,
+      "place": "unhook-knob"
+    },
+    {
+      "shot": "EP2_S53",
+      "frame_in": 3424,
+      "frame_out": 3499,
+      "place": "unhook-knob"
+    },
+    {
+      "shot": "EP2_S54",
+      "frame_in": 3500,
+      "frame_out": 3599,
+      "place": "spring-restoration"
+    },
+    {
+      "shot": "EP2_S55",
+      "frame_in": 3600,
+      "frame_out": 3631,
+      "place": "spring-restoration"
+    },
+    {
+      "shot": "EP2_S56",
+      "frame_in": 3632,
+      "frame_out": 3652,
+      "place": "binh-returns"
+    },
+    {
+      "shot": "EP2_S57",
+      "frame_in": 3653,
+      "frame_out": 3728,
+      "place": "binh-returns"
+    },
+    {
+      "shot": "EP2_S58",
+      "frame_in": 3729,
+      "frame_out": 3783,
+      "place": "binh-returns"
+    },
+    {
+      "shot": "EP2_S59",
+      "frame_in": 3784,
+      "frame_out": 3879,
+      "place": "pastry-payoff"
+    }
+  ],
+  "caption_count": 747,
+  "geometry_source_path": "roblox-system/e2/evidence/geometry-only-59-shots.json",
+  "geometry_source_sha256": "d6316366a59cfea7a2cd5f82385efe6f6ffadb335b874c0cbe290a9ea7820e70",
+  "geometry_top_keys": [
+    "environment_source",
+    "frame_count",
+    "geometry_warnings",
+    "outstanding",
+    "per_shot",
+    "real_visual_evidence",
+    "sample_count",
+    "scope",
+    "shots"
+  ],
+  "geometry_sample_count": 177,
+  "geometry_rows": [
+    {
+      "shot": "EP2_S01",
+      "set": "home",
+      "setup": "gift",
+      "frames": [
+        1,
+        105
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S02",
+      "set": "home",
+      "setup": "portal",
+      "frames": [
+        106,
+        253
+      ],
+      "lens_mm": 34.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S03",
+      "set": "bakery",
+      "setup": "display",
+      "frames": [
+        254,
+        319
+      ],
+      "lens_mm": 31.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S04",
+      "set": "golf",
+      "setup": "greens",
+      "frames": [
+        320,
+        397
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S05",
+      "set": "game",
+      "setup": "controller",
+      "frames": [
+        398,
+        476
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S06",
+      "set": "home",
+      "setup": "both",
+      "frames": [
+        477,
+        507
+      ],
+      "lens_mm": 34.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S07",
+      "set": "home",
+      "setup": "both",
+      "frames": [
+        508,
+        563
+      ],
+      "lens_mm": 34.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S08",
+      "set": "home",
+      "setup": "reverse",
+      "frames": [
+        564,
+        675
+      ],
+      "lens_mm": 34.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S09",
+      "set": "school",
+      "setup": "classmates",
+      "frames": [
+        676,
+        761
+      ],
+      "lens_mm": 29.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S10",
+      "set": "school",
+      "setup": "minh",
+      "frames": [
+        762,
+        793
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S11",
+      "set": "home",
+      "setup": "portal",
+      "frames": [
+        794,
+        887
+      ],
+      "lens_mm": 34.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S12",
+      "set": "station",
+      "setup": "arrival",
+      "frames": [
+        888,
+        931
+      ],
+      "lens_mm": 26.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S13",
+      "set": "station",
+      "setup": "rails",
+      "frames": [
+        932,
+        957
+      ],
+      "lens_mm": 26.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S14",
+      "set": "station",
+      "setup": "clock",
+      "frames": [
+        958,
+        1072
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S15",
+      "set": "station",
+      "setup": "grandpa",
+      "frames": [
+        1073,
+        1136
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S16",
+      "set": "station",
+      "setup": "timetable",
+      "frames": [
+        1137,
+        1206
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S17",
+      "set": "station",
+      "setup": "closed",
+      "frames": [
+        1207,
+        1297
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S18",
+      "set": "school",
+      "setup": "classmates",
+      "frames": [
+        1298,
+        1390
+      ],
+      "lens_mm": 29.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S19",
+      "set": "school",
+      "setup": "binh",
+      "frames": [
+        1391,
+        1465
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S20",
+      "set": "school",
+      "setup": "minh",
+      "frames": [
+        1466,
+        1492
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S21",
+      "set": "station",
+      "setup": "grandpa",
+      "frames": [
+        1493,
+        1544
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S22",
+      "set": "station",
+      "setup": "sign",
+      "frames": [
+        1545,
+        1632
+      ],
+      "lens_mm": 31.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S23",
+      "set": "station",
+      "setup": "timetable",
+      "frames": [
+        1633,
+        1739
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S24",
+      "set": "mountain",
+      "setup": "snowroad",
+      "frames": [
+        1740,
+        1794
+      ],
+      "lens_mm": 29.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S25",
+      "set": "mountain",
+      "setup": "avalanche",
+      "frames": [
+        1795,
+        1888
+      ],
+      "lens_mm": 33.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S26",
+      "set": "school",
+      "setup": "crowd",
+      "frames": [
+        1889,
+        1938
+      ],
+      "lens_mm": 29.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S27",
+      "set": "mountain",
+      "setup": "bus",
+      "frames": [
+        1939,
+        1969
+      ],
+      "lens_mm": 31.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S28",
+      "set": "school",
+      "setup": "heater",
+      "frames": [
+        1970,
+        2031
+      ],
+      "lens_mm": 29.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S29",
+      "set": "school",
+      "setup": "teacher",
+      "frames": [
+        2032,
+        2095
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S30",
+      "set": "icecream",
+      "setup": "darkcase",
+      "frames": [
+        2096,
+        2169
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S31",
+      "set": "snowhome",
+      "setup": "window",
+      "frames": [
+        2170,
+        2261
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S32",
+      "set": "school",
+      "setup": "cold",
+      "frames": [
+        2262,
+        2309
+      ],
+      "lens_mm": 29.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S33",
+      "set": "mountain",
+      "setup": "valley",
+      "frames": [
+        2310,
+        2364
+      ],
+      "lens_mm": 29.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S34",
+      "set": "school",
+      "setup": "knob",
+      "frames": [
+        2365,
+        2403
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S35",
+      "set": "station",
+      "setup": "sign",
+      "frames": [
+        2404,
+        2430
+      ],
+      "lens_mm": 31.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S36",
+      "set": "station",
+      "setup": "route",
+      "frames": [
+        2431,
+        2570
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S37",
+      "set": "school",
+      "setup": "portal",
+      "frames": [
+        2571,
+        2612
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S38",
+      "set": "school",
+      "setup": "click",
+      "frames": [
+        2613,
+        2620
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S39",
+      "set": "station",
+      "setup": "amber",
+      "frames": [
+        2621,
+        2663
+      ],
+      "lens_mm": 31.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S40",
+      "set": "station",
+      "setup": "light-snow",
+      "frames": [
+        2664,
+        2744
+      ],
+      "lens_mm": 31.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S41",
+      "set": "station",
+      "setup": "teacher",
+      "frames": [
+        2745,
+        2801
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S42",
+      "set": "station",
+      "setup": "question",
+      "frames": [
+        2802,
+        2846
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S43",
+      "set": "station",
+      "setup": "answer",
+      "frames": [
+        2847,
+        2862
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S44",
+      "set": "station",
+      "setup": "route",
+      "frames": [
+        2863,
+        2911
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S45",
+      "set": "station",
+      "setup": "openwide",
+      "frames": [
+        2912,
+        2943
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S46",
+      "set": "station",
+      "setup": "queue",
+      "frames": [
+        2944,
+        2990
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S47",
+      "set": "station",
+      "setup": "help",
+      "frames": [
+        2991,
+        3091
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S48",
+      "set": "station",
+      "setup": "call",
+      "frames": [
+        3092,
+        3143
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S49",
+      "set": "station",
+      "setup": "rescue",
+      "frames": [
+        3144,
+        3231
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S50",
+      "set": "station",
+      "setup": "last",
+      "frames": [
+        3232,
+        3317
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S51",
+      "set": "school",
+      "setup": "snowdesks",
+      "frames": [
+        3318,
+        3379
+      ],
+      "lens_mm": 29.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S52",
+      "set": "station",
+      "setup": "unhook",
+      "frames": [
+        3380,
+        3423
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S53",
+      "set": "station",
+      "setup": "warehouse",
+      "frames": [
+        3424,
+        3499
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S54",
+      "set": "station",
+      "setup": "spring",
+      "frames": [
+        3500,
+        3599
+      ],
+      "lens_mm": 31.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S55",
+      "set": "station",
+      "setup": "clockwork",
+      "frames": [
+        3600,
+        3631
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S56",
+      "set": "station",
+      "setup": "binh",
+      "frames": [
+        3632,
+        3652
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S57",
+      "set": "home",
+      "setup": "visit",
+      "frames": [
+        3653,
+        3728
+      ],
+      "lens_mm": 32.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S58",
+      "set": "game",
+      "setup": "contrast",
+      "frames": [
+        3729,
+        3783
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shot": "EP2_S59",
+      "set": "station",
+      "setup": "pastries",
+      "frames": [
+        3784,
+        3879
+      ],
+      "lens_mm": 35.0,
+      "perspective": "human standing footprint plus 1.54m, perspective, no DOF or tilt-shift",
+      "start_mid_end_clear": [
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

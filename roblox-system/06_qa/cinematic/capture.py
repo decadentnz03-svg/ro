@@ -92,13 +92,31 @@ def environment_snapshot(scene,deps,cam,pdef,stud):
     if 0<=uv.x<=1 and 0<=uv.y<=1 and uv.z>0 and line_visible(scene,deps,eye,q,{obj.name}):v=True;break
   context.append(dict(object=obj.name,role=x['role'],visible=v,bbox=bb,depth_studs=round((c-eye).length/stud,4) if c is not None else 0.0))
  return context
+def actual_material_sig(o,deps):
+ e=o.evaluated_get(deps);rows=[]
+ def value(x):
+  if isinstance(x,(float,int,bool,str)):return x
+  try:return [round(float(q),5) for q in x]
+  except (ValueError,TypeError):return str(x)
+ if hasattr(e.data,'materials'):
+  for m in e.data.materials:
+   if m is None:continue
+   nodes=[]
+   if m.use_nodes:
+    for n in m.node_tree.nodes:
+     ins=[]
+     for q in n.inputs:
+      if hasattr(q,'default_value'):ins.append((q.name,value(q.default_value),[(lk.from_node.type,lk.from_socket.name) for lk in q.links]))
+     nodes.append((n.type,ins,n.image.name if n.type=='TEX_IMAGE' and n.image else None))
+   rows.append((value(m.diffuse_color),nodes))
+ return h(rows)
 def world_layout(pdef,deps):
  rows=[]
  for x in pdef['layout']:
   o=ob(x['object'])
   if str(o.get('asset_key',''))!=x['asset_key']:raise RuntimeError('Missing actual source asset_key: '+o.name)
   pts=evaluated_bounds(o,deps)
-  rows.append(dict(object=o.name,lo=rounded([min(q[i] for q in pts) for i in range(3)]),hi=rounded([max(q[i] for q in pts) for i in range(3)])))
+  rows.append(dict(object=o.name,lo=rounded([min(q[i] for q in pts) for i in range(3)]),hi=rounded([max(q[i] for q in pts) for i in range(3)]),material_sig=actual_material_sig(o,deps)))
  return dict(objects=rows,zone_positions={z['id']:rounded(ob(z['anchor_object']).evaluated_get(deps).matrix_world.translation) for z in pdef['zones']})
 class Collector:
  def __init__(self,manifest,source_commit):

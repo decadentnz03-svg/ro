@@ -1,7 +1,8 @@
 """Place-owned world geography, actual environment-only panorama proofs and coverage.
 Standalone proof passes only environment QA; never authorizes a full episode.
 """
-import math,pathlib,argparse,sys
+import math,pathlib,argparse,sys,re
+from urllib.parse import urlsplit
 from gate import *
 ROLES={'terrain','horizon','vegetation','path','water','bridge','building','landmark','prop','interior','floor','exit','foreground'}
 OUTDOOR={'terrain','horizon','vegetation','path'}
@@ -30,6 +31,23 @@ def check_world_plan(m,r):
    if q in visited:continue
    visited.add(q);todo.extend(adj[q]-visited)
   if set(adj)!=visited:r.bad('WORLD_DISCONNECTED',pid,'named actual zones must connect through mapped path network')
+  # Real-world design precedents, not a named style/link with no geometry decision.
+  refs=env.get('precedents');mapped=[];route_linked=False
+  if not isinstance(refs,list) or not refs:r.bad('REAL_WORLD_PRECEDENT',pid,'read and cite actual outside-world design/terrain sources and map observed rules to built geometry');refs=[]
+  for ref in refs:
+   u=urlsplit(str(ref.get('url','')))
+   if not (text(ref.get('id')) and text(ref.get('title')) and u.scheme=='https' and u.netloc and re.fullmatch(r'\d{4}-\d{2}-\d{2}',str(ref.get('observed_on',''))) and ref.get('kind') in ('map','planning','architecture','terrain','observational') and isinstance(ref.get('decisions'),list) and ref['decisions']):
+    r.bad('PRECEDENT_SOURCE',pid,'explicit checked real-world title/link/date/type and observations required');continue
+   for d in ref['decisions']:
+    if not (text(d.get('id')) and text(d.get('observation')) and len(d['observation'])>=12 and text(d.get('design')) and len(d['design'])>=12 and isinstance(d.get('objects'),list) and d['objects'] and set(d['objects'])<=set(layout_names) and isinstance(d.get('zones'),list) and d['zones'] and set(d['zones'])<=set(zones) and isinstance(d.get('connections'),list)):
+     r.bad('PRECEDENT_MAPPING',pid,'each observed urban/terrain rule maps to actual mesh object IDs, zones and specific design decision');continue
+    actual_edges={(e['from'],e['to']) for e in env['connections'] if 'from' in e and 'to' in e}
+    for edge in d['connections']:
+     pair=(edge.get('from'),edge.get('to'))
+     if pair not in actual_edges and tuple(reversed(pair)) not in actual_edges:r.bad('PRECEDENT_ROUTE',d['id'],'mapped route must be actual connected path')
+     else:route_linked=True
+    mapped.append(d)
+  if len(mapped)<2 or (outdoor and not route_linked):r.bad('PRECEDENT_DECISIONS',pid,'>=2 meaningful real-world geometry choices; outdoor maps at least one connected route')
   pans=env['panoramas'];ids=set();pzones=set()
   if len(pans)<(4 if outdoor else 3):r.bad('WORLD_PANOS',pid,'outdoor requires >=4 direction tests; indoor >=3 actual angles')
   for q in pans:
@@ -61,6 +79,12 @@ def verify_world(m,world,root,r,verify_images=True,allow_fixture=False):
   r.bad('WORLD_PRODUCER','world','actual no-actor Blender panorama rendering required');return r
  if world.get('manifest_digest')!=digest(m):r.bad('WORLD_BIND','world','must bind same manifest');return r
  pmap=idx(m['places']);rows=world.get('panoramas');layouts=world.get('layouts')
+ if world.get('producer')=='blender-environment-v1':
+  for p in m['places']:
+   for ref in p['environment']['precedents']:
+    host=(urlsplit(ref['url']).hostname or '').lower()
+    if host in ('example.com','example.invalid','example.org','localhost') or host.endswith('.invalid'):r.bad('PRECEDENT_PLACEHOLDER',p['id'],'actual proof cannot cite a mock/test source link')
+
  if not isinstance(rows,list) or not isinstance(layouts,dict):r.bad('WORLD_EVIDENCE','world','actual panoramas and world mesh layouts missing');return r
  want={(p['id'],q['id']):q for p in m['places'] for q in p['environment']['panoramas']};seen={};summaries=defaultdict(list)
  for e in rows:
@@ -89,6 +113,9 @@ def verify_world(m,world,root,r,verify_images=True,allow_fixture=False):
  for pid,p in pmap.items():
   z=layouts.get(pid,{});objs=z.get('objects',[]);actual={o.get('object'):o for o in objs}
   if set(actual)!={o['object'] for o in p['layout']} or any(not vec(o.get('lo'),3) or not vec(o.get('hi'),3) for o in objs):r.bad('WORLD_LAYOUT_BOUNDS',pid,'actual world mesh bounds incomplete');continue
+  for q in p['layout']:
+   if q.get('material_variant') and not text(actual[q['object']].get('material_sig')):
+    r.bad('MATERIAL_VARIANT_EVIDENCE',pid+':'+q['object'],'claimed local recolor requires actual evaluated shader/material signature')
   zone_pos=z.get('zone_positions',{});zones=idx(p['zones'])
   if set(zone_pos)!=set(zones) or any(not vec(v,3) for v in zone_pos.values()):r.bad('WORLD_ANCHORS',pid,'actual zone anchors missing');continue
   for e in p['environment']['connections']:
@@ -96,6 +123,11 @@ def verify_world(m,world,root,r,verify_images=True,allow_fixture=False):
    if any(not all(o['lo'][i]-tol<=zone_pos[zid][i]<=o['hi'][i]+tol for i in (0,1)) for zid in (e['from'],e['to'])):r.bad('WORLD_PATH_GEOMETRY',pid+':'+e['object'],'actual path mesh does not reach both zone anchors')
   data=summaries.get(pid,[]);roles=set().union(*(set(c['visible_roles']) for _,c in data)) if data else set()
   if not set(p['environment']['required_features'])<=roles:r.bad('WORLD_FEATURE_VISIBLE',pid,'declared terrain/water/paths/vegetation not evidenced in actual cameras')
+  displayed={q['object'] for e,c in data for q in e['context'] if q.get('visible') and box_visible(q.get('bbox'))}
+  for ref in p['environment']['precedents']:
+   for decision in ref['decisions']:
+    if not set(decision['objects'])&displayed:r.bad('PRECEDENT_NOT_VISIBLE',pid+':'+decision['id'],'documented real-world design decision never evidenced in actual panorama')
+
   if data and len({e['scene_token'] for e,c in data})!=1:r.bad('WORLD_SCENE_RESET',pid,'panoramas not evaluated in same persistent scene')
   yaws=sorted({round(math.degrees(math.atan2(e['camera']['forward'][1],e['camera']['forward'][0]))%360,1) for e,c in data})
   if p['environment']['kind']=='outdoor':
@@ -107,6 +139,19 @@ def verify_world(m,world,root,r,verify_images=True,allow_fixture=False):
    if len(distinct)<4 or max(gaps)>180:r.bad('WORLD_SWEEP',pid,'outdoor proof needs >=4 different actual yaw directions; no one-sided backdrop')
   elif len(yaws)<3:r.bad('WORLD_SWEEP',pid,'three actual distinct indoor perspectives required')
   r.metrics.setdefault('world_places',{})[pid]={'panoramas':len(data),'visible_features':sorted(roles),'azimuths':yaws,'views':[dict(id=e['id'],**c) for e,c in data]}
+ # Same source model with different declared colour variant must really have a different evaluated material.
+ variants=defaultdict(dict)
+ for p in m['places']:
+  actual={x.get('object'):x for x in layouts.get(p['id'],{}).get('objects',[])}
+  for q in p['layout']:
+   vid=q.get('material_variant')
+   if not vid:continue
+   sig=actual.get(q['object'],{}).get('material_sig')
+   if not sig:continue
+   old=variants[q['asset_key']]
+   for ov,osig in old.items():
+    if ov!=vid and osig==sig:r.bad('RECOLOR_NOT_IMPLEMENTED',q['object'],'declared different local colour variant reuses identical evaluated shader material')
+   old[vid]=sig
  return r
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--manifest',required=True);p.add_argument('--world',required=True);p.add_argument('--root',required=True);p.add_argument('--report',required=True);a=p.parse_args()

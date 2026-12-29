@@ -71,6 +71,11 @@ class Gate(unittest.TestCase):
   for q in v['shots']:q.update(observation='synthetic fixture review',checks={k:'pass' for k in REVIEW_SHOT})
   for q in v['places']:q.update(observation='fixture place coverage',checks={k:'pass' for k in WORLD_REVIEW})
   r=Report();validate_review(self.m,v,bd,ev,r);self.assertFalse(r.errors,r.obj())
+ def test_missing_real_world_precedent_fails(self):
+  del self.m['places'][0]['environment']['precedents'];self.assertIn('REAL_WORLD_PRECEDENT',codes(validate_plan(self.m,self.w)))
+ def test_precedent_not_geometry_mapped_fails(self):
+  self.m['places'][0]['environment']['precedents'][0]['decisions'][0]['objects']=['unbuilt-reference']
+  self.assertIn('PRECEDENT_MAPPING',codes(validate_plan(self.m,self.w)))
  def test_world_complete_synthetic_proof(self):
   world=world_fixture(self.m,self.t);r=verify_world(self.m,world,'.',Report(),verify_images=False,allow_fixture=True);self.assertFalse(r.errors,r.obj())
  def test_world_isolated_block_and_flat_background(self):

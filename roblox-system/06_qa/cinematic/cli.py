@@ -8,7 +8,7 @@ from media import actual_media,make_sheets
 from world_gate import verify_world
 from captions import verify as verify_captions
 REVIEW_SHOT=['three_actual_frames','motion_between_frames','scene_story_action','camera_route_cut','face_subject_visibility','contact_collision','state_continuity','asset_color_depth']
-WORLD_REVIEW=['actual_environment_only_views','terrain_horizon_biome','connected_paths_zones','foreground_midground_background','no_isolated_empty_backdrop','licensed_asset_variation','story_wide_and_camera_route']
+WORLD_REVIEW=['actual_environment_only_views','terrain_horizon_biome','connected_paths_zones','foreground_midground_background','no_isolated_empty_backdrop','licensed_asset_variation','real_world_precedent_link_and_mapping','story_wide_and_camera_route']
 REVIEW_OVERALL=['watched_every_frame_in_sequence','opening_strip','whole_video_rhythm','camera_diversity','environment_diversity','word_sync','audio_caption','all_issues_resolved']
 def git_commit(root):
  return subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip()
@@ -39,7 +39,9 @@ def all_checks(m,w,t,x,binding,paths,preview_run,out):
  verify_execution(m,t,x,binding,preview_run,r)
  if not verify_captions(w,paths['captions']):r.bad('CAPTION_CLOCK','captions','every original spoken word exactly once at actual word timestamps')
  actual_media(m,paths['preview'],r,evidence_dir=out)
- verify_world(m,load(paths['world']),pathlib.Path(paths['world']).parent,r)
+ world=load(paths['world'])
+ if world.get('source_commit')!=binding['source']['commit']:r.bad('WORLD_SOURCE','world','actual panorama scene must use frozen same source')
+ verify_world(m,world,pathlib.Path(paths['world']).parent,r)
  return r
 def review_template(m,binding,evidence):
  return {'version':'cinematic-review/1','binding_digest':digest(binding),'evidence_digest':digest(evidence),'reviewer':'','authority':'pending','overall':{k:'pending' for k in REVIEW_OVERALL},'shots':[{'id':s['id'],'frames':[s['start'],(s['start']+s['end'])//2,s['end']],'checks':{k:'pending' for k in REVIEW_SHOT},'observation':''} for s in m['shots']],'exceptions':[{'id':e['id'],'status':'pending','observation':''} for e in m['exceptions']],'places':[{'id':p['id'],'panoramas':[q['id'] for q in p['environment']['panoramas']],'checks':{k:'pending' for k in WORLD_REVIEW},'observation':''} for p in m['places']],'approval':'pending'}
