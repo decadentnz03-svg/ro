@@ -42,10 +42,10 @@ def mat(n,hex,r=.87,em=None):
  return m
 palette={}
 for k,vals in {
- 'cyan':('#99B29A','#963F14','#24D5ED','#087FBB','#30455E'),
- 'red':('#E5E1CB','#61341D','#C92032','#831D29','#384A52'),
- 'green':('#369C41','#F1F1DE','#233E4D','#183044','#334755'),
- 'brick':('#972C42','#F4F0E0','#263C51','#182C3F','#394B5B'),
+ 'cyan':('#BACDB7','#B34B19','#29E1ED','#0A80BE','#354B66'),
+ 'red':('#F1E9D0','#70391B','#E12C39','#941C30','#384A52'),
+ 'green':('#329E38','#FAF5E9','#213E4D','#183044','#334755'),
+ 'brick':('#AB2C45','#FAF4E8','#26384D','#172C41','#394B5B'),
  'ochre':('#D7BE88','#7B5032','#427F8D','#275365','#344552'),
  'civic':('#9D2546','#EEECE0','#283B38','#182D2B','#3B4655')}.items():palette[k]=[mat(k+' '+str(i),v) for i,v in enumerate(vals)]
 foundation=mat('slate masonry','#34445E');masonry=mat('dark slate inset','#202C3D');brickDark=mat('burgundy masonry','#682234');greenDark=mat('green inset','#286C37')
@@ -137,7 +137,15 @@ class House:
     self.panelwall(axis,c,lo,hi,z,top,holes,.22,self.wall)
     for u0,u1,z0,z1,isdoor in holes:self.frame(axis,c,(u0+u1)/2,z0,u1-u0,z1-z0,sgn,isdoor)
     # narrow foundation/eave story belts physically wrap into corner posts.
-    if level>0:self.span(axis,c+sgn*.115,lo,hi,z-.09,z+.065,.12,self.trim,'structural_column')
+    if level>0:self.span(axis,c+sgn*.13,lo,hi,z-.11,z+.13,.16,self.trim,'structural_column')
+    # Reference-style lower structural belt, not surface emission. Cyan has thicker warm framing.
+    if level==0 and self.key in ('cyan','red','ochre'):
+     self.span(axis,c+sgn*.13,lo,hi,z,z+.13,.16,self.trim,'structural_column')
+    if self.key=='red' and front:
+     # Timber framing on full-height wall strips outside the cutout glass and door.
+     for u in (-self.w*.18,self.w*.18):
+      if not any(a-.13<u<b+.13 for a,b,*_ in holes):
+       self.span(axis,c+sgn*.13,u-.09,u+.09,z+.14,top-.13,.16,self.trim,'structural_column')
     if self.key in ('brick','green') and front:
      # sparse masonry-colored architectural face relief, never a full texture sticker.
      block=brickDark if self.key=='brick' else greenDark
@@ -146,7 +154,9 @@ class House:
       if any(a-.22<u<b+.22 and c0-.15<zz<d0+.15 for a,b,c0,d0,*_ in holes):continue
       self.span(axis,c+sgn*.112,u-.17,u+.17,zz,zz+.14,.013,block,'wall_shell')
   for sx in (-1,1):
-   for sy in (-1,1):self.box('structural_column',sx*w/2-.105,sx*w/2+.105,sy*d/2-.105,sy*d/2+.105,.29,self.total+.03,self.trim)
+   for sy in (-1,1):
+    r=.17 if self.key in ('cyan','red') else .13
+    self.box('structural_column',sx*w/2-r,sx*w/2+r,sy*d/2-r,sy*d/2+r,.29,self.total+.03,self.trim)
   # lower footing with slate block bond only in sparse bands. Basement is not a placeholder.
   self.box('foundation',-w/2-.09,w/2+.09,-d/2-.09,d/2+.09,-.18,.35,foundation)
   for i in range(int(w/.62)):
@@ -173,9 +183,9 @@ class House:
   self.box('floor_slab',-w/2+.13,w/2-.13,-d/2+.13,d/2-.13,.28,.35,floorM)
  def buildroof(self):
   w,d=self.w,self.d;top=self.total;family=self.key
-  rise={'cyan':1.66,'red':2.5,'green':1.3,'brick':1.52,'ochre':1.55,'civic':2.65}[family]
+  rise={'cyan':2.27,'red':2.50,'green':1.55,'brick':1.75,'ochre':1.68,'civic':2.65}[family]
   hip=family in ('green','brick') and int(self.q['id'][1:])%2==0
-  x=w/2+.46;y=d/2+.43
+  x=w/2+(.59 if family=='cyan' else .46);y=d/2+(.52 if family=='cyan' else .43)
   if hip:
    # hip roof variation: two sloping long faces + two triangle ends; physical roof thickness
    r=d*.26;pk=top+rise
@@ -184,16 +194,27 @@ class House:
   else:
    for sy in (-1,1):
     self.prism('wall_shell',[(-w/2,sy*d/2-.075,top),(w/2,sy*d/2-.075,top),(0,sy*d/2-.075,top+rise)],(0,.15,0),self.wall)
-    if family=='red':
-     self.span('y',sy*d/2+sy*.12,-w/2,w/2,top-.15,top+.04,.14,self.trim,'structural_column')
-     self.span('y',sy*d/2+sy*.12,-.11,.11,top,top+rise-.06,.15,self.trim,'structural_column')
+    if family in ('red','cyan'):
+     # Recessed structural fascia follows the gable edges with real thickness.
+     timber=self.trim if family=='red' else self.roofedge
+     self.span('y',sy*d/2+sy*.13,-w/2,w/2,top-.12,top+.04,.16,self.trim,'structural_column')
+     if family=='red':
+      self.span('y',sy*d/2+sy*.12,-.12,.12,top,top+rise-.06,.15,self.trim,'structural_column')
+     for side in (-1,1):
+      v0=Vector((side*w/2,sy*d/2+sy*.18,top+.025));v1=Vector((0,sy*d/2+sy*.18,top+rise-.025));dir=(v1-v0).normalized();off=Vector((-dir.z,0,dir.x))*.095
+      self.prism('structural_column',[tuple(v0+off),tuple(v1+off),tuple(v1-off),tuple(v0-off)],(0,-sy*.13,0),timber)
    for side in (-1,1):
     def z(x0):return top+rise-rise*abs(x0)/x
     self.prism('roof_shell',[(0,-y,z(0)-.14),(side*x,-y,z(x)-.14),(side*x,y,z(x)-.14),(0,y,z(0)-.14)],(0,0,.14),self.roofedge)
     segments=9 if family=='cyan' else (5 if family=='red' else 1)
     for i in range(segments):
-     y0=-y+2*y*i/segments+.018;y1=-y+2*y*(i+1)/segments-.018
-     self.prism('roof_shell',[(0,y0,z(0)),(side*x,y0,z(x)),(side*x,y1,z(x)),(0,y1,z(0))],(0,0,.145 if family=='cyan' else .12),self.roof)
+     gap=.038 if family=='cyan' else .018
+     y0=-y+2*y*i/segments+gap;y1=-y+2*y*(i+1)/segments-gap
+     panel_top=(.19+(i%3)*.024) if family=='cyan' else .12
+     self.prism('roof_shell',[(0,y0,z(0)),(side*x,y0,z(x)),(side*x,y1,z(x)),(0,y1,z(0))],(0,0,panel_top),self.roof)
+     if family=='cyan':
+      # Thick separate panel lips at the eave, matching real seams and edge color.
+      self.prism('roof_shell',[(side*(x-.10),y0,z(x)),(side*x,y0,z(x)-.045),(side*x,y1,z(x)-.045),(side*(x-.10),y1,z(x))],(0,0,panel_top*.56),self.roofedge)
    self.box('roof_shell',-.09,.09,-y-.02,y+.02,top+rise+.09,top+rise+.20,self.roofedge)
   if family=='red':
    # small gabled porch cover, timber structure and cream fill, chimney penetrates roof.
@@ -261,12 +282,12 @@ print('T1 ACTUAL',len(house_rows),'houses',sum(x['window_openings'] for x in hou
 # Camera plan references local original visual decisions only. All six new shots in one world.
 def P(id,zone,eye,target,fov,why,frame=1):return dict(id=id,zone=zone,eye=list(eye),target=list(target),fov=fov,why=why,frame=frame)
 shots=[
- P('S01-cyan-front','west-road',(-172.7,10.20,1.73),(-170.,16.20,2.45),66,'f0156 human-scale near cyan wall and yellow four-pane windows'),
- P('S02-cyan-oblique','west-road',(-177.8,9.90,2.35),(-170.,20.0,3.0),65,'f0222 cyan panels, trim, depth, visible front and side'),
- P('S03-park-homes','park-gate',(-22,-18.5,2.15),(-14,19,3.05),58,'f2604 and f2772 houses beyond park lawn and road'),
- P('S04-aerial-houses','west-road',(-160,-34,25.5),(-104,46,6.7),63,'f2799 high street and greenbelt with one taller building and varied detached homes'),
- P('S05-mixed-fronts','park-gate',(-116,-5.6,1.86),(-80,18,4.5),67,'f0060 and f2772 detached mixed street facades with low houses and civic'),
- P('S06-cyan-dusk','west-road',(-177.8,9.90,2.35),(-170.,20.0,3.0),65,'same physical opening and warmer evening interior practicals; no equivalent dusk exterior source',2)
+ P('S01-cyan-front','west-road',(-179.4,18.9,1.75),(-173.35,21.1,2.40),70,'f0156 human-scale near cyan wall and yellow four-pane windows'),
+ P('S02-cyan-oblique','west-road',(-179.3,13.0,2.25),(-170.,20.0,3.10),68,'f0222 cyan panels, trim, depth, visible front and side'),
+ P('S03-park-homes','park-gate',(-23,-12.2,5.0),(-23,19,3.3),76,'f2604 and f2772 houses beyond park lawn and road'),
+ P('S04-aerial-houses','west-road',(-129,-12,18.5),(-68,30,5.),65,'f2799 high street and greenbelt with one taller building and varied detached homes'),
+ P('S05-mixed-fronts','park-gate',(5,8.15,2.05),(12,21,3.40),66,'f0060 and f2772 detached mixed street facades with low houses and civic'),
+ P('S06-cyan-dusk','west-road',(-179.3,13.0,2.25),(-170.,20.0,3.10),68,'same physical opening and warmer evening interior practicals; no equivalent dusk exterior source',2)
 ]
 oldshots=list(env['panoramas']);env['panoramas']=oldshots+shots;env['required_features']=list(dict.fromkeys(env['required_features']+['building']));m['episode']='T1 town architecture on T0 B (environment-only)'
 # Existing precedents remain intact; specific housing placement derives already documented prior real-world orientation and original visual evidence.
