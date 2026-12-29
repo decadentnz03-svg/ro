@@ -1,0 +1,58 @@
+name: T1 reference town detached houses and glowing windows
+on:
+  push:
+    branches: [roblox/reference-town-houses]
+    paths: ['roblox-system/reference_town/t1/t1-request.json']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t1-town-houses-proof
+  cancel-in-progress: false
+jobs:
+  actual-houses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Verify immutable canonical v1.1 gates
+        run: |
+          set -euo pipefail
+          test "$(git hash-object roblox-system/06_qa/cinematic/world_gate.py)" = e012ba38c5b9a7f453124ad0057e47b6db48c4b9
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_capture.py)" = 0e084dbec38afea152fdf1d52e6bfb910802510e
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_policy.py)" = 70f83d11df44e15ec83cf5c08624f78d5b8b0e8f
+          test "$(git hash-object roblox-system/06_qa/cinematic/prop_catalog.py)" = a8c065f9d91e4050b4c7a685c2d853ca03baabf4
+          test "$(git hash-object roblox-system/06_qa/cinematic/collision.py)" = 09ce3284aeb5849f27042e0f03b3e24b3d8aba7f
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52483657377
+          name: T0-whole-world-actual-proof
+          path: t0-base
+      - name: Verify exact T0 B editable parent
+        run: |
+          set -euo pipefail
+          echo '1743541623146d1713cdcd35336b5a746602efc53d242a269d3a798050c58408  t0-base/T0-infrastructure.blend' | sha256sum -c -
+      - name: Prepare Blender 4.3.2
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 python3-pil
+          curl -fL --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir /tmp/blender; tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+      - name: Build houses, inspect geometry, actual targeted stills
+        run: |
+          set -euo pipefail
+          mkdir t1-proof
+          variant=$(python3 -c 'import json; print(json.load(open("roblox-system/reference_town/t1/t1-request.json"))["variant"])')
+          /tmp/blender/blender -b --factory-startup --disable-autoexec --python-exit-code 2 -t 4 -P roblox-system/reference_town/t1/build_t1.py -- --root "$PWD" --base "$PWD/t0-base" --out "$PWD/t1-proof" --variant "$variant" 2>&1 | tee t1-proof/blender.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: T1-actual-houses-proof
+          path: t1-proof/
+          if-no-files-found: error
+          retention-days: 30
