@@ -73,7 +73,7 @@ def signed(record, label, authority):
 
 
 def shot_plan(shot):
-    return {k: v for k, v in shot.items() if k not in ("v1", "v2")}
+    return {k: v for k, v in shot.items() if k not in ("v1", "v2", "v1_attempts", "v2_attempts")}
 
 
 def preflight_record(ledger):
@@ -91,6 +91,7 @@ def shot_record(ledger, shot, version):
         "episode": ledger["episode"], "authority": ledger["authority"],
         "preflight_basis_sha256": basis(preflight_record(ledger)),
         "version": version, "plan": shot_plan(shot),
+        "attempt_history": shot[version.lower()+"_attempts"],
         "issues": [i for i in ledger["issues"] if i["shot_id"] == shot["id"] and i["version"] == version],
         **shot[version.lower()],
     }
@@ -115,6 +116,51 @@ def delivery_record(ledger, version):
         record["polish_changes"] = ledger["v2_release"]["polish_changes"]
         record["v1_delivery_basis_sha256"] = basis(delivery_record(ledger, "V1"))
     return record
+
+
+def approval_snapshot(record, record_id):
+    """Capture retained review fields under names not excluded from a new auth basis."""
+    return {"record_id": record_id, "basis_sha256": basis(record),
+            "qa5_pass": record["qa5_review"], "root_pass": record["review"]}
+
+
+def snapshot_time(snapshot, expected_id, authority):
+    require(snapshot and snapshot["record_id"] == expected_id, f"missing/wrong prerequisite {expected_id}")
+    times = []
+    for field, role in (("qa5_pass", "qa5"), ("root_pass", "root")):
+        record = snapshot[field]
+        require(record["decision"] == "PASS" and record["role"] == role
+                and record["reviewer"] == authority[role]
+                and record["basis_sha256"] == snapshot["basis_sha256"],
+                f"{expected_id}: prerequisite historical pass identity/hash mismatch")
+        times.append(stamp_utc(record["utc"], expected_id))
+    require(times[0] <= times[1], f"{expected_id}: prerequisite root predates QA5")
+    return times[1]
+
+
+def attempt_receipt(attempt):
+    """Archive this exact JSON object once; receipt path/hash itself is excluded."""
+    return {k: v for k, v in attempt.items() if k != "receipt"}
+
+
+def render_track_digest(manifest):
+    """Content/timing identity independent of local evidence file paths."""
+    rows = []
+    for r in manifest["rows"]:
+        rows.append({"ordinal": r["ordinal"],
+                     "source_elapsed": str(Fraction(r["source_elapsed"])),
+                     "render_elapsed": str(Fraction(r["render_elapsed"])),
+                     "source_sha256": r["source"]["sha256"], "render_sha256": r["render"]["sha256"],
+                     "v1_sha256": r["v1"]["sha256"] if "v1" in r else None})
+    # If an authorized source remux changes container SHA/raw PTS but the decoded
+    # pixels and elapsed clock remain identical, fresh spec review can retain frames.
+    return digest({"shot_id": manifest["shot_id"], "version": manifest["version"], "rows": rows})
+
+
+def validate_revalidated_track(attempt, pairs, label):
+    if attempt["mode"] == "REVALIDATE_ONLY":
+        require(render_track_digest(pairs) == attempt["retained_from"]["render_track_sha256"],
+                f"{label}: revalidate-only changed source/timing/render frame bytes; rerender authorization needed")
 
 
 def by_id(rows, label):
@@ -192,7 +238,10 @@ class Gate:
         return path
 
     def read(self, record):
-        return json.loads(self.file(record).read_text(encoding="utf-8"))
+        data = self.file(record).read_bytes()
+        require(hashlib.sha256(data).hexdigest() == record["sha256"],
+                f"evidence bytes changed while reading: {record['path']}")
+        return json.loads(data.decode("utf-8"))
 
     def evidence(self, data):
         if isinstance(data, dict):
@@ -256,7 +305,133 @@ class Gate:
             require(all(a[x] for x in ("source_url", "author", "license", "license_url", "license_proof")),
                     f"{a['id']}: actual model and license proof required")
 
-    def shot(self, shot, version, authorized_after):
+    def prerequisite_ids(self, version, index):
+        ep = self.l["episode"]
+        return {"preflight": f"preflight:{ep}",
+                "v1_delivery": f"delivery:{ep}:V1" if version == "V2" else None,
+                "previous_shot": f"shot:{ep}:{version}:{self.l['shots'][index-1]['id']}" if index else None,
+                "previous_inbound_cut": (f"cut:{ep}:{version}:{self.l['shots'][index-2]['id']}→{self.l['shots'][index-1]['id']}"
+                                         if index >= 2 else None)}
+
+    def prerequisite_time(self, prerequisites, version, index):
+        keys = self.prerequisite_ids(version, index)
+        require(set(prerequisites) == set(keys), "wrong prerequisite snapshot keys")
+        times = []
+        for key, record_id in keys.items():
+            value = prerequisites[key]
+            if record_id is None:
+                require(value is None, f"unexpected prerequisite {key}")
+            else:
+                times.append(snapshot_time(value, record_id, self.authority))
+        return max(times)
+
+    def context(self, version, index):
+        """Current prereqs, after actual prior gates have passed; not permission alone."""
+        require(version in self.authorized_after, f"{version}: preflight/V1 lock not authorized")
+        ids = self.prerequisite_ids(version, index)
+        current = {"preflight": approval_snapshot(preflight_record(self.l), ids["preflight"]),
+                   "v1_delivery": None, "previous_shot": None, "previous_inbound_cut": None}
+        if version == "V2":
+            current["v1_delivery"] = approval_snapshot(delivery_record(self.l, "V1"), ids["v1_delivery"])
+        if index:
+            previous = self.l["shots"][index-1]
+            current["previous_shot"] = approval_snapshot(shot_record(self.l, previous, version), ids["previous_shot"])
+        if index >= 2:
+            cut = self.get_cut(self.l["shots"][index-2], self.l["shots"][index-1], version)
+            current["previous_inbound_cut"] = approval_snapshot(cut_record(self.l, cut), ids["previous_inbound_cut"])
+        return current
+
+    def check_retained_render(self, retained, shot, version, qa_stamp, previous_started_receipts):
+        archived = self.read(retained["approved_shot_record"])
+        require(archived["episode"] == self.l["episode"] and archived["version"] == version
+                and archived["plan"]["id"] == shot["id"] and archived["authority"] == self.authority
+                and archived["status"] == "PASS", "retained render not an approved record for this shot")
+        require(self.signed(archived, "retained prior shot")[1] <= qa_stamp,
+                "retained record review postdates revalidation authorization")
+        old_history = archived["attempt_history"]
+        require(old_history and old_history[-1]["receipt"]
+                and old_history[-1]["receipt"]["sha256"] in previous_started_receipts,
+                "retained proof not from an earlier started receipt in this history")
+        pairs = self.read(archived["pairs"])
+        require(pairs["shot_id"] == shot["id"] and pairs["version"] == version
+                and render_track_digest(pairs) == retained["render_track_sha256"],
+                "retained track not the archived approved render frame bytes/timing")
+
+    def attempts(self, shot, version, current, pending_allowed=False):
+        """Validate append-only start receipts and the fresh latest authorization.
+
+        This verifies structure and archived evidence, not authenticity of the reviewers or UTC clock.
+        """
+        label = f"{version}/{shot['id']}"
+        history = shot[version.lower()+"_attempts"]
+        require(history, f"{label}: missing current attempt authorization")
+        index = next(i for i, s in enumerate(self.l["shots"]) if s["id"] == shot["id"])
+        self.prerequisite_time(current, version, index)
+        previous_receipt = None
+        prior_end = None
+        first_started = None
+        last_started = None
+        started_receipts = set()
+        for number, attempt in enumerate(history, 1):
+            auth = attempt["authorization"]
+            require((auth["episode"], auth["shot_id"], auth["version"], auth["attempt_index"]) ==
+                    (self.l["episode"], shot["id"], version, number), f"{label}: broken attempt identity/order")
+            require(auth["prior_receipt_sha256"] == previous_receipt,
+                    f"{label}: attempt history receipt chain changed or missing")
+            self.evidence(auth)
+            qa, root = self.signed(auth, f"{label}/attempt {number} authorization")
+            prerequisite = self.prerequisite_time(auth["prerequisites"], version, index)
+            require(qa >= prerequisite and (prior_end is None or qa >= prior_end),
+                    f"{label}: backdated attempt authorization before prerequisite/previous receipt")
+            if first_started is None:
+                require(auth["mode"] == "BUILD", f"{label}: first actual start must be BUILD")
+            else:
+                require(auth["mode"] in ("RERENDER", "REVALIDATE_ONLY"), f"{label}: rework must append its actual scope")
+            retained = auth["retained_from"]
+            if auth["mode"] == "REVALIDATE_ONLY":
+                require(retained, f"{label}: revalidate-only needs archived approved proof")
+                self.check_retained_render(retained, shot, version, qa, started_receipts)
+            else:
+                require(retained is None, f"{label}: retained proof only for revalidate-only scope")
+            start, void, reason, receipt = (attempt[k] for k in ("attempt_started_utc", "voided_utc", "void_reason", "receipt"))
+            if start is None and void is None:
+                require(pending_allowed and number == len(history) and receipt is None and reason is None,
+                        f"{label}: unfinalized historical start receipt")
+            else:
+                require((start is None) != (void is None) and receipt,
+                        f"{label}: require exactly one actual start or void receipt")
+                require((reason is not None and bool(reason.strip())) if void else reason is None,
+                        f"{label}: void reason must match unstarted cancellation")
+                actual = stamp_utc(start if start else void, label)
+                require(actual >= root and (prior_end is None or actual >= prior_end),
+                        f"{label}: forged/backdated attempt time before signed authorization")
+                require(self.read(receipt) == attempt_receipt(attempt),
+                        f"{label}: immutable receipt and ledger entry differ")
+                previous_receipt = receipt["sha256"]
+                prior_end = actual
+                if start:
+                    if first_started is None:
+                        first_started = start
+                    last_started = actual
+                    started_receipts.add(previous_receipt)
+            if number == len(history):
+                require(void is None, f"{label}: current attempt was voided, fresh authorization needed")
+                require(auth["prerequisites"] == current,
+                        f"{label}: stale current attempt authorization; append fresh one, preserve history")
+        tail = history[-1]
+        return {"first_started": first_started, "last_started": last_started if tail["attempt_started_utc"] else None,
+                "mode": tail["authorization"]["mode"], "retained_from": tail["authorization"]["retained_from"]}
+
+    def shot_timing(self, shot, version, current, qa_stamp):
+        attempt = self.attempts(shot, version, current)
+        proof = shot[version.lower()]
+        require(proof["started_utc"] == attempt["first_started"],
+                f"{version}/{shot['id']}: authentic first start was rewritten")
+        require(attempt["last_started"] is not None and attempt["last_started"] <= qa_stamp,
+                f"{version}/{shot['id']}: independent QA predates latest authorized attempt")
+        return attempt
+
+    def shot(self, shot, version, current):
         proof = shot[version.lower()]
         label = f"{version}/{shot['id']}"
         require(proof and proof["status"] == "PASS", f"{label}: visual checks not passed")
@@ -265,9 +440,8 @@ class Gate:
             if issue["shot_id"] == shot["id"] and issue["version"] == version:
                 require(issue["status"] == "FIXED", f"{issue['id']}: open error (any severity)")
         qa_stamp, stamp = self.signed(shot_record(self.l, shot, version), label)
-        started = stamp_utc(proof["started_utc"], label)
-        require(authorized_after <= started <= qa_stamp,
-                f"{label}: build started before preflight/previous shot+inbound cut authorization or QA preceded build")
+        attempt = self.shot_timing(shot, version, current, qa_stamp)
+        started = attempt["last_started"]
         self.evidence(proof)
         for cid in shot["cast_variants"]:
             cast = self.cast[cid]
@@ -329,6 +503,7 @@ class Gate:
                 require(row["source"]["sha256"] == original["source"]["sha256"] and
                         row["v1"]["sha256"] == original["render"]["sha256"],
                         f"{label}: V1/source proof changed at {row['ordinal']}")
+        validate_revalidated_track(attempt, pairs, label)
         self.pair_rows[(version, shot["id"])] = rows
 
         misc = self.read(proof["misc_switches"])
@@ -388,12 +563,16 @@ class Gate:
         require(self.signed(issue, label)[1] <= shot_qa_timestamp,
                 f"{label}: shot QA5 approval is older than independent fix retest/root acceptance")
 
-    def cut(self, left, right, version, left_released, right_released):
+    def get_cut(self, left, right, version):
         cuts = [c for c in self.l["cuts"] if (c["left_shot"], c["right_shot"], c["version"]) ==
                 (left["id"], right["id"], version)]
         label = f"{version} cut {left['id']} → {right['id']}"
         require(len(cuts) == 1, f"{label}: one cut sheet required")
-        cut = cuts[0]
+        return cuts[0]
+
+    def cut(self, left, right, version, left_released, right_released):
+        label = f"{version} cut {left['id']} → {right['id']}"
+        cut = self.get_cut(left, right, version)
         a, b = cut["before"], cut["after"]
         ln, rn = left["last"]-left["first"]+1, right["last"]-right["first"]+1
         require(min(3, ln) <= len(a) <= min(5, ln) and min(3, rn) <= len(b) <= min(5, rn)
@@ -415,8 +594,9 @@ class Gate:
         previous, previous_internal = None, None
         latest = self.authorized_after[version]
         found = False
-        for shot in self.l["shots"]:
-            new = self.shot(shot, version, latest)
+        for index, shot in enumerate(self.l["shots"]):
+            current = self.context(version, index)
+            new = self.shot(shot, version, current)
             if previous:
                 latest = self.cut(previous, shot, version, previous_internal, new)
             else:
@@ -428,15 +608,21 @@ class Gate:
         require(through is None or found, "unknown target shot")
         return latest
 
-    def start_shot(self, version, shot_id):
-        """Permission to build/rework this shot, not a PASS for the unbuilt shot."""
+    def prerequisites(self, version, shot_id):
+        """Verify actual prior work and export the CURRENT prerequisites for QA5/root authorization."""
         require(version in self.authorized_after, f"{version}: preflight/V1 lock not authorized")
         index = next((i for i, s in enumerate(self.l["shots"]) if s["id"] == shot_id), None)
         require(index is not None, "unknown target shot")
-        if index == 0:
-            return self.authorized_after[version]
-        # Complete the previous internal proof and its own inbound cut, not the future inbound cut.
-        return self.shots(version, self.l["shots"][index-1]["id"])
+        if index:
+            # Complete the previous internal proof and its own inbound cut, not the future inbound cut.
+            self.shots(version, self.l["shots"][index-1]["id"])
+        return self.context(version, index)
+
+    def start_shot(self, version, shot_id):
+        """Verify the signed current authorization BEFORE actual build/revalidation."""
+        current = self.prerequisites(version, shot_id)
+        shot = next(s for s in self.l["shots"] if s["id"] == shot_id)
+        return self.attempts(shot, version, current, pending_allowed=True)
 
     def lock(self, version, last_stamp):
         release = self.l["v1_lock"] if version == "V1" else self.l["v2_release"]["delivery"]
@@ -474,7 +660,7 @@ class Gate:
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("ledger", type=Path)
-    p.add_argument("--mode", choices=("draft", "preflight", "start-shot", "shot", "v1", "v2"), default="draft")
+    p.add_argument("--mode", choices=("draft", "preflight", "prerequisites", "start-shot", "shot", "v1", "v2"), default="draft")
     p.add_argument("--shot")
     p.add_argument("--version", choices=("V1","V2"), default="V1")
     args = p.parse_args()
@@ -487,15 +673,21 @@ def main():
         return
     gate.preflight()
     if args.mode == "preflight":
-        print("PREFLIGHT: QA5 and root record checks PASS; producer may begin shot 1, not deliver")
+        print("PREFLIGHT: QA5 and root record checks PASS; obtain shot 1 attempt authorization before building")
         return
-    if args.mode in ("start-shot", "shot"):
+    if args.mode in ("prerequisites", "start-shot", "shot"):
         require(args.shot, "provide --shot ID")
         if args.version == "V2":
             gate.lock("V1", gate.shots("V1"))
+        if args.mode == "prerequisites":
+            print(json.dumps(gate.prerequisites(args.version, args.shot), ensure_ascii=False, indent=2))
+            return
         if args.mode == "start-shot":
-            gate.start_shot(args.version, args.shot)
-            print("START SHOT: prerequisites and prior internal+inbound cut checks PASS; target not yet approved")
+            attempt = gate.start_shot(args.version, args.shot)
+            if attempt["last_started"] is None:
+                print("START/REWORK AUTH CHECKS PASS; when work actually starts record UTC + immutable receipt; target not approved")
+            else:
+                print("CURRENT ATTEMPT ALREADY STARTED; continue this attempt, do not rewrite its receipt; append fresh authorization for new rework")
             return
         gate.shots(args.version, args.shot)
     else:
