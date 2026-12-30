@@ -1,0 +1,155 @@
+{
+  "episode": "SUPERHERO",
+  "status": {
+    "status": "CURRENT_RECOVERY",
+    "cast_qa5_pass": 16,
+    "cast_root_pass": 16,
+    "cast_total": 16,
+    "global_preflight_status": "PASS",
+    "global_qa5_review": "PASS",
+    "global_root_review": "PASS",
+    "scene1_attempt_authorized_by": [
+      "QA5",
+      "ROOT"
+    ],
+    "scene1_actual_start": "2026-12-30T11:55:02.190858Z",
+    "formal_scene1_approved": false,
+    "original_private_ledger_sha256": "d871b9a9de5592ec15a03ef6fde4f29f4a0e3da5d89a9acf161ced3d309f5ab2",
+    "native_preflight_sha256": "65de5208763d657681bf58434fc4fc7f821138e579535da778b9f4604319f781",
+    "notes": "This public sanitized docs copy is not a valid original signed QA ledger. Exact native/actual media/receipts remain private. Historical previous cloud lineage scene1 visual direction only; no fabricated scene PASS."
+  },
+  "files": {
+    "CURRENT-STATUS.json": {
+      "sha256": "5f0ff67216316617c82e65a762db969ca833f179abd48418b43bb13470930188",
+      "bytes": 785
+    },
+    "README.md": {
+      "sha256": "88b0f18df6d92899f823687534df21765a300367ff4d0c1fb9fa41a94a086e5d",
+      "bytes": 4175
+    },
+    "SCENE001-recovery-scope-planned.json": {
+      "sha256": "5f5a6cdba6d654e0605ce52cc4535c8ffff5a690f11a18ee559e97d04d6e4a64",
+      "bytes": 4158
+    },
+    "SCENE001-recovery-source-intent-sheet.json": {
+      "sha256": "f553ca6f660bb65634d1fad8f75c8e6147fe56d27877d8f919c003e8f6ff8760",
+      "bytes": 26336
+    },
+    "SCENE001-recovery-source-landmark-diagnostics.json": {
+      "sha256": "bceff7b500fbaa1f7197b2022c7b5930cd8b1548e99fdd1c09b8f190dead7664",
+      "bytes": 330162
+    },
+    "SUPERHERO-scene-ledger-docs-draft.json": {
+      "sha256": "ae91b5cbf6516d617baf8cf26acec5c92016862362b1dca3e709de9ac7ca765d",
+      "bytes": 132349
+    },
+    "V1-BUILD1-START.json": {
+      "sha256": "8cad77073e1d42b7face2ff3c84bc27c528d4e3654678beccb2a4f47c680e11a",
+      "bytes": 4261
+    },
+    "banknote-actual-conversion-proof.json": {
+      "sha256": "2ed0e4c68ca9252e9d250e51c1927bdac26aa224dfe75d55b7bf45db271dda49",
+      "bytes": 2404
+    },
+    "banknote-license-and-provenance.json": {
+      "sha256": "48328965ea6b4b87f0741fc07b497cddcb77f7f2ea2b077ba9529f8678d7ebc4",
+      "bytes": 822
+    },
+    "cast-review-bases.json": {
+      "sha256": "f07bc3fd9a1d2cd97bdb3578c7032e97f5a8288b0bc7f8a8b382f611aec86973",
+      "bytes": 1533
+    },
+    "cast-source-original-anchor-manifest.json": {
+      "sha256": "a3e91712cdca245a2c696a95581f5f04f7cfe1315f00c77aeeff0757bd9708bc",
+      "bytes": 44796
+    },
+    "historical-recovery-r1-recovery-native-build-proof.json": {
+      "sha256": "0b8549f817ecf9befe1864bf0fe382990afd02d69cddf8aeb8b82bf1abc0ffae",
+      "bytes": 45818
+    },
+    "historical-recovery-r1-reopen-proof.json": {
+      "sha256": "60bb96d8945acc70f6e7af655fa286a528f94aa88f566be114d98aa1da624533",
+      "bytes": 14534
+    },
+    "pts-manifest.json": {
+      "sha256": "640a413842222544da0da6b7744d5efe49f67c8d69bff53288ca81b95bb8d451",
+      "bytes": 121366
+    },
+    "recovery-asset-and-authored-recipes.json": {
+      "sha256": "7be300885fea8fab1a5433e85ad79ffe4e085bbb7160ad8c198de9ce680e5fb3",
+      "bytes": 3072
+    },
+    "recovery-cast-spec.json": {
+      "sha256": "1d189301dc1b7307e71fd6b9abfea2f9c31796dc1ac88ad3652772c6e8d69fd2",
+      "bytes": 8520
+    },
+    "recovery-map-base-audit.json": {
+      "sha256": "dafb5a680f68bcdf1eb510abb5bba4a8cd160bfe8269a9789bc4ee4fe4ebb630",
+      "bytes": 528
+    },
+    "recovery-native-build-proof.json": {
+      "sha256": "5ee973bb3536a252a16166ce9e5e42e4a7d7f13e9d3d86afdac52a75aad082ef",
+      "bytes": 45818
+    },
+    "recovery-source-and-historic-lineage.json": {
+      "sha256": "90c3fc470b9275749f43dcbeac97bb11aa3fa51711ac5cf3c2644641d26dcbf9",
+      "bytes": 2618
+    },
+    "reopen-proof.json": {
+      "sha256": "a7dd6979ac1c1f36013c019f3ad90b00203c4942884c4b3427340652f5f9a56e",
+      "bytes": 14534
+    },
+    "scripts/build_scene001_native.py": {
+      "sha256": "391a89efdaf70a9852e8af06648359ca9c0ef7c9689c4bc5e9b8ce088048a85c",
+      "bytes": 33350
+    },
+    "scripts/convert_cash_donor.py": {
+      "sha256": "0dc70d32c7611c74afd8499c8e2d87aeba73d96ee03108f2fa25220e8123ba1e",
+      "bytes": 4476
+    },
+    "scripts/measure_scene001_source_landmarks.py": {
+      "sha256": "8b6cf348edb560ec2c6c06ce8bc250127103f58ffd6053385fe9593e1cdd2de6",
+      "bytes": 3815
+    },
+    "scripts/package_cast_witnesses.py": {
+      "sha256": "3839c25e544aa092e933ec9593331afb27f7a108b78af51d27d5949d9569034c",
+      "bytes": 1737
+    },
+    "scripts/prepare_cast_source_references.py": {
+      "sha256": "b8eda72e8993ecee26b0b7c26ffd58b93c4b92b974ff7a205f940d1cadd07c20",
+      "bytes": 3029
+    },
+    "scripts/prepare_recovery_ledger.py": {
+      "sha256": "0b2ade1781f147817e35ad13160fd21db110911472c670626e310d94517edce0",
+      "bytes": 13687
+    },
+    "scripts/prepare_scene1_authorization.py": {
+      "sha256": "21d40427e02d4a9bf66b2076fa7b5165c4d7fa0f08fefb67c0e43b508bffc72c",
+      "bytes": 2428
+    },
+    "scripts/rebuild_cast_atlas.py": {
+      "sha256": "d493ca21be359c9190a5dc11d31377efb4eebf3d269ef4e61e56b59a9ca2051d",
+      "bytes": 7882
+    },
+    "scripts/rebuild_native_cast.py": {
+      "sha256": "17bbe8bdfec312f730c93eb674b915b2de8ad0a4dd16e8feb2f38ef1ab47d900",
+      "bytes": 12423
+    },
+    "scripts/record_scene1_actual_start.py": {
+      "sha256": "5760d867215d641defa4487a0a8798e52f0aa1cdc7809c611fac2c908e9eddc5",
+      "bytes": 1632
+    },
+    "scripts/recover_exact_source_spec.py": {
+      "sha256": "f6f7e398ff4941dd0fa5b524fca3d9e0d461443d0429be674ba028801b38ade6",
+      "bytes": 16411
+    },
+    "scripts/render_native_cast_witnesses.py": {
+      "sha256": "e9c0e62c202e5b2c2816bd5b3ee5169bd5aa82bf0ceaf2bf32ee9065eb6e4a84",
+      "bytes": 2835
+    },
+    "source-semantic-partition.json": {
+      "sha256": "7cf281d5fe0abee9cc23778113806fc08a1eccbe352a86c4d69f116df86daf55",
+      "bytes": 11780
+    }
+  }
+}

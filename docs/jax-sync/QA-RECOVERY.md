@@ -19,3 +19,7 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** PRINCIPAL global preflight dual QA5/root PASS; exact Scene 1 source proposal and guarded (unexecuted) preparation code, with free fruit asset provenance. Scene scope authorization still pending at this checkpoint. No actual new scene START.
 
 **Subsequent actual checkpoint:** FIRSTWORD Scene 1 exact current scope approved independently by QA5 and root, authentic native START at 11:53:27.422717 UTC. Whole-scene A authoring underway at this checkpoint. Authenticated start is not a render or scene release.
+
+**Subsequent actual checkpoint:** PRINCIPAL actual whole Scene 1 scope authorized; authentic native START at 11:59:26.881608 UTC. Current packed native scene candidate and build track are saved privately, source-anchor render in progress; no formal scene PASS.
+
+**Subsequent actual checkpoint:** SUPERHERO actual whole Scene 1 scope authorized by QA5 and root; authentic START at 11:55:02.190858 UTC. Native authoring underway, actual CC0 free cash asset conversion checked; no render or scene PASS at this checkpoint.
