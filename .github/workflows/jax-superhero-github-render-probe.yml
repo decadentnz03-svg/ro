@@ -1,0 +1,82 @@
+name: JAX SUPERHERO real public reconstruction probe f77
+on:
+  push:
+    branches: [jax/superhero-github-render-probe]
+    paths:
+      - '.github/workflows/jax-superhero-github-render-probe.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-superhero-public-runner-probe
+  cancel-in-progress: false
+jobs:
+  one-frame-f77:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/SUPERHERO/checkpoints/e84894dd6ef6ec13be22d17d78a81a5528aaacafb5c9a3b18bef8580fb54bd8f'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            docs/jax-sync/episodes/SUPERHERO/checkpoints/e84894dd6ef6ec13be22d17d78a81a5528aaacafb5c9a3b18bef8580fb54bd8f
+      - name: Verify pinned public ordinary docs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/superhero-github-render-probe'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "640a61cc8bf8e924ea8c8fc01b8c3d5bdb6c0c6cb0650f98610ed44e87a2f8db  $DOCS_PATH/manifest.json" | sha256sum -c -
+          test -f "$DOCS_PATH/scripts/github_runner_scene001_probe.py"
+      - name: Prepare real Blender and pinned open runtime tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5'
+          mkdir -p "$RUNNER_TEMP/blender"
+          curl -fL --retry 2 --proto '=https' 'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' -o "$RUNNER_TEMP/blender.tar.xz"
+          sha256sum "$RUNNER_TEMP/blender.tar.xz"
+          tar -xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Build public-source-only native and actually render f77
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/github_runner_scene001_probe.py" --docs "$DOCS_PATH" --output "$PWD/derived-probe-output" --blender "$RUNNER_TEMP/blender/blender"
+      - name: Verify allowlisted derived artifacts (no original/native upload)
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os
+          from PIL import Image
+          d=Path("derived-probe-output")
+          assert sorted(x.name for x in d.iterdir())==["Agent2-SUPERHERO-SCENE001-GITHUB-f0077.png","actual-github-render-probe.json"]
+          r=json.loads((d/"actual-github-render-probe.json").read_text())
+          assert r["scope"]["actual_github"]["GITHUB_RUN_ID"]==os.environ["GITHUB_RUN_ID"]
+          assert r["scope"]["actual_github"]["GITHUB_SHA"]==os.environ["GITHUB_SHA"]
+          assert r["scope"]["formal_qa_pass"] is False and r["scope"]["formal_production_start"] is False
+          assert r["same_native_binary_claim"] is False and r["source_visual_qa_pending"] is True
+          p=d/r["artifact_file"];assert hashlib.sha256(p.read_bytes()).hexdigest()==r["actual_render_sha256"]
+          with Image.open(p) as im:
+              im.load()
+              assert im.mode=="RGB" and im.size==(540,960)
+          print("ACTUAL GITHUB DERIVED f77",r["actual_render_sha256"],r["fresh_native_sha256"])
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: SUPERHERO-derived-f77-GitHub-technical-probe
+          path: derived-probe-output/
+          if-no-files-found: error
+          retention-days: 3
