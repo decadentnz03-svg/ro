@@ -28,19 +28,93 @@ def digest(value):
     return hashlib.sha256(data).hexdigest()
 
 
+def without_reviews(value):
+    if isinstance(value, dict):
+        return {k: without_reviews(v) for k, v in value.items() if k not in ("review", "qa5_review")}
+    if isinstance(value, list):
+        return [without_reviews(v) for v in value]
+    return value
+
+
 def basis(record):
-    return digest({k: v for k, v in record.items() if k != "review"})
+    return digest(without_reviews(record))
 
 
-def signed(record, label):
-    review = record.get("review")
-    require(review and review["decision"] == "PASS" and review["role"] == "root",
-            f"{label}: root PASS review missing")
-    require(review["basis_sha256"] == basis(record), f"{label}: reviewed record changed")
-    stamp = datetime.fromisoformat(review["utc"].replace("Z", "+00:00"))
+def stamp_utc(value, label):
+    stamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
     require(stamp.tzinfo is not None and stamp.utcoffset().total_seconds() == 0,
-            f"{label}: use UTC review time")
+            f"{label}: use UTC review/production time")
     return stamp
+
+
+def assert_authority(authority):
+    require(authority, "root must assign real producer, QA5 and root identities")
+    identities = [authority.get(key) for key in ("producer", "qa5", "root")]
+    require(all(isinstance(x, str) and x.strip() and x == x.strip() for x in identities)
+            and len({x.casefold() for x in identities}) == 3,
+            "producer, QA5 reviewer and root final approver must be distinct identities")
+
+
+def signed(record, label, authority):
+    """Dual PASS on one exact record. This does not authenticate actual people."""
+    assert_authority(authority)
+    require(record.get("produced_by") == authority["producer"], f"{label}: wrong producer identity")
+    reviewed_hash = basis(record)
+    times = []
+    for field, role in (("qa5_review", "qa5"), ("review", "root")):
+        review = record.get(field)
+        require(review and review["decision"] == "PASS" and review["role"] == role
+                and review["reviewer"] == authority[role],
+                f"{label}: independent {role} PASS review missing, wrong identity or wrong role")
+        require(review["basis_sha256"] == reviewed_hash, f"{label}: {role} reviewed record changed")
+        times.append(stamp_utc(review["utc"], label))
+    require(times[0] <= times[1], f"{label}: root approval predates QA5 retest")
+    return tuple(times)
+
+
+def shot_plan(shot):
+    return {k: v for k, v in shot.items() if k not in ("v1", "v2")}
+
+
+def preflight_record(ledger):
+    return {
+        "episode": ledger["episode"], "authority": ledger["authority"],
+        "source": ledger["source"], "base": ledger["base"],
+        "shot_plan": [shot_plan(shot) for shot in ledger["shots"]],
+        "cast_variants": ledger["cast_variants"], "motion_library": ledger["motion_library"],
+        "assets": ledger["assets"], **ledger["preflight"],
+    }
+
+
+def shot_record(ledger, shot, version):
+    return {
+        "episode": ledger["episode"], "authority": ledger["authority"],
+        "preflight_basis_sha256": basis(preflight_record(ledger)),
+        "version": version, "plan": shot_plan(shot),
+        "issues": [i for i in ledger["issues"] if i["shot_id"] == shot["id"] and i["version"] == version],
+        **shot[version.lower()],
+    }
+
+
+def cut_record(ledger, cut):
+    return {"episode": ledger["episode"], "authority": ledger["authority"],
+            "preflight_basis_sha256": basis(preflight_record(ledger)), **cut}
+
+
+def delivery_record(ledger, version):
+    release = ledger["v1_lock"] if version == "V1" else ledger["v2_release"]["delivery"]
+    record = {
+        "episode": ledger["episode"], "authority": ledger["authority"], "version": version,
+        "preflight_basis_sha256": basis(preflight_record(ledger)),
+        "shot_bases": [basis(shot_record(ledger, s, version)) for s in ledger["shots"]],
+        "cut_bases": [basis(cut_record(ledger, c)) for c in ledger["cuts"] if c["version"] == version],
+        "issue_bases": [basis(i) for i in ledger["issues"] if i["version"] == version],
+        **release,
+    }
+    if version == "V2":
+        record["polish_changes"] = ledger["v2_release"]["polish_changes"]
+        record["v1_delivery_basis_sha256"] = basis(delivery_record(ledger, "V1"))
+    return record
 
 
 def by_id(rows, label):
@@ -58,12 +132,53 @@ class Gate:
         self.pair_rows = {}
         self.source_hash = ""
         self.timebase = None
+        self.authority = ledger["authority"]
+        self.authorized_after = {}
         self.cast = by_id(ledger["cast_variants"], "cast")
         self.moves = by_id(ledger["motion_library"], "motion")
         self.assets = by_id(ledger["assets"], "asset")
         shot_ids = by_id(ledger["shots"], "shot")
         by_id(ledger["issues"], "issue")
         require(all(i["shot_id"] in shot_ids for i in ledger["issues"]), "error refers to unknown shot")
+
+    def signed(self, record, label):
+        return signed(record, label, self.authority)
+
+    def checks(self, checks, label, always_pass=()):
+        for key, result in checks.items():
+            state = result["status"]
+            require(state in ("PASS", "N/A"), f"{label}/{key}: FAIL or BLOCKED")
+            require(result["reason"].strip() and result["evidence"], f"{label}/{key}: no review evidence")
+            if state == "N/A":
+                require(key not in always_pass and result["na_kind"] in
+                        ("occluded_in_source", "source_detail_unavailable", "not_applicable_shot"),
+                        f"{label}/{key}: not a permissible evidenced N/A")
+            else:
+                require(result["na_kind"] is None, f"{label}/{key}: contradictory PASS/N/A")
+            self.file(result["evidence"])
+
+    def preflight(self):
+        self.source()
+        assert_authority(self.authority)
+        pre = self.l["preflight"]
+        require(pre and pre["status"] == "PASS", "preflight not independently passed")
+        self.evidence(pre)
+        self.checks(pre["checks"], "preflight",
+                    always_pass=("source_bytes", "exact_pts", "story_intent", "complete_shot_plan", "map_base", "asset_rules"))
+        qa, root = self.signed(preflight_record(self.l), "preflight")
+        for shot in self.l["shots"]:
+            for cid in shot["cast_variants"]:
+                cast = self.cast[cid]
+                self.evidence(cast)
+                require(self.signed(cast, cid)[1] <= qa, f"{cid}: cast not approved before preflight")
+            for mid in shot["motion_ids"]:
+                motion = self.moves[mid]
+                self.evidence(motion)
+                require(self.signed(motion, mid)[1] <= qa, f"{mid}: motion not approved before preflight")
+            for aid in shot["asset_ids"]:
+                self.asset(self.assets[aid])
+        self.authorized_after["V1"] = root
+        return root
 
     def file(self, record):
         path = (self.root / record["path"]).resolve()
@@ -141,24 +256,27 @@ class Gate:
             require(all(a[x] for x in ("source_url", "author", "license", "license_url", "license_proof")),
                     f"{a['id']}: actual model and license proof required")
 
-    def shot(self, shot, version):
+    def shot(self, shot, version, authorized_after):
         proof = shot[version.lower()]
         label = f"{version}/{shot['id']}"
-        require(proof and proof["status"] == "PASS" and all(proof["checks"].values()),
-                f"{label}: visual checks not passed")
-        # Signed root proof binds to exact plan + proof, not only rendered pixels.
-        plan = {k: v for k, v in shot.items() if k not in ("v1", "v2")}
-        signed_proof = {"plan": plan, **proof}
-        stamp = signed(signed_proof, label)
+        require(proof and proof["status"] == "PASS", f"{label}: visual checks not passed")
+        self.checks(proof["checks"], label, always_pass=("render_integrity",))
+        for issue in self.l["issues"]:
+            if issue["shot_id"] == shot["id"] and issue["version"] == version:
+                require(issue["status"] == "FIXED", f"{issue['id']}: open error (any severity)")
+        qa_stamp, stamp = self.signed(shot_record(self.l, shot, version), label)
+        started = stamp_utc(proof["started_utc"], label)
+        require(authorized_after <= started <= qa_stamp,
+                f"{label}: build started before preflight/previous shot+inbound cut authorization or QA preceded build")
         self.evidence(proof)
         for cid in shot["cast_variants"]:
             cast = self.cast[cid]
             self.evidence(cast)
-            require(signed(cast, cid) <= stamp, f"{cid}: cast approval came after shot")
+            require(self.signed(cast, cid)[1] <= started, f"{cid}: cast approval came after shot start")
         for mid in shot["motion_ids"]:
             m = self.moves[mid]
             self.evidence(m)
-            require(signed(m, mid) <= stamp, f"{mid}: motion approval came after shot")
+            require(self.signed(m, mid)[1] <= started, f"{mid}: motion approval came after shot start")
             require(m["rig_fingerprint"] in {self.cast[x]["rig_fingerprint"] for x in shot["cast_variants"]},
                     f"{mid}: incompatible shot rig")
             require(Fraction(m["time_base"]) > 0 and Fraction(m["first_elapsed"]) <= Fraction(m["last_elapsed"])
@@ -234,10 +352,10 @@ class Gate:
             require(misc["actors"] == old["actors"], f"{label}: V1 Misc timing or IDs changed")
         for issue in self.l["issues"]:
             if issue["shot_id"] == shot["id"] and issue["version"] == version:
-                self.issue(issue, stamp)
+                self.issue(issue, shot, version, qa_stamp)
         return stamp
 
-    def issue(self, issue, shot_timestamp):
+    def issue(self, issue, shot, version, shot_qa_timestamp):
         label = issue["id"]
         require(issue["status"] == "FIXED" and issue["after"], f"{label}: open error")
         self.evidence(issue)
@@ -251,9 +369,26 @@ class Gate:
                 f"{label}: before/after not same original instant")
         require(before["render"]["sha256"] != after["render"]["sha256"], f"{label}: no new repair evidence")
         require(not issue["regression"] or issue["rollback_checkpoint"], f"{label}: rollback evidence required")
-        require(signed(issue, label) <= shot_timestamp, f"{label}: shot approval older than fix")
+        witness_shot = shot
+        ordinal = after["ordinal"]
+        if issue["scope"] == "inbound_cut":
+            index = next(i for i, s in enumerate(self.l["shots"]) if s["id"] == shot["id"])
+            require(index > 0, f"{label}: first shot has no inbound cut")
+            left = self.l["shots"][index-1]
+            require(max(left["first"], left["last"]-4) <= ordinal <= min(shot["last"], shot["first"]+4),
+                    f"{label}: inbound cut issue outside adjacent frame window")
+            if ordinal < shot["first"]:
+                witness_shot = left
+        require(witness_shot["first"] <= ordinal <= witness_shot["last"],
+                f"{label}: error evidence not from its shot or inbound cut")
+        rendered = self.pair_rows[(version, witness_shot["id"])][ordinal-witness_shot["first"]]
+        require(after["render"]["sha256"] == rendered["render"]["sha256"] and
+                after["source"]["sha256"] == rendered["source"]["sha256"],
+                f"{label}: retest not on current corrected rendered frame")
+        require(self.signed(issue, label)[1] <= shot_qa_timestamp,
+                f"{label}: shot QA5 approval is older than independent fix retest/root acceptance")
 
-    def cut(self, left, right, version):
+    def cut(self, left, right, version, left_released, right_released):
         cuts = [c for c in self.l["cuts"] if (c["left_shot"], c["right_shot"], c["version"]) ==
                 (left["id"], right["id"], version)]
         label = f"{version} cut {left['id']} → {right['id']}"
@@ -266,35 +401,52 @@ class Gate:
                 and b == list(range(right["first"], right["first"]+len(b))),
                 f"{label}: actual 3–5 frames on each cut side required")
         require(ln >= 3 and rn >= 3 or cut["short_edge_reason"].strip(), f"{label}: short edge reason required")
-        require(all(cut["checks"].values()), f"{label}: continuity check failed")
+        self.checks(cut["checks"], label, always_pass=("camera", "story_continuity"))
+        require(cut["left_shot_basis_sha256"] == basis(shot_record(self.l, left, version)) and
+                cut["right_shot_basis_sha256"] == basis(shot_record(self.l, right, version)),
+                f"{label}: cut review does not bind current approved adjacent shot versions")
         self.evidence(cut)
-        return signed(cut, label)
+        qa, root = self.signed(cut_record(self.l, cut), label)
+        require(qa >= max(left_released, right_released), f"{label}: independent cut QA predates shot approvals")
+        return root
 
     def shots(self, version, through=None):
-        previous, stamp, latest = None, None, None
+        require(version in self.authorized_after, f"{version}: preflight/V1 lock not authorized")
+        previous, previous_internal = None, None
+        latest = self.authorized_after[version]
         found = False
         for shot in self.l["shots"]:
-            new = self.shot(shot, version)
-            require(stamp is None or new >= stamp, f"{shot['id']}: shot approvals not in chronological order")
+            new = self.shot(shot, version, latest)
             if previous:
-                cut_stamp = self.cut(previous, shot, version)
-                require(cut_stamp >= new, f"{shot['id']}: cut review predates right shot")
-                latest = max(latest, cut_stamp, new)
+                latest = self.cut(previous, shot, version, previous_internal, new)
             else:
-                latest = new
-            previous, stamp = shot, new
+                latest = new  # Shot 1 has no future-cut requirement.
+            previous, previous_internal = shot, new
             if shot["id"] == through:
                 found = True
                 break
         require(through is None or found, "unknown target shot")
         return latest
 
+    def start_shot(self, version, shot_id):
+        """Permission to build/rework this shot, not a PASS for the unbuilt shot."""
+        require(version in self.authorized_after, f"{version}: preflight/V1 lock not authorized")
+        index = next((i for i, s in enumerate(self.l["shots"]) if s["id"] == shot_id), None)
+        require(index is not None, "unknown target shot")
+        if index == 0:
+            return self.authorized_after[version]
+        # Complete the previous internal proof and its own inbound cut, not the future inbound cut.
+        return self.shots(version, self.l["shots"][index-1]["id"])
+
     def lock(self, version, last_stamp):
         release = self.l["v1_lock"] if version == "V1" else self.l["v2_release"]["delivery"]
         require(release, f"{version}: release/lock missing")
         self.evidence(release)
-        review_record = release if version == "V1" else {"polish_changes": self.l["v2_release"]["polish_changes"], **release}
-        require(signed(review_record, version+" delivery") >= last_stamp, f"{version}: delivery review stale")
+        qa, root = self.signed(delivery_record(self.l, version), version+" delivery")
+        require(qa >= last_stamp, f"{version}: independent full-episode review stale")
+        expected_cuts = [(l["id"],r["id"]) for l,r in zip(self.l["shots"], self.l["shots"][1:])]
+        actual_cuts = [(c["left_shot"],c["right_shot"]) for c in self.l["cuts"] if c["version"] == version]
+        require(sorted(expected_cuts) == sorted(actual_cuts), f"{version}: unexpected/missing inbound cut sheet")
         invariants = self.read(release["invariants"])
         required = {"timeline_pts", "camera", "cast_appearance", "native_rigs", "misc_timing",
                     "pose_and_actions", "prop_and_layout", "continuity", "cause_state", "interpolation"}
@@ -314,12 +466,15 @@ class Gate:
             require(state == prior, "V2 changed causal state ledger")
             require(release["invariants"]["sha256"] == self.l["v1_lock"]["invariants"]["sha256"],
                     "V2 changed locked content/timing")
+        else:
+            self.authorized_after["V2"] = root
+        return root
 
 
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("ledger", type=Path)
-    p.add_argument("--mode", choices=("draft", "shot", "v1", "v2"), default="draft")
+    p.add_argument("--mode", choices=("draft", "preflight", "start-shot", "shot", "v1", "v2"), default="draft")
     p.add_argument("--shot")
     p.add_argument("--version", choices=("V1","V2"), default="V1")
     args = p.parse_args()
@@ -330,11 +485,18 @@ def main():
     if args.mode == "draft":
         print("DRAFT schema valid; no visual or delivery approval")
         return
-    gate.source()
-    if args.mode == "shot":
+    gate.preflight()
+    if args.mode == "preflight":
+        print("PREFLIGHT: QA5 and root record checks PASS; producer may begin shot 1, not deliver")
+        return
+    if args.mode in ("start-shot", "shot"):
         require(args.shot, "provide --shot ID")
         if args.version == "V2":
             gate.lock("V1", gate.shots("V1"))
+        if args.mode == "start-shot":
+            gate.start_shot(args.version, args.shot)
+            print("START SHOT: prerequisites and prior internal+inbound cut checks PASS; target not yet approved")
+            return
         gate.shots(args.version, args.shot)
     else:
         require(ledger["phase"] in ("V1_LOCKED","V2","COMPLETE"), "V1 not locked")
@@ -342,7 +504,7 @@ def main():
         if args.mode == "v2":
             require(ledger["phase"] == "COMPLETE" and ledger["v2_release"], "V2 not ready for delivery")
             gate.lock("V2", gate.shots("V2"))
-    print("METADATA AND SIGNED EVIDENCE CHECKS PASS; real visual/motion review and native gates still required")
+    print("METADATA AND DUAL REVIEW RECORD CHECKS PASS; actual identity, visual/motion review and native gates still required")
 
 
 if __name__ == "__main__":
