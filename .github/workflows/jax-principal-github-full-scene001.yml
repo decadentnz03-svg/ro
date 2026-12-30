@@ -1,0 +1,118 @@
+name: JAX PRINCIPAL full Scene001 actual uniform native video
+on:
+  push:
+    branches: [jax/principal-github-full-scene001]
+    paths:
+      - '.github/workflows/jax-principal-github-full-scene001.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-principal-github-uniform-full-scene001
+  cancel-in-progress: false
+jobs:
+  render-full130:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/PRINCIPAL/checkpoints/e385c1ce7e1e834448eb8574e20710fe4d5c26079e90480344f5820b4ea4c823'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            docs/jax-sync/episodes/PRINCIPAL/checkpoints/e385c1ce7e1e834448eb8574e20710fe4d5c26079e90480344f5820b4ea4c823
+      - name: Verify exact pinned public numeric-only recipe
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/principal-github-full-scene001'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "e0d0dafc177656da8e298d1db704c20d3b53fd6b46fb338d5ec959889f22d826  $DOCS_PATH/manifest.json" | sha256sum -c -
+          python3 - <<'PY'
+          import json,hashlib,os
+          from pathlib import Path
+          p=Path(os.environ["DOCS_PATH"]);meta=json.loads((p/"manifest.json").read_text())["files"]
+          for name,r in meta.items():
+              f=(p/name).resolve();assert f.is_relative_to(p.resolve()) and f.is_file()
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==r["sha256"]
+          PY
+      - name: Prepare real Blender, FFmpeg, and pinned open runtime tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv ffmpeg time
+          ffmpeg -hide_banner -encoders | grep libx264rgb
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5'
+          mkdir -p "$RUNNER_TEMP/blender"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in \
+            'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+            'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then
+                mv "$artifact.partial" "$artifact"; accepted=1; break
+              fi
+              echo "Official download bytes did not match previously verified release; refusing extraction."
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
+          tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Build one fresh native, read back actual world and render all130
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/ci-public-principal/prepare_and_render_public_ci.py" --payload "$DOCS_PATH" --work "$RUNNER_TEMP/principal-fresh-full-ci" --output "$PWD/derived-video-output" --blender "$RUNNER_TEMP/blender/blender" --frames full
+      - name: Verify strict derived video and actual native proof allowlist
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" - <<'PY'
+          from pathlib import Path
+          import json,hashlib,os,subprocess
+          from fractions import Fraction
+          d=Path("derived-video-output")
+          expected={"Agent1-PRINCIPAL-CI-SCENE01-actual-lossless-RGB-master.mp4","Agent1-PRINCIPAL-CI-SCENE01-actual-whole-scene-silent.mp4","actual-public-reconstruction.json","actual-native-readback.json","actual-runner-frame-hashes.json","actual-full-render-receipt.json","README.txt"}
+          assert {x.name for x in d.iterdir()}==expected and all(x.is_file() and not x.is_symlink() for x in d.iterdir())
+          sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+          rec=json.loads((d/"actual-full-render-receipt.json").read_text())
+          assert rec["github_run_id"]==os.environ["GITHUB_RUN_ID"] and rec["github_workflow_commit"]==os.environ["GITHUB_SHA"] and rec["source_QA_pending"] is True
+          assert rec["actual_frame_count"]==130
+          m=json.loads((d/"actual-runner-frame-hashes.json").read_text())
+          assert rec["frame_manifest_sha256"]==sha(d/"actual-runner-frame-hashes.json")
+          assert m["not_source_QA_pass"] and m["separate_lineage_do_not_mix"]
+          assert m["actual_reconstructed_native_sha256"]==rec["actual_native_sha256"] and m["cloud_native_reference_sha256"]!=rec["actual_native_sha256"]
+          assert [x["ordinal"] for x in m["actual_frames"]]==list(range(130))
+          assert [x["source_pts_numeric"] for x in m["actual_frames"]]==[f*256 for f in range(130)]
+          assert rec["actual_native_readback_sha256"]==sha(d/"actual-native-readback.json")
+          for key,proofkey in (("actual_lossless_master","actual_lossless_master_sha256"),("actual_compact_silent_preview","actual_compact_preview_sha256")):
+              md=m[key];p=d/md["name"];assert sha(p)==md["sha256"]==rec[proofkey]
+              q=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_frames","-of","json",str(p)],text=True))
+              assert len(q["streams"])==1 and q["streams"][0]["codec_type"]=="video" and Fraction(q["streams"][0]["avg_frame_rate"])==60 and (q["streams"][0]["width"],q["streams"][0]["height"])==(360,640)
+              pts=[int(f["pts"]) for f in q["frames"]];tb=Fraction(q["streams"][0]["time_base"])
+              assert [(x-pts[0])*tb for x in pts]==[Fraction(i,60) for i in range(130)]
+          master=d/m["actual_lossless_master"]["name"]
+          lines=subprocess.check_output(["ffmpeg","-v","error","-threads","2","-noautorotate","-i",str(master),"-map","0:v:0","-an","-fps_mode","passthrough","-pix_fmt","rgb24","-c:v","rawvideo","-threads","2","-f","framehash","-hash","sha256","-"],text=True).splitlines()
+          assert [x.split(",")[-1].strip() for x in lines if x and not x.startswith("#")]==[x["actual_render_decoded_rgb_sha256"] for x in m["actual_frames"]]
+          proof={"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"commit":os.environ["GITHUB_SHA"],"manifest_sha256":"e0d0dafc177656da8e298d1db704c20d3b53fd6b46fb338d5ec959889f22d826","actual_native_sha256":rec["actual_native_sha256"],"actual_output_sha256":{n:sha(d/n) for n in expected},"actual_full_lossless_decoded_rgb_verified":True,"source_visual_qa_pending":True,"same_cloud_native_binary_claim":False,"no_raw_source_native_or_rig_upload":True}
+          (d/"actual-runner-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
+          print("ACTUAL GITHUB FULL130 UNIFORM PRINCIPAL CANDIDATE",rec["actual_native_sha256"],rec["actual_compact_preview_sha256"])
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: PRINCIPAL-actual-GitHub-full130-derived-video
+          path: derived-video-output/
+          if-no-files-found: error
+          retention-days: 3
