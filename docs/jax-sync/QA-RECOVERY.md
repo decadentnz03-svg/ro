@@ -11,3 +11,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** SUPERHERO R3 native cast review đã có QA5 + root PASS cả 16/16 role; global preflight/scene authorization vẫn pending ở mốc R3. Xem LATEST, không tự coi là scene PASS.
 
 **Subsequent actual checkpoint:** FIRSTWORD cast + global preflight dual QA5/root PASS, official global gate passed; QA5 approved current exact source context/spec, whole-scene scope authorization still pending at this checkpoint, no native scene START.
+
+**Subsequent actual checkpoint:** PRINCIPAL R3 native cast actual 18 variants QA5 + root dual PASS; source phase IDs stable, global preflight/whole-scene authorization pending ở mốc này, không scene START.
