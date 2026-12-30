@@ -1,0 +1,49 @@
+{
+  "source_sha256": "1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133",
+  "policy": "Source large town/building/scenery/basic furniture self-authored, no generic imported city or sofa; only distinctive small source props search free licensed first; author only if unavailable. Source cash CC0 actual downloaded; no future source guess when detailed scene spec not yet prepared. No publish source or private native rig. T1 unchanged.",
+  "asset_registry": [
+    {
+      "id": "SH-PLAZA",
+      "kind": "environment_large",
+      "planned_not_built": true,
+      "recipe": "Source f0–101 civic plaza with terracotta ring and pale paving, low stage/glass building, bricks/books store, shop fronts, direction/shadows and source paper, build native geometries from actual references. No generic online city. All native placement frozen per scene where source requires."
+    },
+    {
+      "id": "SH-DISPLAY",
+      "kind": "other",
+      "planned_not_built": true,
+      "recipe": "Physical raised native linked Hero head from approved cast with source Misc130 and real cast shadow, gold native Statue139 same scale/position, yellow rectangular board 2D OUR HERO and caption separate, no expression geometry."
+    },
+    {
+      "id": "SH-PLACARDS",
+      "kind": "other",
+      "planned_not_built": true,
+      "recipe": "Source ordinary rectangular cut paper fans sign words with simple native mesh and native grip or source occlusion. Confetti actual physical keyed flat colored paper; source phase f38–47 white crossing then green, no invented gestures."
+    },
+    {
+      "id": "SH-PIANO",
+      "kind": "basic_furniture",
+      "planned_not_built": true,
+      "recipe": "Large source black grand piano self-build native rounded case, raised lid, three sturdy legs; source f77 true cast precursor shadow, f78 airborne and f79 safe support behind Hero. Source dust physical geometry and actual detached fragments only. Each named evaluated mesh support checked, including tiny fragments f101; no physical collision with native Hero or invented strike."
+    },
+    {
+      "id": "SH-CASH",
+      "kind": "special_small",
+      "actual_download": {
+        "path": "preflight/props/banknote-stack-v1-lod0.glb",
+        "sha256": "e18717706f657f93f28d0be374c333168e04ae4c4e8bd5e68b944e2196d4874f"
+      },
+      "license_proof": {
+        "path": "preflight/props/banknote-license-and-provenance.json",
+        "sha256": "8dea9b2e67a7ae8542f5952f516161e2ebc211ce89504460a3951d41c1cc43a4"
+      },
+      "recipe": "Actual pinned CC0 free six bundle GLB; isolate one donor component, match original thin yellow-banded bundle. f85 edge, f86–87 crop, f88–92 trajectory, first actual native hand contact f93 and held f94–101; no cash invented before cause."
+    },
+    {
+      "id": "SH-CAPTION",
+      "kind": "other",
+      "planned_not_built": true,
+      "recipe": "Faithful visible text only from original shot source exact ordinal; use native offline title and white/black outline readable phone. No source audio or protected music."
+    }
+  ]
+}
