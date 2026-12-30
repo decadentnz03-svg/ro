@@ -1,0 +1,60 @@
+name: JAX public runner capability probe (T1 only)
+on:
+  push:
+    branches: [jax/github-render-probe]
+    paths:
+      - '.github/workflows/jax-github-render-probe.yml'
+      - 'render-probe/**'
+permissions:
+  contents: read
+concurrency:
+  group: jax-public-t1-runner-probe
+  cancel-in-progress: false
+jobs:
+  render-public-t1-one-frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            maps/T1-original
+            render-probe
+      - name: Verify exact already-public T1 native scene
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/github-render-probe'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo '67e4d38004c58212c52f0a462712dbf6d6ef028e54e1d714bc166599c0d20f19  maps/T1-original/T1-town-houses.blend' | sha256sum -c -
+          test "$(stat -c%s maps/T1-original/T1-town-houses.blend)" = 33676308
+      - name: Prepare official Blender 4.3.2
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6
+          mkdir -p "$RUNNER_TEMP/blender" probe-output
+          curl -fL --retry 2 --proto '=https' 'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' -o "$RUNNER_TEMP/blender.tar.xz"
+          sha256sum "$RUNNER_TEMP/blender.tar.xz" > probe-output/blender-download-sha256.txt
+          tar -xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Real single native frame, not an episode
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/blender/blender" --disable-autoexec -b maps/T1-original/T1-town-houses.blend -t 2 --python-exit-code 89 --python render-probe/probe.py -- "$PWD/probe-output" 2>&1 | tee probe-output/blender.log
+          test -s probe-output/t1-probe.png
+          test -s probe-output/receipt.json
+          sha256sum probe-output/t1-probe.png
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public-T1-native-one-frame-probe
+          path: probe-output/
+          if-no-files-found: error
+          retention-days: 3
