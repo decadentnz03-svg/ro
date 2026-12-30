@@ -19,13 +19,13 @@ jobs:
       OMP_NUM_THREADS: '2'
       OPENBLAS_NUM_THREADS: '2'
       MKL_NUM_THREADS: '2'
-      DOCS_PATH: 'docs/jax-sync/episodes/PRINCIPAL/checkpoints/56279ed0a5468a62d7b67af568c1f958383705c3d25abcb8753c2ae5d1dc6121'
+      DOCS_PATH: 'docs/jax-sync/episodes/PRINCIPAL/checkpoints/68f9c72aebb4a67175dd31c74044d0b93802efd53d15d3f95f2f81bd3fa0ef20'
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
           sparse-checkout: |
-            docs/jax-sync/episodes/PRINCIPAL/checkpoints/56279ed0a5468a62d7b67af568c1f958383705c3d25abcb8753c2ae5d1dc6121
+            docs/jax-sync/episodes/PRINCIPAL/checkpoints/68f9c72aebb4a67175dd31c74044d0b93802efd53d15d3f95f2f81bd3fa0ef20
       - name: Verify pinned public numeric-only recipe and its exact manifest
         shell: bash
         run: |
@@ -33,7 +33,7 @@ jobs:
           test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
           test "$GITHUB_REF" = 'refs/heads/jax/principal-github-render-probe'
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          echo "201f9aeae1d146127043bcf7884a6f8dd777d248fa85390ce846c8797c43ff4c  $DOCS_PATH/manifest.json" | sha256sum -c -
+          echo "5e6f9f2dd62dbab28de5bbed8df5eea141abe05fb1a53fc3f17f513bccbcb956  $DOCS_PATH/manifest.json" | sha256sum -c -
           python3 - <<'PY'
           import json,hashlib,os
           from pathlib import Path
