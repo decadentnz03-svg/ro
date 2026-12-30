@@ -1,0 +1,2004 @@
+{
+  "native_blend_sha256": "deeb4186e0509b07bb0bff588f9ef2a1a74ce2693a86c4ce33bbcd58d5283f26",
+  "native_blend_bytes": 9185071,
+  "role_order": [
+    "Hero",
+    "BlondeFan",
+    "BrunetteFan",
+    "BlueFan",
+    "WhiteFan",
+    "CapeKid",
+    "Robber",
+    "Police",
+    "Driver",
+    "Girl",
+    "Anchor",
+    "Mom",
+    "General",
+    "AlienPilot",
+    "AlienMom",
+    "Statue"
+  ],
+  "exact_binder_source": "repo/lab/v2/face.py",
+  "binder_sha256": "1cb2a086a9da5d540cb1b9e146ef863c13db8f50d03cb9471c13d791f8afa2b1",
+  "native_source_body_mesh_sha256": "ad3208ce41c21d042b13e917b6f7557e339c2986d89a0075d32d0b59f5cf6edf",
+  "original_misc_uv_slopes": [
+    0.8259113034965186,
+    0.8300135198888013
+  ],
+  "packed_misc_images": [
+    {
+      "name": "AlienMom Misc 132",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "AlienPilot Misc 5",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Anchor Misc 44",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "BlondeFan Misc 78",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "BlueFan Misc 52",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "BrunetteFan Misc 59",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "CapeKid Misc 52",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Driver Misc 47",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "General Misc 92",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Girl Misc 102",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Hero Misc 130",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Hero Misc 139",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Hero Misc 16",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Mom Misc 75",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Police Misc 47",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Robber Misc 132",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "Statue Misc 139",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "WhiteFan Misc 17",
+      "packed": true,
+      "size": [
+        384,
+        384
+      ]
+    }
+  ],
+  "roles": {
+    "Hero": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Hero Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "Hero Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Hero Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Hero Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Hero Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Hero Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "Hero Misc 130",
+      "source_anchor_ordinals": [
+        15,
+        55,
+        85,
+        95
+      ],
+      "texture_id": 130
+    },
+    "BlondeFan": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlondeFan Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "BlondeFan Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlondeFan Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlondeFan Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlondeFan Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlondeFan Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "BlondeFan Misc 78",
+      "source_anchor_ordinals": [
+        0,
+        15,
+        375,
+        385
+      ],
+      "texture_id": 78
+    },
+    "BrunetteFan": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BrunetteFan Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "BrunetteFan Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BrunetteFan Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BrunetteFan Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BrunetteFan Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BrunetteFan Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "BrunetteFan Misc 59",
+      "source_anchor_ordinals": [
+        0,
+        205,
+        680
+      ],
+      "texture_id": 59
+    },
+    "BlueFan": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlueFan Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "BlueFan Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlueFan Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlueFan Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlueFan Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "BlueFan Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "BlueFan Misc 52",
+      "source_anchor_ordinals": [
+        0,
+        225,
+        237,
+        398
+      ],
+      "texture_id": 52
+    },
+    "WhiteFan": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "WhiteFan Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "WhiteFan Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "WhiteFan Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "WhiteFan Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "WhiteFan Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "WhiteFan Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "WhiteFan Misc 17",
+      "source_anchor_ordinals": [
+        0,
+        250,
+        375,
+        398
+      ],
+      "texture_id": 17
+    },
+    "CapeKid": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "CapeKid Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "CapeKid Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "CapeKid Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "CapeKid Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "CapeKid Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "CapeKid Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "CapeKid Misc 52",
+      "source_anchor_ordinals": [
+        398,
+        415,
+        425,
+        495
+      ],
+      "texture_id": 52
+    },
+    "Robber": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Robber Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "Robber Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Robber Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Robber Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Robber Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Robber Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "Robber Misc 132",
+      "source_anchor_ordinals": [
+        102,
+        110,
+        183,
+        190
+      ],
+      "texture_id": 132
+    },
+    "Police": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Police Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "Police Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Police Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Police Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Police Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Police Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "Police Misc 47",
+      "source_anchor_ordinals": [
+        183,
+        190,
+        205
+      ],
+      "texture_id": 47
+    },
+    "Driver": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Driver Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "Driver Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Driver Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Driver Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Driver Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Driver Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "Driver Misc 47",
+      "source_anchor_ordinals": [
+        666,
+        670
+      ],
+      "texture_id": 47
+    },
+    "Girl": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Girl Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "Girl Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Girl Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Girl Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Girl Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Girl Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "Girl Misc 102",
+      "source_anchor_ordinals": [
+        600,
+        607,
+        622,
+        640
+      ],
+      "texture_id": 102
+    },
+    "Anchor": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Anchor Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "Anchor Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Anchor Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Anchor Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Anchor Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Anchor Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "Anchor Misc 44",
+      "source_anchor_ordinals": [
+        808,
+        817
+      ],
+      "texture_id": 44
+    },
+    "Mom": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Mom Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "Mom Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Mom Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Mom Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Mom Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Mom Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "Mom Misc 75",
+      "source_anchor_ordinals": [
+        856,
+        870
+      ],
+      "texture_id": 75
+    },
+    "General": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "General Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "General Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "General Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "General Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "General Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "General Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "General Misc 92",
+      "source_anchor_ordinals": [
+        967,
+        990
+      ],
+      "texture_id": 92
+    },
+    "AlienPilot": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienPilot Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "AlienPilot Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienPilot Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienPilot Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienPilot Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienPilot Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "AlienPilot Misc 5",
+      "source_anchor_ordinals": [
+        1297,
+        1310,
+        1324
+      ],
+      "texture_id": 5
+    },
+    "AlienMom": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienMom Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "AlienMom Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienMom Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienMom Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienMom Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "AlienMom Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "AlienMom Misc 132",
+      "source_anchor_ordinals": [
+        1336,
+        1350
+      ],
+      "texture_id": 132
+    },
+    "Statue": {
+      "rig_equivalent": true,
+      "body_parts": {
+        "Torso": {
+          "sha256": "25b93bdcb2e0230d861c47d32d773742aec79b330951401173772b48addeb629",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Statue Torso",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Head": {
+          "sha256": "5a522d561ada90f79e19499236db09092d17842c862c24933971b57e74071690",
+          "vertices": 517,
+          "faces": 846,
+          "joint": "Statue Head",
+          "native": true,
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "Left Arm": {
+          "sha256": "06dfe98f9598f00e42d96f0fce489d68aa52cbca176b18788563f25f65f695f6",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Statue Left Arm",
+          "native": true,
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Right Arm": {
+          "sha256": "d99a5e22a1c3438195490989287c9389c866e7d5ec453ca07a3151b63250a120",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Statue Right Arm",
+          "native": true,
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "part_origin": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "Left Leg": {
+          "sha256": "0031f3a1288b126b2a189f550a147de03bd5af261ea3f7a22191190e6c5e2163",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Statue Left Leg",
+          "native": true,
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "Right Leg": {
+          "sha256": "ac35b4932090bb67519f55366b365f1c6c06ac305f39b282715691403cd7acba",
+          "vertices": 42,
+          "faces": 44,
+          "joint": "Statue Right Leg",
+          "native": true,
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "part_origin": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      },
+      "active_native_misc": "Statue Misc 139",
+      "source_anchor_ordinals": [
+        0,
+        29,
+        41
+      ],
+      "texture_id": 139
+    }
+  },
+  "not_scene_build": true
+}

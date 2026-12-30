@@ -89,3 +89,7 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Post-reset recovery:** FIRSTWORD exact E native/R2/private source/actual signed START and 93 existing rendered frames/receipts restored and byte-verified against prior manifest; 170/170 direct signed file references valid; source context 264 and 22 anchors verified. Bounded render resumes. Exact private Brother wardrobe print remains a necessary dependency, no public-only GitHub reconstruction substitution.
 
 **Post-reset recovery:** SUPERHERO exact private original source/context and current public R5c recipe restored and verified. Private remote-candidate ingestion, same-time source comparison/normalized phase evidence code archived as ordinary text. Active original R5c full GitHub job unchanged; no output/approval until actual run produces and independent source QA reviews.
+
+**WHOLEHOUSE F4 actual native correction checkpoint:** F4 current native saved/private backup; source-driven material/physical correction and actual all369 native telemetry ordinary-text proof plus authored numeric replay, independent source visual affected anchors pending. Root authorized ONLY fresh actual hosted technical f253 and f310 on same temporary native; no full369 dispatch or scene PASS. Older F2/F3 probes were not dispatched.
+
+**SUPERHERO private remote evidence preparation:** stronger actual phase-actor and cut companion packaging helper archived as ordinary text; no current GH recipe or source footage changed. Actual full GitHub job remains pending.
