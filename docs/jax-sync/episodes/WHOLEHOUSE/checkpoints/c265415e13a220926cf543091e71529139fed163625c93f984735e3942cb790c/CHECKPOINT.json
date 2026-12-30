@@ -1,0 +1,72 @@
+{
+  "schema": "jax-docs-checkpoint/1",
+  "episode": "WHOLEHOUSE",
+  "checkpoint_id": "c265415e13a220926cf543091e71529139fed163625c93f984735e3942cb790c",
+  "created_utc": "2026-12-30T11:42:58.805848+00:00",
+  "producer_manifest": "inventory.json",
+  "producer_manifest_sha256": "8678e0a9da8b9ac48306b159afc264767a1c8e23fbf3b457668ea0c4a23b2ff4",
+  "payload_file_count": 15,
+  "payload_bytes": 114146,
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "cbb26f61210e3a2453fd445444faab46e7fc2f380595d49ac474c8af10006f21",
+      "bytes": 925
+    },
+    "README.md": {
+      "sha256": "92910da7b52828b7df3a35fbe2de8516b5a4127566d480636d3784f11a5567d1",
+      "bytes": 3157
+    },
+    "inventory.json": {
+      "sha256": "8678e0a9da8b9ac48306b159afc264767a1c8e23fbf3b457668ea0c4a23b2ff4",
+      "bytes": 2458
+    },
+    "qa-recovery-and-approval-status.json": {
+      "sha256": "0dd15b63fa845d3db3c3616cb4efe0d47d2357587f5ca724424f52f497c685a2",
+      "bytes": 2007
+    },
+    "scene01-source-action-spec.json": {
+      "sha256": "6696ef4650d50b12fa55ae071667ebd2c28b433e72857215aff22d6d76d22bd5",
+      "bytes": 32023
+    },
+    "scripts/build_source_wardrobe.py": {
+      "sha256": "e3634f4cdcf91ea8b9fd7c0140b80bbea5a9a934b54d060e18cacf67d1b10d10",
+      "bytes": 2160
+    },
+    "scripts/fix_static_hair.py": {
+      "sha256": "0e1889cf32657cc31272b201bfe39f89973d48318595eeba9996f3df4d323006",
+      "bytes": 4168
+    },
+    "scripts/prepare_native_cast.py": {
+      "sha256": "2a462bdd5221e5c3f946cfe74b56f0aa7fed83241f5fcd175ba63811debd6200",
+      "bytes": 13867
+    },
+    "scripts/prepare_source_asset_library.py": {
+      "sha256": "002a9389d09d9f81b1ed2afd3131cf6950c14b422d802847b25c2645bc493ecd",
+      "bytes": 17319
+    },
+    "scripts/recover_source_context.py": {
+      "sha256": "091bf85767608aeda00c782b3cce0393207ac0cc2997ffa41aefd415c8b76630",
+      "bytes": 7119
+    },
+    "scripts/render_native_cast_reopen.py": {
+      "sha256": "9fc21c5f2c814684ccfdfb4aa65f1890bc31557ab3f7bbd6af04c37c42f77052",
+      "bytes": 3392
+    },
+    "scripts/source_visible_motion.py": {
+      "sha256": "c698e3c4c050fef2e362f7a12d54a3c72b3784e3ca8b369bb62d28518d9f1605",
+      "bytes": 9286
+    },
+    "source-asset-provenance.json": {
+      "sha256": "4c30827a968391c4b25a2e34e2ad1ab83a8966cdd66aedca61760e6523794384",
+      "bytes": 3052
+    },
+    "source-semantic-partition.json": {
+      "sha256": "01f08c0506833381795207c7cdc31ff3e3f0b2adbe9a095a52dbaf9be5be82f6",
+      "bytes": 8124
+    },
+    "stable-cast-registry.json": {
+      "sha256": "69e7a73e3358d925b8ebc3a990524cffbe5f7bd76cbd4df9ebb4415ef76f5cad",
+      "bytes": 5089
+    }
+  }
+}

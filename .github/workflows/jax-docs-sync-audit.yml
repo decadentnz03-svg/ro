@@ -1,0 +1,20 @@
+name: JAX docs-only checkpoint audit
+on:
+  push:
+    branches: [jax/docs-sync]
+    paths: ['docs/jax-sync/**', '.github/workflows/jax-docs-sync-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/jax-sync
+      - name: Verify document manifests and reject private/binary payloads
+        run: python3 docs/jax-sync/tools/checkpoint_sync.py audit --root docs/jax-sync
+      - name: Validate fail-closed sync entry point
+        run: python3 -m unittest discover -s docs/jax-sync/tools -p 'test_*.py'

@@ -1,0 +1,61 @@
+{
+  "canonical_T1": {
+    "public_repo": "https://github.com/decadentnz03-svg/ro/tree/ece786593e9c23d2058b876886e3035637c97817/maps/T1-original",
+    "native_sha256": "67e4d38004c58212c52f0a462712dbf6d6ef028e54e1d714bc166599c0d20f19",
+    "rule": "Never modify or replace canonical T1. Separate authored scene copy/additions only."
+  },
+  "original_native_project": "https://github.com/18032010thanh-stack/jaxstory/tree/80a4d152e7f34c38513b5b0d8279552b41dc468f",
+  "license_rule": "Distinctive small props from actual free licensed source, search first; large environment and basic sofa/chair/table authored according to source; no arbitrary asset clutter. Raw downloaded mesh and source rig excluded from public sync.",
+  "licensed_small_props": {
+    "W-BOX": {
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "actual_CDN_files_verified_SHA256": [
+        {
+          "name": "cardboard_box_01_1k.gltf",
+          "sha256": "6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1"
+        },
+        {
+          "name": "cardboard_box_01_arm_1k.jpg",
+          "sha256": "5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b"
+        },
+        {
+          "name": "cardboard_box_01.bin",
+          "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b"
+        },
+        {
+          "name": "cardboard_box_01_diff_1k.jpg",
+          "sha256": "122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c"
+        },
+        {
+          "name": "cardboard_box_01_nor_gl_1k.jpg",
+          "sha256": "d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb"
+        }
+      ],
+      "status": "Actual licensed source files re-downloaded and verified, native source fit/visual acceptance later."
+    },
+    "W-PAN": {
+      "license": "CC0 1.0",
+      "author": "CreativeTrio",
+      "source_url": "https://poly.pizza/m/JeVqTzcwUT",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "actual_model_SHA256": "a1cd23d3ae128c3de59001f2098236095872ca04434e883802e589eb1d81b3de",
+      "status": "Actual licensed source files re-downloaded and verified, native source fit/visual acceptance later."
+    },
+    "W-EGG-FRIED": {
+      "license": "CC0 1.0",
+      "author": "Quaternius",
+      "source_url": "https://poly.pizza/m/NVrB2yd66v",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "actual_model_SHA256": "6eafcf7b79e0ed698dd51f77a98abf9231a3fe9553658dc20e428cac64a83413",
+      "status": "Actual licensed source files re-downloaded and verified, native source fit/visual acceptance later."
+    }
+  },
+  "authored_components": [
+    "source cyan/wood/sage detached hero home, real warm pane and navy entry",
+    "source lived-in basic sofa/rug/coffee table and wood floor",
+    "source basic kitchen island, marble, tiles and cooktop",
+    "source highway/curb/rail and independent pink native VFX"
+  ]
+}

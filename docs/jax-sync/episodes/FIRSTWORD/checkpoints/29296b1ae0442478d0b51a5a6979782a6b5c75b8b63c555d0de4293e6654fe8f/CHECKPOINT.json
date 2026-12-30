@@ -1,0 +1,76 @@
+{
+  "schema": "jax-docs-checkpoint/1",
+  "episode": "FIRSTWORD",
+  "checkpoint_id": "29296b1ae0442478d0b51a5a6979782a6b5c75b8b63c555d0de4293e6654fe8f",
+  "created_utc": "2026-12-30T11:44:37.444732+00:00",
+  "producer_manifest": "MANIFEST.sha256",
+  "producer_manifest_sha256": "36049bc09c839886d22cfbd2a3d8c7833286de09daca8eeda232ff6a3b98ad0b",
+  "payload_file_count": 16,
+  "payload_bytes": 99329,
+  "files": {
+    "MANIFEST.sha256": {
+      "sha256": "36049bc09c839886d22cfbd2a3d8c7833286de09daca8eeda232ff6a3b98ad0b",
+      "bytes": 1344
+    },
+    "QA-recovery-status.json": {
+      "sha256": "03f6264aa651101bf2168b96f38ee0ea6c26be6e023be9662a7a88481ea427b8",
+      "bytes": 3989
+    },
+    "README.md": {
+      "sha256": "5132665abdc4f5ca2eba60cfc5f33073fcd4d473240aa4dd7bf7e9e331e3e029",
+      "bytes": 2348
+    },
+    "SCENE01-action-spec.json": {
+      "sha256": "4a0bfaafd32e95b3c70a2dc5081165a5d2a8dd2915465f75e79e3a0b90a5472f",
+      "bytes": 27281
+    },
+    "SCENE01-source-camera-recovery-notes.json": {
+      "sha256": "dce0409e31f681e0dd83167e3246527740313c39665495d62247a2b6e4e40fff",
+      "bytes": 3519
+    },
+    "asset-provenance.json": {
+      "sha256": "fa5f39242783ec582ad0281c89edae23511e266a6f4ef6fb2e7ed8aa7c379dc1",
+      "bytes": 1675
+    },
+    "cast-native-contract.json": {
+      "sha256": "59c96985e5fa43ba68c6d0a6d07d141f40abf0f181b25bbdc3ca085aa5312b39",
+      "bytes": 4424
+    },
+    "scene-partition.json": {
+      "sha256": "13869b7da4e75145e1380cf172d424c759c8d803518c5470b406b59e5b254522",
+      "bytes": 8973
+    },
+    "scripts/README.md": {
+      "sha256": "f6baa477ab10f03923d938648e69e71a317f0a6e20348be84b537ad8629ecc3c",
+      "bytes": 672
+    },
+    "scripts/build_cast.py": {
+      "sha256": "8df417a74e11e67f71cd84d54e1728c60979667dae0edfe54422b8b68847ac99",
+      "bytes": 9321
+    },
+    "scripts/cast_config.json": {
+      "sha256": "ff100425be256cbfe3e7abdf04b25c7a9a5203d3903d27128858877108bedcf5",
+      "bytes": 2230
+    },
+    "scripts/fix_hair_R2.py": {
+      "sha256": "6f039299183d665b545947d772facd4115a01a41d53b8118443f6dd1a0c5ce70",
+      "bytes": 5252
+    },
+    "scripts/fresh_ledger.py": {
+      "sha256": "4a6cd8dc0e176666fb4851c646bf3fd4363cdf2e1d6c2bcaaea6cd024af14ef0",
+      "bytes": 9698
+    },
+    "scripts/prepare_source.py": {
+      "sha256": "01d78d1b2eee63986b20a09f82ea92defd0b06be26743a6d958c00919cf89b5d",
+      "bytes": 8288
+    },
+    "scripts/render_cast_R2.py": {
+      "sha256": "39c68beccee4a0f17e3561bcb5015f85088bdb1c554113a172aa761dc3580812",
+      "bytes": 4481
+    },
+    "scripts/wardrobe.py": {
+      "sha256": "16280bc14a6c66388583fe194ad4a915101322f2c755fd8334ce1aaae147d325",
+      "bytes": 5834
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# QA and cloud loss history
+Historical actual old lineage, not current approval:
+- Earlier legacy P01 corrected color and P02 approved in old workflow, superseded by owner source action correction and whole-scene policy.
+- Whole-scene global preflight basis 3372967cd221e028eea8e24748edda813d9e7cbe75d1bb3a3150c1147c8731ca, historical dual signature; scene01 spec 0c8003de9175bdf6a4c9de17346cfab45a255f6b8bb38261f1485c591629303a; historical whole scene BUILD auth ce4a95f4e9857c67b512cb17fc29f65de8811bd848bbff6b8b2f1b91013d371f. Historical actual START UTC 2026-12-30 10:41:31.255491, receipt digest 14468ff1e38d6a630eca3881871e9265b2b84ae56506f49e872b317ab0fc9ded. Old native files/ledger lost when cloud environment reset. No claim restored bytes, old approvals cannot authorize fresh build.
+- Prior C actual source/scene candidate had exact f79 release, blade visible, hair+blob-only flight. D corrected actual source near-horizontal arm f49–79, source clipper f100, local light. Only five actual D frame previews rendered before loss. Formal scene never passed.
+
+Current recovery lineage:
+- Exact original source verified, 2352 native PTS with 1/60 elapsed. 174 current scene and payoff exact source RGB, normal60 and slow15 muted clip pixel checks verified, 37 camera ranges, 10 semantic scenes.
+- R1 actual packed 18-cast checkpoint and front/profile/back, self-failure for nonface head render and source hair mismatch. R2 current packed cast actual native re-open 18 and three witness angles, matching-skin fix and source-specific hair variants, fresh independent QA pending.
+- Prop-only native checkpoint actual 12 clipper meshes including 8 teeth, gum three mesh lobes plus one 5-point tapered curve. Actual contact/trajectory only verified after scene BUILD. Private checkpoints saved. Current SCENE01 AUTH/START NOT YET ISSUED. Never stamp old receipt or use prior approved as current.
+- After current source+cast+asset proof, QA5 then root formal exact global source/cast preflight, current scene source spec/prerequisite, whole-scene BUILD scope and actual START, native private checkpoint before rendering. All 130 current actual frames source comparisons, action/contact and source ordinal PTS, motion normal and slow, every internal cut, repair all material issues, QA5 then root exact scene gate. No Scene02 until Scene01 genuinely passed.
