@@ -27,3 +27,9 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** FIRSTWORD A native packing precheck blocked. B packed ten native states and seven source/native render anchors, with producer self-review FAIL and documented reasons. C corrective authoring in progress. B was not accepted; no scene release. Private media and native checkpoints remain outside public docs.
 
 **Subsequent actual checkpoint:** WHOLEHOUSE current native cast, global preflight and exact whole Scene 1 scope approved by QA5 and root; authentic Scene 1 START 12:03:08.436227 UTC. Source camera fit and physical world target analysis and authoring code recorded; current native scene authoring underway. No newly saved production-native render or scene PASS.
+
+**Subsequent actual checkpoint:** WHOLEHOUSE A native authored and saved, true world support measured. Secondary source lift/carry action did not pass producer review before render. B source-driven physical repair planned using existing rig joints; B not yet saved or rendered at this checkpoint. No scene PASS.
+
+**Subsequent actual checkpoint:** PRINCIPAL R1 nine actual render anchors failed visual review; eight issues recorded. R2b nine actual anchors reviewed, still not acceptable. R3 targeted correction script prepared, not represented as executed; no scene PASS.
+
+**Subsequent actual checkpoint:** SUPERHERO R4 actual native save and R2 partial-render defect log archived, original Misc orphan issue correction recorded. R4 render pending; no formal issue closure or scene PASS. Native and source media remain private.
