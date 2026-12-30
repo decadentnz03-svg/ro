@@ -33,3 +33,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** PRINCIPAL R1 nine actual render anchors failed visual review; eight issues recorded. R2b nine actual anchors reviewed, still not acceptable. R3 targeted correction script prepared, not represented as executed; no scene PASS.
 
 **Subsequent actual checkpoint:** SUPERHERO R4 actual native save and R2 partial-render defect log archived, original Misc orphan issue correction recorded. R4 render pending; no formal issue closure or scene PASS. Native and source media remain private.
+
+**Subsequent actual checkpoint:** FIRSTWORD C rendered nine same-source/native anchor comparisons and failed producer self-review. Low camera and source ground placement improved; house vertical alignment, seat, Mom framing and glare still failed. D focused physical source correction underway; no new scene release.

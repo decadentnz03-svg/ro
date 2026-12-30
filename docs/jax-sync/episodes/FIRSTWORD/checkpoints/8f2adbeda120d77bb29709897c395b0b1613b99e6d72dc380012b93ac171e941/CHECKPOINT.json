@@ -1,0 +1,116 @@
+{
+  "schema": "jax-docs-checkpoint/1",
+  "episode": "FIRSTWORD",
+  "checkpoint_id": "8f2adbeda120d77bb29709897c395b0b1613b99e6d72dc380012b93ac171e941",
+  "created_utc": "2026-12-30T12:21:01.554753+00:00",
+  "producer_manifest": "MANIFEST.sha256",
+  "producer_manifest_sha256": "e2b9636dc4ef14fbe76072aad74489fbaa9b90286a77f0a10dc46b30b0b3f7b3",
+  "payload_file_count": 26,
+  "payload_bytes": 265912,
+  "files": {
+    "MANIFEST.sha256": {
+      "sha256": "e2b9636dc4ef14fbe76072aad74489fbaa9b90286a77f0a10dc46b30b0b3f7b3",
+      "bytes": 2280
+    },
+    "QA-recovery-status.json": {
+      "sha256": "2559dc2beeb81e71c5f755545e92eff9a1fef61bf041a7371630cdc7e1cd446d",
+      "bytes": 7502
+    },
+    "README.md": {
+      "sha256": "a5c1a6e4c3309288b441d967cfbac476134a4715ee5ddaee33352c6eae0205f1",
+      "bytes": 4435
+    },
+    "SCENE01-action-spec.json": {
+      "sha256": "4a0bfaafd32e95b3c70a2dc5081165a5d2a8dd2915465f75e79e3a0b90a5472f",
+      "bytes": 27281
+    },
+    "SCENE01-source-bubble-bounds.json": {
+      "sha256": "38881017c3525073cf9e7474aba9b0d0bc504b43f566550035aa963f055ad830",
+      "bytes": 26942
+    },
+    "SCENE01-source-camera-recovery-notes.json": {
+      "sha256": "dce0409e31f681e0dd83167e3246527740313c39665495d62247a2b6e4e40fff",
+      "bytes": 3519
+    },
+    "asset-provenance.json": {
+      "sha256": "fa5f39242783ec582ad0281c89edae23511e266a6f4ef6fb2e7ed8aa7c379dc1",
+      "bytes": 1675
+    },
+    "cast-native-contract.json": {
+      "sha256": "59c96985e5fa43ba68c6d0a6d07d141f40abf0f181b25bbdc3ca085aa5312b39",
+      "bytes": 4424
+    },
+    "scene-partition.json": {
+      "sha256": "13869b7da4e75145e1380cf172d424c759c8d803518c5470b406b59e5b254522",
+      "bytes": 8973
+    },
+    "scripts/README.md": {
+      "sha256": "f6baa477ab10f03923d938648e69e71a317f0a6e20348be84b537ad8629ecc3c",
+      "bytes": 672
+    },
+    "scripts/audit_scene1_native.py": {
+      "sha256": "e4162379958acf6d29d66032b29edecb9bb9dea6a89a986e6eb745f6b652abe0",
+      "bytes": 7928
+    },
+    "scripts/build_cast.py": {
+      "sha256": "8df417a74e11e67f71cd84d54e1728c60979667dae0edfe54422b8b68847ac99",
+      "bytes": 9321
+    },
+    "scripts/build_scene1.py": {
+      "sha256": "ad748228055236ab271eb224f272feda2746d188b3cf22265be890b26a123f7a",
+      "bytes": 34130
+    },
+    "scripts/build_scene1_C.py": {
+      "sha256": "2ea1c8a832b9c4fb8515bc8aa9a6a680544d5630d4d4f92c142b4b41809fc1a6",
+      "bytes": 37237
+    },
+    "scripts/build_scene1_D.py": {
+      "sha256": "7b0869d42d4ee94a2a6dcc4dfbbf18e9ccefc3e2ecf693550202de3198503660",
+      "bytes": 38167
+    },
+    "scripts/cast_config.json": {
+      "sha256": "ff100425be256cbfe3e7abdf04b25c7a9a5203d3903d27128858877108bedcf5",
+      "bytes": 2230
+    },
+    "scripts/composite_scene1.py": {
+      "sha256": "45cbdfd8f585ee3f0d0e292f2ad0448505fa69af526252856ca55b6ee4ef3ec3",
+      "bytes": 3195
+    },
+    "scripts/fix_hair_R2.py": {
+      "sha256": "6f039299183d665b545947d772facd4115a01a41d53b8118443f6dd1a0c5ce70",
+      "bytes": 5252
+    },
+    "scripts/fix_scene_misc_B.py": {
+      "sha256": "6fac5bd17b04f026063786f4d3119131ac9404d16e1cb71d6763a949e5cc510b",
+      "bytes": 4406
+    },
+    "scripts/fresh_ledger.py": {
+      "sha256": "4a6cd8dc0e176666fb4851c646bf3fd4363cdf2e1d6c2bcaaea6cd024af14ef0",
+      "bytes": 9698
+    },
+    "scripts/prepare_scene_scope.py": {
+      "sha256": "9faa3bcaed644197713114e1a86666d76df41520ea732bc467b396e34811da92",
+      "bytes": 4634
+    },
+    "scripts/prepare_source.py": {
+      "sha256": "01d78d1b2eee63986b20a09f82ea92defd0b06be26743a6d958c00919cf89b5d",
+      "bytes": 8288
+    },
+    "scripts/render_cast_R2.py": {
+      "sha256": "39c68beccee4a0f17e3561bcb5015f85088bdb1c554113a172aa761dc3580812",
+      "bytes": 4481
+    },
+    "scripts/render_scene1.py": {
+      "sha256": "5db43564f5bc0e865e14fb0e5c5304388bcb9175a7bfd190bbb839191849f5c6",
+      "bytes": 2319
+    },
+    "scripts/start_scene.py": {
+      "sha256": "2b78ce747a054690d521fe2e93422466396b7c0d70d8045610deeb1c18d7213b",
+      "bytes": 1089
+    },
+    "scripts/wardrobe.py": {
+      "sha256": "16280bc14a6c66388583fe194ad4a915101322f2c755fd8334ce1aaae147d325",
+      "bytes": 5834
+    }
+  }
+}
