@@ -93,3 +93,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **WHOLEHOUSE F4 actual native correction checkpoint:** F4 current native saved/private backup; source-driven material/physical correction and actual all369 native telemetry ordinary-text proof plus authored numeric replay, independent source visual affected anchors pending. Root authorized ONLY fresh actual hosted technical f253 and f310 on same temporary native; no full369 dispatch or scene PASS. Older F2/F3 probes were not dispatched.
 
 **SUPERHERO private remote evidence preparation:** stronger actual phase-actor and cut companion packaging helper archived as ordinary text; no current GH recipe or source footage changed. Actual full GitHub job remains pending.
+
+**FIRSTWORD actual 109/252 checkpoint:** current same native E verified frames and private durable backups; exact source media container refreshed under official source-only repin, all264 decoded original RGB equal, prior actual START immutable, fresh independently authorized source-scope recovery START documented. Continued missing-only native render. No full scene release.
