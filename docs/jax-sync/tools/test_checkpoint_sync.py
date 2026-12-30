@@ -33,6 +33,9 @@ class Tests(unittest.TestCase):
         for rel,data in values:
             with self.subTest(rel=rel),self.assertRaises(Blocked):inspect_bytes(rel,data)
         with self.assertRaises(Blocked):inspect_bytes("../escape.md",b"test")
+    def test_exact_reviewed_asset_creator_domain(self):
+        inspect_bytes("license.md",b"https://kenney-assets.itch.io/food-kit")
+        with self.assertRaises(Blocked):inspect_bytes("license.md",b"https://unknown-creator.itch.io/asset")
     def test_symlink_rejected(self):
         (self.stage/"symlink.md").symlink_to(self.stage/"README.md")
         with self.assertRaisesRegex(Blocked,"symlink rejected"):prepare(self.stage,"PRINCIPAL")

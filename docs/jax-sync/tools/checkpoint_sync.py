@@ -23,7 +23,7 @@ PUBLIC_HOSTS={
     "github.com","raw.githubusercontent.com","api.github.com",
     "creativecommons.org","www.creativecommons.org","poly.pizza","polyhaven.com","ambientcg.com",
     "sketchfab.com","www.sketchfab.com","free3d.com","cults3d.com","www.cadcrowd.com","www.meshy.ai","tevy.dev","mint.gg",
-    "quaternius.com","www.quaternius.com","kenney.nl","www.kenney.nl","blender.org","docs.blender.org",
+    "quaternius.com","www.quaternius.com","kenney.nl","www.kenney.nl","kenney-assets.itch.io","blender.org","docs.blender.org",
     "ffmpeg.org","www.blender.org","www.polyhaven.com","www.ambientcg.com",
 }
 PATTERNS={

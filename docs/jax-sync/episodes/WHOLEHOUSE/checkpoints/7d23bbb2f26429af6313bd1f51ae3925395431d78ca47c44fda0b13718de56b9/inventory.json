@@ -1,0 +1,90 @@
+{
+  "scope": "Public safe text/code only; no raw source frames/video, library IDs, private paths, restricted native/rig/model binaries or secrets.",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "6083d160d575eac3e90ec19b5e133b581c38439850a4812420be98e414e99691",
+      "bytes": 1652
+    },
+    {
+      "path": "README.md",
+      "sha256": "92910da7b52828b7df3a35fbe2de8516b5a4127566d480636d3784f11a5567d1",
+      "bytes": 3157
+    },
+    {
+      "path": "qa-recovery-and-approval-status.json",
+      "sha256": "f885e0135a348fa0d1386bfbf2f116d3ae6ed3139b5244253301d43df2c1c73b",
+      "bytes": 2575
+    },
+    {
+      "path": "scene01-source-action-spec.json",
+      "sha256": "6696ef4650d50b12fa55ae071667ebd2c28b433e72857215aff22d6d76d22bd5",
+      "bytes": 32023
+    },
+    {
+      "path": "scripts/build_source_wardrobe.py",
+      "sha256": "e3634f4cdcf91ea8b9fd7c0140b80bbea5a9a934b54d060e18cacf67d1b10d10",
+      "bytes": 2160
+    },
+    {
+      "path": "scripts/correct_native_existing_uv.py",
+      "sha256": "7b7a0fffe2b5e3e9bd51e3cb34a6c50fb13089bc0bfd31b357e17564df555bac",
+      "bytes": 1699
+    },
+    {
+      "path": "scripts/fix_existing_native_zipper.py",
+      "sha256": "bc3de25a9486199608547d4e52dafd7aa192f4a6c148d232008c957b568fd500",
+      "bytes": 2235
+    },
+    {
+      "path": "scripts/fix_static_hair.py",
+      "sha256": "0e1889cf32657cc31272b201bfe39f89973d48318595eeba9996f3df4d323006",
+      "bytes": 4168
+    },
+    {
+      "path": "scripts/prepare_native_cast.py",
+      "sha256": "2a462bdd5221e5c3f946cfe74b56f0aa7fed83241f5fcd175ba63811debd6200",
+      "bytes": 13867
+    },
+    {
+      "path": "scripts/prepare_source_asset_library.py",
+      "sha256": "2dbc0ee29e4fa031d1c51ae2a05fa8d04938164ccb1061d0495ac8c2cda8f94b",
+      "bytes": 17386
+    },
+    {
+      "path": "scripts/recover_source_context.py",
+      "sha256": "091bf85767608aeda00c782b3cce0393207ac0cc2997ffa41aefd415c8b76630",
+      "bytes": 7119
+    },
+    {
+      "path": "scripts/render_native_cast_reopen.py",
+      "sha256": "2b3a2ab23e3ffce9ab3cb65d542caf758f5cd5acd9feb0d614edd8ff2fe651dc",
+      "bytes": 3564
+    },
+    {
+      "path": "scripts/source_visible_motion.py",
+      "sha256": "c698e3c4c050fef2e362f7a12d54a3c72b3784e3ca8b369bb62d28518d9f1605",
+      "bytes": 9286
+    },
+    {
+      "path": "scripts/source_visible_sole_proxy.py",
+      "sha256": "d2a77de1aae260a5d3e1b968c3e3b09835a925434c29e1b3d6745c461e8b4772",
+      "bytes": 4577
+    },
+    {
+      "path": "source-asset-provenance.json",
+      "sha256": "5db4e22de37a5f0ff32273216062f1787b7c24e938762791c9cfedf992bd986e",
+      "bytes": 3718
+    },
+    {
+      "path": "source-semantic-partition.json",
+      "sha256": "01f08c0506833381795207c7cdc31ff3e3f0b2adbe9a095a52dbaf9be5be82f6",
+      "bytes": 8124
+    },
+    {
+      "path": "stable-cast-registry.json",
+      "sha256": "5ca9ad26ad088b1acb04a359940ba61cb93ca3a20d3bff22e3635cc8c8ab13b1",
+      "bytes": 5197
+    }
+  ]
+}

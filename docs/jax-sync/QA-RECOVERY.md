@@ -13,3 +13,7 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** FIRSTWORD cast + global preflight dual QA5/root PASS, official global gate passed; QA5 approved current exact source context/spec, whole-scene scope authorization still pending at this checkpoint, no native scene START.
 
 **Subsequent actual checkpoint:** PRINCIPAL R3 native cast actual 18 variants QA5 + root dual PASS; source phase IDs stable, global preflight/whole-scene authorization pending ở mốc này, không scene START.
+
+**Subsequent actual checkpoint:** WHOLEHOUSE corrected native cast with five role variants, three clean-reopen views each; actual asset integration witnesses include carton markings, zipper/print and sole diagnostics. Fresh formal ledger draft, not yet approved; no scene production or scene PASS at that checkpoint.
+
+**Subsequent actual checkpoint:** PRINCIPAL global preflight dual QA5/root PASS; exact Scene 1 source proposal and guarded (unexecuted) preparation code, with free fruit asset provenance. Scene scope authorization still pending at this checkpoint. No actual new scene START.
