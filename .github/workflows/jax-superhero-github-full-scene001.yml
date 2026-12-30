@@ -46,8 +46,22 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/python"
           "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5'
           mkdir -p "$RUNNER_TEMP/blender"
-          curl -fL --retry 2 --proto '=https' 'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' -o "$RUNNER_TEMP/blender.tar.xz"
-          sha256sum "$RUNNER_TEMP/blender.tar.xz"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in \
+            'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+            'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then
+                mv "$artifact.partial" "$artifact"; accepted=1; break
+              fi
+              echo "Official download bytes did not match previously verified release; refusing extraction."
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
           tar -xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP/blender" --strip-components=1
           "$RUNNER_TEMP/blender/blender" --version
       - name: Build one fresh native, render every ordinal f0–101, encode videos
