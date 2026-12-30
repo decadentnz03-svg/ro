@@ -1,0 +1,64 @@
+name: Preserve exact T1 D map (one-time archival copy, no render)
+on:
+  push:
+    branches: [roblox/t1-original]
+    paths: ['.github/workflows/preserve-t1-original.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: preserve-t1-original
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: roblox/t1-original
+          fetch-depth: 1
+          sparse-checkout: maps/T1-original
+      - name: Copy only existing approved scene and native witnesses
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/roblox/t1-original'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          dest='maps/T1-original'
+          if test -f "$dest/T1-town-houses.blend"; then
+            echo 'The frozen map already exists; never overwrite.'; exit 0
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/18191889148/zip" > "$RUNNER_TEMP/t1-proof.zip"
+          echo "bcd64b6a089bdaf8d476dea596017949b8bdce38e19b312fa9dda337c8140dfb  $RUNNER_TEMP/t1-proof.zip" | sha256sum -c -
+          python3 - "$RUNNER_TEMP/t1-proof.zip" "$dest" <<'PY'
+          from pathlib import Path
+          import hashlib, json, sys, zipfile
+          archive, dest=Path(sys.argv[1]),Path(sys.argv[2])
+          names=['T1-town-houses.blend','T1-top-map.png','S04-aerial-houses.png','S06-cyan-dusk.png','render-finish.json']
+          with zipfile.ZipFile(archive) as z:
+              finish=json.loads(z.read('render-finish.json'))
+              assert finish['variant']=='D' and str(finish['run_id'])=='52635191829'
+              assert finish['source_commit']=='f9119fa0feef1e6b84ddeed160701deba256e6fc'
+              pin='67e4d38004c58212c52f0a462712dbf6d6ef028e54e1d714bc166599c0d20f19'
+              assert finish['blend_sha']==pin
+              lines=[]
+              for name in names:
+                  data=z.read(name); digest=hashlib.sha256(data).hexdigest()
+                  if name.endswith('.blend'):
+                      assert len(data)==33676308 and digest==pin
+                  if name.endswith('.png'):
+                      assert digest==finish['images'][name]
+                  with (dest/name).open('xb') as out: out.write(data)
+                  lines.append(f'{digest}  {name}\n')
+              with (dest/'SHA256SUMS').open('x') as out: out.writelines(lines)
+          PY
+          (cd "$dest" && sha256sum -c SHA256SUMS)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$dest/T1-town-houses.blend" "$dest/T1-top-map.png" "$dest/S04-aerial-houses.png" "$dest/S06-cyan-dusk.png" "$dest/render-finish.json" "$dest/SHA256SUMS"
+          git commit -m 'Freeze exact T1 D Blender scene and native preview evidence'
+          git push origin HEAD:refs/heads/roblox/t1-original
