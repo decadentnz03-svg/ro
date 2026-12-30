@@ -19,13 +19,13 @@ jobs:
       OMP_NUM_THREADS: '2'
       OPENBLAS_NUM_THREADS: '2'
       MKL_NUM_THREADS: '2'
-      DOCS_PATH: 'docs/jax-sync/episodes/SUPERHERO/checkpoints/e84894dd6ef6ec13be22d17d78a81a5528aaacafb5c9a3b18bef8580fb54bd8f'
+      DOCS_PATH: 'docs/jax-sync/episodes/SUPERHERO/checkpoints/e10bf9f845ca8e7d0805329e5d70d025b00379ca20fa0d8489b87441c2ec7d30'
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
           sparse-checkout: |
-            docs/jax-sync/episodes/SUPERHERO/checkpoints/e84894dd6ef6ec13be22d17d78a81a5528aaacafb5c9a3b18bef8580fb54bd8f
+            docs/jax-sync/episodes/SUPERHERO/checkpoints/e10bf9f845ca8e7d0805329e5d70d025b00379ca20fa0d8489b87441c2ec7d30
       - name: Verify pinned public ordinary docs
         shell: bash
         run: |
@@ -33,7 +33,7 @@ jobs:
           test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
           test "$GITHUB_REF" = 'refs/heads/jax/superhero-github-render-probe'
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          echo "640a61cc8bf8e924ea8c8fc01b8c3d5bdb6c0c6cb0650f98610ed44e87a2f8db  $DOCS_PATH/manifest.json" | sha256sum -c -
+          echo "8f0f60e155171530d8268e3d535b89a9b162f3aeef34a4681f327f1711339911  $DOCS_PATH/manifest.json" | sha256sum -c -
           test -f "$DOCS_PATH/scripts/github_runner_scene001_probe.py"
       - name: Prepare real Blender and pinned open runtime tools
         shell: bash
