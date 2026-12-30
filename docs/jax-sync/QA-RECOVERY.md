@@ -9,3 +9,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 - Native packed checkpoints, script/manifest, current scope/receipt, raw source và actual image/video witnesses lưu riêng theo quyền owner. Trước heavy render, lưu checkpoint private và SHA. Public docs ghi logical evidence ID/ordinal, hashes, status lịch sử versus actual pending, không đưa reference footage, native/rig/material bản quyền hoặc quyền truy cập riêng.
 
 **Subsequent actual checkpoint:** SUPERHERO R3 native cast review đã có QA5 + root PASS cả 16/16 role; global preflight/scene authorization vẫn pending ở mốc R3. Xem LATEST, không tự coi là scene PASS.
+
+**Subsequent actual checkpoint:** FIRSTWORD cast + global preflight dual QA5/root PASS, official global gate passed; QA5 approved current exact source context/spec, whole-scene scope authorization still pending at this checkpoint, no native scene START.
