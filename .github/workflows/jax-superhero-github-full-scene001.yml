@@ -1,0 +1,94 @@
+name: JAX SUPERHERO full Scene001 actual uniform native video
+on:
+  push:
+    branches: [jax/superhero-github-full-scene001]
+    paths:
+      - '.github/workflows/jax-superhero-github-full-scene001.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-superhero-github-uniform-full-scene001
+  cancel-in-progress: false
+jobs:
+  render-full102:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/SUPERHERO/checkpoints/171a88e62ca55eabba4df2344bf1774639350bd45eba968799df72b05d9c4e40'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            docs/jax-sync/episodes/SUPERHERO/checkpoints/171a88e62ca55eabba4df2344bf1774639350bd45eba968799df72b05d9c4e40
+      - name: Verify pinned public ordinary docs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/superhero-github-full-scene001'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "8f981306304be573176a10a0e6c3d4122ad6e62adbd5ee1ce988a753dfab4c18  $DOCS_PATH/manifest.json" | sha256sum -c -
+          test -f "$DOCS_PATH/scripts/github_runner_scene001_full.py"
+      - name: Prepare real Blender, FFmpeg, and pinned open runtime tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv ffmpeg
+          ffmpeg -hide_banner -encoders | grep libx264rgb
+          ffprobe -version
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5'
+          mkdir -p "$RUNNER_TEMP/blender"
+          curl -fL --retry 2 --proto '=https' 'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' -o "$RUNNER_TEMP/blender.tar.xz"
+          sha256sum "$RUNNER_TEMP/blender.tar.xz"
+          tar -xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Build one fresh native, render every ordinal f0–101, encode videos
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/github_runner_scene001_full.py" --docs "$DOCS_PATH" --output "$PWD/derived-video-output" --blender "$RUNNER_TEMP/blender/blender"
+      - name: Verify actual full clock, video and metadata allowlist
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,subprocess
+          d=Path("derived-video-output")
+          expected={"Agent2-SUPERHERO-SCENE001-GITHUB-R5c-lossless.mp4","Agent2-SUPERHERO-SCENE001-GITHUB-R5c-CANDIDATE.mp4","actual-native-world-track.json","actual-framehash-manifest.json","actual-github-full-scene-candidate.json"}
+          assert {x.name for x in d.iterdir()}==expected and all(x.is_file() and not x.is_symlink() for x in d.iterdir())
+          r=json.loads((d/"actual-github-full-scene-candidate.json").read_text())
+          assert r["scope"]["actual_github"]["GITHUB_RUN_ID"]==os.environ["GITHUB_RUN_ID"]
+          assert r["scope"]["actual_github"]["GITHUB_SHA"]==os.environ["GITHUB_SHA"]
+          assert r["scope"]["formal_qa_pass"] is False and r["scope"]["formal_production_start"] is False
+          assert r["same_native_binary_claim"] is False and r["mixed_cloud_pixels"] is False and r["source_visual_qa_pending"] is True and r["whole_scene_source_qa_pass"] is False
+          action=r["source_head_yaw_R5c"];assert action["actual_changed_ordinals"]==list(range(59,64)) and action["only_euler_z_channel"] and action["all_other_objects_transforms_and_visibility_unchanged_all102"] and action["all_other_frames_all_objects_unchanged"]
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          for key in ("full_lossless_master","derived_preview","framehash_manifest","actual_world_track"):
+              item=r[key];assert item["file"] in expected and item["sha256"]==sha(d/item["file"])
+          m=json.loads((d/r["framehash_manifest"]["file"]).read_text())
+          assert m["frame_count"]==102 and m["decoded_master_rgb_exact_all"] is True
+          assert [x["ordinal"] for x in m["rows"]]==list(range(102))
+          assert [x["source_pts"] for x in m["rows"]]==[f*512 for f in range(102)]
+          assert {x["actual_native_sha256"] for x in m["rows"]}=={r["fresh_native_sha256"]}
+          for key in ("full_lossless_master","derived_preview"):
+              p=d/r[key]["file"]
+              o=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_frames","-of","json",str(p)],text=True))
+              assert len(o["streams"])==1 and o["streams"][0]["codec_type"]=="video" and o["streams"][0]["avg_frame_rate"]=="30/1" and o["streams"][0]["time_base"]=="1/15360"
+              assert [int(f["pts"]) for f in o["frames"]]==[i*512 for i in range(102)]
+          print("ACTUAL GITHUB FULL102 UNIFORM CANDIDATE",r["fresh_native_sha256"],r["derived_preview"]["sha256"])
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: SUPERHERO-actual-GitHub-full102-derived-video
+          path: derived-video-output/
+          if-no-files-found: error
+          retention-days: 3
