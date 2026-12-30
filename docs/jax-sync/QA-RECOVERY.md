@@ -49,3 +49,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** WHOLEHOUSE D actual source hard-support diagnostic reports zero flagged frames at the declared greater-than-4-mm criterion; opening remains unchanged. C three actual opening previews failed source appearance review. E scoped source appearance correction authorized and authored; no E production render or complete-scene PASS at this checkpoint. Canonical original T1 unchanged.
 
 **Subsequent actual checkpoint:** FIRSTWORD E current partial full-scene render 33 of 252 native frames; measured rail BVH contact evidence, partial backup and full-scene proof scripts recorded. Not a complete-scene render or release. All actual raw frames/native media remain private.
+
+**Subsequent actual checkpoint:** SUPERHERO R5b actual source-local retest accepted for current rendering direction; full 102-frame scene render underway. Not a complete-scene release. QA5/root full motion comparison and formal scene approval remain required.
