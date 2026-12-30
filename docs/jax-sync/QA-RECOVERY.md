@@ -103,3 +103,7 @@ Actual f77 SUPERHERO and f100 PRINCIPAL hosted single-frame technical probes wer
 WHOLEHOUSE F4b is an actual saved fresh native correction to caption depth only. F4->F4b source numeric comparison checked all 585 object IDs, only 66 font object rows changed. Actual native source camera/body/rig/prop/pose/11 world anchor state unchanged; projection and physical caption rays corrected. F4 technical hosted anchors remain historical diagnostic queued; F4b actual source retest and separate full render/QA are pending, not formal scene release.
 
 WHOLEHOUSE F4b public remote full adapter now explicitly validates decoded lossless RGB master and compact preview clock provenance for all 369 source ordinals, same actual native SHA, source/world/asset data. Adapter prepared only, not launched and not evidence of a rendered scene. FIRSTWORD exact private native continues, actual 125/252 frames with new chunk hashes and private backups; current scene still pending full render and independent review.
+
+### Creative V2 direction, approved design only
+
+Owner superseded historical graphics-only V2 rule for creative V2: same story/intent/humor, new camera/blocking/action/graphics and roughly up to +10s across one episode, independent actual silent no-caption cold comprehension before private audio work. Additive design protocol and deliberately non-authorizing example published in SYSTEM. Current V1 native/cloud/hosted production and canonical gates unchanged, no creative checker implemented and no V2 footage/QA result yet. No source/audio/private material public.
