@@ -47,3 +47,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** PRINCIPAL R4 actual native save obtained using physical source-phase triangle contact solve after two failed candidates. Independent all-130-frame audit and actual source-anchor renders pending. No formal scene PASS.
 
 **Subsequent actual checkpoint:** WHOLEHOUSE D actual source hard-support diagnostic reports zero flagged frames at the declared greater-than-4-mm criterion; opening remains unchanged. C three actual opening previews failed source appearance review. E scoped source appearance correction authorized and authored; no E production render or complete-scene PASS at this checkpoint. Canonical original T1 unchanged.
+
+**Subsequent actual checkpoint:** FIRSTWORD E current partial full-scene render 33 of 252 native frames; measured rail BVH contact evidence, partial backup and full-scene proof scripts recorded. Not a complete-scene render or release. All actual raw frames/native media remain private.
