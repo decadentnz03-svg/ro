@@ -1,0 +1,93 @@
+name: JAX PRINCIPAL real public reconstruction f100 probe
+on:
+  push:
+    branches: [jax/principal-github-render-probe]
+    paths:
+      - '.github/workflows/jax-principal-github-render-probe.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-principal-public-render-probe
+  cancel-in-progress: false
+jobs:
+  actual-f100:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/PRINCIPAL/checkpoints/56279ed0a5468a62d7b67af568c1f958383705c3d25abcb8753c2ae5d1dc6121'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            docs/jax-sync/episodes/PRINCIPAL/checkpoints/56279ed0a5468a62d7b67af568c1f958383705c3d25abcb8753c2ae5d1dc6121
+      - name: Verify pinned public numeric-only recipe and its exact manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/principal-github-render-probe'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "201f9aeae1d146127043bcf7884a6f8dd777d248fa85390ce846c8797c43ff4c  $DOCS_PATH/manifest.json" | sha256sum -c -
+          python3 - <<'PY'
+          import json,hashlib,os
+          from pathlib import Path
+          p=Path(os.environ["DOCS_PATH"]);meta=json.loads((p/"manifest.json").read_text())["files"]
+          for name,r in meta.items():
+              f=(p/name).resolve();assert f.is_relative_to(p.resolve()) and f.is_file()
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==r["sha256"]
+          PY
+      - name: Prepare same open Blender/Python runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv ffmpeg
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5'
+          mkdir -p "$RUNNER_TEMP/blender"
+          curl -fL --retry 2 --proto '=https' 'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' -o "$RUNNER_TEMP/blender.tar.xz"
+          sha256sum "$RUNNER_TEMP/blender.tar.xz"
+          tar -xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Build fresh native from public authorized data and render f100
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/ci-public-principal/prepare_and_render_public_ci.py" --payload "$DOCS_PATH" --work "$RUNNER_TEMP/principal-fresh-ci" --output "$PWD/derived-probe-output" --blender "$RUNNER_TEMP/blender/blender" --frames 100
+      - name: Verify actual output and bind it to this runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          from PIL import Image
+          d=Path("derived-probe-output")
+          assert {f.name for f in d.iterdir()}=={"actual-public-reconstruction.json","actual-runner-frame-hashes.json","INTERNAL-CI-SMOKE-f0100.png","README.txt"}
+          a=json.loads((d/"actual-public-reconstruction.json").read_text())
+          b=json.loads((d/"actual-runner-frame-hashes.json").read_text())
+          assert a["not_source_QA_pass"] is True and a["actual_source_media_available"] is False
+          assert a["actual_pose_checks_all130"] and a["actual_Misc_native_all130"] and a["actual_native_original_body_pivots_geometry"]
+          assert len(b["actual_frames"])==1 and b["actual_frames"][0]["ordinal"]==100
+          assert a["actual_reconstructed_native_sha256"]==b["actual_reconstructed_native_sha256"]
+          p=d/"INTERNAL-CI-SMOKE-f0100.png";raw=p.read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==b["actual_frames"][0]["actual_render_sha256"]
+          with Image.open(p) as im:
+              im.load();assert im.size==(360,640)
+              rgb=hashlib.sha256(im.convert("RGB").tobytes()).hexdigest()
+          proof={"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"commit":os.environ["GITHUB_SHA"],"ordinal":100,"actual_render_sha256":hashlib.sha256(raw).hexdigest(),"actual_decoded_rgb_sha256":rgb,"actual_reconstructed_native_sha256":a["actual_reconstructed_native_sha256"],"no_source_or_native_upload":True,"source_visual_qa_pending":True}
+          (d/"actual-runner-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
+          print("ACTUAL GITHUB PRINCIPAL F100",json.dumps(proof))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: PRINCIPAL-derived-f100-GitHub-technical-probe
+          path: derived-probe-output/
+          if-no-files-found: error
+          retention-days: 3
