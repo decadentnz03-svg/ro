@@ -41,3 +41,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** PRINCIPAL R3b six balanced material anchor images and all 130 native contact records reviewed; motion/contact remains FAIL, R4 collision correction pending. No formal scene PASS.
 
 **Subsequent actual checkpoint:** WHOLEHOUSE C native saved and backed up; source opening continuous foot movement measured without branch flip, true swing visible at source-frame 46. C carry-phase raised-curb contact still failed; D targeted nonpenetration correction authorized, opening C unchanged, three opening previews queued. No formal scene PASS.
+
+**Subsequent actual checkpoint:** SUPERHERO R5 actual 14 source-anchor measurements include native ray/contact and local source palette comparison evidence. Early projected cash discrepancy remains; R5b targeted source correction pending. No full scene approval at this checkpoint.
