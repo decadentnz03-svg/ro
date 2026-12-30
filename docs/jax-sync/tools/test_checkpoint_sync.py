@@ -15,6 +15,12 @@ class Tests(unittest.TestCase):
         self.assertEqual(audit(out),2)
         p=out/"episodes/PRINCIPAL/checkpoints"/rec["checkpoint_id"]/"README.md";p.write_text("changed bytes")
         with self.assertRaisesRegex(Blocked,"manifest/hash mismatch"):audit(out)
+    def test_no_raw_file_outside_checkpoint(self):
+        out=self.root/"out";prepare(self.stage,"PRINCIPAL",out)
+        bad=out/"episodes/PRINCIPAL/extra.mp4";bad.write_text("synthetic invalid file")
+        with self.assertRaisesRegex(Blocked,"outside immutable episode checkpoints"):audit(out)
+        bad.unlink();(out/"extra.blend").write_text("synthetic invalid file")
+        with self.assertRaisesRegex(Blocked,"outside docs checkpoints"):audit(out)
     def test_manifest_wrong_or_extra_file(self):
         (self.stage/"README.md").write_text("changed after manifest")
         with self.assertRaisesRegex(Blocked,"manifest payload changed"):prepare(self.stage,"PRINCIPAL")

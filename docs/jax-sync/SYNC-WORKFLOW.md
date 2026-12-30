@@ -15,16 +15,16 @@ Mỗi producer ghi một checkpoint **ngay khi có tiến triển có nghĩa**: 
 Dùng Python 3.11+ (stdlib) và staging folder text mới. Điền đường dẫn cục bộ **riêng** tại lúc chạy, không commit chúng:
 
 ```sh
-python docs/jax-sync/tools/checkpoint_sync.py dry-run --episode PRINCIPAL --stage SAFE_DOCS
-python docs/jax-sync/tools/checkpoint_sync.py prepare --episode PRINCIPAL --stage SAFE_DOCS --out NEW_PACKAGE
-python docs/jax-sync/tools/checkpoint_sync.py audit --root docs/jax-sync
-python -m unittest discover -s docs/jax-sync/tools -p 'test_*.py'
+python -B docs/jax-sync/tools/checkpoint_sync.py dry-run --episode PRINCIPAL --stage SAFE_DOCS
+python -B docs/jax-sync/tools/checkpoint_sync.py prepare --episode PRINCIPAL --stage SAFE_DOCS --out NEW_PACKAGE
+python -B docs/jax-sync/tools/checkpoint_sync.py audit --root docs/jax-sync
+python -B -m unittest discover -s docs/jax-sync/tools -p 'test_*.py'
 ```
 
 Nếu đã có checkout riêng clean, chính xác `decadentnz03-svg/ro`, nhánh `jax/docs-sync`, git đã xác thực qua phương thức **chính thức đã được phép**, có thể chạy một lệnh checkpoint at each meaningful update:
 
 ```sh
-python docs/jax-sync/tools/checkpoint_sync.py publish --episode PRINCIPAL --stage SAFE_DOCS --checkout DOCS_CHECKOUT
+python -B docs/jax-sync/tools/checkpoint_sync.py publish --episode PRINCIPAL --stage SAFE_DOCS --checkout DOCS_CHECKOUT
 ```
 
 Lệnh này kiểm origin/branch, fetch đối chiếu HEAD chính xác, compose fresh snapshot, audit, commit đúng scope episode, push fast-forward và kiểm remote HEAD. Không lấy/ghi token, không tự login, không force/reset. Nếu chỉ có GitHub connector được phép ghi, coordinator sử dụng output prepare + official GitHub connector để tạo blobs/tree/commit atomic, rồi verify remote. Producer không đẩy đồng thời. Repo JAX nguồn hiện read-only, không workaround.

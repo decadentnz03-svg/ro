@@ -148,9 +148,28 @@ def prepare(stage,episode,out=None):
 def audit(root):
     eps=root/"episodes"
     check(eps.is_dir(),"episode folder missing")
+    central={"README.md","SOURCE-PROJECT.md","QA-RECOVERY.md","SYNC-WORKFLOW.md"}
+    for p in root.iterdir():
+        check(not p.is_symlink() and p.name in central|{"episodes","tools"},"unexpected file/folder outside docs checkpoints")
+        if p.name in central:inspect_bytes(p.name,p.read_bytes())
+        if p.name=="tools":
+            # The reviewed validator/test contain rejection patterns and synthetic fixtures.
+            # Do not accept arbitrary files hidden alongside them.
+            for q in p.iterdir():
+                if q.name=="__pycache__":  # local Python cache, never part of a committed package
+                    check(not (root.parent.parent/".git").exists(),"local bytecode in Git checkout; use python -B")
+                    continue
+                check(q.name in ("checkpoint_sync.py","test_checkpoint_sync.py") and q.is_file() and not q.is_symlink(),
+                      "unexpected tool payload")
+                b=q.read_bytes();check(b"\x00" not in b and len(b)<=MAX_BYTES,"invalid tool text")
+                ast.parse(b.decode("utf-8"))
     count=0
     for ep in sorted(eps.iterdir()):
         check(ep.is_dir() and ep.name in EPISODES and not ep.is_symlink(),"invalid episode scope")
+        check({p.name for p in ep.iterdir()}=={"LATEST.json","LATEST.md","checkpoints"}
+              and not any(p.is_symlink() for p in ep.iterdir()),"unexpected file outside immutable episode checkpoints")
+        inspect_bytes("LATEST.md",(ep/"LATEST.md").read_bytes())
+        inspect_bytes("LATEST.json",(ep/"LATEST.json").read_bytes())
         pointers=json.loads((ep/"LATEST.json").read_text())
         check(pointers["episode"]==ep.name and pointers["checkpoint_path"]=="checkpoints/"+pointers["checkpoint_id"],"invalid latest pointer")
         latest=ep/pointers["checkpoint_path"]
