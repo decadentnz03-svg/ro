@@ -1,0 +1,83 @@
+{
+  "actual_native_sha256": "4e1040adfcf159ac0d6018038e1c2f08aba9fa26194d94d8f950b2fdc1052708",
+  "actual_native_all130_depth_readback_sha256": "fd7da4d3a5d6e29a6a6c2dd996cc37a9c12d717cf1257734606ff79ce24142f3",
+  "actual_screen_six_anchor_hashes": {
+    "f0000.png": "83502f4c473006bf39a6ce1e115f075b656271c4d19cfffee273fe930a9fd14b",
+    "f0052.png": "7360aaa0d05f02be72168c716c1a00b7abd2690312409f3c019e9194eceea4c7",
+    "f0078.png": "33d2dcde612cb9c16b0c2d7a2d535e5a7e472cce5a8c359f1a6bfe3703f04c1e",
+    "f0100.png": "1e6ed7f303c024bd0facff95e4b5521b11f67d5271e14d934b2597a1060df70b",
+    "f0110.png": "785623d4633dbb1e7c05357c7353e8b635a73d413cf9065c73698898ae430919",
+    "f0129.png": "c7bd318f4e29d15a19f09b6da2a54dd512a19fa639f32ad1f651165fa22ebc50"
+  },
+  "actual_native_pose_body_body_overlap_frames": 0,
+  "actual_native_scalp_overlap_frames": 0,
+  "actual_native_scalp_max_sample_depth": 0.0,
+  "actual_overlap_categories": [
+    {
+      "actor": "JAX",
+      "body": "Jax | Left Leg",
+      "object": "Source pink seat",
+      "source_intentional_support": "seat",
+      "frames": 130,
+      "depth_max": 0.01170405463562929
+    },
+    {
+      "actor": "JAX",
+      "body": "Jax | Right Leg",
+      "object": "Source pink seat",
+      "source_intentional_support": "seat",
+      "frames": 130,
+      "depth_max": 0.009702661540359259
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Left Leg",
+      "object": "Tile foundation",
+      "source_intentional_support": "ground",
+      "frames": 130,
+      "depth_max": 0.0
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Right Leg",
+      "object": "Tile foundation",
+      "source_intentional_support": "ground",
+      "frames": 130,
+      "depth_max": 0.0
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Left Arm",
+      "object": "Teal lower cabinet carcass.002",
+      "source_intentional_support": null,
+      "frames": 57,
+      "depth_max": 0.23835349082946777
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Left Arm",
+      "object": "Teal lower cabinet inset panel.002",
+      "source_intentional_support": null,
+      "frames": 57,
+      "depth_max": 0.09644015692174435
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Left Arm",
+      "object": "Teal lower cabinet front panel.002",
+      "source_intentional_support": null,
+      "frames": 57,
+      "depth_max": 0.07141681481152773
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Left Arm",
+      "object": "Continuous source gray countertop",
+      "source_intentional_support": null,
+      "frames": 57,
+      "depth_max": 0.10466169938445091
+    }
+  ],
+  "actual_source_visual": "Source native clipper silver teeth and held hand visible behind bald crown. Free right arm protrudes toward camera too far relative source; rear furniture in actual Mom arm path. One narrow combined cabinet/source free shoulder material correction, no further cosmetic adjustment.",
+  "full_scene_pass": false
+}

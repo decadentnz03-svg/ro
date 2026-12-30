@@ -35,6 +35,8 @@ class Tests(unittest.TestCase):
         with self.assertRaises(Blocked):inspect_bytes("../escape.md",b"test")
     def test_exact_reviewed_asset_creator_domain(self):
         inspect_bytes("license.md",b"https://kenney-assets.itch.io/food-kit")
+        inspect_bytes("billing.md",b"https://docs.github.com/en/billing/concepts/product-billing/github-actions")
+        inspect_bytes("asset.md",b"https://static.poly.pizza/example.glb")
         with self.assertRaises(Blocked):inspect_bytes("license.md",b"https://unknown-creator.itch.io/asset")
     def test_symlink_rejected(self):
         (self.stage/"symlink.md").symlink_to(self.stage/"README.md")

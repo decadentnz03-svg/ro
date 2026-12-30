@@ -1,0 +1,89 @@
+{
+  "Dad": {
+    "active_source_physical_ordinals": 300,
+    "native_primary_max_abs_gap_m": 6.498769244966951e-08,
+    "native_primary_max_world_anchor_drift_m": 1.9073486328125e-06,
+    "native_secondary_min_gap_m": -0.08617158322814744,
+    "native_max_frame_world_root_displacement_m": [
+      232,
+      0.19210144879327556
+    ],
+    "native_diagnostic_bad_frames": [
+      [
+        232,
+        -3.1098357222703044e-08,
+        0.0,
+        -0.03750636791669071
+      ],
+      [
+        233,
+        -1.2202675758743453e-08,
+        0.0,
+        -0.03214090202747033
+      ],
+      [
+        234,
+        -2.3113572833466378e-08,
+        0.0,
+        -0.030734647719648622
+      ],
+      [
+        235,
+        9.589040672608462e-11,
+        0.0,
+        -0.03392758690468356
+      ],
+      [
+        236,
+        5.600756747270452e-09,
+        0.0,
+        -0.04172363282416969
+      ],
+      [
+        237,
+        -3.1590982607632156e-08,
+        0.0,
+        -0.05375828617535694
+      ],
+      [
+        238,
+        -8.731403988715414e-09,
+        0.0,
+        -0.06929260716696328
+      ],
+      [
+        239,
+        9.69541347206615e-09,
+        0.0,
+        -0.08617158322814744
+      ],
+      [
+        240,
+        -1.9764132386246303e-08,
+        0.0,
+        -0.00542909494560706
+      ]
+    ]
+  },
+  "Jax": {
+    "active_source_physical_ordinals": 66,
+    "native_primary_max_abs_gap_m": 1.0112940100892587e-06,
+    "native_primary_max_world_anchor_drift_m": 7.864199877963372e-06,
+    "native_secondary_min_gap_m": -0.0016976086482204944,
+    "native_max_frame_world_root_displacement_m": [
+      40,
+      0.022116129514606328
+    ],
+    "native_diagnostic_bad_frames": []
+  },
+  "native_early_Dad_held_palm_box_gap_bounds_m": [
+    -0.01799998737467856,
+    -0.017961825241173734
+  ],
+  "native_true_house_palm_support_gap_bounds_m": [
+    -0.011000060062231753,
+    -0.01099667148765704
+  ],
+  "native_cook_handle_gap_max_m": 0.015539504328888282,
+  "status": "Measured actual native candidate A physical metrics, self-reject not scene approval. Raw mesh/native/checkpoint retained privately. B repairs direct existing secondary source gait and physical curb transfer; no source palette drift."
+}

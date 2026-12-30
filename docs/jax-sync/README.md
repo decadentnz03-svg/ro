@@ -14,7 +14,8 @@ Mỗi LATEST dẫn đến checkpoint content-addressed, chứa **toàn bộ** t�
 - [Project nguồn & danh mục tài liệu pinned](SOURCE-PROJECT.md)
 - [QA recovery: lịch sử khác phê duyệt hiện tại](QA-RECOVERY.md)
 - [Quy trình checkpoint tự đồng bộ](SYNC-WORKFLOW.md)
+- [Gói tăng tốc sản xuất tùy chọn](episodes/SYSTEM/LATEST.md) — chunk/resume, preflight và private backup (không phải gate mới).
 - [14 tiêu chí + hệ thống scene gate](../production-qa/README.md)
 - [Map T1 nguyên bản](https://github.com/decadentnz03-svg/ro/tree/ece786593e9c23d2058b876886e3035637c97817/maps/T1-original)
 
-Chỉ tài liệu text công khai được duyệt; **không** nguồn/thước phim, ảnh cắt, file Blender native, rig/texture/model hạn chế giấy phép, nguồn riêng tư hay credentials. Bản sao native và actual visual witnesses tiếp tục lưu riêng theo quyền chủ dự án. Công cụ kiểm checksum không chứng minh scene đã PASS.
+Owner hiện nhận video; ảnh source/native dùng nội bộ QA. Chỉ tài liệu text công khai được duyệt; **không** nguồn/thước phim, ảnh cắt, file Blender native, rig/texture/model hạn chế giấy phép, nguồn riêng tư hay credentials. Bản sao native và actual visual witnesses tiếp tục lưu riêng theo quyền chủ dự án. Công cụ kiểm checksum không chứng minh scene đã PASS.

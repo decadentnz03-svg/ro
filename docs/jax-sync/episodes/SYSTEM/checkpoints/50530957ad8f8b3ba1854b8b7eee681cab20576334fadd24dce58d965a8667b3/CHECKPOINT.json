@@ -1,0 +1,36 @@
+{
+  "schema": "jax-docs-checkpoint/1",
+  "episode": "SYSTEM",
+  "checkpoint_id": "50530957ad8f8b3ba1854b8b7eee681cab20576334fadd24dce58d965a8667b3",
+  "created_utc": "2026-12-30T13:00:15.290550+00:00",
+  "producer_manifest": "manifest.json",
+  "producer_manifest_sha256": "2113b34a41e16d55d16b7f414986ab24cb59f39dc595755234de9e00c55038a1",
+  "payload_file_count": 6,
+  "payload_bytes": 35552,
+  "files": {
+    "README.md": {
+      "sha256": "f98c002049641ea685e61e533eb4fda748e245a687422a60ad2c7a2f214f76ed",
+      "bytes": 11281
+    },
+    "blender_chunk_driver.py": {
+      "sha256": "54860d1a19e8d483c8ba401b6e3929d9861b4e2023f00c5ae1192e08486a9fbd",
+      "bytes": 1887
+    },
+    "chunk_runner.py": {
+      "sha256": "d85b46fc2936c4ed3e43c39bb5fe54cc0d09a5f7d4b40d19acd7c3874121916a",
+      "bytes": 14267
+    },
+    "config.example.json": {
+      "sha256": "74ab053eff8d7852ca21296546c8687a91ee7445019f3c5faab6b269960ab512",
+      "bytes": 1133
+    },
+    "manifest.json": {
+      "sha256": "2113b34a41e16d55d16b7f414986ab24cb59f39dc595755234de9e00c55038a1",
+      "bytes": 713
+    },
+    "test_chunk_runner.py": {
+      "sha256": "bd92e087cd5488822f8a20abd862d3a628963e853cbed85078ee031bfc9e3a38",
+      "bytes": 6271
+    }
+  }
+}

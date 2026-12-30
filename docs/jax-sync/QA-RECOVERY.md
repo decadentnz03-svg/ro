@@ -55,3 +55,13 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** PRINCIPAL R4 native all-130-frame readback cleared body/scalp/stool conflict, revealed behind-cabinet conflict. R4b narrow counter and existing native shoulder motion candidate saved; producer source contact check reports zero flagged frames. Independent readback and actual anchors/full render pending; no formal scene PASS.
 
 **Subsequent actual checkpoint:** SUPERHERO public-source-only runner probe adapter and actual cloud f77 numeric comparison fingerprint archived. Adapter source/recipe is ordinary text; does not package private native, original source, rig binaries or original approvals. New runner candidate requires fresh actual pixel/source QA, no identity or scene PASS inferred. Current private source render continues independently.
+
+**Subsequent actual checkpoint:** PRINCIPAL saved R4b, reviewed all 130 native physical evaluations and nine actual source direction anchors; producer reports no unintended physical intersections, full native render started with same-file seeding and bounded chunks. No full scene PASS.
+
+**Subsequent actual checkpoint:** WHOLEHOUSE actual E2 native original model grip corrected, D physical behavior unchanged; 132+132 underside-ray checks report zero footprint misses. Same-native appearance/quality benchmark queued. Full-scene media/phase packaging authored, not yet full-scene release.
+
+**Subsequent actual checkpoint:** FIRSTWORD E actual 61/252 full native frames with all-252-frame physical readback and exact private chunk archives. Numeric public-safe runner input description notes private generated wardrobe dependency; no new runner output or scene PASS.
+
+**GitHub capability diagnostic:** Actual public immutable T1 single-frame GitHub Actions run 52754073861 succeeded: official Blender 4.3.2, 270x480, 2 samples/2 threads, 25.802 seconds; actual artifact 18242078539 independently downloaded, ZIP and PNG SHA verified and actual PNG decoded. Not a JAX render. SUPERHERO actual public-source reconstruction run 52754901411 failed before render (pinned BasisU package executable bit missing); original source, cast repo checkout and dependency installation available. Narrow pin-verified chmod and disable-autoexec correction archived, no relaxed numeric/native checks. Current private production continues, no scene PASS.
+
+**Production efficiency pack:** optional worker and source/native preflight checklist summarized in SYSTEM checkpoint; 9 synthetic resume/corruption/partial-failure tests passed, independent QA5 reviewed; not native/visual QA, not a new gate. User wants video delivery; still comparisons remain internal.
