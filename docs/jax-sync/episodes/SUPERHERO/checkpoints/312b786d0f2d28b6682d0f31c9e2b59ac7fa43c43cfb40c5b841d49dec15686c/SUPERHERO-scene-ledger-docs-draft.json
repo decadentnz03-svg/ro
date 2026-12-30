@@ -1,0 +1,3135 @@
+{
+  "schema_version": "production-qa/scene-2.0",
+  "episode": "SUPERHERO",
+  "phase": "DRAFT",
+  "source": {
+    "video": {
+      "path": "input/SUPERHERO.mp4",
+      "sha256": "1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133"
+    },
+    "pts_manifest": {
+      "path": "source-spec/pts-manifest.json",
+      "sha256": "7e2e6082c50130282aad5da2bf548b3404ef85c5eb954395df9bd559603f0f38"
+    },
+    "width": 1080,
+    "height": 1920,
+    "cadence": "30 fps constant exact source PTS/15360 clock, no interpolation",
+    "story_intent": "Original 9 semantic scenes: Hero publicly celebrated despite accidental lucky outcomes. Source full original reviewed before cloud loss; exact same SHA now restored, source chronology reverified current scene only.",
+    "duration_seconds": "48.966667"
+  },
+  "base": {
+    "project_repo": "18032010thanh-stack/jaxstory",
+    "project_commit": "80a4d152e7f34c38513b5b0d8279552b41dc468f",
+    "workspace_branch": "private recovery lineage 20261230; source repo checkout detached read-only; no shared branch mutation",
+    "t1_used": false,
+    "t1_commit": null,
+    "t1_sha256": null,
+    "base_preserved": true
+  },
+  "cast_variants": [
+    {
+      "id": "Hero",
+      "role": "Hero",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "e9e851e7879a02ee696ad97e888b669a362e8601b4b06abfe5b7c414d268ed9b",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/Hero-native-evidence.json",
+        "sha256": "4d79291739822db7da8547c1c52ac277b76379d1083f49371d3375c1e5698f7d"
+      },
+      "hair_outfit": "Source role Hero source exact anchors [15, 55, 85, 95]; original native R6 appearance only; skin ffe6b3, outfit zip, native hair donor/local static hair/wardrobe; original stepped Misc 130. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/Hero-front.png",
+        "sha256": "03d9ed3c6b56743cec6cfc03201b902075681572247e79e00ab5b7e5f4ae203a"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/Hero-side.png",
+        "sha256": "a2f2d6cb36c84306bdde064bebe411af5a0a734cc379989d15ca3a3c0c17c0b2"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/Hero-back.png",
+        "sha256": "13c9b896319e04de7100f88ecf26db2225a87a91ff29ace1bf17c526d172ec3c"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0015.png",
+          "sha256": "b9a3d7c28c7da5356feddafd8fd5752ca11b7dc23e6f4a0a7041fb781fdfe16f"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0055.png",
+          "sha256": "056d21a33010f1e2e1387db2221046069e7de4b3776aa13a7c62f5f9c1aeb765"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0085.png",
+          "sha256": "0aa21590f5bf68676d32758a8e397a331dc843c33c88e80a34a9f14b96bd7a47"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0095.png",
+          "sha256": "d79d030c38568c9731c15fe0a31587f4e7725a6de13dfb687d09ba05bb462016"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/Hero-native-evidence.json",
+        "sha256": "4d79291739822db7da8547c1c52ac277b76379d1083f49371d3375c1e5698f7d"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "b4d1fe162fdd36a5d2fc74e519a22f48cb337826b323b85b52f4af8264788b04",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/Hero-native-evidence.json",
+        "sha256": "4d79291739822db7da8547c1c52ac277b76379d1083f49371d3375c1e5698f7d"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "b4d1fe162fdd36a5d2fc74e519a22f48cb337826b323b85b52f4af8264788b04",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "BlondeFan",
+      "role": "BlondeFan",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "11ad155c72e278d61872fe086df252a4f57b2ec4ad5945f0e276ab4ac201bdac",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/BlondeFan-native-evidence.json",
+        "sha256": "402964c72230095b76f648c57d453cab73ce03d82dcfaac0914bea71d74192ec"
+      },
+      "hair_outfit": "Source role BlondeFan source exact anchors [0, 15, 375, 385]; original native R6 appearance only; skin f7e4b2, outfit blonde, native hair donor/local static hair/wardrobe; original stepped Misc 78. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/BlondeFan-front.png",
+        "sha256": "045e82bd97a8aae977b784a6766438aa9967fc31e1cb4a568db5851c7532e558"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/BlondeFan-side.png",
+        "sha256": "a20677720e70a85f74e689ba704cd50ac173dcbbbcead82cb0937c3960d9b60b"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/BlondeFan-back.png",
+        "sha256": "9a402a87a886eb9fb1a5bd9cfd0131f0fc4a006a9cb4f9d4c99d0fa27d1f3741"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0000.png",
+          "sha256": "6028efc2ac4fe39d68f0fd56b68f79bb2fac615e147c8720873abf471e6a66ca"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0015.png",
+          "sha256": "b9a3d7c28c7da5356feddafd8fd5752ca11b7dc23e6f4a0a7041fb781fdfe16f"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0375.png",
+          "sha256": "1b271e7fa8df36b2c94eaa93fcc44ea202c8153f42d06c640b7b46b3f6afd020"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0385.png",
+          "sha256": "2874581315a2c23d3a622cc1eb16f15de9493327a4d002fc34e11b39ddd29921"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/BlondeFan-native-evidence.json",
+        "sha256": "402964c72230095b76f648c57d453cab73ce03d82dcfaac0914bea71d74192ec"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "dff325d5511600697dacc82c90a46b9e345e15f5f46568d6e3040b71db6225dd",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/BlondeFan-native-evidence.json",
+        "sha256": "402964c72230095b76f648c57d453cab73ce03d82dcfaac0914bea71d74192ec"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "dff325d5511600697dacc82c90a46b9e345e15f5f46568d6e3040b71db6225dd",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "BrunetteFan",
+      "role": "BrunetteFan",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "d7c8c1d8e2e94acbc0da1bd5a7cccff0a97a0654b56446bbd41c28d5564fa64d",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/BrunetteFan-native-evidence.json",
+        "sha256": "db5b0fb20332dcafddc175421e58c230049a6c20df91555e0fe38b6311414e23"
+      },
+      "hair_outfit": "Source role BrunetteFan source exact anchors [0, 205, 680]; original native R6 appearance only; skin efcfa8, outfit basic, native hair donor/local static hair/wardrobe; original stepped Misc 59. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/BrunetteFan-front.png",
+        "sha256": "02ea4c59f64b569b74e92ea617bee8018631619bcc02159a68cac774775600a7"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/BrunetteFan-side.png",
+        "sha256": "5030cd1020ee67cf1f86112ef0ec78d7b63911fb44dc3ec7564a6ee52e8c0462"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/BrunetteFan-back.png",
+        "sha256": "669f7cc35f72f71a16368c89cb85f65615f90ab02df336770d80d4a397aac9c9"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0000.png",
+          "sha256": "6028efc2ac4fe39d68f0fd56b68f79bb2fac615e147c8720873abf471e6a66ca"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0205.png",
+          "sha256": "434816347142d9af5bd87a518ec92f546c4625004f120da76d9ce815f5319931"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0680.png",
+          "sha256": "fb3a7968e0308592737e8029bf171386dfb75ec1d80bf9d986c8257fb7e0bcc5"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/BrunetteFan-native-evidence.json",
+        "sha256": "db5b0fb20332dcafddc175421e58c230049a6c20df91555e0fe38b6311414e23"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "ac3d41c2c110fd5e707115dabf4000dc47c385458eaae90cd26b6e1502135a68",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/BrunetteFan-native-evidence.json",
+        "sha256": "db5b0fb20332dcafddc175421e58c230049a6c20df91555e0fe38b6311414e23"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "ac3d41c2c110fd5e707115dabf4000dc47c385458eaae90cd26b6e1502135a68",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "BlueFan",
+      "role": "BlueFan",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "7c19e0612792057fa34097c2ca59e7450697aa3f1a2d50011c1d843d38a58ade",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/BlueFan-native-evidence.json",
+        "sha256": "0c7392832e0aa113e21c92a4e6477083e3f8854d8d6cbf4c3db4c2269d562fae"
+      },
+      "hair_outfit": "Source role BlueFan source exact anchors [0, 225, 237, 398]; original native R6 appearance only; skin fce2ad, outfit blue, native hair donor/local static hair/wardrobe; original stepped Misc 52. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/BlueFan-front.png",
+        "sha256": "999f850c5aa9e3f76582c727992bd18dfe04daf692b4309048e5844847a654c6"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/BlueFan-side.png",
+        "sha256": "06a227b3a28e6e0abac913643f2fa68daf76e6e3cc9878d5be5216d8fac0aea6"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/BlueFan-back.png",
+        "sha256": "7c0042e90fad51c6229f52dfdcfe26d459eb7cc2d960180098f2584b53cac3c3"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0000.png",
+          "sha256": "6028efc2ac4fe39d68f0fd56b68f79bb2fac615e147c8720873abf471e6a66ca"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0225.png",
+          "sha256": "b6479f1f642772be1c82049929fcc12139487c079ad1e784b437e09562ed018f"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0237.png",
+          "sha256": "d5e3561c103a2b9844af85db3c29bf6133b9e3049fd7a65d76be11a5c36cc47c"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0398.png",
+          "sha256": "e16c590f197591623df4d2e136d657e0c73850e77abf049cb4b6ee285130e8f0"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/BlueFan-native-evidence.json",
+        "sha256": "0c7392832e0aa113e21c92a4e6477083e3f8854d8d6cbf4c3db4c2269d562fae"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "5d53d94f103132f578f9f91c2abbf969fa1e1b7567cfa62b0a0e512ee5d2e060",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/BlueFan-native-evidence.json",
+        "sha256": "0c7392832e0aa113e21c92a4e6477083e3f8854d8d6cbf4c3db4c2269d562fae"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "5d53d94f103132f578f9f91c2abbf969fa1e1b7567cfa62b0a0e512ee5d2e060",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "WhiteFan",
+      "role": "WhiteFan",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "fe2f86260ae42db62cf12d7d763b62dca9c6a5f5bfe65b87760e265f410e4078",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/WhiteFan-native-evidence.json",
+        "sha256": "63d1de60156d62ef7967b89516fee365180e29fd2e9d44099bf86b8e28580660"
+      },
+      "hair_outfit": "Source role WhiteFan source exact anchors [0, 250, 375, 398]; original native R6 appearance only; skin e5d6bd, outfit plaid, native hair donor/local static hair/wardrobe; original stepped Misc 17. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/WhiteFan-front.png",
+        "sha256": "ae5211069a6acba9e56ddc94ca1d64bd261e5f3ff165e5553aa4681958095ed8"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/WhiteFan-side.png",
+        "sha256": "81589640d84970c741f58a8b51284789c45b768143680a74ef59bd5b4b8f07e3"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/WhiteFan-back.png",
+        "sha256": "9004285c121dd6865b9f78b6b8b1f601bb1ca0fa10d7a6a2190cc3910c4a5387"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0000.png",
+          "sha256": "6028efc2ac4fe39d68f0fd56b68f79bb2fac615e147c8720873abf471e6a66ca"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0250.png",
+          "sha256": "fb71e927e70d00f5332a141a66f56228071a1e765728488660e574a796435b74"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0375.png",
+          "sha256": "1b271e7fa8df36b2c94eaa93fcc44ea202c8153f42d06c640b7b46b3f6afd020"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0398.png",
+          "sha256": "e16c590f197591623df4d2e136d657e0c73850e77abf049cb4b6ee285130e8f0"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/WhiteFan-native-evidence.json",
+        "sha256": "63d1de60156d62ef7967b89516fee365180e29fd2e9d44099bf86b8e28580660"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "d41510a5e17260f88b3647b197c9a171883507f0a2877eacd15e48fe832dcbf2",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/WhiteFan-native-evidence.json",
+        "sha256": "63d1de60156d62ef7967b89516fee365180e29fd2e9d44099bf86b8e28580660"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "d41510a5e17260f88b3647b197c9a171883507f0a2877eacd15e48fe832dcbf2",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "CapeKid",
+      "role": "CapeKid",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "552499eeb297e35a31490b9fb656fd91f3ad1cbb256437be93c5d80ed349cf08",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/CapeKid-native-evidence.json",
+        "sha256": "0a9819cf658f8a8b060fbc53fb3e4a9a1f866949bcb08d4c7b35367537bfddae"
+      },
+      "hair_outfit": "Source role CapeKid source exact anchors [398, 415, 425, 495]; original native R6 appearance only; skin fff0bd, outfit cape, native hair donor/local static hair/wardrobe; original stepped Misc 52. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/CapeKid-front.png",
+        "sha256": "587670f3ee1df79406900d2f7dcd39283f3335d40fa6958b798823e5f1bf69e5"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/CapeKid-side.png",
+        "sha256": "e23dde2268498c698249a5003073fa201cee1a5937636b7273856e45ec238637"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/CapeKid-back.png",
+        "sha256": "5ec2f31b54a766909f5069929e4979769d8868b3680a34a4f2097d20d62ecb19"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0398.png",
+          "sha256": "e16c590f197591623df4d2e136d657e0c73850e77abf049cb4b6ee285130e8f0"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0415.png",
+          "sha256": "ecf41fe21dcdcb1930d2d7d18af89b7d73e5270fa1fb7e5be80d78a53fb68bb5"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0425.png",
+          "sha256": "88927ee04b54d93e7178554836fb78f9c8c8f17754d5eb917c938f4ae7c78757"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0495.png",
+          "sha256": "2910fef27777503f83e01995d52b072b88a9344b68a0f1e7565f776c5f6cd796"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/CapeKid-native-evidence.json",
+        "sha256": "0a9819cf658f8a8b060fbc53fb3e4a9a1f866949bcb08d4c7b35367537bfddae"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "9234e44a302ae0ec5051c1dd40413f87cf5088c21a3d9999aec4d8ed6939282b",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/CapeKid-native-evidence.json",
+        "sha256": "0a9819cf658f8a8b060fbc53fb3e4a9a1f866949bcb08d4c7b35367537bfddae"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "9234e44a302ae0ec5051c1dd40413f87cf5088c21a3d9999aec4d8ed6939282b",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "Robber",
+      "role": "Robber",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "00de945f891618f0e2dd1b9c8c7bde8ee18d0b05556422aa3141084df26c2b47",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/Robber-native-evidence.json",
+        "sha256": "2aa38ca587ddd05245414fcf9b19d72e2e209acef87f9f4172a7c57bcc27ea24"
+      },
+      "hair_outfit": "Source role Robber source exact anchors [102, 110, 183, 190]; original native R6 appearance only; skin f8d8ad, outfit robber, native hair donor/local static hair/wardrobe; original stepped Misc 132. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/Robber-front.png",
+        "sha256": "b4611cfbddd0654b86e441eaae44376a4de3968ab0ea3925bf5a11871195fc50"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/Robber-side.png",
+        "sha256": "bbc4fc73b43cdf28024b837870388b2bbc894438678c48fbc0db6874203e48b2"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/Robber-back.png",
+        "sha256": "bafa7c754e22a9af2cd4a9f5cbe812162851394b4c7b02fd7668781af00949cb"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0102.png",
+          "sha256": "2014659ef1bec1a361fb50ae558ebdc927428213f4dc045753b497a1b1200bf7"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0110.png",
+          "sha256": "7e46fe9eb5a1e03abe098cb5e9e4d8a1382a98097878ea140ac92bee241f2936"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0183.png",
+          "sha256": "5eb9b3a121148708b16ed403d72e7f2f4c86dd48282441dbb4f865ff830fcabe"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0190.png",
+          "sha256": "5722183bc9232ee61e031eee27bcd6e89163765eb230df803ebda9415adb1447"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/Robber-native-evidence.json",
+        "sha256": "2aa38ca587ddd05245414fcf9b19d72e2e209acef87f9f4172a7c57bcc27ea24"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "3985d92748447cbeff1ae1247d3d1ec5f6f6affe81dcfac225b4b99afa6cb62e",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/Robber-native-evidence.json",
+        "sha256": "2aa38ca587ddd05245414fcf9b19d72e2e209acef87f9f4172a7c57bcc27ea24"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "3985d92748447cbeff1ae1247d3d1ec5f6f6affe81dcfac225b4b99afa6cb62e",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "Police",
+      "role": "Police",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "e389d7978db8a8817813f9aad772d558ee236384ff61ede46970391cfd929fdc",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/Police-native-evidence.json",
+        "sha256": "7bcf71977d06ab6174705b0fed859e7a7c9fbcbcb8d488e039363e651ca82067"
+      },
+      "hair_outfit": "Source role Police source exact anchors [183, 190, 205]; original native R6 appearance only; skin f6d8aa, outfit police, native hair donor/local static hair/wardrobe; original stepped Misc 47. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/Police-front.png",
+        "sha256": "a4bc2dc42a00f27f3cea3738a7e3a45bc4b7bb61e292592156712770c02fa18e"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/Police-side.png",
+        "sha256": "3314f248155cbaa22e884362adf2a40ee70e17fef4627982dfb86e699dae2ace"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/Police-back.png",
+        "sha256": "6ea408c8bd1005910e29f311169135c6de7956b3ad03a5812dc73a83fcfaf970"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0183.png",
+          "sha256": "5eb9b3a121148708b16ed403d72e7f2f4c86dd48282441dbb4f865ff830fcabe"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0190.png",
+          "sha256": "5722183bc9232ee61e031eee27bcd6e89163765eb230df803ebda9415adb1447"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0205.png",
+          "sha256": "434816347142d9af5bd87a518ec92f546c4625004f120da76d9ce815f5319931"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/Police-native-evidence.json",
+        "sha256": "7bcf71977d06ab6174705b0fed859e7a7c9fbcbcb8d488e039363e651ca82067"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "010ebf56e348d0d8652cabde876b18a879ffb8a57de7c68c49229b4293d9f99d",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/Police-native-evidence.json",
+        "sha256": "7bcf71977d06ab6174705b0fed859e7a7c9fbcbcb8d488e039363e651ca82067"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "010ebf56e348d0d8652cabde876b18a879ffb8a57de7c68c49229b4293d9f99d",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "Driver",
+      "role": "Driver",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "404632459f8c805afc745953bcaac0f1de627534f8fb621fcb4aa3e86159677b",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/Driver-native-evidence.json",
+        "sha256": "84d280f71188d038de197170cde7a35e642c48a92382f353f4a61b387f789348"
+      },
+      "hair_outfit": "Source role Driver source exact anchors [666, 670]; original native R6 appearance only; skin efd2a1, outfit driver, native hair donor/local static hair/wardrobe; original stepped Misc 47. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/Driver-front.png",
+        "sha256": "a31d69a5dfb773879d8f51439ea179f8934c32e2c92e36a51acbce564792a6c6"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/Driver-side.png",
+        "sha256": "a79cd5dc3212527b882975de1d9e57e35866bc1024a03d5c614d98c5637ed651"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/Driver-back.png",
+        "sha256": "c432b404678f294cbb2bd72b689f1da0f21b4ffafac5f03abdb4a0cb8fef8b34"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0666.png",
+          "sha256": "160ad52fb720da079743cbde0a0ad4284ce13fb7cebfcddb14f60f7997badca5"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0670.png",
+          "sha256": "064fd794057fa3397c1ee31b2ffdc7f880ebf97e3decbc50e119904d04a3c266"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/Driver-native-evidence.json",
+        "sha256": "84d280f71188d038de197170cde7a35e642c48a92382f353f4a61b387f789348"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "8880876110c251e06bba93e9cf8121433ed06e63859013a71941aa1787c9cbff",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/Driver-native-evidence.json",
+        "sha256": "84d280f71188d038de197170cde7a35e642c48a92382f353f4a61b387f789348"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "8880876110c251e06bba93e9cf8121433ed06e63859013a71941aa1787c9cbff",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "Girl",
+      "role": "Girl",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "de7113253ba8f42e1f6dfccb692745748f2bda2d92922541a9730673346e3112",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/Girl-native-evidence.json",
+        "sha256": "c8c97961ebefac66f47564bfc9d7301e5ef4c46c888a02d339c19cdc9ed4061b"
+      },
+      "hair_outfit": "Source role Girl source exact anchors [600, 607, 622, 640]; original native R6 appearance only; skin f8dfc5, outfit girl, native hair donor/local static hair/wardrobe; original stepped Misc 102. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/Girl-front.png",
+        "sha256": "e6db30654ac25f27ba92274c66fd7b59eca527f2a7f11761dcb807e1cd0ca9c9"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/Girl-side.png",
+        "sha256": "bde5bd24acc260d19847d0b13e11faf57822ff04de7f24431d3053104382a31b"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/Girl-back.png",
+        "sha256": "f2685b39dbc262b857073654ce62adc6dd626cc3cdc9daa5df1330f3dbe855c5"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0600.png",
+          "sha256": "756f5fd092df717487f22234f5eb04954440e1f5606bf659e2973289628cc9dc"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0607.png",
+          "sha256": "e3465789ad1cbfacec2b83875938b8d5e1c2edb717573da629baea3839137960"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0622.png",
+          "sha256": "4db68375d798268925e0bd4545f0611cebf5cf1743b3bacf13fc01e54dbbdd87"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0640.png",
+          "sha256": "00d18c250fcba914c7d2d97922a3416d0f58f8f0d435001a15726dbf75380015"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/Girl-native-evidence.json",
+        "sha256": "c8c97961ebefac66f47564bfc9d7301e5ef4c46c888a02d339c19cdc9ed4061b"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "9393b0227884ba76edad67a82ad48b06c0589076aa6511b554e449647e4946cc",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/Girl-native-evidence.json",
+        "sha256": "c8c97961ebefac66f47564bfc9d7301e5ef4c46c888a02d339c19cdc9ed4061b"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "9393b0227884ba76edad67a82ad48b06c0589076aa6511b554e449647e4946cc",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "Anchor",
+      "role": "Anchor",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "c3aa1c8bbeadfca96bef7fa2d75b400362948100408472bc3f97ea9a252adbde",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/Anchor-native-evidence.json",
+        "sha256": "447919f412ea1d4e4045681f7663b1d238745bf8bcb3b1d6436acba6e7815fae"
+      },
+      "hair_outfit": "Source role Anchor source exact anchors [808, 817]; original native R6 appearance only; skin f9e8d7, outfit anchor, native hair donor/local static hair/wardrobe; original stepped Misc 44. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/Anchor-front.png",
+        "sha256": "3e8cfeca25449e2ba511c1a56cf3bd7cc44e01352e9690ad287471b00ff93faf"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/Anchor-side.png",
+        "sha256": "408aa95ffdbe4a290dab8eae90404f0c280fa6b81fc90e5e2a79dbc050b79ef0"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/Anchor-back.png",
+        "sha256": "1d26ee59392eb4a155d0137cdd68da854d29abdd4341e5bf44bc9bd7071a81b6"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0808.png",
+          "sha256": "2da228e6344e1874ff53fb82e5704982805062e3ac5039c79f567ae587a27b1c"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0817.png",
+          "sha256": "a11b001afd5f2da1beaaf91695a2052a374e411c74fa0be2f2e94670c7f8cf7c"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/Anchor-native-evidence.json",
+        "sha256": "447919f412ea1d4e4045681f7663b1d238745bf8bcb3b1d6436acba6e7815fae"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "8af9e148e46d837f17aff7edea2a1ba5ee1693d3f3bd4ff3672f84901850ca3d",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/Anchor-native-evidence.json",
+        "sha256": "447919f412ea1d4e4045681f7663b1d238745bf8bcb3b1d6436acba6e7815fae"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "8af9e148e46d837f17aff7edea2a1ba5ee1693d3f3bd4ff3672f84901850ca3d",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "Mom",
+      "role": "Mom",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "cbc3e33b88e7b3af7d5c185107ba511addb70c885d6c8eff319c482995a9cd1e",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/Mom-native-evidence.json",
+        "sha256": "122c2db895d1c8e811b1a94820f8627c7600353be2ba2be6a7c084461a22ae2d"
+      },
+      "hair_outfit": "Source role Mom source exact anchors [856, 870]; original native R6 appearance only; skin eed9b7, outfit mom, native hair donor/local static hair/wardrobe; original stepped Misc 75. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/Mom-front.png",
+        "sha256": "10edcd0677655eb97e4f59209daed499f93f08165d6500de9cb3a8fb30bb51f3"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/Mom-side.png",
+        "sha256": "a7493beb4723a0db88e46c69eb4251fc36091e50871f70e4e415a72577148710"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/Mom-back.png",
+        "sha256": "074247748d391e3bdd2abff9ee9d0bda9501f8dcb561237509644115acf3dd9d"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0856.png",
+          "sha256": "088d265fb0d8ca3c82cc3fccd72f52f3cdd501f29776058a4a8a5a67b70e468b"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0870.png",
+          "sha256": "0e6df52c25f0c72b63a1a9723b688610af3b69a852d00eadb37465d7d45ce772"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/Mom-native-evidence.json",
+        "sha256": "122c2db895d1c8e811b1a94820f8627c7600353be2ba2be6a7c084461a22ae2d"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "d70eeae2bf8a79899b36451d34c4503742000f6e13915a27d0f41ead21ede210",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/Mom-native-evidence.json",
+        "sha256": "122c2db895d1c8e811b1a94820f8627c7600353be2ba2be6a7c084461a22ae2d"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "d70eeae2bf8a79899b36451d34c4503742000f6e13915a27d0f41ead21ede210",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "General",
+      "role": "General",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "4ce46aba4a76ca3a1cdc0700a2610403696580dd20eac2ac88de238960b05454",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/General-native-evidence.json",
+        "sha256": "77e620579a17b904001ad07531c6cf224d316f07c89ee354de025beecef61c82"
+      },
+      "hair_outfit": "Source role General source exact anchors [967, 990]; original native R6 appearance only; skin eedcc1, outfit general, native hair donor/local static hair/wardrobe; original stepped Misc 92. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/General-front.png",
+        "sha256": "27967c11487011f807a0bf0f184e9496a31a430fe37c194d74760d7979bdc19c"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/General-side.png",
+        "sha256": "4466fc93866e8cb3ab9cb732559c0348c368f6feddc6c0735109c492152bcb81"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/General-back.png",
+        "sha256": "d65305ef633cb0c563a1c11482743bcf23a820231e396821f1d162651bb45494"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0967.png",
+          "sha256": "13f301456354c0eee5ec8d01dea791c61bfec590f69285658b7daba1075bc692"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0990.png",
+          "sha256": "c97b5dab31ba7a5e9dcdebabcda932424a07e01467e4e5b98c502d028edec665"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/General-native-evidence.json",
+        "sha256": "77e620579a17b904001ad07531c6cf224d316f07c89ee354de025beecef61c82"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "0367226ceab308b48e8d99458ebe880fc2f8470103cf933d2309c98b5e09dfa6",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/General-native-evidence.json",
+        "sha256": "77e620579a17b904001ad07531c6cf224d316f07c89ee354de025beecef61c82"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "0367226ceab308b48e8d99458ebe880fc2f8470103cf933d2309c98b5e09dfa6",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "AlienPilot",
+      "role": "AlienPilot",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "b9544932c3e21f95618699f5b2d6995d4fc76b11f9b7f88308b068b62330e1db",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/AlienPilot-native-evidence.json",
+        "sha256": "96c50ac2eab73d2e282a92bd328b5cbe30334fa11a0ae5e692356c89a60ab1ed"
+      },
+      "hair_outfit": "Source role AlienPilot source exact anchors [1297, 1310, 1324]; original native R6 appearance only; skin 8bf5c8, outfit alien, native hair donor/local static hair/wardrobe; original stepped Misc 5. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/AlienPilot-front.png",
+        "sha256": "afe75e8433eac13df9f730ec58aa4fd2f9a8aa5cfdc008196590dbadda4ae6aa"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/AlienPilot-side.png",
+        "sha256": "c4b5456193ea1fa4c7c700cba91bb42dba3083566b5ddaac9b6cf9ca57a93a8a"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/AlienPilot-back.png",
+        "sha256": "183b4170653353749f86273da981830e28ee34a1b296f98d0df127dfa19f4a53"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f1297.png",
+          "sha256": "a703fd73e1aefaa86949775493612c2bf617c64c0dcdfb74c82f4ae12b34fa54"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f1310.png",
+          "sha256": "21c12c9717900b297ae16087ab2a02d2145090dfaaf6f2bda7f2ca963315b054"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f1324.png",
+          "sha256": "20e77788637d371f2f6714e644683d9f27d5bbf6c0015872c47e1c4c2cff22cd"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/AlienPilot-native-evidence.json",
+        "sha256": "96c50ac2eab73d2e282a92bd328b5cbe30334fa11a0ae5e692356c89a60ab1ed"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "849c611ccb3436f585748d55c413600fd1a9e79e7bf32cac9f0b735523778a22",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/AlienPilot-native-evidence.json",
+        "sha256": "96c50ac2eab73d2e282a92bd328b5cbe30334fa11a0ae5e692356c89a60ab1ed"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "849c611ccb3436f585748d55c413600fd1a9e79e7bf32cac9f0b735523778a22",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "AlienMom",
+      "role": "AlienMom",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "c92893d08e8131541baba0a038cbbdf2f79bf3b7fc7323dbec832d050bff0f5e",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/AlienMom-native-evidence.json",
+        "sha256": "c3ddf80df91ff421b34b303f23db81780250374cda931b9b18845207e3f01a2f"
+      },
+      "hair_outfit": "Source role AlienMom source exact anchors [1336, 1350]; original native R6 appearance only; skin 9ddc7e, outfit alienmom, native hair donor/local static hair/wardrobe; original stepped Misc 132. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/AlienMom-front.png",
+        "sha256": "8a334d548957ca2b8a6ed128100efe2f4f06b2e92a7be6267c0c804ed0afb2f8"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/AlienMom-side.png",
+        "sha256": "6f0bac5ee6671f40f8f44fd81a4b0efa396156e8e857a282a5b2834e5ee7280d"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/AlienMom-back.png",
+        "sha256": "6cb81c4e29b6c76b049796fa720f066edc121cefc50c99870989e5973e32fe65"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f1336.png",
+          "sha256": "8702a0598360be4a542074709889baaaa1558de67f7f6c1a8937e8be0bd237ad"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f1350.png",
+          "sha256": "37c601bb699a2a070be901ed9caee161385d0f4b6f4ae22064226010e3a270fc"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/AlienMom-native-evidence.json",
+        "sha256": "c3ddf80df91ff421b34b303f23db81780250374cda931b9b18845207e3f01a2f"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "80599d1504ab6bab0e000de3750e5666640c5e1894f244511e075ed0311190c6",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/AlienMom-native-evidence.json",
+        "sha256": "c3ddf80df91ff421b34b303f23db81780250374cda931b9b18845207e3f01a2f"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "80599d1504ab6bab0e000de3750e5666640c5e1894f244511e075ed0311190c6",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    },
+    {
+      "id": "Statue",
+      "role": "Statue",
+      "asset_version": "SUPERHERO-recovery-R3-native",
+      "rig_fingerprint": "0792a073cb18a7be0b6f61f6ed48420b561e975184187bb85d0022452fe3f655",
+      "rig_proof": {
+        "path": "preflight/recovered-cast-witnesses/Statue-native-evidence.json",
+        "sha256": "c77f51d3d97408667a02733ada2ff7923ab3410fe2b18afb45c6fe604f9105ae"
+      },
+      "hair_outfit": "Source role Statue source exact anchors [0, 29, 41]; original native R6 appearance only; skin e2b520, outfit gold, native hair donor/local static hair/wardrobe; original stepped Misc 139. No new limb/face controls. Rebuilt after storage loss, not identical old native.",
+      "front": {
+        "path": "preflight/recovered-cast-witnesses/Statue-front.png",
+        "sha256": "1a4901fda2cfff502b51101129831572cb752b0617951fa941d85200597e923c"
+      },
+      "side": {
+        "path": "preflight/recovered-cast-witnesses/Statue-side.png",
+        "sha256": "6f99552b7eed8c8b095fc2f9ab7168d711408ba4e44d9aa567a0e9d467795af6"
+      },
+      "back": {
+        "path": "preflight/recovered-cast-witnesses/Statue-back.png",
+        "sha256": "70dd78e1bc46c821f57042bfdd856fc7fdf44e69012a15ff17b80da317166f62"
+      },
+      "source_refs": [
+        {
+          "path": "preflight/cast-source-anchors/f0000.png",
+          "sha256": "6028efc2ac4fe39d68f0fd56b68f79bb2fac615e147c8720873abf471e6a66ca"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0029.png",
+          "sha256": "53410ed2eb30e6c99a804aa892e7ce3fa9a2cf2704446df5312804f97bca90a3"
+        },
+        {
+          "path": "preflight/cast-source-anchors/f0041.png",
+          "sha256": "10de04ea207bc252221ec963ff312cc0b4d4d7cc48dc80672200057b43bd0290"
+        }
+      ],
+      "source_visibility": "Actual exact original roles multiple source anchors; occluded back/hidden details are simple stable donor approximations, not claim exact hidden texture.",
+      "misc_binding_proof": {
+        "path": "preflight/recovered-cast-witnesses/Statue-native-evidence.json",
+        "sha256": "c77f51d3d97408667a02733ada2ff7923ab3410fe2b18afb45c6fe604f9105ae"
+      },
+      "review": {
+        "reviewer": "root-reviewer",
+        "role": "root",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:47:14Z",
+        "basis_sha256": "20142e4864840e35104c5294218819c5c553216cecec19e99a0feb2d3225bc3d",
+        "notes": "Root independently reviewed R3 actual all4 group 3-view/source, 16 QA5 PASS and 103 referenced files exact hash. Source-identifiable current cast, long locks/black hood and hair issues repaired, accepted minor native appearance difference. No scene approval."
+      },
+      "rig_data_diff": {
+        "path": "preflight/recovered-cast-witnesses/Statue-native-evidence.json",
+        "sha256": "c77f51d3d97408667a02733ada2ff7923ab3410fe2b18afb45c6fe604f9105ae"
+      },
+      "qa5_review": {
+        "reviewer": "independent-qa5",
+        "role": "qa5",
+        "decision": "PASS",
+        "utc": "2026-12-30T11:45:33.516522Z",
+        "basis_sha256": "20142e4864840e35104c5294218819c5c553216cecec19e99a0feb2d3225bc3d",
+        "notes": "Independent exact source/current R3 actual front/side/back and original V8 reference review, 16 native six-part rig equivalent + packed Misc. Long source locks restored, Girl curl tips, CapeKid hair, Robber full black hood side/back. Minor native donor silhouette/texture seam accepted nonblocking. Cast only, no scene BUILD/approval."
+      },
+      "produced_by": "producer-agent2"
+    }
+  ],
+  "motion_library": [],
+  "assets": [
+    {
+      "id": "SH-PLAZA",
+      "kind": "environment_large",
+      "description": "Source f0–101 civic plaza with terracotta ring and pale paving, low stage/glass building, bricks/books store, shop fronts, direction/shadows and source paper, build native geometries from actual references. No generic online city. All native placement frozen per scene where source requires.",
+      "origin": "authored",
+      "search_attempts": [],
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "license_url": null,
+      "download_or_model": {
+        "path": "preflight/recovery-asset-and-authored-recipes.json",
+        "sha256": "7be300885fea8fab1a5433e85ad79ffe4e085bbb7160ad8c198de9ce680e5fb3"
+      },
+      "license_proof": null
+    },
+    {
+      "id": "SH-DISPLAY",
+      "kind": "other",
+      "description": "Physical raised native linked Hero head from approved cast with source Misc130 and real cast shadow, gold native Statue139 same scale/position, yellow rectangular board 2D OUR HERO and caption separate, no expression geometry.",
+      "origin": "authored",
+      "search_attempts": [],
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "license_url": null,
+      "download_or_model": {
+        "path": "preflight/recovery-asset-and-authored-recipes.json",
+        "sha256": "7be300885fea8fab1a5433e85ad79ffe4e085bbb7160ad8c198de9ce680e5fb3"
+      },
+      "license_proof": null
+    },
+    {
+      "id": "SH-PLACARDS",
+      "kind": "other",
+      "description": "Source ordinary rectangular cut paper fans sign words with simple native mesh and native grip or source occlusion. Confetti actual physical keyed flat colored paper; source phase f38–47 white crossing then green, no invented gestures.",
+      "origin": "authored",
+      "search_attempts": [],
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "license_url": null,
+      "download_or_model": {
+        "path": "preflight/recovery-asset-and-authored-recipes.json",
+        "sha256": "7be300885fea8fab1a5433e85ad79ffe4e085bbb7160ad8c198de9ce680e5fb3"
+      },
+      "license_proof": null
+    },
+    {
+      "id": "SH-PIANO",
+      "kind": "basic_furniture",
+      "description": "Large source black grand piano self-build native rounded case, raised lid, three sturdy legs; source f77 true cast precursor shadow, f78 airborne and f79 safe support behind Hero. Source dust physical geometry and actual detached fragments only. Each named evaluated mesh support checked, including tiny fragments f101; no physical collision with native Hero or invented strike.",
+      "origin": "authored",
+      "search_attempts": [],
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "license_url": null,
+      "download_or_model": {
+        "path": "preflight/recovery-asset-and-authored-recipes.json",
+        "sha256": "7be300885fea8fab1a5433e85ad79ffe4e085bbb7160ad8c198de9ce680e5fb3"
+      },
+      "license_proof": null
+    },
+    {
+      "id": "SH-CASH",
+      "kind": "special_small",
+      "description": "Actual pinned CC0 free six bundle GLB; isolate one donor component, match original thin yellow-banded bundle. f85 edge, f86–87 crop, f88–92 trajectory, first actual native hand contact f93 and held f94–101; no cash invented before cause.",
+      "origin": "online_free_licensed",
+      "search_attempts": [
+        "Existing earlier exact source-matching donor verified again actual source f85–101; Tevy pinned CC0 single bundle in six-stack available; direct download actual 125548 bytes and GLB header verified."
+      ],
+      "source_url": "https://tevy.dev/models/banknote-stack",
+      "author": "tevy",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download_or_model": {
+        "path": "preflight/props/banknote-stack-v1-lod0.glb",
+        "sha256": "e18717706f657f93f28d0be374c333168e04ae4c4e8bd5e68b944e2196d4874f"
+      },
+      "license_proof": {
+        "path": "preflight/props/banknote-license-and-provenance.json",
+        "sha256": "8dea9b2e67a7ae8542f5952f516161e2ebc211ce89504460a3951d41c1cc43a4"
+      }
+    },
+    {
+      "id": "SH-CAPTION",
+      "kind": "other",
+      "description": "Faithful visible text only from original shot source exact ordinal; use native offline title and white/black outline readable phone. No source audio or protected music.",
+      "origin": "authored",
+      "search_attempts": [],
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "license_url": null,
+      "download_or_model": {
+        "path": "preflight/recovery-asset-and-authored-recipes.json",
+        "sha256": "7be300885fea8fab1a5433e85ad79ffe4e085bbb7160ad8c198de9ce680e5fb3"
+      },
+      "license_proof": null
+    }
+  ],
+  "shots": [
+    {
+      "id": "SUPERHERO-S001",
+      "first": 0,
+      "last": 15,
+      "intent": "Public crowd faces ordinary Hero; sign OUR HERO and gold statue, confetti; native live Hero grin Misc130 arms down.",
+      "camera_spec": "Original f0–15 source slow push toward grounded live Hero; source same figure static no forward actor travel, crowd edges source.",
+      "action_spec": "Source Hero steady feet/arms down, original grin Misc130, fans source stop static with placards, statue139. Source no invented gestures.",
+      "environment_lighting_spec": "Self-build source plaza architecture; source actual lit/shadow/local face cloth detail, normal balanced daylight no glare/no dark grade, real global and each relevant light shadow. Same world across all scene angles. Source native source caption none f0 then EVERYONE→IN.",
+      "props_and_states": "Hero, BlondeFan, BrunetteFan, BlueFan, WhiteFan, Statue; Source crowd held placards with actual original native distal grip; no handoff. Hero hands down, planted static; source camera push not actor travel.",
+      "continuity_in": "Source episode start.",
+      "continuity_out": "Source actual hard cut f15→16; preserve state; no interpolated fake transition.",
+      "comedy": {
+        "intent": "Single source causal plot from praise to denial then accidental lucky payoff; Source Hero steady feet/arms down, original grin Misc130, fans source stop static with placards, statue139. Source no invented gestures.",
+        "audience_sees": "Source direct none f0 then EVERYONE→IN",
+        "setup": null,
+        "reaction": null,
+        "hold": null,
+        "payoff": null,
+        "not_applicable_reason": "Intermediate camera angle within whole semantic source scene; phase sheet captures full setup, reaction, hold, payoff; never add independent gag."
+      },
+      "cast_variants": [
+        "BlondeFan",
+        "BlueFan",
+        "BrunetteFan",
+        "Hero",
+        "Statue",
+        "WhiteFan"
+      ],
+      "motion_ids": [],
+      "asset_ids": [
+        "SH-PLAZA",
+        "SH-DISPLAY",
+        "SH-PLACARDS",
+        "SH-CAPTION"
+      ],
+      "v1": null,
+      "v2": null,
+      "critical_beats": [
+        {
+          "id": "SUPERHERO-S001-beat",
+          "before": 0,
+          "beat": 1,
+          "after": 12,
+          "cause_and_intent": "Source Hero steady feet/arms down, original grin Misc130, fans source stop static with placards, statue139. Source no invented gestures."
+        }
+      ],
+      "interpolation_spec": "Exact source ordinal/PTS 30fps, original cut boundaries as above. Native physical action continuous across frames; no unintended 1-frame snap except exact original f54→55 camera snap and f79/80 source impact; original Misc only stepped. Evaluate native contacts/soles and projection independently from camera. No invented IK."
+    },
+    {
+      "id": "SUPERHERO-S002",
+      "first": 16,
+      "last": 28,
+      "intent": "Hard source cut into physical raised billboard Hero portrait Misc130, visible physical cast shadow, source title and partial same static gold statue139.",
+      "camera_spec": "Hard f16 close to physical portrait; f16–28 smooth slight push, preserve statue below text and f27 no noisy camera leap.",
+      "action_spec": "Static physically raised native display hero Misc130 and same statue139; no live actor movement.",
+      "environment_lighting_spec": "Self-build source plaza architecture; source actual lit/shadow/local face cloth detail, normal balanced daylight no glare/no dark grade, real global and each relevant light shadow. Same world across all scene angles. Source native source caption MY→CITY→THINKS.",
+      "props_and_states": "Hero, Statue; No new live actor/held prop; physical linked static display only, no source live hands or soles; static portrait and statue native world pose.",
+      "continuity_in": "Hard source cut f15→16, same staged real objects/actor identities, verify actual 4+4 frames and gaze/hand/feet/prop/pose/placement.",
+      "continuity_out": "Source actual hard cut f28→29; preserve state; no interpolated fake transition.",
+      "comedy": {
+        "intent": "Single source causal plot from praise to denial then accidental lucky payoff; Static physically raised native display hero Misc130 and same statue139; no live actor movement.",
+        "audience_sees": "Source direct MY→CITY→THINKS",
+        "setup": null,
+        "reaction": null,
+        "hold": null,
+        "payoff": null,
+        "not_applicable_reason": "Intermediate camera angle within whole semantic source scene; phase sheet captures full setup, reaction, hold, payoff; never add independent gag."
+      },
+      "cast_variants": [
+        "Hero",
+        "Statue"
+      ],
+      "motion_ids": [],
+      "asset_ids": [
+        "SH-PLAZA",
+        "SH-DISPLAY",
+        "SH-PLACARDS",
+        "SH-CAPTION"
+      ],
+      "v1": null,
+      "v2": null,
+      "critical_beats": [
+        {
+          "id": "SUPERHERO-S002-beat",
+          "before": 16,
+          "beat": 19,
+          "after": 28,
+          "cause_and_intent": "Static physically raised native display hero Misc130 and same statue139; no live actor movement."
+        }
+      ],
+      "interpolation_spec": "Exact source ordinal/PTS 30fps, original cut boundaries as above. Native physical action continuous across frames; no unintended 1-frame snap except exact original f54→55 camera snap and f79/80 source impact; original Misc only stepped. Evaluate native contacts/soles and projection independently from camera. No invented IK."
+    },
+    {
+      "id": "SUPERHERO-S003",
+      "first": 29,
+      "last": 53,
+      "intent": "Same source gold statue low angle/push; strong gold foil source and white confetti crosses lenses f38–47 then green piece moves down. Physical same raised portrait static.",
+      "camera_spec": "Hard f29 low upward statue crop giant torso, controlled smooth orbit/push f29–53, legs crop; source actual white paper crossing.",
+      "action_spec": "Same rigid native statue139 and display130, white physical paper f38–47 crosses lenses, then green paper.",
+      "environment_lighting_spec": "Self-build source plaza architecture; source actual lit/shadow/local face cloth detail, normal balanced daylight no glare/no dark grade, real global and each relevant light shadow. Same world across all scene angles. Source native source caption THINKS→I’M→A→SUPERHERO.",
+      "props_and_states": "Hero, Statue; No invented face change or props held; same native rigid sculpture and real moving source confetti; source cropping lower legs.",
+      "continuity_in": "Hard source cut f28→29, same staged real objects/actor identities, verify actual 4+4 frames and gaze/hand/feet/prop/pose/placement.",
+      "continuity_out": "Source actual hard cut f53→54; preserve state; no interpolated fake transition.",
+      "comedy": {
+        "intent": "Single source causal plot from praise to denial then accidental lucky payoff; Same rigid native statue139 and display130, white physical paper f38–47 crosses lenses, then green paper.",
+        "audience_sees": "Source direct THINKS→I’M→A→SUPERHERO",
+        "setup": null,
+        "reaction": null,
+        "hold": null,
+        "payoff": null,
+        "not_applicable_reason": "Intermediate camera angle within whole semantic source scene; phase sheet captures full setup, reaction, hold, payoff; never add independent gag."
+      },
+      "cast_variants": [
+        "Hero",
+        "Statue"
+      ],
+      "motion_ids": [],
+      "asset_ids": [
+        "SH-PLAZA",
+        "SH-DISPLAY",
+        "SH-PLACARDS",
+        "SH-CAPTION"
+      ],
+      "v1": null,
+      "v2": null,
+      "critical_beats": [
+        {
+          "id": "SUPERHERO-S003-beat",
+          "before": 29,
+          "beat": 41,
+          "after": 53,
+          "cause_and_intent": "Same rigid native statue139 and display130, white physical paper f38–47 crosses lenses, then green paper."
+        }
+      ],
+      "interpolation_spec": "Exact source ordinal/PTS 30fps, original cut boundaries as above. Native physical action continuous across frames; no unintended 1-frame snap except exact original f54→55 camera snap and f79/80 source impact; original Misc only stepped. Evaluate native contacts/soles and projection independently from camera. No invented IK."
+    },
+    {
+      "id": "SUPERHERO-S004",
+      "first": 54,
+      "last": 66,
+      "intent": "Hard source f54 transition to live genuinely worried Hero Misc16 black zip hoodie, f55 original quick snap and close hold.",
+      "camera_spec": "Hard f54 new live mid framing, f55 sharp original snap and f56–66 close hold with tiny natural source head movement.",
+      "action_spec": "Native live Hero worried original Misc16, same visible native black zip wardrobe, native limbs down no invented gesture; statue remains.",
+      "environment_lighting_spec": "Self-build source plaza architecture; source actual lit/shadow/local face cloth detail, normal balanced daylight no glare/no dark grade, real global and each relevant light shadow. Same world across all scene angles. Source native source caption SUPERHERO→I’M→NOT.",
+      "props_and_states": "Hero, Statue; Both original native arms down, no held object. Same public statue behind unchanged; camera snap, not actor motion.",
+      "continuity_in": "Hard source cut f53→54, same staged real objects/actor identities, verify actual 4+4 frames and gaze/hand/feet/prop/pose/placement.",
+      "continuity_out": "Source actual hard cut f66→67; preserve state; no interpolated fake transition.",
+      "comedy": {
+        "intent": "Single source causal plot from praise to denial then accidental lucky payoff; Native live Hero worried original Misc16, same visible native black zip wardrobe, native limbs down no invented gesture; statue remains.",
+        "audience_sees": "Source direct SUPERHERO→I’M→NOT",
+        "setup": null,
+        "reaction": null,
+        "hold": null,
+        "payoff": null,
+        "not_applicable_reason": "Intermediate camera angle within whole semantic source scene; phase sheet captures full setup, reaction, hold, payoff; never add independent gag."
+      },
+      "cast_variants": [
+        "Hero",
+        "Statue"
+      ],
+      "motion_ids": [],
+      "asset_ids": [
+        "SH-PLAZA",
+        "SH-DISPLAY",
+        "SH-CAPTION"
+      ],
+      "v1": null,
+      "v2": null,
+      "critical_beats": [
+        {
+          "id": "SUPERHERO-S004-beat",
+          "before": 54,
+          "beat": 55,
+          "after": 56,
+          "cause_and_intent": "Native live Hero worried original Misc16, same visible native black zip wardrobe, native limbs down no invented gesture; statue remains."
+        }
+      ],
+      "interpolation_spec": "Exact source ordinal/PTS 30fps, original cut boundaries as above. Native physical action continuous across frames; no unintended 1-frame snap except exact original f54→55 camera snap and f79/80 source impact; original Misc only stepped. Evaluate native contacts/soles and projection independently from camera. No invented IK."
+    },
+    {
+      "id": "SUPERHERO-S005",
+      "first": 67,
+      "last": 84,
+      "intent": "Hard camera cut f67 medium plaza, native live Hero grin Misc130, both original arm pivots raised with pale end surfaces inward.; Actual source broad physical shadow on gold chest f77 before piano visible, f78 thick dark grand airborne behind Hero, f79 grounded safely behind Hero no impact to actor.; Same native piano rests, source pale impact dust visible f79–84, brighter source localized f83–84, original camera settles and Hero held posture source grin.",
+      "camera_spec": "Hard f67 new medium live palm view; source camera small actual f79/f80 impact then stable; no invented dodge.",
+      "action_spec": "Native grin130, inward original hands fixed using native arm pivots, actual ground support. Piano precursor f77 physically shadow, airborne f78 behind actor then landed safely f79, source dust f79–85, no hit/dodge.",
+      "environment_lighting_spec": "Self-build source plaza architecture; source actual lit/shadow/local face cloth detail, normal balanced daylight no glare/no dark grade, real global and each relevant light shadow. Same world across all scene angles. Source native source caption NOT→I’M→JUST→INSANELY.",
+      "props_and_states": "Hero, BlondeFan, BlueFan, Statue; No held prop or independent wrist/finger. Original crop fans source identity and body posture. Source camera and native body relative movement tracked.; Hero, BlondeFan, BlueFan, Statue; Physical self-authored large prop world pose/scale, true source light occlusion, actual source piano feet contact after landing and no real collision with Hero, no invented dodge; source camera bump f79→80.; Hero, BlondeFan, BlueFan, Statue; Same prop state supported behind actor; original palms inward and same native hand surfaces; actual source impact puffs persist across next camera. No invented actor harm.",
+      "continuity_in": "Hard source cut f66→67, same staged real objects/actor identities, verify actual 4+4 frames and gaze/hand/feet/prop/pose/placement.",
+      "continuity_out": "Source actual hard cut f84→85; preserve state; no interpolated fake transition.",
+      "comedy": {
+        "intent": "Single source causal plot from praise to denial then accidental lucky payoff; Native grin130, inward original hands fixed using native arm pivots, actual ground support. Piano precursor f77 physically shadow, airborne f78 behind actor then landed safely f79, source dust f79–85, no hit/dodge.",
+        "audience_sees": "Source direct NOT→I’M→JUST→INSANELY",
+        "setup": null,
+        "reaction": null,
+        "hold": null,
+        "payoff": null,
+        "not_applicable_reason": "Intermediate camera angle within whole semantic source scene; phase sheet captures full setup, reaction, hold, payoff; never add independent gag."
+      },
+      "cast_variants": [
+        "BlondeFan",
+        "BlueFan",
+        "Hero",
+        "Statue"
+      ],
+      "motion_ids": [],
+      "asset_ids": [
+        "SH-PLAZA",
+        "SH-DISPLAY",
+        "SH-PIANO",
+        "SH-PLACARDS",
+        "SH-CAPTION"
+      ],
+      "v1": null,
+      "v2": null,
+      "critical_beats": [
+        {
+          "id": "SUPERHERO-S005-beat",
+          "before": 76,
+          "beat": 77,
+          "after": 79,
+          "cause_and_intent": "Native grin130, inward original hands fixed using native arm pivots, actual ground support. Piano precursor f77 physically shadow, airborne f78 behind actor then landed safely f79, source dust f79–85, no hit/dodge."
+        }
+      ],
+      "interpolation_spec": "Exact source ordinal/PTS 30fps, original cut boundaries as above. Native physical action continuous across frames; no unintended 1-frame snap except exact original f54→55 camera snap and f79/80 source impact; original Misc only stepped. Evaluate native contacts/soles and projection independently from camera. No invented IK."
+    },
+    {
+      "id": "SUPERHERO-S006",
+      "first": 85,
+      "last": 101,
+      "intent": "Source original hard cut f85 frontal view, Hero native mask grin Misc139 with live source skin, same static statue139/portrait130. Source BOOKS actual brick right building; source same piano dust persists f85–89, fragments appear f90 onward. Original camera fast push f86–89.; Original source cash reaches native hand f93 then source held bundle f94–101, caption LUCKY f95–101. Source piano silhouette remains and dark/light small fragments + local dust through f101. At f102 new bank robber action.",
+      "camera_spec": "Hard f85 original frontal slight left lens, rapid push f86–89 then held camera; f85 cash tiny edge, crop86–87 then visible trajectory and hold.",
+      "action_spec": "Source live Hero139 human skin, native left arm raises f86–89, right arm down. Cash f85 edge, cropped f86–87, re-entry f88–92 airborne no contact, real native left distal endpoint/held f93–101. Same safe piano behind and source dust/fragment state.",
+      "environment_lighting_spec": "Self-build source plaza architecture; source actual lit/shadow/local face cloth detail, normal balanced daylight no glare/no dark grade, real global and each relevant light shadow. Same world across all scene angles. Source native source caption INSANELY→LUCKY.",
+      "props_and_states": "Hero, Statue; Source f85 tiny cash upper-left edge; same downloaded licensed cash temporarily cropped f86–87, re-enters f88 then rotates downward f89–92. Native screen-left Left Arm raises f86–89, f87 brief pale original sleeve source reflection, right arm down. No grip/contact before f93.; Hero, Statue; One source banknote thin licensed bundle follows same native raised end/palm; f93 initial real source contact, f94 source intended thin small prop grip overlap and held. Actual measured native plane/nearest/surface candidates, no invented fingers or loose dup. Source fragments from actual authored piano components; main legs stay on actual floor, evaluate each animated fragment and no floor penetration. Prior historic f101 aggregate −.10844 unresolved exact part; rebuild prevent/correct actual fragment surface support.",
+      "continuity_in": "Hard source cut f84→85, same staged real objects/actor identities, verify actual 4+4 frames and gaze/hand/feet/prop/pose/placement.",
+      "continuity_out": "Source actual hard cut f101→102; preserve state; no interpolated fake transition.",
+      "comedy": {
+        "intent": "Single source causal plot from praise to denial then accidental lucky payoff; Source live Hero139 human skin, native left arm raises f86–89, right arm down. Cash f85 edge, cropped f86–87, re-entry f88–92 airborne no contact, real native left distal endpoint/held f93–101. Same safe piano behind and source dust/fragment state.",
+        "audience_sees": "Source direct INSANELY→LUCKY",
+        "setup": null,
+        "reaction": null,
+        "hold": null,
+        "payoff": null,
+        "not_applicable_reason": "Intermediate camera angle within whole semantic source scene; phase sheet captures full setup, reaction, hold, payoff; never add independent gag."
+      },
+      "cast_variants": [
+        "Hero",
+        "Statue"
+      ],
+      "motion_ids": [],
+      "asset_ids": [
+        "SH-PLAZA",
+        "SH-DISPLAY",
+        "SH-PIANO",
+        "SH-CASH",
+        "SH-CAPTION"
+      ],
+      "v1": null,
+      "v2": null,
+      "critical_beats": [
+        {
+          "id": "SUPERHERO-S006-beat",
+          "before": 92,
+          "beat": 93,
+          "after": 94,
+          "cause_and_intent": "Source live Hero139 human skin, native left arm raises f86–89, right arm down. Cash f85 edge, cropped f86–87, re-entry f88–92 airborne no contact, real native left distal endpoint/held f93–101. Same safe piano behind and source dust/fragment state."
+        }
+      ],
+      "interpolation_spec": "Exact source ordinal/PTS 30fps, original cut boundaries as above. Native physical action continuous across frames; no unintended 1-frame snap except exact original f54→55 camera snap and f79/80 source impact; original Misc only stepped. Evaluate native contacts/soles and projection independently from camera. No invented IK."
+    },
+    {
+      "id": "SUPERHERO-S007",
+      "first": 102,
+      "last": 115,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S008",
+      "first": 116,
+      "last": 131,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S009",
+      "first": 132,
+      "last": 144,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S010",
+      "first": 145,
+      "last": 149,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S011",
+      "first": 150,
+      "last": 171,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S012",
+      "first": 172,
+      "last": 182,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S013",
+      "first": 183,
+      "last": 198,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S014",
+      "first": 199,
+      "last": 224,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S015",
+      "first": 225,
+      "last": 249,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S016",
+      "first": 250,
+      "last": 267,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S017",
+      "first": 268,
+      "last": 279,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S018",
+      "first": 280,
+      "last": 297,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S019",
+      "first": 298,
+      "last": 329,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S020",
+      "first": 330,
+      "last": 346,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S021",
+      "first": 347,
+      "last": 366,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S022",
+      "first": 367,
+      "last": 393,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S023",
+      "first": 394,
+      "last": 415,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S024",
+      "first": 416,
+      "last": 434,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S025",
+      "first": 435,
+      "last": 451,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S026",
+      "first": 452,
+      "last": 478,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S027",
+      "first": 479,
+      "last": 493,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S028",
+      "first": 494,
+      "last": 513,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S029",
+      "first": 514,
+      "last": 531,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S030",
+      "first": 532,
+      "last": 548,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S031",
+      "first": 549,
+      "last": 561,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S032",
+      "first": 562,
+      "last": 570,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S033",
+      "first": 571,
+      "last": 595,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S034",
+      "first": 596,
+      "last": 621,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S035",
+      "first": 622,
+      "last": 638,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S036",
+      "first": 639,
+      "last": 665,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S037",
+      "first": 666,
+      "last": 679,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S038",
+      "first": 680,
+      "last": 711,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S039",
+      "first": 712,
+      "last": 729,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S040",
+      "first": 730,
+      "last": 749,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S041",
+      "first": 750,
+      "last": 768,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S042",
+      "first": 769,
+      "last": 788,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S043",
+      "first": 789,
+      "last": 807,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S044",
+      "first": 808,
+      "last": 825,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S045",
+      "first": 826,
+      "last": 855,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S046",
+      "first": 856,
+      "last": 882,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S047",
+      "first": 883,
+      "last": 908,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S048",
+      "first": 909,
+      "last": 926,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S049",
+      "first": 927,
+      "last": 943,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S050",
+      "first": 944,
+      "last": 966,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S051",
+      "first": 967,
+      "last": 988,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S052",
+      "first": 989,
+      "last": 1010,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S053",
+      "first": 1011,
+      "last": 1042,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S054",
+      "first": 1043,
+      "last": 1061,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S055",
+      "first": 1062,
+      "last": 1082,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S056",
+      "first": 1083,
+      "last": 1101,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S057",
+      "first": 1102,
+      "last": 1127,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S058",
+      "first": 1128,
+      "last": 1153,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S059",
+      "first": 1154,
+      "last": 1169,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S060",
+      "first": 1170,
+      "last": 1190,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S061",
+      "first": 1191,
+      "last": 1205,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S062",
+      "first": 1206,
+      "last": 1263,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S063",
+      "first": 1264,
+      "last": 1296,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S064",
+      "first": 1297,
+      "last": 1323,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S065",
+      "first": 1324,
+      "last": 1335,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S066",
+      "first": 1336,
+      "last": 1359,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S067",
+      "first": 1360,
+      "last": 1372,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S068",
+      "first": 1373,
+      "last": 1389,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S069",
+      "first": 1390,
+      "last": 1409,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S070",
+      "first": 1410,
+      "last": 1422,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S071",
+      "first": 1423,
+      "last": 1440,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S072",
+      "first": 1441,
+      "last": 1462,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    },
+    {
+      "id": "SUPERHERO-S073",
+      "first": 1463,
+      "last": 1468,
+      "intent": null,
+      "camera_spec": null,
+      "action_spec": null,
+      "environment_lighting_spec": null,
+      "props_and_states": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "comedy": null,
+      "cast_variants": null,
+      "motion_ids": null,
+      "asset_ids": null,
+      "v1": null,
+      "v2": null,
+      "critical_beats": null,
+      "interpolation_spec": null
+    }
+  ],
+  "cuts": [],
+  "issues": [],
+  "v1_lock": null,
+  "v2_release": null,
+  "authority": {
+    "producer": "producer-agent2",
+    "qa5": "independent-qa5",
+    "root": "root-reviewer"
+  },
+  "preflight": {
+    "status": "PASS",
+    "produced_by": "producer-agent2",
+    "source_analysis": {
+      "path": "recovery/recovery-source-and-historic-lineage.json",
+      "sha256": "fedbe43d857fdf6f6dc0c1eef2e2f87a55604f9a19ac571ba8610567d231be3f"
+    },
+    "story_and_shot_spec": {
+      "path": "source-spec/source-semantic-partition.json",
+      "sha256": "7cf281d5fe0abee9cc23778113806fc08a1eccbe352a86c4d69f116df86daf55"
+    },
+    "cast_rig_misc_audit": {
+      "path": "preflight/recovered-cast-witnesses/reopen-proof.json",
+      "sha256": "9eefb3920e460dc7f0d0f26a988184005c492907ca13c7ffb03b69b2e02403b4"
+    },
+    "map_base_audit": {
+      "path": "preflight/recovery-map-base-audit.json",
+      "sha256": "dafb5a680f68bcdf1eb510abb5bba4a8cd160bfe8269a9789bc4ee4fe4ebb630"
+    },
+    "asset_audit": {
+      "path": "preflight/recovery-asset-and-authored-recipes.json",
+      "sha256": "7be300885fea8fab1a5433e85ad79ffe4e085bbb7160ad8c198de9ce680e5fb3"
+    },
+    "checks": {
+      "source_bytes": {
+        "status": "PASS",
+        "reason": "Current actual recovered exact evidence; verify independent dual approval before scene attempt.",
+        "na_kind": null,
+        "evidence": {
+          "path": "input/SUPERHERO.mp4",
+          "sha256": "1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133"
+        }
+      },
+      "exact_pts": {
+        "status": "PASS",
+        "reason": "Current actual recovered exact evidence; verify independent dual approval before scene attempt.",
+        "na_kind": null,
+        "evidence": {
+          "path": "source-spec/pts-manifest.json",
+          "sha256": "7e2e6082c50130282aad5da2bf548b3404ef85c5eb954395df9bd559603f0f38"
+        }
+      },
+      "story_intent": {
+        "status": "PASS",
+        "reason": "Current actual recovered exact evidence; verify independent dual approval before scene attempt.",
+        "na_kind": null,
+        "evidence": {
+          "path": "source-spec/source-semantic-partition.json",
+          "sha256": "7cf281d5fe0abee9cc23778113806fc08a1eccbe352a86c4d69f116df86daf55"
+        }
+      },
+      "complete_shot_plan": {
+        "status": "PASS",
+        "reason": "Current actual recovered exact evidence; verify independent dual approval before scene attempt.",
+        "na_kind": null,
+        "evidence": {
+          "path": "source-spec/source-semantic-partition.json",
+          "sha256": "7cf281d5fe0abee9cc23778113806fc08a1eccbe352a86c4d69f116df86daf55"
+        }
+      },
+      "cast_appearance": {
+        "status": "PASS",
+        "reason": "Actual exact R3 current 16 original source role turnaround and native appearance; all sixteen independent QA5 and root current cast bases actual PASS.",
+        "na_kind": null,
+        "evidence": {
+          "path": "preflight/recovery-cast-spec.json",
+          "sha256": "f6e1043ccb12123427f34459f3bd707ef675133ed733067d98eefefdc2a89875"
+        }
+      },
+      "native_rig_misc": {
+        "status": "PASS",
+        "reason": "Current actual recovered exact evidence; verify independent dual approval before scene attempt.",
+        "na_kind": null,
+        "evidence": {
+          "path": "preflight/recovered-cast-witnesses/reopen-proof.json",
+          "sha256": "9eefb3920e460dc7f0d0f26a988184005c492907ca13c7ffb03b69b2e02403b4"
+        }
+      },
+      "map_base": {
+        "status": "PASS",
+        "reason": "Current actual recovered exact evidence; verify independent dual approval before scene attempt.",
+        "na_kind": null,
+        "evidence": {
+          "path": "preflight/recovery-map-base-audit.json",
+          "sha256": "dafb5a680f68bcdf1eb510abb5bba4a8cd160bfe8269a9789bc4ee4fe4ebb630"
+        }
+      },
+      "asset_rules": {
+        "status": "PASS",
+        "reason": "Current actual recovered exact evidence; verify independent dual approval before scene attempt.",
+        "na_kind": null,
+        "evidence": {
+          "path": "preflight/recovery-asset-and-authored-recipes.json",
+          "sha256": "7be300885fea8fab1a5433e85ad79ffe4e085bbb7160ad8c198de9ce680e5fb3"
+        }
+      }
+    },
+    "qa5_review": null,
+    "review": null
+  },
+  "scenes": [
+    {
+      "id": "SUPERHERO-SCENE001",
+      "first": 0,
+      "last": 101,
+      "shot_ids": [
+        "SUPERHERO-S001",
+        "SUPERHERO-S002",
+        "SUPERHERO-S003",
+        "SUPERHERO-S004",
+        "SUPERHERO-S005",
+        "SUPERHERO-S006"
+      ],
+      "lead_in": null,
+      "payoff": {
+        "first": 102,
+        "last": 105
+      },
+      "intent": "Public plaza acclaim, Hero denies heroism, piano near-miss and lucky cash payoff.",
+      "intent_sheet": {
+        "path": "source-spec/SCENE001-recovery-source-intent-sheet.json",
+        "sha256": "7d27f3d44f2c236460c36ecef3a1c230a10904a44b535232fff1025bdafc45d4"
+      },
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    },
+    {
+      "id": "SUPERHERO-SCENE002",
+      "first": 102,
+      "last": 249,
+      "shot_ids": [
+        "SUPERHERO-S007",
+        "SUPERHERO-S008",
+        "SUPERHERO-S009",
+        "SUPERHERO-S010",
+        "SUPERHERO-S011",
+        "SUPERHERO-S012",
+        "SUPERHERO-S013",
+        "SUPERHERO-S014",
+        "SUPERHERO-S015"
+      ],
+      "lead_in": {
+        "first": 98,
+        "last": 101
+      },
+      "payoff": {
+        "first": 250,
+        "last": 253
+      },
+      "intent": "Robber bank exit, Hero accidental trip/contact, money spills, police capture and crowd acclaim.",
+      "intent_sheet": null,
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    },
+    {
+      "id": "SUPERHERO-SCENE003",
+      "first": 250,
+      "last": 393,
+      "shot_ids": [
+        "SUPERHERO-S016",
+        "SUPERHERO-S017",
+        "SUPERHERO-S018",
+        "SUPERHERO-S019",
+        "SUPERHERO-S020",
+        "SUPERHERO-S021",
+        "SUPERHERO-S022"
+      ],
+      "lead_in": {
+        "first": 246,
+        "last": 249
+      },
+      "payoff": {
+        "first": 394,
+        "last": 397
+      },
+      "intent": "Source apartment fire, spicy snack, gust reaches fire, accidental relief and crowd celebration.",
+      "intent_sheet": null,
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    },
+    {
+      "id": "SUPERHERO-SCENE004",
+      "first": 394,
+      "last": 478,
+      "shot_ids": [
+        "SUPERHERO-S023",
+        "SUPERHERO-S024",
+        "SUPERHERO-S025",
+        "SUPERHERO-S026"
+      ],
+      "lead_in": {
+        "first": 390,
+        "last": 393
+      },
+      "payoff": {
+        "first": 479,
+        "last": 482
+      },
+      "intent": "Caped child asks about flying, Hero denies ability, tries walking and falls.",
+      "intent_sheet": null,
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    },
+    {
+      "id": "SUPERHERO-SCENE005",
+      "first": 479,
+      "last": 665,
+      "shot_ids": [
+        "SUPERHERO-S027",
+        "SUPERHERO-S028",
+        "SUPERHERO-S029",
+        "SUPERHERO-S030",
+        "SUPERHERO-S031",
+        "SUPERHERO-S032",
+        "SUPERHERO-S033",
+        "SUPERHERO-S034",
+        "SUPERHERO-S035",
+        "SUPERHERO-S036"
+      ],
+      "lead_in": {
+        "first": 475,
+        "last": 478
+      },
+      "payoff": {
+        "first": 666,
+        "last": 669
+      },
+      "intent": "Cat trapped in tree, crowd, Hero kicks, cat drops into girl arms, gratitude.",
+      "intent_sheet": null,
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    },
+    {
+      "id": "SUPERHERO-SCENE006",
+      "first": 666,
+      "last": 807,
+      "shot_ids": [
+        "SUPERHERO-S037",
+        "SUPERHERO-S038",
+        "SUPERHERO-S039",
+        "SUPERHERO-S040",
+        "SUPERHERO-S041",
+        "SUPERHERO-S042",
+        "SUPERHERO-S043"
+      ],
+      "lead_in": {
+        "first": 662,
+        "last": 665
+      },
+      "payoff": {
+        "first": 808,
+        "last": 811
+      },
+      "intent": "Sleeping Hero hits bus braking button accidentally; bus stops before missing bridge span.",
+      "intent_sheet": null,
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    },
+    {
+      "id": "SUPERHERO-SCENE007",
+      "first": 808,
+      "last": 926,
+      "shot_ids": [
+        "SUPERHERO-S044",
+        "SUPERHERO-S045",
+        "SUPERHERO-S046",
+        "SUPERHERO-S047",
+        "SUPERHERO-S048"
+      ],
+      "lead_in": {
+        "first": 804,
+        "last": 807
+      },
+      "payoff": {
+        "first": 927,
+        "last": 930
+      },
+      "intent": "News fame contrasted with mother and messy bedroom.",
+      "intent_sheet": null,
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    },
+    {
+      "id": "SUPERHERO-SCENE008",
+      "first": 927,
+      "last": 1389,
+      "shot_ids": [
+        "SUPERHERO-S049",
+        "SUPERHERO-S050",
+        "SUPERHERO-S051",
+        "SUPERHERO-S052",
+        "SUPERHERO-S053",
+        "SUPERHERO-S054",
+        "SUPERHERO-S055",
+        "SUPERHERO-S056",
+        "SUPERHERO-S057",
+        "SUPERHERO-S058",
+        "SUPERHERO-S059",
+        "SUPERHERO-S060",
+        "SUPERHERO-S061",
+        "SUPERHERO-S062",
+        "SUPERHERO-S063",
+        "SUPERHERO-S064",
+        "SUPERHERO-S065",
+        "SUPERHERO-S066",
+        "SUPERHERO-S067",
+        "SUPERHERO-S068"
+      ],
+      "lead_in": {
+        "first": 923,
+        "last": 926
+      },
+      "payoff": {
+        "first": 1390,
+        "last": 1393
+      },
+      "intent": "Fictional UFO invasion/request, reluctant Hero flies, dropped phone reaches UFO, mother call scares aliens, UFO flees.",
+      "intent_sheet": null,
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    },
+    {
+      "id": "SUPERHERO-SCENE009",
+      "first": 1390,
+      "last": 1468,
+      "shot_ids": [
+        "SUPERHERO-S069",
+        "SUPERHERO-S070",
+        "SUPERHERO-S071",
+        "SUPERHERO-S072",
+        "SUPERHERO-S073"
+      ],
+      "lead_in": {
+        "first": 1386,
+        "last": 1389
+      },
+      "payoff": null,
+      "intent": "Crowd praise, Hero fears mother, home consequence and brief ambiguous abstract outro; no invented last event.",
+      "intent_sheet": null,
+      "v1_attempts": [],
+      "v2_attempts": [],
+      "v1": null,
+      "v2": null
+    }
+  ],
+  "scene_boundaries": []
+}
