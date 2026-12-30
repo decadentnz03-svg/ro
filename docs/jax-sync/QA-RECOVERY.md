@@ -67,3 +67,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Production efficiency pack:** optional worker and source/native preflight checklist summarized in SYSTEM checkpoint; 9 synthetic resume/corruption/partial-failure tests passed, independent QA5 reviewed; not native/visual QA, not a new gate. User wants video delivery; still comparisons remain internal.
 
 **Actual GitHub reconstruction diagnostic:** corrected SUPERHERO run 52755489021 succeeded; actual derived f77/receipt downloaded and decoded independently, original native rig/Misc/cash donor and numeric source-world assertions reported true. New runner native SHA differs from historical cloud candidate. Source visual QA and full contiguous scene render pending; no cross-runner frame mixing. Actual diagnostic records are in SYSTEM latest.
+
+**Subsequent actual checkpoint:** FIRSTWORD E actual 77 of 252 native frames, current monitored bounded batch exit0, source/render hash and measured resource evidence preserved. Complete scene output and source visual review remain pending, no scene PASS.
