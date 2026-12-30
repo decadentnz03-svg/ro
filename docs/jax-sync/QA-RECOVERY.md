@@ -107,3 +107,7 @@ WHOLEHOUSE F4b public remote full adapter now explicitly validates decoded lossl
 ### Creative V2 direction, approved design only
 
 Owner superseded historical graphics-only V2 rule for creative V2: same story/intent/humor, new camera/blocking/action/graphics and roughly up to +10s across one episode, independent actual silent no-caption cold comprehension before private audio work. Additive design protocol and deliberately non-authorizing example published in SYSTEM. Current V1 native/cloud/hosted production and canonical gates unchanged, no creative checker implemented and no V2 footage/QA result yet. No source/audio/private material public.
+
+### Actual current resumed V1 checkpoints
+
+PRINCIPAL exact cloud 89/130 actual rendered ordinals, preserved prior native and source proof, latest checkpoint. FIRSTWORD has actual 133/252 and a durable private recovery index (no private paths/IDs/media in public repo); exact latest text manifest pending. WHOLEHOUSE F4b current accepted source caption-direction test, full current native 12/369 actual cloud frames; latest private V2 source-derived plan remains private. SUPERHERO narrow current R5c cloud witness retest is pending, no new full scene PASS. Detailed V2 source plans are private; ordinary protocol is public. Actual standard GitHub jobs remain queued with no assigned steps; official status Dec 30 22:56 UTC reported ongoing assignment delays and a broad mitigation rollout. No duplicate job launch, no provider mixing.
