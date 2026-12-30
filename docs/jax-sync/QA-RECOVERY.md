@@ -23,3 +23,7 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** PRINCIPAL actual whole Scene 1 scope authorized; authentic native START at 11:59:26.881608 UTC. Current packed native scene candidate and build track are saved privately, source-anchor render in progress; no formal scene PASS.
 
 **Subsequent actual checkpoint:** SUPERHERO actual whole Scene 1 scope authorized by QA5 and root; authentic START at 11:55:02.190858 UTC. Native authoring underway, actual CC0 free cash asset conversion checked; no render or scene PASS at this checkpoint.
+
+**Subsequent actual checkpoint:** FIRSTWORD A native packing precheck blocked. B packed ten native states and seven source/native render anchors, with producer self-review FAIL and documented reasons. C corrective authoring in progress. B was not accepted; no scene release. Private media and native checkpoints remain outside public docs.
+
+**Subsequent actual checkpoint:** WHOLEHOUSE current native cast, global preflight and exact whole Scene 1 scope approved by QA5 and root; authentic Scene 1 START 12:03:08.436227 UTC. Source camera fit and physical world target analysis and authoring code recorded; current native scene authoring underway. No newly saved production-native render or scene PASS.
