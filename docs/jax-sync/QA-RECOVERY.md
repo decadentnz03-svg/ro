@@ -35,3 +35,9 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** SUPERHERO R4 actual native save and R2 partial-render defect log archived, original Misc orphan issue correction recorded. R4 render pending; no formal issue closure or scene PASS. Native and source media remain private.
 
 **Subsequent actual checkpoint:** FIRSTWORD C rendered nine same-source/native anchor comparisons and failed producer self-review. Low camera and source ground placement improved; house vertical alignment, seat, Mom framing and glare still failed. D focused physical source correction underway; no new scene release.
+
+**Subsequent actual checkpoint:** FIRSTWORD E source-anchored material/light direction acceptable in producer review; actual same-native forest exclusion test rejected (changed source appearance). Full 252-frame E render was queued, not completed; no scene approval.
+
+**Subsequent actual checkpoint:** PRINCIPAL R3b six balanced material anchor images and all 130 native contact records reviewed; motion/contact remains FAIL, R4 collision correction pending. No formal scene PASS.
+
+**Subsequent actual checkpoint:** WHOLEHOUSE C native saved and backed up; source opening continuous foot movement measured without branch flip, true swing visible at source-frame 46. C carry-phase raised-curb contact still failed; D targeted nonpenetration correction authorized, opening C unchanged, three opening previews queued. No formal scene PASS.

@@ -1,0 +1,29 @@
+# FIRSTWORD — My DAD said his first word
+Tập Roblox/Blender V1. Tài liệu hệ thống đồng bộ GitHub; không có source video/ảnh gốc, native rig hạn chế, token/key, đường dẫn private, hay bản phim.
+
+## Checkpoint phục hồi 2026-12-30
+- Source được người dùng cung cấp: SHA-256 0fe6dbbdf181e94e996a87ae6365bce370595dc9a5ed13019cf51d8f4e678ddb, 1080×1920, 2,818 frame @60 fps; 46.966667s. Kiểm ffprobe PTS thực: timebase 1/15360, mỗi ordinal +256.
+- Native project pin: https://github.com/18032010thanh-stack/jaxstory/tree/80a4d152e7f34c38513b5b0d8279552b41dc468f ; QA semantic scene: https://github.com/decadentnz03-svg/ro/tree/66d440884e842543d8e362ef60dd3f961ea8eebc/docs/production-qa ; T1 canonical pin ece786593e9c23d2058b876886e3035637c97817, native SHA 67e4d38004c58212c52f0a462712dbf6d6ef028e54e1d714bc166599c0d20f19.
+- Cloud mất native checkpoint cũ; không giả mạo giữ lại native hay chữ ký. Lịch sử f0–114 có render duyệt, chỉ dùng như nhân chứng hình riêng; toàn 252 frame cảnh1 phải tái dựng native và QA mới.
+- Khôi phục actual cast R1, phát hiện tóc Mom/Brother chưa khớp; R2 chỉ sửa accessory tóc, giữ nguyên native rig/body/Misc. R2 packed native SHA 7c93c247e674895985061e67fdbcad39f070e794f27c3aa9d48324ec67f37df3; đã đọc lại Misc thực. Native checkpoint không công khai, đã sao lưu riêng.
+- Chưa sản xuất cảnh quay từ checkpoint phục hồi, chưa có PASS cảnh. Preflight cast 20 vai mới, QA5 và root cùng ký exact scene scope trước sản xuất.
+- Cảnh1 toàn f0–251 (5 góc). Giữ source action/intention/timing, Dad Rebo gray Tank/navy-black Pal gốc theo owner; không tái body rig; không audio nguồn.
+- Mọi lần render/correction cập nhật ở đây; tài liệu không thay thế bằng chứng private actual render.
+
+### 11:43 UTC checkpoint
+Actual 12 group renders and 20 cast turnarounds complete; QA5 new R2 cast PASS 11:43:10 UTC. Root cast review and fresh global/scene attempt approvals pending. No scene START. Old f0–114 private render witnesses recovered (actual 115@60), native old scene unavailable. Source camera recovery notes include exact source-only first and final ordinal landmarks. No raw visual evidence or native binary in GitHub docs.
+
+### 11:47 UTC checkpoint
+All20 cast root PASS same QA5 bases. New recovery global preflight QA5/root dual PASS, official checker passed. Source exact current scene spec full RGB/PTS + context normal/half independent check PASS. New whole-scene source scope pending signatures; no actual scene native production started.
+
+### 11:53 UTC scene START milestone
+New whole FIRSTWORD scene1 f0–251 scope dual authorized and official source-context START check passed. Actual START 11:53:27.422717 UTC, receipt SHA3e17826f6767f5ffe7c9cf4602965b95c796ace0e725cc7a9a5567b87eac9925. Native authoring A in progress; no actual new scene frame yet. Scope includes all5 angles, original T1 immutable, source self-authored house/yard/chair and real CC0 props, stable native original gray/black Dad, exact source performance/contact. Private backup completed; public docs no source/native media.
+
+### 12:05 UTC actual B anchors
+Native whole scene A saved, original T1 all5751 raw-rest geometry/material/transforms exact. A clean reopen detected repeated-pack original native Misc corruption; B fixed every state precisely once and actually reopened 10 packed nonblank source states, no missing external images. Actual native f0/61/115/158/192/222/230 rendered, source paired board SHAfa7233f4…891e. B self-FAIL: high camera, roof/skyline, Mom crop, base path intruding local lawn, cold palette/flat texture. C targeted source physical corrections, same native rig/Misc/story; no scene approval or next scene.
+
+### 12:18 UTC actual C anchors
+Actual native C nine exact source angles/prop phases rendered. Lower source camera and physical ground correction improved, bird/web/slide causal states visible. C self-FAIL because source physical house/entry/roof vertical scale, Dad seat/leg posture, Mom crop and glaring skin/hair still differ. D precise source architecture+chair/root/real limb pose without rig scale/rebody, reduce fill/sun glare and preserve actual source shadows; exact small-prop evaluated lawn/pad contact. No scene release. All prior actual native/source evidence privately saved.
+
+### 12:31 UTC final candidate direction and full render
+D actual 8 anchors fixed material source geometry/pose/contacts, but cold blue cast. E physical neutral ambient plus neutral local bounces, same D camera/pose/props/map and real blue sky/true shadows. Actual f115 source concrete (208,210,206), D (180,211,224), E (211,213,206). E actual full10 boundary anchors saved. Forest exclusion probe detected real source pixel/lighting differences, rejected. Full E native original T1 scene geometry retained; render all252 in fair ≤24 frame chunks, reuse exact same E anchor raw. Actual scene final proof and QA pending, no scene2.
