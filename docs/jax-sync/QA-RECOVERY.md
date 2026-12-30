@@ -51,3 +51,5 @@ Checkpoint: 2026-12-30. Tổng hợp từ QA độc lập và các hồ sơ nati
 **Subsequent actual checkpoint:** FIRSTWORD E current partial full-scene render 33 of 252 native frames; measured rail BVH contact evidence, partial backup and full-scene proof scripts recorded. Not a complete-scene render or release. All actual raw frames/native media remain private.
 
 **Subsequent actual checkpoint:** SUPERHERO R5b actual source-local retest accepted for current rendering direction; full 102-frame scene render underway. Not a complete-scene release. QA5/root full motion comparison and formal scene approval remain required.
+
+**Subsequent actual checkpoint:** PRINCIPAL R4 native all-130-frame readback cleared body/scalp/stool conflict, revealed behind-cabinet conflict. R4b narrow counter and existing native shoulder motion candidate saved; producer source contact check reports zero flagged frames. Independent readback and actual anchors/full render pending; no formal scene PASS.
