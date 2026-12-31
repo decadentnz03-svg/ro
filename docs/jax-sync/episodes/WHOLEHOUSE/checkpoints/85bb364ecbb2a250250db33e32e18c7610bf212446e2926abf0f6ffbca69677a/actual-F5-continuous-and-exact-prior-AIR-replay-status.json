@@ -1,0 +1,102 @@
+{
+  "status": "Actual final same-existing AIR trajectory failed direct native physical verification, definitive real new native leg face intersection at n28, no save or candidate render. F4b immutable baseline actual212/369 continues. No further solve authorized; future wider native stance/crossover repair requires separate scope and actual primary foot lock/true source and collision evidence.",
+  "actual_current_cloud_baseline_count_at_checkpoint": 212,
+  "actual_full_scene_expected_frames": 369,
+  "actual_baseline_native_sha256": "5534e63d86b7a97aa4da412e20a7c301f0239c9ee2d30f6b99251099b8900b99",
+  "actual_blocked_proof_sha256_only": "96cdd5b646623a8b13263ebbbb3dda4980a8abec1f743e61861c041d5595c77c",
+  "actual_private_exported_geometry_sha256_only": "852ab88be2629d7997606310b0abae4f1a6b2231e7eee0ca00112d32946ed5ab",
+  "actual_bounded_air_optimizer": {
+    "contact_mode": null,
+    "actual_optimizer_nfev": 51,
+    "actual_cost": 1703.1303743264293,
+    "actual_elapsed_compute_s": 2.303704433999883,
+    "actual_metrics": {
+      "min_true_positive_gap_m_f33_48": 0.012023231785256105,
+      "worst_required_gap_shortfall_m": 0.004682247004254389,
+      "max_extra_gap_violation_m": 0.0,
+      "max_secondary_xy_deviation_m": 0.2736280666918672,
+      "max_native_joint_delta_deg": 44.000869999616164,
+      "max_screen_dx": 0.06282678366300964,
+      "max_screen_dy": 0.026379856816598157,
+      "max_frame_world_step_m": 0.09107777654527656,
+      "max_frame_native_quaternion_step_deg": 15.948162753080345,
+      "max_inward_sep_violation_m": 0.0,
+      "max_path_violation_m": 0.0
+    },
+    "actual_constraints_feasible": false
+  },
+  "actual_bounded_fixed_toe_optimizer": {
+    "contact_mode": [
+      [
+        40,
+        41,
+        42
+      ],
+      22
+    ],
+    "actual_optimizer_nfev": 39,
+    "actual_cost": 51128.72332676906,
+    "actual_elapsed_compute_s": 2.9357360510002763,
+    "actual_metrics": {
+      "min_true_positive_gap_m_f33_48": -0.006584526537985469,
+      "worst_required_gap_shortfall_m": 0.020476288598915038,
+      "max_extra_gap_violation_m": 0.0,
+      "max_secondary_xy_deviation_m": 0.2602761550973395,
+      "max_native_joint_delta_deg": 41.15343998378735,
+      "max_screen_dx": 0.06199992922649955,
+      "max_screen_dy": 0.019100937818526842,
+      "max_frame_world_step_m": 0.10976272798874206,
+      "max_frame_native_quaternion_step_deg": 16.503358337074086,
+      "max_inward_sep_violation_m": 0.0018161617174956707,
+      "max_path_violation_m": 0.0,
+      "actual_predicted_same_fixed_contact_vertex_ID": 22,
+      "actual_predicted_contact_ordinals": [
+        40,
+        41,
+        42
+      ],
+      "max_same_contact_vertex_xy_drift_m": 0.005243849418975504,
+      "max_contact_vertex_abs_clearance_m": 0.006760655115783276,
+      "max_contact_vertex_gap_above_lowest_m": 0.007933989208146586
+    },
+    "actual_constraints_feasible": false
+  },
+  "actual_previous_rejected_air_identical_replay_nfev": 51,
+  "actual_replay_all_metric_absolute_differences": {
+    "min_true_positive_gap_m_f33_48": 0.0,
+    "worst_required_gap_shortfall_m": 0.0,
+    "max_extra_gap_violation_m": 0.0,
+    "max_secondary_xy_deviation_m": 0.0,
+    "max_native_joint_delta_deg": 0.0,
+    "max_screen_dx": 0.0,
+    "max_screen_dy": 0.0,
+    "max_frame_world_step_m": 0.0,
+    "max_frame_native_quaternion_step_deg": 0.0,
+    "max_inward_sep_violation_m": 0.0,
+    "max_path_violation_m": 0.0
+  },
+  "actual_replay_cost_absolute_difference": 0.0,
+  "actual_replay_coefficients_sha256_only": "747208700954c929fc9390813d2937375609fabf533f9b1dc8fdab0d00e99348",
+  "actual_replay_predicted_true_positive_all_affected": true,
+  "actual_replay_predicted_min_clearance_m_affected": 0.002603001936518634,
+  "actual_narrow_evaluation_bounds": {
+    "max_secondary_deviation_m": 0.275,
+    "max_screen_dx": 0.063,
+    "max_world_step_m": 0.092,
+    "min_true_native_clearance_m_central": 0.012,
+    "physical_constraints_unchanged": true
+  },
+  "actual_replay_is_same_existing_rejected_path_no_new_search": true,
+  "actual_current_native_save_or_render": false,
+  "actual_source_media_mesh_coefficients_not_published": true,
+  "actual_native_direct_failure_ordinal": 28,
+  "actual_n28_independent_readonly_exact_same_coefficient_diagnostic_sha256_only": "76eb7e0f3da6494679b302d821857d5e638e90fd5201de4f2a14df86167044e6",
+  "actual_n28_true_local_ray_gap_m": 0.013898968467362882,
+  "actual_n28_flat_predicted_gap_m": 0.013899249119120327,
+  "actual_n28_true_vs_predicted_gap_delta_m": -2.8065175744496074e-07,
+  "actual_n28_original_native_overlap_pair_count": 0,
+  "actual_n28_candidate_NEW_leg_overlap_pairs_count": 10,
+  "actual_real_new_native_collision_confirmed": true,
+  "actual_n28_same_native_right_q_delta_deg": 0.9907014551858352,
+  "actual_n28_displacement_m": 0.008161524769958881
+}
