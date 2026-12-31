@@ -153,3 +153,5 @@ Producer verified official current R5d local/cloud Scene1 source QA and canonica
 - 2026-12-31 FIRSTWORD current: 189 prior native frames produced, 16 frames materially rejected by source comparison; exact narrow correction authorized/current proof preparation, no corrected native save or render claimed. Historical receipts retained and private recovery index expanded. No completed scene PASS.
 
 - 2026-12-31 FIRSTWORD narrowly authorized R4 correction from actual source/material defect: canonical START 00:46:25.717972Z with actual receipt and ledger archive hashes; corrected scene save/render still pending.
+
+- 2026-12-31 SUPERHERO official cloud R5d scene1 gate passed as coordinator confirmed. Optional two-shard current R5d hosted exact recipe and disabled workflow staged ordinarily; prior hosted R5c remains separate draft. No current R5d GitHub execution, formal hosted QA, dispatch closure or source-media publication. Independent technical review and distinct root authorization required before activation.
