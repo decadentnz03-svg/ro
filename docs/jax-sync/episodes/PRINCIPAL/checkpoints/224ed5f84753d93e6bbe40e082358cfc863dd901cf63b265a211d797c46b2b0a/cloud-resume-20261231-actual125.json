@@ -1,0 +1,60 @@
+{
+  "episode": "PRINCIPAL",
+  "scene_id": "SCENE01",
+  "provider": "actual cloud Blender4.3.2, exact restored immutable native, source private",
+  "same_cloud_native_sha256": "23106cb17b838d091e49f837f1cfcf48fd83d3622a5ab2300384923ae40fff42",
+  "source_sha256": "aecc03f6061811819399625638e9268feda546d54be36248199711124be41dfc",
+  "actual_cloud_complete_raw_frames": 125,
+  "total_source_scene_frames": 130,
+  "remaining_missing_ordinals": [
+    124,
+    125,
+    126,
+    127,
+    128
+  ],
+  "last_actual_complete_batch": {
+    "ordinals": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123
+    ],
+    "acquired_utc": "2026-12-30T23:56:42Z",
+    "released_utc": "2026-12-30T23:59:11Z",
+    "actual_process_wall_seconds": 148.870182812,
+    "actual_child_peak_RSS_kib": 2997076,
+    "private_checkpoint_sha256": "476881ee1123fee13f7dd9e24503f0e962b61024d31e28481046b233828c89f5"
+  },
+  "final_cloud_batch": {
+    "actual_queued_utc": "2026-12-30T23:59:51Z",
+    "ordinals": [
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "status": "fair legacy flock queued, no actual final frame claim"
+  },
+  "actualGH_full130_status": {
+    "run_id": 52857862850,
+    "job_id": 163631651070,
+    "actual_status": "in_progress",
+    "steps1_to4": "success; pinned recipe and runtime verified",
+    "step5": "actual in progress build current fresh native, evaluated readback and render130",
+    "no_actual_artifact_or_frame_count_claimed": true
+  },
+  "actual_producer_source_comparison_diagnostic": "Source/current actual f0\u2013123 ordered all direct reviewed; causal tether/clipper, f38 and f82 expression, release f79, one hair+blob flight, bald head f100 onward and glint f121. Residual source push/crop, Mom sleeve/direction, native donor haircut and head tilt differ. Actual full sequence and formal source QA pending; not pixel-identical or approved.",
+  "actual_native_source_contacts": "Existing exact R4b evaluated all130 readback native record, zero unintended BVH intersections; same current native bytes as before restoration.",
+  "no_GH_cloud_frame_mix": true,
+  "not_formal_scene_PASS": true
+}
