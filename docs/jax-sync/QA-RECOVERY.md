@@ -157,3 +157,7 @@ Producer verified official current R5d local/cloud Scene1 source QA and canonica
 - 2026-12-31 SUPERHERO official cloud R5d scene1 gate passed as coordinator confirmed. Optional two-shard current R5d hosted exact recipe and disabled workflow staged ordinarily; prior hosted R5c remains separate draft. No current R5d GitHub execution, formal hosted QA, dispatch closure or source-media publication. Independent technical review and distinct root authorization required before activation.
 
 - 2026-12-31 SUPERHERO optional current R5d matrix QA5 fix: downstream downloaded native proof now independently reconstructs current approved numeric 77/90/93 subsections and exact current cloud release receipt/basis, recomputes merged all102 world hash before potential stitch; 15 prior + 15 new synthetic tests passed. Workflow stays disabled and no actual runner dispatch/source QA/stitch.
+
+- 2026-12-31 PRINCIPAL current R5d actual native save feasible direct turn after actual R5 failure/physics iterations; source-backed numerical turn 52.84 degrees vs original53.83, no new actual render or final PASS yet. Current private native checkpoint retained, ordinary scripts/status only.
+
+- 2026-12-31 FIRSTWORD current E2 exact native save and private backup: 48 web location key values only source frame ordinals170–185, actual original native prestate and 5919-object per-frame world guard retained; clean-reopen corrective proof queued, no new render or scene PASS.
