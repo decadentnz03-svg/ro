@@ -1,0 +1,7 @@
+# SUPERHERO — current separate GitHub Scene 1 R5d verification
+
+- Actual GitHub Actions run [52882666957](https://github.com/decadentnz03-svg/ro/actions/runs/52882666957) generated 102 complete uniform native frames, 30 fps, 540×960, 3.4 s, silent. Actual job 163714966287, repository head 61743c3e58b1b13314b79c6ffa7566d15878b552, exact generated artifact identity separately verified by both independent reviewers.
+- Both genuine independent current-source issue retests, full chronological source/current comparison at normal and slow speeds, native physical/continuity verification, distinct actual live connector observations, and whole-scene source review passed. Actual pinned final companion checker exit 0 at 2026-12-31T03:23:14Z, status `REMOTE_EVIDENCE_AND_DUAL_REVIEW_STRUCTURE_PASS`, exact whole-scene evidence basis `532351744df27ab74a97b4c57d142d2ae96dca15d30d7d1e9e349c9e3be8c4d3`.
+- Prior cloud-approved scene and this current hosted reconstruction remain distinctly tracked native lineages; no cloud or failed hosted-matrix frames mixed. This is a source-faithful V1 direction approval, not a pixel-identical original-source claim. No rerender or duplicate delivery.
+- The complete private source QA, exact generated artifact and signed final evidence are preserved in separate restricted backup packages. Do not place raw source, review stills, private references or native assets in public GitHub.
+- Scene2 and separate creative V2 blocking work remain in progress; neither is marked approved by this scene1 result.

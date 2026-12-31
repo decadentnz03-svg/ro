@@ -1,0 +1,17 @@
+{
+  "schema":"jax-creative-v2-design/1",
+  "status":"DESIGN_TEMPLATE_ONLY_NOT_AUTHORIZED_OR_RENDERED",
+  "episode":"REPLACE",
+  "source_identity":"PRIVATE_CURRENT_EXACT_SHA_REQUIRED",
+  "baseline_v1":{"status":"PENDING","proof_ref":"PRIVATE_IF_APPROVED"},
+  "episode_budget":{"source_duration_rational":"REPLACE","v2_duration_rational":"REPLACE","expected_delta_seconds":"REPLACE_MEANINGFUL_UP_TO_APPROX_10"},
+  "scene":{"id":"REPLACE","source_range":"PRIVATE_EXACT_SOURCE_PTS","current_scope":"PENDING_ROOT_QA5","target_fps_rational":"REPLACE","v2_first":null,"v2_last":null},
+  "locked_source_events":[{"event_id":"REPLACE","source_before_turn_after_refs":"PRIVATE","actor_intent":"REPLACE","cause_event_ids":[],"owner_and_contact_state":"REPLACE","truth_vs_misunderstanding":"REPLACE","result_or_reaction":"REPLACE","payoff_callback":"REPLACE","visibility":"UNKNOWN_SOURCE"}],
+  "director_options":[{"id":"A","camera_blocking_action_timing_graphics":"PROPOSAL","source_event_map":[],"predicted_effect":"REPLACE","risk_and_test":"REPLACE"},{"id":"B","camera_blocking_action_timing_graphics":"PROPOSAL","source_event_map":[],"predicted_effect":"REPLACE","risk_and_test":"REPLACE"}],
+  "chosen_option":null,
+  "allowed_deltas":[{"type":"GREEN_OR_YELLOW","event_id":"REPLACE","purpose":"REPLACE","reason":"REPLACE","added_duration_rational":"REPLACE"}],
+  "actual_v2_event_mapping":[],"actual_native_and_render_proof":null,"actual_source_context_proof":null,
+  "silent_review":{"status":"PENDING","actual_no_audio_no_caption_clip_sha256":null,"true_cold_viewer":null,"actual_viewing_method":null,"raw_q1_to_q7_answers":[],"critical_errors":[],"score":null,"humor_score":null,"source_aware_review":null},
+  "current_issue_retests":[],"qa5_current_scene_review":null,"root_current_scene_review":null,"incoming_boundary_proof":null,
+  "audio":{"status":"WAIT_FOR_ACTUAL_SILENT_VISUAL_PASS","private_source_waveform_manifest":null}
+}

@@ -1,0 +1,42 @@
+{
+  "status": "ACTUAL_UNIFORM_CURRENT_GITHUB_FULL102_TECHNICALLY_VERIFIED_SOURCE_QA_PENDING",
+  "actual_run": 52882666957,
+  "actual_job": 163714966287,
+  "actual_artifact": 18297410060,
+  "actual_artifact_sha256": "c6fc06f9c5cb1fb65674804e331e4e02f4f22e427cd9b72860499ee104ca610b",
+  "actual_native_sha256": "2d7b2465f3c94f8f3e2765cadf2aba888728b11ccd5089508b11b6a7ab795c3c",
+  "actual_decoded_rgb_and_source_pts_count": 102,
+  "silent": true,
+  "fps": 30,
+  "size": [
+    540,
+    960
+  ],
+  "original_native_cast_16_verified": true,
+  "original_required_misc_clean_reopen": true,
+  "actual_normalized_world_all102_sha256": "b6be8eb08ac9ac1a172dcd245d42d06f3fefbbb1aa6e955d4939c61ffb075ab5",
+  "actual_approved_numeric_anchor_checks": [
+    {
+      "ordinal": 77,
+      "actual_numeric_subset_sha256": "ddf0bb845d09f3c474d7fb096f1d5e7979785339c2593baa2424f002e0168bf2",
+      "expected_approved_numeric_subset_sha256": "ddf0bb845d09f3c474d7fb096f1d5e7979785339c2593baa2424f002e0168bf2",
+      "approved_source_numeric_comparison_within_tolerance": true
+    },
+    {
+      "ordinal": 90,
+      "actual_numeric_subset_sha256": "79c1ae2029a37dc766b6c12d2ec58440e94c84b418009674961d867ba2159e66",
+      "expected_approved_numeric_subset_sha256": "79c1ae2029a37dc766b6c12d2ec58440e94c84b418009674961d867ba2159e66",
+      "approved_source_numeric_comparison_within_tolerance": true
+    },
+    {
+      "ordinal": 93,
+      "actual_numeric_subset_sha256": "ebd5d3e6c00049af9b5f5edb89bc518ae47cd68354d1ffc89fd188e0743659f0",
+      "expected_approved_numeric_subset_sha256": "ebd5d3e6c00049af9b5f5edb89bc518ae47cd68354d1ffc89fd188e0743659f0",
+      "approved_source_numeric_comparison_within_tolerance": true
+    }
+  ],
+  "actual_preview_bound_max_frame_mae": 2.600659079218107,
+  "actual_no_cloud_or_matrix_pixels": true,
+  "source_whole_independent_QA_pending": true,
+  "source_video_not_on_runner": true
+}
