@@ -1,0 +1,36 @@
+{
+  "first": 0,
+  "last": 129,
+  "source_first_pts": 0,
+  "source_time_base": "1/15360",
+  "fps": "60",
+  "width": 360,
+  "height": 640,
+  "actor_ids": [
+    "REPLACE_ACTUAL_SOURCE_ACTOR_IDS"
+  ],
+  "source_sha256": "REPLACE_ACTUAL_SOURCE_IDENTITY_HASH",
+  "recipe_sha256": "REPLACE_EXACT_CURRENT_PUBLIC_RECIPE_HASH",
+  "input_manifest_sha256": "REPLACE_EXACT_CURRENT_LICENSED_INPUTS",
+  "authorization_basis_sha256": "REPLACE_ACTUAL_APPROVED_NEW_MATRIX_SCOPE_BASIS",
+  "runtime_sha256": "REPLACE_VERIFIED_EXACT_RUNTIME_METADATA_DIGEST",
+  "original_rig_sha256": "REPLACE_VERIFIED_ORIGINAL_RIG_FINGERPRINT",
+  "original_misc_sha256": "REPLACE_VERIFIED_ORIGINAL_MISC_FINGERPRINT",
+  "static_world_sha256": "REPLACE_VERIFIED_STATIC_WORLD_FINGERPRINT",
+  "prior_cloud_native_sha256": [
+    "REPLACE_ACTUAL_PRIOR_CLOUD_NATIVE_SHA_OR_EMPTY_IF_NONE"
+  ],
+  "workflow_sha256": "REPLACE_EXACT_PINNED_WORKFLOW",
+  "adapter_sha256": "REPLACE_EXACT_APPROVED_ADAPTER",
+  "world_exporter_sha256": "REPLACE_EXACT_ACTUAL_WORLD_EXPORTER",
+  "required_job_steps": [
+    "REPLACE_ACTUAL_BUILD",
+    "REPLACE_ACTUAL_CLEAN_REOPEN",
+    "REPLACE_ACTUAL_RENDER_VERIFY"
+  ],
+  "required_log_markers": [
+    "REPLACE_ACTUAL_BUILD_MARKER",
+    "REPLACE_ACTUAL_NATIVE_REOPEN_MARKER",
+    "REPLACE_ACTUAL_OUTPUT_VERIFICATION_MARKER"
+  ]
+}
