@@ -151,3 +151,5 @@ Producer verified official current R5d local/cloud Scene1 source QA and canonica
 - 2026-12-31 WHOLEHOUSE current exact F4b: cloud 92/369 documented; actual local offline public-input reconstruction without render passed distinct clean reopen; 7 original Misc pixel hashes/packed/fake-user and all 11 native world anchors reverified after reopen, 5751 immutable T1 objects unchanged. Hosted technical retry adds that same clean-reopen guard before only f253/f310; no hosted PASS, final scene or full dispatch claimed.
 
 - 2026-12-31 FIRSTWORD current: 189 prior native frames produced, 16 frames materially rejected by source comparison; exact narrow correction authorized/current proof preparation, no corrected native save or render claimed. Historical receipts retained and private recovery index expanded. No completed scene PASS.
+
+- 2026-12-31 FIRSTWORD narrowly authorized R4 correction from actual source/material defect: canonical START 00:46:25.717972Z with actual receipt and ledger archive hashes; corrected scene save/render still pending.
