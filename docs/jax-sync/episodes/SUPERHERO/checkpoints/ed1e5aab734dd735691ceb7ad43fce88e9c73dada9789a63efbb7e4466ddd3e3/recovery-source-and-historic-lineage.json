@@ -1,0 +1,34 @@
+{
+  "episode": "SUPERHERO",
+  "lineage": "RECOVERY_20261230_FRESH_NO_NATIVE_OLD_APPROVALS",
+  "status": "SOURCE_REPO_EXACT_RESTORED_NO_NATIVE_CAST_OR_BLEND",
+  "exact_source": {
+    "path": "input/SUPERHERO.mp4",
+    "sha256": "1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133"
+  },
+  "exact_source_file_bytes": 26929910,
+  "exact_project_commit": "80a4d152e7f34c38513b5b0d8279552b41dc468f",
+  "exact_qa_pin": "66d440884e842543d8e362ef60dd3f961ea8eebc",
+  "historic_old_scene_actual_started_utc": "2026-12-30T10:42:55.429745Z",
+  "historic_old_scene_start_receipt_sha256_lost": "c3b1df7651095adda683abba5944bd8b532b8e6b901590d217ced4832b5a3154",
+  "historic_old_scene_build_auth_basis": "75ea465cd07c18f21b2bffd2efadd66f51043a717c6926633afab8b5df96d3ab",
+  "historic_old_scene_ledger_sha256_lost": "2ffec7fced09d5cde074e438371e320bc4911ebf90fd6329a82ff8b3e03712aa",
+  "historic_old_native_world_track_sha256_lost": "11642c1b721a6d6ead4f7c32b8959ad1e2a171f99a6ffab8501ee1473bb6b7e6",
+  "historic_actual_whole_media_receipt_sha256_lost": "be974c9c13e4dbfb97d4f66978be7a70e50d18ef29726ccf9dfda0f95c3d974a",
+  "historic_review_fact": "QA5 before outage independently visually reviewed all102 original/actual scene source frames and decoded source/native exact media, visual direction PASS. Not formal scene/issue PASS. Native f101 piano aggregate min-z -0.10844 unresolved named fragment at outage. Old original native build files, ledger & receipt unavailable; do not recreate exact old signature or reuse old scene approval. Earlier shot passes historical only.",
+  "source_pts": {
+    "path": "source-spec/pts-manifest.json",
+    "sha256": "7e2e6082c50130282aad5da2bf548b3404ef85c5eb954395df9bd559603f0f38"
+  },
+  "semantic_partition": {
+    "path": "source-spec/source-semantic-partition.json",
+    "sha256": "7cf281d5fe0abee9cc23778113806fc08a1eccbe352a86c4d69f116df86daf55"
+  },
+  "actual_current_source_intent_sheet": {
+    "path": "source-spec/SCENE001-recovery-source-intent-sheet.json",
+    "sha256": "7d27f3d44f2c236460c36ecef3a1c230a10904a44b535232fff1025bdafc45d4"
+  },
+  "current_source_rgb_exact_decoded_context": true,
+  "must_before_native": "Fresh source recovery spec QA5root-reviewer verification and actual regenerated native cast/source/rig/asset proof; fresh scene ledger global preflight/scene authorization, private packed native+scripts+licenses+actual start/ledger checkpoint backup verified before heavy native render.",
+  "next_native": "No native BUILD/render started or authorized; root/QA5 must approve current recovery spec and separate fresh actual cast/current scene."
+}

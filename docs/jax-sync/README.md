@@ -35,3 +35,5 @@ Mỗi LATEST dẫn đến checkpoint content-addressed, chứa **toàn bộ** t�
 - [Map T1 nguyên bản](https://github.com/decadentnz03-svg/ro/tree/ece786593e9c23d2058b876886e3035637c97817/maps/T1-original)
 
 Owner hiện nhận video; ảnh source/native dùng nội bộ QA. Chỉ tài liệu text công khai được duyệt; **không** nguồn/thước phim, ảnh cắt, file Blender native, rig/texture/model hạn chế giấy phép, nguồn riêng tư hay credentials. Bản sao native và actual visual witnesses tiếp tục lưu riêng theo quyền chủ dự án. Công cụ kiểm checksum không chứng minh scene đã PASS.
+
+- [Bài học từ sản xuất thực tế: mặt đỡ native có tên, điểm chứng kiến chuyển giao và nhân quả Creative V2 khi tắt tiếng](episodes/SYSTEM/checkpoints/6c8df36ee540eb62cca8693e1f56a96f0570f02523f1e2a1c5ffc8d5be5e0fb7/ACTUAL-NAMED-PHYSICAL-SUPPORT-TRANSFER-AND-SILENT-CAUSALITY-LESSONS-20261231.md) — không suy diễn chân lơ lửng chỉ từ Z/bbox, đo mặt đỡ thật và sự kiện chuyển/release; kiểm chứng toàn cảnh V2 không chữ/âm thanh ở tốc độ thật. Bài học bổ trợ, không thay cổng QA.
