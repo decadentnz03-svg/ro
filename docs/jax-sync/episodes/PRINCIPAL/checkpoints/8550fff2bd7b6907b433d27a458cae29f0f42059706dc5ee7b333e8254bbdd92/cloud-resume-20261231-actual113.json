@@ -1,0 +1,76 @@
+{
+  "episode": "PRINCIPAL",
+  "scene_id": "SCENE01",
+  "status": "V1 actual source entire scene not yet complete or approved.",
+  "same_exact_cloud_native_sha256": "23106cb17b838d091e49f837f1cfcf48fd83d3622a5ab2300384923ae40fff42",
+  "source_sha256": "aecc03f6061811819399625638e9268feda546d54be36248199711124be41dfc",
+  "prior_actual_cloud_89": 89,
+  "current_actual_cloud_113": 113,
+  "target_actual_frames": 130,
+  "remaining_source_ordinals": [
+    112,
+    128
+  ],
+  "true_render_batches": [
+    {
+      "ordinals": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "acquired_utc": "2026-12-30T23:35:53Z",
+      "released_utc": "2026-12-30T23:38:16Z",
+      "actual_wall_seconds": 142.345317584,
+      "actual_peak_RSS_kib": 3025884,
+      "private_checkpoint_sha256": "7fac13419b0ac859f9e9c84f84ad4ac4711c9da92b82013be304849ae7f29300"
+    },
+    {
+      "ordinals": [
+        98,
+        99,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        111
+      ],
+      "acquired_utc": "2026-12-30T23:46:56Z",
+      "released_utc": "2026-12-30T23:49:12Z",
+      "actual_wall_seconds": 135.887593614,
+      "actual_peak_RSS_kib": 2294376,
+      "private_checkpoint_sha256": "8d36bfc2eabaf6c1e9665b7d9d5ab5b9136da964a205d3e62181ec3eaa56f674"
+    }
+  ],
+  "actual_source_current_producer_diagnostic_not_formal_pass": "Reviewed actual source/native consecutive frames 65\u2013111: source hard cut f72, Mom turn f73, strand release f79, caption SO f81 and native Misc102 switch f82, lower native arm, same hair+blob lifts f97\u2013112 and clear bald crown at100, no elongated tail or reattach. Current visual residual source hair shape/crop/head tilt and sleeve differ; physical native/rig/props intact. Whole scene independent QA pending.",
+  "actual_GH_full130": {
+    "run_id": 52857862850,
+    "job_id": 163631651070,
+    "actual_status": "in_progress",
+    "actual_steps_completed": [
+      "Set up job",
+      "pinned checkout",
+      "Verify exact pinned public numeric-only recipe",
+      "Prepare real Blender, FFmpeg, and pinned open runtime tools"
+    ],
+    "actual_step5": "in_progress: Build one fresh native, read back actual world and render all130",
+    "no_actual_GH_frame_count_or_artifact_claimed": true,
+    "workflow_head_sha": "affb11d1b1dfb26bffc08017d9b2c6b76528c934",
+    "recipe_manifest_sha256": "e0d0dafc177656da8e298d1db704c20d3b53fd6b46fb338d5ec959889f22d826"
+  },
+  "separate_provider_lineage_no_mix": true,
+  "fair_scheduler_note": "Root coordinates existing fair shared lock. FIFO helper synthetic tested, not adopted while older noninterruptible active queue; no cancel/bypass or lock change. PR final17 continue same native, adaptive 12+5."
+}
