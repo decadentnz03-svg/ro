@@ -1,0 +1,104 @@
+name: JAX WHOLEHOUSE F4b actual dependency-closure f253 and f310 probe
+on:
+  push:
+    branches: [jax/wholehouse-github-f4b-closure-probe]
+    paths:
+      - '.github/workflows/jax-wholehouse-github-f4b-closure-probe.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-wholehouse-public-f4b-closure-probe
+  cancel-in-progress: false
+jobs:
+  actual-two-anchors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/1f5805fc7ee3f416f5224386ab59b000b799b89b89cd946bcafca5dea438fe49'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/1f5805fc7ee3f416f5224386ab59b000b799b89b89cd946bcafca5dea438fe49
+      - name: Verify exact authorized current F4b ordinary docs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/wholehouse-github-f4b-closure-probe'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "8fbece70d85dd5f0036e20ad0e3984b73b012d4400fa256cb30a5b2e5df436e2  $DOCS_PATH/inventory.json" | sha256sum -c -
+          echo "fb43d391e58512866c5e18bf98b08d1b3678efb786534cb42b043cd66e289feb  $DOCS_PATH/scripts/github_runner_WHOLEHOUSE_probe.py" | sha256sum -c -
+          echo "87cb9d0d44fd2c2e4dc9a85187a1b470f8471db6988efc3624ab0ab1aa833b1f  $DOCS_PATH/scripts/build_generic_freight_symbols.py" | sha256sum -c -
+          echo "5fcdc7338d51bb24aea50c6416f1bc32a70c1236582652efae26760f40aa069b  $DOCS_PATH/scripts/github_apply_numeric_source_scene.py" | sha256sum -c -
+      - name: Prepare verified Blender and exact Python packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5' 'opencv-python-headless==4.13.0.92'
+          mkdir -p "$RUNNER_TEMP/blender"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in \
+            'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+            'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then mv "$artifact.partial" "$artifact"; accepted=1; break; fi
+              echo "Official release bytes differ; refusing extraction."
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
+          tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Actual same-reconstructed-native f253 and f310 technical render
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/github_runner_WHOLEHOUSE_probe.py" --docs "$DOCS_PATH" --output "$PWD/derived-probe-output" --blender "$RUNNER_TEMP/blender/blender" --ordinals 253 310
+      - name: Verify derived actual technical anchor outputs, no native or source
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os
+          from PIL import Image
+          d=Path("derived-probe-output")
+          assert {x.name for x in d.iterdir()}=={"Agent4-WHOLEHOUSE-GITHUB-f0253.png","Agent4-WHOLEHOUSE-GITHUB-f0310.png","actual-github-WHOLEHOUSE-probe.json"}
+          p=json.loads((d/"actual-github-WHOLEHOUSE-probe.json").read_text())
+          assert p["actual_github"]["GITHUB_RUN_ID"]==os.environ["GITHUB_RUN_ID"] and p["actual_github"]["GITHUB_SHA"]==os.environ["GITHUB_SHA"]
+          assert p["technical_probe_only"] is True and p["formal_scene_pass"] is False and p["same_native_binary_claim"] is False and p["no_source_pixels_or_native_artifact"] is True
+          assert p["actual_original_source_rig_Misc_fingerprints_match"] is True and p["actual_new_transient_native_sha256"]!=p["historical_cloud_native_sha256"] and p["actual_global_shadows"] is True
+          assert p["historical_cloud_native_sha256"]=="5534e63d86b7a97aa4da412e20a7c301f0239c9ee2d30f6b99251099b8900b99" and len(p["actual_native_semantic_anchor_checks"])==11
+          assert p["actual_facepanel_ui_driver_not_linked_to_film"] is True
+          mm=p["actual_existing_Misc_pixel_readback"]
+          assert set(mm)=={"Dad Misc 116","Jax Misc 47","Jax Misc 32","Brother Misc 32","Mom Misc 59","Mom Misc 115","EdgeMover Misc 47"}
+          assert all(len(v["actual_decoded_float32_RGBA_sha256"])==64 and v["actual_nonblank_spatial_rgb_std_max"]>.01 and v["actual_source_native_packed_size"]>0 for v in mm.values())
+          assert mm["Jax Misc 47"]["actual_decoded_float32_RGBA_sha256"]!=mm["Jax Misc 32"]["actual_decoded_float32_RGBA_sha256"] and mm["Mom Misc 59"]["actual_decoded_float32_RGBA_sha256"]!=mm["Mom Misc 115"]["actual_decoded_float32_RGBA_sha256"]
+          assert [v["ordinal"] for v in p["actual_github_rendered_anchors"]]==[253,310]
+          assert [v["source_pts"] for v in p["actual_github_rendered_anchors"]]==[253*256,310*256]
+          for v in p["actual_github_rendered_anchors"]:
+              f=d/v["actual_output_file"];assert hashlib.sha256(f.read_bytes()).hexdigest()==v["actual_output_sha256"]
+              with Image.open(f) as im:
+                  im.load()
+                  assert im.size==(270,480)
+          print("ACTUAL GITHUB F4b TWO TECHNICAL ANCHORS",p["actual_new_transient_native_sha256"])
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: WHOLEHOUSE-F4b-closure-derived-two-anchors-GitHub-technical-only
+          path: derived-probe-output/
+          if-no-files-found: error
+          retention-days: 3
