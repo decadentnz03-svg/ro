@@ -1,0 +1,143 @@
+name: FIRSTWORD independent six public licensed donor technical gallery
+on:
+  push:
+    branches: [jax/firstword-scene02-public-donor-independent-gallery]
+    paths: ['.github/workflows/jax-firstword-scene02-public-donor-independent-gallery.yml']
+permissions:
+  contents: read
+concurrency:
+  group: jax-firstword-scene02-public-donor-independent-gallery
+  cancel-in-progress: false
+jobs:
+  actual-public-donor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        asset:
+          - popcorn-machine-grab3d
+          - popcorn-box-grab3d
+          - popcorn-cart-don-carson
+          - civilian-helicopter-kazuma
+          - civilian-rescue-helicopter-mint
+          - civilian-sedan-quaternius
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/public-licensed-donor-gallery/FIRSTWORD-SCENE02/7dfacd31895d6db476b2dfdd2adb6075fd8ba5444c6344b0c7493838f345e092'
+      WORKFLOW_FILE: '.github/workflows/jax-firstword-scene02-public-donor-independent-gallery.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/FIRSTWORD-SCENE02-independent-donor-gallery.json'
+      ASSET: '${{ matrix.asset }}'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify exact six-source public license and independent asset scope, fetch only selected original
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/firstword-scene02-public-donor-independent-gallery'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 - <<'PY'
+          import pathlib,json,hashlib,os,urllib.parse,urllib.request,urllib.error,struct,re,shutil
+          p=pathlib.Path(os.environ["DOCS_PATH"]);sha=lambda f:hashlib.sha256(pathlib.Path(f).read_bytes()).hexdigest()
+          pins={"public-donor-manifest.json":"7dfacd31895d6db476b2dfdd2adb6075fd8ba5444c6344b0c7493838f345e092","fetch_verified_public_assets.py":"5234ad1790b23c21c20f063a3e677c321b417d36b08bd5782549e18df68b6d50","render_actual_public_donor_gallery.py":"5d83eb99524776c9a5b02f6a3860be62b59951e7f7aeb956745d323f93a7a855","ASSET-CREDITS.md":"c186944b26cd8f003ce5daa8aeff89135b03999b49f736cd473d60d0d26623a3"}
+          assert all(sha(p/k)==v for k,v in pins.items())
+          a=json.loads(pathlib.Path(os.environ["AUTH_PIN"]).read_text());assert a["status"]=="ROOT_AUTHORIZED_ONE_FW_INDEPENDENT_PUBLIC_DONOR_GALLERY_RUN" and a["workflow_sha256"]==sha(os.environ["WORKFLOW_FILE"]) and re.fullmatch("[0-9a-f]{64}",a["authorization_basis_sha256"])
+          assert a["original_recipe_file_hashes"]==pins and a["actual_failed_prior_run_id"]==52903428112 and a["one_standard_free_workflow_run"] and a["independent_six_jobs_fail_fast_false"] and a["no_episode_source_or_cast_native"] and a["no_user_still"] and a["only_cart_cache"]
+          m=json.loads((p/"public-donor-manifest.json").read_text());assert len(m["asset_records"])==6 and m["no_user_private_material"] and m["no_original_source_video_or_character_rig"]
+          names=["popcorn-machine-grab3d","popcorn-box-grab3d","popcorn-cart-don-carson","civilian-helicopter-kazuma","civilian-rescue-helicopter-mint","civilian-sedan-quaternius"];assert [r["id"] for r in m["asset_records"]]==names
+          r=next(r for r in m["asset_records"] if r["id"]==os.environ["ASSET"])
+          for u in (r["public_download_url"],r["public_original_product_url"],r["license_url"]):
+              z=urllib.parse.urlsplit(u);assert z.scheme=="https" and z.hostname in {"grab3d.com","static.poly.pizza","cdn.mint.gg","poly.pizza","mint.gg","creativecommons.org"} and not z.username and not z.password and not z.query and not z.fragment
+          url=r["public_download_url"];method="original_public_direct"
+          if r["id"]=="popcorn-cart-don-carson":
+              assert r["author"]=="Don Carson" and r["license"]=="CC BY 3.0" and r["license_url"]=="https://creativecommons.org/licenses/by/3.0/"
+              assert r["actual_verified_model_sha256"]=="11ee5475fa691e64c003012ef2d4f31d017600e53d5ea9b1f806588c1d1b5c27" and r["actual_verified_model_bytes"]==910676
+              url="https://raw.githubusercontent.com/decadentnz03-svg/ro/e439b17c83ab4b8b69bd6ffbfca81a973c604979/public-render-assets/cc-by-3.0/don-carson/popcorn-cart/11ee5475fa691e64c003012ef2d4f31d017600e53d5ea9b1f806588c1d1b5c27/popcorn-cart.glb"
+              assert a["exact_unmodified_Don_Carson_cache_url"]==url;method="root_authorized_exact_unchanged_CC_BY3_public_cache"
+          else:assert r["license"]=="CC0 1.0"
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"single-donor";root.mkdir();inp=root/"inputs";inp.mkdir()
+          try:
+              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 free licensed donor gallery"}),timeout=90) as f:b=f.read()
+          except urllib.error.HTTPError as e:
+              print("ACTUAL PUBLIC DONOR FETCH BLOCKED",r["id"],"HTTP",e.code,"no render or substitute",flush=True);raise
+          assert len(b)==r["actual_verified_model_bytes"] and hashlib.sha256(b).hexdigest()==r["actual_verified_model_sha256"] and b[:4]==b"glTF" and struct.unpack_from("<II",b,4)==(2,len(b))
+          n,tag=struct.unpack_from("<II",b,12);assert tag==0x4e4f534a;g=json.loads(b[20:20+n])
+          assert all("uri" not in x or x["uri"].startswith("data:") for x in g.get("buffers",[])+g.get("images",[]))
+          name=r["filename"];assert re.fullmatch("[a-z0-9-]+\.glb",name);(inp/name).write_bytes(b)
+          # Preserve exact original renderer byte-for-byte. A single selected record prevents one blocked donor killing others.
+          sub={**m,"asset_records":[r]};(root/"public-donor-manifest.json").write_text(json.dumps(sub,indent=2)+"\n");shutil.copyfile(p/"render_actual_public_donor_gallery.py",root/"render_actual_public_donor_gallery.py");assert sha(root/"render_actual_public_donor_gallery.py")==pins["render_actual_public_donor_gallery.py"]
+          (root/"actual-input-proof.json").write_text(json.dumps({"actual_asset":r["id"],"actual_bytes":len(b),"actual_sha256":sha(inp/name),"actual_method":method,"actual_fetch_url":url,"original_source":r["public_original_product_url"],"author":r["author"],"license":r["license"],"license_url":r["license_url"],"original_complete_manifest_sha256":pins["public-donor-manifest.json"],"selected_manifest_sha256":sha(root/"public-donor-manifest.json"),"no_private_inputs":True},indent=2)+"\n")
+          print("ACTUAL VERIFIED ONE PUBLIC LICENSED DONOR",r["id"],sha(inp/name),method,flush=True)
+          PY
+      - name: Prepare verified Blender and exact Python packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5' 'opencv-python-headless==4.13.0.92'
+          mkdir -p "$RUNNER_TEMP/blender"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in \
+            'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+            'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then mv "$artifact.partial" "$artifact"; accepted=1; break; fi
+              echo "Official release bytes differ; refusing extraction."
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
+          tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Render only this verified original public donor in actual neutral Blender
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/blender/blender" -b -t 2 --disable-autoexec --python-exit-code 7 --python "$RUNNER_TEMP/single-donor/render_actual_public_donor_gallery.py" -- "$RUNNER_TEMP/single-donor/inputs" "$PWD/derived-private-free-gallery"
+      - name: Independently verify exactly two actual generated views and exact per-donor attribution
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" - <<'PY'
+          import pathlib,json,hashlib,os,shutil
+          from PIL import Image
+          d=pathlib.Path("derived-private-free-gallery");r=pathlib.Path(os.environ["RUNNER_TEMP"])/"single-donor";sha=lambda p:hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+          inp=json.loads((r/"actual-input-proof.json").read_text());selected=json.loads((r/"public-donor-manifest.json").read_text())["asset_records"][0]
+          assert inp["actual_sha256"]==selected["actual_verified_model_sha256"] and inp["actual_asset"]==selected["id"]==os.environ["ASSET"] and inp["no_private_inputs"]
+          receipt=json.loads((d/"actual-blender-gallery-receipt.json").read_text());assert receipt["blender_actual_version"].startswith("4.3.2") and receipt["actual_manifest_sha256"]==inp["selected_manifest_sha256"]
+          rows=receipt["actual_native_gallery_rows"];assert len(rows)==1 and rows[0]["id"]==selected["id"] and rows[0]["input_sha256"]==inp["actual_sha256"] and rows[0]["original_native_mesh_objects"]
+          files={selected["id"]+"-front_3quarter.png",selected["id"]+"-rear_side.png","actual-blender-gallery-receipt.json"}
+          assert {p.name for p in d.iterdir()}==files
+          assert {q["view"] for q in rows[0]["actual_render_frames"]}=={"front_3quarter","rear_side"} and len(rows[0]["actual_render_frames"])==2
+          for q in rows[0]["actual_render_frames"]:
+              p=d/q["file"];assert p.name in files and sha(p)==q["actual_render_sha256"] and q["actual_saved_bytes"]==p.stat().st_size
+              with Image.open(p) as im:assert im.size==(420,420);im.verify()
+          (d/"ASSET-CREDITS.md").write_text("# Original public model credit\n\n"+selected["attribution"]+"\nThe distributed original mesh is unchanged; only neutral display camera, lights and stage were added. No endorsement.\n")
+          shutil.copyfile(r/"actual-input-proof.json",d/"actual-input-proof.json");fs=files|{"actual-input-proof.json","ASSET-CREDITS.md"}
+          identity={"scope":"actual two neutral licensed public asset-only renders, not scene or user still","actual_run_id":os.environ["GITHUB_RUN_ID"],"actual_head":os.environ["GITHUB_SHA"],"actual_asset":selected["id"],"actual_input_sha256":inp["actual_sha256"],"actual_workflow_sha256":sha(os.environ["WORKFLOW_FILE"]),"actual_public_auth_pin_sha256":sha(os.environ["AUTH_PIN"]),"actual_output_sha256":{k:sha(d/k) for k in sorted(fs)}}
+          (d/"actual-runner-identity.json").write_text(json.dumps(identity,indent=2)+"\n")
+          print("ACTUAL TWO ORIGINAL PUBLIC DONOR VIEWS VERIFIED",selected["id"],flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: FIRSTWORD-public-donor-${{ matrix.asset }}-derived-only
+          path: derived-private-free-gallery/
+          if-no-files-found: error
+          retention-days: 3
+# Separate per-donor jobs; failed external access remains failed and must not imply rendered asset.
