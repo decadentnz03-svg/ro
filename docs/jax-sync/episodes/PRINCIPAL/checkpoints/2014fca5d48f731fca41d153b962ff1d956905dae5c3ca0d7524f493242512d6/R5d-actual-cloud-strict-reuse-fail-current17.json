@@ -1,0 +1,158 @@
+{
+  "scope": "Actual corrected R5d cloud current-native full scene rerender, 17 genuine corrected raw frames. Old complete draft preserved. Strict same-runtime exact RGB reuse failed all3, root fail-closed requires all130 current. No native/source assets uploaded.",
+  "actual_current_native_sha256": "025f9316a5334715908e51168ca15afa4014f7782fc928d8e48e9b039912af8c",
+  "actual_current_native_rendered_frames": 17,
+  "actual_current_native_same_seeds": [
+    0,
+    38,
+    71,
+    72,
+    73,
+    74,
+    79,
+    100,
+    129
+  ],
+  "actual_new_affected_ordinals": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "actual_new_affected_chunk_same_native_receipt_sha256": "dc8e93f0e9c06184dd8c2711f860ef23c8bb96228258ba48397d5ae154cbe4f4",
+  "actual_same_runtime_strict_diagnostic_sha256": "83de91c81368b63594764a99b5de6d9895376e7d24cbf26a28083ef0d5ba2e1a",
+  "actual_fresh_same_runtime_witnesses": [
+    {
+      "ordinal": 79,
+      "source_pts": 20224,
+      "fresh_old_vs_current": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.9970833333333333,
+        "RGB_max_channel_delta": 2,
+        "mean_abs_channel_delta": 0.0011009837962962963,
+        "PSNR_dB": 77.70159552383866,
+        "channel_delta_counts": {
+          "0": 690440,
+          "1": 759,
+          "2": 1
+        }
+      },
+      "prior_archived_old_vs_fresh_old": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.9965277777777778,
+        "RGB_max_channel_delta": 1,
+        "mean_abs_channel_delta": 0.0011588541666666668,
+        "PSNR_dB": 77.4905157425451,
+        "channel_delta_counts": {
+          "0": 690399,
+          "1": 801
+        }
+      },
+      "archived_old_vs_fresh_current": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.9936197916666667,
+        "RGB_max_channel_delta": 2,
+        "mean_abs_channel_delta": 0.0022569444444444442,
+        "PSNR_dB": 74.59003060797465,
+        "channel_delta_counts": {
+          "0": 689641,
+          "1": 1558,
+          "2": 1
+        }
+      }
+    },
+    {
+      "ordinal": 100,
+      "source_pts": 25600,
+      "fresh_old_vs_current": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.9958072916666667,
+        "RGB_max_channel_delta": 2,
+        "mean_abs_channel_delta": 0.0018981481481481482,
+        "PSNR_dB": 75.32110159132897,
+        "channel_delta_counts": {
+          "0": 689892,
+          "1": 1304,
+          "2": 4
+        }
+      },
+      "prior_archived_old_vs_fresh_old": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.9960460069444445,
+        "RGB_max_channel_delta": 2,
+        "mean_abs_channel_delta": 0.0013223379629629629,
+        "PSNR_dB": 76.90788616670898,
+        "channel_delta_counts": {
+          "0": 690287,
+          "1": 912,
+          "2": 1
+        }
+      },
+      "archived_old_vs_fresh_current": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.9918532986111112,
+        "RGB_max_channel_delta": 2,
+        "mean_abs_channel_delta": 0.003220486111111111,
+        "PSNR_dB": 73.03212291124362,
+        "channel_delta_counts": {
+          "0": 688979,
+          "1": 2216,
+          "2": 5
+        }
+      }
+    },
+    {
+      "ordinal": 129,
+      "source_pts": 33024,
+      "fresh_old_vs_current": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.9956119791666667,
+        "RGB_max_channel_delta": 1,
+        "mean_abs_channel_delta": 0.0018156828703703703,
+        "PSNR_dB": 75.54040364521691,
+        "channel_delta_counts": {
+          "0": 689945,
+          "1": 1255
+        }
+      },
+      "prior_archived_old_vs_fresh_old": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.99703125,
+        "RGB_max_channel_delta": 2,
+        "mean_abs_channel_delta": 0.000993923611111111,
+        "PSNR_dB": 78.14464868431122,
+        "channel_delta_counts": {
+          "0": 690514,
+          "1": 685,
+          "2": 1
+        }
+      },
+      "archived_old_vs_fresh_current": {
+        "RGB_exact": false,
+        "RGB_pixels_exact_fraction": 0.9926432291666667,
+        "RGB_max_channel_delta": 2,
+        "mean_abs_channel_delta": 0.0028096064814814815,
+        "PSNR_dB": 73.63987829748491,
+        "channel_delta_counts": {
+          "0": 689259,
+          "1": 1940,
+          "2": 1
+        }
+      }
+    }
+  ],
+  "actual_51_late_dependency_rows_exact": true,
+  "old_retention_authorized": false,
+  "actual_plan": "uniform all130 current-native corrected R5d only, historical old frames never mixed; no new retention experiment.",
+  "actual_separate_GH_current_run": {
+    "run_id": 52878194283,
+    "workflow_head": "3e5e6589f9daf96986d21f776240c4208ae07a26",
+    "provider": "separate GitHub hosted fresh reconstruction",
+    "status_last_verified_by_central_writer": "in_progress, no deliverable yet"
+  },
+  "not_scene_approval": true
+}
