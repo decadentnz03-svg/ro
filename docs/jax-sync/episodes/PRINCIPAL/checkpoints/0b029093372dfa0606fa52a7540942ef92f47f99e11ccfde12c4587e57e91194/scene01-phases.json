@@ -1,0 +1,356 @@
+{
+  "scene_id": "SCENE01",
+  "first": 0,
+  "last": 129,
+  "lead_in": null,
+  "payoff": {
+    "first": 130,
+    "last": 173
+  },
+  "shots": [
+    {
+      "id": "P01",
+      "first": 0,
+      "last": 71
+    },
+    {
+      "id": "P02",
+      "first": 72,
+      "last": 129
+    }
+  ],
+  "story_intent": "Gum stuck in the hair; mother shaves his head and reveals shiny bald scalp.",
+  "source_viewing": {
+    "full_source": true,
+    "normal_silent": true,
+    "slow": true,
+    "chronological": true,
+    "method": "decoded_sequential_plus_tracking"
+  },
+  "phases": [
+    {
+      "id": "PH01",
+      "first": 0,
+      "last": 24,
+      "key_ordinals": [
+        0,
+        10,
+        24
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Gum caught in hair, Jax distressed. Source MISC116.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Jax raised screen-left arm distal cuff/pale hand near tether lower end. Mom owns same clipper.",
+      "hand_prop_relative_motion_and_deformation": "Gum blob attached crown; tapered elongated strand dynamically attaches original blob to native distal cuff.",
+      "native_attachment_and_distal_endpoint": "Native Left Arm existing pivot, endpoint distal near [-.84,-.5,-1.1] in local pose; actual cuff not sleeve middle.",
+      "root_vs_ground_background_camera": "Frontal kitchen, camera push. Jax seated left, Mom behind/right, clipper raised by her face.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH02",
+      "first": 25,
+      "last": 37,
+      "key_ordinals": [
+        25,
+        30,
+        37
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Tension continues; source narration continues.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Same Jax cuff tether and Mom clipper; no transfer.",
+      "hand_prop_relative_motion_and_deformation": "Continuous stretch, fixed original endpoints relative to actors.",
+      "native_attachment_and_distal_endpoint": "Native arm angled upward, no wrist; original hair blob.",
+      "root_vs_ground_background_camera": "Frontal camera push; backdrop window/mint room.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH03",
+      "first": 38,
+      "last": 48,
+      "key_ordinals": [
+        38,
+        43,
+        48
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Tears response at source f38 (MISC77).",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Same raised Jax arm and cuff contact, Mom clipper ownership.",
+      "hand_prop_relative_motion_and_deformation": "Tail anchored to raised cuff, crown blob stays.",
+      "native_attachment_and_distal_endpoint": "Jax native arm source initially angled up, previous D early Euler [-24,124,2] historical candidate only.",
+      "root_vs_ground_background_camera": "Frontal camera push; Jax seated and tearful.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH04",
+      "first": 49,
+      "last": 52,
+      "key_ordinals": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Arm lowers/straightens from diagonal to near horizontal while gum remains stretched.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Jax native left arm lowers but distal contact continues. Mom unchanged clipper ownership.",
+      "hand_prop_relative_motion_and_deformation": "Tether follows actual cuff movement; ends fixed to hair blob and visible distal sleeve area.",
+      "native_attachment_and_distal_endpoint": "Previous D late Euler [32,98,-8] candidate prior to loss; recompute against actual recovered donor rig.",
+      "root_vs_ground_background_camera": "Source arm becomes near-horizontal laterally left; do not fake by moving 2D endpoint.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH05",
+      "first": 53,
+      "last": 71,
+      "key_ordinals": [
+        53,
+        63,
+        70,
+        71
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Hold horizontal tension; same hair/gum.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Jax cuff still held/endpoint visible or naturally cropped; no transfer.",
+      "hand_prop_relative_motion_and_deformation": "Same elongated pink strand to blob and distal cuff.",
+      "native_attachment_and_distal_endpoint": "Native arm hold near horizontal; continuous across cut.",
+      "root_vs_ground_background_camera": "Source front crop closes up on Jax and Mom.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH06",
+      "first": 72,
+      "last": 72,
+      "key_ordinals": [
+        72
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Hard camera angle cut; physical action state must remain same.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Same native Jax distal cuff and Mom held clipper.",
+      "hand_prop_relative_motion_and_deformation": "Tail still attached; not new parent.",
+      "native_attachment_and_distal_endpoint": "Same root/arm/grip world state as previous angle, only camera changes.",
+      "root_vs_ground_background_camera": "Oblique kitchen angle reveals fridge heart/clock; adjust camera not action continuity.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH07",
+      "first": 73,
+      "last": 78,
+      "key_ordinals": [
+        73,
+        75,
+        78
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Mom turns away; Jax still tense/tears, tail still present.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Mom retains clipper, Jax cuff endpoint still visible near left frame edge.",
+      "hand_prop_relative_motion_and_deformation": "Tail still attached, no release before f79.",
+      "native_attachment_and_distal_endpoint": "Jax lateral extended native Left Arm, same fixed local endpoint and hair blob.",
+      "root_vs_ground_background_camera": "Reverse angle camera; Mom turns f73; source arm horizontal.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH08",
+      "first": 79,
+      "last": 79,
+      "key_ordinals": [
+        79
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Exact visible release of elongated strand, blob remains hair.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Cuff-tether contact released now; no new grip, Mom same clipper.",
+      "hand_prop_relative_motion_and_deformation": "Hide elongated tether exactly f79 independent of blob.",
+      "native_attachment_and_distal_endpoint": "Keep blob attached to original hair; do not stash tail in hair flight.",
+      "root_vs_ground_background_camera": "Oblique view; source arm remains briefly laterally extended.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH09",
+      "first": 80,
+      "last": 81,
+      "key_ordinals": [
+        80,
+        81
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Arm lowers after released strand.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Jax no longer touch/stretch gum; Mom continues holding clipper.",
+      "hand_prop_relative_motion_and_deformation": "Tail remains absent; blob stationary on same hair.",
+      "native_attachment_and_distal_endpoint": "Native arm lowered trajectory, no added controls.",
+      "root_vs_ground_background_camera": "Source arm descends, camera continues source push.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH10",
+      "first": 82,
+      "last": 89,
+      "key_ordinals": [
+        82,
+        85,
+        88,
+        89
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Jax turns/reacts in shock, MISC102 f82.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Jax released, turns head and lowers arm; Mom holds clipper near scalp.",
+      "hand_prop_relative_motion_and_deformation": "Hair blob remains attached until f97; no tail.",
+      "native_attachment_and_distal_endpoint": "Native head yaw left; native arm lowers to rest by f90.",
+      "root_vs_ground_background_camera": "Same seated position and oblique camera.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH11",
+      "first": 90,
+      "last": 96,
+      "key_ordinals": [
+        90,
+        93,
+        96
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Jax arm down, anticipation of clipper action.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Mom still owns same clipper; Jax arm rests.",
+      "hand_prop_relative_motion_and_deformation": "Blob attached to hair; clipper approaches rear crown, no premature hair flight.",
+      "native_attachment_and_distal_endpoint": "Native Mom Left Arm rigid held clipper, teeth near rear crown; physical contact/readability without head penetration.",
+      "root_vs_ground_background_camera": "Camera maintains framing, source Jax head turns at f97.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH12",
+      "first": 97,
+      "last": 112,
+      "key_ordinals": [
+        97,
+        100,
+        103,
+        110,
+        112
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Hair and blob lift as one assembly; bald head visible by f100; hair falls left/down, no reattach.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Mom original native clipper held; cutters at rear crown causal; Jax cuff released already.",
+      "hand_prop_relative_motion_and_deformation": "Detach same hair+blob once, no elongated tail, no duplicate, scalp clear f100.",
+      "native_attachment_and_distal_endpoint": "World-space native accessory trajectory; preserve original hair mesh and blob relation. Clipper silver teeth on same prop; no scalp penetration.",
+      "root_vs_ground_background_camera": "Source f100 hair above scalp then f110 left/back, source slight head turn.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH13",
+      "first": 113,
+      "last": 120,
+      "key_ordinals": [
+        113,
+        116,
+        120
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Hair leaves crop; bald Jax remains.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Mom holds clipper; Jax arms down, no gum contact.",
+      "hand_prop_relative_motion_and_deformation": "No tail/hair on scalp, original assembly off camera naturally.",
+      "native_attachment_and_distal_endpoint": "Native bald head same body/rig/outfit not respawn.",
+      "root_vs_ground_background_camera": "Source cuts later, camera still reverse.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    },
+    {
+      "id": "PH14",
+      "first": 121,
+      "last": 129,
+      "key_ordinals": [
+        121,
+        125,
+        128,
+        129
+      ],
+      "actor_ids": [
+        "JAX",
+        "MOM"
+      ],
+      "cause_and_effect": "Source separate white glint on bald crown is payoff; next hallway plot.",
+      "actor_and_prop": "Jax seated, pink gum blob and optional elongated tether; Mom standing behind/right with same black/silver clipper.",
+      "hand_owner_before_contact_transfer_release_after": "Mom original clipper, Jax arms down. No tail/hair reattach.",
+      "hand_prop_relative_motion_and_deformation": "Separate white glint VFX only from f121, not expression face pixels.",
+      "native_attachment_and_distal_endpoint": "Native MISC102 remains, crown visible.",
+      "root_vs_ground_background_camera": "Same source reverse angle exits at f129; f130 new school corridor.",
+      "left_foot_plant_lift_land_gap_slip": "Jax seated, not walking. Maintain pose and seat contact; no invented gait. Mom standing; stable lower body, exact source crop.",
+      "right_foot_plant_lift_land_gap_slip": "Same seated/standing support; no invented foot key separate from native leg.",
+      "visibility_or_source_exception": "Source contact is visual; no separate wrist/finger rig; do not assert hidden finger grasp."
+    }
+  ],
+  "evidence_note": "Private exact current context actual RGB. Stable actor IDs JAX and MOM; hair/bald are same person explicit asset variant, not duplicate."
+}
