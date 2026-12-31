@@ -1,0 +1,175 @@
+name: JAX WHOLEHOUSE F7 current native f0 and f46 technical compatibility probe
+on:
+  push:
+    branches: [jax/wholehouse-github-f7-current-f0-f46-probe]
+    paths:
+      - '.github/workflows/jax-wholehouse-github-f7-current-f0-f46-probe.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-wholehouse-github-f7-current-f0-f46-probe
+  cancel-in-progress: false
+jobs:
+  actual-f7-two-anchors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/85bb364ecbb2a250250db33e32e18c7610bf212446e2926abf0f6ffbca69677a'
+      WORKFLOW_FILE: '.github/workflows/jax-wholehouse-github-f7-current-f0-f46-probe.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/WHOLEHOUSE-F7-technical-f0-f46.json'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify exact authorized current F7 source-direction numeric probe and all public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/wholehouse-github-f7-current-f0-f46-probe'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "69f42cddb2edc0f8e4039c25eb228301ab938c4cec7234b9dad0aeb87f93891a  $DOCS_PATH/inventory.json" | sha256sum -c -
+          python3 - <<'PY'
+          import json,hashlib,os,re
+          from pathlib import Path
+          p=Path(os.environ["DOCS_PATH"]);sha=lambda q:hashlib.sha256(Path(q).read_bytes()).hexdigest()
+          inv=json.loads((p/"inventory.json").read_text())
+          for q in inv["files"]:
+              f=(p/q["path"]).resolve()
+              assert f.is_relative_to(p.resolve()) and f.is_file() and sha(f)==q["sha256"]
+          a=json.loads(Path(os.environ["AUTH_PIN"]).read_text())
+          assert a["status"]=="ROOT_AUTHORIZED_ONE_WHOLEHOUSE_F7_F0_F46_TECHNICAL_PROBE" and re.fullmatch(r"[0-9a-f]{64}",a["authorization_basis_sha256"])
+          assert a["workflow_sha256"]==sha(os.environ["WORKFLOW_FILE"])
+          for name,path,pin in (
+              ("inventory_sha256","inventory.json","69f42cddb2edc0f8e4039c25eb228301ab938c4cec7234b9dad0aeb87f93891a"),
+              ("probe_runner_sha256","scripts/github_runner_WHOLEHOUSE_probe.py","75096d91fcbd46fad8f633b44116bc9febbc03d7ddd3f2a5aeb275f5246e3a36"),
+              ("probe_apply_sha256","scripts/github_apply_numeric_source_scene.py","50cfeca4e4b868d078f8317b0c09045c9e8d2418908de7e76103c46641db6cfa"),
+              ("probe_capture_sha256","scripts/capture_actual_native_render_pose.py","32709756049a3023f5939500081a1d7ec5b75ad420cf61311c3da7139ec0d3b3"),
+              ("numeric_manifest_sha256","numeric-reconstruction/manifest.json","44d0efbcee29da103e3b716328e41af7842e42cbb9c26400bd17968a298702e1"),
+              ("telemetry_manifest_sha256","numeric-reconstruction/telemetry-manifest.json","9096282b9d28b2cbb17b3038fc186789f9ab793c8e3b905ae749c17504cc3874"),
+              ("original_misc_sha256","numeric-reconstruction/original-Misc-decoded-pixel-hashes.json","543b3b078b42d4b98adc9d9bb0e57a622244a59961ca8622c84b3504a7fbaf94"),
+              ("authored_cc0_generic_decal_script_sha256","scripts/build_generic_freight_symbols.py","87cb9d0d44fd2c2e4dc9a85187a1b470f8471db6988efc3624ab0ab1aa833b1f")):
+              assert a[name]==sha(p/path)==pin
+          nd=p/"numeric-reconstruction";num=json.loads((nd/"manifest.json").read_text());tm=json.loads((nd/"telemetry-manifest.json").read_text())
+          assert num["actual_numeric_json_sha256"]==a["numeric_sha256"]=="2d62633b3c955588b2df5bf1a607df68489671de5040b0922a899ab07e3ff888" and num["object_count"]==585
+          assert tm["payload_sha256"]==a["telemetry_sha256"]=="76b9b562b7fbb715594f4f91e5fc856950f74be853123b8d6b3f787088b2199e"
+          assert a["actual_cloud_F7_native_sha256"]=="de2f2fad82ecc08d1bfe479f34b72e6f9fe6ddffa82f4c42ad2a546f4f328f2a"
+          assert a["actual_cloud_F7_direct_physical_proof_sha256"]=="eddeda27f297b200ec24f32ed0d4daf37919620fe62e61b7f90dc114c85b3be1"
+          assert a["original_T1_sha256"]=="67e4d38004c58212c52f0a462712dbf6d6ef028e54e1d714bc166599c0d20f19" and a["ordinals"]==[0,46] and a["standard_runner_count"]==1
+          assert a["source_direction_QA5_and_root_actual_accepted"] is True and a["no_full_dispatch"] is True and a["no_scene_PASS"] is True and a["no_public_raw_source_native_or_rig"] is True and a["no_old_provider_pixels"] is True
+          PY
+      - name: Prepare verified Blender and exact Python packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5' 'opencv-python-headless==4.13.0.92'
+          mkdir -p "$RUNNER_TEMP/blender"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in \
+            'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+            'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then mv "$artifact.partial" "$artifact"; accepted=1; break; fi
+              echo "Official release bytes differ; refusing extraction."
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
+          tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Actual fresh F7 original native rebuild, clean reopen and f0/f46 technical anchors
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/github_runner_WHOLEHOUSE_probe.py" --docs "$DOCS_PATH" --output "$PWD/derived-probe-output" --blender "$RUNNER_TEMP/blender/blender" --ordinals 0 46
+      - name: Independently verify current F7 generated-only anchor receipts, actual native grip and stance
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,math
+          from PIL import Image
+          d=Path("derived-probe-output");expected_files={"Agent4-WHOLEHOUSE-GITHUB-f0000.png","Agent4-WHOLEHOUSE-GITHUB-f0046.png","actual-github-WHOLEHOUSE-probe.json"}
+          assert {x.name for x in d.iterdir()}==expected_files and all(x.is_file() and not x.is_symlink() for x in d.iterdir())
+          sha=lambda f:hashlib.sha256(Path(f).read_bytes()).hexdigest()
+          p=json.loads((d/"actual-github-WHOLEHOUSE-probe.json").read_text())
+          assert p["actual_github"]["GITHUB_RUN_ID"]==os.environ["GITHUB_RUN_ID"] and p["actual_github"]["GITHUB_SHA"]==os.environ["GITHUB_SHA"]
+          assert p["technical_probe_only"] is True and p["formal_scene_pass"] is False and p["same_native_binary_claim"] is False and p["no_source_pixels_or_native_artifact"] is True
+          assert p["actual_original_source_rig_Misc_fingerprints_match"] is True and p["actual_new_transient_native_sha256"]!=p["historical_cloud_native_sha256"] and p["actual_global_shadows"] is True
+          assert p["historical_cloud_native_sha256"]=="de2f2fad82ecc08d1bfe479f34b72e6f9fe6ddffa82f4c42ad2a546f4f328f2a" and p["actual_facepanel_ui_driver_not_linked_to_film"] is True
+          assert p["actual_clean_native_reopen_before_render"] is True and p["actual_clean_reopened_native_sha256"]==p["actual_new_transient_native_sha256"]
+          assert p["actual_original_T1_object_count"]==5751 and p["actual_original_T1_fingerprint"]=="eb7c24370ce515cdbc007c2974a479071d19be7bac2f712e6b82f9f0234e1ee9"
+          expected=json.loads((Path(os.environ["DOCS_PATH"])/"numeric-reconstruction/original-Misc-decoded-pixel-hashes.json").read_text())["actual_required_original_Misc"]
+          mm=p["actual_existing_Misc_pixel_readback"];reopened=p["actual_clean_reopened_Misc"]
+          assert set(reopened)==set(mm)==set(expected)=={"Dad Misc 116","Jax Misc 47","Jax Misc 32","Brother Misc 32","Mom Misc 59","Mom Misc 115","EdgeMover Misc 47"}
+          for name in expected:
+              e=expected[name]
+              assert reopened[name]["fake_user"] is True and mm[name]["actual_original_fake_user_restored"] is True and mm[name]["actual_nonblank_spatial_rgb_std_max"]>.01
+              assert reopened[name]["packed_size"]==mm[name]["actual_source_native_packed_size"]==e["actual_approved_original_packed_size"]==1779024
+              assert reopened[name]["actual_decoded_float32_RGBA_sha256"]==mm[name]["actual_decoded_float32_RGBA_sha256"]==e["actual_approved_original_decoded_float32_RGBA_sha256"]
+          a=p["actual_native_semantic_anchor_checks"];b=p["actual_clean_reopened_world_anchor_checks"]
+          assert [v["ordinal"] for v in a]==[v["ordinal"] for v in b]==[0,46,65,90,144,166,205,253,310,350,368]
+          assert all(v["actual_native_matrices_verified"]==44 and 0<=v["actual_world_anchor_max_abs_error"]<.005 for v in a+b)
+          anchors=p["actual_github_rendered_anchors"];assert [v["ordinal"] for v in anchors]==[0,46] and [v["source_pts"] for v in anchors]==[0,46*256]
+          assert [v["actual_existing_Misc_values"] for v in anchors]==[{"Dad":116,"Jax":47,"Brother":32,"Mom":59,"EdgeMover":47}]*2
+          t=Path(os.environ["DOCS_PATH"])/"numeric-reconstruction";tm=json.loads((t/"telemetry-manifest.json").read_text())
+          telemetry=json.loads(b"".join((t/q["name"]).read_bytes() for q in tm["text_shards"]))
+          all_rows=[]
+          for v in anchors:
+              f=d/v["actual_output_file"];assert sha(f)==v["actual_output_sha256"]
+              with Image.open(f) as im:
+                  assert im.size==(270,480);rgb=hashlib.sha256(im.convert("RGB").tobytes()).hexdigest()
+              j=v["actual_native_motion_readback"]["W-JAX"];side=j["actual_render_readback_true_source_DISTAL_SIDE_contact"]
+              exp=telemetry["actual_rows"][v["ordinal"]]["held_jax"]
+              assert side["actual_scope_specific_contact_proof_sha256"]==exp["actual_source_lower_arm_intentional_limited_overlap_proof_sha256"]
+              regions=side["actual_native_side_model_contact_regions"];assert set(regions)=={"Left","Right"} and all(len(z)==4 for z in regions.values())
+              for ss,rows in regions.items():
+                  for row,e in zip(rows,exp["actual_native_both_distal_model_side_region_contacts"][ss]):
+                      assert math.dist(row["actual_distal_native_surface_point_world"],e["actual_distal_native_mesh_contact_world"])<.00004
+                      assert row["actual_native_hand_mesh_surface_nearest_distance_m"]<.000035 and -.02004<=row["actual_side_contact_gap_m"]<=.00304 and row["actual_opposed_carton_surface_normal_dot_direction"]<-.34
+                      assert abs(row["actual_side_contact_gap_m"]-e["actual_side_contact_gap_m"])<=.0001
+                      assert math.dist(row["actual_model_side_contact_surface_world"],e["actual_real_carton_side_surface_contact_world"])<=.00015
+              # Exact public-safe small source-specific guard numbers from current saved F7 direct native proof.
+              expected_feet={0:{"left_foot":(.02032689185735026,.2940002679824829),"right_foot":(-5.181621600125474e-07,.2940002679824829)},46:{"left_foot":(-3.644311931116917e-07,.2940002679824829),"right_foot":(.015930360447795278,.2939993143081665)}}
+              for foot,(gap,surface_z) in expected_feet[v["ordinal"]].items():
+                  q=j[foot];actual_gap=q["actual_lowest_sampled_true_gap"];actual_z=q["actual_lowest_sampled_surface_z"]
+                  assert q["actual_lowest_sampled_surface"]=="WH actual child white ground support path"
+                  assert math.isfinite(actual_gap) and math.isfinite(actual_z) and abs(actual_gap-gap)<=.0001 and abs(actual_z-surface_z)<=.0001
+                  if gap>.01:assert actual_gap>0
+                  else:assert abs(actual_gap)<=.0001
+              if v["ordinal"]==46:
+                  left=telemetry["actual_rows"][46]["native_physical"]["Jax"]["left"]
+                  assert j["actual_true_named_primary_contact_vertex_ID"]==left["actual_named_primary_true_contact_vertex_ID"]
+                  assert math.dist(j["actual_true_named_primary_contact_world"],left["actual_named_primary_true_contact_world_xyz"])<.00004
+                  assert j["actual_named_primary_source_stance_contact_drift_m"]<.00003
+                  assert math.isfinite(j["actual_named_primary_contact_ray_gap_m"]) and abs(j["actual_named_primary_contact_ray_gap_m"]-(-3.644311931116917e-07))<=.0001
+                  assert j["actual_named_primary_contact_ray_object"]=="WH actual child white ground support path" and j["actual_source_primary_support_phase"]=="rolling_named_left_support" and j["actual_source_secondary_motion_phase"]=="true_positive_swing"
+              all_rows.append({"ordinal":v["ordinal"],"source_pts":v["source_pts"],"actual_render_sha256":v["actual_output_sha256"],"actual_decoded_RGB_sha256":rgb})
+          proof={"actual_run_id":os.environ["GITHUB_RUN_ID"],"actual_run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"actual_head":os.environ["GITHUB_SHA"],"actual_workflow_sha256":sha(os.environ["WORKFLOW_FILE"]),"actual_inventory_sha256":"69f42cddb2edc0f8e4039c25eb228301ab938c4cec7234b9dad0aeb87f93891a","actual_public_auth_pin_sha256":sha(os.environ["AUTH_PIN"]),"actual_numeric_sha256":"2d62633b3c955588b2df5bf1a607df68489671de5040b0922a899ab07e3ff888","actual_native_sha256":p["actual_new_transient_native_sha256"],"actual_output_sha256":{k:sha(d/k) for k in expected_files},"actual_two_anchor_native_readback_and_decoded_RGB":all_rows,"technical_only_source_scene_PASS_pending":True,"no_native_or_raw_source_artifact":True}
+          (d/"actual-runner-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
+          print("ACTUAL GITHUB F7 TWO TECHNICAL ANCHORS",p["actual_new_transient_native_sha256"],flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: WHOLEHOUSE-F7-current-f0-f46-derived-technical
+          path: derived-probe-output/
+          if-no-files-found: error
+          retention-days: 3
+# One actual standard runner for current F7 two internal anchors, not a full scene or formal source approval.
