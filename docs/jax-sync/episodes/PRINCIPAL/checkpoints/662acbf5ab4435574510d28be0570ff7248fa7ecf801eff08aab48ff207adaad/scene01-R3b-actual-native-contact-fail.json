@@ -1,0 +1,128 @@
+{
+  "actual_native_sha256": "95686eb09419c4590f0559b758ba3f9cc8a1bb0918e448524ae3ac05406b6477",
+  "actual_native_readback_sha256": "253040b71a209bc77e29bfab8ebf12bc8df001acebcf158b1c156f79a4cfa379",
+  "native_130_frame_count": 130,
+  "actual_6_anchor_hashes": {
+    "f0000.png": "204a4e85e875a5e2908d0ecfb257f356fdbf615c725ffa25d1014f05cfe3f015",
+    "f0052.png": "9d2562cf35132ebb4fff3510ac0000c5176fb3255d17d437828dc9259b9fbe86",
+    "f0078.png": "601cd602536a2393740d19e172613ad4b79467527284f3931219752e73645d8d",
+    "f0100.png": "82c0ddb8137f44e9130e65ec82912bd44cd8c49d85b9d133b4256802c28da221",
+    "f0110.png": "46c7d91636b965e224c3f4259ae0481d8ab5758aedeab2ccc17d06f1535b7c53",
+    "f0129.png": "22635e14aca0632d3a82a67fe80a5dcd8271bebe951aa4a4db289d85a18b258d"
+  },
+  "actual_max_native_cuff_gap": 5.057621821307283e-07,
+  "actual_max_native_clipper_grip_gap": 4.842304232499576e-07,
+  "actual_wrong_Misc_count": 0,
+  "actual_native_camera_and_pose_only_hashes": true,
+  "actual_overlap_candidates": [
+    {
+      "actor": "JAX",
+      "body": "Jax | Torso",
+      "obstacle": "Source pink seat",
+      "possibly_intentional_support": "seat",
+      "frame_count": 130
+    },
+    {
+      "actor": "JAX",
+      "body": "Jax | Left Leg",
+      "obstacle": "Source pink seat",
+      "possibly_intentional_support": "seat",
+      "frame_count": 130
+    },
+    {
+      "actor": "JAX",
+      "body": "Jax | Left Leg",
+      "obstacle": "Source stool real support leg",
+      "possibly_intentional_support": null,
+      "frame_count": 130
+    },
+    {
+      "actor": "JAX",
+      "body": "Jax | Right Leg",
+      "obstacle": "Source pink seat",
+      "possibly_intentional_support": "seat",
+      "frame_count": 130
+    },
+    {
+      "actor": "JAX",
+      "body": "Jax | Right Leg",
+      "obstacle": "Source stool real support leg.002",
+      "possibly_intentional_support": null,
+      "frame_count": 130
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Left Leg",
+      "obstacle": "Tile foundation",
+      "possibly_intentional_support": "ground",
+      "frame_count": 130
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Left Leg",
+      "obstacle": "Source pink seat",
+      "possibly_intentional_support": null,
+      "frame_count": 106
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Left Leg",
+      "obstacle": "Source stool real support leg.003",
+      "possibly_intentional_support": null,
+      "frame_count": 73
+    },
+    {
+      "actor": "MOM",
+      "body": "Mom | Right Leg",
+      "obstacle": "Tile foundation",
+      "possibly_intentional_support": "ground",
+      "frame_count": 130
+    },
+    {
+      "actor": "JAX-MOM",
+      "body": "Jax | Torso",
+      "obstacle": "Mom | Left Arm",
+      "possibly_intentional_support": null,
+      "frame_count": 73
+    },
+    {
+      "actor": "JAX-MOM",
+      "body": "Jax | Right Arm",
+      "obstacle": "Mom | Torso",
+      "possibly_intentional_support": null,
+      "frame_count": 130
+    },
+    {
+      "actor": "JAX-MOM",
+      "body": "Jax | Right Arm",
+      "obstacle": "Mom | Left Arm",
+      "possibly_intentional_support": null,
+      "frame_count": 73
+    },
+    {
+      "actor": "JAX-MOM",
+      "body": "Jax | Head",
+      "obstacle": "Mom | Left Arm",
+      "possibly_intentional_support": null,
+      "frame_count": 33
+    },
+    {
+      "actor": "JAX-MOM",
+      "body": "Jax | Right Arm",
+      "obstacle": "Mom | Right Arm",
+      "possibly_intentional_support": null,
+      "frame_count": 57
+    },
+    {
+      "actor": "JAX-MOM",
+      "body": "Jax | Right Arm",
+      "obstacle": "Mom | Right Leg",
+      "possibly_intentional_support": null,
+      "frame_count": 57
+    }
+  ],
+  "actual_max_scalp_tooth_triangle_pairs": 108,
+  "producer_review": "Actual R3b local light balanced and f79 release/f100 hair-only source causal action reads. Physical actual native BVH failed, no full sequence started. Scope two actual blocking issues: body/stool and scalp/arm. Source seat/floor support intentional contact separated from unintended.",
+  "current_R4_script": "Actual evaluated mesh triangles/only native roots+shoulder and same original grip; R4 candidate not yet saved or approved at this stage.",
+  "no_scene_pass": true
+}
