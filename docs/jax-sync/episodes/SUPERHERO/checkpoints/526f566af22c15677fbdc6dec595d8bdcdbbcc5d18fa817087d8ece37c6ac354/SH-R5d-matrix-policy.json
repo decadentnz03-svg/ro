@@ -1,0 +1,54 @@
+{
+  "schema": "jax-hosted-matrix-policy/1.1",
+  "status": "CANDIDATE_STAGING_ONLY_ROOT_DISPATCH_APPROVAL_REQUIRED",
+  "episode": "SUPERHERO",
+  "scene_id": "SCENE001",
+  "version": "V1-R5d",
+  "source_sha256": "1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133",
+  "source_time_base": "1/15360",
+  "fps": "30",
+  "source_first_pts": 0,
+  "first": 0,
+  "last": 101,
+  "width": 540,
+  "height": 960,
+  "actor_ids": ["Hero", "BlondeFan", "BrunetteFan", "BlueFan", "WhiteFan", "Statue"],
+  "all_original_cast_count": 16,
+  "prior_cloud_native_sha256": [
+    "55665150591aa55ba83314c07757c81df401985bf60da5b52bbc5cbc52b6e963",
+    "96b7a0e42c810c08caff07ac2ad37de957b251e44702a179e13792c1194a6177",
+    "cd942f1e81a94bad3b719e9eb65bc9737321e29ac60a64273d352b7aa3b5c2dc"
+  ],
+  "original_upstream_commit": "80a4d152e7f34c38513b5b0d8279552b41dc468f",
+  "official_blender_archive_sha256": "4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6",
+  "cash_raw_sha256": "e18717706f657f93f28d0be374c333168e04ae4c4e8bd5e68b944e2196d4874f",
+  "cash_compatible_sha256": "63e4c7882d4a280424d7b8bdea7853579de428837e7eafed28c7bbd6bcd4c277",
+  "matrix_shards": 2,
+  "halo": 3,
+  "common_anchors": [77, 90, 93],
+  "shard_labels": ["LEFT", "RIGHT"],
+  "matrix_job_name_prefix": "R5d matrix shard",
+  "matrix_artifact_name_prefix": "SUPERHERO-R5d-matrix",
+  "required_job_steps": [
+    "Verify approved R5d public recipe and matrix policy pins",
+    "Prepare verified Blender and pinned open runtime tools",
+    "Rebuild current R5d native, clean reopen and render exact matrix shard",
+    "Verify derived generated-only shard evidence",
+    "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02"
+  ],
+  "required_log_markers": [
+    "ACTUAL R5D MATRIX CURRENT NATIVE CLEAN REOPEN",
+    "ACTUAL R5D MATRIX EXACT INPUT AND WORLD VERIFIED",
+    "ACTUAL R5D MATRIX SHARD DERIVED MEDIA VERIFIED"
+  ],
+  "no_private_source_native_rig_artifacts": true,
+  "actual_world_and_runtime_pin": "Each shard derives actual common runtime/static/rig/Misc/world scope from its fresh verified source-compatible reconstruction. Exact independently authorized policy + runtime recipe, exact cross-job equality required. Never claim unknown pre-run runtime values or identical native binary.",
+  "previous_gh_runtime_observed_only_not_future_claim": {
+    "ubuntu_latest_image": "ubuntu26/20261214.36",
+    "runner_version": "2.338.2",
+    "blender_build": "4.3.2 32f5fdce0a0a",
+    "ffprobe": "8.0.1-3ubuntu2",
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5"
+  }
+}
