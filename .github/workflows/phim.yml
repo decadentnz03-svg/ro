@@ -1,4 +1,4 @@
-name: Kiểm tra cảnh
+name: Ba và chiếc xe nôi
 on:
   push:
     branches: ['aura-reel/xe-noi']
@@ -12,12 +12,20 @@ jobs:
         include:
           - {part: 0, group: batch0}
           - {part: 1, group: batch0}
+          - {part: 2, group: batch0}
+          - {part: 3, group: batch0}
+          - {part: 4, group: batch0}
+          - {part: 5, group: batch1}
+          - {part: 6, group: batch1}
+          - {part: 7, group: batch1}
+          - {part: 8, group: batch1}
+          - {part: 9, group: batch1}
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
       PART: ${{ matrix.part }}
       GROUP: ${{ matrix.group }}
-      SOURCE_SHA: 1e23acfe8f6252ad6c73aacb4117abce60928c90343f48b59175ae566e807168
+      SOURCE_SHA: 2b752f38e06b64234be2879c90af7c45d95b28d50af77a2b0b03b22a2aa99c9f
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,6 +45,110 @@ jobs:
         with:
           name: slice-${{ env.PART }}
           path: output/
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+  master:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      PART: master
+      GROUP: master
+      SOURCE_SHA: 2b752f38e06b64234be2879c90af7c45d95b28d50af77a2b0b03b22a2aa99c9f
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: bash runner.sh keys
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-${{ env.PART }}
+          path: ${{ runner.temp }}/job-${{ env.PART }}.pem
+          retention-days: 1
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: slice-*
+          merge-multiple: true
+          path: cuts
+      - run: bash runner.sh start
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quality
+          path: output/qa/
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: music0
+          path: output/music00
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: music1
+          path: output/music01
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: music2
+          path: output/music02
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: music3
+          path: output/music03
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: music4
+          path: output/music04
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silent0
+          path: output/silent00
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silent1
+          path: output/silent01
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silent2
+          path: output/silent02
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silent3
+          path: output/silent03
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silent4
+          path: output/silent04
           retention-days: 1
           compression-level: 0
           if-no-files-found: ignore
