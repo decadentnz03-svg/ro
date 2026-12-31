@@ -1,0 +1,283 @@
+{
+  "source_sha256": "1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133",
+  "base_commit": "80a4d152e7f34c38513b5b0d8279552b41dc468f",
+  "body_source_sha256": "ad3208ce41c21d042b13e917b6f7557e339c2986d89a0075d32d0b59f5cf6edf",
+  "donor_atlas_sha256": "e5465e562dba55524484878369e2d3e0a4fabcfa0ab087e271ea6e3743398fec",
+  "historical_v8_reference_only": true,
+  "roles": {
+    "Hero": {
+      "skin": "ffe6b3",
+      "top": "111117",
+      "bottom": "101013",
+      "hair": "121015",
+      "misc": 130,
+      "anchors": [
+        15,
+        55,
+        85,
+        95
+      ],
+      "kind": "zip",
+      "atlas_sha256": "24df131e08c94a4998ea7c61d99a3270e13c8aeefab1bacd950b92f7453233b9",
+      "atlas_path": "preflight/wardrobe/Hero.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 130
+    },
+    "BlondeFan": {
+      "skin": "f7e4b2",
+      "top": "235fc1",
+      "bottom": "e4a6d2",
+      "hair": "f9dc49",
+      "misc": 78,
+      "anchors": [
+        0,
+        15,
+        375,
+        385
+      ],
+      "kind": "blonde",
+      "atlas_sha256": "fd4cdf0fc6633312544fcf0690c6860ebb5050abdfeb0e8d1197fd8216b7df5c",
+      "atlas_path": "preflight/wardrobe/BlondeFan.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 78
+    },
+    "BrunetteFan": {
+      "skin": "efcfa8",
+      "top": "d68cb7",
+      "bottom": "2924aa",
+      "hair": "824e38",
+      "misc": 59,
+      "anchors": [
+        0,
+        205,
+        680
+      ],
+      "kind": "basic",
+      "atlas_sha256": "ed059eff842d6379a6f3c3354cc083347183ed015394cd26e47ae271b4852a9c",
+      "atlas_path": "preflight/wardrobe/BrunetteFan.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 59
+    },
+    "BlueFan": {
+      "skin": "fce2ad",
+      "top": "c9e3f3",
+      "bottom": "1854a1",
+      "hair": "392b25",
+      "misc": 52,
+      "anchors": [
+        0,
+        225,
+        237,
+        398
+      ],
+      "kind": "blue",
+      "atlas_sha256": "8b39e7f3bedd2484e60e95215eb9b1f199c285623f8a1f0c0d51ec3803eabcde",
+      "atlas_path": "preflight/wardrobe/BlueFan.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 52
+    },
+    "WhiteFan": {
+      "skin": "e5d6bd",
+      "top": "493047",
+      "bottom": "c3b6d1",
+      "hair": "e9ecf0",
+      "misc": 17,
+      "anchors": [
+        0,
+        250,
+        375,
+        398
+      ],
+      "kind": "plaid",
+      "atlas_sha256": "3b6c4f913ca13f5897cf3cf297505b4f1620751c2b140139325877c9dae035cb",
+      "atlas_path": "preflight/wardrobe/WhiteFan.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 17
+    },
+    "CapeKid": {
+      "skin": "fff0bd",
+      "top": "101011",
+      "bottom": "0e0f10",
+      "hair": "141414",
+      "misc": 52,
+      "anchors": [
+        398,
+        415,
+        425,
+        495
+      ],
+      "kind": "cape",
+      "atlas_sha256": "172bb72227bf33d2249b68e0cfc039560140570447be5bb94a0a853c36c3bc20",
+      "atlas_path": "preflight/wardrobe/CapeKid.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 52
+    },
+    "Robber": {
+      "skin": "f8d8ad",
+      "top": "232128",
+      "bottom": "202025",
+      "hair": "111015",
+      "misc": 132,
+      "anchors": [
+        102,
+        110,
+        183,
+        190
+      ],
+      "kind": "robber",
+      "atlas_sha256": "d8c045414711661f93a2cbcea1e50cb3c124cd0057fc93b0d13a0cdea4f17dfc",
+      "atlas_path": "preflight/wardrobe/Robber.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 132
+    },
+    "Police": {
+      "skin": "f6d8aa",
+      "top": "149cc8",
+      "bottom": "182942",
+      "hair": "152a55",
+      "misc": 47,
+      "anchors": [
+        183,
+        190,
+        205
+      ],
+      "kind": "police",
+      "atlas_sha256": "6744bab48f0319a3290ff4edb019be127eb5a4416ea0f29f373eb82adf80f452",
+      "atlas_path": "preflight/wardrobe/Police.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 47
+    },
+    "Driver": {
+      "skin": "efd2a1",
+      "top": "17406b",
+      "bottom": "172c42",
+      "hair": "182a4f",
+      "misc": 47,
+      "anchors": [
+        666,
+        670
+      ],
+      "kind": "driver",
+      "atlas_sha256": "7a130474e0fbbb83a6c50c1c790bb968ee42f17eb5af13419cef27d6344861fb",
+      "atlas_path": "preflight/wardrobe/Driver.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 47
+    },
+    "Girl": {
+      "skin": "f8dfc5",
+      "top": "94d9ef",
+      "bottom": "a4e1ef",
+      "hair": "784324",
+      "misc": 102,
+      "anchors": [
+        600,
+        607,
+        622,
+        640
+      ],
+      "kind": "girl",
+      "atlas_sha256": "c2f2133bf2ef81c96ae9e86a712bfeb8c23eae90dc7a7cc6503adc37ceaf6e70",
+      "atlas_path": "preflight/wardrobe/Girl.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 102
+    },
+    "Anchor": {
+      "skin": "f9e8d7",
+      "top": "233a5b",
+      "bottom": "253a55",
+      "hair": "82472e",
+      "misc": 44,
+      "anchors": [
+        808,
+        817
+      ],
+      "kind": "anchor",
+      "atlas_sha256": "75e054e345cb7dd46afa7b6f2aec84160969b16f82c42c5a61ccdb49d1be97cb",
+      "atlas_path": "preflight/wardrobe/Anchor.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 44
+    },
+    "Mom": {
+      "skin": "eed9b7",
+      "top": "a5c9bc",
+      "bottom": "ddc9a9",
+      "hair": "f5f0e2",
+      "misc": 75,
+      "anchors": [
+        856,
+        870
+      ],
+      "kind": "mom",
+      "atlas_sha256": "a45284f03bb1a188684a229e382958620c2b562a091e282a43c997f06bce69cd",
+      "atlas_path": "preflight/wardrobe/Mom.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 75
+    },
+    "General": {
+      "skin": "eedcc1",
+      "top": "19241c",
+      "bottom": "141b18",
+      "hair": "253820",
+      "misc": 92,
+      "anchors": [
+        967,
+        990
+      ],
+      "kind": "general",
+      "atlas_sha256": "f6f914ff0b2a21a262b343932d6342f6a6500f071674f0dc9c485ac3c06a4e0f",
+      "atlas_path": "preflight/wardrobe/General.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 92
+    },
+    "AlienPilot": {
+      "skin": "8bf5c8",
+      "top": "e3eef5",
+      "bottom": "e4edf6",
+      "hair": "7ee1aa",
+      "misc": 5,
+      "anchors": [
+        1297,
+        1310,
+        1324
+      ],
+      "kind": "alien",
+      "atlas_sha256": "3c4a320d5c2811f3916eefa6da164c3c7b38f0931b0d1b626f6fccb25a692698",
+      "atlas_path": "preflight/wardrobe/AlienPilot.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 5
+    },
+    "AlienMom": {
+      "skin": "9ddc7e",
+      "top": "f5e8f3",
+      "bottom": "a4db81",
+      "hair": "f5d8ed",
+      "misc": 132,
+      "anchors": [
+        1336,
+        1350
+      ],
+      "kind": "alienmom",
+      "atlas_sha256": "ff257836bf69cfd6b0b02f745621fc4d185ecc6e69073f52a4cad0e8bcb7486a",
+      "atlas_path": "preflight/wardrobe/AlienMom.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 132
+    },
+    "Statue": {
+      "skin": "e2b520",
+      "top": "e5b91d",
+      "bottom": "e0b51f",
+      "hair": "f2c72c",
+      "misc": 139,
+      "anchors": [
+        0,
+        29,
+        41
+      ],
+      "kind": "gold",
+      "atlas_sha256": "fd4a81bd528ed7d27f4d3337bd588d1e393d3289edf4d525bb97cae763c3af2c",
+      "atlas_path": "preflight/wardrobe/Statue.png",
+      "source_native_geometry": "repo/assets/cast/jax/avatar.json original same six R6 parts/pivots",
+      "source_original_misc": 139
+    }
+  }
+}
