@@ -1,0 +1,428 @@
+{
+  "actual_current_native_sha256": "8f13da846ce4394b921fb25a78f536cb02c958d4faba74a55c7d0b6fc2084725",
+  "actual_exact_source_identity_sha256": "7cd2d6fe623ef1daea25f4d4488a241df3aa46301a0791955e83e1bd196b3653",
+  "actual_ray_proof": {
+    "input_F2_sha256": "a8b06295b98d632d45af7345d91b4fbdccb55bb63c5406391280e9626bc9c3cc",
+    "actual_F2_ray_occlusion_precheck": [
+      {
+        "ordinal": 232,
+        "source_pts": 59392,
+        "actual_F2_camera_local": [
+          0.06522659957408905,
+          -3.4262287616729736,
+          2.2856855392456055
+        ],
+        "actual_F2_native_rays": [
+          {
+            "target": "Jax | Head",
+            "actual_first_visible_native_hit": "front real openings-2-2",
+            "actual_all_ray_hits": [
+              {
+                "object": "front real openings-2-2",
+                "visible": true,
+                "distance": 0.39956572053341205
+              }
+            ],
+            "camera_to_target_m": 2.6597005436980483,
+            "actual_native_target_role_clear": false
+          },
+          {
+            "target": "Brother | Head",
+            "actual_first_visible_native_hit": "front real openings-2-2",
+            "actual_all_ray_hits": [
+              {
+                "object": "front real openings-2-2",
+                "visible": true,
+                "distance": 0.39829919321939566
+              }
+            ],
+            "camera_to_target_m": 2.6512782073150336,
+            "actual_native_target_role_clear": false
+          }
+        ]
+      },
+      {
+        "ordinal": 253,
+        "source_pts": 64768,
+        "actual_F2_camera_local": [
+          0.29821300506591797,
+          -3.424180507659912,
+          2.285217761993408
+        ],
+        "actual_F2_native_rays": [
+          {
+            "target": "Jax | Head",
+            "actual_first_visible_native_hit": "Entry side wall.001",
+            "actual_all_ray_hits": [
+              {
+                "object": "Entry side wall.001",
+                "visible": true,
+                "distance": 0.1568964039157029
+              }
+            ],
+            "camera_to_target_m": 2.685722674771293,
+            "actual_native_target_role_clear": false
+          },
+          {
+            "target": "Brother | Head",
+            "actual_first_visible_native_hit": "front real openings-2-2",
+            "actual_all_ray_hits": [
+              {
+                "object": "front real openings-2-2",
+                "visible": true,
+                "distance": 0.3948830391138581
+              }
+            ],
+            "camera_to_target_m": 2.635115677277777,
+            "actual_native_target_role_clear": false
+          }
+        ]
+      },
+      {
+        "ordinal": 279,
+        "source_pts": 71424,
+        "actual_F2_camera_local": [
+          0.5859823226928711,
+          -3.4180727005004883,
+          2.2838339805603027
+        ],
+        "actual_F2_native_rays": [
+          {
+            "target": "Jax | Head",
+            "actual_first_visible_native_hit": "Entry side wall.001",
+            "actual_all_ray_hits": [
+              {
+                "object": "Entry side wall.001",
+                "visible": true,
+                "distance": 0.12146539595079602
+              }
+            ],
+            "camera_to_target_m": 2.724744573267307,
+            "actual_native_target_role_clear": false
+          },
+          {
+            "target": "Brother | Head",
+            "actual_first_visible_native_hit": "front real openings-2-2",
+            "actual_all_ray_hits": [
+              {
+                "object": "front real openings-2-2",
+                "visible": true,
+                "distance": 0.3900528365230772
+              }
+            ],
+            "camera_to_target_m": 2.6225108538458475,
+            "actual_native_target_role_clear": false
+          }
+        ]
+      },
+      {
+        "ordinal": 280,
+        "source_pts": 71680,
+        "actual_F2_camera_local": [
+          1.813232421875,
+          -3.2633848190307617,
+          3.4503836631774902
+        ],
+        "actual_F2_native_rays": [
+          {
+            "target": "Mom | Head",
+            "actual_first_visible_native_hit": "front real openings-6-3",
+            "actual_all_ray_hits": [
+              {
+                "object": "front real openings-6-3",
+                "visible": true,
+                "distance": 0.3344763038603425
+              }
+            ],
+            "camera_to_target_m": 2.462605937141025,
+            "actual_native_target_role_clear": false
+          }
+        ]
+      },
+      {
+        "ordinal": 310,
+        "source_pts": 79360,
+        "actual_F2_camera_local": [
+          0.790403425693512,
+          -3.3672051429748535,
+          3.35298490524292
+        ],
+        "actual_F2_native_rays": [
+          {
+            "target": "Mom | Head",
+            "actual_first_visible_native_hit": "front square opening horiz frame.003",
+            "actual_all_ray_hits": [
+              {
+                "object": "front square opening horiz frame.003",
+                "visible": true,
+                "distance": 0.333417429904023
+              }
+            ],
+            "camera_to_target_m": 2.367355724689904,
+            "actual_native_target_role_clear": false
+          }
+        ]
+      },
+      {
+        "ordinal": 332,
+        "source_pts": 84992,
+        "actual_F2_camera_local": [
+          -1.8571224700281164e-06,
+          -3.4065346717834473,
+          3.2548413276672363
+        ],
+        "actual_F2_native_rays": [
+          {
+            "target": "Mom | Head",
+            "actual_first_visible_native_hit": "front square opening horiz frame.003",
+            "actual_all_ray_hits": [
+              {
+                "object": "front square opening horiz frame.003",
+                "visible": true,
+                "distance": 0.28311816659435063
+              }
+            ],
+            "camera_to_target_m": 2.3643750067542477,
+            "actual_native_target_role_clear": false
+          }
+        ]
+      }
+    ],
+    "actual_F3_inside_room_ray_and_projection_postcheck": [
+      {
+        "ordinal": 232,
+        "source_pts": 59392,
+        "actual_F3_camera_local": [
+          0.05000586435198784,
+          -2.3000004291534424,
+          2.030001640319824
+        ],
+        "actual_F3_native_rays": [
+          {
+            "target": "Jax | Head",
+            "actual_first_visible_native_hit": "Jax | Head",
+            "actual_all_ray_hits": [
+              {
+                "object": "Jax | Head",
+                "visible": true,
+                "distance": 1.8698819318760245
+              }
+            ],
+            "camera_to_target_m": 2.029402632109966,
+            "actual_native_target_role_clear": true
+          },
+          {
+            "target": "Brother | Head",
+            "actual_first_visible_native_hit": "Brother | Head",
+            "actual_all_ray_hits": [
+              {
+                "object": "Brother | Head",
+                "visible": true,
+                "distance": 1.8771806667316864
+              }
+            ],
+            "camera_to_target_m": 2.0157009561406602,
+            "actual_native_target_role_clear": true
+          }
+        ],
+        "actual_F3_screen_bbox": [
+          0.09999969062825548,
+          0.4141121665442717,
+          0.939999704355541,
+          0.7258877947625137
+        ],
+        "actual_F3_lens": 14.334153175354004
+      },
+      {
+        "ordinal": 253,
+        "source_pts": 64768,
+        "actual_F3_camera_local": [
+          0.2287229299545288,
+          -2.300001621246338,
+          2.029999256134033
+        ],
+        "actual_F3_native_rays": [
+          {
+            "target": "Jax | Head",
+            "actual_first_visible_native_hit": "Jax | Head",
+            "actual_all_ray_hits": [
+              {
+                "object": "Jax | Head",
+                "visible": true,
+                "distance": 1.8962754684274907
+              }
+            ],
+            "camera_to_target_m": 2.0554377086906057,
+            "actual_native_target_role_clear": true
+          },
+          {
+            "target": "Brother | Head",
+            "actual_first_visible_native_hit": "Brother | Head",
+            "actual_all_ray_hits": [
+              {
+                "object": "Brother | Head",
+                "visible": true,
+                "distance": 1.8604193817752863
+              }
+            ],
+            "camera_to_target_m": 1.9992978094537837,
+            "actual_native_target_role_clear": true
+          }
+        ],
+        "actual_F3_screen_bbox": [
+          0.09999955768132202,
+          0.414522776846182,
+          0.9399995575904615,
+          0.7254771805170249
+        ],
+        "actual_F3_lens": 14.431609153747559
+      },
+      {
+        "ordinal": 279,
+        "source_pts": 71424,
+        "actual_F3_camera_local": [
+          0.45000171661376953,
+          -2.2999982833862305,
+          2.0300002098083496
+        ],
+        "actual_F3_native_rays": [
+          {
+            "target": "Jax | Head",
+            "actual_first_visible_native_hit": null,
+            "actual_all_ray_hits": [
+              {
+                "object": "Detail.001",
+                "visible": false,
+                "distance": 1.9126620123580245
+              },
+              {
+                "object": "Detail.001",
+                "visible": false,
+                "distance": 1.933686180867697
+              }
+            ],
+            "camera_to_target_m": 2.0942854845949164,
+            "actual_native_target_role_clear": false
+          },
+          {
+            "target": "Brother | Head",
+            "actual_first_visible_native_hit": "Brother | Head",
+            "actual_all_ray_hits": [
+              {
+                "object": "Brother | Head",
+                "visible": true,
+                "distance": 1.8476687913795644
+              }
+            ],
+            "camera_to_target_m": 1.9862526853033402,
+            "actual_native_target_role_clear": true
+          }
+        ],
+        "actual_F3_screen_bbox": [
+          0.0999996557363177,
+          0.41439725974954406,
+          0.9399997778005715,
+          0.7256028885695017
+        ],
+        "actual_F3_lens": 14.669881820678711
+      },
+      {
+        "ordinal": 280,
+        "source_pts": 71680,
+        "actual_F3_camera_local": [
+          1.2500019073486328,
+          -2.200002670288086,
+          2.7699999809265137
+        ],
+        "actual_F3_native_rays": [
+          {
+            "target": "Mom | Head",
+            "actual_first_visible_native_hit": "Mom source static corrected closed crown",
+            "actual_all_ray_hits": [
+              {
+                "object": "Mom source static corrected closed crown",
+                "visible": true,
+                "distance": 1.510156171357636
+              }
+            ],
+            "camera_to_target_m": 1.7223676106674892,
+            "actual_native_target_role_clear": true
+          }
+        ],
+        "actual_F3_screen_bbox": [
+          0.2473847940164008,
+          0.3350000038071701,
+          0.6126162477712841,
+          0.6250000067135665
+        ],
+        "actual_F3_lens": 15.023439407348633
+      },
+      {
+        "ordinal": 310,
+        "source_pts": 79360,
+        "actual_F3_camera_local": [
+          0.5288486480712891,
+          -2.199995517730713,
+          2.6603846549987793
+        ],
+        "actual_F3_native_rays": [
+          {
+            "target": "Mom | Head",
+            "actual_first_visible_native_hit": "Mom | Head",
+            "actual_all_ray_hits": [
+              {
+                "object": "Mom | Head",
+                "visible": true,
+                "distance": 1.4513373303079107
+              }
+            ],
+            "camera_to_target_m": 1.6323816430263551,
+            "actual_native_target_role_clear": true
+          }
+        ],
+        "actual_F3_screen_bbox": [
+          0.28808225077842975,
+          0.33499995420527273,
+          0.5719170218322882,
+          0.6249999775807257
+        ],
+        "actual_F3_lens": 13.941335678100586
+      },
+      {
+        "ordinal": 332,
+        "source_pts": 84992,
+        "actual_F3_camera_local": [
+          -1.898420578072546e-06,
+          -2.1999993324279785,
+          2.580000400543213
+        ],
+        "actual_F3_native_rays": [
+          {
+            "target": "Mom | Head",
+            "actual_first_visible_native_hit": "Mom | Head",
+            "actual_all_ray_hits": [
+              {
+                "object": "Mom | Head",
+                "visible": true,
+                "distance": 1.4504317781212877
+              }
+            ],
+            "camera_to_target_m": 1.6301271548006104,
+            "actual_native_target_role_clear": true
+          }
+        ],
+        "actual_F3_screen_bbox": [
+          0.3130978175681217,
+          0.3349999881502852,
+          0.5469030300324528,
+          0.625000014348463
+        ],
+        "actual_F3_lens": 13.566704750061035
+      }
+    ],
+    "physical_D_E2_F2_pose_light_sets_unchanged": true,
+    "camera_location_exact_original_E2_for_101_interior_frames": true
+  },
+  "actual_source_review_status": "F2 blocked by physical room wall/ceiling, F3 fixed camera local world inside authored room without deleting walls, actor/scene/native meshes and actual lighting unchanged. Current actual source anchor render pending at time of stage. No formal scene PASS.",
+  "remote_execution": "Supersedes F2 numeric runner candidate, never render known blocked F2; exact public upstream and numerical native keys reconstruct transiently, no source pixels/native output."
+}
