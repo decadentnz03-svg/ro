@@ -1,0 +1,1180 @@
+{
+  "dad_original_native_rest_and_body": {
+    "armature_name": "DAD | R6",
+    "bones": [
+      {
+        "name": "Root",
+        "parent": null,
+        "matrix_local": [
+          [
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Torso",
+        "parent": "Root",
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            -9e-08,
+            0.0
+          ],
+          [
+            -9e-08,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            3.46000004
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            4.88000011
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Left Arm",
+        "parent": "Torso",
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            -6e-08,
+            -1.49000001
+          ],
+          [
+            6e-08,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            4.36999989
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Left Hand",
+        "parent": "Left Arm",
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -1.49000001
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            2.02999997
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Right Arm",
+        "parent": "Torso",
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            -6e-08,
+            1.49000001
+          ],
+          [
+            6e-08,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            4.36999989
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Right Hand",
+        "parent": "Right Arm",
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.49000001
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            2.02999997
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Left Leg",
+        "parent": "Torso",
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            -6e-08,
+            -0.54400003
+          ],
+          [
+            6e-08,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            2.26999998
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Right Leg",
+        "parent": "Torso",
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            -6e-08,
+            0.54400003
+          ],
+          [
+            6e-08,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            2.26999998
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "bone_bound_body": [
+      {
+        "name": "Dad | charcoal stringer",
+        "parent_bone": "Torso",
+        "vertices": 17310,
+        "sha256": "55f6e32a82b9e1de5190c6ecce233ccc90ff5ce53c4fcc36fdcca2cbb9c48b3e"
+      },
+      {
+        "name": "Left Arm | sculpt",
+        "parent_bone": "Left Arm",
+        "vertices": 10159,
+        "sha256": "b9557c4dc4efb286a1af4bb73ce5d9acfc51c3bdf9de6e81735cefaa0649f04b"
+      },
+      {
+        "name": "Left Hand | sculpt",
+        "parent_bone": "Left Hand",
+        "vertices": 11091,
+        "sha256": "7c984e662208354f63bcf0e2bb5d3633b8478b990932c293781256e30db491c5"
+      },
+      {
+        "name": "Left Leg | sculpt",
+        "parent_bone": "Left Leg",
+        "vertices": 7598,
+        "sha256": "27c0d72e8a6eb2d43ebbb43d7e51e92062d39b6f14235bb7920d53d663db80ba"
+      },
+      {
+        "name": "Pal Hair | 63690008",
+        "parent_bone": "Head",
+        "vertices": 4686,
+        "sha256": "c95d2b55a24fe95882c0202293bc8856afe8aa65549fb7ca13982cae324f5195"
+      },
+      {
+        "name": "R6 | Head",
+        "parent_bone": "Head",
+        "vertices": 517,
+        "sha256": "537071bc2628e1ac65d4dfd346d93a0f2336a41945c58dfbbb82f708446bcefd"
+      },
+      {
+        "name": "R6 | Left Arm",
+        "parent_bone": "Left Arm",
+        "vertices": 42,
+        "sha256": "0a15c155d845ecacf3831f30979332612198de1be8e450cf308f80d3c764e9fc"
+      },
+      {
+        "name": "R6 | Left Leg",
+        "parent_bone": "Left Leg",
+        "vertices": 42,
+        "sha256": "0a15c155d845ecacf3831f30979332612198de1be8e450cf308f80d3c764e9fc"
+      },
+      {
+        "name": "R6 | Right Arm",
+        "parent_bone": "Right Arm",
+        "vertices": 42,
+        "sha256": "5246597207cb11411a08b749ed65accbd33736b1589749478332ff695308accb"
+      },
+      {
+        "name": "R6 | Right Leg",
+        "parent_bone": "Right Leg",
+        "vertices": 42,
+        "sha256": "5246597207cb11411a08b749ed65accbd33736b1589749478332ff695308accb"
+      },
+      {
+        "name": "R6 | Torso",
+        "parent_bone": "Torso",
+        "vertices": 42,
+        "sha256": "9ad1fae24c68934bbb062e3dd7fcfa4d0cdcd87bcea13e2294c9b92d020a393e"
+      },
+      {
+        "name": "Right Arm | sculpt",
+        "parent_bone": "Right Arm",
+        "vertices": 10162,
+        "sha256": "002ccf39fb6cf425802208a977710f7b6e4cb096a953a7692030bbb172cb544f"
+      },
+      {
+        "name": "Right Hand | sculpt",
+        "parent_bone": "Right Hand",
+        "vertices": 11070,
+        "sha256": "83c7346e21b7b337375f84a2486f889473205003e83879f1f8ae61039abf3764"
+      },
+      {
+        "name": "Right Leg | sculpt",
+        "parent_bone": "Right Leg",
+        "vertices": 7598,
+        "sha256": "f8f4b4cd801ae22c7352c6198d4bcf1c731e8b3c380b6c7cbb9c97ad639f625c"
+      },
+      {
+        "name": "Torso | sculpt",
+        "parent_bone": "Torso",
+        "vertices": 23843,
+        "sha256": "6345b1b8d2fb7076a59fd7356efd6ca4f2f9d1af9d85aaea8ac5f5085ed03785"
+      }
+    ]
+  },
+  "other_actual_native_body_fingerprints": {
+    "Jax": [
+      {
+        "joint": "Torso",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            2e-07
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            -2e-07
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "0fd422bf7afec657815885462e2c16863e5c5065b56f225daaca97a1f1b7fd85"
+      },
+      {
+        "joint": "Head",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            2e-07
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.9999998
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 517,
+        "mesh_digest": "17f3297cfe38ec63ab1aca96973431272d015579f773ab62c0819306f98c936d"
+      },
+      {
+        "joint": "Left Arm",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.9999993
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.4999998
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "54746d46b7526f98aec50b3e37099134d14e3f446bfc20e0b32e40eb18e40045"
+      },
+      {
+        "joint": "Right Arm",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0000005
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.4999998
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "741bf64100fd2706a97c0dece5dc6ca4890bbadb398b348171f539379e6e8c65"
+      },
+      {
+        "joint": "Left Leg",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.4999998
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            -1.0000004
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "54746d46b7526f98aec50b3e37099134d14e3f446bfc20e0b32e40eb18e40045"
+      },
+      {
+        "joint": "Right Leg",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.5000005
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            -1.0000004
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "741bf64100fd2706a97c0dece5dc6ca4890bbadb398b348171f539379e6e8c65"
+      }
+    ],
+    "Brother": [
+      {
+        "joint": "Torso",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "0fd422bf7afec657815885462e2c16863e5c5065b56f225daaca97a1f1b7fd85"
+      },
+      {
+        "joint": "Head",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 517,
+        "mesh_digest": "17f3297cfe38ec63ab1aca96973431272d015579f773ab62c0819306f98c936d"
+      },
+      {
+        "joint": "Left Arm",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "54746d46b7526f98aec50b3e37099134d14e3f446bfc20e0b32e40eb18e40045"
+      },
+      {
+        "joint": "Right Arm",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "741bf64100fd2706a97c0dece5dc6ca4890bbadb398b348171f539379e6e8c65"
+      },
+      {
+        "joint": "Left Leg",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "54746d46b7526f98aec50b3e37099134d14e3f446bfc20e0b32e40eb18e40045"
+      },
+      {
+        "joint": "Right Leg",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "741bf64100fd2706a97c0dece5dc6ca4890bbadb398b348171f539379e6e8c65"
+      }
+    ],
+    "Mom": [
+      {
+        "joint": "Torso",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "0fd422bf7afec657815885462e2c16863e5c5065b56f225daaca97a1f1b7fd85"
+      },
+      {
+        "joint": "Head",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 517,
+        "mesh_digest": "17f3297cfe38ec63ab1aca96973431272d015579f773ab62c0819306f98c936d"
+      },
+      {
+        "joint": "Left Arm",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "54746d46b7526f98aec50b3e37099134d14e3f446bfc20e0b32e40eb18e40045"
+      },
+      {
+        "joint": "Right Arm",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "741bf64100fd2706a97c0dece5dc6ca4890bbadb398b348171f539379e6e8c65"
+      },
+      {
+        "joint": "Left Leg",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "54746d46b7526f98aec50b3e37099134d14e3f446bfc20e0b32e40eb18e40045"
+      },
+      {
+        "joint": "Right Leg",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "741bf64100fd2706a97c0dece5dc6ca4890bbadb398b348171f539379e6e8c65"
+      }
+    ],
+    "EdgeMover": [
+      {
+        "joint": "Torso",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "0fd422bf7afec657815885462e2c16863e5c5065b56f225daaca97a1f1b7fd85"
+      },
+      {
+        "joint": "Head",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 517,
+        "mesh_digest": "17f3297cfe38ec63ab1aca96973431272d015579f773ab62c0819306f98c936d"
+      },
+      {
+        "joint": "Left Arm",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "54746d46b7526f98aec50b3e37099134d14e3f446bfc20e0b32e40eb18e40045"
+      },
+      {
+        "joint": "Right Arm",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "741bf64100fd2706a97c0dece5dc6ca4890bbadb398b348171f539379e6e8c65"
+      },
+      {
+        "joint": "Left Leg",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "54746d46b7526f98aec50b3e37099134d14e3f446bfc20e0b32e40eb18e40045"
+      },
+      {
+        "joint": "Right Leg",
+        "parent": true,
+        "mesh_parent": true,
+        "joint_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "verts": 42,
+        "mesh_digest": "741bf64100fd2706a97c0dece5dc6ca4890bbadb398b348171f539379e6e8c65"
+      }
+    ]
+  },
+  "actual_original_packed_Misc": {
+    "Dad Misc 116": 1779024,
+    "Jax Misc 47": 1779024,
+    "Jax Misc 32": 1779024,
+    "Brother Misc 32": 1779024,
+    "Mom Misc 59": 1779024,
+    "Mom Misc 115": 1779024,
+    "EdgeMover Misc 47": 1779024
+  }
+}
