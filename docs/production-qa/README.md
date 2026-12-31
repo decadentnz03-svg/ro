@@ -1,5 +1,20 @@
 # Bộ đặc tả & QA sản xuất chung — 14 cổng chính thức
 
+## Chọn phiên bản trước khi dựng hoặc duyệt (bắt buộc)
+
+| Phạm vi | Quy tắc hiện hành |
+|---|---|
+| JAX Storytime V1 | Giữ đúng source PTS, camera, diễn xuất, action, nhịp, native rig/Misc, physics và các cổng QA nguồn thực. |
+| **JAX Storytime Creative V2** | **Đặc tả mới thay thế V2 chỉ polish.** Được phát triển camera/góc/cut, blocking, vị trí diễn xuất và động tác native, nhịp/hold/thời điểm, vật liệu, môi trường cho rõ câu chuyện và hài hơn, giữ đúng script, ý đồ, vai trò, nguyên nhân, người/chủ đạo cụ, kết quả và punchline. Khoảng +10 giây cho cả tập (không phải mỗi cảnh, không bắt kéo dài). So theo source-event ↔ V2-event, không ép camera/pose/PTS trùng V1. |
+| Roblox khác/legacy art-only V2 | Chỉ dùng khóa V1 và polish §14 nếu phạm vi dự án được chọn rõ là chế độ lịch sử này. Không áp dụng mặc định cho JAX Creative V2. |
+
+**Cổng Creative V2:** giữ V1/source đã duyệt bất biến, source-aware QA5 + root độc lập, native rig/Misc gốc và physical contact/continuity thật, actual full silent/no-caption scene theo clock V2; cold viewer thực sự chưa biết nguồn, không đọc kịch bản/đáp án trước, raw Q1–Q7 và actual video hash, chốt câu trả lời trước khi mở expected intent. Thiếu actual full clip hoặc cold evidence → pending, không PASS. Không lấy chữ, audio hoặc nhạc để cứu hình ảnh. Chỉ sau visual đạt mới xử lý audio nguồn do chủ sở hữu cấp và được phép; không đưa nguồn/recording bảo hộ ra công khai.
+
+- [Đặc tả Creative V2 đã chốt — pinned](https://github.com/decadentnz03-svg/ro/blob/ce567caa4b5bff49b9f16ababb87ab229fb33276/docs/jax-sync/episodes/SYSTEM/checkpoints/c505009337f0c4ea15490b774703c70bb97c30ec3c8edd00185aa3618ecbe9a8/V2-CREATIVE-PROTOCOL.md) (SHA-256 4aea1f41f7aceda5f8d05358d63cb32d4270cb605dd793f49e304b05e265bfc7). Đây là đặc tả chính thức, không phải checker visual đã PASS.
+- [Checker scene-2.0 V1/legacy art-only V2 — pinned](https://github.com/decadentnz03-svg/ro/blob/79ce44f4b62958f9de93e03b11f5275e958c76b8/docs/production-qa/check_scene_ledger.py) SHA-256 d290256f8af4bba40b9e9636098268fbf86f7367b3e444c4d3703d8264c1930c; đã đối chiếu byte với cả bốn bản private hiện hành. Chế độ V2 của checker này còn khóa invariant/camera/acting/timing và không phải cổng Creative V2.
+- [Remote-native V1 companion hiện hành](https://github.com/decadentnz03-svg/ro/tree/06a0c2604248fd8df895a1447ceed49ac58d6545/docs/jax-sync/episodes/SYSTEM/checkpoints/fd535bebceac3ac36f99c54c58db934b682ece3cde6ec35c993bad5f31c5d787) và [bridge prior remote → local PRINCIPAL V1](https://github.com/decadentnz03-svg/ro/tree/ce567caa4b5bff49b9f16ababb87ab229fb33276/docs/jax-sync/episodes/SYSTEM/checkpoints/c505009337f0c4ea15490b774703c70bb97c30ec3c8edd00185aa3618ecbe9a8) là tuyến V1 riêng, không thay thế Creative V2.
+- Trạng thái checker Creative V2 tại thời điểm cập nhật: chưa có checker final Creative V2 riêng đã kiểm thử và phê duyệt trong hệ thống hiện hành. Các producer có scope riêng/actual native, diagnostic và anchors đang làm, không gọi đó là checker cuối hoặc creative visual PASS. Không chạy legacy V2 để thay thế. Nếu cần phát hành creative V2, yêu cầu checker bổ sung riêng + actual full scene, source-aware và cold-viewer evidence, QA5 + root cùng bản; không làm giả approval khi còn thiếu.
+
 Áp dụng cho cả bốn tập JAX và các tập Roblox sau. Dùng cùng hệ thống sản xuất của dự án, không thay thế native validator, rig, Face V2 hoặc luồng đặc tả đã có. Đây là 14 tiêu chí đã chốt. **Đơn vị sản xuất và duyệt chính thức mới là SCENE NGỮ NGHĨA (một tình huống/pha hành động có đầu–kết quả), không phải từng shot/góc máy.** Một scene có thể chứa nhiều shot liền nhau. Mỗi shot vẫn cung cấp đầy đủ chứng cứ frame/camera/cast/contact/cut bên trong scene; producer được dựng toàn bộ các shot thuộc scene đã được QA5 + root cho phép, không xin formal PASS từng góc. Chỉ chuyển scene khi trọn scene render và ranh giới scene trước đã được duyệt. **Chỉ báo kết quả khi có render thật**; ảnh concept, chẩn đoán rig, log hay CI kỹ thuật không phải bản dựng tập đã đạt. Agent dựng tự sửa đến đạt, không giới hạn vòng; Ultra thứ năm (QA5) kiểm độc lập, root quyết định cuối.
 
 ## Điều kiện sản xuất chung (không phải cổng bổ sung)
@@ -77,11 +92,15 @@ Giữ ID phiên bản đã chốt: rig, tóc/áo, camera, pose, timeline, map/pr
 
 Clean reopen .blend từ bản sao sạch bằng Blender version ghi rõ. Kiểm resource pack/resolve, không thiếu texture/font/model/link, map gốc SHA đúng điều kiện sản xuất; không sửa map gốc. Bài học FIRSTWORD E→F: bản preview T1 có `scene.eevee.use_shadows=False`, nên từng light `use_shadow=True` vẫn không có bóng. Trên bản sao tập EEVEE, kiểm/bật shadow ở scene-level (`scene.eevee.use_shadows=True` trong Blender 4.3.2) **và** kiểm `use_shadow` của light thực cần đổ bóng; lưu, đóng, mở sạch `.blend`, đọc lại hai cấp setting. Render lại key frame thật và lưu full frame + crop chứng minh contact/directional shadow ở bề mặt tiếp nhận, có đối chiếu nguồn. Không coi flag True hay log là chứng minh bóng, không chỉnh T1 nguyên bản. Render lại key frames và so actual output reopen với phiên bản đã chốt; ghi hash, witness và cách kiểm. Không lấy cache cũ làm proof, không bàn giao khi chỉ có video mà scene không dựng lại. Gate native dự án chạy nguyên trạng. QA5 kiểm proof clean reopen/re-render; root chốt cùng hash bản giao.
 
+**Phạm vi §14 (lịch sử/legacy art-only V2):** phần dưới đây chỉ còn áp dụng nếu dự án chọn chế độ V2 graphics-only. **Đối với bốn tập JAX Creative V2, §14 cũ không phải quy định hiện hành và không được lấy invariant camera/pose/PTS của V1 để bác cách kể mới.** Dùng [đặc tả creative pinned](https://github.com/decadentnz03-svg/ro/blob/ce567caa4b5bff49b9f16ababb87ab229fb33276/docs/jax-sync/episodes/SYSTEM/checkpoints/c505009337f0c4ea15490b774703c70bb97c30ec3c8edd00185aa3618ecbe9a8/V2-CREATIVE-PROTOCOL.md) và selector ở đầu README: source-event ↔ V2-event, giữ script/intent/comedy/cause, native rig/Misc/physics, +~10 giây toàn tập, actual silent/no-caption và cold viewer thật trước final. Checker legacy không chứng minh creative final.
+
 ## 14. V2 chỉ nâng đồ họa, tuyệt đối không đổi diễn xuất V1.
 
 Giữ V1 lock (cast/hair/outfit/rig/Misc ID & timing, camera/lens/trajectory, pose/keyframes/action, thời gian/cut, prop/layout, continuity, causal state và interpolation). V2 chỉnh nhẹ chất liệu/roughness/texture, ánh sáng/đổ bóng, sampling/AA/quality để tự nhiên hơn, không đổi sự kiện, biểu cảm, camera, cast hay diễn xuất; không biến style. Bất kỳ lỗi nội dung quay lại V1 gate, lock lại rồi mới V2. Từng shot/frame so **Original | V1 | V2** cùng PTS, xem motion và mute review. Manifest bất biến V2 trích từ scene thực phải trùng V1, không dùng lại file V1 giả vờ trích V2. Ghi polish changes cụ thể, QA5 độc lập kiểm full render V2 và root duyệt cùng hash delivery, gắn V1 lock; producer không tự duyệt.
 
 ## Sổ chứng cứ dùng chung (biểu mẫu cho 14 mục trên)
+
+**Lưu ý:** mọi dòng “V2 thêm V1 cùng frame”, “V2 delivery lock” và invariant exact dưới đây là luồng legacy graphics-only. JAX Creative V2 dùng source-event mapping, native clock riêng, actual source-aware/cold review theo selector; các cổng V1 bên dưới giữ nguyên.
 
 **Companion scene mới:** [scene_ledger.schema.json](./scene_ledger.schema.json) (schema `production-qa/scene-2.0`), [scene_ledger.template.json](./scene_ledger.template.json), [check_scene_ledger.py](./check_scene_ledger.py). Đây là gate bổ sung cho workflow scene, không sửa legacy. Python 3.11+, jsonschema, Pillow, ffprobe + ffmpeg. [Ledger schema 1.2](./ledger.schema.json), [template cũ](./ledger.template.json), [checker cũ](./check_ledger.py) giữ nguyên để đọc/kiểm **lịch sử shot-based**, không bắt producer ký từng shot mới. Giữ các receipt shot, color approval, internal cut và frame proof cũ là lịch sử/chứng cứ; giữ nguyên hash và freeze phần tốt. QA5/root có thể dùng lại frame bytes đã kiểm nhưng phải duyệt scene theo scope mới, không chuyển chữ ký/giờ start cũ thành chữ ký scene hoặc bịa receipt.
 
@@ -124,6 +143,7 @@ python check_scene_ledger.py private-ledger.json --mode start-scene --scene SCEN
 # QA5 -> root duyệt full scene + inbound scene boundary nếu scene không đầu:
 python check_scene_ledger.py private-ledger.json --mode scene --scene SCENE_ID --version V1
 python check_scene_ledger.py private-ledger.json --mode v1
+# LEGACY ART-ONLY V2 ONLY — không chạy lệnh mode v2 này cho JAX Creative V2.
 # V2 dùng cùng scene workflow, --version V2, chỉ polish, sau V1 lock:
 python check_scene_ledger.py private-ledger.json --mode v2
 python -m unittest -q test_scene_ledger.py test_check_ledger.py
