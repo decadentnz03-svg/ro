@@ -1,0 +1,626 @@
+{
+  "episode": "PRINCIPAL",
+  "scene": "SCENE01",
+  "state": "actual native save-only after complete prior drafts; actual seven anchor renders pending; no final scene approval",
+  "current_old_drafts_preserved": true,
+  "failure_history_actual": [
+    {
+      "stage": "R5",
+      "result": "actual initial five anchors SELF FAIL, projected tip matched but prop hidden behind evaluated Mom hair; render-only numerical projection inadequate"
+    },
+    {
+      "stage": "R5b",
+      "result": "2351 foreground candidate arm poses, zero collision-free"
+    },
+    {
+      "stage": "R5b2",
+      "result": "2366 candidate poses, 2190 source-improving, none physically feasible after view-relative depth guard"
+    },
+    {
+      "stage": "R5c",
+      "result": "smallest tested +6deg Mom yaw at exact fixed root solved physical visibility; source clipper initial shaft points down, not approved visually"
+    },
+    {
+      "stage": "R5d slerp",
+      "result": "3283 source-upright candidate poses; no safe forced local interpolation through source turn; actual housing/hair intersection blocks"
+    },
+    {
+      "stage": "R5d direct source turn",
+      "result": "first source-upright candidate that keeps actual world turn angular step not increased and all exact collision groups clean; no extra local interpolation invented"
+    }
+  ],
+  "actual_save_proof_sha256": "c6b34c84f5db68d81e1d7f4afeffb14353ec0ec2536c61e7de1eca8170ba3582",
+  "actual_save_only_numeric": {
+    "actual_R5c_fixed_root_yaw_plus6_base_sha256": "c6c7bb6d2c68d8f43a1276927b57c4c4b60f577d6ea17f4adacdabcb9b6e0321",
+    "actual_R5d_native_sha256": "025f9316a5334715908e51168ca15afa4014f7782fc928d8e48e9b039912af8c",
+    "scope": "root approved existing rigid clipper local rotation about exact native distal grip only; existing owner/parent/scale/rig/camera/Mom fixed root +6 yaw and native arm unchanged; actual source f73-78 smooth held orientation restore, f79+ same exact actual world. No formal scene pass.",
+    "actual_upright_projection_cost": 0.04692643467070384,
+    "actual_early_clip_local_rotation": [
+      0.07818184792995453,
+      0.4435158967971802,
+      0.8870174884796143,
+      0.10188855230808258
+    ],
+    "original_clip_local_rotation": [
+      0.21867814660072327,
+      0.22502902150154114,
+      0.8786072134971619,
+      0.3599877655506134
+    ],
+    "actual_rotation_delta_degrees": 42.21092651320798,
+    "actual_source_turn_transition_steps": 1,
+    "actual_direct_hard_turn_world_angular_step_not_increased": true,
+    "actual_max_local_angular_step_deg": 42.21092651320798,
+    "actual_local_angular_steps": [
+      42.21092651320798,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_world_angular_steps": [
+      52.83758713808421,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_source_baseline_world_steps": {
+      "72": 53.826620880510376,
+      "73": 0.0,
+      "74": 0.0,
+      "75": 0.0,
+      "76": 0.0,
+      "77": 0.0,
+      "78": 0.0
+    },
+    "actual_local_turn_waypoint_q": {
+      "73": [
+        0.21867814660072327,
+        0.22502902150154114,
+        0.8786072134971619,
+        0.3599877655506134
+      ],
+      "74": [
+        0.21867814660072327,
+        0.22502902150154114,
+        0.8786072134971619,
+        0.3599877655506134
+      ],
+      "75": [
+        0.21867814660072327,
+        0.22502902150154114,
+        0.8786072134971619,
+        0.3599877655506134
+      ],
+      "76": [
+        0.21867814660072327,
+        0.22502902150154114,
+        0.8786072134971619,
+        0.3599877655506134
+      ],
+      "77": [
+        0.21867814660072327,
+        0.22502902150154114,
+        0.8786072134971619,
+        0.3599877655506134
+      ],
+      "78": [
+        0.21867814660072327,
+        0.22502902150154114,
+        0.8786072134971619,
+        0.3599877655506134
+      ],
+      "79": [
+        0.21867814660072327,
+        0.22502902150154114,
+        0.8786072134971619,
+        0.3599877655506134
+      ]
+    },
+    "actual_exact_turn_collision_groups": {
+      "77225ba6206e385ae430f58edd5eace65521ae4d80426d7719a76a2249e5520e": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    },
+    "actual_safe_waypoint_counts": {
+      "73": 1,
+      "74": 1,
+      "75": 1,
+      "76": 1,
+      "77": 1,
+      "78": 1,
+      "79": 1
+    },
+    "actual_current_camera_visibility_rays": [
+      {
+        "ordinal": 0,
+        "actual_housing_ray": {
+          "visible_fraction_all_actual_samples": 0.6106194690265486,
+          "inframe_samples": 113,
+          "clear_actual_samples": 69,
+          "samples": 113
+        },
+        "actual_silver_ray": {
+          "visible_fraction_all_actual_samples": 0.9431818181818182,
+          "inframe_samples": 88,
+          "clear_actual_samples": 83,
+          "samples": 88
+        },
+        "actual_sleeve_ray": {
+          "visible_fraction_all_actual_samples": 0.25,
+          "inframe_samples": 16,
+          "clear_actual_samples": 4,
+          "samples": 16
+        },
+        "actual_grip_world": [
+          0.542398989200592,
+          -0.11412695050239563,
+          4.648765563964844
+        ],
+        "actual_tip_world": [
+          0.7137176394462585,
+          -0.6849262714385986,
+          4.800226211547852
+        ],
+        "actual_tip_above_grip_normalized": 0.01816803216934204
+      },
+      {
+        "ordinal": 38,
+        "actual_housing_ray": {
+          "visible_fraction_all_actual_samples": 0.6106194690265486,
+          "inframe_samples": 113,
+          "clear_actual_samples": 69,
+          "samples": 113
+        },
+        "actual_silver_ray": {
+          "visible_fraction_all_actual_samples": 0.9431818181818182,
+          "inframe_samples": 88,
+          "clear_actual_samples": 83,
+          "samples": 88
+        },
+        "actual_sleeve_ray": {
+          "visible_fraction_all_actual_samples": 0.25,
+          "inframe_samples": 16,
+          "clear_actual_samples": 4,
+          "samples": 16
+        },
+        "actual_grip_world": [
+          0.542398989200592,
+          -0.11412695050239563,
+          4.648765563964844
+        ],
+        "actual_tip_world": [
+          0.7137176394462585,
+          -0.6849262714385986,
+          4.800226211547852
+        ],
+        "actual_tip_above_grip_normalized": 0.023886561393737793
+      },
+      {
+        "ordinal": 71,
+        "actual_housing_ray": {
+          "visible_fraction_all_actual_samples": 0.6106194690265486,
+          "inframe_samples": 113,
+          "clear_actual_samples": 69,
+          "samples": 113
+        },
+        "actual_silver_ray": {
+          "visible_fraction_all_actual_samples": 0.9431818181818182,
+          "inframe_samples": 88,
+          "clear_actual_samples": 83,
+          "samples": 88
+        },
+        "actual_sleeve_ray": {
+          "visible_fraction_all_actual_samples": 0.25,
+          "inframe_samples": 16,
+          "clear_actual_samples": 4,
+          "samples": 16
+        },
+        "actual_grip_world": [
+          0.542398989200592,
+          -0.11412695050239563,
+          4.648765563964844
+        ],
+        "actual_tip_world": [
+          0.7137176394462585,
+          -0.6849262714385986,
+          4.800226211547852
+        ],
+        "actual_tip_above_grip_normalized": 0.030673503875732422
+      },
+      {
+        "ordinal": 72,
+        "actual_housing_ray": {
+          "visible_fraction_all_actual_samples": 0.6106194690265486,
+          "inframe_samples": 113,
+          "clear_actual_samples": 69,
+          "samples": 113
+        },
+        "actual_silver_ray": {
+          "visible_fraction_all_actual_samples": 0.9545454545454546,
+          "inframe_samples": 88,
+          "clear_actual_samples": 84,
+          "samples": 88
+        },
+        "actual_sleeve_ray": {
+          "visible_fraction_all_actual_samples": 0.375,
+          "inframe_samples": 16,
+          "clear_actual_samples": 6,
+          "samples": 16
+        },
+        "actual_grip_world": [
+          0.542398989200592,
+          -0.11412695050239563,
+          4.648765563964844
+        ],
+        "actual_tip_world": [
+          0.7137176394462585,
+          -0.6849262714385986,
+          4.800226211547852
+        ],
+        "actual_tip_above_grip_normalized": 0.026204586029052734
+      }
+    ],
+    "actual_source_thrust_above_grip": true,
+    "actual_actor_room_prop_collision_free_all_affected": true,
+    "actual_early_collision_equivalence_groups": {
+      "8761d2ef703734080071759aec1be0bb73bac2f80711528ed998cb74ef72134b": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "169a45477d4cf58fa7212d450c7e37479290dda8cc51085740e443daf4d488f2": [
+        49
+      ],
+      "519da73f9003dc192a834bfad5caf521c39e9564b793506d6100e347276b5f3c": [
+        50
+      ],
+      "2b7e78168bac50cbbeaddc7c9f00abc8908ecb6f7c09ff3dd057c71764baae65": [
+        51
+      ],
+      "16ca534e4b864f23d9f0fb402462574ac531e1283f269552c99caec2e3b48aa4": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "29e819b5bf489311c3f0212b4499b57fed010ef40ccda5704b2b4a8aeaed5b18": [
+        72
+      ]
+    },
+    "actual_early_representative_count": 6,
+    "actual_late_f79_plus_clipper_world_identical": true,
+    "actual_native_grip_contact_all130_verified": true,
+    "actual_current_anchor_transition_numeric": [
+      {
+        "ordinal": 0,
+        "actual_grip_gap": 1.6391277313232422e-07,
+        "actual_tip_xy": [
+          0.6491706967353821,
+          0.5709494948387146
+        ],
+        "actual_grip_xy": [
+          0.6019070744514465,
+          0.5527814626693726
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          0.7137176990509033,
+          -0.684926450252533,
+          4.800226211547852
+        ],
+        "actual_grip_world": [
+          0.542398989200592,
+          -0.11412689089775085,
+          4.648765563964844
+        ]
+      },
+      {
+        "ordinal": 38,
+        "actual_grip_gap": 1.6391277313232422e-07,
+        "actual_tip_xy": [
+          0.6905534863471985,
+          0.58122718334198
+        ],
+        "actual_grip_xy": [
+          0.6290009021759033,
+          0.5573406219482422
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          0.7137176990509033,
+          -0.684926450252533,
+          4.800226211547852
+        ],
+        "actual_grip_world": [
+          0.542398989200592,
+          -0.11412689089775085,
+          4.648765563964844
+        ]
+      },
+      {
+        "ordinal": 71,
+        "actual_grip_gap": 1.6391277313232422e-07,
+        "actual_tip_xy": [
+          0.7365390062332153,
+          0.5935007333755493
+        ],
+        "actual_grip_xy": [
+          0.658290445804596,
+          0.5628272294998169
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          0.7137176990509033,
+          -0.684926450252533,
+          4.800226211547852
+        ],
+        "actual_grip_world": [
+          0.542398989200592,
+          -0.11412689089775085,
+          4.648765563964844
+        ]
+      },
+      {
+        "ordinal": 72,
+        "actual_grip_gap": 1.6391277313232422e-07,
+        "actual_tip_xy": [
+          0.6361956000328064,
+          0.551008939743042
+        ],
+        "actual_grip_xy": [
+          0.6573175191879272,
+          0.5248043537139893
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          0.7137176990509033,
+          -0.684926450252533,
+          4.800226211547852
+        ],
+        "actual_grip_world": [
+          0.542398989200592,
+          -0.11412689089775085,
+          4.648765563964844
+        ]
+      },
+      {
+        "ordinal": 73,
+        "actual_grip_gap": 2.9802322387695312e-08,
+        "actual_tip_xy": [
+          0.45979321002960205,
+          0.48498132824897766
+        ],
+        "actual_grip_xy": [
+          0.5662777423858643,
+          0.5045701265335083
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          -0.7312702536582947,
+          0.674391508102417,
+          4.350412845611572
+        ],
+        "actual_grip_world": [
+          -0.4860936403274536,
+          1.2190595865249634,
+          4.496451377868652
+        ]
+      },
+      {
+        "ordinal": 74,
+        "actual_grip_gap": 2.9802322387695312e-08,
+        "actual_tip_xy": [
+          0.4599457383155823,
+          0.48480820655822754
+        ],
+        "actual_grip_xy": [
+          0.5666002631187439,
+          0.5044219493865967
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          -0.7312702536582947,
+          0.674391508102417,
+          4.350412845611572
+        ],
+        "actual_grip_world": [
+          -0.4860936403274536,
+          1.2190595865249634,
+          4.496451377868652
+        ]
+      },
+      {
+        "ordinal": 75,
+        "actual_grip_gap": 2.9802322387695312e-08,
+        "actual_tip_xy": [
+          0.46009740233421326,
+          0.4846351444721222
+        ],
+        "actual_grip_xy": [
+          0.5669223666191101,
+          0.5042737722396851
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          -0.7312702536582947,
+          0.674391508102417,
+          4.350412845611572
+        ],
+        "actual_grip_world": [
+          -0.4860936403274536,
+          1.2190595865249634,
+          4.496451377868652
+        ]
+      },
+      {
+        "ordinal": 76,
+        "actual_grip_gap": 2.9802322387695312e-08,
+        "actual_tip_xy": [
+          0.4602479934692383,
+          0.48446208238601685
+        ],
+        "actual_grip_xy": [
+          0.5672438740730286,
+          0.5041258335113525
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          -0.7312702536582947,
+          0.674391508102417,
+          4.350412845611572
+        ],
+        "actual_grip_world": [
+          -0.4860936403274536,
+          1.2190595865249634,
+          4.496451377868652
+        ]
+      },
+      {
+        "ordinal": 77,
+        "actual_grip_gap": 2.9802322387695312e-08,
+        "actual_tip_xy": [
+          0.4603975713253021,
+          0.4842890501022339
+        ],
+        "actual_grip_xy": [
+          0.5675647258758545,
+          0.50397789478302
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          -0.7312702536582947,
+          0.674391508102417,
+          4.350412845611572
+        ],
+        "actual_grip_world": [
+          -0.4860936403274536,
+          1.2190595865249634,
+          4.496451377868652
+        ]
+      },
+      {
+        "ordinal": 78,
+        "actual_grip_gap": 2.9802322387695312e-08,
+        "actual_tip_xy": [
+          0.4605461359024048,
+          0.48411619663238525
+        ],
+        "actual_grip_xy": [
+          0.5678850412368774,
+          0.5038301944732666
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          -0.7312702536582947,
+          0.674391508102417,
+          4.350412845611572
+        ],
+        "actual_grip_world": [
+          -0.4860936403274536,
+          1.2190595865249634,
+          4.496451377868652
+        ]
+      },
+      {
+        "ordinal": 79,
+        "actual_grip_gap": 0.0,
+        "actual_tip_xy": [
+          0.4606936573982239,
+          0.4839431643486023
+        ],
+        "actual_grip_xy": [
+          0.5682047605514526,
+          0.5036823749542236
+        ],
+        "actual_prop_local_rotation_mode": "QUATERNION",
+        "actual_tip_world": [
+          -0.7312701940536499,
+          0.6743914484977722,
+          4.350412845611572
+        ],
+        "actual_grip_world": [
+          -0.486093670129776,
+          1.2190595865249634,
+          4.496451377868652
+        ]
+      }
+    ],
+    "no_formal_scene_PASS": true
+  },
+  "monitor_result": "Precheck actual MemAvailable 6.375 GB; Blender printed native save and clean quit; outer process monitor encountered empty zombie /proc RSS-fields TypeError after completion. No exact final RSS/wall result claimed.",
+  "next_steps": "actual readback all130; source|old|new f0/38/71/72/73/74/79; independent QA5/root direction. Only affected frames if remaining late all actual render dependencies and actual matching rerender proof. No source/native bytes/sensitive IDs in public docs."
+}
