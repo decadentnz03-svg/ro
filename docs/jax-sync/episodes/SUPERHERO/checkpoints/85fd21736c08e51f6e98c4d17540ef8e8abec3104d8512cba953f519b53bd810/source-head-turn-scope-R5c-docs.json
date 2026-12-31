@@ -1,0 +1,100 @@
+{
+  "source_sha256": "1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133",
+  "scene": "SUPERHERO-SCENE001",
+  "source_phase": "S004-denial",
+  "semantic_first": 0,
+  "semantic_last": 101,
+  "source_action_observed": "Exact source f55–58 Hero facing camera worried; f59 begins look, f60–62 turns to screen-left with body/zipper planted, f63 returning, f64–66 frontal. Old R5b actual native head matrix f55–63 static; not acceptable source action. Root authorized narrow existing native Head yaw correction only in fresh GH R5c.",
+  "source_frames": [
+    {
+      "ordinal": 54,
+      "source_pts": 27648,
+      "source_sha256": "04d2f10c3b95981b27a984992cdc8c2b3a2ba9186c7a00b8da50075082fd1c9f"
+    },
+    {
+      "ordinal": 55,
+      "source_pts": 28160,
+      "source_sha256": "056d21a33010f1e2e1387db2221046069e7de4b3776aa13a7c62f5f9c1aeb765"
+    },
+    {
+      "ordinal": 56,
+      "source_pts": 28672,
+      "source_sha256": "41641da2d9d5c359b05bb189bb1a3ae658744846a1fd351db34492695c8eafcb"
+    },
+    {
+      "ordinal": 57,
+      "source_pts": 29184,
+      "source_sha256": "eebd7b73026a837697e017ab059e5be11f4ba746a3defe8516b8381a97fcadd3"
+    },
+    {
+      "ordinal": 58,
+      "source_pts": 29696,
+      "source_sha256": "5c3528243216aa74653c8836d8f337fa368a6ef5c56d5e96d5959ee400c4ddae"
+    },
+    {
+      "ordinal": 59,
+      "source_pts": 30208,
+      "source_sha256": "7c5d330a5811d77100e7f30770ba630a5ecfae5491698eff65e7bf5ca1c43b36"
+    },
+    {
+      "ordinal": 60,
+      "source_pts": 30720,
+      "source_sha256": "ca46b746fb206d330bf1276a22c2b708b28d0d513bf2d38f5319f1b0a8c59980"
+    },
+    {
+      "ordinal": 61,
+      "source_pts": 31232,
+      "source_sha256": "39eb9eb0c08cec7b8e858a4e0cd7427e5b8115d361bd93b2d6988689d54c2ee1"
+    },
+    {
+      "ordinal": 62,
+      "source_pts": 31744,
+      "source_sha256": "7a074ee44262e941a7500c27dbb033108d78bee184a2c26e3f06edfd625900ff"
+    },
+    {
+      "ordinal": 63,
+      "source_pts": 32256,
+      "source_sha256": "d11c13698d6c9b6db043be2d43f2a97e316aa6dcf74c70fa29f59d2cf7b5e958"
+    },
+    {
+      "ordinal": 64,
+      "source_pts": 32768,
+      "source_sha256": "ed503b54afb1feaa3a25ef8e23e501516d66edd65623928b160ccbe3eeca5ef2"
+    },
+    {
+      "ordinal": 65,
+      "source_pts": 33280,
+      "source_sha256": "ae1aa3abb86715b098c7ff831c46ddaf7a768ec3ae07046d1f09b2ff8d1193c4"
+    },
+    {
+      "ordinal": 66,
+      "source_pts": 33792,
+      "source_sha256": "c57caf1a172ad527a08edaf81c67589fff00848dda5d20187fa1f6346880af36"
+    }
+  ],
+  "source_informed_3d_yaw_delta_not_exact_authored_angles": {
+    "58": 0.0,
+    "59": -3.0,
+    "60": -17.0,
+    "61": -22.0,
+    "62": -20.0,
+    "63": -8.0,
+    "64": 0.0
+  },
+  "changed_ordinals": [
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "unchanged_guards": [
+    58,
+    64
+  ],
+  "old_actual_R5b_native_sha256": "55665150591aa55ba83314c07757c81df401985bf60da5b52bbc5cbc52b6e963",
+  "old_actual_chunk_sha256": "8c26d4a5385bd1867b6995e44ad03dcaaf4e621dfd030c847fcfa14d92cba954",
+  "remote_R5c_current_render_pending": true,
+  "notes": "Historical exact source context recovered; additive current proof, no fake old native or QA signatures.",
+  "note": "Ordinary source-derived numeric intent only; original pixels, old actual frames, current full candidate and evidence remain private."
+}
