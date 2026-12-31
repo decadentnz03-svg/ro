@@ -1,0 +1,119 @@
+name: JAX SUPERHERO R5d approved two-shard technical pilot
+on:
+  push:
+    branches: [jax/superhero-r5d-matrix-pilot]
+    paths:
+      - '.github/workflows/jax-superhero-r5d-matrix-pilot.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-superhero-r5d-matrix-pilot
+  cancel-in-progress: false
+jobs:
+  render-shard:
+    name: R5d matrix shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [LEFT, RIGHT]
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/SUPERHERO/checkpoints/f39629bdf82f6cd7dbb9f9bbf33c9121949af93c62de25da2600dd4464892587'
+      WORKFLOW_FILE: '.github/workflows/jax-superhero-r5d-matrix-pilot.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/SUPERHERO-R5d-Scene001.json'
+      MATRIX_SHARD_LABEL: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify approved R5d public recipe and matrix policy pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/superhero-r5d-matrix-pilot'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "58c3cdb527833f272a24374b63ff5753c35e9fdee637ec39654ceee501cd230d  $DOCS_PATH/manifest.json" | sha256sum -c -
+          echo "10f74a732d84a89e65f7342c1596855b2cd84ac30b34efa6b0820f6ca51c40ca  $DOCS_PATH/scripts/github_runner_scene001_R5d_matrix_shard.py" | sha256sum -c -
+          echo "9d1d682add5ef8cc26469927e55b23dc8d226924b3225cadda39895daaf3dfa2  $DOCS_PATH/SH-R5d-matrix-policy.json" | sha256sum -c -
+          echo "c03da1e4f2c5237d3b5b97b8c94d63f8128dcd3be25bc94562cb892b3125b125  $DOCS_PATH/matrix-approved-cloud-numeric-anchors.json" | sha256sum -c -
+          echo "f4ac152d033b1d1e768c8fd5f57c490016cf33cc26fde954863c08c355633321  $DOCS_PATH/SH-R5d-matrix-runtime-setup.txt" | sha256sum -c -
+          echo "518f83034be086a204227e7e895aa70238c0bb39f276d72984e7653b71e451d3  $DOCS_PATH/scripts/verify_R5d_matrix_shard_derived.py" | sha256sum -c -
+          echo "1ffa8652a8b40693fbcdd1a84fa8a2d71b71dd880b3fc940dbc85e647ece2a1b  $DOCS_PATH/scripts/scene_matrix_recipe.py" | sha256sum -c -
+          # Hash-only public pin from genuine PRIVATE root scope authorization
+          # after official cloud Scene1 PASS; not the actual private signature.
+          # Do not synthesize an auth pin. Root/QA independently review later.
+          python3 - <<'PY'
+          import hashlib,json,os,re
+          from pathlib import Path
+          sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          base=Path(os.environ["DOCS_PATH"])
+          a=json.loads(Path(os.environ["AUTH_PIN"]).read_text())
+          assert a["status"]=="ROOT_AUTHORIZED_SPECIFIC_TWO_SHARD_TECHNICAL_PILOT"
+          assert re.fullmatch(r"[0-9a-f]{64}",a["authorization_basis_sha256"])
+          assert a["workflow_sha256"]==sha(os.environ["WORKFLOW_FILE"])
+          assert a["recipe_sha256"]==sha(base/"manifest.json")
+          assert a["adapter_sha256"]==sha(base/"scripts/github_runner_scene001_R5d_matrix_shard.py")
+          assert a["matrix_policy_sha256"]==sha(base/"SH-R5d-matrix-policy.json")
+          assert a["runtime_recipe_sha256"]==sha(base/"SH-R5d-matrix-runtime-setup.txt")
+          assert a["pilot_profile"]=="SUPERHERO_V1_R5D_SCENE001"
+          assert a["source_sha256"]=="1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133"
+          assert [a["first"],a["last"],a["matrix_shards"],a["halo"],a["common_anchors"]]==[0,101,2,3,[77,90,93]]
+          assert a["official_cloud_release_receipt_sha256"]=="9e529f631e9df7bf74912d5b1acfa5762cc7b676310824ac001fe3dc34393829"
+          assert a["approved_cloud_scene_basis_sha256"]=="a5a4a032c274208a543f2d553d061f7390542544703af1ac3100eb923b78d1f0"
+          assert a["official_cloud_current_native_sha256"]=="cd942f1e81a94bad3b719e9eb65bc9737321e29ac60a64273d352b7aa3b5c2dc"
+          assert a["approved_cloud_numeric_anchor_manifest_sha256"]==sha(base/"matrix-approved-cloud-numeric-anchors.json")=="c03da1e4f2c5237d3b5b97b8c94d63f8128dcd3be25bc94562cb892b3125b125"
+          expected={"77":"ddf0bb845d09f3c474d7fb096f1d5e7979785339c2593baa2424f002e0168bf2","90":"79c1ae2029a37dc766b6c12d2ec58440e94c84b418009674961d867ba2159e66","93":"ebd5d3e6c00049af9b5f5edb89bc518ae47cd68354d1ffc89fd188e0743659f0"}
+          ap=json.loads((base/"matrix-approved-cloud-numeric-anchors.json").read_text())
+          h=lambda x:hashlib.sha256(json.dumps(x,sort_keys=True,separators=(",",":"),ensure_ascii=False,allow_nan=False).encode()).hexdigest()
+          assert {str(x["ordinal"]):h(x) for x in ap["anchors"]}==a["approved_cloud_numeric_subset_sha256"]==expected
+          assert ap["approved_cloud_scene_basis_sha256"]==a["approved_cloud_scene_basis_sha256"] and ap["approved_cloud_native_sha256"]==a["official_cloud_current_native_sha256"]
+          with open(os.environ["GITHUB_ENV"],"a") as f:
+              for k in ["authorization_basis_sha256","workflow_sha256","matrix_policy_sha256","runtime_recipe_sha256"]:
+                  f.write(k.upper()+"="+a[k]+"\n")
+          PY
+      - name: Prepare verified Blender and pinned open runtime tools
+        shell: bash
+        run: bash "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt"
+      - name: Rebuild current R5d native, clean reopen and render exact matrix shard
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/github_runner_scene001_R5d_matrix_shard.py" \
+            --docs "$DOCS_PATH" --output "$PWD/derived-shard-output" --blender "$RUNNER_TEMP/blender/blender" \
+            --shard-id "$MATRIX_SHARD_LABEL" --authorization-basis-sha256 "$AUTHORIZATION_BASIS_SHA256" \
+            --workflow-file "$WORKFLOW_FILE" --workflow-sha256 "$WORKFLOW_SHA256" \
+            --runtime-recipe "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt" --runtime-recipe-sha256 "$RUNTIME_RECIPE_SHA256" \
+            --matrix-policy "$DOCS_PATH/SH-R5d-matrix-policy.json" --matrix-policy-sha256 "$MATRIX_POLICY_SHA256" \
+            --blender-archive "$RUNNER_TEMP/blender.tar.xz" --official-blender-archive-sha256 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6
+      - name: Verify derived generated-only shard evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/verify_R5d_matrix_shard_derived.py" \
+            --output "$PWD/derived-shard-output" --label "$MATRIX_SHARD_LABEL" \
+            --policy "$DOCS_PATH/SH-R5d-matrix-policy.json" --authorization-basis-sha256 "$AUTHORIZATION_BASIS_SHA256" \
+            --workflow-file "$WORKFLOW_FILE" --adapter-file "$DOCS_PATH/scripts/github_runner_scene001_R5d_matrix_shard.py" \
+            --runtime-recipe "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: SUPERHERO-R5d-matrix-${{ matrix.shard }}-derived
+          path: derived-shard-output/
+          if-no-files-found: error
+          retention-days: 3
+# No automated stitching/scene approval. After both genuine jobs, independent
+# connector verify actual upload-log numeric IDs + exact artifact server digests,
+# exact world+RGB overlap and shared 77/90/93, private full source motion and QA.
+# On mismatch preserve artifacts, no cloud mixture, use one fresh runner fallback.
