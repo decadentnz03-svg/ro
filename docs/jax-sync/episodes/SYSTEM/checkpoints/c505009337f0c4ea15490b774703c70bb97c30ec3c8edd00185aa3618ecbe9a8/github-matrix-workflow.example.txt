@@ -1,0 +1,51 @@
+# NON-EXECUTING SKETCH. Never put into .github/workflows as-is.
+# Real root+QA current future source-scope authorization and actual pilot only.
+name: future approved scene matrix technical only
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: approved-exact-scene-matrix-plan-digest
+  cancel-in-progress: false
+jobs:
+  render-shards:
+    if: false # disabled until new actual approval and prepared exact public adapter
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 2 # actual two-job pilot; four only after qualification
+      matrix:
+        # Replace with exact reviewed plan generated locally.
+        include:
+          - shard_id: 0
+            core_first: 0
+            core_last: 64
+            render_first: 0
+            render_last: 67
+          - shard_id: 1
+            core_first: 65
+            core_last: 129
+            render_first: 62
+            render_last: 129
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      # REPLACE with exact verified public-only native build/clean reopen/render
+      # adapter, original source/rig/Misc, runtime and input hashes.
+      # Render extended range and common anchors, exact native world data.
+      - name: build-and-render-current-native-exact-shard
+        run: |
+          echo 'DESIGN ONLY, NO APPROVED ACTUAL ADAPTER'
+          exit 2
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: generated-derived-shard-${{ matrix.shard_id }}
+          path: DERIVED_OUTPUT_ALLOWLIST_ONLY/
+          if-no-files-found: error
+          retention-days: 3
+# No auto concat/approval. Independent authorized reviewer checks actual live job
+# logs and server artifact digest; exact offline verify-stitch private workspace.
+# Any overlap/runtime/world/missing-shard mismatch blocks, single native fallback.
