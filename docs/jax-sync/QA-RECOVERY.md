@@ -155,3 +155,5 @@ Producer verified official current R5d local/cloud Scene1 source QA and canonica
 - 2026-12-31 FIRSTWORD narrowly authorized R4 correction from actual source/material defect: canonical START 00:46:25.717972Z with actual receipt and ledger archive hashes; corrected scene save/render still pending.
 
 - 2026-12-31 SUPERHERO official cloud R5d scene1 gate passed as coordinator confirmed. Optional two-shard current R5d hosted exact recipe and disabled workflow staged ordinarily; prior hosted R5c remains separate draft. No current R5d GitHub execution, formal hosted QA, dispatch closure or source-media publication. Independent technical review and distinct root authorization required before activation.
+
+- 2026-12-31 SUPERHERO optional current R5d matrix QA5 fix: downstream downloaded native proof now independently reconstructs current approved numeric 77/90/93 subsections and exact current cloud release receipt/basis, recomputes merged all102 world hash before potential stitch; 15 prior + 15 new synthetic tests passed. Workflow stays disabled and no actual runner dispatch/source QA/stitch.
