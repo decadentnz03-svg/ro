@@ -1,0 +1,104 @@
+name: JAX SUPERHERO separate creative V2 R2b full138 technical candidate
+on:
+  push:
+    branches: [jax/superhero-v2-r2b-uniform-full-scene001]
+    paths:
+      - '.github/workflows/jax-superhero-v2-r2b-uniform-full-scene001.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-superhero-v2-r2b-uniform-full-scene001
+  cancel-in-progress: false
+jobs:
+  full138:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/SUPERHERO/checkpoints/b7bd6dceef9f8a975c5bdb8b88b2b682f0cb7d3d30fc7e5c102e5c85baf3829e'
+      V2DOCS_PATH: 'docs/jax-sync/episodes/SUPERHERO/checkpoints/bae86d79eb1738ba2da51f5c505ff7f6539edfed71d6c28e3bc8f529ba8b7a9f/V2-creative-hosted-technical-stage'
+      WORKFLOW_FILE: '.github/workflows/jax-superhero-v2-r2b-uniform-full-scene001.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/SUPERHERO-V2-R2b-uniform-full138.json'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.DOCS_PATH }}/**
+            /${{ env.V2DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify exact separately authorized V2 public-safe recipe and R5d scaffold
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/superhero-v2-r2b-uniform-full-scene001'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "af24cc66a05936734a295c2a3c60153d8fb1b45bbab42721cf498646801aee9a  $DOCS_PATH/manifest.json" | sha256sum -c -
+          echo "ff14c1cb098f49bab1d237cb8928938938a12dfaa9012a5418778672e596d9bf  $V2DOCS_PATH/manifest.json" | sha256sum -c -
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,re
+          sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          base=Path(os.environ["DOCS_PATH"]); v2=Path(os.environ["V2DOCS_PATH"]); a=json.loads(Path(os.environ["AUTH_PIN"]).read_text())
+          assert a["status"]=="ROOT_AUTHORIZED_SPECIFIC_ONE_RUNNER_V2_R2B_UNIFORM_FULL138_TECHNICAL"
+          assert re.fullmatch(r"[0-9a-f]{64}",a["authorization_basis_sha256"])
+          assert a["workflow_sha256"]==sha(os.environ["WORKFLOW_FILE"])
+          assert a["scaffold_recipe_manifest_sha256"]==sha(base/"manifest.json")=="af24cc66a05936734a295c2a3c60153d8fb1b45bbab42721cf498646801aee9a"
+          assert a["scaffold_uniform_policy_sha256"]==sha(base/"SH-R5d-uniform-policy.json")=="75c5f9c016fa81a0f620b9f1072fa92c9d764e77e5f9b398e150f18b484c3b53"
+          assert a["runtime_recipe_sha256"]==sha(base/"SH-R5d-matrix-runtime-setup.txt")=="f4ac152d033b1d1e768c8fd5f57c490016cf33cc26fde954863c08c355633321"
+          assert a["v2_recipe_manifest_sha256"]==sha(v2/"manifest.json")=="ff14c1cb098f49bab1d237cb8928938938a12dfaa9012a5418778672e596d9bf"
+          assert a["v2_adapter_sha256"]==sha(v2/"scripts/github_runner_scene001_V2_R2b_uniform_full.py")=="794c2dc31f09b5efdb611eff4571ff06e739c7f51d9bd812f5b43517f21a07e2"
+          assert a["v2_verifier_sha256"]==sha(v2/"scripts/verify_V2_R2b_uniform_technical.py")=="790b236d16c5060ad63ff5572ddb846a22920504d3f760ae4e0a4edbdebcc34e"
+          assert a["v2_policy_sha256"]==sha(v2/"SH-V2-R2b-uniform-policy.json")=="3d75f058874d42ba8b6054cf33e9272274f7fbd7c425a1c030d0c10ed8f75389"
+          assert a["v2_numeric_sha256"]==sha(v2/"V2-R2b-actual-approved-direction-numeric.json")=="4041d6c5cae62f9ae835338df552277b5d9e446d91d6f0a6a52fe4cb129d336e"
+          assert a["producer_helpers_manifest_sha256"]==sha(v2/"V2-R2b-native-helpers-public-safe-stage-manifest.json")=="e3127a258d431d31177555c10b8b0d028c004e349f5a8ff8dcc6b6bb867723c1"
+          assert a["official_cloud_release_receipt_sha256"]=="9e529f631e9df7bf74912d5b1acfa5762cc7b676310824ac001fe3dc34393829"
+          assert a["approved_cloud_scene_basis_sha256"]=="a5a4a032c274208a543f2d553d061f7390542544703af1ac3100eb923b78d1f0"
+          assert a["source_identity_sha256"]=="1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133"
+          assert a["current_prior_cloud_direction_native_sha256"]=="95c5ed7d33d49ae540f6bd387e5e04f9b18891cb054f9a242b2be43fdde625bb"
+          assert [a["first"],a["last"],a["standard_runner_count"],a["fps"],a["dimensions"],a["samples"]]==[0,137,1,30,[360,640],4]
+          assert a["one_fresh_creative_native_only"] is True and a["no_old_cloud_or_matrix_pixels"] is True and a["no_source_or_cold_or_final_pass"] is True
+          assert a["no_raw_source_rig_native_upload"] is True and a["no_audio_captions_or_explanatory_text"] is True
+          with open(os.environ["GITHUB_ENV"],"a") as f:
+              for k in ["authorization_basis_sha256","workflow_sha256","scaffold_uniform_policy_sha256","runtime_recipe_sha256","v2_recipe_manifest_sha256","v2_policy_sha256"]:
+                  f.write(k.upper()+"="+a[k]+"\n")
+          PY
+      - name: Prepare verified Blender and pinned public runtime
+        shell: bash
+        run: bash "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt"
+      - name: Rebuild one fresh precursor and distinct creative native, render actual all138 silent V2
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONPATH="$PWD/$DOCS_PATH/scripts"
+          "$RUNNER_TEMP/python/bin/python" "$V2DOCS_PATH/scripts/github_runner_scene001_V2_R2b_uniform_full.py" \
+            --docs "$DOCS_PATH" --v2-docs "$V2DOCS_PATH" --v2-manifest-sha256 "$V2_RECIPE_MANIFEST_SHA256" \
+            --output "$PWD/derived-v2-video-output" --blender "$RUNNER_TEMP/blender/blender" \
+            --authorization-basis-sha256 "$AUTHORIZATION_BASIS_SHA256" \
+            --workflow-file "$WORKFLOW_FILE" --workflow-sha256 "$WORKFLOW_SHA256" \
+            --runtime-recipe "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt" --runtime-recipe-sha256 "$RUNTIME_RECIPE_SHA256" \
+            --uniform-policy "$DOCS_PATH/SH-R5d-uniform-policy.json" --uniform-policy-sha256 "$SCAFFOLD_UNIFORM_POLICY_SHA256" \
+            --v2-policy "$V2DOCS_PATH/SH-V2-R2b-uniform-policy.json" --v2-policy-sha256 "$V2_POLICY_SHA256" \
+            --blender-archive "$RUNNER_TEMP/blender.tar.xz" --official-blender-archive-sha256 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6
+      - name: Verify six generated-only current creative derived outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONPATH="$PWD/$DOCS_PATH/scripts"
+          "$RUNNER_TEMP/python/bin/python" "$V2DOCS_PATH/scripts/verify_V2_R2b_uniform_technical.py" \
+            --artifact "$PWD/derived-v2-video-output" --numeric "$V2DOCS_PATH/V2-R2b-actual-approved-direction-numeric.json" \
+            --run "$GITHUB_RUN_ID" --head "$GITHUB_SHA" --auth "$AUTHORIZATION_BASIS_SHA256"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: SUPERHERO-V2-R2b-single-uniform-full138-derived-technical
+          path: derived-v2-video-output/
+          if-no-files-found: error
+          retention-days: 3
+# Technical candidate only, no formal source/cold PASS, no legacy V1 or historical shard pixels.
