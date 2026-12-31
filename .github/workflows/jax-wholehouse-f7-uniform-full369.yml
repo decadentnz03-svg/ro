@@ -1,0 +1,112 @@
+name: JAX WHOLEHOUSE F7 separate uniform full369 native technical render
+on:
+  push:
+    branches: [jax/wholehouse-f7-uniform-full369]
+    paths: ['.github/workflows/jax-wholehouse-f7-uniform-full369.yml']
+permissions:
+  contents: read
+concurrency:
+  group: jax-wholehouse-f7-uniform-full369
+  cancel-in-progress: false
+jobs:
+  actual-f7-uniform-full369:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/be4ab9982028a9985891037fc26a4601b8e67948a22ad0a5f664a1500eff8b27'
+      WORKFLOW_FILE: '.github/workflows/jax-wholehouse-f7-uniform-full369.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/WHOLEHOUSE-F7-uniform-full369.json'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify exact separate F7 full current numeric technical scope and all public pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/wholehouse-f7-uniform-full369'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 - <<'PY'
+          import json,hashlib,os,re
+          from pathlib import Path
+          p=Path(os.environ["DOCS_PATH"]);sha=lambda q:hashlib.sha256(Path(q).read_bytes()).hexdigest()
+          inv=json.loads((p/"inventory.json").read_text());assert len(inv["files"])==128
+          for q in inv["files"]:
+              f=(p/q["path"]).resolve();assert f.is_relative_to(p.resolve()) and f.is_file() and f.stat().st_size==q["bytes"] and sha(f)==q["sha256"]
+          a=json.loads(Path(os.environ["AUTH_PIN"]).read_text())
+          assert a["status"]=="ROOT_AUTHORIZED_ONE_WHOLEHOUSE_F7_UNIFORM_FULL369_TECHNICAL" and re.fullmatch("[0-9a-f]{64}",a["authorization_basis_sha256"])
+          assert a["workflow_sha256"]==sha(os.environ["WORKFLOW_FILE"])
+          for key,path,pin in (
+              ("inventory_sha256","inventory.json","97d2dc1eee3e4914b5d6d955863ef5af35f63873290238a10ea4c96d49cca873"),
+              ("runner_sha256","scripts/github_runner_WHOLEHOUSE_F7_uniform_full.py","0b3a423d0c0ffa2b647faaae709a76e9d8df6d26ba13593a9e87c7c360c99677"),
+              ("builder_sha256","scripts/github_build_F7_uniform_full_native.py","b5cc16c23b9b3e126a2138eae24f3c69d96978905a74b47a6e4f394a276373b6"),
+              ("batch_sha256","scripts/github_render_F7_uniform_native_batch.py","e3be0d984557307f50fd027bba07079bf7fefb72f9b3b3090948febb8c1539a3"),
+              ("package_sha256","scripts/github_package_F7_uniform_scene.py","94980597de49e26c2ac9ccae9a39b9f359678200cc329faf105c4bd85fa83d16"),
+              ("verifier_sha256","scripts/verify_F7_uniform_full369_derived.py","4b82e77a88456c4611b08c9ea2246cc7a71d000078f101c7419d813dc6e6f9f6"),
+              ("capture_sha256","scripts/capture_actual_native_render_pose.py","32709756049a3023f5939500081a1d7ec5b75ad420cf61311c3da7139ec0d3b3"),
+              ("numeric_manifest_sha256","numeric-reconstruction/manifest.json","44d0efbcee29da103e3b716328e41af7842e42cbb9c26400bd17968a298702e1"),
+              ("telemetry_manifest_sha256","numeric-reconstruction/telemetry-manifest.json","9096282b9d28b2cbb17b3038fc186789f9ab793c8e3b905ae749c17504cc3874"),
+              ("original_misc_sha256","numeric-reconstruction/original-Misc-decoded-pixel-hashes.json","543b3b078b42d4b98adc9d9bb0e57a622244a59961ca8622c84b3504a7fbaf94")):
+              assert a[key]==sha(p/path)==pin
+          n=json.loads((p/"numeric-reconstruction/manifest.json").read_text());t=json.loads((p/"numeric-reconstruction/telemetry-manifest.json").read_text())
+          assert a["numeric_sha256"]==n["actual_numeric_json_sha256"]=="2d62633b3c955588b2df5bf1a607df68489671de5040b0922a899ab07e3ff888" and n["object_count"]==585
+          assert a["telemetry_sha256"]==t["payload_sha256"]=="76b9b562b7fbb715594f4f91e5fc856950f74be853123b8d6b3f787088b2199e"
+          assert a["cloud_F7_native_sha256"]=="de2f2fad82ecc08d1bfe479f34b72e6f9fe6ddffa82f4c42ad2a546f4f328f2a" and a["cloud_F7_direct_physical_proof_sha256"]=="eddeda27f297b200ec24f32ed0d4daf37919620fe62e61b7f90dc114c85b3be1"
+          assert a["actual_source_direction_sha256"]=="2105f8cca19ca0508d25a2c89bbefccb8aff59ddfe3d120b295237594f26ecfd" and a["actual_probe_compatibility_sha256"]=="b7b5293d5783a501924797176919c7a5d874ab22bcc8433ae6fb7d2deb3515da"
+          assert a["actual_prior_probe_run_id"]==52903233757 and a["actual_prior_probe_artifact_id"]==18303349061 and a["actual_prior_probe_zip_sha256"]=="5479195b60ea12aae51cb6abddea3e903b39dddae513b7b96439657a0d46ff50"
+          assert a["standard_runner_count"]==1 and a["timeout_minutes"]==150 and a["ordinal_range"]==[0,368] and a["source_direction_and_probe_actual_QA5_root_accepted"] is True
+          assert a["no_source_scene_PASS"] is True and a["no_public_original_raw_native_rig"] is True and a["no_probe_cloud_or_matrix_pixels"] is True
+          PY
+      - name: Prepare verified Blender and exact Python packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv ffmpeg
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5' 'opencv-python-headless==4.13.0.92'
+          mkdir -p "$RUNNER_TEMP/blender"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in \
+            'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+            'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then mv "$artifact.partial" "$artifact"; accepted=1; break; fi
+              echo "Official release bytes differ; refusing extraction."
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
+          tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Fresh single F7 native rebuild and actual uniform 31 bounded batch full369
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/github_runner_WHOLEHOUSE_F7_uniform_full.py" --docs "$DOCS_PATH" --output "$PWD/derived-F7-full369" --blender "$RUNNER_TEMP/blender/blender" --root-authorized-full-review
+      - name: Independently verify all current native F7 frame rows and actual derived lossless RGB PTS
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/verify_F7_uniform_full369_derived.py" --docs "$DOCS_PATH" --output "$PWD/derived-F7-full369" --workflow "$WORKFLOW_FILE" --auth "$AUTH_PIN"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: WHOLEHOUSE-F7-uniform-full369-derived-technical
+          path: derived-F7-full369/
+          if-no-files-found: error
+          retention-days: 3
+# Technical only; independent source-aware whole scene review after exact derived output.
