@@ -131,3 +131,5 @@ Latest WHOLEHOUSE F4b technical retry dependency closure: generic freight icon a
 SUPERHERO actual current cloud R5c complete 102-frame draft exists, independent cash readability material issue blocks final. Actual separate native R5d narrow existing source CC0 cash print/pose and evaluated mesh underside support save verified; actual new render/retest queued, no final scene PASS. GitHub R5c separate live workflow, no mixing and not current corrected cloud SHA. Public ordinary authored scripts/status only; source/native/private V2 remain private.
 
 PRINCIPAL actual full cloud130/130 same current native silent draft and actual raw/decoded/media proofs complete, independent scene QA5/root review pending. Candidate is actual complete scene draft not accepted final. Separate hosted GH full130 running, no provider mix. Private video/actual source/media and source-derived V2 plan remain private.
+
+FIRSTWORD actual 157/252 current private native, exact latest ordinary chunk receipt and private index hash/count42 only. Existing legacy fair lock, remaining missing-only. No full scene pass, no private IDs/media/source/V2 details public.

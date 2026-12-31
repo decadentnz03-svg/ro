@@ -1,0 +1,57 @@
+{
+  "public_jax_donor": {
+    "url": "https://github.com/18032010thanh-stack/jaxstory",
+    "commit": "80a4d152e7f34c38513b5b0d8279552b41dc468f",
+    "destination": "repo",
+    "license_notice": "Read original project and asset use restrictions; do not publish derived native rig/checkpoint. Upstream donor only."
+  },
+  "canonical_T1": {
+    "url": "https://raw.githubusercontent.com/decadentnz03-svg/ro/ece786593e9c23d2058b876886e3035637c97817/maps/T1-original/T1-town-houses.blend",
+    "sha256": "67e4d38004c58212c52f0a462712dbf6d6ef028e54e1d714bc166599c0d20f19",
+    "destination": "inputs/T1-original.blend"
+  },
+  "public_CC0_model_inputs": [
+    {
+      "url": "https://static.poly.pizza/51a602a6-76c9-4552-b48d-2950f91126d4.glb",
+      "destination": "inputs/assets/web.glb",
+      "sha256": "01ad3a4d7da42ea769cee7ba6a83b82a5a4459e64de346e33d3d614a77b279a0"
+    },
+    {
+      "url": "https://static.poly.pizza/763a1dfd-89a7-4d91-8363-0f906d1b1ed8.glb",
+      "destination": "inputs/assets/bird_chick.glb",
+      "sha256": "0c1efa265d9ce6ee0c56d7725c942aeceaac2d795742f8bc83a1b7c8bdbf9ce3"
+    },
+    {
+      "url": "https://mint.gg/free-3d-models/download/black-slide-sandals.glb",
+      "destination": "inputs/assets/slide.glb",
+      "sha256": "a17f93272c154eb56da53c81e0df31781fe973504914e18c133871c49fb9284e"
+    }
+  ],
+  "numeric_source_destinations": {
+    "SCENE01-source-camera-recovery-notes.json": "preflight/SCENE01-source-camera-recovery-notes.json",
+    "S002-source-notes.json": "source/S002-source-notes.json",
+    "S003-source-notes.json": "source/S003-source-notes.json",
+    "scene01-source-camera-landmarks.json": "source/scene01-context/scene01-source-camera-landmarks.json",
+    "scene01-source-prop-pixel-track.json": "source/scene01-context/scene01-source-prop-pixel-track.json",
+    "SCENE01-source-bubble-bounds.json": "preflight/SCENE01-source-bubble-bounds.json"
+  },
+  "private_generated_wardrobe_dependency": {
+    "status": "BLOCKED FOR PUBLIC-ONLY EXACT BUILD: private generated CAST-I board used only for two shirt pattern crops, not original reference MP4. Do not publish it, embed it, or claim exact reconstruction without secured authorized runner input.",
+    "input_expected_sha256": "6aa2b2b99640f67ec5de9564d27342c0444f8e297e048eea4f7f65444e882b11",
+    "public_safe_no_media": "No image bytes in this doc. Exact private dependency must be supplied through approved restricted channel if available. Otherwise a fresh non-identical visual compatibility diagnostic must not be mixed with current E."
+  },
+  "actual_candidate_E": {
+    "exact_native_checkpoint_sha256": "9302cc8da1236ad9e74e9a9ce075a5897e7fcc4b604fa8b929784c20ea2f4645",
+    "active_cloud_production": "E full canonical original T1, no cull. Cross-runner output must independently match actual decoded RGB anchor before combining."
+  },
+  "build_order": [
+    "python recovery_scripts/wardrobe.py",
+    "blender -b -t 2 --python-exit-code 7 --python recovery_scripts/build_cast.py",
+    "blender -b preflight/FIRSTWORD-cast-R1.blend -t 2 --python-exit-code 7 --python recovery_scripts/fix_hair_R2.py",
+    "mkdir -p episode/SCENE01-recovery",
+    "blender -b -t 2 --python-exit-code 7 --python recovery_scripts/build_scene1_D.py",
+    "blender -b episode/SCENE01-recovery/FIRSTWORD-SCENE01-native-D.blend -t 2 --python-exit-code 7 --python recovery_scripts/fix_scene_lighting_E.py",
+    "blender -b episode/SCENE01-recovery/FIRSTWORD-SCENE01-native-E.blend -t 2 --python-exit-code 7 --python recovery_scripts/render_scene1.py -- E 0 115 192 251"
+  ],
+  "runtime": "Blender4.3.2, Python PIL+NumPy local wardrobe; runner Mesa/CPU/Blender environment may differ. Build outputs need real runner evidence, no claim pixel equality or final output."
+}
