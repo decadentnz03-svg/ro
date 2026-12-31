@@ -1,0 +1,95 @@
+name: JAX SUPERHERO R5d separate uniform full102 technical fallback
+on:
+  push:
+    branches: [jax/superhero-r5d-uniform-full-scene001]
+    paths:
+      - '.github/workflows/jax-superhero-r5d-uniform-full-scene001.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-superhero-r5d-uniform-full-scene001
+  cancel-in-progress: false
+jobs:
+  full102:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/SUPERHERO/checkpoints/b7bd6dceef9f8a975c5bdb8b88b2b682f0cb7d3d30fc7e5c102e5c85baf3829e'
+      WORKFLOW_FILE: '.github/workflows/jax-superhero-r5d-uniform-full-scene001.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/SUPERHERO-R5d-uniform-full102.json'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify exact authorized current R5d uniform public recipe
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/superhero-r5d-uniform-full-scene001'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "af24cc66a05936734a295c2a3c60153d8fb1b45bbab42721cf498646801aee9a  $DOCS_PATH/manifest.json" | sha256sum -c -
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,re
+          sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          base=Path(os.environ["DOCS_PATH"]);a=json.loads(Path(os.environ["AUTH_PIN"]).read_text())
+          assert a["status"]=="ROOT_AUTHORIZED_SPECIFIC_ONE_RUNNER_R5D_UNIFORM_FULL102_TECHNICAL"
+          assert re.fullmatch(r"[0-9a-f]{64}",a["authorization_basis_sha256"])
+          assert a["workflow_sha256"]==sha(os.environ["WORKFLOW_FILE"])
+          assert a["recipe_manifest_sha256"]==sha(base/"manifest.json")
+          assert a["uniform_adapter_sha256"]==sha(base/"scripts/github_runner_scene001_R5d_uniform_full.py")
+          assert a["uniform_verifier_sha256"]==sha(base/"scripts/verify_R5d_uniform_full.py")
+          assert a["uniform_policy_sha256"]==sha(base/"SH-R5d-uniform-policy.json")
+          assert a["runtime_recipe_sha256"]==sha(base/"SH-R5d-matrix-runtime-setup.txt")
+          assert a["remote_cash_helper_sha256"]==sha(base/"scripts/repair_scene001_R5d_remote_cash_readability.py")
+          assert a["remote_render_world_helper_sha256"]==sha(base/"scripts/render_scene001_R5d_remote_current_exact.py")
+          assert a["official_cloud_release_receipt_sha256"]=="9e529f631e9df7bf74912d5b1acfa5762cc7b676310824ac001fe3dc34393829"
+          assert a["approved_cloud_scene_basis_sha256"]=="a5a4a032c274208a543f2d553d061f7390542544703af1ac3100eb923b78d1f0"
+          assert a["official_cloud_current_native_sha256"]=="cd942f1e81a94bad3b719e9eb65bc9737321e29ac60a64273d352b7aa3b5c2dc"
+          assert a["source_sha256"]=="1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133"
+          assert [a["first"],a["last"],a["standard_runner_count"]]==[0,101,1]
+          assert a["one_fresh_native_only"] is True and a["no_old_or_matrix_shard_pixels"] is True and a["no_historical_stitch"] is True
+          assert a["historical_matrix_run_id"]==52875389891 and a["historical_no_render_diag_run_id"]==52879417544
+          assert a["approved_cloud_numeric_anchor_manifest_sha256"]==sha(base/"matrix-approved-cloud-numeric-anchors.json")=="c03da1e4f2c5237d3b5b97b8c94d63f8128dcd3be25bc94562cb892b3125b125"
+          with open(os.environ["GITHUB_ENV"],"a") as f:
+              for k in ["authorization_basis_sha256","workflow_sha256","uniform_policy_sha256","runtime_recipe_sha256"]:
+                  f.write(k.upper()+"="+a[k]+"\n")
+          PY
+      - name: Prepare verified Blender and pinned public runtime
+        shell: bash
+        run: bash "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt"
+      - name: Build one fresh original native and render actual uniform full102
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/github_runner_scene001_R5d_uniform_full.py" \
+            --docs "$DOCS_PATH" --output "$PWD/derived-video-output" --blender "$RUNNER_TEMP/blender/blender" \
+            --authorization-basis-sha256 "$AUTHORIZATION_BASIS_SHA256" \
+            --workflow-file "$WORKFLOW_FILE" --workflow-sha256 "$WORKFLOW_SHA256" \
+            --runtime-recipe "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt" --runtime-recipe-sha256 "$RUNTIME_RECIPE_SHA256" \
+            --uniform-policy "$DOCS_PATH/SH-R5d-uniform-policy.json" --uniform-policy-sha256 "$UNIFORM_POLICY_SHA256" \
+            --blender-archive "$RUNNER_TEMP/blender.tar.xz" --official-blender-archive-sha256 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6
+      - name: Verify complete actual uniform derived-only media and native proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/verify_R5d_uniform_full.py" \
+            --output "$PWD/derived-video-output" --docs "$DOCS_PATH" --workflow-file "$WORKFLOW_FILE" --auth-hash "$AUTHORIZATION_BASIS_SHA256"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: SUPERHERO-R5d-single-uniform-full102-derived-video
+          path: derived-video-output/
+          if-no-files-found: error
+          retention-days: 3
+# Single fresh runner lineage only. No automatic final source QA or historical stitch.
