@@ -10,12 +10,12 @@ case "$stage" in
   start)
     cd "$RUNNER_TEMP"
     if ! command -v ffmpeg >/dev/null || ! command -v Xvfb >/dev/null; then
-      sudo apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=12 -o Acquire::http::Timeout=12 update -qq || true
-      sudo apt-get install -y --no-install-recommends ffmpeg xvfb xauth
+      sudo timeout 55 apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=12 -o Acquire::http::Timeout=12 update -qq || true
+      sudo apt-get -o Acquire::Retries=2 -o Acquire::https::Timeout=20 -o Acquire::http::Timeout=20 install -y --no-install-recommends ffmpeg xvfb xauth
     fi
     command -v google-chrome
     if ! fc-list | grep -i "NotoSerif-Regular" >/dev/null; then
-      sudo apt-get install -y --no-install-recommends fonts-noto-core || true
+      sudo apt-get -o Acquire::Retries=2 -o Acquire::https::Timeout=20 -o Acquire::http::Timeout=20 install -y --no-install-recommends fonts-noto-core || true
     fi
     node --version
     export LIBGL_ALWAYS_SOFTWARE=1

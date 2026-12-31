@@ -20,12 +20,17 @@ jobs:
           - {part: 7, group: batch1}
           - {part: 8, group: batch1}
           - {part: 9, group: batch1}
+          - {part: 10, group: batch2}
+          - {part: 11, group: batch2}
+          - {part: 12, group: batch2}
+          - {part: 13, group: batch2}
+          - {part: 14, group: batch2}
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
       PART: ${{ matrix.part }}
       GROUP: ${{ matrix.group }}
-      SOURCE_SHA: 2b752f38e06b64234be2879c90af7c45d95b28d50af77a2b0b03b22a2aa99c9f
+      SOURCE_SHA: a6d6377e7dd0d5a1f5e93a4a76354de136bb4158dab0230bca7605185dd8e81d
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,7 +60,7 @@ jobs:
     env:
       PART: master
       GROUP: master
-      SOURCE_SHA: 2b752f38e06b64234be2879c90af7c45d95b28d50af77a2b0b03b22a2aa99c9f
+      SOURCE_SHA: a6d6377e7dd0d5a1f5e93a4a76354de136bb4158dab0230bca7605185dd8e81d
     steps:
       - uses: actions/checkout@v4
         with:
