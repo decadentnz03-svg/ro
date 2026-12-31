@@ -1,0 +1,44 @@
+{
+  "decision": "REJECT forest exclusion; same native output changed actual source region and/or shadows. Optional probe stopped after actual completed evidence, no final full native frames lost. Render all remaining 252 source ordinal same saved E native full map, preserve exact full E anchors.",
+  "native_E_sha256": "9302cc8da1236ad9e74e9a9ce075a5897e7fcc4b604fa8b929784c20ea2f4645",
+  "full_anchor_count": 10,
+  "completed_probe_count": 5,
+  "actual_probe_metrics": [
+    {
+      "ordinal": 115,
+      "exact_RGB_equal": false,
+      "mean_absolute_difference": 0.007370756172839507,
+      "max": 33,
+      "pixels_gt3": 198
+    },
+    {
+      "ordinal": 0,
+      "exact_RGB_equal": false,
+      "mean_absolute_difference": 0.4911882716049383,
+      "max": 35,
+      "pixels_gt3": 11165
+    },
+    {
+      "ordinal": 192,
+      "exact_RGB_equal": false,
+      "mean_absolute_difference": 0.02715792181069959,
+      "max": 99,
+      "pixels_gt3": 588
+    },
+    {
+      "ordinal": 61,
+      "exact_RGB_equal": false,
+      "mean_absolute_difference": 0.0004083076131687243,
+      "max": 2,
+      "pixels_gt3": 0
+    },
+    {
+      "ordinal": 158,
+      "exact_RGB_equal": false,
+      "mean_absolute_difference": 0.1974852109053498,
+      "max": 35,
+      "pixels_gt3": 4505
+    }
+  ],
+  "render_mode": "Full episode view layers, original T1 complete canonical scene 5751 and physical geometry linked in episode. No forest exclusion. 540x960 EEVEE 8 samples, same physical world/shadows and original native Misc, exact CFR60 source, silent."
+}
