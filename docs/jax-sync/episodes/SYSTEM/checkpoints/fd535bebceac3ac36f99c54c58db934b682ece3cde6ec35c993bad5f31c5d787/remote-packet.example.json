@@ -1,0 +1,228 @@
+{
+  "schema": "jax-remote-native/1",
+  "producer_id": "REPLACE_ACTUAL_PRODUCER",
+  "reviewer_ids": {
+    "qa5": "REPLACE_ACTUAL_QA5",
+    "root": "REPLACE_ACTUAL_ROOT"
+  },
+  "scope": {
+    "episode": "SUPERHERO",
+    "scene_id": "REPLACE_ACTUAL_SCENE",
+    "scene_number": 1,
+    "version": "V1",
+    "first": 0,
+    "last": 101,
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "source_time_base": "1/15360",
+    "upstream_commit": "80a4d152e7f34c38513b5b0d8279552b41dc468f",
+    "prior_cloud_native_sha256": [
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "actor_ids": [
+      "REPLACE_ACTUAL_SOURCE_CAST"
+    ],
+    "required_prop_world_fields": [
+      "actual_native_placard_grips",
+      "cash",
+      "piano"
+    ],
+    "required_prior_issue_ids": [
+      "REPLACE_ACTUAL_PREEXISTING_ISSUES"
+    ]
+  },
+  "remote": {
+    "repository": "decadentnz03-svg/ro",
+    "artifact_protocol": "superhero-full/1",
+    "head_sha": "0000000000000000000000000000000000000000",
+    "branch": "jax/superhero-github-full-scene001",
+    "run_id": 0,
+    "run_attempt": 0,
+    "workflow_id": 0,
+    "workflow_path": ".github/workflows/jax-superhero-github-full-scene001.yml",
+    "job_id": 0,
+    "job_name": "render-full102",
+    "artifact_id": 0,
+    "artifact_name": "REPLACE_ACTUAL_ARTIFACT",
+    "artifact": {
+      "path": "actual-artifact.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "fresh_native_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "recipe_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "recipe_manifest_repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/manifest.json",
+    "adapter_repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/scripts/github_runner_scene001_full.py",
+    "job_log": {
+      "path": "actual-job.log",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "pinned_files": [
+      {
+        "repo_path": ".github/workflows/jax-superhero-github-full-scene001.yml",
+        "local": {
+          "path": "public/workflow.yml",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      },
+      {
+        "repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/manifest.json",
+        "local": {
+          "path": "public/manifest.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      },
+      {
+        "repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/scripts/github_runner_scene001_full.py",
+        "local": {
+          "path": "public/scripts/github_runner_scene001_full.py",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      },
+      {
+        "repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/scripts/render_scene001_native.py",
+        "local": {
+          "path": "public/scripts/render_scene001_native.py",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      },
+      {
+        "repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/scripts/rebuild_native_cast.py",
+        "local": {
+          "path": "public/scripts/rebuild_native_cast.py",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      },
+      {
+        "repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/scripts/build_scene001_native.py",
+        "local": {
+          "path": "public/scripts/build_scene001_native.py",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      },
+      {
+        "repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/scripts/repair_scene001_R5c_source_head_yaw.py",
+        "local": {
+          "path": "public/scripts/repair_scene001_R5c_source_head_yaw.py",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      },
+      {
+        "repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/scripts/convert_cash_donor.py",
+        "local": {
+          "path": "public/scripts/convert_cash_donor.py",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      },
+      {
+        "repo_path": "docs/jax-sync/episodes/SUPERHERO/checkpoints/REPLACE/native-build-R5b-proof.json",
+        "local": {
+          "path": "public/native-build-R5b-proof.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "bytes": 0
+        }
+      }
+    ],
+    "required_steps": [
+      "Verify pinned public ordinary docs",
+      "Build one fresh native, render every ordinal f0\u2013101, encode videos",
+      "Verify actual full clock, video and metadata allowlist",
+      "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02"
+    ],
+    "required_log_markers": [
+      "CLEAN REOPEN ALL REQUIRED STEPPED MISC",
+      "ACTUAL SAME GITHUB NATIVE CHUNK",
+      "ACTUAL GITHUB UNIFORM FULL102",
+      "ACTUAL GITHUB FULL102 UNIFORM CANDIDATE"
+    ],
+    "input_checks": [
+      {
+        "name": "actual CC0 raw cash",
+        "expected_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "receipt_path": [
+          "cash_raw_sha256"
+        ]
+      },
+      {
+        "name": "actual converted cash",
+        "expected_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "receipt_path": [
+          "cash_compatible_sha256"
+        ]
+      }
+    ],
+    "layout": {
+      "receipt": "actual-github-full-scene-candidate.json",
+      "frame_manifest": "actual-framehash-manifest.json",
+      "world": "actual-native-world-track.json",
+      "master": "Agent2-SUPERHERO-SCENE001-GITHUB-R5c-lossless.mp4",
+      "preview": "Agent2-SUPERHERO-SCENE001-GITHUB-R5c-CANDIDATE.mp4"
+    }
+  },
+  "private": {
+    "source_video": {
+      "path": "private/source_video.mp4",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "normal_silent_pair": {
+      "path": "private/normal_silent_pair.mp4",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "slow_silent_pair": {
+      "path": "private/slow_silent_pair.mp4",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "source_scene_intent": {
+      "path": "private/source_scene_intent.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "phase_motion_evidence": {
+      "path": "private/phase_motion_evidence.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "cuts_continuity": {
+      "path": "private/cuts_continuity.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "open_issue_register": {
+      "path": "private/open_issue_register.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "recovery_plan": {
+      "path": "private/recovery_plan.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "remote_scope_authorization": {
+      "path": "private/remote_scope_authorization.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    },
+    "slow_factor": "4",
+    "editable_backup": {
+      "status": "not_available_explained",
+      "explanation": "REPLACE ACTUAL RECOVERY STATUS"
+    },
+    "source_context_evidence": {
+      "path": "private/source_context_evidence.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    }
+  },
+  "reviews": []
+}
