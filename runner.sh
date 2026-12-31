@@ -14,11 +14,17 @@ case "$stage" in
       sudo apt-get install -y --no-install-recommends ffmpeg xvfb xauth
     fi
     command -v google-chrome
+    if ! fc-list | grep -qi "NotoSerif-Regular"; then
+      sudo apt-get install -y --no-install-recommends fonts-noto-core || true
+    fi
     node --version
     export LIBGL_ALWAYS_SOFTWARE=1
     echo "Waiting for the sealed production files for $GITHUB_RUN_ID, set $GROUP"
-    for i in $(seq 1 100); do
-      if curl -sLf --max-time 25 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ep02-input-$GITHUB_RUN_ID-$GROUP/scenes.cms" -o sealed.cms; then
+    ref=refs/heads/ep02-input-$GITHUB_RUN_ID-$GROUP
+    git init -q transport
+    for i in $(seq 1 140); do
+      if git -C transport fetch --quiet --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$ref" 2>/dev/null; then
+         git -C transport show FETCH_HEAD:scenes.cms > sealed.cms
          if openssl cms -decrypt -binary -inform DER -in sealed.cms -recip "job-$PART.pem" -inkey render.key -out project.tar.gz 2>/dev/null && echo "$SOURCE_SHA  project.tar.gz" | sha256sum --check; then
            break
          fi

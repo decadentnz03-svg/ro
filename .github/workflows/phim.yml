@@ -1,17 +1,23 @@
-name: Mướp • kiểm tra nhân vật tập hai
+name: Kiểm tra cảnh
 on:
   push:
     branches: ['aura-reel/episode-02']
 permissions:
   contents: read
 jobs:
-  proof:
+  render:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: 0, group: batch0}
+          - {part: 1, group: batch0}
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
+    timeout-minutes: 35
     env:
-      PART: 0
-      GROUP: proof
-      SOURCE_SHA: de70578df1ca0af9536bb252d98afe5db4882a78534cd6129148b4b8890716b7
+      PART: ${{ matrix.part }}
+      GROUP: ${{ matrix.group }}
+      SOURCE_SHA: e3fdd2cbf332ffabcc3647c04569dde9601517bef20f32579b35a36d069bbee9
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,12 +28,15 @@ jobs:
       - run: bash runner.sh keys
       - uses: actions/upload-artifact@v4
         with:
-          name: public-0
-          path: ${{ runner.temp }}/job-0.pem
+          name: public-${{ env.PART }}
+          path: ${{ runner.temp }}/job-${{ env.PART }}.pem
           retention-days: 1
       - run: bash runner.sh start
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: proof
+          name: slice-${{ env.PART }}
           path: output/
           retention-days: 1
+          compression-level: 0
+          if-no-files-found: ignore
