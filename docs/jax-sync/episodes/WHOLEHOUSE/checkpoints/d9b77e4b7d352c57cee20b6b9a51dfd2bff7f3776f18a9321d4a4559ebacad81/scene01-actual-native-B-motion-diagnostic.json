@@ -1,0 +1,34 @@
+{
+  "Dad": {
+    "active_source_physical_ordinals": 300,
+    "native_primary_max_abs_gap_m": 6.993256851384189e-08,
+    "native_primary_max_world_anchor_drift_m": 1.9073486328125e-06,
+    "native_secondary_min_gap_m": -0.000810079080476811,
+    "native_max_frame_world_root_displacement_m": [
+      188,
+      0.1095954030752182
+    ],
+    "native_diagnostic_bad_frames": []
+  },
+  "Jax": {
+    "active_source_physical_ordinals": 66,
+    "native_primary_max_abs_gap_m": 1.0112940100892587e-06,
+    "native_primary_max_world_anchor_drift_m": 7.864199877963372e-06,
+    "native_secondary_min_gap_m": -0.0008537663310984045,
+    "native_max_frame_world_root_displacement_m": [
+      40,
+      0.022116129514606328
+    ],
+    "native_diagnostic_bad_frames": []
+  },
+  "native_early_Dad_held_palm_box_gap_bounds_m": [
+    -0.01799998737467856,
+    -0.017961825241173734
+  ],
+  "native_true_house_palm_support_gap_bounds_m": [
+    -0.011000298480810855,
+    -0.010996433069077938
+  ],
+  "native_cook_handle_gap_max_m": 0.015539504328888282,
+  "status": "Actual B native source motion diagnostics, primary/clearance improvement but temporal source phase continuity actual branch flip fail, no production render."
+}
