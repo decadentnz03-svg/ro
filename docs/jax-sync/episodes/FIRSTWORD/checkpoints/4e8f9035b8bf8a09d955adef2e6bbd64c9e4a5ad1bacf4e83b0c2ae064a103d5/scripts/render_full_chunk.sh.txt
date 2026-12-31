@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# One actual native process per fair-lock turn. Recovered instrumentation, same E render settings.
+set -u
+cd "$(dirname "$0")/.."
+N="$1"; shift
+[ "$#" -ge 1 ] && [ "$#" -le 8 ] || exit 2
+export N
+Q="episode/SCENE01-recovery/E-full-chunk$N-queue.txt"
+[ ! -e "$Q" ] || exit 4
+date -u +%FT%TZ > "$Q"
+flock -w 1800 ../jax-blender-heavy.lock bash -c '
+ P=episode/SCENE01-recovery
+ f="$P/E-full-chunk$N"; [ ! -e "$f-timing.txt" ] && [ ! -e "$f.log" ] || exit 3
+ mem=$(awk "/MemAvailable/{print \$2}" /proc/meminfo)
+ printf "precheck_available_kB=%s\n" "$mem" > "$f-memory.log"
+ if [ "$mem" -lt 6000000 ]; then echo "Deferred memory precheck"; exit 75; fi
+ date -u +%FT%TZ > "$f-timing.txt"
+ blender -b "$P/FIRSTWORD-SCENE01-native-E.blend" -t 2 --python-exit-code 7 --python recovery_scripts/render_scene1.py -- E "$@" > "$f.log" 2>&1 & B=$!
+ (while kill -0 "$B" 2>/dev/null; do printf "%s " "$(date -u +%FT%TZ)"; awk "/VmRSS|VmHWM/{printf \"%s%s%s \",\$1,\$2,\$3}" "/proc/$B/status" 2>/dev/null; awk "/MemAvailable/{printf \"host_mem_available_kB=%s\\n\",\$2}" /proc/meminfo; sleep 2; done) >> "$f-memory.log" & M=$!
+ wait "$B"; rc=$?
+ kill "$M" 2>/dev/null || true; wait "$M" 2>/dev/null || true
+ date -u +%FT%TZ >> "$f-timing.txt"
+ exit $rc
+' runner "$@"
+rc=$?
+tail -12 "episode/SCENE01-recovery/E-full-chunk$N.log" 2>/dev/null || true
+cat "episode/SCENE01-recovery/E-full-chunk$N-timing.txt" 2>/dev/null || true
+tail -3 "episode/SCENE01-recovery/E-full-chunk$N-memory.log" 2>/dev/null || true
+exit "$rc"
