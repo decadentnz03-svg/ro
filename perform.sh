@@ -1,13 +1,14 @@
 set -euo pipefail
 cd "$RUNNER_TEMP/work/engine"
 dir=$GITHUB_WORKSPACE/output
-if [ "$PART" != master ]; then
+if [ ! -s "$GITHUB_WORKSPACE/cuts/part6.mp4" ];then
+  PART=6
   first=$((4 * PART))
   end=$((first + 4))
   S=1 node render.mjs video "out/scene.mp4" 1 "$first" "$end"
   ffmpeg -v error -i out/scene.mp4 -c:v libx264 -crf 17 -preset medium -maxrate 10M -bufsize 15M -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -an "$dir/part$PART.mp4"
   test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "$dir/part$PART.mp4")" = 96
-  exit
+  mv "$dir/part6.mp4" "$GITHUB_WORKSPACE/cuts/"
 fi
 mkdir -p "$dir/qa"
 for i in $(seq 0 14);do echo "file '$GITHUB_WORKSPACE/cuts/part$i.mp4'";done > out/list.txt
