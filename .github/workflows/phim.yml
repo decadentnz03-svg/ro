@@ -1,0 +1,33 @@
+name: Mướp • kiểm tra nhân vật tập hai
+on:
+  push:
+    branches: ['aura-reel/episode-02']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      PART: 0
+      GROUP: proof
+      SOURCE_SHA: de70578df1ca0af9536bb252d98afe5db4882a78534cd6129148b4b8890716b7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: bash runner.sh keys
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-0
+          path: ${{ runner.temp }}/job-0.pem
+          retention-days: 1
+      - run: bash runner.sh start
+      - uses: actions/upload-artifact@v4
+        with:
+          name: proof
+          path: output/
+          retention-days: 1
