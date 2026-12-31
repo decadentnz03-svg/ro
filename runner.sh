@@ -10,17 +10,17 @@ case "$stage" in
   start)
     cd "$RUNNER_TEMP"
     if ! command -v ffmpeg >/dev/null || ! command -v Xvfb >/dev/null; then
-      sudo apt-get update -qq
+      sudo apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=12 -o Acquire::http::Timeout=12 update -qq || true
       sudo apt-get install -y --no-install-recommends ffmpeg xvfb xauth
     fi
     command -v google-chrome
-    if ! fc-list | grep -qi "NotoSerif-Regular"; then
+    if ! fc-list | grep -i "NotoSerif-Regular" >/dev/null; then
       sudo apt-get install -y --no-install-recommends fonts-noto-core || true
     fi
     node --version
     export LIBGL_ALWAYS_SOFTWARE=1
     echo "Waiting for the sealed production files for $GITHUB_RUN_ID, set $GROUP"
-    ref=refs/heads/ep02-input-$GITHUB_RUN_ID-$GROUP
+    ref=refs/heads/xe-input-$GITHUB_RUN_ID-$GROUP
     git init -q transport
     for i in $(seq 1 140); do
       if git -C transport fetch --quiet --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$ref" 2>/dev/null; then
@@ -43,7 +43,7 @@ export LIBGL_ALWAYS_SOFTWARE=1 LP_NUM_THREADS=4
 exec google-chrome "${@/--use-angle=vulkan/--use-angle=gl}" --use-gl=angle --ozone-platform=x11 --disable-dev-shm-usage --enable-webgl --disable-software-rasterizer
 BROWSER
     chmod +x browser.sh
-    export SHELL_EXE=$PWD/browser.sh M=./bao.js LEN=60 J=1 Q=.03 GPU=1
+    export SHELL_EXE=$PWD/browser.sh M=./chase.js LEN=60 J=1 Q=.03 GPU=1
     cd "$GITHUB_WORKSPACE"
     mkdir -p output
     xvfb-run -a -s "-screen 0 1280x960x24 -nolisten tcp" bash "$GITHUB_WORKSPACE/perform.sh"
