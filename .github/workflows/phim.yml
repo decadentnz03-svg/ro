@@ -17,7 +17,7 @@ jobs:
     env:
       PART: ${{ matrix.part }}
       GROUP: ${{ matrix.group }}
-      SOURCE_SHA: e3fdd2cbf332ffabcc3647c04569dde9601517bef20f32579b35a36d069bbee9
+      SOURCE_SHA: 98d52016ae40d5032bd5cb9594e3dd137444e64127dfdebaaed119b557ec3b91
     steps:
       - uses: actions/checkout@v4
         with:
