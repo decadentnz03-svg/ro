@@ -1,0 +1,292 @@
+{
+  "status": "Actual single bounded reduced crossover numerical solution A failed, B achieved physical numerical target and positive convex separation but rejected strict floating caps by microns. Exact already-computed A/B reproduced nfev220+220 and all numeric metrics/cost differences zero; parent allowed direct native physical evaluation of SAME B only, not a new solve. Actual direct native verifier queued, no save/render/PASS. Original F4b baseline242/369 actual.",
+  "actual_source_baseline_native_sha256": "5534e63d86b7a97aa4da412e20a7c301f0239c9ee2d30f6b99251099b8900b99",
+  "actual_readonly_geometry_sha256_only": "e86e115905ce511979f7e7095093e98b3c9689cdc26c8d27e797e83e11714dec",
+  "actual_source_geometry_metadata_sha256_only": "d2d099b8dccabd9e3c3e5c4b3b1d6774f0b0ed144610221d17d2e6e098ca820b",
+  "actual_source_geometry_original_overlap_pair_counts": [
+    {
+      "ordinal": 30,
+      "count": 11
+    },
+    {
+      "ordinal": 31,
+      "count": 12
+    },
+    {
+      "ordinal": 32,
+      "count": 12
+    },
+    {
+      "ordinal": 33,
+      "count": 12
+    },
+    {
+      "ordinal": 34,
+      "count": 12
+    },
+    {
+      "ordinal": 35,
+      "count": 16
+    },
+    {
+      "ordinal": 36,
+      "count": 16
+    },
+    {
+      "ordinal": 37,
+      "count": 18
+    },
+    {
+      "ordinal": 38,
+      "count": 22
+    },
+    {
+      "ordinal": 39,
+      "count": 26
+    },
+    {
+      "ordinal": 40,
+      "count": 26
+    },
+    {
+      "ordinal": 41,
+      "count": 30
+    },
+    {
+      "ordinal": 42,
+      "count": 28
+    },
+    {
+      "ordinal": 43,
+      "count": 26
+    },
+    {
+      "ordinal": 44,
+      "count": 26
+    },
+    {
+      "ordinal": 45,
+      "count": 26
+    },
+    {
+      "ordinal": 46,
+      "count": 28
+    },
+    {
+      "ordinal": 47,
+      "count": 28
+    },
+    {
+      "ordinal": 48,
+      "count": 24
+    },
+    {
+      "ordinal": 49,
+      "count": 18
+    },
+    {
+      "ordinal": 50,
+      "count": 18
+    },
+    {
+      "ordinal": 51,
+      "count": 18
+    },
+    {
+      "ordinal": 52,
+      "count": 18
+    },
+    {
+      "ordinal": 53,
+      "count": 18
+    },
+    {
+      "ordinal": 54,
+      "count": 18
+    },
+    {
+      "ordinal": 55,
+      "count": 18
+    }
+  ],
+  "actual_bounded_solver_result_sha256_only": "b53b2f7adb62f73a9ec0fc66e079e11ec40c1c9fd8c843f70634668161738e8a",
+  "actual_stage_metrics": [
+    {
+      "stage": "A",
+      "actual_numerical_evaluations": 220,
+      "actual_cost": 1601.3412320529876,
+      "actual_runtime_elapsed_seconds": 13.788772891999542,
+      "actual_metrics": {
+        "period": "source31\u201354 with exact30/55 guards",
+        "actual_numerical_stage": "A",
+        "min_convex_separating_plane_gap_m": -0.0004647832976942823,
+        "min_predicted_true_secondary_gap_m_f31_54": 0.000680536372462015,
+        "min_predicted_secondary_gap_m_f33_48": 0.009730347543675744,
+        "max_predicted_secondary_gap_m": 0.02738286637113574,
+        "maximum_gap_upper_bound_violation_m": 0.0,
+        "max_required_gap_shortfall_m": 0.0026196524563242563,
+        "max_secondary_displacement_m": 0.27662578712205765,
+        "max_secondary_native_joint_delta_deg": 32.64757215919196,
+        "max_secondary_actual_per_frame_world_step_m": 0.09217196373308882,
+        "max_secondary_native_quat_step_deg": 16.011422341716997,
+        "max_screen_delta_x": 0.06447769565526307,
+        "max_screen_delta_y": 0.023115841392428504,
+        "max_path_bound_violation_m": 0.0,
+        "max_original_primary_anchor_drift_m": 7.763034069411561e-06,
+        "max_primary_abs_true_gap_m": 1.2407054066354561e-06,
+        "max_extra_root_lateral_m": 0.0,
+        "max_extra_root_vertical_m": 0.0,
+        "max_extra_root_yaw_deg": 0.0,
+        "max_actual_root_world_step_m": 0.022116129514606328,
+        "max_body_screen_source_halfres_px": 0.0,
+        "max_palm_predicted_gap_m": -0.0059558644487327506,
+        "min_palm_predicted_gap_m": -0.006044079323000329,
+        "max_palm_outside_footprint_m": 0.0,
+        "max_primary_leg_delta_deg": 0.0,
+        "max_early_pose_delta_deg_f31_32": 1.75296628730564
+      },
+      "numerical_constraints_feasible": false
+    },
+    {
+      "stage": "B",
+      "actual_numerical_evaluations": 220,
+      "actual_cost": 46.725233686041,
+      "actual_runtime_elapsed_seconds": 62.815692354999555,
+      "actual_metrics": {
+        "period": "source31\u201354 with exact30/55 guards",
+        "actual_numerical_stage": "B",
+        "min_convex_separating_plane_gap_m": 0.0002469270890728126,
+        "min_predicted_true_secondary_gap_m_f31_54": 0.00129636929546606,
+        "min_predicted_secondary_gap_m_f33_48": 0.012345274388327887,
+        "max_predicted_secondary_gap_m": 0.027371612238365706,
+        "maximum_gap_upper_bound_violation_m": 0.0,
+        "max_required_gap_shortfall_m": 4.725611672112828e-06,
+        "max_secondary_displacement_m": 0.27500321294995256,
+        "max_secondary_native_joint_delta_deg": 33.46446053366677,
+        "max_secondary_actual_per_frame_world_step_m": 0.09200010546615889,
+        "max_secondary_native_quat_step_deg": 15.41220293738514,
+        "max_screen_delta_x": 0.06300314619259861,
+        "max_screen_delta_y": 0.024008697902699105,
+        "max_path_bound_violation_m": 0.0,
+        "max_original_primary_anchor_drift_m": 7.713266296383042e-08,
+        "max_primary_abs_true_gap_m": 2.9032170110188105e-06,
+        "max_extra_root_lateral_m": 0.004231355199564613,
+        "max_extra_root_vertical_m": 0.0006725523661684443,
+        "max_extra_root_yaw_deg": 0.46947195421574434,
+        "max_actual_root_world_step_m": 0.022227412692828886,
+        "max_body_screen_source_halfres_px": 0.6984137988202823,
+        "max_palm_predicted_gap_m": -0.005735976199521264,
+        "min_palm_predicted_gap_m": -0.006716512479879144,
+        "max_palm_outside_footprint_m": 0.0,
+        "max_primary_leg_delta_deg": 1.9657540322439009,
+        "max_early_pose_delta_deg_f31_32": 1.5794244083099391
+      },
+      "numerical_constraints_feasible": false
+    }
+  ],
+  "actual_same_existing_B_replay_sha256_only": "9004b3861252cbdd76bd1fa9164f4b4c30fae9dbfa40ef4e0334a8d320ca4344",
+  "actual_replay_metric_differences": [
+    {
+      "stage": "A",
+      "nfev": 220,
+      "metric_absolute_differences": {
+        "min_convex_separating_plane_gap_m": 0.0,
+        "min_predicted_true_secondary_gap_m_f31_54": 0.0,
+        "min_predicted_secondary_gap_m_f33_48": 0.0,
+        "max_predicted_secondary_gap_m": 0.0,
+        "maximum_gap_upper_bound_violation_m": 0.0,
+        "max_required_gap_shortfall_m": 0.0,
+        "max_secondary_displacement_m": 0.0,
+        "max_secondary_native_joint_delta_deg": 0.0,
+        "max_secondary_actual_per_frame_world_step_m": 0.0,
+        "max_secondary_native_quat_step_deg": 0.0,
+        "max_screen_delta_x": 0.0,
+        "max_screen_delta_y": 0.0,
+        "max_path_bound_violation_m": 0.0,
+        "max_original_primary_anchor_drift_m": 0.0,
+        "max_primary_abs_true_gap_m": 0.0,
+        "max_extra_root_lateral_m": 0.0,
+        "max_extra_root_vertical_m": 0.0,
+        "max_extra_root_yaw_deg": 0.0,
+        "max_actual_root_world_step_m": 0.0,
+        "max_body_screen_source_halfres_px": 0.0,
+        "max_palm_predicted_gap_m": 0.0,
+        "min_palm_predicted_gap_m": 0.0,
+        "max_palm_outside_footprint_m": 0.0,
+        "max_primary_leg_delta_deg": 0.0,
+        "max_early_pose_delta_deg_f31_32": 0.0
+      },
+      "actual_objective_cost_abs_difference": 0.0
+    },
+    {
+      "stage": "B",
+      "nfev": 220,
+      "metric_absolute_differences": {
+        "min_convex_separating_plane_gap_m": 0.0,
+        "min_predicted_true_secondary_gap_m_f31_54": 0.0,
+        "min_predicted_secondary_gap_m_f33_48": 0.0,
+        "max_predicted_secondary_gap_m": 0.0,
+        "maximum_gap_upper_bound_violation_m": 0.0,
+        "max_required_gap_shortfall_m": 0.0,
+        "max_secondary_displacement_m": 0.0,
+        "max_secondary_native_joint_delta_deg": 0.0,
+        "max_secondary_actual_per_frame_world_step_m": 0.0,
+        "max_secondary_native_quat_step_deg": 0.0,
+        "max_screen_delta_x": 0.0,
+        "max_screen_delta_y": 0.0,
+        "max_path_bound_violation_m": 0.0,
+        "max_original_primary_anchor_drift_m": 0.0,
+        "max_primary_abs_true_gap_m": 0.0,
+        "max_extra_root_lateral_m": 0.0,
+        "max_extra_root_vertical_m": 0.0,
+        "max_extra_root_yaw_deg": 0.0,
+        "max_actual_root_world_step_m": 0.0,
+        "max_body_screen_source_halfres_px": 0.0,
+        "max_palm_predicted_gap_m": 0.0,
+        "min_palm_predicted_gap_m": 0.0,
+        "max_palm_outside_footprint_m": 0.0,
+        "max_primary_leg_delta_deg": 0.0,
+        "max_early_pose_delta_deg_f31_32": 0.0
+      },
+      "actual_objective_cost_abs_difference": 0.0
+    }
+  ],
+  "actual_B_numeric_metrics": {
+    "period": "source31\u201354 with exact30/55 guards",
+    "actual_numerical_stage": "B",
+    "min_convex_separating_plane_gap_m": 0.0002469270890728126,
+    "min_predicted_true_secondary_gap_m_f31_54": 0.00129636929546606,
+    "min_predicted_secondary_gap_m_f33_48": 0.012345274388327887,
+    "max_predicted_secondary_gap_m": 0.027371612238365706,
+    "maximum_gap_upper_bound_violation_m": 0.0,
+    "max_required_gap_shortfall_m": 4.725611672112828e-06,
+    "max_secondary_displacement_m": 0.27500321294995256,
+    "max_secondary_native_joint_delta_deg": 33.46446053366677,
+    "max_secondary_actual_per_frame_world_step_m": 0.09200010546615889,
+    "max_secondary_native_quat_step_deg": 15.41220293738514,
+    "max_screen_delta_x": 0.06300314619259861,
+    "max_screen_delta_y": 0.024008697902699105,
+    "max_path_bound_violation_m": 0.0,
+    "max_original_primary_anchor_drift_m": 7.713266296383042e-08,
+    "max_primary_abs_true_gap_m": 2.9032170110188105e-06,
+    "max_extra_root_lateral_m": 0.004231355199564613,
+    "max_extra_root_vertical_m": 0.0006725523661684443,
+    "max_extra_root_yaw_deg": 0.46947195421574434,
+    "max_actual_root_world_step_m": 0.022227412692828886,
+    "max_body_screen_source_halfres_px": 0.6984137988202823,
+    "max_palm_predicted_gap_m": -0.005735976199521264,
+    "min_palm_predicted_gap_m": -0.006716512479879144,
+    "max_palm_outside_footprint_m": 0.0,
+    "max_primary_leg_delta_deg": 1.9657540322439009,
+    "max_early_pose_delta_deg_f31_32": 1.5794244083099391
+  },
+  "actual_direct_tolerance_only_with_physical_unchanged": {
+    "secondary_displacement_m": 0.27501,
+    "world_step_m": 0.09201,
+    "screen_dx": 0.0631
+  },
+  "actual_F6_candidate_native_saved_or_rendered": false,
+  "actual_baseline_render_frames_ready": 242,
+  "actual_semantic_expected_frames": 369,
+  "actual_source_raw_geometry_numeric_candidate_private_not_published": true
+}
