@@ -1,0 +1,131 @@
+{
+  "actual_anchors": {
+    "00": {
+      "bytes": 614765,
+      "decoded_rgb_sha256": "40485efe7b8bd8180f94719f260855de7171e6e9c6a26bfd292ac0e7e8173b67",
+      "file": "preview_00000100.png",
+      "sha256": "048a4b6b3415daa65a76d70807a7483d5fee8e86c0e73dbf7d37527a358adb2c"
+    },
+    "01": {
+      "bytes": 614765,
+      "decoded_rgb_sha256": "40485efe7b8bd8180f94719f260855de7171e6e9c6a26bfd292ac0e7e8173b67",
+      "file": "preview_00000100.png",
+      "sha256": "93e6b5c94b15dbdf64f60f4b65e1b8647ebc84bad7e82bc24bc98c158fc7cbc7"
+    },
+    "02": {
+      "bytes": 614804,
+      "decoded_rgb_sha256": "27a4a30b438b3feb930cb8528c95620491090c3e194e775557b7df7e880e3321",
+      "file": "preview_00000100.png",
+      "sha256": "258b92752f6a8be85d7296a03a170304797c0d6d09f306fc1b478b266421b913"
+    },
+    "03": {
+      "bytes": 614765,
+      "decoded_rgb_sha256": "40485efe7b8bd8180f94719f260855de7171e6e9c6a26bfd292ac0e7e8173b67",
+      "file": "preview_00000100.png",
+      "sha256": "030035f9a8015357364e7c925f5af1586dec9c2bdc3f41fa43082ab05ba23a51"
+    }
+  },
+  "all_pair_metrics": [
+    {
+      "changed_fraction": 0.0,
+      "changed_pixels": 0,
+      "max_channel_delta": 0,
+      "shards": [
+        "00",
+        "01"
+      ]
+    },
+    {
+      "changed_fraction": 0.005229552469135802,
+      "changed_pixels": 2711,
+      "max_channel_delta": 1,
+      "shards": [
+        "00",
+        "02"
+      ]
+    },
+    {
+      "changed_fraction": 0.0,
+      "changed_pixels": 0,
+      "max_channel_delta": 0,
+      "shards": [
+        "00",
+        "03"
+      ]
+    },
+    {
+      "changed_fraction": 0.005229552469135802,
+      "changed_pixels": 2711,
+      "max_channel_delta": 1,
+      "shards": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "changed_fraction": 0.0,
+      "changed_pixels": 0,
+      "max_channel_delta": 0,
+      "shards": [
+        "01",
+        "03"
+      ]
+    },
+    {
+      "changed_fraction": 0.005229552469135802,
+      "changed_pixels": 2711,
+      "max_channel_delta": 1,
+      "shards": [
+        "02",
+        "03"
+      ]
+    }
+  ],
+  "exact_historical_run_only_recovery_anchor_ok": true,
+  "native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+  "original_bounded_review_only_common_rgb_ok": false,
+  "original_provider_run": 53163753529,
+  "output_ordinal": 100,
+  "root_authorized_scope": {
+    "F": 200,
+    "PTS": 51200,
+    "n": 100,
+    "observed_differing_pixels": 2711,
+    "observed_differing_shard": "02",
+    "observed_identical_shards": [
+      "00",
+      "01",
+      "03"
+    ],
+    "observed_total_pixels": 518400,
+    "original_bounded_0_001_expected": false,
+    "original_strict_expected": false,
+    "run_only_root_authorized_fraction": 0.006,
+    "run_only_root_authorized_max_channel": 1,
+    "scope": "Root/A5 exact observed pair differences visually immaterial; no generic policy change; original strict and original bounded gate failures retained. All original core PNGs remain exactly assigned, n100 from 02; no Blender render.",
+    "time_base": "1/15360"
+  },
+  "schema": 1,
+  "scope": "Historical exact review recovery only. Strict/common old 0.1% FAIL preserved, no production lock or generalized policy change; all original core PNGs remain unchanged.",
+  "source_boundary_review": {
+    "A4_and_A5_independent_review": "All source boundary continuity normal; same source camera names. No material cut inconsistency from renderer.",
+    "producer_viewed_actual": true,
+    "source_seams": [
+      [
+        34,
+        35
+      ],
+      [
+        69,
+        70
+      ],
+      [
+        104,
+        105
+      ]
+    ]
+  },
+  "source_ordinal": 200,
+  "source_pts": 51200,
+  "strict_common_rgb_ok": false
+}
