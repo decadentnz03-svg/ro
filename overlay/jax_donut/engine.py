@@ -41,6 +41,7 @@ uniform float kind;
 // Opt-in school and stage lighting. Zero preserves the standard material.
 uniform float cinematic;
 uniform float shot;
+uniform bool jaxCostume;
 out vec4 f;
 void main(){
  vec3 n=normalize(N),v=normalize(eye-P),l=normalize(vec3(-.52,.9,.53));
@@ -127,14 +128,24 @@ void main(){
   float key=max(dot(n,normalize(vec3(-.84,.52,.52))),0.)*(.21+.79*shade);
   float fill=shot==0.?.56:shot==1.?.64:pivot?.21:reverse?.26:shot==5.?.32:shot==9.?.12:.25;
   vec3 warm=court?vec3(1.,.68,.22):vec3(1.,.91,.77);
-  float strength=reverse?2.95:court?1.72:pivot?1.48:.68;
+  float strength=reverse?(jaxCostume?.78:1.82):court?1.72:pivot?1.48:.68;
   float nearGate=1.-smoothstep(2.,12.,P.z);
   float spill=wrap*distanceGain*strength;
   vec3 base=vec3(fill,fill,fill+.054)+vec3(.54,.48,.41)*key*(pivot?.28:1.);
   base+=skin*vec3(.30,.26,.20)+vec3(.08)*max(n.y,0.);
   rgb=c*(base+warm*spill)*contact;
   float rimGain=court?1.38:pivot?1.22:.39;
-  rgb+=warm*edge*(.34+wrap)*distanceGain*rimGain;
+  float rimLight=edge*(.34+wrap)*distanceGain*rimGain;
+  rgb+=warm*rimLight*(reverse && jaxCostume?.46:1.);
+  if(court && jaxCostume && !reverse){
+    // The broad door catches shoulder tops and outside sleeve planes.
+    // Facing planes keep the blue material under softer fill.
+    float sleeve= smoothstep(.22,.83,max(abs(n.x)*.78,max(n.y,0.)));
+    float shoulder=smoothstep(4.6,6.4,P.y);
+    float wrapLight=max(0.,(dot(n,inc)+.42)/1.42);
+    float highlight=shoulder*distanceGain*(.72*sleeve*wrapLight+.83*edge);
+    rgb=mix(rgb,vec3(1.,.96,.79),clamp(highlight,0.,.78));
+  }
   rgb+=warm*(.17*h*shade+.24*pow(wrap,6.)*distanceGain);
   // Cool return on the blue fabric, strongest during the board turn.
   if(c.b>c.r+.15 && c.b>c.g+.10 && kind!=3.){
@@ -147,12 +158,22 @@ void main(){
    rgb+=vec3(1.,.52,.07)*kicker*(.24+.43*skin);
    rgb.b*=1.-.26*skin;
    rgb.g*=1.-.07*skin;
-   // Saturated warm reflection on the runner and underside of sleeves.
-   rgb+=vec3(.18,.038,.013)*max(-n.y,0.)*smoothstep(0.,1.,P.y);
-   if(P.y<2.15 && abs(P.x)<3.71 && n.y>.9)
-    rgb+=vec3(.30,.066,.012)*(.35+.65*shade);
-   if(reverse)rgb+=warm*nearGate*(.08+.78*wrap)*smoothstep(1.2,4.,P.y);
-   if(shot==9.){rgb*=.56+.57*nearGate; if(P.y<2.15 && abs(P.x)<3.71 && n.y>.9)rgb+=vec3(.48,.051,.009);}
+   rgb+=vec3(.13,.025,.011)*max(-n.y,0.)*smoothstep(0.,1.,P.y);
+   bool runner=c.r>.50 && c.g<c.r*.36 && n.y>.9 && P.y<2.15 && abs(P.x)<3.71;
+   if(reverse && !jaxCostume)
+    rgb+=warm*nearGate*(.04+.32*wrap)*smoothstep(1.2,4.,P.y);
+   if(shot==9.)rgb*=.56+.57*nearGate;
+   if(runner){
+    // Broad warm spill on red cloth with less green and a soft highlight.
+    float clothLight=(.66+.30*shade)*(.85+.22*distanceGain);
+    if(shot==9.)clothLight*=.54+.28*nearGate;
+    rgb=vec3(.79,.10,.12)*clothLight+vec3(.105,.028,.024)*distanceGain;
+   }
+   if(reverse && jaxCostume){
+    // Roll off the intense near-door exposure on Jax's jacket and trousers.
+    float peak=max(max(rgb.r,rgb.g),rgb.b);
+    if(peak>.67)rgb*=(.67+.22*(1.-exp(-(peak-.67)/.22)))/peak;
+   }
   }
  }
  f=vec4(rgb,1);
@@ -217,9 +238,9 @@ def render():
   if cast:mod.write(m);va[1].render()
  fbo.use();fbo.clear(.77,.85,.97)
  shadow.use(1);prog['vp'].write(VP.T.tobytes());prog['eye'].value=tuple(eye)
- mod=prog['model'];col=prog['col'];kind=prog['kind'];prev=None
+ mod=prog['model'];col=prog['col'];kind=prog['kind'];costume=prog['jaxCostume'];prev=None
  for va,m,c,t,k,cast in queue:
-  if t!=prev:texs[t].use(0);prev=t
+  if t!=prev:texs[t].use(0);costume.value=t=='hoodie';prev=t
   mod.write(m);col.value=c;kind.value=k;va[0].render()
  queue.clear()
  return np.frombuffer(fbo.read(components=3,alignment=1),np.uint8).reshape(H,W,3)[::-1].copy()

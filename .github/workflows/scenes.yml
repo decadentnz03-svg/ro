@@ -1,7 +1,7 @@
 name: EP11 gold lighting - 11 stills only
 on:
   push:
-    branches: [review/ep11-gold-11]
+    branches: [review/ep11-gold-r2]
 permissions:
   contents: read
 jobs:
@@ -43,7 +43,7 @@ jobs:
         run: ../.venv/bin/python -u ../studio/gold_review.py
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
-          name: EP11-Gold-11
+          name: EP11-Gold-11-R2
           path: project/stills/*.png
           if-no-files-found: error
           compression-level: 0

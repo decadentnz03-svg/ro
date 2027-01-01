@@ -64,10 +64,6 @@ def photograph(f, render):
         # The exposure peaks on the cut, then resolves to the crown.
         flare = .72*(t(f,52,54)-t(f,54,62))
         frame += (np.array([255,247,221],dtype='f')-frame)*flare
-    if shot == 4:
-        # Let light wash over the near shoulders without lifting the distant audience.
-        y = np.linspace(0,1,height,dtype='f')[:,None,None]
-        frame += np.array([34,20,6],dtype='f') * np.clip((y-.44)*3,0,1)
     return np.clip(frame,0,255).astype('uint8')
 
 from pathlib import Path
@@ -135,7 +131,8 @@ def print_grade(rgb,f):
     level=out[:,:,0]*.299+out[:,:,1]*.587+out[:,:,2]*.114
     mid=np.clip((level-32)/91,0,1)*np.clip((251-level)/48,0,1)
     warm=np.clip((r-b+14)/38,0,1)*np.clip((r-g+12)/16,0,1)
-    amber=strength*mid*warm
+    red_surface=np.clip((r-g-27)/48,0,1)*np.clip((r-b-24)/42,0,1)
+    amber=strength*mid*warm*(1-red_surface)
     out+=amber[:,:,None]*np.array([29.,-3.,-48.],dtype='f')
     # Protect the blue of the hoodie and the reds of the carpet separately.
     sat=np.clip((chroma-14)/62,0,1)*mid
@@ -143,4 +140,11 @@ def print_grade(rgb,f):
     if shot>=3:
         core=np.clip((level-213)/39,0,1)*np.clip((r-b+20)/30,0,1)
         out+=(np.array([255.,251.,234.],dtype='f')-out)*(.74*core)[:,:,None]
+    if shot>=3:
+        # Preserve red through the luminance remap and keep blue fabric
+        # contrasted in the reverse shot even where the door lifts exposure.
+        out+=(source-out)*(.58*red_surface)[:,:,None]
+    if shot==4:
+        blue_surface=np.clip((b-r-14)/55,0,1)*np.clip((b-g-10)/50,0,1)
+        out+=(source-out)*(.76*blue_surface)[:,:,None]
     return np.clip(out,0,255).astype('uint8')
