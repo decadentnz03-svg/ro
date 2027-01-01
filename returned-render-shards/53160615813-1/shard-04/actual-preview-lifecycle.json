@@ -1,0 +1,2916 @@
+{
+  "schema": 1,
+  "purpose": "actual_full_scene_540p_review_only_not_v11_lock",
+  "native_sha256": "1d7a9f7e27979b960b299a7184adffe44deb3d876203658c9654e4f023f89ec2",
+  "stock_snapshot_sha256": "d007aaacadc3d714a97d6a41d7be89ef138cf5f2678bdb0be65c439dc201b375",
+  "stock_job_sha256": "7c56a01e4e9064a027750330aba26ec7d0b120275a8140765a09e05eb63db335",
+  "runtime_sha256": "b720aaa17a802a1ab4580bd284ef9838d22374a3c1b306c6055b6bf53d01d93e",
+  "binding_sha256": "9333c8f2f8a49bcc5a6fd1091b62a004e56a8d28ded14d9ddf4e1a684efd68ae",
+  "frames": {
+    "0": {
+      "ordinal": 0,
+      "blender_frame": 1,
+      "source_ordinal": 0,
+      "source_pts": 0,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 1,
+        "camera": "CAM01_narrator",
+        "type": "PERSP",
+        "position": [
+          5.199999809265137,
+          -10.329998970031738,
+          2.5299999713897705
+        ],
+        "forward": [
+          0.536683201789856,
+          0.8424803018569946,
+          0.04688408970832825
+        ],
+        "up": [
+          -0.025189638137817383,
+          -0.03954235464334488,
+          0.998900294303894
+        ],
+        "lens": 25.5,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 1,
+        "camera": "CAM01_narrator",
+        "type": "PERSP",
+        "position": [
+          5.199999809265137,
+          -10.329998970031738,
+          2.5299999713897705
+        ],
+        "forward": [
+          0.536683201789856,
+          0.8424803018569946,
+          0.04688408970832825
+        ],
+        "up": [
+          -0.025189638137817383,
+          -0.03954235464334488,
+          0.998900294303894
+        ],
+        "lens": 25.5,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 1,
+        "camera": "CAM01_narrator",
+        "type": "PERSP",
+        "position": [
+          5.199999809265137,
+          -10.329998970031738,
+          2.5299999713897705
+        ],
+        "forward": [
+          0.536683201789856,
+          0.8424803018569946,
+          0.04688408970832825
+        ],
+        "up": [
+          -0.025189638137817383,
+          -0.03954235464334488,
+          0.998900294303894
+        ],
+        "lens": 25.5,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 1,
+        "camera": "CAM01_narrator",
+        "type": "PERSP",
+        "position": [
+          5.199999809265137,
+          -10.329998970031738,
+          2.5299999713897705
+        ],
+        "forward": [
+          0.536683201789856,
+          0.8424803018569946,
+          0.04688408970832825
+        ],
+        "up": [
+          -0.025189638137817383,
+          -0.03954235464334488,
+          0.998900294303894
+        ],
+        "lens": 25.5,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000000.png",
+      "file_sha256": "9d9d482f5d995892fcad8ded1431ff16a37a215eb3227a71e2cb56c9d85d937a",
+      "bytes": 522620
+    },
+    "63": {
+      "ordinal": 63,
+      "blender_frame": 64,
+      "source_ordinal": 126,
+      "source_pts": 32256,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 64,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.6938201189041138,
+          65.07552337646484,
+          5.385651111602783
+        ],
+        "forward": [
+          -0.010157898999750614,
+          0.8167998790740967,
+          -0.5768316388130188
+        ],
+        "up": [
+          -0.0071730464696884155,
+          0.5767870545387268,
+          0.8168630599975586
+        ],
+        "lens": 33.12132263183594,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 64,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.6938201189041138,
+          65.07552337646484,
+          5.385651111602783
+        ],
+        "forward": [
+          -0.010157898999750614,
+          0.8167998790740967,
+          -0.5768316388130188
+        ],
+        "up": [
+          -0.0071730464696884155,
+          0.5767870545387268,
+          0.8168630599975586
+        ],
+        "lens": 33.12132263183594,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 64,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.6938201189041138,
+          65.07552337646484,
+          5.385651111602783
+        ],
+        "forward": [
+          -0.010157898999750614,
+          0.8167998790740967,
+          -0.5768316388130188
+        ],
+        "up": [
+          -0.0071730464696884155,
+          0.5767870545387268,
+          0.8168630599975586
+        ],
+        "lens": 33.12132263183594,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 64,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.6938201189041138,
+          65.07552337646484,
+          5.385651111602783
+        ],
+        "forward": [
+          -0.010157898999750614,
+          0.8167998790740967,
+          -0.5768316388130188
+        ],
+        "up": [
+          -0.0071730464696884155,
+          0.5767870545387268,
+          0.8168630599975586
+        ],
+        "lens": 33.12132263183594,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000063.png",
+      "file_sha256": "31d6ba3120d9bea61867e8572f2590f417c956b4d719f9c2a417ce561c716b10",
+      "bytes": 474507
+    },
+    "64": {
+      "ordinal": 64,
+      "blender_frame": 65,
+      "source_ordinal": 128,
+      "source_pts": 32768,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 65,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7268966436386108,
+          65.13059997558594,
+          5.460206031799316
+        ],
+        "forward": [
+          -0.005146155599504709,
+          0.8137871623039246,
+          -0.5811402797698975
+        ],
+        "up": [
+          -0.003674890147522092,
+          0.5811285972595215,
+          0.8138033747673035
+        ],
+        "lens": 33.8438720703125,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 65,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7268966436386108,
+          65.13059997558594,
+          5.460206031799316
+        ],
+        "forward": [
+          -0.005146155599504709,
+          0.8137871623039246,
+          -0.5811402797698975
+        ],
+        "up": [
+          -0.003674890147522092,
+          0.5811285972595215,
+          0.8138033747673035
+        ],
+        "lens": 33.8438720703125,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 65,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7268966436386108,
+          65.13059997558594,
+          5.460206031799316
+        ],
+        "forward": [
+          -0.005146155599504709,
+          0.8137871623039246,
+          -0.5811402797698975
+        ],
+        "up": [
+          -0.003674890147522092,
+          0.5811285972595215,
+          0.8138033747673035
+        ],
+        "lens": 33.8438720703125,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 65,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7268966436386108,
+          65.13059997558594,
+          5.460206031799316
+        ],
+        "forward": [
+          -0.005146155599504709,
+          0.8137871623039246,
+          -0.5811402797698975
+        ],
+        "up": [
+          -0.003674890147522092,
+          0.5811285972595215,
+          0.8138033747673035
+        ],
+        "lens": 33.8438720703125,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000064.png",
+      "file_sha256": "895877059029bc61e80c51d47ab084142701b3e17139dcbd2e4bd8aef07d4bdb",
+      "bytes": 473899
+    },
+    "65": {
+      "ordinal": 65,
+      "blender_frame": 66,
+      "source_ordinal": 130,
+      "source_pts": 33280,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 66,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.741520881652832,
+          65.15802001953125,
+          5.486979007720947
+        ],
+        "forward": [
+          -0.0033684121444821358,
+          0.8126915097236633,
+          -0.5826842784881592
+        ],
+        "up": [
+          -0.0024150668177753687,
+          0.5826792120933533,
+          0.8126985430717468
+        ],
+        "lens": 34.207374572753906,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 66,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.741520881652832,
+          65.15802001953125,
+          5.486979007720947
+        ],
+        "forward": [
+          -0.0033684121444821358,
+          0.8126915097236633,
+          -0.5826842784881592
+        ],
+        "up": [
+          -0.0024150668177753687,
+          0.5826792120933533,
+          0.8126985430717468
+        ],
+        "lens": 34.207374572753906,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 66,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.741520881652832,
+          65.15802001953125,
+          5.486979007720947
+        ],
+        "forward": [
+          -0.0033684121444821358,
+          0.8126915097236633,
+          -0.5826842784881592
+        ],
+        "up": [
+          -0.0024150668177753687,
+          0.5826792120933533,
+          0.8126985430717468
+        ],
+        "lens": 34.207374572753906,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 66,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.741520881652832,
+          65.15802001953125,
+          5.486979007720947
+        ],
+        "forward": [
+          -0.0033684121444821358,
+          0.8126915097236633,
+          -0.5826842784881592
+        ],
+        "up": [
+          -0.0024150668177753687,
+          0.5826792120933533,
+          0.8126985430717468
+        ],
+        "lens": 34.207374572753906,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000065.png",
+      "file_sha256": "6a42fe163de10b7965914699520453df66b4359afa6ebcc9def5ce6fd9cdd1a2",
+      "bytes": 472615
+    },
+    "66": {
+      "ordinal": 66,
+      "blender_frame": 67,
+      "source_ordinal": 132,
+      "source_pts": 33792,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 67,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.745219349861145,
+          65.1693344116211,
+          5.483524799346924
+        ],
+        "forward": [
+          -0.0042093656957149506,
+          0.8128046989440918,
+          -0.5825209617614746
+        ],
+        "up": [
+          -0.0030167284421622753,
+          0.5825130343437195,
+          0.8128156065940857
+        ],
+        "lens": 34.35744857788086,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 67,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.745219349861145,
+          65.1693344116211,
+          5.483524799346924
+        ],
+        "forward": [
+          -0.0042093656957149506,
+          0.8128046989440918,
+          -0.5825209617614746
+        ],
+        "up": [
+          -0.0030167284421622753,
+          0.5825130343437195,
+          0.8128156065940857
+        ],
+        "lens": 34.35744857788086,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 67,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.745219349861145,
+          65.1693344116211,
+          5.483524799346924
+        ],
+        "forward": [
+          -0.0042093656957149506,
+          0.8128046989440918,
+          -0.5825209617614746
+        ],
+        "up": [
+          -0.0030167284421622753,
+          0.5825130343437195,
+          0.8128156065940857
+        ],
+        "lens": 34.35744857788086,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 67,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.745219349861145,
+          65.1693344116211,
+          5.483524799346924
+        ],
+        "forward": [
+          -0.0042093656957149506,
+          0.8128046989440918,
+          -0.5825209617614746
+        ],
+        "up": [
+          -0.0030167284421622753,
+          0.5825130343437195,
+          0.8128156065940857
+        ],
+        "lens": 34.35744857788086,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000066.png",
+      "file_sha256": "0dbbd984aa00d9e682e7f84daf03da4932d814f1e7bbcbca4a59f0021a884fc1",
+      "bytes": 471922
+    },
+    "67": {
+      "ordinal": 67,
+      "blender_frame": 68,
+      "source_ordinal": 134,
+      "source_pts": 34304,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 68,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.74803227186203,
+          65.17962646484375,
+          5.473633766174316
+        ],
+        "forward": [
+          -0.0065357075072824955,
+          0.8131281137466431,
+          -0.5820479393005371
+        ],
+        "up": [
+          -0.004678196739405394,
+          0.5820292234420776,
+          0.8131543397903442
+        ],
+        "lens": 34.48705291748047,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 68,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.74803227186203,
+          65.17962646484375,
+          5.473633766174316
+        ],
+        "forward": [
+          -0.0065357075072824955,
+          0.8131281137466431,
+          -0.5820479393005371
+        ],
+        "up": [
+          -0.004678196739405394,
+          0.5820292234420776,
+          0.8131543397903442
+        ],
+        "lens": 34.48705291748047,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 68,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.74803227186203,
+          65.17962646484375,
+          5.473633766174316
+        ],
+        "forward": [
+          -0.0065357075072824955,
+          0.8131281137466431,
+          -0.5820479393005371
+        ],
+        "up": [
+          -0.004678196739405394,
+          0.5820292234420776,
+          0.8131543397903442
+        ],
+        "lens": 34.48705291748047,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 68,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.74803227186203,
+          65.17962646484375,
+          5.473633766174316
+        ],
+        "forward": [
+          -0.0065357075072824955,
+          0.8131281137466431,
+          -0.5820479393005371
+        ],
+        "up": [
+          -0.004678196739405394,
+          0.5820292234420776,
+          0.8131543397903442
+        ],
+        "lens": 34.48705291748047,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000067.png",
+      "file_sha256": "65e51f1a3f82831a5be0af1589dfe7ccf05b13ca33a8ca7cb46af0f351f9b4f4",
+      "bytes": 471311
+    },
+    "68": {
+      "ordinal": 68,
+      "blender_frame": 69,
+      "source_ordinal": 136,
+      "source_pts": 34816,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 69,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7501328587532043,
+          65.18891906738281,
+          5.4580159187316895
+        ],
+        "forward": [
+          -0.010053912177681923,
+          0.81363445520401,
+          -0.5812897682189941
+        ],
+        "up": [
+          -0.007182331755757332,
+          0.5812454223632812,
+          0.813696563243866
+        ],
+        "lens": 34.59850311279297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 69,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7501328587532043,
+          65.18891906738281,
+          5.4580159187316895
+        ],
+        "forward": [
+          -0.010053912177681923,
+          0.81363445520401,
+          -0.5812897682189941
+        ],
+        "up": [
+          -0.007182331755757332,
+          0.5812454223632812,
+          0.813696563243866
+        ],
+        "lens": 34.59850311279297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 69,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7501328587532043,
+          65.18891906738281,
+          5.4580159187316895
+        ],
+        "forward": [
+          -0.010053912177681923,
+          0.81363445520401,
+          -0.5812897682189941
+        ],
+        "up": [
+          -0.007182331755757332,
+          0.5812454223632812,
+          0.813696563243866
+        ],
+        "lens": 34.59850311279297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 69,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7501328587532043,
+          65.18891906738281,
+          5.4580159187316895
+        ],
+        "forward": [
+          -0.010053912177681923,
+          0.81363445520401,
+          -0.5812897682189941
+        ],
+        "up": [
+          -0.007182331755757332,
+          0.5812454223632812,
+          0.813696563243866
+        ],
+        "lens": 34.59850311279297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000068.png",
+      "file_sha256": "75205075dab7e4b02fd5cd6d72554c3a255332022865cb17b54b9f810bf33bd2",
+      "bytes": 471611
+    },
+    "69": {
+      "ordinal": 69,
+      "blender_frame": 70,
+      "source_ordinal": 138,
+      "source_pts": 35328,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 70,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7516942620277405,
+          65.19720458984375,
+          5.437378406524658
+        ],
+        "forward": [
+          -0.014471231028437614,
+          0.8142946362495422,
+          -0.5802711844444275
+        ],
+        "up": [
+          -0.010310659185051918,
+          0.5801796317100525,
+          0.8144232630729675
+        ],
+        "lens": 34.69410705566406,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 70,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7516942620277405,
+          65.19720458984375,
+          5.437378406524658
+        ],
+        "forward": [
+          -0.014471231028437614,
+          0.8142946362495422,
+          -0.5802711844444275
+        ],
+        "up": [
+          -0.010310659185051918,
+          0.5801796317100525,
+          0.8144232630729675
+        ],
+        "lens": 34.69410705566406,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 70,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7516942620277405,
+          65.19720458984375,
+          5.437378406524658
+        ],
+        "forward": [
+          -0.014471231028437614,
+          0.8142946362495422,
+          -0.5802711844444275
+        ],
+        "up": [
+          -0.010310659185051918,
+          0.5801796317100525,
+          0.8144232630729675
+        ],
+        "lens": 34.69410705566406,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 70,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7516942620277405,
+          65.19720458984375,
+          5.437378406524658
+        ],
+        "forward": [
+          -0.014471231028437614,
+          0.8142946362495422,
+          -0.5802711844444275
+        ],
+        "up": [
+          -0.010310659185051918,
+          0.5801796317100525,
+          0.8144232630729675
+        ],
+        "lens": 34.69410705566406,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000069.png",
+      "file_sha256": "333acc3843261669faf331651175487557a37802cb1bb93a4717ff7a495c7f4b",
+      "bytes": 471560
+    },
+    "70": {
+      "ordinal": 70,
+      "blender_frame": 71,
+      "source_ordinal": 140,
+      "source_pts": 35840,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 71,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7528898119926453,
+          65.2044906616211,
+          5.412430286407471
+        ],
+        "forward": [
+          -0.019494781270623207,
+          0.8150826692581177,
+          -0.579016387462616
+        ],
+        "up": [
+          -0.013844695873558521,
+          0.5788509249687195,
+          0.8153157830238342
+        ],
+        "lens": 34.77617263793945,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 71,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7528898119926453,
+          65.2044906616211,
+          5.412430286407471
+        ],
+        "forward": [
+          -0.019494781270623207,
+          0.8150826692581177,
+          -0.579016387462616
+        ],
+        "up": [
+          -0.013844695873558521,
+          0.5788509249687195,
+          0.8153157830238342
+        ],
+        "lens": 34.77617263793945,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 71,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7528898119926453,
+          65.2044906616211,
+          5.412430286407471
+        ],
+        "forward": [
+          -0.019494781270623207,
+          0.8150826692581177,
+          -0.579016387462616
+        ],
+        "up": [
+          -0.013844695873558521,
+          0.5788509249687195,
+          0.8153157830238342
+        ],
+        "lens": 34.77617263793945,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 71,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7528898119926453,
+          65.2044906616211,
+          5.412430286407471
+        ],
+        "forward": [
+          -0.019494781270623207,
+          0.8150826692581177,
+          -0.579016387462616
+        ],
+        "up": [
+          -0.013844695873558521,
+          0.5788509249687195,
+          0.8153157830238342
+        ],
+        "lens": 34.77617263793945,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000070.png",
+      "file_sha256": "454da33a5c338b861072f16c2e5d1ec92720f2c04d0a5b50a298d299e71878a5",
+      "bytes": 471303
+    },
+    "71": {
+      "ordinal": 71,
+      "blender_frame": 72,
+      "source_ordinal": 142,
+      "source_pts": 36352,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 72,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7538925409317017,
+          65.21078491210938,
+          5.383881092071533
+        ],
+        "forward": [
+          -0.02483075112104416,
+          0.8159772157669067,
+          -0.5775504112243652
+        ],
+        "up": [
+          -0.01756712980568409,
+          0.5772831439971924,
+          0.8163549900054932
+        ],
+        "lens": 34.847007751464844,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 72,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7538925409317017,
+          65.21078491210938,
+          5.383881092071533
+        ],
+        "forward": [
+          -0.02483075112104416,
+          0.8159772157669067,
+          -0.5775504112243652
+        ],
+        "up": [
+          -0.01756712980568409,
+          0.5772831439971924,
+          0.8163549900054932
+        ],
+        "lens": 34.847007751464844,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 72,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7538925409317017,
+          65.21078491210938,
+          5.383881092071533
+        ],
+        "forward": [
+          -0.02483075112104416,
+          0.8159772157669067,
+          -0.5775504112243652
+        ],
+        "up": [
+          -0.01756712980568409,
+          0.5772831439971924,
+          0.8163549900054932
+        ],
+        "lens": 34.847007751464844,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 72,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7538925409317017,
+          65.21078491210938,
+          5.383881092071533
+        ],
+        "forward": [
+          -0.02483075112104416,
+          0.8159772157669067,
+          -0.5775504112243652
+        ],
+        "up": [
+          -0.01756712980568409,
+          0.5772831439971924,
+          0.8163549900054932
+        ],
+        "lens": 34.847007751464844,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000071.png",
+      "file_sha256": "d856d33d23e378516415d559681f7dcca4f9ad19717584f37c9fb0e2cd65284e",
+      "bytes": 470540
+    },
+    "72": {
+      "ordinal": 72,
+      "blender_frame": 73,
+      "source_ordinal": 144,
+      "source_pts": 36864,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 73,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7548757791519165,
+          65.21610260009766,
+          5.352437496185303
+        ],
+        "forward": [
+          -0.03018392249941826,
+          0.816964864730835,
+          -0.5758969783782959
+        ],
+        "up": [
+          -0.021262822672724724,
+          0.5755042433738708,
+          0.8175222873687744
+        ],
+        "lens": 34.9089241027832,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 73,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7548757791519165,
+          65.21610260009766,
+          5.352437496185303
+        ],
+        "forward": [
+          -0.03018392249941826,
+          0.816964864730835,
+          -0.5758969783782959
+        ],
+        "up": [
+          -0.021262822672724724,
+          0.5755042433738708,
+          0.8175222873687744
+        ],
+        "lens": 34.9089241027832,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 73,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7548757791519165,
+          65.21610260009766,
+          5.352437496185303
+        ],
+        "forward": [
+          -0.03018392249941826,
+          0.816964864730835,
+          -0.5758969783782959
+        ],
+        "up": [
+          -0.021262822672724724,
+          0.5755042433738708,
+          0.8175222873687744
+        ],
+        "lens": 34.9089241027832,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 73,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7548757791519165,
+          65.21610260009766,
+          5.352437496185303
+        ],
+        "forward": [
+          -0.03018392249941826,
+          0.816964864730835,
+          -0.5758969783782959
+        ],
+        "up": [
+          -0.021262822672724724,
+          0.5755042433738708,
+          0.8175222873687744
+        ],
+        "lens": 34.9089241027832,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000072.png",
+      "file_sha256": "39cc0e661144545eba9f1849855ca6891014f0393a04036a9e04bd5b1025dfdb",
+      "bytes": 470109
+    },
+    "73": {
+      "ordinal": 73,
+      "blender_frame": 74,
+      "source_ordinal": 146,
+      "source_pts": 37376,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 74,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7560126185417175,
+          65.2204360961914,
+          5.318809509277344
+        ],
+        "forward": [
+          -0.035257190465927124,
+          0.8180391192436218,
+          -0.5740809440612793
+        ],
+        "up": [
+          -0.024719733744859695,
+          0.573548436164856,
+          0.8187986016273499
+        ],
+        "lens": 34.9642333984375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 74,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7560126185417175,
+          65.2204360961914,
+          5.318809509277344
+        ],
+        "forward": [
+          -0.035257190465927124,
+          0.8180391192436218,
+          -0.5740809440612793
+        ],
+        "up": [
+          -0.024719733744859695,
+          0.573548436164856,
+          0.8187986016273499
+        ],
+        "lens": 34.9642333984375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 74,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7560126185417175,
+          65.2204360961914,
+          5.318809509277344
+        ],
+        "forward": [
+          -0.035257190465927124,
+          0.8180391192436218,
+          -0.5740809440612793
+        ],
+        "up": [
+          -0.024719733744859695,
+          0.573548436164856,
+          0.8187986016273499
+        ],
+        "lens": 34.9642333984375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 74,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7560126185417175,
+          65.2204360961914,
+          5.318809509277344
+        ],
+        "forward": [
+          -0.035257190465927124,
+          0.8180391192436218,
+          -0.5740809440612793
+        ],
+        "up": [
+          -0.024719733744859695,
+          0.573548436164856,
+          0.8187986016273499
+        ],
+        "lens": 34.9642333984375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000073.png",
+      "file_sha256": "cbcfd9574fe0294fa00d4fd2b165666ab9049db152c57646daeab686de4c2aa6",
+      "bytes": 469209
+    },
+    "74": {
+      "ordinal": 74,
+      "blender_frame": 75,
+      "source_ordinal": 148,
+      "source_pts": 37888,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 75,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.757476270198822,
+          65.22379302978516,
+          5.28370475769043
+        ],
+        "forward": [
+          -0.039751309901475906,
+          0.8192012906074524,
+          -0.5721267461776733
+        ],
+        "up": [
+          -0.027729526162147522,
+          0.5714544057846069,
+          0.82016521692276
+        ],
+        "lens": 35.01524353027344,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 75,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.757476270198822,
+          65.22379302978516,
+          5.28370475769043
+        ],
+        "forward": [
+          -0.039751309901475906,
+          0.8192012906074524,
+          -0.5721267461776733
+        ],
+        "up": [
+          -0.027729526162147522,
+          0.5714544057846069,
+          0.82016521692276
+        ],
+        "lens": 35.01524353027344,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 75,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.757476270198822,
+          65.22379302978516,
+          5.28370475769043
+        ],
+        "forward": [
+          -0.039751309901475906,
+          0.8192012906074524,
+          -0.5721267461776733
+        ],
+        "up": [
+          -0.027729526162147522,
+          0.5714544057846069,
+          0.82016521692276
+        ],
+        "lens": 35.01524353027344,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 75,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.757476270198822,
+          65.22379302978516,
+          5.28370475769043
+        ],
+        "forward": [
+          -0.039751309901475906,
+          0.8192012906074524,
+          -0.5721267461776733
+        ],
+        "up": [
+          -0.027729526162147522,
+          0.5714544057846069,
+          0.82016521692276
+        ],
+        "lens": 35.01524353027344,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000074.png",
+      "file_sha256": "975751d7434b3a48430eda2717a56912e8a45ee084988d3fa89c53f3fa0d65a9",
+      "bytes": 468408
+    },
+    "75": {
+      "ordinal": 75,
+      "blender_frame": 76,
+      "source_ordinal": 150,
+      "source_pts": 38400,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 76,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7594401240348816,
+          65.22618103027344,
+          5.247832298278809
+        ],
+        "forward": [
+          -0.04336465522646904,
+          0.8204584717750549,
+          -0.5700592398643494
+        ],
+        "up": [
+          -0.03008800931274891,
+          0.5692647099494934,
+          0.8216036558151245
+        ],
+        "lens": 35.06426239013672,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 76,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7594401240348816,
+          65.22618103027344,
+          5.247832298278809
+        ],
+        "forward": [
+          -0.04336465522646904,
+          0.8204584717750549,
+          -0.5700592398643494
+        ],
+        "up": [
+          -0.03008800931274891,
+          0.5692647099494934,
+          0.8216036558151245
+        ],
+        "lens": 35.06426239013672,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 76,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7594401240348816,
+          65.22618103027344,
+          5.247832298278809
+        ],
+        "forward": [
+          -0.04336465522646904,
+          0.8204584717750549,
+          -0.5700592398643494
+        ],
+        "up": [
+          -0.03008800931274891,
+          0.5692647099494934,
+          0.8216036558151245
+        ],
+        "lens": 35.06426239013672,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 76,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7594401240348816,
+          65.22618103027344,
+          5.247832298278809
+        ],
+        "forward": [
+          -0.04336465522646904,
+          0.8204584717750549,
+          -0.5700592398643494
+        ],
+        "up": [
+          -0.03008800931274891,
+          0.5692647099494934,
+          0.8216036558151245
+        ],
+        "lens": 35.06426239013672,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000075.png",
+      "file_sha256": "e692833835b60cfec2e778cb167a166e84855dfdcb0cae0eec9b814303615344",
+      "bytes": 468008
+    },
+    "76": {
+      "ordinal": 76,
+      "blender_frame": 77,
+      "source_ordinal": 152,
+      "source_pts": 38912,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 77,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7620770931243896,
+          65.22761535644531,
+          5.211900234222412
+        ],
+        "forward": [
+          -0.045792996883392334,
+          0.8218205571174622,
+          -0.5679031014442444
+        ],
+        "up": [
+          -0.031595341861248016,
+          0.5670234560966492,
+          0.8230953812599182
+        ],
+        "lens": 35.11359786987305,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 77,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7620770931243896,
+          65.22761535644531,
+          5.211900234222412
+        ],
+        "forward": [
+          -0.045792996883392334,
+          0.8218205571174622,
+          -0.5679031014442444
+        ],
+        "up": [
+          -0.031595341861248016,
+          0.5670234560966492,
+          0.8230953812599182
+        ],
+        "lens": 35.11359786987305,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 77,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7620770931243896,
+          65.22761535644531,
+          5.211900234222412
+        ],
+        "forward": [
+          -0.045792996883392334,
+          0.8218205571174622,
+          -0.5679031014442444
+        ],
+        "up": [
+          -0.031595341861248016,
+          0.5670234560966492,
+          0.8230953812599182
+        ],
+        "lens": 35.11359786987305,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 77,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7620770931243896,
+          65.22761535644531,
+          5.211900234222412
+        ],
+        "forward": [
+          -0.045792996883392334,
+          0.8218205571174622,
+          -0.5679031014442444
+        ],
+        "up": [
+          -0.031595341861248016,
+          0.5670234560966492,
+          0.8230953812599182
+        ],
+        "lens": 35.11359786987305,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000076.png",
+      "file_sha256": "d653ff15ae8543d525f8debe8897f146c7cabedde585bffe8bbc724cc9e1189f",
+      "bytes": 467590
+    },
+    "77": {
+      "ordinal": 77,
+      "blender_frame": 78,
+      "source_ordinal": 154,
+      "source_pts": 39424,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 78,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7655606269836426,
+          65.22809600830078,
+          5.176616668701172
+        ],
+        "forward": [
+          -0.046729281544685364,
+          0.8232971429824829,
+          -0.5656837821006775
+        ],
+        "up": [
+          -0.03205588832497597,
+          0.5647748112678528,
+          0.8246222734451294
+        ],
+        "lens": 35.165565490722656,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 78,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7655606269836426,
+          65.22809600830078,
+          5.176616668701172
+        ],
+        "forward": [
+          -0.046729281544685364,
+          0.8232971429824829,
+          -0.5656837821006775
+        ],
+        "up": [
+          -0.03205588832497597,
+          0.5647748112678528,
+          0.8246222734451294
+        ],
+        "lens": 35.165565490722656,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 78,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7655606269836426,
+          65.22809600830078,
+          5.176616668701172
+        ],
+        "forward": [
+          -0.046729281544685364,
+          0.8232971429824829,
+          -0.5656837821006775
+        ],
+        "up": [
+          -0.03205588832497597,
+          0.5647748112678528,
+          0.8246222734451294
+        ],
+        "lens": 35.165565490722656,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 78,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7655606269836426,
+          65.22809600830078,
+          5.176616668701172
+        ],
+        "forward": [
+          -0.046729281544685364,
+          0.8232971429824829,
+          -0.5656837821006775
+        ],
+        "up": [
+          -0.03205588832497597,
+          0.5647748112678528,
+          0.8246222734451294
+        ],
+        "lens": 35.165565490722656,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000077.png",
+      "file_sha256": "6bc03055c5a4110ef38403dcb1ed555358038d0d97dfcdcf8cd046ce298b7840",
+      "bytes": 467868
+    },
+    "78": {
+      "ordinal": 78,
+      "blender_frame": 79,
+      "source_ordinal": 156,
+      "source_pts": 39936,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 79,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7770643830299377,
+          65.2276611328125,
+          5.132216930389404
+        ],
+        "forward": [
+          -0.046714670956134796,
+          0.8255714178085327,
+          -0.5623605847358704
+        ],
+        "up": [
+          -0.031770169734954834,
+          0.5614624619483948,
+          0.8268920183181763
+        ],
+        "lens": 35.21567916870117,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 79,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7770643830299377,
+          65.2276611328125,
+          5.132216930389404
+        ],
+        "forward": [
+          -0.046714670956134796,
+          0.8255714178085327,
+          -0.5623605847358704
+        ],
+        "up": [
+          -0.031770169734954834,
+          0.5614624619483948,
+          0.8268920183181763
+        ],
+        "lens": 35.21567916870117,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 79,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7770643830299377,
+          65.2276611328125,
+          5.132216930389404
+        ],
+        "forward": [
+          -0.046714670956134796,
+          0.8255714178085327,
+          -0.5623605847358704
+        ],
+        "up": [
+          -0.031770169734954834,
+          0.5614624619483948,
+          0.8268920183181763
+        ],
+        "lens": 35.21567916870117,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 79,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.7770643830299377,
+          65.2276611328125,
+          5.132216930389404
+        ],
+        "forward": [
+          -0.046714670956134796,
+          0.8255714178085327,
+          -0.5623605847358704
+        ],
+        "up": [
+          -0.031770169734954834,
+          0.5614624619483948,
+          0.8268920183181763
+        ],
+        "lens": 35.21567916870117,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000078.png",
+      "file_sha256": "c9b4eba6bd14510b318e4a212bd523170934754679b615084e88009b8070a115",
+      "bytes": 467800
+    },
+    "79": {
+      "ordinal": 79,
+      "blender_frame": 80,
+      "source_ordinal": 158,
+      "source_pts": 40448,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 80,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8003530502319336,
+          65.22653198242188,
+          5.07357931137085
+        ],
+        "forward": [
+          -0.04653365910053253,
+          0.8289476633071899,
+          -0.5573869943618774
+        ],
+        "up": [
+          -0.031240189447999,
+          0.5565108060836792,
+          0.8302527666091919
+        ],
+        "lens": 35.25944900512695,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 80,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8003530502319336,
+          65.22653198242188,
+          5.07357931137085
+        ],
+        "forward": [
+          -0.04653365910053253,
+          0.8289476633071899,
+          -0.5573869943618774
+        ],
+        "up": [
+          -0.031240189447999,
+          0.5565108060836792,
+          0.8302527666091919
+        ],
+        "lens": 35.25944900512695,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 80,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8003530502319336,
+          65.22653198242188,
+          5.07357931137085
+        ],
+        "forward": [
+          -0.04653365910053253,
+          0.8289476633071899,
+          -0.5573869943618774
+        ],
+        "up": [
+          -0.031240189447999,
+          0.5565108060836792,
+          0.8302527666091919
+        ],
+        "lens": 35.25944900512695,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 80,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8003530502319336,
+          65.22653198242188,
+          5.07357931137085
+        ],
+        "forward": [
+          -0.04653365910053253,
+          0.8289476633071899,
+          -0.5573869943618774
+        ],
+        "up": [
+          -0.031240189447999,
+          0.5565108060836792,
+          0.8302527666091919
+        ],
+        "lens": 35.25944900512695,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000079.png",
+      "file_sha256": "1bf85f9d917523d08b36ff4395a72361f75e0503b94693fc77ff3e1519d42e45",
+      "bytes": 467292
+    },
+    "80": {
+      "ordinal": 80,
+      "blender_frame": 81,
+      "source_ordinal": 160,
+      "source_pts": 40960,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 81,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.830485999584198,
+          65.22500610351562,
+          5.008383750915527
+        ],
+        "forward": [
+          -0.04624272137880325,
+          0.8328701257705688,
+          -0.5515333414077759
+        ],
+        "up": [
+          -0.0305752232670784,
+          0.5506853461265564,
+          0.8341529369354248
+        ],
+        "lens": 35.299163818359375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 81,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.830485999584198,
+          65.22500610351562,
+          5.008383750915527
+        ],
+        "forward": [
+          -0.04624272137880325,
+          0.8328701257705688,
+          -0.5515333414077759
+        ],
+        "up": [
+          -0.0305752232670784,
+          0.5506853461265564,
+          0.8341529369354248
+        ],
+        "lens": 35.299163818359375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 81,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.830485999584198,
+          65.22500610351562,
+          5.008383750915527
+        ],
+        "forward": [
+          -0.04624272137880325,
+          0.8328701257705688,
+          -0.5515333414077759
+        ],
+        "up": [
+          -0.0305752232670784,
+          0.5506853461265564,
+          0.8341529369354248
+        ],
+        "lens": 35.299163818359375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 81,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.830485999584198,
+          65.22500610351562,
+          5.008383750915527
+        ],
+        "forward": [
+          -0.04624272137880325,
+          0.8328701257705688,
+          -0.5515333414077759
+        ],
+        "up": [
+          -0.0305752232670784,
+          0.5506853461265564,
+          0.8341529369354248
+        ],
+        "lens": 35.299163818359375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000080.png",
+      "file_sha256": "27db38b232efdc771ac2324b5c3e87e670527458b8762bda1ef5572b4a433a7b",
+      "bytes": 466981
+    },
+    "81": {
+      "ordinal": 81,
+      "blender_frame": 82,
+      "source_ordinal": 162,
+      "source_pts": 41472,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 82,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8625228404998779,
+          65.22334289550781,
+          4.944308757781982
+        ],
+        "forward": [
+          -0.04590143635869026,
+          0.8367998600006104,
+          -0.5455812811851501
+        ],
+        "up": [
+          -0.029882147908210754,
+          0.5447623133659363,
+          0.8380578756332397
+        ],
+        "lens": 35.33710861206055,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 82,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8625228404998779,
+          65.22334289550781,
+          4.944308757781982
+        ],
+        "forward": [
+          -0.04590143635869026,
+          0.8367998600006104,
+          -0.5455812811851501
+        ],
+        "up": [
+          -0.029882147908210754,
+          0.5447623133659363,
+          0.8380578756332397
+        ],
+        "lens": 35.33710861206055,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 82,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8625228404998779,
+          65.22334289550781,
+          4.944308757781982
+        ],
+        "forward": [
+          -0.04590143635869026,
+          0.8367998600006104,
+          -0.5455812811851501
+        ],
+        "up": [
+          -0.029882147908210754,
+          0.5447623133659363,
+          0.8380578756332397
+        ],
+        "lens": 35.33710861206055,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 82,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8625228404998779,
+          65.22334289550781,
+          4.944308757781982
+        ],
+        "forward": [
+          -0.04590143635869026,
+          0.8367998600006104,
+          -0.5455812811851501
+        ],
+        "up": [
+          -0.029882147908210754,
+          0.5447623133659363,
+          0.8380578756332397
+        ],
+        "lens": 35.33710861206055,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000081.png",
+      "file_sha256": "54d5f3a4e6be3aaf676934915e95ec83331e70aea357aea6a59b7e31f0b0f43e",
+      "bytes": 465793
+    },
+    "82": {
+      "ordinal": 82,
+      "blender_frame": 83,
+      "source_ordinal": 164,
+      "source_pts": 41984,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 83,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8915231227874756,
+          65.22180938720703,
+          4.889033794403076
+        ],
+        "forward": [
+          -0.04557349532842636,
+          0.8402200937271118,
+          -0.5403269529342651
+        ],
+        "up": [
+          -0.029264288023114204,
+          0.5395338535308838,
+          0.8414551019668579
+        ],
+        "lens": 35.375579833984375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 83,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8915231227874756,
+          65.22180938720703,
+          4.889033794403076
+        ],
+        "forward": [
+          -0.04557349532842636,
+          0.8402200937271118,
+          -0.5403269529342651
+        ],
+        "up": [
+          -0.029264288023114204,
+          0.5395338535308838,
+          0.8414551019668579
+        ],
+        "lens": 35.375579833984375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 83,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8915231227874756,
+          65.22180938720703,
+          4.889033794403076
+        ],
+        "forward": [
+          -0.04557349532842636,
+          0.8402200937271118,
+          -0.5403269529342651
+        ],
+        "up": [
+          -0.029264288023114204,
+          0.5395338535308838,
+          0.8414551019668579
+        ],
+        "lens": 35.375579833984375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 83,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.8915231227874756,
+          65.22180938720703,
+          4.889033794403076
+        ],
+        "forward": [
+          -0.04557349532842636,
+          0.8402200937271118,
+          -0.5403269529342651
+        ],
+        "up": [
+          -0.029264288023114204,
+          0.5395338535308838,
+          0.8414551019668579
+        ],
+        "lens": 35.375579833984375,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000082.png",
+      "file_sha256": "85c4c90cfe47c14ae4d1d51a05fbb665402e596c0a2bd83d5333b23e7130796c",
+      "bytes": 465152
+    },
+    "83": {
+      "ordinal": 83,
+      "blender_frame": 84,
+      "source_ordinal": 166,
+      "source_pts": 42496,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 84,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.9125463366508484,
+          65.22069549560547,
+          4.850236892700195
+        ],
+        "forward": [
+          -0.04532622545957565,
+          0.8426323533058167,
+          -0.5365784168243408
+        ],
+        "up": [
+          -0.028821539133787155,
+          0.5358037948608398,
+          0.8438504934310913
+        ],
+        "lens": 35.41686248779297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 84,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.9125463366508484,
+          65.22069549560547,
+          4.850236892700195
+        ],
+        "forward": [
+          -0.04532622545957565,
+          0.8426323533058167,
+          -0.5365784168243408
+        ],
+        "up": [
+          -0.028821539133787155,
+          0.5358037948608398,
+          0.8438504934310913
+        ],
+        "lens": 35.41686248779297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 84,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.9125463366508484,
+          65.22069549560547,
+          4.850236892700195
+        ],
+        "forward": [
+          -0.04532622545957565,
+          0.8426323533058167,
+          -0.5365784168243408
+        ],
+        "up": [
+          -0.028821539133787155,
+          0.5358037948608398,
+          0.8438504934310913
+        ],
+        "lens": 35.41686248779297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 84,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.9125463366508484,
+          65.22069549560547,
+          4.850236892700195
+        ],
+        "forward": [
+          -0.04532622545957565,
+          0.8426323533058167,
+          -0.5365784168243408
+        ],
+        "up": [
+          -0.028821539133787155,
+          0.5358037948608398,
+          0.8438504934310913
+        ],
+        "lens": 35.41686248779297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000083.png",
+      "file_sha256": "a2ace563383d17168bd4ae261f02324981d4d71db03eb1715289c460aede20e5",
+      "bytes": 464694
+    },
+    "84": {
+      "ordinal": 84,
+      "blender_frame": 85,
+      "source_ordinal": 168,
+      "source_pts": 43008,
+      "time_base": "1/15360",
+      "camera_before": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 85,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.920651912689209,
+          65.22026062011719,
+          4.835598468780518
+        ],
+        "forward": [
+          -0.045228615403175354,
+          0.8435460925102234,
+          -0.5351488590240479
+        ],
+        "up": [
+          -0.02865205518901348,
+          0.5343813896179199,
+          0.8447577357292175
+        ],
+        "lens": 35.46324920654297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "camera_after": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 85,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.920651912689209,
+          65.22026062011719,
+          4.835598468780518
+        ],
+        "forward": [
+          -0.045228615403175354,
+          0.8435460925102234,
+          -0.5351488590240479
+        ],
+        "up": [
+          -0.02865205518901348,
+          0.5343813896179199,
+          0.8447577357292175
+        ],
+        "lens": 35.46324920654297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_pre": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 85,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.920651912689209,
+          65.22026062011719,
+          4.835598468780518
+        ],
+        "forward": [
+          -0.045228615403175354,
+          0.8435460925102234,
+          -0.5351488590240479
+        ],
+        "up": [
+          -0.02865205518901348,
+          0.5343813896179199,
+          0.8447577357292175
+        ],
+        "lens": 35.46324920654297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "render_post": {
+        "scene": "EP02_SKY01_de-CH",
+        "frame": 85,
+        "camera": "CAM03_yellow-bed",
+        "type": "PERSP",
+        "position": [
+          -0.920651912689209,
+          65.22026062011719,
+          4.835598468780518
+        ],
+        "forward": [
+          -0.045228615403175354,
+          0.8435460925102234,
+          -0.5351488590240479
+        ],
+        "up": [
+          -0.02865205518901348,
+          0.5343813896179199,
+          0.8447577357292175
+        ],
+        "lens": 35.46324920654297,
+        "engine": "CYCLES",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 50,
+        "scene_object_count": 739
+      },
+      "filename": "preview_00000084.png",
+      "file_sha256": "90cf160ad5d348833d6ca3a6364509e0fcd40de04eade5f534570231d3d708df",
+      "bytes": 465053
+    }
+  },
+  "preview_resolution": [
+    540,
+    960
+  ],
+  "native_resolution_restored_in_memory": true,
+  "native_saved": false,
+  "stock_production_raw_created": false
+}
