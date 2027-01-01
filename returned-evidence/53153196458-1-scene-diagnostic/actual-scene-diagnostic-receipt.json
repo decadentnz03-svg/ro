@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "scope": "ACTUAL ORIGINAL CAMERA SCENE DIAGNOSTIC ONLY; no V1.1 lock or full stock approval",
+  "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "output_ordinal": 38,
+  "blender_frame": 39,
+  "source_ordinal": 76,
+  "source_pts": 19456,
+  "time_base": "1/15360",
+  "run_id": 53153196458,
+  "job_id": 164596844817,
+  "admission_sha256": "a62043c01102205bd3826c39c729e2c94104f764f7795005a6f2dee512869213",
+  "camera_state": {
+    "scene": "JFCH01 S01 | Die Reise des P\u00e4cklis",
+    "frame": 39,
+    "camera": "S01 / Das erste P\u00e4ckli",
+    "position": [
+      3.069705009460449,
+      4.549489974975586,
+      4.433133125305176
+    ],
+    "forward": [
+      -0.5482850074768066,
+      -0.7546496391296387,
+      -0.36039912700653076
+    ],
+    "up": [
+      -0.21183720231056213,
+      -0.2915690839290619,
+      0.9327981472015381
+    ],
+    "lens": 28.0,
+    "camera_type": "PERSP",
+    "engine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "resolution_percentage": 100,
+    "scene_object_count": 610
+  },
+  "render_lifecycle": [
+    {
+      "event": "render_pre",
+      "state": {
+        "scene": "JFCH01 S01 | Die Reise des P\u00e4cklis",
+        "frame": 39,
+        "camera": "S01 / Das erste P\u00e4ckli",
+        "position": [
+          3.069705009460449,
+          4.549489974975586,
+          4.433133125305176
+        ],
+        "forward": [
+          -0.5482850074768066,
+          -0.7546496391296387,
+          -0.36039912700653076
+        ],
+        "up": [
+          -0.21183720231056213,
+          -0.2915690839290619,
+          0.9327981472015381
+        ],
+        "lens": 28.0,
+        "camera_type": "PERSP",
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 610
+      }
+    },
+    {
+      "event": "render_post",
+      "state": {
+        "scene": "JFCH01 S01 | Die Reise des P\u00e4cklis",
+        "frame": 39,
+        "camera": "S01 / Das erste P\u00e4ckli",
+        "position": [
+          3.069705009460449,
+          4.549489974975586,
+          4.433133125305176
+        ],
+        "forward": [
+          -0.5482850074768066,
+          -0.7546496391296387,
+          -0.36039912700653076
+        ],
+        "up": [
+          -0.21183720231056213,
+          -0.2915690839290619,
+          0.9327981472015381
+        ],
+        "lens": 28.0,
+        "camera_type": "PERSP",
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 610
+      }
+    }
+  ],
+  "camera_and_scene_same_before_after": true,
+  "rendered_frames": 1,
+  "actual_png_sha256": "47edd96c21bd72a66edd99dc03c51891925be44efd62c1f4bd902687cf5f4c67",
+  "actual_png_bytes": 2700621,
+  "file": "n38.png"
+}
