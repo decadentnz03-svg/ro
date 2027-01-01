@@ -1,0 +1,123 @@
+{
+  "checks": {
+    "error": "policy evidence missing or changed",
+    "error_type": "ValueError",
+    "status": "FAIL_ACTUAL_GLOBAL_STOCK_NUMERICAL_SCOPE"
+  },
+  "frames": 140,
+  "global_numerical_gate_ok": false,
+  "native_evidence_sha256": "186d305788bf2d474410843a96408d314b5107535892fd21ff373c74d9a5b764",
+  "native_sha256": "3e3bcb3a45e8d8e575b6de386cb12e39ebfacabcdf7d947271a4424c5fc0077e",
+  "rendered_frames": 0,
+  "scope": "actual stock native evidence four shards, exact whole-source scene numerical role/cinematic preflight; independent physical candidate decisions and full stock init not yet complete.",
+  "shards": [
+    {
+      "blender_first_frame": 1,
+      "collection_spec_sha256": "4ea04ae455928a2273c0ee2ad4ccffd75e709c5fc8b33560812a3940b2b741ac",
+      "frames": 35,
+      "full_spec_sha256": "6261650fa1db198152105424bf88b3798efacca4db90486b37d2e74ca7f4de2d",
+      "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+      "job_id": 164614234886,
+      "manifest_sha256": "19f0b197d64bdaff8d2897d2e15edce8c1c123e99a8e6c7fd1ccf092e07294d7",
+      "native_evidence_sha256": "2317d1bed59bee5eb2d4c40084a770470082d4a3dc7e5838033f814c97b6a990",
+      "native_sha256": "3e3bcb3a45e8d8e575b6de386cb12e39ebfacabcdf7d947271a4424c5fc0077e",
+      "range": [
+        0,
+        34
+      ],
+      "rendered_frames": 0,
+      "return_commit": "4fe128a37ffca0b7598c7020d6136ea1cf45e1c4",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-stock-return-53158748024-1-00",
+      "runner_name": "GitHub Actions 1000000780",
+      "schema": 1,
+      "shard": "00",
+      "static_sha256": "eb0f84ef03bbf7b07b41c97276ad1f087ab370e0ba60233dda7f225f53603d51",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164614234886,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 36,
+      "collection_spec_sha256": "7cf2334e73d40e6c4cb7f6d507e42b495cabc08eff97974abc03732c3d0a6bf5",
+      "frames": 35,
+      "full_spec_sha256": "6261650fa1db198152105424bf88b3798efacca4db90486b37d2e74ca7f4de2d",
+      "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+      "job_id": 164614235246,
+      "manifest_sha256": "40edc2fb958c7e099e9db6596a4869461ca6a2a67951981a6847fc779e2b1721",
+      "native_evidence_sha256": "67ddac23962e49e422326c59ad0bcf815988004d2bd217d99b56fa841c4726da",
+      "native_sha256": "3e3bcb3a45e8d8e575b6de386cb12e39ebfacabcdf7d947271a4424c5fc0077e",
+      "range": [
+        35,
+        69
+      ],
+      "rendered_frames": 0,
+      "return_commit": "62ea0ee8a5fd9019f220deb0a2b88b7cf3afe1fd",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-stock-return-53158748024-1-01",
+      "runner_name": "GitHub Actions 1000000782",
+      "schema": 1,
+      "shard": "01",
+      "static_sha256": "eb0f84ef03bbf7b07b41c97276ad1f087ab370e0ba60233dda7f225f53603d51",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164614235246,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 71,
+      "collection_spec_sha256": "0d6a9721ff2617e5abae8db8e1c3b2a05b4a87fc5af9c79fd9df292477f547b1",
+      "frames": 35,
+      "full_spec_sha256": "6261650fa1db198152105424bf88b3798efacca4db90486b37d2e74ca7f4de2d",
+      "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+      "job_id": 164614235236,
+      "manifest_sha256": "876e0c34932d03fc31e143eb511491b38a37a1e3ee82dc4c18d5a220f5e4290c",
+      "native_evidence_sha256": "51dd0ac5b991116c86139f1680d2f4b5148c190f4379781b176bf1c423df8ae6",
+      "native_sha256": "3e3bcb3a45e8d8e575b6de386cb12e39ebfacabcdf7d947271a4424c5fc0077e",
+      "range": [
+        70,
+        104
+      ],
+      "rendered_frames": 0,
+      "return_commit": "2d76ee7e1ba47bbfe4bca2840a7fb79d04f50b6f",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-stock-return-53158748024-1-02",
+      "runner_name": "GitHub Actions 1000000781",
+      "schema": 1,
+      "shard": "02",
+      "static_sha256": "eb0f84ef03bbf7b07b41c97276ad1f087ab370e0ba60233dda7f225f53603d51",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164614235236,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 106,
+      "collection_spec_sha256": "049cf51db11678b4b4aa62b3552700bf951f4d0048d08af3ddcb5a3126601549",
+      "frames": 35,
+      "full_spec_sha256": "6261650fa1db198152105424bf88b3798efacca4db90486b37d2e74ca7f4de2d",
+      "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+      "job_id": 164614235276,
+      "manifest_sha256": "9fc0c7e472790ec9076bb8157fb05c675662868373f031fd4266636ed5fa7cb4",
+      "native_evidence_sha256": "4aade01c6f3dc8bdcb4878802d208e6b6001596f2ff930a41c55ec109e7d11cf",
+      "native_sha256": "3e3bcb3a45e8d8e575b6de386cb12e39ebfacabcdf7d947271a4424c5fc0077e",
+      "range": [
+        105,
+        139
+      ],
+      "rendered_frames": 0,
+      "return_commit": "7102fe451cd83de498edb6d2355d7d412de3c8c5",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-stock-return-53158748024-1-03",
+      "runner_name": "GitHub Actions 1000000783",
+      "schema": 1,
+      "shard": "03",
+      "static_sha256": "eb0f84ef03bbf7b07b41c97276ad1f087ab370e0ba60233dda7f225f53603d51",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164614235276,
+      "terminal_status": "completed"
+    }
+  ]
+}
