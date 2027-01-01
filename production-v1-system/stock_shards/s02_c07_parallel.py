@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Exact EP02 S02 C06 nonrender evidence collection and aggregate; no production stage approval."""
+"""Exact EP02 S02 C07 nonrender evidence collection and aggregate; no production stage approval."""
 import argparse, hashlib, json, math, os, pathlib, re, shutil, subprocess, sys, tempfile, gzip
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 import v1, style_guard as style, family_policy as family, cinematic_guard as cinema
-NATIVE="d9db9a61c59d06550360d990e14ef47bb0d6662462ee5a47a27ce1568abe6262"
-SPEC="d0c7d3d26efabd9c959fc2714a156cf636c2523c080f2503d328e286e0bf78d8"
+NATIVE="23b5dfdbe9ff511ec3e436679707098164b82647f593efb69ceada9016d84f21"
+SPEC="d344d5594e4f1eb6e13d5e1805ad6a3cd4971e3e800bfb844a6dd56e56cd8ec3"
 INVENTORY="bc4c926d9647af1000e087a0950df01e6d4e1e61929acafc0ec707cd6c9a9365"
 COLLECTOR="0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9"
 V1="684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
@@ -15,7 +15,7 @@ SHARDS={"00":(170,248),"01":(249,327),"02":(328,405),"03":(406,483)}
 DYNAMIC=("frames","diagnostics","cinematic")
 RANGE=("frame_range","blender_first_frame")
 REPO="decadentnz03-svg/ro"
-BRANCH="refs/heads/jax-family/de-ch-20270101/ep02-c06-production-s02"
+BRANCH="refs/heads/jax-family/de-ch-20270101/ep02-c07-production-s02"
 STATIC={"schema","method","native_sha256","inventory_sha256","actor_identities","roles","prop_anchors","cameras","fps","resolution","engine","camera_render_mapping","limits"}
 
 def need(x,msg):
@@ -100,7 +100,7 @@ def unpack(dir):
     need(raw==data(result),"noncanonical stock serialization")
     return result,hashlib.sha256(raw).hexdigest()
 def return_ref(shard,e):
-    return f"refs/heads/jax-family/de-ch-20270101/ep02-s02-c06-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
+    return f"refs/heads/jax-family/de-ch-20270101/ep02-s02-c07-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
 def collect(args):
     e=env();root=args.root.resolve();s,_=cfg(root)
     shard=args.shard
@@ -153,7 +153,7 @@ def global_assess(root,s,clock,snap):
     active=style.native_cast_required(root,s,c,clock,deps,inv,snap,donor)
     style.donor_coverage(root,s,c,deps,donor,set(c["targets"]))
     prior=read(root/"current-C06-actual-provider-n398-stock.json")
-    need(prior["native_sha256"]==NATIVE and snap["frames"]["398"]==prior["frames"]["398"],"current full actual n398 differs from accepted actual one-frame provider native")
+    need(prior["native_sha256"]=="d9db9a61c59d06550360d990e14ef47bb0d6662462ee5a47a27ce1568abe6262" and snap["frames"]["398"]==prior["frames"]["398"],"current C07 actual n398 differs from approved exact earlier C06 actual context (different native hash explicitly, camera-only parity)")
     need(snap["actor_identities"]==prior["actor_identities"],"actual current cast differs from previous real reviewed provider")
     need(active==set(prior["actor_identities"]),"current source 10-active scope differs")
     for a in active:

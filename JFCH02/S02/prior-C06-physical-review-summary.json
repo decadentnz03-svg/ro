@@ -1,0 +1,1205 @@
+{
+  "scope": "Historical actual C06 independent current physical baseline; 45,513 all exact occurrence tuples/160 groups produced, A5 independently confirmed. C07 new exact all314 current provider physical parity mandatory, no current gate claim.",
+  "native_sha256": "d9db9a61c59d06550360d990e14ef47bb0d6662462ee5a47a27ce1568abe6262",
+  "provider_snapshot_sha256": "531f4c667d0f9dfd01b26b45bce0f4d534f28da6e4347664c328ae23af689207",
+  "frame_range": [
+    170,
+    483
+  ],
+  "all_exact_provider_candidate_rows": 45513,
+  "counts": {
+    "actor_sole_ground": 3118,
+    "visible_same_bed_assembly": 16429,
+    "hidden_by_actual_native": 16038,
+    "bed_leg_ground": 5024,
+    "visible_knitting_join": 4710,
+    "visible_source_bridge_anchor": 194
+  },
+  "max_actual_visible_support_abs_gap_BU": 1.1920928955078125e-07,
+  "unresolved": [],
+  "visible_actor_bed_special": [],
+  "pairs": [
+    {
+      "actor": "BlondDark | Left Leg",
+      "art": "island.purple",
+      "counts": {
+        "actor_sole_ground": 314
+      }
+    },
+    {
+      "actor": "BlondDark | Right Leg",
+      "art": "island.purple",
+      "counts": {
+        "actor_sole_ground": 314
+      }
+    },
+    {
+      "actor": "CatBlack | Left Leg",
+      "art": "island.purple",
+      "counts": {
+        "actor_sole_ground": 314
+      }
+    },
+    {
+      "actor": "CatBlack | Right Leg",
+      "art": "island.purple",
+      "counts": {
+        "actor_sole_ground": 314
+      }
+    },
+    {
+      "actor": "Grandma | Left Leg",
+      "art": "island.green",
+      "counts": {
+        "actor_sole_ground": 69
+      }
+    },
+    {
+      "actor": "Grandma | Right Leg",
+      "art": "island.green",
+      "counts": {
+        "actor_sole_ground": 69
+      }
+    },
+    {
+      "actor": "Lead | Left Leg",
+      "art": "island.purple",
+      "counts": {
+        "actor_sole_ground": 314
+      }
+    },
+    {
+      "actor": "Lead | Right Leg",
+      "art": "island.purple",
+      "counts": {
+        "actor_sole_ground": 314
+      }
+    },
+    {
+      "actor": "Left Hand | sculpt",
+      "art": "bed.blue.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 1
+      }
+    },
+    {
+      "actor": "Left Hand | sculpt",
+      "art": "bed.blue.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 1
+      }
+    },
+    {
+      "actor": "Left Leg | sculpt",
+      "art": "bed.blue.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 22
+      }
+    },
+    {
+      "actor": "Left Leg | sculpt",
+      "art": "bed.blue.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 1
+      }
+    },
+    {
+      "actor": "Left Leg | sculpt",
+      "art": "bed.yellow.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 5
+      }
+    },
+    {
+      "actor": "Redhead | Left Leg",
+      "art": "island.green",
+      "counts": {
+        "actor_sole_ground": 56
+      }
+    },
+    {
+      "actor": "Redhead | Right Leg",
+      "art": "island.green",
+      "counts": {
+        "actor_sole_ground": 56
+      }
+    },
+    {
+      "actor": "Right Leg | sculpt",
+      "art": "bed.blue.break.wood-fragment.on-floor",
+      "counts": {
+        "hidden_by_actual_native": 4
+      }
+    },
+    {
+      "actor": "S02 knitting needle left",
+      "art": "S02 knitting cloth raised weave 4",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting needle left",
+      "art": "S02 knitting cloth raised weave 5",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting needle left",
+      "art": "S02 knitting cloth raised weave 6",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting needle right",
+      "art": "S02 knitting cloth raised weave 4",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting needle right",
+      "art": "S02 knitting cloth raised weave 5",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting needle right",
+      "art": "S02 knitting cloth raised weave 6",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting cloth raised weave 0",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting cloth raised weave 1",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting cloth raised weave 2",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting cloth raised weave 3",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting cloth raised weave 4",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting cloth raised weave 5",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting cloth raised weave 6",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting needle left",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 knitting red rectangle",
+      "art": "S02 knitting needle right",
+      "counts": {
+        "visible_knitting_join": 314
+      }
+    },
+    {
+      "actor": "S02 unfinished green bridge block 1",
+      "art": "island.green",
+      "counts": {
+        "visible_source_bridge_anchor": 194
+      }
+    },
+    {
+      "actor": "Sky02 blue.blond BlondWhite | Left Leg",
+      "art": "island.blue",
+      "counts": {
+        "actor_sole_ground": 115,
+        "hidden_by_actual_native": 42
+      }
+    },
+    {
+      "actor": "Sky02 blue.blond BlondWhite | Right Leg",
+      "art": "island.blue",
+      "counts": {
+        "actor_sole_ground": 115,
+        "hidden_by_actual_native": 42
+      }
+    },
+    {
+      "actor": "Sky02 blue.long-dark Brunette | Left Leg",
+      "art": "island.blue",
+      "counts": {
+        "actor_sole_ground": 115,
+        "hidden_by_actual_native": 42
+      }
+    },
+    {
+      "actor": "Sky02 blue.long-dark Brunette | Right Leg",
+      "art": "island.blue",
+      "counts": {
+        "actor_sole_ground": 115,
+        "hidden_by_actual_native": 42
+      }
+    },
+    {
+      "actor": "Sky02 yellow.dark-short SkyBlue | Left Leg",
+      "art": "island.yellow",
+      "counts": {
+        "actor_sole_ground": 131,
+        "hidden_by_actual_native": 26
+      }
+    },
+    {
+      "actor": "Sky02 yellow.dark-short SkyBlue | Right Leg",
+      "art": "island.yellow",
+      "counts": {
+        "actor_sole_ground": 131,
+        "hidden_by_actual_native": 26
+      }
+    },
+    {
+      "actor": "Sky02 yellow.rust-hair AuburnPlaid | Left Leg",
+      "art": "island.yellow",
+      "counts": {
+        "actor_sole_ground": 131,
+        "hidden_by_actual_native": 26
+      }
+    },
+    {
+      "actor": "Sky02 yellow.rust-hair AuburnPlaid | Right Leg",
+      "art": "island.yellow",
+      "counts": {
+        "actor_sole_ground": 131,
+        "hidden_by_actual_native": 26
+      }
+    },
+    {
+      "actor": "bed.blue.blanket",
+      "art": "bed.blue.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.blanket",
+      "art": "bed.blue.break.blanket.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.blanket",
+      "art": "bed.blue.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.blanket",
+      "art": "bed.blue.break.mattress.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.blanket",
+      "art": "bed.blue.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 224,
+        "hidden_by_actual_native": 90
+      }
+    },
+    {
+      "actor": "bed.blue.blanket",
+      "art": "bed.blue.pillow",
+      "counts": {
+        "visible_same_bed_assembly": 224,
+        "hidden_by_actual_native": 90
+      }
+    },
+    {
+      "actor": "bed.blue.break.mattress.left",
+      "art": "bed.blue.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.break.mattress.left",
+      "art": "bed.blue.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.break.mattress.right",
+      "art": "bed.blue.break.blanket.right",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.break.mattress.right",
+      "art": "bed.blue.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.break.mattress.right",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.headboard",
+      "counts": {
+        "visible_same_bed_assembly": 224,
+        "hidden_by_actual_native": 90
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.leg.-0.68.-0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.leg.-0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.leg.0.68.-0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.leg.0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.blue.frame",
+      "art": "bed.blue.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 224,
+        "hidden_by_actual_native": 90
+      }
+    },
+    {
+      "actor": "bed.blue.headboard",
+      "art": "bed.blue.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.headboard",
+      "art": "bed.blue.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.headboard",
+      "art": "bed.blue.break.mattress.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.headboard",
+      "art": "bed.blue.leg.-0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 224,
+        "hidden_by_actual_native": 90
+      }
+    },
+    {
+      "actor": "bed.blue.headboard",
+      "art": "bed.blue.leg.0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 224,
+        "hidden_by_actual_native": 90
+      }
+    },
+    {
+      "actor": "bed.blue.headboard",
+      "art": "bed.blue.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 224,
+        "hidden_by_actual_native": 90
+      }
+    },
+    {
+      "actor": "bed.blue.leg.-0.68.-0.91",
+      "art": "island.blue",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.blue.leg.-0.68.0.91",
+      "art": "bed.blue.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.leg.-0.68.0.91",
+      "art": "island.blue",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.blue.leg.0.68.-0.91",
+      "art": "island.blue",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.blue.leg.0.68.0.91",
+      "art": "bed.blue.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.leg.0.68.0.91",
+      "art": "island.blue",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.blue.mattress",
+      "art": "bed.blue.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.mattress",
+      "art": "bed.blue.break.blanket.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.mattress",
+      "art": "bed.blue.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.mattress",
+      "art": "bed.blue.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.mattress",
+      "art": "bed.blue.break.mattress.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.blue.pillow",
+      "art": "bed.blue.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.pillow",
+      "art": "bed.blue.break.blanket.right",
+      "counts": {
+        "hidden_by_actual_native": 224,
+        "visible_same_bed_assembly": 90
+      }
+    },
+    {
+      "actor": "bed.blue.pillow",
+      "art": "bed.blue.break.wood-fragment.on-left-top",
+      "counts": {
+        "visible_same_bed_assembly": 82
+      }
+    },
+    {
+      "actor": "bed.green.blanket",
+      "art": "bed.green.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.blanket",
+      "art": "bed.green.pillow",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.frame",
+      "art": "bed.green.headboard",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.frame",
+      "art": "bed.green.leg.-0.68.-0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.frame",
+      "art": "bed.green.leg.-0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.frame",
+      "art": "bed.green.leg.0.68.-0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.frame",
+      "art": "bed.green.leg.0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.frame",
+      "art": "bed.green.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.headboard",
+      "art": "bed.green.leg.-0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.headboard",
+      "art": "bed.green.leg.0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.headboard",
+      "art": "bed.green.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.green.leg.-0.68.-0.91",
+      "art": "island.green",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.green.leg.-0.68.0.91",
+      "art": "island.green",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.green.leg.0.68.-0.91",
+      "art": "island.green",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.green.leg.0.68.0.91",
+      "art": "island.green",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.purple.-1.headboard",
+      "art": "bed.purple.-1.slab",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.purple.-1.pillow",
+      "art": "bed.purple.-1.slab",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.purple.1.headboard",
+      "art": "bed.purple.1.slab",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.purple.1.pillow",
+      "art": "bed.purple.1.slab",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.blanket",
+      "art": "bed.red.headboard",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.red.blanket",
+      "art": "bed.red.mattress",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.red.blanket",
+      "art": "island.green",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.red.break.mattress.left",
+      "art": "bed.red.break.blanket.left",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.break.mattress.left",
+      "art": "bed.red.break.headboard.jagged-stumps",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.break.mattress.right",
+      "art": "bed.red.break.blanket.right",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.break.mattress.right",
+      "art": "bed.red.break.headboard.jagged-stumps",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.frame",
+      "art": "bed.red.break.headboard.jagged-stumps",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.frame",
+      "art": "bed.red.break.mattress.left",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.frame",
+      "art": "bed.red.break.mattress.right",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.frame",
+      "art": "bed.red.leg.-0.68.-0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.frame",
+      "art": "bed.red.leg.-0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.frame",
+      "art": "bed.red.leg.0.68.-0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.frame",
+      "art": "bed.red.leg.0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.headboard",
+      "art": "bed.red.mattress",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.red.headboard",
+      "art": "island.green",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.red.leg.-0.68.-0.91",
+      "art": "island.red",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.red.leg.-0.68.0.91",
+      "art": "bed.red.break.headboard.jagged-stumps",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.leg.-0.68.0.91",
+      "art": "island.red",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.red.leg.0.68.-0.91",
+      "art": "island.red",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.red.leg.0.68.0.91",
+      "art": "bed.red.break.headboard.jagged-stumps",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.red.leg.0.68.0.91",
+      "art": "island.red",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.red.mattress",
+      "art": "island.green",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.blanket",
+      "art": "bed.yellow.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.blanket",
+      "art": "bed.yellow.break.blanket.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.blanket",
+      "art": "bed.yellow.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.blanket",
+      "art": "bed.yellow.break.mattress.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.blanket",
+      "art": "bed.yellow.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 255,
+        "hidden_by_actual_native": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.blanket",
+      "art": "bed.yellow.pillow",
+      "counts": {
+        "visible_same_bed_assembly": 255,
+        "hidden_by_actual_native": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.break.mattress.left",
+      "art": "bed.yellow.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.break.mattress.left",
+      "art": "bed.yellow.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.break.mattress.right",
+      "art": "bed.yellow.break.blanket.right",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.break.mattress.right",
+      "art": "bed.yellow.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.break.mattress.right",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.headboard",
+      "counts": {
+        "visible_same_bed_assembly": 255,
+        "hidden_by_actual_native": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.leg.-0.68.-0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.leg.-0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.leg.0.68.-0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.leg.0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.frame",
+      "art": "bed.yellow.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 255,
+        "hidden_by_actual_native": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.headboard",
+      "art": "bed.yellow.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.headboard",
+      "art": "bed.yellow.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.headboard",
+      "art": "bed.yellow.break.mattress.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.headboard",
+      "art": "bed.yellow.leg.-0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 255,
+        "hidden_by_actual_native": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.headboard",
+      "art": "bed.yellow.leg.0.68.0.91",
+      "counts": {
+        "visible_same_bed_assembly": 255,
+        "hidden_by_actual_native": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.headboard",
+      "art": "bed.yellow.mattress",
+      "counts": {
+        "visible_same_bed_assembly": 255,
+        "hidden_by_actual_native": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.leg.-0.68.-0.91",
+      "art": "island.yellow",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.leg.-0.68.0.91",
+      "art": "bed.yellow.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.leg.-0.68.0.91",
+      "art": "island.yellow",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.leg.0.68.-0.91",
+      "art": "island.yellow",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.leg.0.68.0.91",
+      "art": "bed.yellow.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.leg.0.68.0.91",
+      "art": "island.yellow",
+      "counts": {
+        "bed_leg_ground": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.mattress",
+      "art": "bed.yellow.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.mattress",
+      "art": "bed.yellow.break.blanket.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.mattress",
+      "art": "bed.yellow.break.headboard.jagged-stumps",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.mattress",
+      "art": "bed.yellow.break.mattress.left",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.mattress",
+      "art": "bed.yellow.break.mattress.right",
+      "counts": {
+        "hidden_by_actual_native": 314
+      }
+    },
+    {
+      "actor": "bed.yellow.pillow",
+      "art": "bed.yellow.break.blanket.left",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.pillow",
+      "art": "bed.yellow.break.blanket.right",
+      "counts": {
+        "hidden_by_actual_native": 255,
+        "visible_same_bed_assembly": 59
+      }
+    },
+    {
+      "actor": "bed.yellow.pillow",
+      "art": "bed.yellow.break.wood-fragment.on-left-top",
+      "counts": {
+        "visible_same_bed_assembly": 51
+      }
+    }
+  ],
+  "actual_render_modifiers": [
+    {
+      "object": "Left Hand | sculpt",
+      "actual_render_level": 1,
+      "vertices": 44358
+    },
+    {
+      "object": "Left Leg | sculpt",
+      "actual_render_level": 1,
+      "vertices": 30386
+    },
+    {
+      "object": "Right Leg | sculpt",
+      "actual_render_level": 1,
+      "vertices": 30386
+    }
+  ],
+  "exact_full_prior_physical_review_sha256": "488b3c13c7db50990ff3364be069c78807e5e97eae9702387db19e4fbb02a379"
+}
