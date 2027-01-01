@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "root_id": "/root",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep01",
+  "free_authorized": true,
+  "max_free_parallel_jobs": 1,
+  "owner_approval_scope": "Owner explicitly selected public repository, no encryption or secret, only GitHub actual render and no skipped required stock steps. Root approved ONE next standard public GitHub-hosted runner slot. No premium or paid runners, no paid artifacts or caches. Runtime capacity must be verified by actual current GitHub job readback before partition; this file alone does not assert current run allocation.",
+  "prior_verified_prepare": {
+    "run_id": 53121332205,
+    "job_id": 164497049128,
+    "conclusion": "success",
+    "runner_name": "GitHub Actions 1000000718",
+    "runner_environment": "github-hosted",
+    "runner_label": "ubuntu-22.04",
+    "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+    "source_commit": "64c82f84b8c74dfd69a1040854a3c7b1e2b9b378",
+    "actual_return_commit": "ef18141b872f08687813c6459a108bb898cda113",
+    "native_evidence_sha256": "05b414bb0a32a0cabb0c928d0991f5944b820f4fe55d422eda215dd835784f79",
+    "status": "actual stock nonrender success, no completed V1.1 render"
+  }
+}

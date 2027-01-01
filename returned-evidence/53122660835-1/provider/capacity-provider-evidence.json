@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "current_authenticated_job": {
+    "id": 164501250695,
+    "run_id": 53122660835,
+    "workflow_name": "JFCH01 S01 exact stock V1.1 witnesses",
+    "head_branch": "jax-family/de-ch-20270101/ep01",
+    "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53122660835",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOWht8dc8AAAAmTQnihw",
+    "head_sha": "510d8e00b214f8b2146958de90ed8e41b06fb71d",
+    "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164501250695",
+    "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53122660835/job/164501250695",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2027-01-01T10:00:08Z",
+    "started_at": "2027-01-01T10:00:13Z",
+    "completed_at": null,
+    "name": "witness-native-v11",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2027-01-01T10:00:14Z",
+        "completed_at": "2027-01-01T10:00:14Z"
+      },
+      {
+        "name": "Check out exact admitted witness job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2027-01-01T10:00:14Z",
+        "completed_at": "2027-01-01T10:00:15Z"
+      },
+      {
+        "name": "Install exact official Blender and verification tools",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2027-01-01T10:00:15Z",
+        "completed_at": "2027-01-01T10:14:23Z"
+      },
+      {
+        "name": "Verify exact actual source-native evidence and stock lock",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2027-01-01T10:14:23Z",
+        "completed_at": "2027-01-01T10:14:23Z"
+      },
+      {
+        "name": "Verify external initial checkpoint and render exact allocated stock witnesses",
+        "status": "in_progress",
+        "conclusion": null,
+        "number": 5,
+        "started_at": "2027-01-01T10:14:23Z",
+        "completed_at": null
+      },
+      {
+        "name": "Post Check out exact admitted witness job",
+        "status": "pending",
+        "conclusion": null,
+        "number": 10,
+        "started_at": null,
+        "completed_at": null
+      }
+    ],
+    "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164501250695",
+    "labels": [
+      "ubuntu-22.04"
+    ],
+    "runner_id": 1000000721,
+    "runner_name": "GitHub Actions 1000000721",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+  },
+  "github_hosted_standard_runner": true,
+  "actual_runner_name": "GitHub Actions 1000000721",
+  "public_repo_verified": true,
+  "prior_stock_collect_receipt": {
+    "run_id": 53121332205,
+    "job_id": 164497049128,
+    "conclusion": "success",
+    "runner_name": "GitHub Actions 1000000718",
+    "runner_environment": "github-hosted",
+    "runner_label": "ubuntu-22.04",
+    "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+    "source_commit": "64c82f84b8c74dfd69a1040854a3c7b1e2b9b378",
+    "actual_return_commit": "ef18141b872f08687813c6459a108bb898cda113",
+    "native_evidence_sha256": "05b414bb0a32a0cabb0c928d0991f5944b820f4fe55d422eda215dd835784f79",
+    "status": "actual stock nonrender success, no completed V1.1 render"
+  },
+  "repo_readback": {
+    "path": "repo-provider-readback.json",
+    "sha256": "c4ab60b75da40d7a3858ac6fcf26be9121e0a74b3654fd9f3a426ede0bae7710"
+  },
+  "job_readback": {
+    "path": "job-provider-readback.json",
+    "sha256": "1493b0b13416c7d7cd44486aa9dee65788f5703267f424b7d70acdb3c35cf68a"
+  },
+  "scope": "ONE current actual standard public GH-hosted job, authorized free runner only; no premium or concurrent allocation."
+}
