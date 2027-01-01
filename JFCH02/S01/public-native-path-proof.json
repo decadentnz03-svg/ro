@@ -1,0 +1,29 @@
+{
+  "private_native_sha256": "00518ecc38b3c2f0aaa7a05a82f83a9da5362f80a14a446dd65cfd615c230812",
+  "public_native_sha256": "73b7cdef1e7e5e9de14fa02d4aa480c639b98958a753ca86903e092848feddcd",
+  "change": "Blender official make_paths_relative on separate copy, 134 historical append references made relative, packed images already relative. No geometry/skin/face/rig/camera/timing/audio modifications. No external source duplicate or private filesystem paths.",
+  "stock_evaluated_n0_exact_all_fields_except_native_file_sha": true,
+  "all_170_native_regression_probes": {
+    "preflight-evaluated-all.json": {
+      "same_as_reviewed_private_scene": true,
+      "post_relative_native_probe_sha256": "4949f7a6bdb91d48c86d9e5e01b088b19b9c1f3ed6bae96712c1045fd7aec808"
+    },
+    "action-contact-scan.json": {
+      "same_as_reviewed_private_scene": true,
+      "post_relative_native_probe_sha256": "7e1f484d9fb9ab7eb6267c35e41eb0d85847853dbe3584a1f891eaa277b6ae71"
+    },
+    "action-costume-contact-scan.json": {
+      "same_as_reviewed_private_scene": true,
+      "post_relative_native_probe_sha256": "8054e8c0af7071ab7956446e2b39cac75ab30ffedf50a3976e35d78e7c0cb69d"
+    },
+    "face-frustum-rays.json": {
+      "same_as_reviewed_private_scene": true,
+      "post_relative_native_probe_sha256": "154ae391cf557262b1788eebdb4b6ca8fce2c77a5735c8adfdfc4d600666abab"
+    }
+  },
+  "actual_target_identity_sample_scope": [
+    0,
+    0
+  ],
+  "scope": "Actual non-render evidence only, not stage lock or visual approval."
+}
