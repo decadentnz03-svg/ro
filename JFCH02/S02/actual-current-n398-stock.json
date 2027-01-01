@@ -107,22 +107,22 @@
       "camera": {
         "active": "S02 actual source camera 398",
         "forward": [
-          0.0,
-          0.976398289,
-          -0.21597755
+          0.282166332,
+          0.846498907,
+          -0.451466084
         ],
-        "lens": 39.0,
+        "lens": 16.5,
         "ortho_scale": 6.0,
         "position": [
-          28.786764145,
-          -23.0,
-          8.600000381
+          26.600000381,
+          -9.800000191,
+          8.5
         ],
         "type": "PERSP",
         "up": [
-          0.0,
-          0.21597755,
-          0.976398289
+          0.142766073,
+          0.428298324,
+          0.892288148
         ]
       },
       "camera_inside_closed_solid": [],
@@ -130,7 +130,7 @@
       "rays": [
         {
           "category": "actor_or_none",
-          "depth": 20.439956,
+          "depth": 7.880951,
           "object": "Torso | sculpt"
         },
         {
@@ -145,12 +145,12 @@
         },
         {
           "category": "art",
-          "depth": 18.553263,
+          "depth": 10.265533,
           "object": "island.blue"
         },
         {
           "category": "art",
-          "depth": 18.553261,
+          "depth": 10.265533,
           "object": "island.blue"
         }
       ],
@@ -162,9 +162,9 @@
       "camera_points": {
         "BlondDark hair": {
           "center_ndc": [
-            -1.757961273,
-            0.678347111,
-            82.810066223
+            -2.115307808,
+            0.666249514,
+            35.005096436
           ],
           "first_hit": "BlondDark | Head",
           "origin_world": [
@@ -175,9 +175,9 @@
         },
         "BlondDark | Head": {
           "center_ndc": [
-            -1.757572651,
-            0.677473545,
-            82.824317932
+            -2.113083601,
+            0.665337741,
+            35.034893036
           ],
           "first_hit": "BlondDark | Head",
           "origin_world": [
@@ -188,9 +188,9 @@
         },
         "BlondDark | Left Arm": {
           "center_ndc": [
-            -1.770854712,
-            0.658236623,
-            81.991348267
+            -2.113626719,
+            0.644574225,
+            34.791984558
           ],
           "first_hit": "BlondDark | Left Arm",
           "origin_world": [
@@ -201,9 +201,9 @@
         },
         "BlondDark | Left Leg": {
           "center_ndc": [
-            -1.748895049,
-            0.636517763,
-            83.068588257
+            -2.032058239,
+            0.623432577,
+            36.085285187
           ],
           "first_hit": "BlondDark | Left Leg",
           "origin_world": [
@@ -214,11 +214,11 @@
         },
         "BlondDark | Right Arm": {
           "center_ndc": [
-            -1.719296098,
-            0.660482705,
-            84.318069458
+            -2.006629705,
+            0.649051011,
+            36.671977997
           ],
-          "first_hit": "BlondDark | Right Arm",
+          "first_hit": "Lead | Left Arm",
           "origin_world": [
             -68.375198364,
             62.025730133,
@@ -227,11 +227,11 @@
         },
         "BlondDark | Right Leg": {
           "center_ndc": [
-            -1.73036921,
-            0.637552321,
-            83.910469055
+            -1.994950294,
+            0.625439525,
+            36.765533447
           ],
-          "first_hit": "BlondDark | Left Leg",
+          "first_hit": "BlondDark | Right Leg",
           "origin_world": [
             -68.387954712,
             61.231117249,
@@ -240,9 +240,9 @@
         },
         "BlondDark | Torso": {
           "center_ndc": [
-            -1.749828696,
-            0.660064638,
-            83.109413147
+            -2.069379091,
+            0.647421658,
+            35.630828857
           ],
           "first_hit": "BlondDark | Torso",
           "origin_world": [
@@ -253,11 +253,11 @@
         },
         "Brain freeze": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -266,11 +266,11 @@
         },
         "Brain freeze.001": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -279,11 +279,11 @@
         },
         "Brain freeze.002": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -292,11 +292,11 @@
         },
         "Brain freeze.003": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -305,11 +305,11 @@
         },
         "Brain freeze.004": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -318,11 +318,11 @@
         },
         "Brain freeze.005": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -331,11 +331,11 @@
         },
         "Brain freeze.006": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -344,11 +344,11 @@
         },
         "Brain freeze.007": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -357,11 +357,11 @@
         },
         "Brain freeze.008": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -370,11 +370,11 @@
         },
         "Brain freeze.009": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -383,11 +383,11 @@
         },
         "Brain freeze.010": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -396,11 +396,11 @@
         },
         "Brain freeze.011": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -409,11 +409,11 @@
         },
         "Brain freeze.012": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -422,11 +422,11 @@
         },
         "Brain freeze.013": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -435,9 +435,9 @@
         },
         "Cat ear accessory": {
           "center_ndc": [
-            -1.861617565,
-            0.673006773,
-            82.600509644
+            -2.307276964,
+            0.657912135,
+            33.740314484
           ],
           "first_hit": "CatBlack | Head",
           "origin_world": [
@@ -448,9 +448,9 @@
         },
         "Cat ear accessory.001": {
           "center_ndc": [
-            -1.861617565,
-            0.673006773,
-            82.600509644
+            -2.307276964,
+            0.657912135,
+            33.740314484
           ],
           "first_hit": "CatBlack | Head",
           "origin_world": [
@@ -461,9 +461,9 @@
         },
         "Cat outfit draped chain": {
           "center_ndc": [
-            -1.853003025,
-            0.665192783,
-            82.474845886
+            -2.277692556,
+            0.649647653,
+            33.930427551
           ],
           "first_hit": "Cat outfit draped chain",
           "origin_world": [
@@ -474,9 +474,9 @@
         },
         "Cat outfit draped chain.001": {
           "center_ndc": [
-            -1.849640846,
-            0.664765298,
-            82.610824585
+            -2.269181967,
+            0.649325907,
+            34.052940369
           ],
           "first_hit": "Cat outfit draped chain.001",
           "origin_world": [
@@ -487,9 +487,9 @@
         },
         "Cat outfit draped chain.002": {
           "center_ndc": [
-            -1.847054005,
-            0.665229142,
-            82.718719482
+            -2.263992786,
+            0.64993161,
+            34.133480072
           ],
           "first_hit": "Cat outfit draped chain.002",
           "origin_world": [
@@ -500,9 +500,9 @@
         },
         "Cat outfit draped chain.003": {
           "center_ndc": [
-            -1.845644474,
-            0.666627467,
-            82.781814575
+            -2.263102055,
+            0.651493669,
+            34.157131195
           ],
           "first_hit": "Cat outfit draped chain.003",
           "origin_world": [
@@ -513,9 +513,9 @@
         },
         "Cat outfit draped chain.004": {
           "center_ndc": [
-            -1.845410347,
-            0.669106662,
-            82.800010681
+            -2.266756296,
+            0.65417558,
+            34.120922089
           ],
           "first_hit": "Cat outfit draped chain.004",
           "origin_world": [
@@ -526,9 +526,9 @@
         },
         "CatBlack hair": {
           "center_ndc": [
-            -1.864853024,
-            0.679953635,
-            82.487503052
+            -2.327070951,
+            0.665412545,
+            33.504085541
           ],
           "first_hit": "CatBlack hair",
           "origin_world": [
@@ -539,9 +539,9 @@
         },
         "CatBlack | Head": {
           "center_ndc": [
-            -1.864430547,
-            0.679046392,
-            82.502243042
+            -2.324473143,
+            0.664428234,
+            33.534896851
           ],
           "first_hit": "CatBlack hair",
           "origin_world": [
@@ -552,9 +552,9 @@
         },
         "CatBlack | Left Arm": {
           "center_ndc": [
-            -1.879351377,
-            0.659084916,
-            81.64087677
+            -2.326655149,
+            0.641977072,
+            33.283706665
           ],
           "first_hit": "CatBlack | Left Arm",
           "origin_world": [
@@ -565,9 +565,9 @@
         },
         "CatBlack | Left Leg": {
           "center_ndc": [
-            -1.855096817,
-            0.636529028,
-            82.754837036
+            -2.23050952,
+            0.619290411,
+            34.621097565
           ],
           "first_hit": "CatBlack | Left Leg",
           "origin_world": [
@@ -578,9 +578,9 @@
         },
         "CatBlack | Right Arm": {
           "center_ndc": [
-            -1.822756886,
-            0.661390722,
-            84.046913147
+            -2.199717522,
+            0.646939576,
+            35.227798462
           ],
           "first_hit": "CatBlack | Right Arm",
           "origin_world": [
@@ -591,11 +591,11 @@
         },
         "CatBlack | Right Leg": {
           "center_ndc": [
-            -1.834768414,
-            0.637602389,
-            83.625419617
+            -2.186619043,
+            0.621532857,
+            35.324542999
           ],
-          "first_hit": "CatBlack | Left Leg",
+          "first_hit": "CatBlack | Right Leg",
           "origin_world": [
             -72.590950012,
             60.94581604,
@@ -604,9 +604,9 @@
         },
         "CatBlack | Torso": {
           "center_ndc": [
-            -1.856011629,
-            0.660970449,
-            82.797050476
+            -2.273505926,
+            0.645115077,
+            34.15114975
           ],
           "first_hit": "CatBlack | Torso",
           "origin_world": [
@@ -617,11 +617,11 @@
         },
         "Dad \u00b7 S02 existing genuine Misc5-1 face surface": {
           "center_ndc": [
-            0.5,
-            0.673844159,
-            20.592321396
+            0.463946074,
+            0.655870616,
+            7.573441505
           ],
-          "first_hit": "Brain freeze.002",
+          "first_hit": "Showoff.002",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -630,11 +630,11 @@
         },
         "Fine": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -643,11 +643,11 @@
         },
         "Fine.001": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -656,11 +656,11 @@
         },
         "Fine.002": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -669,11 +669,11 @@
         },
         "Fine.003": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -682,11 +682,11 @@
         },
         "Fine.004": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -695,11 +695,11 @@
         },
         "Fine.005": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -708,11 +708,11 @@
         },
         "Fine.006": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -721,11 +721,11 @@
         },
         "Fine.007": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -734,11 +734,11 @@
         },
         "Fine.008": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -747,11 +747,11 @@
         },
         "Fine.009": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -760,11 +760,11 @@
         },
         "Fine.010": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -773,11 +773,11 @@
         },
         "Fine.011": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -786,11 +786,11 @@
         },
         "Fine.012": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -799,11 +799,11 @@
         },
         "Fine.013": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -812,11 +812,11 @@
         },
         "Fine.014": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -825,11 +825,11 @@
         },
         "Fine.015": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -838,11 +838,11 @@
         },
         "Fine.016": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -851,11 +851,11 @@
         },
         "Fine.017": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -864,11 +864,11 @@
         },
         "Fine.018": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -877,11 +877,11 @@
         },
         "Fine.019": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -890,11 +890,11 @@
         },
         "Fine.020": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -903,11 +903,11 @@
         },
         "Fine.021": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -916,11 +916,11 @@
         },
         "Fine.022": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -929,11 +929,11 @@
         },
         "Fine.023": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -942,11 +942,11 @@
         },
         "Fine.024": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -955,11 +955,11 @@
         },
         "Fine.025": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -968,11 +968,11 @@
         },
         "Fine.026": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -981,11 +981,11 @@
         },
         "Fine.027": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -994,11 +994,11 @@
         },
         "Fine.028": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1007,11 +1007,11 @@
         },
         "Fine.029": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1020,11 +1020,11 @@
         },
         "Fine.030": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1033,11 +1033,11 @@
         },
         "Fine.031": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1046,11 +1046,11 @@
         },
         "Fine.032": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1059,11 +1059,11 @@
         },
         "Fine.033": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1072,11 +1072,11 @@
         },
         "Fine.034": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1085,11 +1085,11 @@
         },
         "Fine.035": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1098,11 +1098,11 @@
         },
         "Fine.036": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1111,11 +1111,11 @@
         },
         "Fine.037": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1124,11 +1124,11 @@
         },
         "Fine.038": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1137,11 +1137,11 @@
         },
         "Fine.039": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1150,11 +1150,11 @@
         },
         "Fine.040": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1163,11 +1163,11 @@
         },
         "Fine.041": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1176,11 +1176,11 @@
         },
         "Fine.042": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1189,11 +1189,11 @@
         },
         "Fine.043": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1202,11 +1202,11 @@
         },
         "Fine.044": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1215,11 +1215,11 @@
         },
         "Fine.045": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1228,11 +1228,11 @@
         },
         "Fine.046": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1241,11 +1241,11 @@
         },
         "Fine.047": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1254,11 +1254,11 @@
         },
         "Fine.048": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1267,11 +1267,11 @@
         },
         "Fine.049": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1280,11 +1280,11 @@
         },
         "Fine.050": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1293,11 +1293,11 @@
         },
         "Fine.051": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1306,11 +1306,11 @@
         },
         "Fine.052": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1319,11 +1319,11 @@
         },
         "Fine.053": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1332,11 +1332,11 @@
         },
         "Fine.054": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1345,11 +1345,11 @@
         },
         "Fine.055": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1358,11 +1358,11 @@
         },
         "Fine.056": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1371,11 +1371,11 @@
         },
         "Fine.057": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1384,11 +1384,11 @@
         },
         "Fine.058": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1397,11 +1397,11 @@
         },
         "Fine.059": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1410,11 +1410,11 @@
         },
         "Fine.060": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1423,11 +1423,11 @@
         },
         "Fine.061": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1436,11 +1436,11 @@
         },
         "Fine.062": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1449,11 +1449,11 @@
         },
         "Fine.063": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1462,11 +1462,11 @@
         },
         "Fine.064": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1475,11 +1475,11 @@
         },
         "Fine.065": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1488,11 +1488,11 @@
         },
         "Fine.066": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1501,11 +1501,11 @@
         },
         "Fine.067": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1514,11 +1514,11 @@
         },
         "Fine.068": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1527,11 +1527,11 @@
         },
         "Fine.069": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1540,11 +1540,11 @@
         },
         "Fine.070": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1553,11 +1553,11 @@
         },
         "Fine.071": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1566,11 +1566,11 @@
         },
         "Fine.072": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1579,11 +1579,11 @@
         },
         "Fine.073": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1592,11 +1592,11 @@
         },
         "Fine.074": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1605,11 +1605,11 @@
         },
         "Fine.075": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1618,11 +1618,11 @@
         },
         "Fine.076": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -1631,11 +1631,11 @@
         },
         "Grandma / additional coherent rear silver curl R11B 0": {
           "center_ndc": [
-            -2.098102093,
-            0.557479382,
-            21.339107513
+            -31.716955185,
+            -1.760964513,
+            0.701253414
           ],
-          "first_hit": "Grandma / coiled silver curl 5",
+          "first_hit": "Grandma / coiled silver curl 13",
           "origin_world": [
             0.0,
             -1.919999838,
@@ -1644,11 +1644,11 @@
         },
         "Grandma / additional coherent rear silver curl R11B 1": {
           "center_ndc": [
-            -2.124424219,
-            0.543639243,
-            21.390148163
+            -31.426969528,
+            -1.905951381,
+            0.71629858
           ],
-          "first_hit": "Grandma / coiled silver curl 7",
+          "first_hit": "Grandma / coiled silver curl 11",
           "origin_world": [
             -0.361200005,
             -1.928599834,
@@ -1657,9 +1657,9 @@
         },
         "Grandma / additional coherent rear silver curl R11B 2": {
           "center_ndc": [
-            -2.082437277,
-            0.545688331,
-            21.468545914
+            -25.214134216,
+            -1.401719213,
+            0.879368186
           ],
           "first_hit": "Grandma / coiled silver curl 11",
           "origin_world": [
@@ -1670,9 +1670,9 @@
         },
         "Grandma / additional coherent rear silver curl R11B 3": {
           "center_ndc": [
-            -2.05938077,
-            0.543639243,
-            21.390148163
+            -23.74732399,
+            -1.321589947,
+            0.920135498
           ],
           "first_hit": "Grandma / coiled silver curl 11",
           "origin_world": [
@@ -1683,11 +1683,11 @@
         },
         "Grandma / additional coherent rear silver curl R11B 4": {
           "center_ndc": [
-            -2.116405487,
-            0.532692611,
-            21.411392212
+            -27.719860077,
+            -1.741692781,
+            0.808510661
           ],
-          "first_hit": "Grandma / coiled silver curl 7",
+          "first_hit": "Grandma / coiled silver curl 9",
           "origin_world": [
             -0.300999999,
             -1.954399824,
@@ -1696,11 +1696,11 @@
         },
         "Grandma / additional coherent rear silver curl R11B 5": {
           "center_ndc": [
-            -2.078765631,
-            0.534646511,
-            21.49911499
+            -22.956537247,
+            -1.331652164,
+            0.963814855
           ],
-          "first_hit": "Grandma / coiled silver curl 9",
+          "first_hit": "Grandma / additional coherent rear silver curl R11B 3",
           "origin_world": [
             0.0,
             -1.859799862,
@@ -1709,11 +1709,11 @@
         },
         "Grandma / additional coherent rear silver curl R11B 6": {
           "center_ndc": [
-            -2.062256336,
-            0.532692611,
-            21.411392212
+            -22.344732285,
+            -1.312230825,
+            0.978374839
           ],
-          "first_hit": "Grandma / coiled silver curl 9",
+          "first_hit": "Grandma / additional coherent rear silver curl R11B 6",
           "origin_world": [
             0.300999999,
             -1.954399824,
@@ -1722,9 +1722,9 @@
         },
         "Grandma / coiled silver curl 0": {
           "center_ndc": [
-            -2.229710579,
-            0.547432721,
-            20.571186066
+            428.734375,
+            34.33506012,
+            -0.052943021
           ],
           "first_hit": "Grandma / coiled silver curl 1",
           "origin_world": [
@@ -1735,9 +1735,9 @@
         },
         "Grandma / coiled silver curl 1": {
           "center_ndc": [
-            -2.195089102,
-            0.547432721,
-            20.571186066
+            -435.010772705,
+            -33.878608704,
+            0.051402092
           ],
           "first_hit": "Grandma / coiled silver curl 2",
           "origin_world": [
@@ -1748,11 +1748,11 @@
         },
         "Grandma / coiled silver curl 10": {
           "center_ndc": [
-            -2.15038991,
-            0.54593277,
-            21.249332428
+            -41.202541351,
+            -2.643293619,
+            0.549346089
           ],
-          "first_hit": "Grandma / coiled silver curl 2",
+          "first_hit": "Grandma / coiled silver curl 5",
           "origin_world": [
             -0.455799997,
             -2.057600021,
@@ -1761,9 +1761,9 @@
         },
         "Grandma / coiled silver curl 11": {
           "center_ndc": [
-            -2.06776762,
-            0.54593277,
-            21.249332428
+            -27.029523849,
+            -1.566910505,
+            0.80656898
           ],
           "first_hit": "Grandma / coiled silver curl 11",
           "origin_world": [
@@ -1774,11 +1774,11 @@
         },
         "Grandma / coiled silver curl 12": {
           "center_ndc": [
-            -2.135516167,
-            0.554960608,
-            21.306409836
+            -38.931213379,
+            -2.320609808,
+            0.579921961
           ],
-          "first_hit": "Grandma / coiled silver curl 5",
+          "first_hit": "Grandma / short silver crown",
           "origin_world": [
             -0.369800001,
             -1.96299994,
@@ -1787,9 +1787,9 @@
         },
         "Grandma / coiled silver curl 13": {
           "center_ndc": [
-            -2.068662405,
-            0.554960608,
-            21.306409836
+            -27.771583557,
+            -1.512824893,
+            0.788612127
           ],
           "first_hit": "Grandma / coiled silver curl 13",
           "origin_world": [
@@ -1800,9 +1800,9 @@
         },
         "Grandma / coiled silver curl 2": {
           "center_ndc": [
-            -2.160467386,
-            0.547432721,
-            20.571186066
+            -141.398590088,
+            -10.690793037,
+            0.155747205
           ],
           "first_hit": "Grandma / coiled silver curl 2",
           "origin_world": [
@@ -1813,9 +1813,9 @@
         },
         "Grandma / coiled silver curl 3": {
           "center_ndc": [
-            -2.193533897,
-            0.556387722,
-            20.847475052
+            -146.497924805,
+            -10.362870216,
+            0.154776305
           ],
           "first_hit": "Grandma / coiled silver curl 4",
           "origin_world": [
@@ -1826,9 +1826,9 @@
         },
         "Grandma / coiled silver curl 4": {
           "center_ndc": [
-            -2.159371138,
-            0.556387722,
-            20.847475052
+            -86.200439453,
+            -5.895138741,
+            0.259121418
           ],
           "first_hit": "Grandma / coiled silver curl 5",
           "origin_world": [
@@ -1839,9 +1839,9 @@
         },
         "Grandma / coiled silver curl 5": {
           "center_ndc": [
-            -2.125208378,
-            0.556387722,
-            20.847475052
+            -60.523731232,
+            -3.992627144,
+            0.363466531
           ],
           "first_hit": "Grandma / coiled silver curl 5",
           "origin_world": [
@@ -1852,11 +1852,11 @@
         },
         "Grandma / coiled silver curl 6": {
           "center_ndc": [
-            -2.21526432,
-            0.537170351,
-            20.753831863
+            -167.841522217,
+            -13.259395599,
+            0.135363236
           ],
-          "first_hit": "Grandma | Head",
+          "first_hit": "Grandma / coiled silver curl 2",
           "origin_world": [
             -0.47300002,
             -2.582199812,
@@ -1865,9 +1865,9 @@
         },
         "Grandma / coiled silver curl 7": {
           "center_ndc": [
-            -2.127476931,
-            0.537170351,
-            20.753831863
+            -54.325744629,
+            -3.975884438,
+            0.402292609
           ],
           "first_hit": "Grandma / coiled silver curl 7",
           "origin_world": [
@@ -1878,11 +1878,11 @@
         },
         "Grandma / coiled silver curl 8": {
           "center_ndc": [
-            -2.175606251,
-            0.532260001,
-            21.06763649
+            -50.916934967,
+            -3.700193644,
+            0.444758773
           ],
-          "first_hit": "Grandma | Head",
+          "first_hit": "Grandma / coiled silver curl 7",
           "origin_world": [
             -0.481600016,
             -2.294099808,
@@ -1891,9 +1891,9 @@
         },
         "Grandma / coiled silver curl 9": {
           "center_ndc": [
-            -2.087554216,
-            0.532260001,
-            21.06763649
+            -30.375505447,
+            -2.019110203,
+            0.716541409
           ],
           "first_hit": "Grandma / coiled silver curl 9",
           "origin_world": [
@@ -1904,11 +1904,11 @@
         },
         "Grandma / purse catch plate": {
           "center_ndc": [
-            -2.158247471,
-            0.422342509,
-            20.370288849
+            -32.152996063,
+            -3.696249008,
+            0.664126158
           ],
-          "first_hit": "Grandma / purse catch plate",
+          "first_hit": "Grandma | Right Arm",
           "origin_world": [
             0.670799971,
             -3.425859928,
@@ -1917,11 +1917,11 @@
         },
         "Grandma / purse front panel": {
           "center_ndc": [
-            -2.148362875,
-            0.417922199,
-            20.446317673
+            -28.153957367,
+            -3.221387625,
+            0.757308722
           ],
-          "first_hit": "Grandma / purse front panel",
+          "first_hit": "Grandma | Right Arm",
           "origin_world": [
             0.670799971,
             -3.370820045,
@@ -1930,11 +1930,11 @@
         },
         "Grandma / purse left gusset": {
           "center_ndc": [
-            -2.187716007,
-            0.422313929,
-            20.729297638
+            -28.469444275,
+            -3.139513254,
+            0.773324609
           ],
-          "first_hit": "Grandma / purse front panel",
+          "first_hit": "Grandma | Right Arm",
           "origin_world": [
             -0.141900003,
             -3.080999851,
@@ -1943,11 +1943,11 @@
         },
         "Grandma / purse lower gusset": {
           "center_ndc": [
-            -2.097777605,
-            0.395685524,
-            20.844457626
+            -17.012641907,
+            -1.896249056,
+            1.243362904
           ],
-          "first_hit": "Grandma / purse front panel",
+          "first_hit": "Grandma / purse right gusset",
           "origin_world": [
             0.670799971,
             -3.080999851,
@@ -1956,11 +1956,11 @@
         },
         "Grandma / purse rear panel": {
           "center_ndc": [
-            -2.077029705,
-            0.426587343,
-            21.012277603
+            -17.007780075,
+            -1.667076588,
+            1.247973442
           ],
-          "first_hit": "Grandma / purse front panel",
+          "first_hit": "Grandma / purse right gusset",
           "origin_world": [
             0.670799971,
             -2.791179895,
@@ -1969,9 +1969,9 @@
         },
         "Grandma / purse right gusset": {
           "center_ndc": [
-            -2.036702871,
-            0.422313929,
-            20.729297638
+            -16.664833069,
+            -1.698263764,
+            1.231957793
           ],
           "first_hit": "Grandma / purse right gusset",
           "origin_world": [
@@ -1982,11 +1982,11 @@
         },
         "Grandma / short silver crown": {
           "center_ndc": [
-            -2.140674829,
-            0.543132603,
-            20.995080948
+            -48.410427094,
+            -3.310185671,
+            0.459803939
           ],
-          "first_hit": "Grandma / coiled silver curl 2",
+          "first_hit": "Grandma / coiled silver curl 7",
           "origin_world": [
             0.0,
             -2.319899797,
@@ -1995,9 +1995,9 @@
         },
         "Grandma | Head": {
           "center_ndc": [
-            -2.136900663,
-            0.528890789,
-            21.025129318
+            -39.748390198,
+            -2.848554373,
+            0.558567762
           ],
           "first_hit": "Grandma / coiled silver curl 7",
           "origin_world": [
@@ -2008,11 +2008,11 @@
         },
         "Grandma | Left Arm": {
           "center_ndc": [
-            -2.23576808,
-            0.457788885,
-            21.005214691
+            -38.225444794,
+            -3.754924536,
+            0.599402905
           ],
-          "first_hit": "S02 knitting cloth raised weave 5",
+          "first_hit": "Grandma | Left Arm",
           "origin_world": [
             -1.051036954,
             -2.667310476,
@@ -2021,9 +2021,9 @@
         },
         "Grandma | Left Leg": {
           "center_ndc": [
-            -2.215420246,
-            0.399265021,
-            20.722143173
+            -27.783233643,
+            -3.290380955,
+            0.799031079
           ],
           "first_hit": "Grandma | Right Leg",
           "origin_world": [
@@ -2034,9 +2034,9 @@
         },
         "Grandma | Right Arm": {
           "center_ndc": [
-            -2.043033123,
-            0.457788885,
-            21.005214691
+            -17.601938248,
+            -1.523304343,
+            1.192537308
           ],
           "first_hit": "Grandma | Right Arm",
           "origin_world": [
@@ -2047,11 +2047,11 @@
         },
         "Grandma | Right Leg": {
           "center_ndc": [
-            -2.135491371,
-            0.399265021,
-            20.722143173
+            -20.556468964,
+            -2.353388786,
+            1.041694164
           ],
-          "first_hit": "Grandma | Right Leg",
+          "first_hit": "Grandma / purse front panel",
           "origin_world": [
             0.430000007,
             -3.183094978,
@@ -2060,9 +2060,9 @@
         },
         "Grandma | Torso": {
           "center_ndc": [
-            -2.102415323,
-            0.464462399,
-            21.303739548
+            -19.203996658,
+            -1.601705432,
+            1.140958905
           ],
           "first_hit": "Grandma | Right Arm",
           "origin_world": [
@@ -2073,9 +2073,9 @@
         },
         "Lead / curved asymmetric black lock 0": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2086,9 +2086,9 @@
         },
         "Lead / curved asymmetric black lock 1": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2099,9 +2099,9 @@
         },
         "Lead / curved asymmetric black lock 2": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2112,9 +2112,9 @@
         },
         "Lead / curved asymmetric black lock 3": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2125,9 +2125,9 @@
         },
         "Lead / curved asymmetric black lock 4": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2138,9 +2138,9 @@
         },
         "Lead distinct side-point 0": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2151,9 +2151,9 @@
         },
         "Lead distinct side-point 1": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2164,9 +2164,9 @@
         },
         "Lead distinct side-point 2": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2177,9 +2177,9 @@
         },
         "Lead hair": {
           "center_ndc": [
-            -1.674296498,
-            0.680165887,
-            82.187705994
+            -1.971520543,
+            0.669846058,
+            35.634174347
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2190,9 +2190,9 @@
         },
         "Lead | Head": {
           "center_ndc": [
-            -1.67372489,
-            0.678830564,
-            82.209327698
+            -1.968390465,
+            0.668483555,
+            35.679363251
           ],
           "first_hit": "Lead | Head",
           "origin_world": [
@@ -2203,9 +2203,9 @@
         },
         "Lead | Left Arm": {
           "center_ndc": [
-            -1.686679959,
-            0.65879488,
-            81.347961426
+            -1.967915773,
+            0.647420108,
+            35.428173065
           ],
           "first_hit": "Lead | Left Arm",
           "origin_world": [
@@ -2216,9 +2216,9 @@
         },
         "Lead | Left Leg": {
           "center_ndc": [
-            -1.664942265,
-            0.636162817,
-            82.461914062
+            -1.890427828,
+            0.625858724,
+            36.765563965
           ],
           "first_hit": "Lead | Left Leg",
           "origin_world": [
@@ -2229,9 +2229,9 @@
         },
         "Lead | Right Arm": {
           "center_ndc": [
-            -1.635422826,
-            0.661117077,
-            83.753997803
+            -1.866924286,
+            0.651814699,
+            37.372261047
           ],
           "first_hit": "Lead | Right Arm",
           "origin_world": [
@@ -2242,9 +2242,9 @@
         },
         "Lead | Right Leg": {
           "center_ndc": [
-            -1.646528602,
-            0.637243748,
-            83.332504272
+            -1.855434656,
+            0.627849579,
+            37.46900177
           ],
           "first_hit": "Lead | Left Leg",
           "origin_world": [
@@ -2255,11 +2255,11 @@
         },
         "Lead | Torso": {
           "center_ndc": [
-            -1.665957451,
-            0.660691202,
-            82.504135132
+            -1.926480412,
+            0.650242627,
+            36.29561615
           ],
-          "first_hit": "Lead | Left Arm",
+          "first_hit": "Lead | Torso",
           "origin_world": [
             -64.0,
             60.200000763,
@@ -2268,9 +2268,9 @@
         },
         "Left Arm | sculpt": {
           "center_ndc": [
-            0.361064851,
-            0.273864061,
-            21.574689865
+            0.371845126,
+            0.274400115,
+            10.056373596
           ],
           "first_hit": "island.blue",
           "origin_world": [
@@ -2281,9 +2281,9 @@
         },
         "Left Hand | sculpt": {
           "center_ndc": [
-            0.361064851,
-            0.273864061,
-            21.574689865
+            0.371845126,
+            0.274400115,
+            10.056373596
           ],
           "first_hit": "island.blue",
           "origin_world": [
@@ -2294,9 +2294,9 @@
         },
         "Left Leg | sculpt": {
           "center_ndc": [
-            0.5,
-            0.336347371,
-            19.00878334
+            0.560886323,
+            0.277870566,
+            7.703539848
           ],
           "first_hit": null,
           "origin_world": [
@@ -2307,9 +2307,9 @@
         },
         "NewDesign blue.blond  shoulder yoke": {
           "center_ndc": [
-            0.124379493,
-            0.462274879,
-            23.842029572
+            0.068770118,
+            0.440536231,
+            10.330889702
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Torso",
           "origin_world": [
@@ -2320,11 +2320,11 @@
         },
         "NewDesign blue.long-dark  shoulder yoke": {
           "center_ndc": [
-            0.875416458,
-            0.4596349,
-            23.854988098
+            0.710591257,
+            0.497665137,
+            12.982124329
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Torso",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -2333,9 +2333,9 @@
         },
         "NewDesign yellow.dark-short  shoulder yoke": {
           "center_ndc": [
-            -0.206727117,
-            0.670225382,
-            94.317176819
+            -0.234042659,
+            0.684581339,
+            62.960479736
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Torso",
           "origin_world": [
@@ -2346,9 +2346,9 @@
         },
         "NewDesign yellow.rust-hair  shoulder yoke": {
           "center_ndc": [
-            -0.028802224,
-            0.670261323,
-            94.365997314
+            -0.103496246,
+            0.686386526,
+            65.45765686
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Torso",
           "origin_world": [
@@ -2359,11 +2359,11 @@
         },
         "Nope": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2372,11 +2372,11 @@
         },
         "Nope.001": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2385,11 +2385,11 @@
         },
         "Nope.002": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2398,11 +2398,11 @@
         },
         "Nope.003": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2411,11 +2411,11 @@
         },
         "Nope.004": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2424,11 +2424,11 @@
         },
         "Nope.005": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2437,11 +2437,11 @@
         },
         "Nope.006": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2450,11 +2450,11 @@
         },
         "Pal Hair | 63690008": {
           "center_ndc": [
-            0.5,
-            0.678654432,
-            20.572807312
+            0.463750839,
+            0.661619961,
+            7.532651424
           ],
-          "first_hit": "Brain freeze.002",
+          "first_hit": "Fine.003",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2463,9 +2463,9 @@
         },
         "Pale round cat outfit collar center": {
           "center_ndc": [
-            -1.847741842,
-            0.671573699,
-            82.715667725
+            -2.276321173,
+            0.656755447,
+            33.998516083
           ],
           "first_hit": "Pale round cat outfit collar center",
           "origin_world": [
@@ -2476,11 +2476,11 @@
         },
         "R6 | Head": {
           "center_ndc": [
-            0.5,
-            0.673844159,
-            20.592321396
+            0.463946074,
+            0.655870616,
+            7.573441505
           ],
-          "first_hit": "Brain freeze.002",
+          "first_hit": "Showoff.002",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2489,9 +2489,9 @@
         },
         "R6 | Left Arm": {
           "center_ndc": [
-            0.279149354,
-            0.526652157,
-            21.038354874
+            0.238896057,
+            0.479773939,
+            8.02383709
           ],
           "first_hit": "Left Arm | sculpt",
           "origin_world": [
@@ -2502,9 +2502,9 @@
         },
         "R6 | Left Leg": {
           "center_ndc": [
-            0.428548068,
-            0.401530504,
-            20.381668091
+            0.439079314,
+            0.362438977,
+            8.495882988
           ],
           "first_hit": "Left Leg | sculpt",
           "origin_world": [
@@ -2515,11 +2515,11 @@
         },
         "R6 | Right Arm": {
           "center_ndc": [
-            0.720850646,
-            0.526652217,
-            21.038354874
+            0.674177051,
+            0.516348243,
+            9.385300636
           ],
-          "first_hit": "Right Arm | sculpt",
+          "first_hit": "Torso | sculpt",
           "origin_world": [
             31.1992836,
             -2.346399546,
@@ -2528,9 +2528,9 @@
         },
         "R6 | Right Leg": {
           "center_ndc": [
-            0.571451962,
-            0.401530504,
-            20.381668091
+            0.57301122,
+            0.380108535,
+            8.922608376
           ],
           "first_hit": "Right Leg | sculpt",
           "origin_world": [
@@ -2541,9 +2541,9 @@
         },
         "R6 | Torso": {
           "center_ndc": [
-            0.5,
-            0.527025282,
-            21.20624733
+            0.469170153,
+            0.50202924,
+            8.85675621
           ],
           "first_hit": "Torso | sculpt",
           "origin_world": [
@@ -2554,9 +2554,9 @@
         },
         "Redhead hair": {
           "center_ndc": [
-            -1.480020165,
-            0.461325347,
-            22.504667282
+            -4.254897118,
+            -0.003719834,
+            3.871863127
           ],
           "first_hit": "Redhead | Head",
           "origin_world": [
@@ -2567,9 +2567,9 @@
         },
         "Redhead | Head": {
           "center_ndc": [
-            -1.478781343,
-            0.458284587,
-            22.518758774
+            -4.218994141,
+            -0.006756353,
+            3.901321411
           ],
           "first_hit": "Redhead | Head",
           "origin_world": [
@@ -2580,9 +2580,9 @@
         },
         "Redhead | Left Arm": {
           "center_ndc": [
-            -1.534789324,
-            0.38976112,
-            21.504587173
+            -4.68891716,
+            -0.270799339,
+            3.422599554
           ],
           "first_hit": "Redhead | Left Arm",
           "origin_world": [
@@ -2593,9 +2593,9 @@
         },
         "Redhead | Left Leg": {
           "center_ndc": [
-            -1.398967147,
-            0.345182538,
-            22.595714569
+            -3.156007528,
+            -0.112866148,
+            4.823705196
           ],
           "first_hit": "Redhead | Left Leg",
           "origin_world": [
@@ -2606,9 +2606,9 @@
         },
         "Redhead | Right Arm": {
           "center_ndc": [
-            -1.328806758,
-            0.419865876,
-            24.000736237
+            -2.795696497,
+            0.106910929,
+            5.602734089
           ],
           "first_hit": "Redhead | Right Arm",
           "origin_world": [
@@ -2619,11 +2619,11 @@
         },
         "Redhead | Right Leg": {
           "center_ndc": [
-            -1.330163717,
-            0.359474242,
-            23.445180893
+            -2.712079287,
+            -0.000975155,
+            5.560159206
           ],
-          "first_hit": "Redhead | Left Leg",
+          "first_hit": "Redhead | Right Leg",
           "origin_world": [
             6.507340908,
             -0.764999986,
@@ -2632,11 +2632,11 @@
         },
         "Redhead | Torso": {
           "center_ndc": [
-            -1.454320192,
-            0.398258746,
-            22.800609589
+            -3.599849463,
+            -0.059119869,
+            4.490484715
           ],
-          "first_hit": "Redhead | Left Arm",
+          "first_hit": "Redhead | Torso",
           "origin_world": [
             5.649999619,
             -1.200000048,
@@ -2645,11 +2645,11 @@
         },
         "Right Arm | sculpt": {
           "center_ndc": [
-            0.638935149,
-            0.27386409,
-            21.574691772
+            0.602188706,
+            0.311148405,
+            10.934693336
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Right Leg | sculpt",
           "origin_world": [
             30.343149185,
             -2.907166958,
@@ -2658,11 +2658,11 @@
         },
         "Right Hand | sculpt": {
           "center_ndc": [
-            0.638935149,
-            0.27386409,
-            21.574691772
+            0.602188706,
+            0.311148405,
+            10.934693336
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Right Leg | sculpt",
           "origin_world": [
             30.343149185,
             -2.907167196,
@@ -2671,9 +2671,9 @@
         },
         "Right Leg | sculpt": {
           "center_ndc": [
-            0.5,
-            0.336347371,
-            19.00878334
+            0.560886323,
+            0.277870566,
+            7.703539848
           ],
           "first_hit": null,
           "origin_world": [
@@ -2684,11 +2684,11 @@
         },
         "Showoff": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2697,11 +2697,11 @@
         },
         "Showoff.001": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2710,11 +2710,11 @@
         },
         "Showoff.002": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2723,11 +2723,11 @@
         },
         "Showoff.003": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2736,11 +2736,11 @@
         },
         "Showoff.004": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2749,11 +2749,11 @@
         },
         "Showoff.005": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2762,11 +2762,11 @@
         },
         "Showoff.006": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2775,11 +2775,11 @@
         },
         "Showoff.007": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2788,11 +2788,11 @@
         },
         "Showoff.008": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2801,11 +2801,11 @@
         },
         "Showoff.009": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2814,11 +2814,11 @@
         },
         "Showoff.010": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2827,11 +2827,11 @@
         },
         "Showoff.011": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2840,11 +2840,11 @@
         },
         "Showoff.012": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2853,11 +2853,11 @@
         },
         "Showoff.013": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2866,11 +2866,11 @@
         },
         "Showoff.014": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2879,11 +2879,11 @@
         },
         "Showoff.015": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2892,11 +2892,11 @@
         },
         "Showoff.016": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2905,11 +2905,11 @@
         },
         "Showoff.017": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2918,11 +2918,11 @@
         },
         "Showoff.018": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2931,11 +2931,11 @@
         },
         "Showoff.019": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2944,11 +2944,11 @@
         },
         "Showoff.020": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2957,11 +2957,11 @@
         },
         "Showoff.021": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2970,11 +2970,11 @@
         },
         "Showoff.022": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2983,11 +2983,11 @@
         },
         "Showoff.023": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -2996,11 +2996,11 @@
         },
         "Showoff.024": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3009,11 +3009,11 @@
         },
         "Showoff.025": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3022,11 +3022,11 @@
         },
         "Showoff.026": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3035,11 +3035,11 @@
         },
         "Showoff.027": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3048,11 +3048,11 @@
         },
         "Showoff.028": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3061,11 +3061,11 @@
         },
         "Showoff.029": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3074,11 +3074,11 @@
         },
         "Showoff.030": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3087,11 +3087,11 @@
         },
         "Showoff.031": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3100,11 +3100,11 @@
         },
         "Showoff.032": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3113,11 +3113,11 @@
         },
         "Showoff.033": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3126,11 +3126,11 @@
         },
         "Showoff.034": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3139,11 +3139,11 @@
         },
         "Showoff.035": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3152,11 +3152,11 @@
         },
         "Showoff.036": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3165,11 +3165,11 @@
         },
         "Showoff.037": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3178,11 +3178,11 @@
         },
         "Showoff.038": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3191,11 +3191,11 @@
         },
         "Showoff.039": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3204,11 +3204,11 @@
         },
         "Showoff.040": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3217,11 +3217,11 @@
         },
         "Showoff.041": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3230,11 +3230,11 @@
         },
         "Showoff.042": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3243,11 +3243,11 @@
         },
         "Showoff.043": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3256,11 +3256,11 @@
         },
         "Showoff.044": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3269,11 +3269,11 @@
         },
         "Showoff.045": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3282,11 +3282,11 @@
         },
         "Showoff.046": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3295,11 +3295,11 @@
         },
         "Showoff.047": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3308,11 +3308,11 @@
         },
         "Showoff.048": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3321,11 +3321,11 @@
         },
         "Showoff.049": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3334,11 +3334,11 @@
         },
         "Showoff.050": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3347,11 +3347,11 @@
         },
         "Showoff.051": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3360,11 +3360,11 @@
         },
         "Showoff.052": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3373,11 +3373,11 @@
         },
         "Showoff.053": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3386,11 +3386,11 @@
         },
         "Showoff.054": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3399,11 +3399,11 @@
         },
         "Showoff.055": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3412,11 +3412,11 @@
         },
         "Showoff.056": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3425,11 +3425,11 @@
         },
         "Showoff.057": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3438,11 +3438,11 @@
         },
         "Showoff.058": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3451,11 +3451,11 @@
         },
         "Showoff.059": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3464,11 +3464,11 @@
         },
         "Showoff.060": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3477,11 +3477,11 @@
         },
         "Showoff.061": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3490,11 +3490,11 @@
         },
         "Showoff.062": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3503,11 +3503,11 @@
         },
         "Showoff.063": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3516,11 +3516,11 @@
         },
         "Showoff.064": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3529,11 +3529,11 @@
         },
         "Showoff.065": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3542,11 +3542,11 @@
         },
         "Showoff.066": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3555,11 +3555,11 @@
         },
         "Showoff.067": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3568,11 +3568,11 @@
         },
         "Showoff.068": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3581,11 +3581,11 @@
         },
         "Showoff.069": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3594,11 +3594,11 @@
         },
         "Showoff.070": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3607,11 +3607,11 @@
         },
         "Showoff.071": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3620,11 +3620,11 @@
         },
         "Showoff.072": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3633,11 +3633,11 @@
         },
         "Showoff.073": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3646,11 +3646,11 @@
         },
         "Showoff.074": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3659,11 +3659,11 @@
         },
         "Showoff.075": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3672,11 +3672,11 @@
         },
         "Showoff.076": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3685,11 +3685,11 @@
         },
         "Showoff.077": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3698,11 +3698,11 @@
         },
         "Showoff.078": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3711,11 +3711,11 @@
         },
         "Showoff.079": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3724,11 +3724,11 @@
         },
         "Showoff.080": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3737,11 +3737,11 @@
         },
         "Showoff.081": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3750,11 +3750,11 @@
         },
         "Showoff.082": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3763,11 +3763,11 @@
         },
         "Showoff.083": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3776,11 +3776,11 @@
         },
         "Showoff.084": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3789,11 +3789,11 @@
         },
         "Showoff.085": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3802,11 +3802,11 @@
         },
         "Showoff.086": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3815,11 +3815,11 @@
         },
         "Showoff.087": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3828,11 +3828,11 @@
         },
         "Showoff.088": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -3841,9 +3841,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full fitted crown": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3854,9 +3854,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side -1 0": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3867,9 +3867,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side -1 1": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3880,9 +3880,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side -1 2": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3893,9 +3893,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side -1 3": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3906,9 +3906,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side -1 4": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3919,9 +3919,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side -1 5": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3932,9 +3932,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side 1 0": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3945,9 +3945,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side 1 1": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3958,9 +3958,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side 1 2": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3971,9 +3971,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side 1 3": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3984,9 +3984,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side 1 4": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -3997,9 +3997,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 full layered swept side 1 5": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4010,9 +4010,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 swept forelock pointed ends 0": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4023,9 +4023,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 swept forelock pointed ends 1": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4036,9 +4036,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 swept forelock pointed ends 2": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4049,9 +4049,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 swept forelock pointed ends 3": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4062,9 +4062,9 @@
         },
         "Sky02 blue.blond BlondWhite C07R6 swept forelock pointed ends 4": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4075,9 +4075,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H continuous real nape mant": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4088,9 +4088,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape ": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4101,9 +4101,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .001": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4114,9 +4114,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .002": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4127,9 +4127,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .003": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4140,9 +4140,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .004": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4153,9 +4153,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .005": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4166,9 +4166,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .006": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4179,9 +4179,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .007": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4192,9 +4192,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .008": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4205,9 +4205,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .009": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4218,9 +4218,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape .010": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4231,9 +4231,9 @@
         },
         "Sky02 blue.blond BlondWhite Head C08H flowing tapered nape stra": {
           "center_ndc": [
-            0.121361084,
-            0.501327157,
-            23.651968002
+            0.051523231,
+            0.474387527,
+            9.933599472
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4244,9 +4244,9 @@
         },
         "Sky02 blue.blond BlondWhite | Head": {
           "center_ndc": [
-            0.119833671,
-            0.521089613,
-            23.556938171
+            0.042371877,
+            0.492349267,
+            9.73495388
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Head",
           "origin_world": [
@@ -4257,9 +4257,9 @@
         },
         "Sky02 blue.blond BlondWhite | Left Arm": {
           "center_ndc": [
-            0.011576313,
-            0.466980398,
-            23.38841629
+            -0.06071369,
+            0.427185088,
+            9.519886017
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Left Arm",
           "origin_world": [
@@ -4270,9 +4270,9 @@
         },
         "Sky02 blue.blond BlondWhite | Left Leg": {
           "center_ndc": [
-            0.09528926,
-            0.386008888,
-            24.222148895
+            0.06413307,
+            0.376116276,
+            11.001317024
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Left Leg",
           "origin_world": [
@@ -4283,9 +4283,9 @@
         },
         "Sky02 blue.blond BlondWhite | Right Arm": {
           "center_ndc": [
-            0.222612515,
-            0.466980398,
-            23.38841629
+            0.172277823,
+            0.448697478,
+            10.243027687
           ],
           "first_hit": "Left Arm | sculpt",
           "origin_world": [
@@ -4296,9 +4296,9 @@
         },
         "Sky02 blue.blond BlondWhite | Right Leg": {
           "center_ndc": [
-            0.165258974,
-            0.386008888,
-            24.222148895
+            0.134221718,
+            0.383969307,
+            11.249623299
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Right Leg",
           "origin_world": [
@@ -4309,9 +4309,9 @@
         },
         "Sky02 blue.blond BlondWhite | Torso": {
           "center_ndc": [
-            0.124379493,
-            0.462274879,
-            23.842029572
+            0.068770118,
+            0.440536231,
+            10.330889702
           ],
           "first_hit": "Sky02 blue.blond BlondWhite | Torso",
           "origin_world": [
@@ -4322,11 +4322,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 full fitted crown": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4335,11 +4335,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 long chest front fall -1 0": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4348,11 +4348,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 long chest front fall -1 1": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4361,11 +4361,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 long chest front fall 1 0": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4374,11 +4374,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 long chest front fall 1 1": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4387,11 +4387,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 part ridge -1 0": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4400,11 +4400,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 part ridge -1 1": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4413,11 +4413,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 part ridge -1 2": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4426,11 +4426,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 part ridge -1 3": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4439,11 +4439,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 part ridge 1 0": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4452,11 +4452,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 part ridge 1 1": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4465,11 +4465,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 part ridge 1 2": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4478,11 +4478,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 part ridge 1 3": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4491,11 +4491,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 side back long fall -1": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4504,11 +4504,11 @@
         },
         "Sky02 blue.long-dark Brunette C07R6 side back long fall 1": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4517,11 +4517,11 @@
         },
         "Sky02 blue.long-dark Brunette Head C08H continuous outer si": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4530,11 +4530,11 @@
         },
         "Sky02 blue.long-dark Brunette Head C08H continuous outer side-b": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4543,11 +4543,11 @@
         },
         "Sky02 blue.long-dark Brunette Head C08H continuous real nape ma": {
           "center_ndc": [
-            0.878362477,
-            0.497751057,
-            23.669246674
+            0.717083693,
+            0.525520265,
+            12.593862534
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4556,11 +4556,11 @@
         },
         "Sky02 blue.long-dark Brunette | Head": {
           "center_ndc": [
-            0.879852951,
-            0.517034352,
-            23.576375961
+            0.720482349,
+            0.540102005,
+            12.39973259
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Head",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4569,9 +4569,9 @@
         },
         "Sky02 blue.long-dark Brunette | Left Arm": {
           "center_ndc": [
-            0.778423727,
-            0.468006343,
-            23.372480392
+            0.653523147,
+            0.493763,
+            12.126371384
           ],
           "first_hit": "Right Arm | sculpt",
           "origin_world": [
@@ -4582,11 +4582,11 @@
         },
         "Sky02 blue.long-dark Brunette | Left Leg": {
           "center_ndc": [
-            0.835476279,
-            0.385156006,
-            24.22646904
+            0.676100016,
+            0.44413352,
+            13.637314796
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Left Leg",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.006763458,
             0.100000001,
@@ -4595,9 +4595,9 @@
         },
         "Sky02 blue.long-dark Brunette | Right Arm": {
           "center_ndc": [
-            0.987909555,
-            0.468006343,
-            23.372480392
+            0.797954857,
+            0.507063329,
+            12.843710899
           ],
           "first_hit": "Sky02 blue.long-dark Brunette | Right Arm",
           "origin_world": [
@@ -4608,11 +4608,11 @@
         },
         "Sky02 blue.long-dark Brunette | Right Leg": {
           "center_ndc": [
-            0.903843582,
-            0.385156006,
-            24.22646904
+            0.720916331,
+            0.44916454,
+            13.87997818
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Right Leg",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.866764069,
             0.100000001,
@@ -4621,11 +4621,11 @@
         },
         "Sky02 blue.long-dark Brunette | Torso": {
           "center_ndc": [
-            0.875416458,
-            0.4596349,
-            23.854988098
+            0.710591257,
+            0.497665137,
+            12.982124329
           ],
-          "first_hit": "Sky02 blue.long-dark Brunette | Torso",
+          "first_hit": "Right Arm | sculpt",
           "origin_world": [
             33.436763763,
             0.100000001,
@@ -4634,9 +4634,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 black fallen pointed ": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4647,9 +4647,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 black fallen pointed .001": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4660,9 +4660,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 black fallen pointed .002": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4673,9 +4673,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 black fallen pointed .003": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4686,9 +4686,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 black fallen pointed .004": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4699,9 +4699,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 black fallen pointed frin": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4712,9 +4712,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full fitted crown": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4725,9 +4725,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4738,9 +4738,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.001": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4751,9 +4751,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.002": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4764,9 +4764,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.003": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4777,9 +4777,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.004": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4790,9 +4790,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.005": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4803,9 +4803,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.006": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4816,9 +4816,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.007": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4829,9 +4829,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.008": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4842,9 +4842,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.009": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4855,9 +4855,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown sp.010": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4868,9 +4868,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue C07R6 full outward crown spike ": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4881,9 +4881,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H continuous real nape ": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4894,9 +4894,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4907,9 +4907,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.001": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4920,9 +4920,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.002": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4933,9 +4933,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.003": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4946,9 +4946,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.004": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4959,9 +4959,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.005": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4972,9 +4972,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.006": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4985,9 +4985,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.007": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -4998,9 +4998,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.008": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -5011,9 +5011,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.009": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -5024,9 +5024,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered n.010": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -5037,9 +5037,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue Head C08H flowing tapered nape ": {
           "center_ndc": [
-            -0.208186656,
-            0.680691242,
-            94.122795105
+            -0.238810614,
+            0.691664279,
+            62.554161072
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -5050,9 +5050,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue | Head": {
           "center_ndc": [
-            -0.208918676,
-            0.685940444,
-            94.025604248
+            -0.241217941,
+            0.695240378,
+            62.350997925
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Head",
           "origin_world": [
@@ -5063,9 +5063,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue | Left Arm": {
           "center_ndc": [
-            -0.234293655,
-            0.670225382,
-            94.317176819
+            -0.255186379,
+            0.68429333,
+            62.579555511
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Left Arm",
           "origin_world": [
@@ -5076,9 +5076,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue | Left Leg": {
           "center_ndc": [
-            -0.212977037,
-            0.649422526,
-            94.705940247
+            -0.23160018,
+            0.670564055,
+            63.646144867
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Left Leg",
           "origin_world": [
@@ -5089,9 +5089,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue | Right Arm": {
           "center_ndc": [
-            -0.179160506,
-            0.670225382,
-            94.317176819
+            -0.213153124,
+            0.684865892,
+            63.341403961
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Right Arm",
           "origin_world": [
@@ -5102,9 +5102,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue | Right Leg": {
           "center_ndc": [
-            -0.19467482,
-            0.649422526,
-            94.705940247
+            -0.217805356,
+            0.670807838,
+            63.900093079
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Right Leg",
           "origin_world": [
@@ -5115,9 +5115,9 @@
         },
         "Sky02 yellow.dark-short SkyBlue | Torso": {
           "center_ndc": [
-            -0.206727117,
-            0.670225382,
-            94.317176819
+            -0.234042659,
+            0.684581339,
+            62.960479736
           ],
           "first_hit": "Sky02 yellow.dark-short SkyBlue | Torso",
           "origin_world": [
@@ -5128,9 +5128,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full fitted crown": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5141,9 +5141,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5154,9 +5154,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept sid": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5167,9 +5167,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.001": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5180,9 +5180,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.002": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5193,9 +5193,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.003": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5206,9 +5206,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.004": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5219,9 +5219,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.005": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5232,9 +5232,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.006": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5245,9 +5245,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.007": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5258,9 +5258,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.008": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5271,9 +5271,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.009": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5284,9 +5284,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 full layered swept.010": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5297,9 +5297,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 swept forelock poi": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5310,9 +5310,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 swept forelock poi.001": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5323,9 +5323,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 swept forelock poi.002": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5336,9 +5336,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 swept forelock poi.003": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5349,9 +5349,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid C07R6 swept forelock pointed": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5362,9 +5362,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H continuous real na": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5375,9 +5375,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5388,9 +5388,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.001": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5401,9 +5401,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.002": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5414,9 +5414,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.003": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5427,9 +5427,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.004": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5440,9 +5440,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.005": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5453,9 +5453,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.006": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5466,9 +5466,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.007": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5479,9 +5479,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.008": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5492,9 +5492,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.009": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5505,9 +5505,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapere.010": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5518,9 +5518,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid Head C08H flowing tapered na": {
           "center_ndc": [
-            -0.029893739,
-            0.680721819,
-            94.171615601
+            -0.107265763,
+            0.693208873,
+            65.051338196
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5531,9 +5531,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid | Head": {
           "center_ndc": [
-            -0.03044123,
-            0.68596828,
-            94.074424744
+            -0.109168269,
+            0.696652055,
+            64.848175049
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Head",
           "origin_world": [
@@ -5544,9 +5544,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid | Left Arm": {
           "center_ndc": [
-            -0.056354489,
-            0.670261323,
-            94.365997314
+            -0.123064466,
+            0.686120093,
+            65.076728821
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Left Arm",
           "origin_world": [
@@ -5557,9 +5557,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid | Left Leg": {
           "center_ndc": [
-            -0.035779022,
-            0.649469018,
-            94.754760742
+            -0.102499269,
+            0.672879815,
+            66.143318176
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Left Leg",
           "origin_world": [
@@ -5570,9 +5570,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid | Right Arm": {
           "center_ndc": [
-            -0.001249916,
-            0.670261323,
-            94.365997314
+            -0.084154457,
+            0.686649859,
+            65.838577271
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Right Arm",
           "origin_world": [
@@ -5583,9 +5583,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid | Right Leg": {
           "center_ndc": [
-            -0.017486192,
-            0.649469018,
-            94.754760742
+            -0.089717038,
+            0.673105538,
+            66.397270203
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Right Leg",
           "origin_world": [
@@ -5596,9 +5596,9 @@
         },
         "Sky02 yellow.rust-hair AuburnPlaid | Torso": {
           "center_ndc": [
-            -0.028802224,
-            0.670261323,
-            94.365997314
+            -0.103496246,
+            0.686386526,
+            65.45765686
           ],
           "first_hit": "Sky02 yellow.rust-hair AuburnPlaid | Torso",
           "origin_world": [
@@ -5609,9 +5609,9 @@
         },
         "Source cat silhouette accessory body": {
           "center_ndc": [
-            -1.870270729,
-            0.692312777,
-            82.289535522
+            -2.362133503,
+            0.678976119,
+            33.09072113
           ],
           "first_hit": "Source cat silhouette accessory body",
           "origin_world": [
@@ -5622,11 +5622,11 @@
         },
         "System crash": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5635,11 +5635,11 @@
         },
         "System crash.001": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5648,11 +5648,11 @@
         },
         "System crash.002": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5661,11 +5661,11 @@
         },
         "System crash.003": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5674,11 +5674,11 @@
         },
         "System crash.004": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5687,11 +5687,11 @@
         },
         "System crash.005": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5700,11 +5700,11 @@
         },
         "System crash.006": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5713,11 +5713,11 @@
         },
         "Torso | sculpt": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5726,11 +5726,11 @@
         },
         "Who me": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5739,11 +5739,11 @@
         },
         "Who me.001": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5752,11 +5752,11 @@
         },
         "Who me.002": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5765,11 +5765,11 @@
         },
         "Who me.003": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5778,11 +5778,11 @@
         },
         "Who me.004": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5791,11 +5791,11 @@
         },
         "Who me.005": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5804,11 +5804,11 @@
         },
         "Who me.006": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5817,11 +5817,11 @@
         },
         "Who me.007": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5830,11 +5830,11 @@
         },
         "Who me.008": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5843,11 +5843,11 @@
         },
         "Who me.009": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5856,11 +5856,11 @@
         },
         "Who me.010": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5869,11 +5869,11 @@
         },
         "Who me.011": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5882,11 +5882,11 @@
         },
         "Who me.012": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5895,11 +5895,11 @@
         },
         "Who me.013": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5908,11 +5908,11 @@
         },
         "Who me.014": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5921,11 +5921,11 @@
         },
         "Who me.015": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5934,11 +5934,11 @@
         },
         "Who me.016": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5947,11 +5947,11 @@
         },
         "Who me.017": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5960,11 +5960,11 @@
         },
         "Who me.018": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5973,11 +5973,11 @@
         },
         "Who me.019": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5986,11 +5986,11 @@
         },
         "Who me.020": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -5999,11 +5999,11 @@
         },
         "Who me.021": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -6012,11 +6012,11 @@
         },
         "Who me.022": {
           "center_ndc": [
-            0.5,
-            0.301511943,
-            22.223955154
+            0.475141138,
+            0.326193184,
+            10.984110832
           ],
-          "first_hit": "island.blue",
+          "first_hit": "Left Leg | sculpt",
           "origin_world": [
             28.786764145,
             -2.180000067,
@@ -7023,22 +7023,22 @@
         "red damage soft dust 00": "242629a9ebc087932196966b933eed8a50c868625659c722da7f499908b1c708",
         "red damage soft dust 01": "d27a9139376cdfe8ecc6ea54db13618146395fe772cf617e5db0e5290a37f29a",
         "red damage soft dust 02": "1c311e70f6ed35b5647d7a99138c23214ffcacaaffaee7bb0e5c728ba8aeadd4",
-        "red demo particle 00": "58a1195af0d8650b2e335b45cbd94750e81c9d2b08f53c8fb6bee719ad15cec1",
-        "red demo particle 01": "1fbb0b0d89195dbaeb9c508e226fe240ebad1fbbc6ff9df625821778e21175b3",
-        "red demo particle 02": "bc4d4480fb2261d49fb4000a31daec6e3239ec47b73d56546b90bb749de78f32",
-        "red demo particle 03": "58a1195af0d8650b2e335b45cbd94750e81c9d2b08f53c8fb6bee719ad15cec1",
-        "red demo particle 04": "1fbb0b0d89195dbaeb9c508e226fe240ebad1fbbc6ff9df625821778e21175b3",
-        "red demo particle 05": "bc4d4480fb2261d49fb4000a31daec6e3239ec47b73d56546b90bb749de78f32",
-        "red demo particle 06": "58a1195af0d8650b2e335b45cbd94750e81c9d2b08f53c8fb6bee719ad15cec1",
-        "red demo particle 07": "1fbb0b0d89195dbaeb9c508e226fe240ebad1fbbc6ff9df625821778e21175b3",
-        "red demo particle 08": "bc4d4480fb2261d49fb4000a31daec6e3239ec47b73d56546b90bb749de78f32",
-        "red elimination physical-looking noncontact puff 00": "85954d9cf28b12dd1400acb1a71decf28da9af036ba61013a2e61b45d678cdc6",
-        "red elimination physical-looking noncontact puff 01": "8e79572bfe92d398f20d25099100d55245952a3a21424adf7776604eff290e38",
-        "red elimination physical-looking noncontact puff 02": "e56547fece2208e0b134717ec7eb0badb57c7a1930f3e00590ef1d259b0f0fcb",
-        "red elimination physical-looking noncontact puff 03": "85954d9cf28b12dd1400acb1a71decf28da9af036ba61013a2e61b45d678cdc6",
-        "red elimination physical-looking noncontact puff 04": "0ac41994845c9e6b1e0f74e951fd6c6ee2b77e715ace951b3816fac92941ade3",
-        "red elimination physical-looking noncontact puff 05": "c1782f756b58d63eb38eef55e2ad01d9e0bd95894a7faa10d8fcfd2fb1dd4fa1",
-        "red elimination physical-looking noncontact puff 06": "d711ca1bd826a0701f167e931b7a4e8058e794bd3b1d8ca6c2f53fca77207497",
+        "red demo particle 00": "7d0050ad1dad8456f4d4e4af712764299775df7f85900f672dfd4ddec1b72593",
+        "red demo particle 01": "02a8bf3a1f508742a3e56125effd1639deefd5e5e1d2daf73c29273189de85ba",
+        "red demo particle 02": "d565e0aa136fba9bf6b33db5ca613756c461705945aed24d3af1da54d621899c",
+        "red demo particle 03": "c6849937862ccae7bfdaa7c3da0933b8a5cbe3a923b74500a133a7b3f9cc86d2",
+        "red demo particle 04": "1c72c796d94e5f64857660171597523f0aff0c49f2936debe5112ebc921293da",
+        "red demo particle 05": "47d7d0db34ba4e1ab355d7250b983690f8f89b99b2e8975558ef1b421f59e3e7",
+        "red demo particle 06": "7beff4cd909e78f1a7ce6b8bb3fe447b1838f7bd9d408c6979fc7b60df03e270",
+        "red demo particle 07": "1ef1410d4b00c320e7278326794c06ee4837ff7291a3854c1f5982357f5257c6",
+        "red demo particle 08": "c1d32cd75632f59a2fceca0d01a210ab61b68169297fde88109f64837cdf0037",
+        "red elimination physical-looking noncontact puff 00": "724c898af6f25d99b7077c2745e3abca05786870cd4d6aaf3079e16dbf2ba6a8",
+        "red elimination physical-looking noncontact puff 01": "e8059e0478de8ded3781134e14bd4b8cc943f2a760d1bb4069ac497e2a44fae2",
+        "red elimination physical-looking noncontact puff 02": "28296596d6a2d269d8dadf7488e37ca398907221a767355360b3d44ce026cc55",
+        "red elimination physical-looking noncontact puff 03": "c3d7f5eb57a8a43073a6ab6499ea6b588b011d997f45002b10da7ac203c0b4e3",
+        "red elimination physical-looking noncontact puff 04": "54cc29434d49c77ea8595de2489e556a88328c62590713b5584c05546622d746",
+        "red elimination physical-looking noncontact puff 05": "fc9aa993146af5ac6969fa4abf4ba6f6084e81687c06e1b45dd7713893505415",
+        "red elimination physical-looking noncontact puff 06": "1b5c5027becddd33c09cd06a9dae950d4a2331f468f8cbf71ce768ca19ca67e0",
         "winner actual confetti 00": "bf4d257756b2764f68975965a1d950d454db134f16c1696c8633ac09799137ef",
         "winner actual confetti 01": "2c6905f7b0202fb7f563026cf5e69e8754e87aad3da094f4245339181e76d577",
         "winner actual confetti 02": "6ee3659f26bc318b3ff88bd9c4427fffbe4a2fbdee35ae4817f5fa59870ed2a8",
@@ -9770,7 +9770,7 @@
             ]
           }
         },
-        "cameras": "fbef331fc087fea1f98fd9ba7ab60a7308476734d6efce322c41aa64a08d3172",
+        "cameras": "5bf2a88cd37f52b37d6f20b21e51afd46c51014ef3716cb637e75ae90b976b89",
         "cast": {
           "DAD_TANK": "ca996d0210808340118182f71a283ed00598b3cbcc212ad7d585b5215522d6ef",
           "Redhead": "0b98316c0843f39421acbb5fdf7d0ed05ce33fedd07c013210fb2e2827c8fe12",
@@ -10077,7 +10077,7 @@
   "inventory_sha256": "bc4c926d9647af1000e087a0950df01e6d4e1e61929acafc0ec707cd6c9a9365",
   "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
   "method": "actual-loaded-blender-style-v1",
-  "native_sha256": "f4603827b4dd053c692eea1bbb44945dd8c3891cdff4e4e64524faa776305517",
+  "native_sha256": "d9db9a61c59d06550360d990e14ef47bb0d6662462ee5a47a27ce1568abe6262",
   "prop_anchors": {
     "bed.blue": "Semantic bed blue",
     "bed.green": "Semantic bed green",

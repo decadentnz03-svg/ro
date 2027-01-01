@@ -4,8 +4,9 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent;sys.path.insert(0,str(HERE))
 import v1,style_guard as style,family_policy as family
 H=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
-N='f4603827b4dd053c692eea1bbb44945dd8c3891cdff4e4e64524faa776305517'
-BR='refs/heads/jax-family/de-ch-20270101/ep02-s02-diagnostic';REPO='decadentnz03-svg/ro';ORD=398
+N='d9db9a61c59d06550360d990e14ef47bb0d6662462ee5a47a27ce1568abe6262'
+C04='f4603827b4dd053c692eea1bbb44945dd8c3891cdff4e4e64524faa776305517';C05='ce0bcbd871b0b69aebf851acaab08577ee1883adcfff96ff305f6ca239c7ec26'
+BR='refs/heads/jax-family/de-ch-20270101/ep02-s02-c06-color-diagnostic';REPO='decadentnz03-svg/ro';ORD=398
 def rd(p):return json.loads(Path(p).read_text())
 def data_gate(root,actual,plan):
  root=Path(root);s=rd(root/'spec.json');clock=rd(root/s['source_clock']);c=rd(root/s['style_contract']);inv=rd(root/s['inventory']);donor=rd(root/s['donor_snapshot']);deps=set(s['dependencies'])
@@ -40,20 +41,31 @@ def data_gate(root,actual,plan):
  phys=rd(root/'actual-C03-physical-all314.json');par=rd(root/'actual-C04-exact-frame-parity.json');seat=rd(root/'actual-C03-seat-nearest.json');sr=rd(root/'source-role-action-ledger.json');ray=rd(root/'actual-C04-n398-visible-rays.json')
  assert phys['native_sha256']==seat['native_sha256']=='fa6ab821e0529e08c7154491aac5b5c12d61ff8fba01cc555cffabbe62ca991c' and phys['frames']==314 and phys['actual_collision_rows']==[]
  assert len(phys['support_failures'])==1 and phys['support_failures'][0]['n']==239 and phys['support_failures'][0]['r']=='fam.grandmother' and .13<phys['support_failures'][0]['lowest']<.14 and not phys['support_failures'][0]['floor_misses']
- assert par['native_sha256']==ray['native_sha256']==N and par['exact_C03_unchanged_motion_geometry'] and len(par['frames'])==len(par['exact_source_expression_states'])==len(sr['rows'])==314
+ assert par['native_sha256']==ray['native_sha256']==C04 and par['exact_C03_unchanged_motion_geometry'] and len(par['frames'])==len(par['exact_source_expression_states'])==len(sr['rows'])==314
  assert [r['n']for r in par['frames']]==[r['n']for r in sr['rows']]==list(range(170,484))
  assert par['actual_Grandma_seat_downward_clearance_probe'][0]['actual_triangle_intersection_pairs']==0 and par['actual_Grandma_seat_downward_clearance_probe'][2]['actual_triangle_intersection_pairs']>0
  assert len(par['image_sha256s'])==7
  oldrestore=rd(root/'old-independent-C09-exact-restored-stock.json');comparison=rd(root/'old-independent-C09-restored-comparison.json');assert oldrestore['actor_identities']==comparison['actual_identity'] and all(not v for v in comparison['differences'].values())
  assert {r for r,z in donor['actor_identities'].items()if z!=oldrestore['actor_identities'][r]}=={'DAD_TANK','Redhead','fam.grandmother','blue.blond','blue.long-dark','yellow.dark-short','yellow.rust-hair'}
  assert all(all(v==oldrestore['actor_identities'][r][k] for k,v in z.items()if k!='face') for r,z in donor['actor_identities'].items())
- assert rd(root/'actual-independent-neutral-expression-source-proof.json')['native_sha256']==donor['native_sha256'] and rd(root/'actual-C04-expression-source-proof.json')['native_sha256']==N
+ assert rd(root/'actual-independent-neutral-expression-source-proof.json')['native_sha256']==donor['native_sha256'] and rd(root/'actual-C04-expression-source-proof.json')['native_sha256']==C04
+ changed=rd(root/'actual-C05C-frame-parity-no-render.json');grade=rd(root/'actual-C06-actor-only-source-color-proof.json');base=rd(root/'actual-C05C-current-local-n398-stock.json');provider=rd(root/'prior-C04-actual-provider-n398-stock.json');pr=rd(root/'prior-C04-actual-n398-provider-receipt.json')
+ assert changed['prior']['native_sha256']==C04 and changed['current']['native_sha256']==C05 and changed['all314_actor_prop_other_camera_art_exact'] is True
+ assert [q['n']for q in changed['current']['rows']]==list(range(170,484)) and changed['active_camera_change_range']==[398,401] and changed['effect_ranges']==[[398,407],[432,443]]
+ assert all(all(p['top_face']for p in q['lower_edge_ground_rays'])for q in changed['current']['camera_rows'])
+ assert grade['prior_native_sha256']==C05 and grade['native_sha256']==N and grade['source_sha256']==clock['source_sha256'] and grade['zero_pass_index_other_scene_meshes'] is True
+ assert grade['source_original_S02_F796_and_C04_actual_samples_sha256']==H(root/'actual-source-S02-color-measurement.json') and grade['source_S01_F40_C13_samples_sha256']==H(root/'actual-source-S01-color-measurement.json')
+ assert set(grade['masks'])=={'11','12','13'} and all(v['mask_use_antialiasing'] is True and v['actual_native_object_pass_index']==int(k)for k,v in grade['masks'].items())
+ allmesh={p['object'] for a in inv['actors'].values()for p in a['parts']};owned=[x for v in grade['masks'].values()for x in v['owner_mesh_names']];assert len(owned)==len(set(owned)) and set(owned)<=allmesh and not set(owned)&set(inv['art'])
+ assert grade['masks']['12']['owner_mesh_names']==['Torso | sculpt'] and {'Left Arm | sculpt','Right Arm | sculpt','R6 | Head','Dad · S02 existing genuine Misc5-1 face surface'}<=set(grade['masks']['11']['owner_mesh_names'])
+ assert base['native_sha256']==C05 and {k:v for k,v in local.items()if k!='native_sha256'}=={k:v for k,v in base.items()if k!='native_sha256'}
+ assert pr['native_sha256']==provider['native_sha256']==C04 and pr['run_id']==53169756868 and pr['job_id']==164648985180 and pr['actual_png_sha256']=='2ba89b1d5f442f2eceb2ea8759615f6b6404777218e29c61464291cf468c2e11' and provider['actor_identities']==actual['actor_identities']
  assert ray['n']==ORD and ray['source_f']==796 and ray['camera']==cam['camera']['active']
  rmap={r['name']:r for r in ray['rows']};assert rmap['Dad · S02 existing genuine Misc5-1 face surface']['first_hit_owner_counts']['DAD_TANK']>0 and rmap['Sky02 blue.blond BlondWhite | Head']['first_hit_owner_counts']['blue.blond']>0 and rmap['Sky02 blue.long-dark Brunette | Head']['first_hit_owner_counts']['blue.long-dark']>0
  broken=[q for k,q in rmap.items()if k.startswith('bed.blue.break.')];assert len(broken)==9 and sum(q['first_hit_owner_counts'].get(q['name'],0)>0 for q in broken)==8
  beat=next(x for x in c['beats']if x['source_ordinals'][0]<=796<=x['source_ordinals'][1]);assert {c['mapping'][r]['actor']for r in beat['roles']}<=active
  assert rd(root/s['native_evidence'])['status']=='PENDING_FULL_ACTUAL_GITHUB_STOCK'and rd(root/s['physical_review'])['status']=='PENDING_FULL_ACTUAL_GITHUB_STOCK_AND_INDEPENDENT_QA'
- return {'actual_active10':sorted(active),'actual_full13':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':796,'same_roles_props_art_camera_as_fresh_local_oneframe':True,'scope':'SCENE REPRESENTATIVE DIAGNOSTIC ONLY, 314 producer data parity/geometry and local exact oneframe, real provider full stock still pending. No V1.1 lock, no full visual approval, no video.'}
+ return {'actual_active10':sorted(active),'actual_full13':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':796,'same_roles_props_art_camera_as_fresh_local_oneframe':True,'grade_proof_sha256':H(root/'actual-C06-actor-only-source-color-proof.json'),'scope':'OWNER REQUESTED SOURCE COLOR REPRESENTATIVE DIAGNOSTIC ONLY; C05C physical parity, exact current native actor-only anti-alias ID grade, current actual oneframe. No full stock/V1.1 lock, no video.'}
 def main():
  root=Path(sys.argv[1]).resolve();out=Path(sys.argv[2]).resolve();plan=rd(root/'scene-diagnostic-plan.json');actual=rd(out/'actual-one-frame-stock.json');receipt=rd(out/'actual-one-frame-stock-receipt.json');rt=rd(out/'actual-runtime.json');env=os.environ
  assert env.get('GITHUB_ACTIONS')=='true' and env.get('RUNNER_ENVIRONMENT')=='github-hosted' and env.get('GITHUB_REPOSITORY')==REPO and env.get('GITHUB_REF')==BR
