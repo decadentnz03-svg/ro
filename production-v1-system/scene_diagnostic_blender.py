@@ -6,7 +6,7 @@ root,out=map(Path,sys.argv[sys.argv.index('--')+1:]);plan=json.loads((root/'scen
 assert env.get('GITHUB_ACTIONS')=='true' and env.get('RUNNER_ENVIRONMENT')=='github-hosted' and env.get('GITHUB_REPOSITORY')==plan['repository'] and env.get('GITHUB_REF')==plan['branch']
 assert rt['commit']==env['GITHUB_SHA'] and rt['run_id']==int(env['GITHUB_RUN_ID']) and rt['attempt']==int(env['GITHUB_RUN_ATTEMPT']) and rt['runner']==env['RUNNER_NAME'] and ad['job_id']==rt['job_id']
 assert ad['status']=='REVIEW_ONLY_ADMITTED_NO_V11_LOCK' and ad['plan_sha256']==H(root/'scene-diagnostic-plan.json') and ad['actual_snapshot_sha256']==H(out/'actual-one-frame-stock.json') and ad['actual_runtime_sha256']==H(out/'actual-runtime.json')
-assert H(Path(b.data.filepath))==plan['native_sha256']==ad['native_sha256']=='4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393'
+assert H(Path(b.data.filepath))==plan['native_sha256']==ad['native_sha256']=='d07cef262b7e5ff31a810a113ab268496fcefbb96e2337af18e9370c92ac4c88'
 assert plan['output_ordinal']==38 and plan['blender_frame']==39 and plan['source_ordinal']==76 and plan['render_only_one_png'] is True
 s=b.context.scene;s.frame_set(39);b.context.view_layer.update()
 def state(scene):
@@ -28,4 +28,4 @@ assert before==after and [r['event']for r in events]==['render_pre','render_post
 assert H(Path(b.data.filepath))==plan['native_sha256']
 r={'schema':1,'scope':'ACTUAL ORIGINAL CAMERA SCENE DIAGNOSTIC ONLY; no V1.1 lock or full stock approval','native_sha256':plan['native_sha256'],'source_sha256':plan['source_sha256'],'output_ordinal':38,'blender_frame':39,'source_ordinal':76,'source_pts':19456,'time_base':'1/15360','run_id':rt['run_id'],'job_id':rt['job_id'],'admission_sha256':H(out/'scene-diagnostic-admission.json'),'camera_state':before,'render_lifecycle':events,'camera_and_scene_same_before_after':True,'rendered_frames':1,'actual_png_sha256':H(p),'actual_png_bytes':p.stat().st_size,'file':'n38.png'}
 (out/'actual-scene-diagnostic-receipt.json').write_text(json.dumps(r,indent=2)+'\n')
-print('Verified one real original-camera still R17C output ordinal 38; no V1.1 lock')
+print('Verified one real original-camera still R18B output ordinal 38; no V1.1 lock')
