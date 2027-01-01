@@ -1,5 +1,5 @@
 """Exact current approved-role S03 one source representative diagnostic, no V1.1/full scene stock PASS."""
-import hashlib,json,math,os,sys
+import hashlib,json,math,os,sys,gzip,copy
 from pathlib import Path
 HERE=Path(__file__).resolve().parent;sys.path.insert(0,str(HERE))
 import v1,style_guard as style,family_policy as family
@@ -24,6 +24,7 @@ def data_gate(root,actual,plan):
  assert active=={'Redhead','CAT03','DOG03'} and len(donor['actor_identities'])==7 and all(actual['actor_identities'][a]==donor['actor_identities'][a]for a in active)
  assert all(not t['identity_overrides'] for t in c['targets'].values()) and actual['roles']=={a:x['parts']for a,x in inv['actors'].items()} and actual['cameras']==inv['cameras'] and actual['prop_anchors']==inv['prop_anchors']
  files={'S03-current-local-n346-stock.json','S03-r2-all109-blocking-contact.json','S03-r2-actual-support-and-chest-proof.json','S03-r3-delta-a66ba074.json','S03-r3-delta-4d566430.json','S03-source-timeline.json','S03-genuine-Redhead-neutral-proof.json','S03-r3-final-source-fx-proof.json'}
+ files|={'S03-n346-exact-local-DOG03-decomposition.json.gz', 'S03-n346-root-verified-actual-provider-stock.json', 'S03-n346-root-verified-actual-provider-collector-receipt.json', 'S03-n346-actual-DOG03-state-differences.json', 'S03-n346-root-verified-actual-DOG03-decomposition.json.gz', 'S03-n346-root-verified-actual-provider-runtime.json', 'S03-n346-exact-observed-provider-pin-authorization.json'}
  assert set(plan['current_preflight_sha256'])==files and all(H(root/k)==v for k,v in plan['current_preflight_sha256'].items())
  local=rd(root/'S03-current-local-n346-stock.json');physical=rd(root/'S03-r2-all109-blocking-contact.json');support=rd(root/'S03-r2-actual-support-and-chest-proof.json');old=rd(root/'S03-r3-delta-a66ba074.json');new=rd(root/'S03-r3-delta-4d566430.json');timeline=rd(root/'S03-source-timeline.json');exp=rd(root/'S03-genuine-Redhead-neutral-proof.json');fx=rd(root/'S03-r3-final-source-fx-proof.json')
  assert local['native_sha256']==N and local['inventory_sha256']==actual['inventory_sha256'] and local['frame_range']==[ORD,ORD] and local['blender_first_frame']==FRAME and local['actor_identities']==actual['actor_identities']
@@ -40,14 +41,39 @@ def data_gate(root,actual,plan):
  assert set(fr['fixed']['cast'])==active, 'actual complete fixed cast registry differs'
  assert set(fr['art'])==set(inv['art']), 'actual full art registry differs'
  assert set(fr['fixed']['prop_motion'])==set(inv['prop_anchors']), 'actual physical prop registry differs'
- assert fr['fixed']==prior['fixed'], 'actual fixed data digest differs from exact current local data'
- assert fr['art']==prior['art'], 'actual art data digest differs from exact current local data'
+ # Root narrow exact observed provider pin. NO numeric tolerance, generic cast bypass, or change to stock collector.
+ pin=rd(root/'S03-n346-exact-observed-provider-pin-authorization.json')
+ names={'S03-n346-root-verified-actual-provider-stock.json','S03-n346-root-verified-actual-DOG03-decomposition.json.gz','S03-n346-actual-DOG03-state-differences.json','S03-n346-exact-local-DOG03-decomposition.json.gz','S03-n346-root-verified-actual-provider-runtime.json','S03-n346-root-verified-actual-provider-collector-receipt.json'}
+ assert set(pin['files'])==names and all(H(root/k)==v for k,v in pin['files'].items())
+ assert pin['native_sha256']==N and (pin['n'],pin['F'],pin['PTS'])==(ORD,SOURCE,PTS) and pin['source_provider_failed_run']==53174440773 and pin['repeat_actual_data_run']==53175647324 and pin['repeat_actual_data_job']==164667514825
+ actual_ref=root/'S03-n346-root-verified-actual-provider-stock.json';hist=rd(actual_ref)
+ assert H(actual_ref)==pin['observed_exact_provider_snapshot_sha256']=='c92e2d6a148dbc89b08a40aaf04bc5c852f09304f7601c35a94269809f0eb8ca'
+ assert actual==hist, 'current actual GH oneframe snapshot must EXACTLY equal repeated observed provider stock; no tolerance'
+ assert H(root/'S03-current-local-n346-stock.json')==pin['local_exact_candidate_snapshot_sha256']
+ assert prior['fixed']['cast']['DOG03']==pin['local_DOG03_digest']=='b319a9546674b86c680ec9aef29a5f473033a2bea8dbd08a8c5c69cf35ace79a'
+ assert fr['fixed']['cast']['DOG03']==pin['observed_exact_provider_DOG03_digest']=='1ee6786bf73a4225689be70685631db0de63a89dacc212bf2ab8b0023b393392'
+ assert prior['fixed']['cast']['DOG03']!=fr['fixed']['cast']['DOG03'], 'historical exact local mismatch retained'
+ expected=copy.deepcopy(prior['fixed']);expected['cast']['DOG03']=pin['observed_exact_provider_DOG03_digest']
+ assert fr['fixed']==expected, 'all other source fixed data must EXACTLY match local original'
+ assert fr['art']==prior['art'], 'all source art must EXACTLY match local original'
+ measured=rd(root/'S03-n346-actual-DOG03-state-differences.json')
+ assert measured['native_sha256']==N and measured['previous_actual_stock_sha256']==measured['current_actual_stock_sha256']==H(actual_ref) and not measured['other_actual_stock_fields_changed'] and measured['changed_part_count']==6
+ assert set(x['object']for x in measured['changed_parts'])==set(pin['changed_exact_parts'])=={'Dog foot','Dog foot.001','Dog foot.002','Dog foot.003','Dog red collar','Dog tail'}
+ assert all(x['world_matrix_raw']['changed_components']==0 and x['mesh']['topology_exact'] and x['mesh']['uv']['changed_components']==0 and [d['field']for d in x['stock_field_differences']]==[['evaluated_geometry','all']] for x in measured['changed_parts'])
+ assert sum(x['mesh']['verts']['changed_components']for x in measured['changed_parts'])==pin['changed_vertex_coordinates']==491 and max(x['mesh']['verts']['max_abs_delta']for x in measured['changed_parts'])==pin['max_raw_vertex_delta_BU']==1.1920928955078125e-7
+ L=json.loads(gzip.decompress((root/'S03-n346-exact-local-DOG03-decomposition.json.gz').read_bytes()));G=json.loads(gzip.decompress((root/'S03-n346-root-verified-actual-DOG03-decomposition.json.gz').read_bytes()))
+ assert L['stock_DOG03_digest']==pin['local_DOG03_digest'] and G['stock_DOG03_digest']==pin['observed_exact_provider_DOG03_digest'] and G['stock_sha256']==H(actual_ref) and L['native_sha256']==G['native_sha256']==N and set(L['parts'])==set(G['parts']) and len(G['parts'])==93
+ assert {x for x in G['parts']if G['parts'][x]['state_digest']!=L['parts'][x]['state_digest']}=={x['part_id']for x in measured['changed_parts']}
+ for k in G['parts']:
+  a,z=L['parts'][k],G['parts'][k];assert a['actual_unrounded_world']==z['actual_unrounded_world']
+  if 'eval_mesh'in a:assert a['eval_mesh']['polygons']==z['eval_mesh']['polygons'] and a['eval_mesh']['UV']==z['eval_mesh']['UV']
+
  cam=actual['cinematic'][str(ORD)];ref=local['cinematic'][str(ORD)]
  assert fr['fixed']['active_camera']==cam['camera']['active']==ref['camera']['active']==view['camera']['name']==CAM and not cam['camera_inside_closed_solid'] and not cam['near_clip_geometry']
  assert cam['camera']['type']==ref['camera']['type']=='PERSP' and math.dist(cam['camera']['position'],ref['camera']['position'])<1e-5 and math.dist(cam['camera']['forward'],ref['camera']['forward'])<1e-5 and math.dist(cam['camera']['up'],ref['camera']['up'])<1e-5 and abs(cam['camera']['lens']-ref['camera']['lens'])<1e-5
  beat=next(x for x in c['beats']if x['source_ordinals'][0]<=SOURCE<=x['source_ordinals'][1]);assert set(c['mapping'][r]['actor']for r in beat['roles'])==active
  assert rd(root/s['native_evidence'])['status']=='PENDING_FULL_ACTUAL_GITHUB_STOCK' and rd(root/s['physical_review'])['status']=='PENDING_FULL_ACTUAL_GITHUB_STOCK_AND_INDEPENDENT_QA'
- return {'actual_active3':sorted(active),'actual_full7':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':SOURCE,'actual_true_dog_chest_contact_local_109_proof':True,'same_roles_props_art_camera_as_fresh_current_local_oneframe':True,'scope':'SCENE DIAGNOSTIC ONLY; source current original camera and active3/full7 identities with genuine source tear face; actual base Dog-chest/seat numerical proof, exact base unchanged after source caption/Z. Full current actual provider stock/physical/visual approval pending.'}
+ return {'actual_active3':sorted(active),'actual_full7':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':SOURCE,'actual_true_dog_chest_contact_local_109_proof':True,'same_roles_props_art_camera_as_fresh_current_local_oneframe':True,'historical_local_DOG03_cast_digest_mismatch_retained':True,'exact_repeated_provider_DOG03_pin_only_n346':pin['observed_exact_provider_DOG03_digest'],'exact_repeated_provider_snapshot_sha256':H(actual_ref),'generic_numeric_tolerance_used':False,'scope':'SCENE DIAGNOSTIC ONLY; source current original camera and active3/full7 identities with genuine source tear face; actual base Dog-chest/seat numerical proof, exact base unchanged after source caption/Z. Full current actual provider stock/physical/visual approval pending.'}
 def main():
  root=Path(sys.argv[1]).resolve();out=Path(sys.argv[2]).resolve();plan=rd(root/'scene-diagnostic-plan.json');actual=rd(out/'actual-one-frame-stock.json');receipt=rd(out/'actual-one-frame-stock-receipt.json');rt=rd(out/'actual-runtime.json');env=os.environ
  assert env.get('GITHUB_ACTIONS')=='true' and env.get('RUNNER_ENVIRONMENT')=='github-hosted' and env.get('GITHUB_REPOSITORY')==REPO and env.get('GITHUB_REF')==BR
