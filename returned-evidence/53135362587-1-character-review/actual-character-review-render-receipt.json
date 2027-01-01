@@ -1,0 +1,959 @@
+{
+  "schema": 1,
+  "scope": "Actual GHA review-only isolated actor focus and original scene position renders. No V1.1 stock chunk or appearance/scene approval.",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep03",
+  "commit": "3ad21a340b3cc52451fccc246f701399e8de9925",
+  "run_id": 53135362587,
+  "run_attempt": 1,
+  "job_key": "character-review-only",
+  "runner_name": "GitHub Actions 1000000746",
+  "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+  "plan_sha256": "c4b90dc56051e6ee4b43f219578ab0be9dabf6908a5df883e5df47e93439d969",
+  "rows": [
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "SISTER03-R5-front",
+        "output_ordinal": 100,
+        "source_ordinal": 200,
+        "source_pts": 51200,
+        "time_base": "1/15360",
+        "actor": "SISTER03",
+        "role": "sister",
+        "source_role_id": "baby_white_hair_girl",
+        "actor_root_part_id": "SISTER03 \u00b7 j\u00fcngere Schwester",
+        "yaw_deg": 0,
+        "source_reference_crop_xyxy_1080": [
+          90,
+          830,
+          600,
+          1715
+        ],
+        "angle": "front",
+        "comparison_ref_n": 100,
+        "comparison_ref_F": 200,
+        "comparison_ref_pts": 51200,
+        "comparison_ref_time_base": "1/15360",
+        "comparison_scope": "same_source_ordinal_character_focus",
+        "source_rear_status": "not_rear"
+      },
+      "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+      "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+      "source_actual_native_frame1": 101,
+      "source_native_pose_sha256": "5764b991eb58d26980b4a228b4b7239f54b21c8483e6901c8aad40ec53e4992c",
+      "source_actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+      "native_original_scene_camera": "04 \u00b7 So s\u00fcss",
+      "real_render_sha256": "a01135b67de0f089d8aed473ad9671e5382e5fb57a1b59f559a007928699d71c",
+      "bytes": 451262,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/SISTER03-R5-front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY SISTER03-R5-front",
+        "camera_object": "JFCH real focus camera SISTER03-R5-front",
+        "camera_world": [
+          -0.007682502269744873,
+          -5.276461601257324,
+          1.8386907577514648
+        ],
+        "target_world": [
+          -0.007682502269744873,
+          -0.725589394569397,
+          1.4592783451080322
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05510848488476039,
+          0.21375355393792395,
+          0.9219922698809012,
+          0.8004305796979716
+        ],
+        "actor_world_bbox": [
+          [
+            -1.2147938013076782,
+            -1.431686520576477,
+            -5.960464477539063e-08
+          ],
+          [
+            1.1994287967681885,
+            -0.01949232444167137,
+            2.9185566902160645
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 88,
+        "actual_owner_structure": {
+          "anatomical_root": "SISTER03 \u00b7 j\u00fcngere Schwester",
+          "single_owner_root": "SISTER03 \u00b7 j\u00fcngere Schwester"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "8250cbdc11fd20b53159595ed5df2953ba96b49a8a586cf3fd27c23cc3cceca5",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection SISTER03-R5-front",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "5764b991eb58d26980b4a228b4b7239f54b21c8483e6901c8aad40ec53e4992c",
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 101,
+          "scene": "JFCH REVIEW ONLY SISTER03-R5-front",
+          "camera": "JFCH real focus camera SISTER03-R5-front",
+          "object_count": 92,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 101,
+          "scene": "JFCH REVIEW ONLY SISTER03-R5-front",
+          "camera": "JFCH real focus camera SISTER03-R5-front",
+          "object_count": 92,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "SISTER03-R5-left",
+        "output_ordinal": 100,
+        "source_ordinal": 200,
+        "source_pts": 51200,
+        "time_base": "1/15360",
+        "actor": "SISTER03",
+        "role": "sister",
+        "source_role_id": "baby_white_hair_girl",
+        "actor_root_part_id": "SISTER03 \u00b7 j\u00fcngere Schwester",
+        "yaw_deg": -90,
+        "source_reference_crop_xyxy_1080": [
+          90,
+          830,
+          600,
+          1715
+        ],
+        "angle": "left",
+        "comparison_ref_n": 973,
+        "comparison_ref_F": 1946,
+        "comparison_ref_pts": 498176,
+        "comparison_ref_time_base": "1/15360",
+        "comparison_scope": "later_original_design_reference_not_same_pose",
+        "source_rear_status": "not_rear"
+      },
+      "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+      "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+      "source_actual_native_frame1": 101,
+      "source_native_pose_sha256": "5764b991eb58d26980b4a228b4b7239f54b21c8483e6901c8aad40ec53e4992c",
+      "source_actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+      "native_original_scene_camera": "04 \u00b7 So s\u00fcss",
+      "real_render_sha256": "973e1fa5970c9766dda5cb97b547f53d8e639e5e2025fafb32a9d1185e233e1c",
+      "bytes": 440559,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/SISTER03-R5-left.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY SISTER03-R5-left",
+        "camera_object": "JFCH real focus camera SISTER03-R5-left",
+        "camera_world": [
+          -3.390763282775879,
+          -0.7255892753601074,
+          1.8386907577514648
+        ],
+        "target_world": [
+          -0.007682502269744873,
+          -0.725589394569397,
+          1.4592783451080322
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.15457118035472367,
+          0.0761338662314256,
+          0.9448145377284332,
+          0.9326466213307221
+        ],
+        "actor_world_bbox": [
+          [
+            -1.2147938013076782,
+            -1.431686520576477,
+            -5.960464477539063e-08
+          ],
+          [
+            1.1994287967681885,
+            -0.01949232444167137,
+            2.9185566902160645
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": -90,
+        "actual_same_linked_owner_objects": 88,
+        "actual_owner_structure": {
+          "anatomical_root": "SISTER03 \u00b7 j\u00fcngere Schwester",
+          "single_owner_root": "SISTER03 \u00b7 j\u00fcngere Schwester"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "8250cbdc11fd20b53159595ed5df2953ba96b49a8a586cf3fd27c23cc3cceca5",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection SISTER03-R5-left",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "5764b991eb58d26980b4a228b4b7239f54b21c8483e6901c8aad40ec53e4992c",
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 101,
+          "scene": "JFCH REVIEW ONLY SISTER03-R5-left",
+          "camera": "JFCH real focus camera SISTER03-R5-left",
+          "object_count": 92,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 101,
+          "scene": "JFCH REVIEW ONLY SISTER03-R5-left",
+          "camera": "JFCH real focus camera SISTER03-R5-left",
+          "object_count": 92,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "SISTER03-R5-back",
+        "output_ordinal": 100,
+        "source_ordinal": 200,
+        "source_pts": 51200,
+        "time_base": "1/15360",
+        "actor": "SISTER03",
+        "role": "sister",
+        "source_role_id": "baby_white_hair_girl",
+        "actor_root_part_id": "SISTER03 \u00b7 j\u00fcngere Schwester",
+        "yaw_deg": 180,
+        "source_reference_crop_xyxy_1080": [
+          90,
+          830,
+          600,
+          1715
+        ],
+        "angle": "back",
+        "comparison_ref_n": 958,
+        "comparison_ref_F": 1916,
+        "comparison_ref_pts": 490496,
+        "comparison_ref_time_base": "1/15360",
+        "comparison_scope": "later_original_design_reference_not_same_pose",
+        "source_rear_status": "visible_later_source"
+      },
+      "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+      "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+      "source_actual_native_frame1": 101,
+      "source_native_pose_sha256": "5764b991eb58d26980b4a228b4b7239f54b21c8483e6901c8aad40ec53e4992c",
+      "source_actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+      "native_original_scene_camera": "04 \u00b7 So s\u00fcss",
+      "real_render_sha256": "2832c654a26ebbaa57423e03819f9ebd9acdcec8d8971bee89e4f597900349e0",
+      "bytes": 440417,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/SISTER03-R5-back.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY SISTER03-R5-back",
+        "camera_object": "JFCH real focus camera SISTER03-R5-back",
+        "camera_world": [
+          -0.007682144176214933,
+          3.367885112762451,
+          1.8386907577514648
+        ],
+        "target_world": [
+          -0.007682502269744873,
+          -0.725589394569397,
+          1.4592783451080322
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05510915741949213,
+          0.16925560021227315,
+          0.9197160965409324,
+          0.8451493188999623
+        ],
+        "actor_world_bbox": [
+          [
+            -1.2147938013076782,
+            -1.431686520576477,
+            -5.960464477539063e-08
+          ],
+          [
+            1.1994287967681885,
+            -0.01949232444167137,
+            2.9185566902160645
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 88,
+        "actual_owner_structure": {
+          "anatomical_root": "SISTER03 \u00b7 j\u00fcngere Schwester",
+          "single_owner_root": "SISTER03 \u00b7 j\u00fcngere Schwester"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "8250cbdc11fd20b53159595ed5df2953ba96b49a8a586cf3fd27c23cc3cceca5",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection SISTER03-R5-back",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "5764b991eb58d26980b4a228b4b7239f54b21c8483e6901c8aad40ec53e4992c",
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 101,
+          "scene": "JFCH REVIEW ONLY SISTER03-R5-back",
+          "camera": "JFCH real focus camera SISTER03-R5-back",
+          "object_count": 92,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 101,
+          "scene": "JFCH REVIEW ONLY SISTER03-R5-back",
+          "camera": "JFCH real focus camera SISTER03-R5-back",
+          "object_count": 92,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "SISTER03-R5-right",
+        "output_ordinal": 100,
+        "source_ordinal": 200,
+        "source_pts": 51200,
+        "time_base": "1/15360",
+        "actor": "SISTER03",
+        "role": "sister",
+        "source_role_id": "baby_white_hair_girl",
+        "actor_root_part_id": "SISTER03 \u00b7 j\u00fcngere Schwester",
+        "yaw_deg": 90,
+        "source_reference_crop_xyxy_1080": [
+          90,
+          830,
+          600,
+          1715
+        ],
+        "angle": "right",
+        "comparison_ref_n": 660,
+        "comparison_ref_F": 1320,
+        "comparison_ref_pts": 337920,
+        "comparison_ref_time_base": "1/15360",
+        "comparison_scope": "later_original_design_reference_not_same_pose",
+        "source_rear_status": "not_rear"
+      },
+      "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+      "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+      "source_actual_native_frame1": 101,
+      "source_native_pose_sha256": "5764b991eb58d26980b4a228b4b7239f54b21c8483e6901c8aad40ec53e4992c",
+      "source_actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+      "native_original_scene_camera": "04 \u00b7 So s\u00fcss",
+      "real_render_sha256": "7efbe0d9000bc3eabb613977d3c66fc2608a2693571b86d3e4e8df14b28d27cd",
+      "bytes": 439149,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/SISTER03-R5-right.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY SISTER03-R5-right",
+        "camera_object": "JFCH real focus camera SISTER03-R5-right",
+        "camera_world": [
+          3.2981984615325928,
+          -0.7255896329879761,
+          1.8386907577514648
+        ],
+        "target_world": [
+          -0.007682502269744873,
+          -0.725589394569397,
+          1.4592783451080322
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.11518883563836774,
+          0.06279067858013221,
+          0.8607818058104559,
+          0.9448309023917199
+        ],
+        "actor_world_bbox": [
+          [
+            -1.2147938013076782,
+            -1.431686520576477,
+            -5.960464477539063e-08
+          ],
+          [
+            1.1994287967681885,
+            -0.01949232444167137,
+            2.9185566902160645
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 90,
+        "actual_same_linked_owner_objects": 88,
+        "actual_owner_structure": {
+          "anatomical_root": "SISTER03 \u00b7 j\u00fcngere Schwester",
+          "single_owner_root": "SISTER03 \u00b7 j\u00fcngere Schwester"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "8250cbdc11fd20b53159595ed5df2953ba96b49a8a586cf3fd27c23cc3cceca5",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection SISTER03-R5-right",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "5764b991eb58d26980b4a228b4b7239f54b21c8483e6901c8aad40ec53e4992c",
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 101,
+          "scene": "JFCH REVIEW ONLY SISTER03-R5-right",
+          "camera": "JFCH real focus camera SISTER03-R5-right",
+          "object_count": 92,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "actual_appearance_state_sha256": "b426ebb5c6e1a921348c57d3ea50daaec43a1d7fb26b544275c926ba56901b92",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 101,
+          "scene": "JFCH REVIEW ONLY SISTER03-R5-right",
+          "camera": "JFCH real focus camera SISTER03-R5-right",
+          "object_count": 92,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "DOG03-R5-front",
+        "output_ordinal": 52,
+        "source_ordinal": 104,
+        "source_pts": 26624,
+        "time_base": "1/15360",
+        "actor": "DOG03",
+        "role": "dog",
+        "source_role_id": "family_dog",
+        "actor_root_part_id": "DOG03 \u00b7 Hund",
+        "yaw_deg": 0,
+        "source_reference_crop_xyxy_1080": [
+          290,
+          650,
+          620,
+          1330
+        ],
+        "angle": "front",
+        "comparison_ref_n": 52,
+        "comparison_ref_F": 104,
+        "comparison_ref_pts": 26624,
+        "comparison_ref_time_base": "1/15360",
+        "comparison_scope": "same_source_ordinal_character_focus",
+        "source_rear_status": "not_rear"
+      },
+      "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+      "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+      "source_actual_native_frame1": 53,
+      "source_native_pose_sha256": "3628d7ad74c8def521a68a1d4fc4c3dbefe95509ad6560b3195bfb43df7d785e",
+      "source_actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+      "native_original_scene_camera": "02 \u00b7 Hund ist KUH",
+      "real_render_sha256": "ca2b68cf6fc2876b9aa70f899e925f71b16c8e0356f2d4163076ad8242f02cff",
+      "bytes": 483057,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/DOG03-R5-front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY DOG03-R5-front",
+        "camera_object": "JFCH real focus camera DOG03-R5-front",
+        "camera_world": [
+          -2.472766399383545,
+          -3.4408252239227295,
+          1.3475921154022217
+        ],
+        "target_world": [
+          -2.472766399383545,
+          -0.2636112570762634,
+          1.0695174932479858
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.08626371339519334,
+          0.09353660164079608,
+          0.9067786650343201,
+          0.9447516760933541
+        ],
+        "actor_world_bbox": [
+          [
+            -3.013908863067627,
+            -1.8440601825714111,
+            0.0
+          ],
+          [
+            -1.9316238164901733,
+            1.3168376684188843,
+            2.1390349864959717
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 93,
+        "actual_owner_structure": {
+          "anatomical_root": "DOG03 \u00b7 Hund",
+          "single_owner_root": "DOG03 \u00b7 Hund"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "906618e0f09144270bcc0e34fa08e8ff4c0a322d93a16019f88656486795e386",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection DOG03-R5-front",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "3628d7ad74c8def521a68a1d4fc4c3dbefe95509ad6560b3195bfb43df7d785e",
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 53,
+          "scene": "JFCH REVIEW ONLY DOG03-R5-front",
+          "camera": "JFCH real focus camera DOG03-R5-front",
+          "object_count": 97,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 53,
+          "scene": "JFCH REVIEW ONLY DOG03-R5-front",
+          "camera": "JFCH real focus camera DOG03-R5-front",
+          "object_count": 97,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "DOG03-R5-left",
+        "output_ordinal": 52,
+        "source_ordinal": 104,
+        "source_pts": 26624,
+        "time_base": "1/15360",
+        "actor": "DOG03",
+        "role": "dog",
+        "source_role_id": "family_dog",
+        "actor_root_part_id": "DOG03 \u00b7 Hund",
+        "yaw_deg": -90,
+        "source_reference_crop_xyxy_1080": [
+          290,
+          650,
+          620,
+          1330
+        ],
+        "angle": "left",
+        "comparison_ref_n": 340,
+        "comparison_ref_F": 680,
+        "comparison_ref_pts": 174080,
+        "comparison_ref_time_base": "1/15360",
+        "comparison_scope": "later_original_design_reference_not_same_pose",
+        "source_rear_status": "not_rear"
+      },
+      "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+      "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+      "source_actual_native_frame1": 53,
+      "source_native_pose_sha256": "3628d7ad74c8def521a68a1d4fc4c3dbefe95509ad6560b3195bfb43df7d785e",
+      "source_actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+      "native_original_scene_camera": "02 \u00b7 Hund ist KUH",
+      "real_render_sha256": "fab55c9898f385c453db780151c22ed94061a35b1debd5c3f8c339930f6783b3",
+      "bytes": 449994,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/DOG03-R5-left.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY DOG03-R5-left",
+        "camera_object": "JFCH real focus camera DOG03-R5-left",
+        "camera_world": [
+          -8.033683776855469,
+          -0.2636110186576843,
+          1.3475921154022217
+        ],
+        "target_world": [
+          -2.472766399383545,
+          -0.2636112570762634,
+          1.0695174932479858
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.055082762937719465,
+          0.32149803969979274,
+          0.9430965385558847,
+          0.6701304612462531
+        ],
+        "actor_world_bbox": [
+          [
+            -3.013908863067627,
+            -1.8440601825714111,
+            0.0
+          ],
+          [
+            -1.9316238164901733,
+            1.3168376684188843,
+            2.1390349864959717
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": -90,
+        "actual_same_linked_owner_objects": 93,
+        "actual_owner_structure": {
+          "anatomical_root": "DOG03 \u00b7 Hund",
+          "single_owner_root": "DOG03 \u00b7 Hund"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "906618e0f09144270bcc0e34fa08e8ff4c0a322d93a16019f88656486795e386",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection DOG03-R5-left",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "3628d7ad74c8def521a68a1d4fc4c3dbefe95509ad6560b3195bfb43df7d785e",
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 53,
+          "scene": "JFCH REVIEW ONLY DOG03-R5-left",
+          "camera": "JFCH real focus camera DOG03-R5-left",
+          "object_count": 97,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 53,
+          "scene": "JFCH REVIEW ONLY DOG03-R5-left",
+          "camera": "JFCH real focus camera DOG03-R5-left",
+          "object_count": 97,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "DOG03-R5-back",
+        "output_ordinal": 52,
+        "source_ordinal": 104,
+        "source_pts": 26624,
+        "time_base": "1/15360",
+        "actor": "DOG03",
+        "role": "dog",
+        "source_role_id": "family_dog",
+        "actor_root_part_id": "DOG03 \u00b7 Hund",
+        "yaw_deg": 180,
+        "source_reference_crop_xyxy_1080": [
+          290,
+          650,
+          620,
+          1330
+        ],
+        "angle": "back",
+        "comparison_ref_n": 310,
+        "comparison_ref_F": 620,
+        "comparison_ref_pts": 158720,
+        "comparison_ref_time_base": "1/15360",
+        "comparison_scope": "later_original_design_reference_not_same_pose",
+        "source_rear_status": "oblique_partial_only_no_direct_source_rear"
+      },
+      "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+      "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+      "source_actual_native_frame1": 53,
+      "source_native_pose_sha256": "3628d7ad74c8def521a68a1d4fc4c3dbefe95509ad6560b3195bfb43df7d785e",
+      "source_actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+      "native_original_scene_camera": "02 \u00b7 Hund ist KUH",
+      "real_render_sha256": "21804a601dd2918bde4887d61b3635cefb344012372b79cf498a7c12c0610fae",
+      "bytes": 461791,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/DOG03-R5-back.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY DOG03-R5-back",
+        "camera_object": "JFCH real focus camera DOG03-R5-back",
+        "camera_world": [
+          -2.472766160964966,
+          2.7007827758789062,
+          1.3475921154022217
+        ],
+        "target_world": [
+          -2.472766399383545,
+          -0.2636112570762634,
+          1.0695174932479858
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.20966417476756422,
+          0.09058580956539264,
+          0.9446968300128271,
+          0.8197951876305023
+        ],
+        "actor_world_bbox": [
+          [
+            -3.013908863067627,
+            -1.8440601825714111,
+            0.0
+          ],
+          [
+            -1.9316238164901733,
+            1.3168376684188843,
+            2.1390349864959717
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 93,
+        "actual_owner_structure": {
+          "anatomical_root": "DOG03 \u00b7 Hund",
+          "single_owner_root": "DOG03 \u00b7 Hund"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "906618e0f09144270bcc0e34fa08e8ff4c0a322d93a16019f88656486795e386",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection DOG03-R5-back",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "3628d7ad74c8def521a68a1d4fc4c3dbefe95509ad6560b3195bfb43df7d785e",
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 53,
+          "scene": "JFCH REVIEW ONLY DOG03-R5-back",
+          "camera": "JFCH real focus camera DOG03-R5-back",
+          "object_count": 97,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 53,
+          "scene": "JFCH REVIEW ONLY DOG03-R5-back",
+          "camera": "JFCH real focus camera DOG03-R5-back",
+          "object_count": 97,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "DOG03-R5-right",
+        "output_ordinal": 52,
+        "source_ordinal": 104,
+        "source_pts": 26624,
+        "time_base": "1/15360",
+        "actor": "DOG03",
+        "role": "dog",
+        "source_role_id": "family_dog",
+        "actor_root_part_id": "DOG03 \u00b7 Hund",
+        "yaw_deg": 90,
+        "source_reference_crop_xyxy_1080": [
+          290,
+          650,
+          620,
+          1330
+        ],
+        "angle": "right",
+        "comparison_ref_n": 322,
+        "comparison_ref_F": 644,
+        "comparison_ref_pts": 164864,
+        "comparison_ref_time_base": "1/15360",
+        "comparison_scope": "later_original_design_reference_not_same_pose",
+        "source_rear_status": "not_rear"
+      },
+      "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+      "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+      "source_actual_native_frame1": 53,
+      "source_native_pose_sha256": "3628d7ad74c8def521a68a1d4fc4c3dbefe95509ad6560b3195bfb43df7d785e",
+      "source_actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+      "native_original_scene_camera": "02 \u00b7 Hund ist KUH",
+      "real_render_sha256": "38b52397bb34c9607e1b27640f51d2c55332c1499f7ac25ba64d900c7e4662d0",
+      "bytes": 450242,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/DOG03-R5-right.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY DOG03-R5-right",
+        "camera_object": "JFCH real focus camera DOG03-R5-right",
+        "camera_world": [
+          3.09714412689209,
+          -0.26361167430877686,
+          1.3475921154022217
+        ],
+        "target_world": [
+          -2.472766399383545,
+          -0.2636112570762634,
+          1.0695174932479858
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05508281091089251,
+          0.3198710786132247,
+          0.9302154777356884,
+          0.6692462246873256
+        ],
+        "actor_world_bbox": [
+          [
+            -3.013908863067627,
+            -1.8440601825714111,
+            0.0
+          ],
+          [
+            -1.9316238164901733,
+            1.3168376684188843,
+            2.1390349864959717
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 90,
+        "actual_same_linked_owner_objects": 93,
+        "actual_owner_structure": {
+          "anatomical_root": "DOG03 \u00b7 Hund",
+          "single_owner_root": "DOG03 \u00b7 Hund"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "906618e0f09144270bcc0e34fa08e8ff4c0a322d93a16019f88656486795e386",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection DOG03-R5-right",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "3628d7ad74c8def521a68a1d4fc4c3dbefe95509ad6560b3195bfb43df7d785e",
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 53,
+          "scene": "JFCH REVIEW ONLY DOG03-R5-right",
+          "camera": "JFCH real focus camera DOG03-R5-right",
+          "object_count": 97,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "actual_appearance_state_sha256": "ee2ba0f8767477ec32cde77d175d6e9a1b8190fa1f349a5b9dc6c0e3609c78ae",
+          "exact_appearance_state_equal_source": true,
+          "actual_native_frame1": 53,
+          "scene": "JFCH REVIEW ONLY DOG03-R5-right",
+          "camera": "JFCH real focus camera DOG03-R5-right",
+          "object_count": 97,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    }
+  ]
+}
