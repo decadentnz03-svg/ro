@@ -1,0 +1,153 @@
+name: JAX WHOLEHOUSE Creative R4 current three-range matrix technical only
+on:
+  push:
+    branches: ['jax/wholehouse-creative-r4-full-three-range-matrix']
+    paths: ['.github/workflows/jax-wholehouse-creative-r4-full-three-range-matrix.yml']
+concurrency:
+  group: jax-wholehouse-creative-r4-full-three-range-matrix
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  technical-shard:
+    name: WH R4 current technical shard ${{ matrix.label }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        label: [LEFT, MIDDLE, RIGHT]
+    env:
+      BASE_DOCS_PATH: 'docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/be4ab9982028a9985891037fc26a4601b8e67948a22ad0a5f664a1500eff8b27'
+      CREATIVE_DOCS_PATH: 'docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/589cf0447e3f0ebcdca971a661d6a337dabcdba6843f7536b3ff7b1bf8ce583d'
+      MATRIX_DOCS_PATH: 'docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/c1102dc6879596c6ff7d3032c0987d677aef425231b0bb3cff57dced1930bd06'
+      AUTH_PIN: '.github/jax-auth/wholehouse-creative-r4-full-three-range-matrix-root-scope-hash-only.json'
+      WORKFLOW_FILE: '.github/workflows/jax-wholehouse-creative-r4-full-three-range-matrix.yml'
+      LABEL: ${{ matrix.label }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.BASE_DOCS_PATH }}/**
+            /${{ env.CREATIVE_DOCS_PATH }}/**
+            /${{ env.MATRIX_DOCS_PATH }}/**
+            /${{ env.AUTH_PIN }}
+            /${{ env.WORKFLOW_FILE }}
+      - name: Verify exact root-authorized full matrix public input closure
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          h=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          b=Path(os.environ['BASE_DOCS_PATH']);c=Path(os.environ['CREATIVE_DOCS_PATH']);m=Path(os.environ['MATRIX_DOCS_PATH'])
+          a=json.loads(Path(os.environ['AUTH_PIN']).read_text())
+          assert os.environ['GITHUB_REPOSITORY']=='decadentnz03-svg/ro'
+          assert a['status']=='ROOT_AUTHORIZED_ONE_WHOLEHOUSE_CREATIVE_R4_THREE_RANGE_MATRIX_TECHNICAL_ONLY' and a['standard_runner_count']==3
+          assert a['branch']=='jax/wholehouse-creative-r4-full-three-range-matrix' and os.environ['GITHUB_REF_NAME']==a['branch']
+          assert a['actual_current_cloud_native_sha256']=='608b52b5f82250800c89b9d0e22a9aec073f3f96dbb2922e997278c91d629067'
+          assert a['actual_current_creative_numeric_sha256']=='c389880b03e7f62ca9aa5fd6fc4d667a8f6866b0b72487cd39e793f4be380661'
+          assert a['actual_current_expected_full453_sha256']=='29a2d857227801c32e61559bdc87c3f82631827ae2d3bac5603483b5f732a41f'
+          assert a['workflow_sha256']==h(os.environ['WORKFLOW_FILE'])
+          assert a['base_F7_inventory_sha256']==h(b/'inventory.json')=='97d2dc1eee3e4914b5d6d955863ef5af35f63873290238a10ea4c96d49cca873'
+          assert a['creative_inventory_sha256']==h(c/'inventory.json')=='aeb339cf5eb666acb3f67756f14a8ef458f7cf6013f76fca34c87392916465c1'
+          assert a['matrix_inventory_sha256']==h(m/'inventory.json')=='9345c29e0cfcdf0d50fe94e2fcf948cdad5001c32ed8a9d9d721f6df97a2ac5f'
+          for root in (b,c,m):
+              inv=json.loads((root/'inventory.json').read_text())
+              for q in inv['files']:
+                  p=(root/q['path']).resolve()
+                  assert p.is_relative_to(root.resolve()) and p.is_file() and h(p)==q['sha256'] and p.stat().st_size==q['bytes'],q['path']
+          assert a['matrix_policy_file_sha256']==h(m/'matrix-policy.json')
+          policy=json.loads((m/'matrix-policy.json').read_text())
+          pd=hashlib.sha256(json.dumps(policy,sort_keys=True,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+          assert a['matrix_policy_sha256']==pd=='f15bf633c6901506e70507630be05232f76a81c60bac8e39cc39888f035e1afa'
+          assert set(policy['plans'])=={'LEFT','MIDDLE','RIGHT'} and os.environ['LABEL'] in policy['plans']
+          for k,path in {
+              'matrix_outer_adapter_sha256':'scripts/github_runner_WHOLEHOUSE_Creative_R4_full_matrix_shard.py','matrix_media_verifier_sha256':'scripts/wh_r4_full_matrix_media.py',
+              'matrix_builder_sha256':'scripts/github_apply_creative_R4_full_numeric.py','matrix_native_guard_renderer_sha256':'scripts/github_creative_R4_full_current_guard_and_batch.py',
+              'matrix_canonical_semantics_sha256':'scripts/github_creative_R4_canonical_render_semantics.py',
+              'matrix_expected_manifest_sha256':'creative-full453-numeric/manifest.json','matrix_expected_decoder_sha256':'scripts/decode_public_creative_R4_full_numeric_expected.py',
+              'matrix_downstream_compare_sha256':'scripts/compare_and_assemble_wh_r4_matrix.py','matrix_synthetic_test_sha256':'scripts/test_wh_r4_full_matrix_media.py',
+              'producer_exact_inventory_sha256':'producer-exact-full453-technical-inventory.json','matrix_guard_serialization_delta_sha256':'producer-opening-checked-physical-serialization-additive-delta.json'}.items():
+              assert h(m/path)==a[k],path
+          for k,path in {'creative_apply_sha256':'scripts/github_apply_creative_R4_numeric.py','creative_renderer_sha256':'scripts/github_render_creative_R4_three_anchor_technical.py',
+              'creative_decoder_sha256':'scripts/decode_public_creative_numeric_curve_table.py','creative_numeric_manifest_sha256':'creative-numeric/manifest.json',
+              'creative_anchor_witness_sha256':'creative-numeric/public-current-R4-three-anchor-native-contact-witness.json'}.items():
+              assert h(c/path)==a[k],path
+          assert a['actual_source_direction_QA5_sha256']=='2bc42e6b513506c31d4228e41a584737b30c7c100a135512ba57f1554e3ef5eb'
+          assert a['actual_source_direction_root_sha256']=='5be2edad7852816c77faa468cc8d1e81794cf6c981f81eeaa16c40b96766faa8'
+          assert a['actual_technical_compatibility_QA5_sha256']=='c22dd24eff816853dd3d5cebc9fa543886826238f57b64c782c34e3b4941c1d1'
+          assert a['actual_technical_compatibility_root_sha256']=='c7ebf608fa10763911f8f60a85022349f5a9c946c6d58aa173056e5a33f18f9b'
+          assert a['actual_no_cloud_or_old_pixels_or_source_cold_scene_claim'] is True and a['no_automatic_stitch_or_final'] is True
+          assert len(a['actual_scope_observation_sha256'])==64 and len(a['actual_QA5_exact_matrix_technical_review_sha256'])==64
+          print('ACTUAL ROOT AUTHORIZED EXACT CURRENT WHOLEHOUSE MATRIX PUBLIC INPUTS AND PLAN VERIFIED',os.environ['LABEL'],pd)
+          PY
+      - name: Prepare verified Blender and exact Python packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv ffmpeg
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5' 'opencv-python-headless==4.13.0.92'
+          mkdir -p "$RUNNER_TEMP/blender"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in 'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' 'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then mv "$artifact.partial" "$artifact"; accepted=1; break; fi
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
+          tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Actual synthetic absolute core and mapped local witness clock selftest
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" -B "$MATRIX_DOCS_PATH/scripts/test_wh_r4_full_matrix_media.py"
+      - name: Fresh independently rebuilt current native full guard and shard render
+        id: package
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" -B "$MATRIX_DOCS_PATH/scripts/github_runner_WHOLEHOUSE_Creative_R4_full_matrix_shard.py" --docs "$BASE_DOCS_PATH" --creative-docs "$CREATIVE_DOCS_PATH" --matrix-docs "$MATRIX_DOCS_PATH" --label "$LABEL" --output "$PWD/derived-current-R4-matrix-shard" --blender "$RUNNER_TEMP/blender/blender" --auth "$AUTH_PIN" --workflow "$WORKFLOW_FILE" --root-authorized-creative-R4-matrix
+      - name: Independent exact derived shard clock RGB world runtime verification
+        id: verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" -B "$MATRIX_DOCS_PATH/scripts/decode_public_creative_R4_full_numeric_expected.py" "$MATRIX_DOCS_PATH/creative-full453-numeric" "$RUNNER_TEMP/expected-current-R4-full453.json"
+          "$RUNNER_TEMP/python/bin/python" -B "$MATRIX_DOCS_PATH/scripts/wh_r4_full_matrix_media.py" verify --label "$LABEL" --out "$PWD/derived-current-R4-matrix-shard" --expected "$RUNNER_TEMP/expected-current-R4-full453.json" --auth "$AUTH_PIN" --workflow "$WORKFLOW_FILE"
+      - name: Upload exact generated-only verified shard
+        id: normal_upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: WHOLEHOUSE-CREATIVE-R4-MATRIX-${{ matrix.label }}-generated-only
+          path: derived-current-R4-matrix-shard/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+      - name: Keep generated-only quarantined shard after observed separate independent failure
+        id: quarantine
+        if: ${{ always() && steps.package.outcome == 'success' && steps.verify.outcome == 'failure' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" -B "$MATRIX_DOCS_PATH/scripts/wh_r4_full_matrix_media.py" quarantine --label "$LABEL" --out "$PWD/derived-current-R4-matrix-shard" --expected "$RUNNER_TEMP/expected-current-R4-full453.json" --auth "$AUTH_PIN" --workflow "$WORKFLOW_FILE" --quarantine "$PWD/quarantined-R4-matrix-shard" --actual-failed-verifier-outcome "${{ steps.verify.outcome }}"
+      - name: Upload quarantine only; failed job remains failed; no automatic merge
+        if: ${{ always() && steps.quarantine.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: WHOLEHOUSE-CREATIVE-R4-MATRIX-${{ matrix.label }}-QUARANTINED-NOT-PASS
+          path: quarantined-R4-matrix-shard/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
