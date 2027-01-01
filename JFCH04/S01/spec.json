@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "JFCH04",
   "scene": "S01",
-  "attempt": "actual-native-r14-exact-source-Dad20-production-stock",
+  "attempt": "actual-native-r15-source-Dad-rear-wall-floor-physics",
   "workflow": "stylized_stages",
   "stage": "V1.1",
   "audience_locale": "de-CH",
@@ -124,7 +124,14 @@
     "R14-protected-Dad-face-scope.json",
     "R14_face_current_retest.py",
     "R14-actual-face-local-collision.json",
-    "R14-actual-source-camera-retest.json"
+    "R14-actual-source-camera-retest.json",
+    "fix_R15_material_wall_floor.py",
+    "R15-material-physics-delta.json",
+    "R15_retest_full_art_scope.py",
+    "R15-actual-all-art-targeted-retest.json",
+    "R15_face_camera_retest.py",
+    "R15-actual-source-camera-retest.json",
+    "R15-actual-face-local-collision.json"
   ],
-  "status": "R14 exact genuine Dad source face20 visible n84–117 only, approved R12 final unchanged, R13 source physics baseline unchanged. Await actual full149 provider and independent A5 current physical/code gate before 540 review."
+  "status": "R15 narrow actual R13 provider wall/floor blockers corrected current genuine R14 Dad source face. Actual changed scope all visible actor vs every art retest PASS, all149 camera no issues. Await actual current full149 physical+code A5, no render."
 }
