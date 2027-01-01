@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "purpose": "historical_exact_run_only_review_recovery_no_render_no_stock_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep03-r11-540-recovery-53163753529",
+  "original_preview_run": 53163753529,
+  "original_preview_attempt": 1,
+  "original_preview_commit": "22469af6a729cc993989ae5bf87b7b5c3d3c86e1",
+  "original_failed_aggregate_job": 164663419303,
+  "native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "original_review_plan_sha256": "028ed2c7b66a8e700ae1dd41c8bddd6f69144bd30684c50c51eec53ee45ed98b",
+  "original_tool_manifest_sha256": "5fa60a03059af0af83235c72d49d6e4cb465f20937b69e43683a2c2f61ea42a2",
+  "original_input_manifest_sha256": "9a9d38956d7aa5e5b95efa3595bb55871a1c4a4b7f767764f84afdc44e90cf3d",
+  "original_stock_return": {
+    "provider_run": 53160518970,
+    "provider_attempt": 1,
+    "workflow_commit": "6ee491d91b5dcba174bf30a099268e6013ddb4ad",
+    "return_commit": "7c67c329a9f7b65469b6ae0a62d5f0f4f675244e",
+    "aggregate_job_id": 164624417371,
+    "return_folder": "returned-evidence/53160518970-1",
+    "manifest_sha256": "1037eb9f76800f6f81db56eda2e33b6fc042ecd20882c982bdcd630f1c7cb3d3",
+    "prepare_result_sha256": "ba3c2a642e96a63c6c593df41f25c270c541753705e2e24b15a648c382ae0cb3"
+  },
+  "exact_shards": {
+    "00": {
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep03-r11-preview-return-53163753529-1-00",
+      "commit": "0311b53ecff6a63376eeb22ace3b85bebbbca83e",
+      "job_id": 164629993106,
+      "runner_name": "GitHub Actions 1000000834",
+      "range": [
+        0,
+        34
+      ],
+      "manifest_sha256": "cfc393ca9cbc940b6b3b7cef643dca79b765b55dda628395897a765ccccf3b45",
+      "receipt_sha256": "8ada53040065b3d0e013bfd9785455e837c8f95a46ce15eee84c702f0365bd74",
+      "lifecycle_sha256": "3d237ad6ce9875764d8d21e5f0ea29152c94217ed29535694e21c7dbd3260ed3",
+      "runtime_sha256": "db2fb83a702878003ca88441542230d6e851f8a2f3caf59bfcfb265d542163c8",
+      "admission_sha256": "53fcd352e291094e7604adf445c33e4c317fc2b8799d34ff728d82e445989f19",
+      "anchor": {
+        "png_sha256": "048a4b6b3415daa65a76d70807a7483d5fee8e86c0e73dbf7d37527a358adb2c",
+        "decoded_rgb_sha256": "40485efe7b8bd8180f94719f260855de7171e6e9c6a26bfd292ac0e7e8173b67",
+        "actual_manifest_matches": true
+      }
+    },
+    "01": {
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep03-r11-preview-return-53163753529-1-01",
+      "commit": "f2bd6f9c1e56bcdaeb45941d5011694e2acc51c0",
+      "job_id": 164629993098,
+      "runner_name": "GitHub Actions 1000000835",
+      "range": [
+        35,
+        69
+      ],
+      "manifest_sha256": "513bbf1285e9777669b5039d45f6939753214813771092abb92fe0c5c94518ea",
+      "receipt_sha256": "2a2dbfe238a83808d742da81f257b322ef2f1dbbd95f9a142a8617e8d3ec496e",
+      "lifecycle_sha256": "afb4cd0e51270aaed6e0ae7592ad0dcbfdd741f73165d31601882936525f3c67",
+      "runtime_sha256": "8e1edae5388427482e38f56564a4cd3133cbe247c8d56e105da09dc008470264",
+      "admission_sha256": "24841c5b4d704928bd3da62a06312403a748b39c0534738dd259198ca4ad088a",
+      "anchor": {
+        "png_sha256": "93e6b5c94b15dbdf64f60f4b65e1b8647ebc84bad7e82bc24bc98c158fc7cbc7",
+        "decoded_rgb_sha256": "40485efe7b8bd8180f94719f260855de7171e6e9c6a26bfd292ac0e7e8173b67",
+        "actual_manifest_matches": true
+      }
+    },
+    "02": {
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep03-r11-preview-return-53163753529-1-02",
+      "commit": "70ca810b175ef1c106bf2209cf70afafbda1dc94",
+      "job_id": 164629993012,
+      "runner_name": "GitHub Actions 1000000833",
+      "range": [
+        70,
+        104
+      ],
+      "manifest_sha256": "7f80a57f9c69c160105de364067959d36e3133d94567a02e7785259ed0be6fce",
+      "receipt_sha256": "87748cbe705abfd1a05cc62b7d59fa784c6aecabf1d4936fd8af82323f898fbc",
+      "lifecycle_sha256": "6833cd0c50f9ce96664bb58e52fb7a0e985289cfac38515154659c798e9bc6c6",
+      "runtime_sha256": "678a7166e56a2b414f91d278d0ca978bdcb6e32685168cc8a4921d51ebaccdf1",
+      "admission_sha256": "3bb07aeabacd73624d6320dd55a2f7bc93b367687b66da0640825dd7d3b3418a",
+      "anchor": {
+        "png_sha256": "258b92752f6a8be85d7296a03a170304797c0d6d09f306fc1b478b266421b913",
+        "decoded_rgb_sha256": "27a4a30b438b3feb930cb8528c95620491090c3e194e775557b7df7e880e3321",
+        "actual_manifest_matches": true
+      }
+    },
+    "03": {
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep03-r11-preview-return-53163753529-1-03",
+      "commit": "1390f86ccacbbcefc8ce598878aebfb26ce3d568",
+      "job_id": 164629992636,
+      "runner_name": "GitHub Actions 1000000832",
+      "range": [
+        105,
+        139
+      ],
+      "manifest_sha256": "8adeda7c1086364de5b0651f114f222309525be45b01fc2056663163bbb2d1b3",
+      "receipt_sha256": "842c1463f05d917d1a1cffe5c89033698f543a41546cdd9df180c9da9fc30d77",
+      "lifecycle_sha256": "30a8d5904368587cd74a66e0408b8717507034c91b1f8d8e9061fbb28dbd4c3d",
+      "runtime_sha256": "59197d7fbab245dda5ad563c7da1afd023ce4e8388d13a2ff1e7f0a88a686d41",
+      "admission_sha256": "9d0ca9b634daa2a7ccb90e98207d33484bce23185316ac3f20d4300ff2c6e4c7",
+      "anchor": {
+        "png_sha256": "030035f9a8015357364e7c925f5af1586dec9c2bdc3f41fa43082ab05ba23a51",
+        "decoded_rgb_sha256": "40485efe7b8bd8180f94719f260855de7171e6e9c6a26bfd292ac0e7e8173b67",
+        "actual_manifest_matches": true
+      }
+    }
+  },
+  "anchor_scope": {
+    "n": 100,
+    "F": 200,
+    "PTS": 51200,
+    "time_base": "1/15360",
+    "original_strict_expected": false,
+    "original_bounded_0_001_expected": false,
+    "run_only_root_authorized_max_channel": 1,
+    "run_only_root_authorized_fraction": 0.006,
+    "observed_differing_pixels": 2711,
+    "observed_total_pixels": 518400,
+    "observed_identical_shards": [
+      "00",
+      "01",
+      "03"
+    ],
+    "observed_differing_shard": "02",
+    "scope": "Root/A5 exact observed pair differences visually immaterial; no generic policy change; original strict and original bounded gate failures retained. All original core PNGs remain exactly assigned, n100 from 02; no Blender render."
+  },
+  "approved_actual_boundary_review": {
+    "source_seams": [
+      [
+        34,
+        35
+      ],
+      [
+        69,
+        70
+      ],
+      [
+        104,
+        105
+      ]
+    ],
+    "producer_viewed_actual": true,
+    "A4_and_A5_independent_review": "All source boundary continuity normal; same source camera names. No material cut inconsistency from renderer."
+  }
+}

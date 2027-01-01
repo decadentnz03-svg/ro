@@ -1,0 +1,80 @@
+name: JFCH03 S01 R11 historical exact 140 review-only recovery no rendering
+on:
+  push:
+    branches: ["jax-family/de-ch-20270101/ep03-r11-540-recovery-53163753529"]
+    paths: [".github/workflows/ep03-s01-r11-historical-recovery.yml"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  recovery-aggregate:
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep03-r11-540-recovery-53163753529'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+      EXPECTED_BRANCH: refs/heads/jax-family/de-ch-20270101/ep03-r11-540-recovery-53163753529
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Install only encoder/verification (no Blender or rendering)
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --disable-pip-version-check Pillow==11.0.0
+      - name: Authenticate actual prior four successful shards plus failed aggregate, exact stock, and current standard job
+        shell: bash
+        env:
+          GH_READ_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          sha256sum --check EP03_S01_R11_HISTORICAL_RECOVERY_SHA256SUMS
+          (cd returned-evidence/53160518970-1; sha256sum --check SHA256SUMS)
+          cat returned-evidence/53160518970-1/native.json.gz.part-* | gzip -dc > JFCH03/S01/native.json
+          (cd JFCH03/S01; sha256sum --check REVIEW_INPUTS_SHA256SUMS)
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_READ_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/repo.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_READ_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/recovery-jobs.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_READ_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/53163753529/attempts/1/jobs?per_page=100" > "$RUNNER_TEMP/prior-jobs.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_READ_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/53160518970/attempts/1/jobs?per_page=100" > "$RUNNER_TEMP/stock-jobs.json"
+          unset GH_READ_TOKEN
+          python -B production-v1-system/review_540/recover_exact_s01_53163753529.py --out "returned-review-recovery/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --repo "$RUNNER_TEMP/repo.json" --jobs "$RUNNER_TEMP/recovery-jobs.json" --prior-jobs "$RUNNER_TEMP/prior-jobs.json" --stock-jobs "$RUNNER_TEMP/stock-jobs.json"
+      - name: Return only exact recovery generated video and evidence
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          case "$(git remote get-url origin)" in https://github.com/decadentnz03-svg/ro|https://github.com/decadentnz03-svg/ro.git) ;; *) exit 2;; esac
+          out="returned-review-recovery/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          (cd "$out"; sha256sum --check SHA256SUMS)
+          git add -- "$out/"
+          while IFS= read -r f; do case "$f" in "$out/"*) ;; *) exit 2;; esac; done < <(git diff --cached --name-only)
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S01 actual historical 140 source review only recovered $GITHUB_RUN_ID"
+          export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/recovery-return-askpass.sh"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *) printf '%s\n' "$GH_RETURN_TOKEN" ;;
+          esac
+          ASKPASS
+          chmod 0700 "$GIT_ASKPASS"
+          test "$(git ls-remote origin "$EXPECTED_BRANCH" | cut -f1)" = "$GITHUB_SHA"
+          git push origin "HEAD:$EXPECTED_BRANCH"
+          unset GH_RETURN_TOKEN GIT_ASKPASS
