@@ -1,7 +1,7 @@
-name: EP11 gold lighting - 11 stills only
+name: Jax EP11 V5 approved lighting render
 on:
   push:
-    branches: [review/ep11-gold-r2]
+    branches: [render/ep11-v5-approved]
 permissions:
   contents: read
 jobs:
@@ -20,6 +20,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
+          fetch-depth: 2
       - name: Fetch the pinned public Jax Studio base
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
@@ -32,19 +33,50 @@ jobs:
             /*
             !/studio/history/
             /studio/history/incidents/
-      - name: Check the preview request and dependencies
+      - name: Verify the approved stills' render inputs and prepare the runner
         run: |
+          git diff --exit-code 4bbbd3c80ca19d0fa13e273a79f8ab1656cf5123 HEAD -- audio.m4a overlay ':(exclude)overlay/studio/ep11v4_review.py'
           cp -R overlay/. project/
           cd project
           python3 studio/produce.py --check
           bash studio/setup_runner.sh
-      - name: Render only the eleven selected stills
+      - name: Check cast sizes, Misc faces, camera and 297 poses
         working-directory: project/jax_donut
-        run: ../.venv/bin/python -u ../studio/gold_review.py
+        run: ../.venv/bin/python ../studio/check_blocking11v4.py
+      - name: Render the approved EP11 V5 and verify its original AAC
+        working-directory: project/jax_donut
+        run: |
+          mkdir -p ../out
+          ../.venv/bin/python -u ../studio/ep11v4_review.py ../../audio.m4a ../out/JAX-EP11-V5.mp4
+          cd ../out
+          sha256sum JAX-EP11-V5.mp4 > SHA256SUMS
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
-          name: EP11-Gold-11-R2
-          path: project/stills/*.png
+          name: verified-build
+          path: project/out/
           if-no-files-found: error
           compression-level: 0
-          retention-days: 14
+          retention-days: 7
+  public-copy:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Make a public plain MP4 on a new output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" -n verified-build -D evidence
+          cd evidence
+          sha256sum --check SHA256SUMS
+          branch="ep11v5-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git init --initial-branch="$branch"
+          git add -- JAX-EP11-V5.mp4 JAX-EP11-V5.json SHA256SUMS
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "EP11 V5 approved lighting $GITHUB_RUN_ID"
+          gh auth setup-git
+          git push "https://github.com/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/$branch"
+          echo "[Download MP4](https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$branch/JAX-EP11-V5.mp4)" >> "$GITHUB_STEP_SUMMARY"
