@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "scope": "ACTUAL ORIGINAL CAMERA SCENE DIAGNOSTIC ONLY; no V1.1 lock or full stock approval",
+  "native_sha256": "46a31c10918dcc29438e1d39835065f54baa16dbb8ab487d6baa98b2e47bc14a",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "output_ordinal": 100,
+  "blender_frame": 101,
+  "source_ordinal": 200,
+  "source_pts": 51200,
+  "time_base": "1/15360",
+  "run_id": 53153741070,
+  "job_id": 164598576610,
+  "admission_sha256": "683e8148e08cf386c8449b442c1f5d897daa2e558a23f6ed9fab4af495a729b2",
+  "camera_state": {
+    "scene": "JFCH03 \u00b7 Buchstabieren \u00b7 S01",
+    "frame": 101,
+    "camera": "04 \u00b7 So s\u00fcss",
+    "position": [
+      -2.3616385459899902,
+      -8.105157852172852,
+      3.4660563468933105
+    ],
+    "forward": [
+      0.3954971730709076,
+      0.9125721454620361,
+      -0.1038949191570282
+    ],
+    "up": [
+      0.04131372272968292,
+      0.0953274667263031,
+      0.9945883750915527
+    ],
+    "lens": 35.38365936279297,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "resolution_percentage": 100,
+    "scene_object_count": 756
+  },
+  "render_lifecycle": [
+    {
+      "event": "render_pre",
+      "state": {
+        "scene": "JFCH03 \u00b7 Buchstabieren \u00b7 S01",
+        "frame": 101,
+        "camera": "04 \u00b7 So s\u00fcss",
+        "position": [
+          -2.3616385459899902,
+          -8.105157852172852,
+          3.4660563468933105
+        ],
+        "forward": [
+          0.3954971730709076,
+          0.9125721454620361,
+          -0.1038949191570282
+        ],
+        "up": [
+          0.04131372272968292,
+          0.0953274667263031,
+          0.9945883750915527
+        ],
+        "lens": 35.38365936279297,
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 756
+      }
+    },
+    {
+      "event": "render_post",
+      "state": {
+        "scene": "JFCH03 \u00b7 Buchstabieren \u00b7 S01",
+        "frame": 101,
+        "camera": "04 \u00b7 So s\u00fcss",
+        "position": [
+          -2.3616385459899902,
+          -8.105157852172852,
+          3.4660563468933105
+        ],
+        "forward": [
+          0.3954971730709076,
+          0.9125721454620361,
+          -0.1038949191570282
+        ],
+        "up": [
+          0.04131372272968292,
+          0.0953274667263031,
+          0.9945883750915527
+        ],
+        "lens": 35.38365936279297,
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 756
+      }
+    }
+  ],
+  "camera_and_scene_same_before_after": true,
+  "rendered_frames": 1,
+  "actual_png_sha256": "9a1d3c23172068aa3ee727ebabf20a97609f519873d33eb3195e73c0b6813240",
+  "actual_png_bytes": 2714145,
+  "file": "n100.png"
+}
