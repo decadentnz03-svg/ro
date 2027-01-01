@@ -1,7 +1,7 @@
 {
   "source_family_pin": "b4cb036572b96b840bb7bb04b553ddd0688717d7",
-  "genuine_full_donor_native_sha256": "07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
-  "actual_snapshot_sha256": "e33697b46e7d53284f91bbf380b331dc8047152191fc363af30e2f1167b6bb54",
+  "genuine_full_donor_native_sha256": "9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+  "actual_snapshot_sha256": "17fd6e3743866b9f7655f3c987d9c41f15eef332ea980573754ef7ee5bbe587b",
   "actor_registry": {
     "CAT03": {
       "face": "cae4bbc09d89dfbd97ec0fe9839069c87987c7c9e7798472dad8fc1cd3cb920b",
@@ -20,11 +20,11 @@
       "wardrobe_design": "679b7d89ebca01932a4779614b55e799eb3010813ab61d6a236bbe7d5ab45414"
     },
     "DOG03": {
-      "face": "55fd385a6697cb949201de1a8d19345659f9e9f46eb31477daa6e72b4b9977a1",
-      "hair": "1ccc8be8975a6bfae456bd70b7a92e96aef1492fc2cc2096cf24f2b601e91a9a",
+      "face": "2f042922b132cf7f264aa66648107c31e2bd66beab6ada38be84752dc8ba76a7",
+      "hair": "5eb1aa667f6be08e694e6364f7373f8cc38b0f99687952867177fc974a1f4088",
       "rig": "44d0712ba660f3cca613456d2568633c2285d5832ea8d2e6b60b2f20b4fc71c2",
-      "skin": "9445b6ad73454a86c87946892280ec0882f3226aca96346851e56ef75b0b2dd1",
-      "wardrobe_appearance": "4421dae2ab3e944c82b27701735a720c55a96d9a2d282d20f5fe4344d1b7ee9a",
+      "skin": "6031156d9f780c7f93a69f474711d486e5f90880913a9c10d54914c6dd711eac",
+      "wardrobe_appearance": "2a42a0634f177621fb6d95338044ccdee9fc8d2f0d153b05b960a77484f38be4",
       "wardrobe_design": "082125d11821758fb1e54f8f1b838f08bc105516d3e4b16ec178edc847a42680"
     },
     "GRANDPA03": {
@@ -36,7 +36,7 @@
       "wardrobe_design": "dfc7fa9df4b91920716438d833867f5a3f1fcc74857987f2415762469158baf7"
     },
     "MOM_REAL": {
-      "face": "06c4e82cfff2a15c56cb6e469a22e1e57b49ff27f5183ed39564283f6b580635",
+      "face": "a97946ff40bb599cee57e724cf3c4de6cd05f1060e1b882547b496ae343468e5",
       "hair": "ce0aa611e5331f680a1aaaf87b6fc702e39fc8ca3c4473762d64a1711edbbb89",
       "rig": "c1b6c29906674e1e2a61532fb07ccc60cfe4d23cb9adbb39914ef8b8a753b949",
       "skin": "dc021eace137fef8a2493ccaf20a3a5877516051ba605a40bab68fdc5caf9ed4",
@@ -52,12 +52,12 @@
       "wardrobe_design": "fc498b8e3a641250edc59d6fddf2620a2089865f6edab24797616144d8f938af"
     },
     "SISTER03": {
-      "face": "4bfd69ff6346c419cd220dc6804d48c10759ff29623b26b7da3436a9b0f9189a",
-      "hair": "3692988255f648d5c2d50ca68e588368fd149016c07c76f45d6d235c693bbbf0",
-      "rig": "fcbe70b29d952dc3f8866505abe7db1fab292c180f36147aa6906dda3b7b06f4",
-      "skin": "d989d67d39829e22c1a307f6e9e8252ac01c85163ecebb3fdebeb3ee2281551a",
-      "wardrobe_appearance": "406a43d7b0a5a9a475af91505f1f0ffa848a215972d609e9bff651e60757ca0c",
-      "wardrobe_design": "d871545c4a6180fe896f3bfaebf4229bcf51381a51c2d6f08cabdc81ffe79eb2"
+      "face": "b6a73c9261cdba88d4b0da6e9c468bd679113616be5273c643c6ffb25d42fc0d",
+      "hair": "6113dde74f8970c729dacf6543689ec987695d1930cec23b49b386a70512097f",
+      "rig": "3444ac02dd0e27679783feb571d4c7a34029659338dc3757b926e3ff34a29774",
+      "skin": "4567ab1d982e3a1ef11302a508cf3c5973b1a5a6e8b6365e2e910569afb29a47",
+      "wardrobe_appearance": "e317a9ac8b4c7c9c170c06a920b684b6ffb3df3994e661d43152f01e74fb632d",
+      "wardrobe_design": "b895037de096e842e65486de9e38619f02e0e6b3c5c9205b0f3e3e47ec21e617"
     }
   },
   "actual_preexisting_inputs": {
@@ -68,7 +68,8 @@
   },
   "provenance_ref": {
     "path": "donor-origin-proof.json",
-    "sha256": "aa20ed78e1c9abc4c87a6c127c010d3b6802111aae2b2034228069ec5c9a8608"
+    "sha256": "56984e2597cf2683531c3ef38f57adab2daaa24db972fd2fea434f1ab1764dc6"
   },
-  "source_specific_original": "SISTER03/DOG03 initial native actor origins, CAT03 original genuine isolated donor, GRANDPA03 retained exact existing actor+original removable spectacles. No dummy actor. Owner commercial Misc separate confirmation forwarded by Root; distinct Dad Pal Hair commercial rights not inferred. Full actual scene actor identities still require compare and review."
+  "source_specific_original": "Genuine neutral donor R3 actual independent stock snapshot A5 reproduced byte-identical 17fd6e…587b. Canonical Mom59 preserved, authentic 76 state; canonical Dad/Redhead unchanged all six fields; sister source-specific approved noncanonical revision actual rig/rest distinct, EP03 only; Dad third-party Pal Hair commercial rights unverified. Visual review NOT approved.",
+  "previous_donor_native_sha256": "07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da"
 }

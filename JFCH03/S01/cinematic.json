@@ -14,12 +14,12 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "37e517f49dd15f13cc933092ab59e3e40b66aa0d54988c2b6876fd8a62194c0d"
+        "sha256": "3334fc3e0cb7f6354ea79f7159c7849a8e64a5a48b0bfb5121458d4e4634c7f8"
       },
-      "camera_intent": "whole family and playful original letter toys introduce the premise",
+      "camera_intent": "Opening source roles and supported sister; meaningful character-relative frame",
       "location_id": "family-livingroom",
       "reason": "scene_start",
-      "reason_detail": "whole family and playful original letter toys introduce the premise; source shot boundary unchanged.",
+      "reason_detail": "Opening source roles and supported sister; meaningful character-relative frame; verified exact source visual sequence.",
       "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
       "transition": "start",
       "continuous_path_limits": {
@@ -45,20 +45,20 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "37e517f49dd15f13cc933092ab59e3e40b66aa0d54988c2b6876fd8a62194c0d"
+        "sha256": "3334fc3e0cb7f6354ea79f7159c7849a8e64a5a48b0bfb5121458d4e4634c7f8"
       },
-      "camera_intent": "make wrong animal label immediately legible with named dog",
+      "camera_intent": "Dog and source wrong KUH label, continuous pan starts n56",
       "location_id": "family-livingroom",
       "reason": "reveal",
-      "reason_detail": "make wrong animal label immediately legible with named dog; source shot boundary unchanged.",
+      "reason_detail": "Dog and source wrong KUH label, continuous pan starts n56; verified exact source visual sequence.",
       "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
       "transition": "cut",
       "continuous_path_limits": {
-        "max_step_world": 0,
-        "max_turn_degrees": 0,
-        "basis": "Intentional fixed camera per source shot; actor/prop animation carries rhythm."
+        "max_step_world": 1.25,
+        "max_turn_degrees": 3.2,
+        "basis": "Source-supported smooth rightward pan n56–66, continuous 11-frame evaluated native interpolation; final actual stock motion evidence required."
       },
-      "motion_expected": false,
+      "motion_expected": true,
       "depth_context": "interior",
       "minimum_distinct_art_hits": 1,
       "depth_layers": "perspective props/actors/architecture, actual mid shot diagnostics required",
@@ -76,20 +76,20 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "37e517f49dd15f13cc933092ab59e3e40b66aa0d54988c2b6876fd8a62194c0d"
+        "sha256": "3334fc3e0cb7f6354ea79f7159c7849a8e64a5a48b0bfb5121458d4e4634c7f8"
       },
-      "camera_intent": "put whimsical MAMA label beside real muscular father for comedic contrast",
+      "camera_intent": "Continuous pan, overlap dog→Dad, MAMA visible sequentially; actual Dad gesture",
       "location_id": "family-livingroom",
-      "reason": "reveal",
-      "reason_detail": "put whimsical MAMA label beside real muscular father for comedic contrast; source shot boundary unchanged.",
+      "reason": "continuous_action",
+      "reason_detail": "Continuous pan, overlap dog→Dad, MAMA visible sequentially; actual Dad gesture; verified exact source visual sequence.",
       "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
-      "transition": "cut",
+      "transition": "continue",
       "continuous_path_limits": {
-        "max_step_world": 0,
-        "max_turn_degrees": 0,
-        "basis": "Intentional fixed camera per source shot; actor/prop animation carries rhythm."
+        "max_step_world": 1.25,
+        "max_turn_degrees": 3.2,
+        "basis": "Source-supported smooth rightward pan n56–66, continuous 11-frame evaluated native interpolation; final actual stock motion evidence required."
       },
-      "motion_expected": false,
+      "motion_expected": true,
       "depth_context": "interior",
       "minimum_distinct_art_hits": 1,
       "depth_layers": "perspective props/actors/architecture, actual mid shot diagnostics required",
@@ -107,12 +107,12 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "37e517f49dd15f13cc933092ab59e3e40b66aa0d54988c2b6876fd8a62194c0d"
+        "sha256": "3334fc3e0cb7f6354ea79f7159c7849a8e64a5a48b0bfb5121458d4e4634c7f8"
       },
-      "camera_intent": "little sister and real mother affectionate response, original nonphysical heart graphics",
+      "camera_intent": "Sister foreground left and Mom behind right, matching expressive acting",
       "location_id": "family-livingroom",
       "reason": "reaction",
-      "reason_detail": "little sister and real mother affectionate response, original nonphysical heart graphics; source shot boundary unchanged.",
+      "reason_detail": "Sister foreground left and Mom behind right, matching expressive acting; verified exact source visual sequence.",
       "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
       "transition": "cut",
       "continuous_path_limits": {
@@ -138,12 +138,12 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "37e517f49dd15f13cc933092ab59e3e40b66aa0d54988c2b6876fd8a62194c0d"
+        "sha256": "3334fc3e0cb7f6354ea79f7159c7849a8e64a5a48b0bfb5121458d4e4634c7f8"
       },
-      "camera_intent": "group tableau no one says no; preserve actor relationships and absence of critique",
+      "camera_intent": "Mom left/Dad centre rear/Jax right, source no-say-no reaction",
       "location_id": "family-livingroom",
       "reason": "punchline",
-      "reason_detail": "group tableau no one says no; preserve actor relationships and absence of critique; source shot boundary unchanged.",
+      "reason_detail": "Mom left/Dad centre rear/Jax right, source no-say-no reaction; verified exact source visual sequence.",
       "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
       "transition": "cut",
       "continuous_path_limits": {
@@ -155,7 +155,7 @@
       "depth_context": "interior",
       "minimum_distinct_art_hits": 1,
       "depth_layers": "perspective props/actors/architecture, actual mid shot diagnostics required",
-      "view_reuse_reason": "Opening and final family-group tableau are distinct actual framings of same family gathering, repeated source-motivated family reaction.",
+      "view_reuse_reason": "Same room source group returns, but visible roles and camera relative positions are source-motivated different setup.",
       "set_reuse_reason": "Same actual room, no name relabeling."
     }
   ]

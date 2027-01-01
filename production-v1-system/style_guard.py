@@ -84,20 +84,23 @@ def physical_checks(root,p,snapshot,snap_sha):
                 require((a1,e) in known,f"unreviewed evaluated intersection {a1}/{e} at {n}")
             require(diag["camera_points"] and isinstance(diag["support_rays"],list),"native camera/support diagnostic missing")
 
-# Scoped admission only for three exact current first scenes; never generic subset membership.
-_JFCH03_S01_STORY = "a3b7166a9d2ac630402f9c1a86f8f61d8500da45be30a4391faa4e24ec3af6de"
+# Scoped admission only for four exact current first scenes; never generic subset membership.
+_JFCH04_S01_STORY = "8b9ba2b19c94e81ad3aa7e220ddba1a77281e01c374e062e826d8b09437c7579"
+_JFCH04_REGISTRY = "94b5ae567c4aacb229568315f8bf45d2d0f41525edf1af7413110127584f8e23"
+_JFCH04_APPROVED_FULL_DONOR_SHA256 = "6b5a99d56aef0ff4447ef315bc3dc4ffa6fcda7ada7aeb2cfdc7aa84d4051b5e"
+_JFCH03_S01_STORY = "4b72eeec63e88534a621295e6390f51c1fb35fe9cb890d79d6ab01376838bb0c"
 _JFCH03_REGISTRY = "b5c516746ac6041f3b83cc22eada0c30e16c693c80f0fb778097b0f47c1a6a10"
-_JFCH03_APPROVED_FULL_DONOR_SHA256 = "e33697b46e7d53284f91bbf380b331dc8047152191fc363af30e2f1167b6bb54"
-_JFCH01_S01_STORY = "39854b2365c0ec101500a31be7a0211899b381d107dc0f459f6a24f56cc57b25"
+_JFCH03_APPROVED_FULL_DONOR_SHA256 = "17fd6e3743866b9f7655f3c987d9c41f15eef332ea980573754ef7ee5bbe587b"
+_JFCH01_S01_STORY = "5930b7ea18478101b6ceab8602ac28f7ca59a8152f3c3cad0909851d6c764cb9"
 _JFCH01_REGISTRY = "c5893f904c49c4cb9e56a2e6e586b72d580f268c85e9c0a02b0a66740bf7e214"
-_JFCH01_APPROVED_FULL_DONOR_SHA256 = "dfc379349ddf75df5f3c4acb437644afeeea24b418f77eaeb9c6284e9790fbe8"
+_JFCH01_APPROVED_FULL_DONOR_SHA256 = "4e927ce44bd7bdf310aeadc1d86476064107044717a6f9c2e7ea424ec00c3332"
 # Source witness and whole cast semantic digest are reviewed in private before approval.
 _JFCH02_SKY01_STORY = "2f24a5e061a45d0d8d6ca3c768bf04a77e690c0397c919811b8423e0f4d937b1"
 _JFCH02_REGISTRY = "d0f85466f3763457e096a87ec26e12a13c0a719aaefe256b6f651102be341471"
 
 # Actual full independent donor snapshots were separately reopened, collected and byte-verified.
 # Only these exact evidence identities authorized; never infer visual stage approval from these pins.
-_JFCH02_APPROVED_FULL_DONOR_SHA256 = "9888defdad90246001c5e60784dc6d4f2010843c4de870f3e32fa7d780c53bce"
+_JFCH02_APPROVED_FULL_DONOR_SHA256 = "c52134ec67e4efde90775b5873b7ca65abbda7bf12da1ae46b048f9976434c9a"
 
 def donor_coverage(root,s,c,deps,donor,full):
     require(set(donor["actor_identities"])==full,"episode donor registry incomplete")
@@ -105,7 +108,7 @@ def donor_coverage(root,s,c,deps,donor,full):
     for item in donor["actor_identities"].values():
         require(isinstance(item,dict) and fields<=set(item) and all(isinstance(item[k],str) and SHA.fullmatch(item[k]) for k in fields),
                 "expected six actual SHA-256 identity values for every donor, including offstage actors")
-    pin={("JFCH01","S01"):_JFCH01_APPROVED_FULL_DONOR_SHA256,("JFCH02","sky01"):_JFCH02_APPROVED_FULL_DONOR_SHA256,("JFCH03","S01"):_JFCH03_APPROVED_FULL_DONOR_SHA256}.get((s["episode"],s["scene"]))
+    pin={("JFCH01","S01"):_JFCH01_APPROVED_FULL_DONOR_SHA256,("JFCH02","sky01"):_JFCH02_APPROVED_FULL_DONOR_SHA256,("JFCH03","S01"):_JFCH03_APPROVED_FULL_DONOR_SHA256,("JFCH04","S01"):_JFCH04_APPROVED_FULL_DONOR_SHA256}.get((s["episode"],s["scene"]))
     require(pin is not None and s["donor_snapshot"] in deps and
             c["donor_snapshot_sha256"]==pin==digest(path(root,s["donor_snapshot"])) and
             donor["method"]=="actual-loaded-blender-style-v1","independent complete donor evidence not verified/pinned")
@@ -116,7 +119,7 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
     if policy is None:
         require(full==set(inv["actors"])==set(sn["actor_identities"])==set(donor["actor_identities"]),"actor registry not current/native donor inventory")
         return full
-    allowed=((s.get("episode"),s.get("scene")) in {("JFCH01","S01"),("JFCH02","sky01"),("JFCH03","S01")} and s.get("stage") in {"V1.1","V1.2"}
+    allowed=((s.get("episode"),s.get("scene")) in {("JFCH01","S01"),("JFCH02","sky01"),("JFCH03","S01"),("JFCH04","S01")} and s.get("stage") in {"V1.1","V1.2"}
              and s.get("workflow")==MODE and s.get("resolution")==[1080,1920] and not s.get("synthetic_fixture",False)
              and c["language_policy"].get("mode")==family.ch_mode(s.get("episode")) and s.get("audience_locale")=="de-CH"
              and c.get("audience_locale")=="de-CH" and policy=="source_locked_scene_roster_v1")
@@ -130,8 +133,8 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
             tgt[mp[r]["actor"]]["donor_source_actor_id"]] for r,a in src.items()}
     ep=s["episode"]
     ep01=ep=="JFCH01"
-    registry_pin={"JFCH01":_JFCH01_REGISTRY,"JFCH02":_JFCH02_REGISTRY,"JFCH03":_JFCH03_REGISTRY}[ep]
-    story_pin={"JFCH01":_JFCH01_S01_STORY,"JFCH02":_JFCH02_SKY01_STORY,"JFCH03":_JFCH03_S01_STORY}[ep]
+    registry_pin={"JFCH01":_JFCH01_REGISTRY,"JFCH02":_JFCH02_REGISTRY,"JFCH03":_JFCH03_REGISTRY,"JFCH04":_JFCH04_REGISTRY}[ep]
+    story_pin={"JFCH01":_JFCH01_S01_STORY,"JFCH02":_JFCH02_SKY01_STORY,"JFCH03":_JFCH03_S01_STORY,"JFCH04":_JFCH04_S01_STORY}[ep]
     require(hashval(reg)==registry_pin,"unapproved episode cast registry")
     require(s["story_lock"] in deps and c["story_sha256"]==story_pin and digest(path(root,s["story_lock"]))==story_pin,
             "unapproved, stale or unlocked source beat evidence")
@@ -172,6 +175,27 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
         roles=set().union(*(set(row["roles"]) for row in beats))
         require(roles==set(ref["active_roles"]) and {mp[r]["actor"] for r in roles}=={story["full_source_roles"][r]["target"] for r in ref["active_roles"]},
                 "Spelling active roles changed from source evidence")
+    elif ep=="JFCH04":
+        ref=story["scene_scope"]
+        require(ref["scene"]==s["scene"]=="S01" and s["output_ordinals"]==ref["output_ordinals"]==[0,148],
+                "not the exact Strength S01")
+        require(story["source_clock_sha256"]==c["source_clock_sha256"]==digest(path(root,s["source_clock"])) and
+                story["output_frames"]==1458 and len(clock["source_pts"])==2916 and
+                clock["output_to_source_ordinal"]==list(range(0,2916,2)),"Strength source CFR map not exact")
+        ordered=story["source_beats"]
+        require(len(c["beats"])==len(ordered)==34 and all(
+            (a["source_ordinals"],a["roles"],a["event"],a["intent"],a["prop_ids"])==
+            (z["source_frames_inclusive"],z["roles"],z["source_event"],z["ownership"],z["prop_ids"]) for a,z in zip(c["beats"],ordered)),
+            "full source-backed Strength beats differ from contract")
+        covered(0,len(clock["source_pts"])-1,[row["source_frames_inclusive"] for row in ordered])
+        beats=[row for row in ordered if row["scene"]=="S01"]
+        src_a,src_b=beats[0]["source_frames_inclusive"][0],beats[-1]["source_frames_inclusive"][1]
+        require([src_a,src_b]==[0,296],"Strength first scene source range differs")
+        covered(src_a,src_b,[row["source_frames_inclusive"] for row in beats])
+        roles=set().union(*(set(row["roles"]) for row in beats))
+        require(roles==set(ref["active_source_roles"])=={"father","lead"} and
+                {mp[r]["actor"] for r in roles}==set(ref["actual_active_target_actors"])=={"DAD | R6","Redhead"},
+                "Strength active roles changed from source evidence")
     else:
         require(c["beats"]==story["beats"],"source-backed beats differ from contract")
         rows=[row for row in story["scene_order"] if row["id"]==s["scene"]]

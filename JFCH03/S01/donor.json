@@ -17,11 +17,11 @@
       "wardrobe_design": "679b7d89ebca01932a4779614b55e799eb3010813ab61d6a236bbe7d5ab45414"
     },
     "DOG03": {
-      "face": "55fd385a6697cb949201de1a8d19345659f9e9f46eb31477daa6e72b4b9977a1",
-      "hair": "1ccc8be8975a6bfae456bd70b7a92e96aef1492fc2cc2096cf24f2b601e91a9a",
+      "face": "2f042922b132cf7f264aa66648107c31e2bd66beab6ada38be84752dc8ba76a7",
+      "hair": "5eb1aa667f6be08e694e6364f7373f8cc38b0f99687952867177fc974a1f4088",
       "rig": "44d0712ba660f3cca613456d2568633c2285d5832ea8d2e6b60b2f20b4fc71c2",
-      "skin": "9445b6ad73454a86c87946892280ec0882f3226aca96346851e56ef75b0b2dd1",
-      "wardrobe_appearance": "4421dae2ab3e944c82b27701735a720c55a96d9a2d282d20f5fe4344d1b7ee9a",
+      "skin": "6031156d9f780c7f93a69f474711d486e5f90880913a9c10d54914c6dd711eac",
+      "wardrobe_appearance": "2a42a0634f177621fb6d95338044ccdee9fc8d2f0d153b05b960a77484f38be4",
       "wardrobe_design": "082125d11821758fb1e54f8f1b838f08bc105516d3e4b16ec178edc847a42680"
     },
     "GRANDPA03": {
@@ -33,7 +33,7 @@
       "wardrobe_design": "dfc7fa9df4b91920716438d833867f5a3f1fcc74857987f2415762469158baf7"
     },
     "MOM_REAL": {
-      "face": "06c4e82cfff2a15c56cb6e469a22e1e57b49ff27f5183ed39564283f6b580635",
+      "face": "a97946ff40bb599cee57e724cf3c4de6cd05f1060e1b882547b496ae343468e5",
       "hair": "ce0aa611e5331f680a1aaaf87b6fc702e39fc8ca3c4473762d64a1711edbbb89",
       "rig": "c1b6c29906674e1e2a61532fb07ccc60cfe4d23cb9adbb39914ef8b8a753b949",
       "skin": "dc021eace137fef8a2493ccaf20a3a5877516051ba605a40bab68fdc5caf9ed4",
@@ -49,12 +49,12 @@
       "wardrobe_design": "fc498b8e3a641250edc59d6fddf2620a2089865f6edab24797616144d8f938af"
     },
     "SISTER03": {
-      "face": "4bfd69ff6346c419cd220dc6804d48c10759ff29623b26b7da3436a9b0f9189a",
-      "hair": "3692988255f648d5c2d50ca68e588368fd149016c07c76f45d6d235c693bbbf0",
-      "rig": "fcbe70b29d952dc3f8866505abe7db1fab292c180f36147aa6906dda3b7b06f4",
-      "skin": "d989d67d39829e22c1a307f6e9e8252ac01c85163ecebb3fdebeb3ee2281551a",
-      "wardrobe_appearance": "406a43d7b0a5a9a475af91505f1f0ffa848a215972d609e9bff651e60757ca0c",
-      "wardrobe_design": "d871545c4a6180fe896f3bfaebf4229bcf51381a51c2d6f08cabdc81ffe79eb2"
+      "face": "b6a73c9261cdba88d4b0da6e9c468bd679113616be5273c643c6ffb25d42fc0d",
+      "hair": "6113dde74f8970c729dacf6543689ec987695d1930cec23b49b386a70512097f",
+      "rig": "3444ac02dd0e27679783feb571d4c7a34029659338dc3757b926e3ff34a29774",
+      "skin": "4567ab1d982e3a1ef11302a508cf3c5973b1a5a6e8b6365e2e910569afb29a47",
+      "wardrobe_appearance": "e317a9ac8b4c7c9c170c06a920b684b6ffb3df3994e661d43152f01e74fb632d",
+      "wardrobe_design": "b895037de096e842e65486de9e38619f02e0e6b3c5c9205b0f3e3e47ec21e617"
     }
   },
   "blender_first_frame": 1,
@@ -890,6 +890,32 @@
             -12.0,
             1.284999967,
             1.735000134
+          ]
+        },
+        "Dog · happy open mouth": {
+          "center_ndc": [
+            0.38327077,
+            0.491546482,
+            101.532867432
+          ],
+          "first_hit": "Dog muzzle",
+          "origin_world": [
+            -12.0,
+            -0.540000021,
+            1.529999971
+          ]
+        },
+        "Dog · red panting tongue": {
+          "center_ndc": [
+            0.38327077,
+            0.491546482,
+            101.532867432
+          ],
+          "first_hit": "Dog muzzle",
+          "origin_world": [
+            -12.0,
+            -0.540000021,
+            1.529999971
           ]
         },
         "Fine": {
@@ -4064,381 +4090,420 @@
             0.0
           ]
         },
-        "Sister hair lock": {
-          "center_ndc": [
-            0.263140202,
-            0.498486459,
-            101.617652893
-          ],
-          "first_hit": "Sister hair lock",
-          "origin_world": [
-            -24.370000839,
-            -0.219999999,
-            2.75999999
-          ]
-        },
-        "Sister hair lock.001": {
-          "center_ndc": [
-            0.264397055,
-            0.49977541,
-            101.572853088
-          ],
-          "first_hit": "Sister hair lock.001",
-          "origin_world": [
-            -24.229999542,
-            -0.219999999,
-            3.0
-          ]
-        },
-        "Sister hair lock.002": {
-          "center_ndc": [
-            0.266607702,
-            0.500097811,
-            101.561653137
-          ],
-          "first_hit": "Sister hair lock.002",
-          "origin_world": [
-            -24.0,
-            -0.219999999,
-            3.059999943
-          ]
-        },
-        "Sister hair lock.003": {
-          "center_ndc": [
-            0.268772662,
-            0.49977541,
-            101.572853088
-          ],
-          "first_hit": "Sister hair lock.003",
-          "origin_world": [
-            -23.780000687,
-            -0.219999999,
-            3.0
-          ]
-        },
-        "Sister hair lock.004": {
-          "center_ndc": [
-            0.270603031,
-            0.498754889,
-            101.608322144
-          ],
-          "first_hit": "Sister hair lock.004",
-          "origin_world": [
-            -23.600000381,
-            -0.219999999,
-            2.809999943
-          ]
-        },
         "Sister shirt label A | actual glyph mesh": {
           "center_ndc": [
-            0.266999453,
-            0.493493259,
-            101.732398987
+            0.267127126,
+            0.491865754,
+            101.788162231
           ],
           "first_hit": null,
           "origin_world": [
             -24.0,
-            -0.277999997,
-            1.840000033
+            -0.279000014,
+            1.536000013
           ]
         },
         "Sister shirt label B | actual glyph mesh": {
           "center_ndc": [
-            0.267080665,
-            0.492476553,
-            101.767868042
+            0.267191976,
+            0.491053224,
+            101.81653595
           ],
           "first_hit": null,
           "origin_world": [
             -24.0,
-            -0.277999997,
-            1.650000095
+            -0.279000014,
+            1.383999944
           ]
         },
         "Sister · black sleeve": {
           "center_ndc": [
-            0.261843801,
-            0.493126303,
-            101.992347717
+            0.261378348,
+            0.490564853,
+            102.066238403
           ],
           "first_hit": "Sister · black sleeve",
           "origin_world": [
-            -24.593732834,
-            -0.03576161,
-            1.722301245
+            -24.659654617,
+            -0.051183805,
+            1.245293617
           ]
         },
         "Sister · black sleeve.001": {
           "center_ndc": [
-            0.273342758,
-            0.493126303,
-            101.992347717
+            0.274144769,
+            0.490564853,
+            102.066238403
           ],
           "first_hit": "Sister · black sleeve.001",
           "origin_world": [
-            -23.406267166,
-            -0.03576161,
-            1.722301245
+            -23.340345383,
+            -0.051183805,
+            1.245293617
           ]
         },
         "Sister · charcoal torso": {
           "center_ndc": [
-            0.267682821,
-            0.493046016,
-            102.031646729
+            0.267799646,
+            0.491579205,
+            102.082977295
           ],
           "first_hit": "Sister · charcoal torso",
           "origin_world": [
             -24.0,
             0.0,
-            1.700000048
+            1.424999952
           ]
         },
-        "Sister · dark happy eye": {
+        "Sister · front swept fringe 0": {
           "center_ndc": [
-            0.264647037,
-            0.497845709,
-            101.433151245
+            0.267619073,
+            0.493846714,
+            102.003646851
           ],
-          "first_hit": "Sister · dark happy eye",
-          "origin_world": [
-            -24.170999527,
-            -0.423000008,
-            2.680000067
-          ]
-        },
-        "Sister · dark happy eye.001": {
-          "center_ndc": [
-            0.267977089,
-            0.497845709,
-            101.433151245
-          ],
-          "first_hit": "Sister · dark happy eye.001",
-          "origin_world": [
-            -23.829000473,
-            -0.423000008,
-            2.680000067
-          ]
-        },
-        "Sister · glint": {
-          "center_ndc": [
-            0.264473706,
-            0.497959286,
-            101.408836365
-          ],
-          "first_hit": "Sister · glint",
-          "origin_world": [
-            -24.183000565,
-            -0.442999989,
-            2.704999924
-          ]
-        },
-        "Sister · glint.001": {
-          "center_ndc": [
-            0.267804563,
-            0.497959286,
-            101.408836365
-          ],
-          "first_hit": "Sister · glint.001",
-          "origin_world": [
-            -23.840999603,
-            -0.442999989,
-            2.704999924
-          ]
-        },
-        "Sister · hand": {
-          "center_ndc": [
-            0.261736214,
-            0.490687519,
-            102.02633667
-          ],
-          "first_hit": "Sister · hand",
-          "origin_world": [
-            -24.613044739,
-            -0.086051367,
-            1.275537252
-          ]
-        },
-        "Sister · hand.001": {
-          "center_ndc": [
-            0.273605257,
-            0.490687519,
-            102.02633667
-          ],
-          "first_hit": "Sister · hand.001",
-          "origin_world": [
-            -23.386955261,
-            -0.086051367,
-            1.275537252
-          ]
-        },
-        "Sister · rosy cheek": {
-          "center_ndc": [
-            0.264568061,
-            0.497058302,
-            101.47883606
-          ],
-          "first_hit": "Sister · rosy cheek",
-          "origin_world": [
-            -24.190000534,
-            -0.405000001,
-            2.529999971
-          ]
-        },
-        "Sister · rosy cheek.001": {
-          "center_ndc": [
-            0.268266469,
-            0.497058302,
-            101.47883606
-          ],
-          "first_hit": "Sister · rosy cheek.001",
-          "origin_world": [
-            -23.809999466,
-            -0.405000001,
-            2.529999971
-          ]
-        },
-        "Sister · rounded skin head": {
-          "center_ndc": [
-            0.267291158,
-            0.497963876,
-            101.859916687
-          ],
-          "first_hit": "Sister · rounded skin head",
+          "first_hit": "Sister · rounded game cylinder head",
           "origin_world": [
             -24.0,
             0.0,
-            2.620000124
+            1.849999905
           ]
         },
-        "Sister · silver fluffy crown": {
+        "Sister · front swept fringe 1": {
           "center_ndc": [
-            0.26734814,
-            0.499877334,
-            101.884872437
+            0.267619073,
+            0.493846714,
+            102.003646851
           ],
-          "first_hit": "Sister hair lock.003",
+          "first_hit": "Sister · rounded game cylinder head",
           "origin_world": [
             -24.0,
-            0.090000004,
-            2.960000038
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · front swept fringe 2": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · front swept fringe 3": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · front swept fringe 4": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · front swept fringe 5": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · graphic curved smile": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · graphic dot eye 0": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · graphic dot eye 1": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · platinum hair crown base": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · rounded game cylinder head": {
+          "center_ndc": [
+            0.267436028,
+            0.496144474,
+            101.92338562
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            2.279999971
+          ]
+        },
+        "Sister · side wisp 0": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · side wisp 1": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
           ]
         },
         "Sister · snow leg": {
           "center_ndc": [
-            0.265565783,
-            0.487240791,
-            102.235107422
+            0.265604287,
+            0.486762494,
+            102.251907349
           ],
           "first_hit": "Sister · snow leg",
           "origin_world": [
             -24.267000198,
             0.0,
-            0.610000014
+            0.519999981
           ]
         },
         "Sister · snow leg.001": {
           "center_ndc": [
-            0.270724565,
-            0.487240791,
-            102.235107422
+            0.270762205,
+            0.486762494,
+            102.251907349
           ],
           "first_hit": "Sister · snow leg.001",
           "origin_world": [
             -23.732999802,
             0.0,
-            0.610000014
+            0.519999981
           ]
         },
         "Sister · spots": {
           "center_ndc": [
-            0.263729364,
-            0.485452205,
-            101.983901978
+            0.26376617,
+            0.484998792,
+            101.999794006
           ],
           "first_hit": "Sister · spots",
           "origin_world": [
             -24.396999359,
             -0.307000011,
-            0.340000033
+            0.254836023
           ]
         },
         "Sister · spots.001": {
           "center_ndc": [
-            0.266113549,
-            0.484706908,
-            102.010032654
+            0.266141146,
+            0.484363586,
+            102.022071838
           ],
           "first_hit": "Sister · spots.001",
           "origin_world": [
             -24.156999588,
             -0.307000011,
-            0.200000048
+            0.135491729
           ]
         },
         "Sister · spots.002": {
           "center_ndc": [
-            0.265774161,
-            0.486517638,
-            101.946563721
+            0.265823334,
+            0.485906661,
+            101.967971802
           ],
           "first_hit": "Sister · spots.002",
           "origin_world": [
             -24.177000046,
             -0.307000011,
-            0.540000021
+            0.425327778
           ]
         },
         "Sister · spots.003": {
           "center_ndc": [
-            0.268900841,
-            0.485452205,
-            101.983901978
+            0.268936843,
+            0.484998792,
+            101.999794006
           ],
           "first_hit": "Sister · spots.003",
           "origin_world": [
             -23.862998962,
             -0.307000011,
-            0.340000033
+            0.254836023
           ]
         },
         "Sister · spots.004": {
           "center_ndc": [
-            0.271283686,
-            0.484706908,
-            102.010032654
+            0.271310687,
+            0.484363586,
+            102.022071838
           ],
           "first_hit": "Sister · spots.004",
           "origin_world": [
             -23.622999191,
             -0.307000011,
-            0.200000048
+            0.135491729
           ]
         },
         "Sister · spots.005": {
           "center_ndc": [
-            0.270947546,
-            0.486517638,
-            101.946563721
+            0.270995617,
+            0.485906661,
+            101.967971802
           ],
           "first_hit": "Sister · spots.005",
           "origin_world": [
             -23.642999649,
             -0.307000011,
-            0.540000021
+            0.425327778
           ]
         },
-        "Sister · tiny happy smile": {
+        "Sister · swept crown lock 0": {
           "center_ndc": [
-            0.266368121,
-            0.496851534,
-            101.457489014
+            0.267619073,
+            0.493846714,
+            102.003646851
           ],
-          "first_hit": "Sister · tiny happy smile",
+          "first_hit": "Sister · rounded game cylinder head",
           "origin_world": [
             -24.0,
-            -0.432999998,
-            2.496999979
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · swept crown lock 1": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · swept crown lock 2": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · swept crown lock 3": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · swept crown lock 4": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
+          ]
+        },
+        "Sister · swept crown lock 5": {
+          "center_ndc": [
+            0.267619073,
+            0.493846714,
+            102.003646851
+          ],
+          "first_hit": "Sister · rounded game cylinder head",
+          "origin_world": [
+            -24.0,
+            0.0,
+            1.849999905
           ]
         },
         "System crash": {
@@ -4893,7 +4958,7 @@
           "point": [
             -24.267000198,
             0.0,
-            0.0
+            -6e-08
           ],
           "probe": "Sister left"
         },
@@ -4903,7 +4968,7 @@
           "point": [
             -23.732999802,
             0.0,
-            0.0
+            -6e-08
           ],
           "probe": "Sister right"
         },
@@ -6391,6 +6456,16 @@
               -12.0,
               0.939999998,
               1.420000076
+            ],
+            "Dog · happy open mouth": [
+              -12.0,
+              -0.540000021,
+              1.529999971
+            ],
+            "Dog · red panting tongue": [
+              -12.0,
+              -0.540000021,
+              1.529999971
             ]
           },
           "GRANDPA03": {
@@ -6820,180 +6895,195 @@
               0.0,
               0.0
             ],
-            "Sister hair lock": [
-              -24.370000839,
-              -0.219999999,
-              2.75999999
-            ],
-            "Sister hair lock.001": [
-              -24.229999542,
-              -0.219999999,
-              3.0
-            ],
-            "Sister hair lock.002": [
-              -24.0,
-              -0.219999999,
-              3.059999943
-            ],
-            "Sister hair lock.003": [
-              -23.780000687,
-              -0.219999999,
-              3.0
-            ],
-            "Sister hair lock.004": [
-              -23.600000381,
-              -0.219999999,
-              2.809999943
-            ],
             "Sister hip -1": [
               -24.267000198,
               0.0,
-              1.220000029
+              1.039999962
             ],
             "Sister hip 1": [
               -23.732999802,
               0.0,
-              1.220000029
+              1.039999962
             ],
             "Sister shirt label A | actual glyph mesh": [
               -24.0,
-              -0.277999997,
-              1.840000033
+              -0.279000014,
+              1.536000013
             ],
             "Sister shirt label B | actual glyph mesh": [
               -24.0,
-              -0.277999997,
-              1.650000095
+              -0.279000014,
+              1.383999944
             ],
             "Sister shoulder -1": [
-              -24.579999924,
+              -24.63999939,
               0.0,
-              2.039999962
+              1.700000048
             ],
             "Sister shoulder 1": [
-              -23.420000076,
+              -23.36000061,
               0.0,
-              2.039999962
+              1.700000048
             ],
             "Sister · black sleeve": [
-              -24.593732834,
-              -0.03576161,
-              1.722301245
+              -24.659654617,
+              -0.051183805,
+              1.245293617
             ],
             "Sister · black sleeve.001": [
-              -23.406267166,
-              -0.03576161,
-              1.722301245
+              -23.340345383,
+              -0.051183805,
+              1.245293617
             ],
             "Sister · charcoal torso": [
               -24.0,
               0.0,
-              1.700000048
+              1.424999952
             ],
-            "Sister · dark happy eye": [
-              -24.170999527,
-              -0.423000008,
-              2.680000067
+            "Sister · front swept fringe 0": [
+              -24.0,
+              0.0,
+              1.849999905
             ],
-            "Sister · dark happy eye.001": [
-              -23.829000473,
-              -0.423000008,
-              2.680000067
+            "Sister · front swept fringe 1": [
+              -24.0,
+              0.0,
+              1.849999905
             ],
-            "Sister · glint": [
-              -24.183000565,
-              -0.442999989,
-              2.704999924
+            "Sister · front swept fringe 2": [
+              -24.0,
+              0.0,
+              1.849999905
             ],
-            "Sister · glint.001": [
-              -23.840999603,
-              -0.442999989,
-              2.704999924
+            "Sister · front swept fringe 3": [
+              -24.0,
+              0.0,
+              1.849999905
             ],
-            "Sister · hand": [
-              -24.613044739,
-              -0.086051367,
-              1.275537252
+            "Sister · front swept fringe 4": [
+              -24.0,
+              0.0,
+              1.849999905
             ],
-            "Sister · hand.001": [
-              -23.386955261,
-              -0.086051367,
-              1.275537252
+            "Sister · front swept fringe 5": [
+              -24.0,
+              0.0,
+              1.849999905
+            ],
+            "Sister · graphic curved smile": [
+              -24.0,
+              0.0,
+              1.849999905
+            ],
+            "Sister · graphic dot eye 0": [
+              -24.0,
+              0.0,
+              1.849999905
+            ],
+            "Sister · graphic dot eye 1": [
+              -24.0,
+              0.0,
+              1.849999905
             ],
             "Sister · head joint": [
               -24.0,
               0.0,
-              2.190000057
+              1.849999905
             ],
-            "Sister · rosy cheek": [
-              -24.190000534,
-              -0.405000001,
-              2.529999971
-            ],
-            "Sister · rosy cheek.001": [
-              -23.809999466,
-              -0.405000001,
-              2.529999971
-            ],
-            "Sister · rounded skin head": [
+            "Sister · platinum hair crown base": [
               -24.0,
               0.0,
-              2.620000124
+              1.849999905
             ],
-            "Sister · silver fluffy crown": [
+            "Sister · rounded game cylinder head": [
               -24.0,
-              0.090000004,
-              2.960000038
+              0.0,
+              2.279999971
+            ],
+            "Sister · side wisp 0": [
+              -24.0,
+              0.0,
+              1.849999905
+            ],
+            "Sister · side wisp 1": [
+              -24.0,
+              0.0,
+              1.849999905
             ],
             "Sister · snow leg": [
               -24.267000198,
               0.0,
-              0.610000014
+              0.519999981
             ],
             "Sister · snow leg.001": [
               -23.732999802,
               0.0,
-              0.610000014
+              0.519999981
             ],
             "Sister · spots": [
               -24.396999359,
               -0.307000011,
-              0.340000033
+              0.254836023
             ],
             "Sister · spots.001": [
               -24.156999588,
               -0.307000011,
-              0.200000048
+              0.135491729
             ],
             "Sister · spots.002": [
               -24.177000046,
               -0.307000011,
-              0.540000021
+              0.425327778
             ],
             "Sister · spots.003": [
               -23.862998962,
               -0.307000011,
-              0.340000033
+              0.254836023
             ],
             "Sister · spots.004": [
               -23.622999191,
               -0.307000011,
-              0.200000048
+              0.135491729
             ],
             "Sister · spots.005": [
               -23.642999649,
               -0.307000011,
-              0.540000021
+              0.425327778
             ],
-            "Sister · tiny happy smile": [
+            "Sister · swept crown lock 0": [
               -24.0,
-              -0.432999998,
-              2.496999979
+              0.0,
+              1.849999905
+            ],
+            "Sister · swept crown lock 1": [
+              -24.0,
+              0.0,
+              1.849999905
+            ],
+            "Sister · swept crown lock 2": [
+              -24.0,
+              0.0,
+              1.849999905
+            ],
+            "Sister · swept crown lock 3": [
+              -24.0,
+              0.0,
+              1.849999905
+            ],
+            "Sister · swept crown lock 4": [
+              -24.0,
+              0.0,
+              1.849999905
+            ],
+            "Sister · swept crown lock 5": [
+              -24.0,
+              0.0,
+              1.849999905
             ],
             "Sister · torso joint": [
               -24.0,
               0.0,
-              1.220000029
+              1.039999962
             ]
           }
         },
@@ -7001,20 +7091,20 @@
         "cast": {
           "CAT03": "7405ac29db9a1eafbb15ed78b2e119af1862844387c632622c4619b2e488f11c",
           "DAD | R6": "3df168c044b5a0e9bdf4d662c471708ecf7e3c0ebd3f24be238c6a22ccbde924",
-          "DOG03": "fe6dcce185f087b197784c1eb2673b18aabffb6c81a7ca784d5bd3d77960b91b",
+          "DOG03": "f10a1ce26762535bf6ba96a8ee437b8e6a42ce84078737c1f341890079e49cad",
           "GRANDPA03": "5ecb1289d75554705b90f272550611acaf386dd5d60fb6b2f36246573415f762",
-          "MOM_REAL": "6df654cd2cc6be82690a225110cb7f4997421b735830da49221b3988922a3edc",
+          "MOM_REAL": "7845656cb75bbbb6077c993064dbd0a42187dcea9238e7863d29d86e9fa12dbf",
           "Redhead": "918fe48a9f1b38bfaff2e303d6ff666a23e57deee42fb9d77b90fcd109223d79",
-          "SISTER03": "f6d7c0959236c8877e0dedd6cc5b957e93de458e32f3be22becced4a6779351c"
+          "SISTER03": "cba0313ee49be07491a4d8713ffcc1ebce29e50ec02b390ef52fd3b21ba27c21"
         },
         "prop_motion": {}
       }
     }
   },
-  "inventory_sha256": "0ced1d3b4a7a1c290a7f117359a110272f28c1f780ea01fb8e74ea1a0b51df0b",
+  "inventory_sha256": "83387d5bd2202531f056e4d9794aad1c94c305861fc1002b4ea874ca24407ed2",
   "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
   "method": "actual-loaded-blender-style-v1",
-  "native_sha256": "07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
+  "native_sha256": "9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
   "prop_anchors": {},
   "resolution": [
     1080,
@@ -9033,6 +9123,20 @@
         "object": "Dog tail pivot",
         "part_id": "Dog tail pivot",
         "rest_id": "5d537c32abcb8b768fad8ad6e80f8622c6d081fe956110fc2946a3009786b35f"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog · happy open mouth",
+        "part_id": "Dog · happy open mouth"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog · red panting tongue",
+        "part_id": "Dog · red panting tongue"
       }
     ],
     "GRANDPA03": [
@@ -9620,51 +9724,16 @@
         "rest_id": "748068d8ce4b0a439263d0761d76a1e0c780f2e3bf09f98318c5e774b8d97bf6"
       },
       {
-        "material_roles": {
-          "0": "hair"
-        },
-        "object": "Sister hair lock",
-        "part_id": "Sister hair lock"
-      },
-      {
-        "material_roles": {
-          "0": "hair"
-        },
-        "object": "Sister hair lock.001",
-        "part_id": "Sister hair lock.001"
-      },
-      {
-        "material_roles": {
-          "0": "hair"
-        },
-        "object": "Sister hair lock.002",
-        "part_id": "Sister hair lock.002"
-      },
-      {
-        "material_roles": {
-          "0": "hair"
-        },
-        "object": "Sister hair lock.003",
-        "part_id": "Sister hair lock.003"
-      },
-      {
-        "material_roles": {
-          "0": "hair"
-        },
-        "object": "Sister hair lock.004",
-        "part_id": "Sister hair lock.004"
-      },
-      {
         "native_joint": true,
         "object": "Sister hip -1",
         "part_id": "Sister hip -1",
-        "rest_id": "d65f3a783f2256035dbb54c457749a1947523d280089eaf61b97b8361f4f04af"
+        "rest_id": "39bc61046b2195779c583eafbd4c674521dfb1333254e4dfd9672387f8752fcd"
       },
       {
         "native_joint": true,
         "object": "Sister hip 1",
         "part_id": "Sister hip 1",
-        "rest_id": "47951b913bf10890545b8da0e5c3cbf6c95030a154ce5b9263f8f95f6b25e91e"
+        "rest_id": "4e6f5eb1bac9c8300067fa3f171d2cf1cf6d3e1a39e1e4d30597f03e984f40d6"
       },
       {
         "material_roles": {
@@ -9684,13 +9753,13 @@
         "native_joint": true,
         "object": "Sister shoulder -1",
         "part_id": "Sister shoulder -1",
-        "rest_id": "284e1831d7d3495243b06b7a649539e607dc7d11285cb1ebd16b120e5d419deb"
+        "rest_id": "4e9d3de77f861d6902b05b9951b35eae41c1db292b4d6e82b704bc72edae3854"
       },
       {
         "native_joint": true,
         "object": "Sister shoulder 1",
         "part_id": "Sister shoulder 1",
-        "rest_id": "d4d2d03b3217be2c95ee01bb156cc0014f4ea4e9fe9d072ab9d46ea746d5f505"
+        "rest_id": "8c0ec75e2c7e8aa43904a1d3fa068bffb601088ba4943dd7a8d0b37cf24b7cbc"
       },
       {
         "material_roles": {
@@ -9715,79 +9784,100 @@
       },
       {
         "material_roles": {
-          "0": "face"
+          "0": "hair"
         },
-        "object": "Sister · dark happy eye",
-        "part_id": "Sister · dark happy eye"
-      },
-      {
-        "material_roles": {
-          "0": "face"
-        },
-        "object": "Sister · dark happy eye.001",
-        "part_id": "Sister · dark happy eye.001"
-      },
-      {
-        "material_roles": {
-          "0": "face"
-        },
-        "object": "Sister · glint",
-        "part_id": "Sister · glint"
-      },
-      {
-        "material_roles": {
-          "0": "face"
-        },
-        "object": "Sister · glint.001",
-        "part_id": "Sister · glint.001"
-      },
-      {
-        "material_roles": {
-          "0": "skin"
-        },
-        "object": "Sister · hand",
-        "part_id": "Sister · hand"
-      },
-      {
-        "material_roles": {
-          "0": "skin"
-        },
-        "object": "Sister · hand.001",
-        "part_id": "Sister · hand.001"
-      },
-      {
-        "native_joint": true,
-        "object": "Sister · head joint",
-        "part_id": "Sister · head joint",
-        "rest_id": "a6527933f280b9c1f38346cc04e9ec6aa33ff9798cc8ae2e642672a1f2afcdc1"
-      },
-      {
-        "material_roles": {
-          "0": "face"
-        },
-        "object": "Sister · rosy cheek",
-        "part_id": "Sister · rosy cheek"
-      },
-      {
-        "material_roles": {
-          "0": "face"
-        },
-        "object": "Sister · rosy cheek.001",
-        "part_id": "Sister · rosy cheek.001"
-      },
-      {
-        "material_roles": {
-          "0": "skin"
-        },
-        "object": "Sister · rounded skin head",
-        "part_id": "Sister · rounded skin head"
+        "object": "Sister · front swept fringe 0",
+        "part_id": "Sister · front swept fringe 0"
       },
       {
         "material_roles": {
           "0": "hair"
         },
-        "object": "Sister · silver fluffy crown",
-        "part_id": "Sister · silver fluffy crown"
+        "object": "Sister · front swept fringe 1",
+        "part_id": "Sister · front swept fringe 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · front swept fringe 2",
+        "part_id": "Sister · front swept fringe 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · front swept fringe 3",
+        "part_id": "Sister · front swept fringe 3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · front swept fringe 4",
+        "part_id": "Sister · front swept fringe 4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · front swept fringe 5",
+        "part_id": "Sister · front swept fringe 5"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Sister · graphic curved smile",
+        "part_id": "Sister · graphic curved smile"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Sister · graphic dot eye 0",
+        "part_id": "Sister · graphic dot eye 0"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Sister · graphic dot eye 1",
+        "part_id": "Sister · graphic dot eye 1"
+      },
+      {
+        "native_joint": true,
+        "object": "Sister · head joint",
+        "part_id": "Sister · head joint",
+        "rest_id": "a1255d820d674304b24b67356c9b553f7ba2a60777027f6ed6bafba434a4f96e"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · platinum hair crown base",
+        "part_id": "Sister · platinum hair crown base"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "Sister · rounded game cylinder head",
+        "part_id": "Sister · rounded game cylinder head"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · side wisp 0",
+        "part_id": "Sister · side wisp 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · side wisp 1",
+        "part_id": "Sister · side wisp 1"
       },
       {
         "material_roles": {
@@ -9847,16 +9937,51 @@
       },
       {
         "material_roles": {
-          "0": "face"
+          "0": "hair"
         },
-        "object": "Sister · tiny happy smile",
-        "part_id": "Sister · tiny happy smile"
+        "object": "Sister · swept crown lock 0",
+        "part_id": "Sister · swept crown lock 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · swept crown lock 1",
+        "part_id": "Sister · swept crown lock 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · swept crown lock 2",
+        "part_id": "Sister · swept crown lock 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · swept crown lock 3",
+        "part_id": "Sister · swept crown lock 3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · swept crown lock 4",
+        "part_id": "Sister · swept crown lock 4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · swept crown lock 5",
+        "part_id": "Sister · swept crown lock 5"
       },
       {
         "native_joint": true,
         "object": "Sister · torso joint",
         "part_id": "Sister · torso joint",
-        "rest_id": "8b4e7ccb0a621541132f2029544f5d957ca2eb3619ef2ce49cc6edcead608ce5"
+        "rest_id": "98dc48ff2921502c714beec1619a203344d34e9f25a80989bdb3fd4fd61eda01"
       }
     ]
   },

@@ -9,7 +9,7 @@
     "CAT03": "CAT03",
     "GRANDPA03": "FR01.Grandpa"
   },
-  "actual_native_sha256": "d758869a39ede977ee88481c577e4c44060b9d5484a926342e70e261787f8e80",
+  "actual_native_sha256": "0413a9aca2a3fd6fde30195356bf04e9bffe473bf3de5d1bf8ce52de4ff74a73",
   "rests": {
     "Redhead": {
       "Face.004": {
@@ -153,7 +153,7 @@
         "local_joint_point": [
           -0.267,
           0.0,
-          1.22
+          1.04
         ]
       },
       "Sister hip 1": {
@@ -168,7 +168,7 @@
         "local_joint_point": [
           0.267,
           0.0,
-          1.22
+          1.04
         ]
       },
       "Sister shoulder -1": {
@@ -181,9 +181,9 @@
         ],
         "rotation_mode": "XYZ",
         "local_joint_point": [
-          -0.58,
+          -0.64,
           0.0,
-          0.82
+          0.66
         ]
       },
       "Sister shoulder 1": {
@@ -196,9 +196,9 @@
         ],
         "rotation_mode": "XYZ",
         "local_joint_point": [
-          0.58,
+          0.64,
           0.0,
-          0.82
+          0.66
         ]
       },
       "Sister · head joint": {
@@ -213,7 +213,7 @@
         "local_joint_point": [
           0.0,
           0.0,
-          0.97
+          0.81
         ]
       },
       "Sister · torso joint": {
@@ -228,7 +228,7 @@
         "local_joint_point": [
           0.0,
           0.0,
-          1.22
+          1.04
         ]
       }
     },
@@ -447,21 +447,6 @@
     "Redhead | Torso": {
       "0": "wardrobe"
     },
-    "Sister hair lock": {
-      "0": "hair"
-    },
-    "Sister hair lock.001": {
-      "0": "hair"
-    },
-    "Sister hair lock.002": {
-      "0": "hair"
-    },
-    "Sister hair lock.003": {
-      "0": "hair"
-    },
-    "Sister hair lock.004": {
-      "0": "hair"
-    },
     "Sister shirt label A | actual glyph mesh": {
       "0": "wardrobe"
     },
@@ -477,34 +462,43 @@
     "Sister · charcoal torso": {
       "0": "wardrobe"
     },
-    "Sister · dark happy eye": {
+    "Sister · front swept fringe 0": {
+      "0": "hair"
+    },
+    "Sister · front swept fringe 1": {
+      "0": "hair"
+    },
+    "Sister · front swept fringe 2": {
+      "0": "hair"
+    },
+    "Sister · front swept fringe 3": {
+      "0": "hair"
+    },
+    "Sister · front swept fringe 4": {
+      "0": "hair"
+    },
+    "Sister · front swept fringe 5": {
+      "0": "hair"
+    },
+    "Sister · graphic curved smile": {
       "0": "face"
     },
-    "Sister · dark happy eye.001": {
+    "Sister · graphic dot eye 0": {
       "0": "face"
     },
-    "Sister · glint": {
+    "Sister · graphic dot eye 1": {
       "0": "face"
     },
-    "Sister · glint.001": {
-      "0": "face"
+    "Sister · platinum hair crown base": {
+      "0": "hair"
     },
-    "Sister · hand": {
+    "Sister · rounded game cylinder head": {
       "0": "skin"
     },
-    "Sister · hand.001": {
-      "0": "skin"
+    "Sister · side wisp 0": {
+      "0": "hair"
     },
-    "Sister · rosy cheek": {
-      "0": "face"
-    },
-    "Sister · rosy cheek.001": {
-      "0": "face"
-    },
-    "Sister · rounded skin head": {
-      "0": "skin"
-    },
-    "Sister · silver fluffy crown": {
+    "Sister · side wisp 1": {
       "0": "hair"
     },
     "Sister · snow leg": {
@@ -531,8 +525,23 @@
     "Sister · spots.005": {
       "0": "wardrobe"
     },
-    "Sister · tiny happy smile": {
-      "0": "face"
+    "Sister · swept crown lock 0": {
+      "0": "hair"
+    },
+    "Sister · swept crown lock 1": {
+      "0": "hair"
+    },
+    "Sister · swept crown lock 2": {
+      "0": "hair"
+    },
+    "Sister · swept crown lock 3": {
+      "0": "hair"
+    },
+    "Sister · swept crown lock 4": {
+      "0": "hair"
+    },
+    "Sister · swept crown lock 5": {
+      "0": "hair"
     },
     "Brain freeze": {
       "0": "face"
@@ -1354,6 +1363,12 @@
     },
     "Dog tail": {
       "0": "hair"
+    },
+    "Dog · happy open mouth": {
+      "0": "face"
+    },
+    "Dog · red panting tongue": {
+      "0": "face"
     }
   },
   "note": "Mixed source R6 sleeve and skin slots wholly preserved; face+skin hashed as face. Dad body sculpt input and canonical Misc pack unchanged. No dummy actor; animal fur classified actual coat."

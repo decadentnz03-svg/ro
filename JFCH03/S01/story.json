@@ -69,11 +69,10 @@
       "roles": [
         "lead",
         "sister",
-        "dad",
         "mom"
       ],
-      "event": "The tiny sister has learned spelling amid colourful flying alphabet blocks; older brother frames the problem",
-      "intent": "Introduce charming source-specific sister, family and real toys before wrong-word gag.",
+      "event": "Tiny sister stands on the actual two-level C/V alphabet stack, thrilled; older brother at image left raises both arms with huge worried eyes/open mouth, mother at right grins with hands forward while separate toy cubes fly.",
+      "intent": "Introduce sister agency and comic contrast before wrong words. Dad/dog not visible in this shot.",
       "prop_ids": []
     },
     {
@@ -83,10 +82,11 @@
       ],
       "roles": [
         "sister",
-        "dog"
+        "dog",
+        "dad"
       ],
-      "event": "She gives the actual dog the word COW -> German KUH",
-      "intent": "Dog remains dog; the wrong word, not species change, is visual joke.",
+      "event": "Dog left of tiny sister has red collar and happy pant; wrong COW (localized KUH) blocks arrive sequentially and settle by n48. Dad muscular arm/torso partly at right edge; camera begins tracking right, not a cut.",
+      "intent": "Dog remains dog; wrong word/referent only, no transformation. Preserve overlap into Mom/Papa gag.",
       "prop_ids": []
     },
     {
@@ -96,10 +96,11 @@
       ],
       "roles": [
         "sister",
-        "dad"
+        "dad",
+        "dog"
       ],
-      "event": "Gives muscular father the wrong MOM -> MAMA label",
-      "intent": "Father indistinguishable from no other actor; preserve source wrong word.",
+      "event": "Source same camera pans right, first orange M block enters around n58/59 while COW and dog still visible, at n60 both dog and Dad visible; MOM blocks settled n66. Dad raises real screen-left hand toward face n72–81. Localized MAMA four letters preserve wrong parent.",
+      "intent": "Actual continuous C1/C2 pan with overlapping previous word; source wrong MOM not PAPA. Camera/props no fake cut or disappearance.",
       "prop_ids": []
     },
     {
@@ -111,8 +112,8 @@
         "sister",
         "mom"
       ],
-      "event": "Mother finds her adorable, hearts, and the misspelling is tolerated",
-      "intent": "Affection not criticism; daughter and mother together.",
+      "event": "Hard reaction cut n82; tiny sister near foreground left, raises black block arms to cheek and smiles; mother rear-right hands meet toward chest with genuine closed-eye toothy grin. Hearts signify affection (effects last).",
+      "intent": "Affection not criticism, daughter and mother roles clear. Keep real expression and relative positioning.",
       "prop_ids": []
     },
     {
@@ -122,62 +123,59 @@
       ],
       "roles": [
         "lead",
-        "sister",
         "mom",
         "dad"
       ],
-      "event": "Family cannot tell her no; return to group tableau",
-      "intent": "Establish family acquiescence before concrete cat gag.",
+      "event": "Hard cut n115: Mom image LEFT foreground, muscular Dad CENTER REAR; older brother image RIGHT distressed hand to forehead. Sister/dog not visible. Mom worry eyes/open mouth through n130 then grin; Dad raises one hand then lowers/smiles; Jax worried.",
+      "intent": "Family cannot tell her no; preserve relative role arrangement and emotional contrast; do not force all-cast tableau.",
       "prop_ids": []
     },
     {
       "source_ordinals": [
         280,
-        511
+        487
       ],
       "roles": [
-        "lead",
         "sister",
         "mom",
         "cat"
       ],
-      "event": "Mother points at cat; sister spells a wrong dog word; mother melts into couch with delight",
-      "intent": "Keep incorrect spelling as cause and affection as payoff; German localization must keep error in letters.",
+      "event": "Mother points at brown-white cat; sister spells B-O-G (not DOG) with three actual blocks n172–212; delighted Mom later sits on purple couch then literally melts into it.",
+      "intent": "Wrong spelling BOG and wrong referent preserved; German localized equivalent unresolved for future scene, only source fact locked.",
       "prop_ids": []
     },
     {
       "source_ordinals": [
-        512,
-        763
+        488,
+        729
       ],
       "roles": [
         "lead",
-        "sister",
         "dog",
         "cat"
       ],
-      "event": "Cat now is called dog and sleeps in doghouse while real dog sleeps inside",
-      "intent": "Maintain named pets and actual house change; no swapped actor identity.",
+      "event": "Older brother stands with both pets and bowl DOG; cat now called dog and sleeps inside red/blue doghouse while real yellow dog sleeps on narrator on purple couch.",
+      "intent": "Two distinct animal identities, sign and actual sleeping arrangement follow the misspelling.",
       "prop_ids": []
     },
     {
       "source_ordinals": [
-        764,
-        1023
+        730,
+        997
       ],
       "roles": [
         "lead",
         "sister",
         "dad"
       ],
-      "event": "Sister wants cake, spells rake; Dad produces a rake with birthday candles instead",
-      "intent": "German cake/rake mistranslation needs explicit semantic-preserving word pair before later scene work.",
+      "event": "Sister wants cake, letter blocks spell R-A-K-E; Dad walks in carrying rake and lights birthday candles on it; she is delighted.",
+      "intent": "Preserve exact word-similarity error/cause and literal rake payoff; German semantic word pair requires future approval/review.",
       "prop_ids": []
     },
     {
       "source_ordinals": [
-        1024,
-        1453
+        998,
+        1309
       ],
       "roles": [
         "lead",
@@ -185,14 +183,14 @@
         "dad",
         "grandpa"
       ],
-      "event": "Narrator calls grumpy spelling Grandpa; he marks mistakes on signs and birthday card",
-      "intent": "Set strict spelling expectation for his own eventual odd reaction, preserve birthday context and grading.",
+      "event": "Narrator decides someone must teach her and calls strict Grandpa; he arrives through purple doors, marks misspelled HOME SWEAT HOME with red X, then grades birthday card D; lead horrified.",
+      "intent": "Establish strict correction, written evidence, role relationship and dramatic irony.",
       "prop_ids": []
     },
     {
       "source_ordinals": [
-        1454,
-        1947
+        1310,
+        1941
       ],
       "roles": [
         "lead",
@@ -201,14 +199,14 @@
         "mom",
         "dad"
       ],
-      "event": "Sister spells POTATO at Grandpa; everyone waits, he calls it perfect; she hugs Grandpa while lead is puzzled",
-      "intent": "Spelling test unexpectedly approves mistaken identification; translate word and card consistently.",
+      "event": "Sister looks at Grandpa, takes deep breath; P-O-T-A-T-O blocks roll in; family watches, cane shakes. Grandpa praises perfect spelling, sister hugs him, lead compares his D card.",
+      "intent": "Grandpa hypocrisy and affectionate POTATO name gag, no premature reveal.",
       "prop_ids": []
     },
     {
       "source_ordinals": [
-        1948,
-        2357
+        1942,
+        2373
       ],
       "roles": [
         "lead",
@@ -217,13 +215,13 @@
         "dad",
         "grandpa"
       ],
-      "event": "Lead asks her to spell his own name; she affectionately spells POOP and family joyously accepts it; Mom sews wrong label onto backpack",
-      "intent": "Use e.g. KAKA or PIPI only after later German cue/word timing review; humorous embarrassment, no invented lead identity.",
+      "event": "Lead points at himself and invites spelling his name; she hugs his leg, blocks P-O-O-P land. Family cheers while he protests; mother already sewing POOP onto blue backpack.",
+      "intent": "Keep intentionally embarrassing error and persistent matching localized physical label, not accidental corrected Jax.",
       "prop_ids": []
     },
     {
       "source_ordinals": [
-        2358,
+        2374,
         2795
       ],
       "roles": [
@@ -234,8 +232,8 @@
         "grandpa",
         "dog"
       ],
-      "event": "Next morning bus comes; family stands outside with matching huge farewell banner and backpack label; lead embarrassed, end card",
-      "intent": "Same wrong name across bag/banner/end payoff; preserve final exact narrative clock.",
+      "event": "Next morning yellow bus arrives; family gathers outside, holds giant HAVE A GREAT DAY, POOP! banner matching backpack; lead embarrassed. Final caption asks viewer about name spelt wrong, last n1392–1397 abrupt bright source tail (retain total source runtime; exact tail treatment future scene decision).",
+      "intent": "Reveal banner only at intended beat, visible matching label and family reaction; preserve full duration 46.6 s, no later scene authored.",
       "prop_ids": []
     }
   ],
