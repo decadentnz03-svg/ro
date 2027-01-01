@@ -6,9 +6,10 @@ import v1,style_guard as style,family_policy as family
 H=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
 PREV='4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393'
 BASE='d07cef262b7e5ff31a810a113ab268496fcefbb96e2337af18e9370c92ac4c88'
-N='a3235fe1fd30ac6504c42450ed2f62a1f0daa4cb8f805babdeb62ad65b67e852'
+R19BASE='a3235fe1fd30ac6504c42450ed2f62a1f0daa4cb8f805babdeb62ad65b67e852'
+N='ff268065dd00a6262cc4900ccc30e94b67172ba2c3e476036c20740b872c3c6e'
 FULL='54b7dc8d82728d978b8ae6366d3f061044919e87497527a07e5681ececdcc0d1'
-BR='refs/heads/jax-family/de-ch-20270101/ep01-r19-diagnostic';REPO='decadentnz03-svg/ro';ORD=38;SOURCE=76;FRAME=39;PTS=19456
+BR='refs/heads/jax-family/de-ch-20270101/ep01-r20-diagnostic';REPO='decadentnz03-svg/ro';ORD=38;SOURCE=76;FRAME=39;PTS=19456
 CAM='S01 / Das erste Päckli';RUN=53150403399;AGG=164591150029
 PREP_COMMIT='086e6a26e45c8ddf281d29f0bcbf651c66f95638';RETURN_COMMIT='eeca682dab90ec44ad4597ac82e73c4fdfe612d9'
 BINARY='23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4'
@@ -17,6 +18,8 @@ TREE={'glass bauble.012', 'seasonal tree.001', 'glass bauble.002', 'glass bauble
 LIGHTS={'window key','cool fill','ceiling bounce','R17 real reverse room soft fill'}
 R18_PREFIX='authenticated-r18b-gh-53158563695-'
 R18_PROOFS={'actual-one-frame-stock-receipt.json','actual-scene-diagnostic-receipt.json','actual-runtime.json','root-actual-jobs.json','SHA256SUMS'}
+R19_PREFIX='authenticated-r19-gh-53160772402-'
+R19_PROOFS={'actual-one-frame-stock-receipt.json','actual-scene-diagnostic-receipt.json','actual-runtime.json','root-actual-jobs.json','SHA256SUMS'}
 PROOFS={'derived-n38-stock.json','prepare-result.json','runtime.json','shard-jobs.json','terminal-readback.json','n38-extraction-proof.json'}
 def rd(p):return json.loads(Path(p).read_text())
 def data_gate(root,actual,plan):
@@ -86,24 +89,47 @@ def data_gate(root,actual,plan):
  assert set(plan['current_light_preflight_sha256'])=={'R19-current-local-n38-stock.json','R19-local-n38-receipt.json','R19-actual-light-only-proof.json','R19-source-light-sample-observations.json'}
  assert all(H(root/k)==v for k,v in plan['current_light_preflight_sha256'].items())
  current=rd(root/'R19-current-local-n38-stock.json');cr=rd(root/'R19-local-n38-receipt.json');light=rd(root/'R19-actual-light-only-proof.json');obs=rd(root/'R19-source-light-sample-observations.json')
- assert current['native_sha256']==N and current['inventory_sha256']==actual['inventory_sha256'] and current['frame_range']==[ORD,ORD] and current['blender_first_frame']==FRAME and current['actor_identities']==actual['actor_identities']==local['actor_identities']
- assert cr['native_sha256']==N and cr['snapshot_sha256']==H(root/'R19-current-local-n38-stock.json') and cr['frames']==1
- assert light['prior_native_sha256']==BASE and light['native_sha256']==N and set(light['changed_lights_exact'])==LIGHTS and light['old']['same_non_target_states_sha256']==light['new']['same_non_target_states_sha256'] and light['old']['state_count']==light['new']['state_count'] and len(light['new']['target_light_rows'])==271 and len(light['old']['target_light_rows'])==271
+ assert current['native_sha256']==R19BASE and current['inventory_sha256']==actual['inventory_sha256'] and current['frame_range']==[ORD,ORD] and current['blender_first_frame']==FRAME and current['actor_identities']==actual['actor_identities']==local['actor_identities']
+ assert cr['native_sha256']==R19BASE and cr['snapshot_sha256']==H(root/'R19-current-local-n38-stock.json') and cr['frames']==1
+ assert light['prior_native_sha256']==BASE and light['native_sha256']==R19BASE and set(light['changed_lights_exact'])==LIGHTS and light['old']['same_non_target_states_sha256']==light['new']['same_non_target_states_sha256'] and light['old']['state_count']==light['new']['state_count'] and len(light['new']['target_light_rows'])==271 and len(light['old']['target_light_rows'])==271
  for x,y in zip(light['old']['target_light_rows'],light['new']['target_light_rows']):
   assert x['n']==y['n'] and set(x['lights'])==set(y['lights'])==LIGHTS and all(x['lights'][k]['hide_render']==y['lights'][k]['hide_render'] and x['lights'][k]['hide_viewport']==y['lights'][k]['hide_viewport']for k in LIGHTS)
   assert y['lights']['window key']['energy']==640 and y['lights']['window key']['shadow'] and all(not y['lights'][k]['shadow']for k in LIGHTS-{'window key'})
  assert obs['source_sha256']==clock['source_sha256'] and obs['source_ordinal']==SOURCE and obs['prior_actual_png_sha256']==priorpic['actual_png_sha256']
- fr=actual['frames'][str(ORD)];sf=prev['frames'][str(ORD)];lf=local['frames'][str(ORD)];cf=current['frames'][str(ORD)]
+ # Actual prior R19 single frame reached user and lighting rejected; bind exact baseline without claiming approval.
+ assert plan['r20_lighting_prior_native_sha256']==R19BASE and set(plan['actual_r19_prior_receipts_sha256'])=={R19_PREFIX+n for n in R19_PROOFS}
+ assert all(H(root/k)==v for k,v in plan['actual_r19_prior_receipts_sha256'].items())
+ pr19=rd(root/(R19_PREFIX+'actual-one-frame-stock-receipt.json'));pic19=rd(root/(R19_PREFIX+'actual-scene-diagnostic-receipt.json'));rt19=rd(root/(R19_PREFIX+'actual-runtime.json'));jobs19=rd(root/(R19_PREFIX+'root-actual-jobs.json'))
+ assert pr19['native_sha256']==R19BASE and pr19['snapshot_sha256']==H(root/'R19-current-local-n38-stock.json')=='b9d182dc8954e3d9d641df042a359e456cbf63e72cfda9c18f33a43306f07198' and pr19['frames']==1
+ assert pic19['native_sha256']==R19BASE and pic19['output_ordinal']==ORD and pic19['source_ordinal']==SOURCE and pic19['source_pts']==PTS and pic19['blender_frame']==FRAME and pic19['run_id']==53160772402 and pic19['job_id']==164620603301 and pic19['actual_png_sha256']=='3a0a17a4a055dd882f8ff536d537d0a5b8c733fc8048639fc04b90b624b5c6cb' and pic19['camera_and_scene_same_before_after'] is True and pic19['rendered_frames']==1
+ assert rt19['repository']==REPO and rt19['branch']=='refs/heads/jax-family/de-ch-20270101/ep01-r19-diagnostic' and rt19['commit']=='5ef981e574df3e2a8823229607edb54a3e52f8f5' and rt19['run_id']==53160772402 and rt19['job_id']==164620603301 and rt19['runner_environment']=='github-hosted' and rt19['blender_binary_sha256']==BINARY
+ assert len(jobs19)==1 and jobs19[0]['id']==164620603301 and jobs19[0]['run_id']==53160772402 and jobs19[0]['status']=='completed' and jobs19[0]['conclusion']=='success' and len(jobs19[0]['steps'])==8 and all(j['conclusion']=='success'for j in jobs19[0]['steps'])
+ manifest19={}
+ for line in (root/(R19_PREFIX+'SHA256SUMS')).read_text().splitlines():
+  h,n=line.split(None,1);n=n.removeprefix('./');assert n not in manifest19;manifest19[n]=h
+ assert manifest19['n38.png']==pic19['actual_png_sha256'] and manifest19['actual-one-frame-stock.json']==pr19['snapshot_sha256'] and all(manifest19[k]==H(root/(R19_PREFIX+k))for k in ('actual-runtime.json','actual-one-frame-stock-receipt.json','actual-scene-diagnostic-receipt.json'))
+ assert set(plan['current_r20_light_preflight_sha256'])=={'R20-current-local-n38-stock.json','R20-local-n38-receipt.json','R20-actual-light-only-proof.json','R20-source-R19-light-observations.json'}
+ assert all(H(root/k)==v for k,v in plan['current_r20_light_preflight_sha256'].items())
+ new=rd(root/'R20-current-local-n38-stock.json');nr=rd(root/'R20-local-n38-receipt.json');ld=rd(root/'R20-actual-light-only-proof.json');ob=rd(root/'R20-source-R19-light-observations.json')
+ assert new['native_sha256']==N and new['inventory_sha256']==actual['inventory_sha256'] and new['frame_range']==[ORD,ORD] and new['blender_first_frame']==FRAME and new['actor_identities']==actual['actor_identities']==current['actor_identities']==local['actor_identities']
+ assert nr['native_sha256']==N and nr['snapshot_sha256']==H(root/'R20-current-local-n38-stock.json') and nr['frames']==1
+ assert ld['prior_native_sha256']==R19BASE and ld['native_sha256']==N and set(ld['changed_lights_exact'])==LIGHTS and ld['old']['same_non_target_states_sha256']==ld['new']['same_non_target_states_sha256'] and ld['old']['state_count']==ld['new']['state_count'] and ld['old']['actual_albedo']==ld['new']['actual_albedo'] and len(ld['new']['target_light_rows'])==271 and len(ld['old']['target_light_rows'])==271
+ for x,y in zip(ld['old']['target_light_rows'],ld['new']['target_light_rows']):
+  assert x['n']==y['n'] and set(x['lights'])==set(y['lights'])==LIGHTS and all(x['lights'][k]['hide_render']==y['lights'][k]['hide_render']and x['lights'][k]['hide_viewport']==y['lights'][k]['hide_viewport']for k in LIGHTS)
+  assert all(y['lights'][k]['energy']==e for k,e in {'window key':400,'cool fill':300,'R17 real reverse room soft fill':70,'ceiling bounce':520}.items()) and all(x['lights'][k]['transform']==y['lights'][k]['transform']for k in LIGHTS-{'ceiling bounce'})
+  assert y['lights']['ceiling bounce']['shape']=='RECTANGLE' and y['lights']['ceiling bounce']['size']==12 and y['lights']['ceiling bounce']['size_y']==6 and not y['lights']['ceiling bounce']['shadow'] and y['lights']['ceiling bounce']['specular']==0
+ assert ob['source_sha256']==clock['source_sha256'] and ob['source_ordinal']==SOURCE and ob['prior_actual_png_sha256']==pic19['actual_png_sha256']
+ fr=actual['frames'][str(ORD)];sf=prev['frames'][str(ORD)];lf=local['frames'][str(ORD)];cf=current['frames'][str(ORD)];nf=new['frames'][str(ORD)]
  assert set(fr['fixed']['cast'])==active and set(fr['art'])==set(inv['art']) and set(fr['fixed']['prop_motion'])==set(inv['prop_anchors'])
- assert fr['fixed']['cast']==cf['fixed']['cast']==lf['fixed']['cast']==sf['fixed']['cast'] and fr['fixed']['prop_motion']==cf['fixed']['prop_motion']==lf['fixed']['prop_motion']==sf['fixed']['prop_motion'] and fr['fixed']['cameras']==cf['fixed']['cameras']==lf['fixed']['cameras'] and fr['art']==cf['art'],'actual R19 same-source pose/prop/camera+current art differs'
- assert {k for k in fr['art']if fr['art'][k]!=lf['art'][k]}==LIGHTS,'more than intended four indoor lights differ from actual R18B'
+ assert fr['fixed']==nf['fixed']==cf['fixed']==lf['fixed'] and fr['fixed']['cast']==sf['fixed']['cast'] and fr['fixed']['prop_motion']==sf['fixed']['prop_motion'] and fr['art']==nf['art'],'actual current R20 fixed state/props/camera+current art differs'
+ assert {k for k in fr['art']if fr['art'][k]!=cf['art'][k]}==LIGHTS,'more than intended four indoor lights differ from actual R19'
  assert {k for k in fr['art']if fr['art'][k]!=sf['art'][k]}==TREE|LIGHTS,'more than exact source cutaway and indoor light art differ from prior full native'
- cam=actual['cinematic'][str(ORD)];old=local['cinematic'][str(ORD)];now=current['cinematic'][str(ORD)]
- assert fr['fixed']['active_camera']==cam['camera']['active']==old['camera']['active']==now['camera']['active']==CAM and not cam['camera_inside_closed_solid'] and not cam['near_clip_geometry']
- for ref in (old,now):
-  assert cam['camera']['type']==ref['camera']['type']=='PERSP' and math.dist(cam['camera']['position'],ref['camera']['position'])<1e-5 and math.dist(cam['camera']['forward'],ref['camera']['forward'])<1e-5 and math.dist(cam['camera']['up'],ref['camera']['up'])<1e-5 and abs(cam['camera']['lens']-ref['camera']['lens'])<1e-5
+ cam=actual['cinematic'][str(ORD)];refs=[a['cinematic'][str(ORD)]for a in (local,current,new)]
+ assert fr['fixed']['active_camera']==cam['camera']['active']==CAM and not cam['camera_inside_closed_solid'] and not cam['near_clip_geometry']
+ for ref in refs:
+  assert cam['camera']['active']==ref['camera']['active']==CAM and cam['camera']['type']==ref['camera']['type']=='PERSP' and math.dist(cam['camera']['position'],ref['camera']['position'])<1e-5 and math.dist(cam['camera']['forward'],ref['camera']['forward'])<1e-5 and math.dist(cam['camera']['up'],ref['camera']['up'])<1e-5 and abs(cam['camera']['lens']-ref['camera']['lens'])<1e-5
  beat=next(x for x in c['beats'] if x['source_ordinals'][0]<=SOURCE<=x['source_ordinals'][1]);assert set([c['mapping'][r]['actor']for r in beat['roles']])<=active
- return {'actual_active7':sorted(active),'actual_full10':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':SOURCE,'actual_prior_full_native_evidence_sha256':FULL,'same_roles_props_authenticated_prior_full_n38_and_fresh_current_local_art_camera':True,'scope':'SCENE DIAGNOSTIC ONLY; fresh actual one-frame identity/geometric admission compared to authenticated prior full stock n38. Prior R17C full271 numerical evidence; current R19 lighting-only delta from actual R18B original camera/pose at same n38, source forward clock. Current full scene stock/physical review pending, no V1.1 init/lock or production PASS.'}
+ return {'actual_active7':sorted(active),'actual_full10':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':SOURCE,'actual_prior_full_native_evidence_sha256':FULL,'same_roles_props_authenticated_prior_full_n38_and_fresh_current_local_art_camera':True,'scope':'SCENE DIAGNOSTIC ONLY; fresh actual one-frame identity/geometric admission compared to authenticated prior full stock n38. Prior R17C full271 numerical evidence; current R20 lighting-only delta from prior actual R19 original camera/pose at same n38, source forward clock. Current full scene stock/physical review pending, no V1.1 init/lock or production PASS.'}
 def main():
  root=Path(sys.argv[1]).resolve();out=Path(sys.argv[2]).resolve();plan=rd(root/'scene-diagnostic-plan.json');actual=rd(out/'actual-one-frame-stock.json');receipt=rd(out/'actual-one-frame-stock-receipt.json');rt=rd(out/'actual-runtime.json');env=os.environ
  assert env.get('GITHUB_ACTIONS')=='true' and env.get('RUNNER_ENVIRONMENT')=='github-hosted' and env.get('GITHUB_REPOSITORY')==REPO and env.get('GITHUB_REF')==BR

@@ -2,10 +2,10 @@
   "schema": 1,
   "purpose": "scene_representative_diagnostic_only_no_v11_lock",
   "repository": "decadentnz03-svg/ro",
-  "branch": "refs/heads/jax-family/de-ch-20270101/ep01-r19-diagnostic",
-  "native_sha256": "a3235fe1fd30ac6504c42450ed2f62a1f0daa4cb8f805babdeb62ad65b67e852",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep01-r20-diagnostic",
+  "native_sha256": "ff268065dd00a6262cc4900ccc30e94b67172ba2c3e476036c20740b872c3c6e",
   "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
-  "spec_sha256": "71bff171c9522c943f1e0aef3b292947d449ac6b0936e947a93c9bab03f59a6f",
+  "spec_sha256": "3de3a46e80ed2ae7a5420275507c89bc751995016caad6e4b49c50645f7a4c85",
   "contract_sha256": "8450ad458c401782022dcbdd174de42081b17181821fe8e9389115d49b8381df",
   "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
   "source_clock_sha256": "dec159e250745d85e8564a914dd0fcbdd94d688767558ba9245dba7302ddfbd6",
@@ -32,13 +32,13 @@
     "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
     "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
     "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
-    "scene_diagnostic_admission.py": "bb746b748015b5458d5c6d644e124a3a150d823dddde3fbaa3f3b684b7aa89de",
-    "scene_diagnostic_blender.py": "73edcd14e034c1be99983715cebd7c43b624eb30f8e567d91cc543dcbeb53b9c",
+    "scene_diagnostic_admission.py": "656677d0850f06322b6347ac3bc2247c2a4f3f4a5a9dafbb5d05387510a1bd58",
+    "scene_diagnostic_blender.py": "41b73f1a74c72ac783a740f9142e6f16e3e8aeda455246765783250a2e1b4ac7",
     "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
     "style_guard.py": "212d15beabe04e2adb767ec96140e8b3ba9ee1a400bc77e9add8eab22d36e2f6",
     "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
   },
-  "owner_scope": "Kay 22:38 lighting wrong EP01, R18B current actual source camera and key parcel handoff retained; R19 only four existing indoor area lights warm diffuse, no actor/wardrobe/camera/prop change. Kay 22:42 no reverse video/no horizontal mirror/flip: exact forward source f76/n38 PTS. One actual GitHub review-only diagnostic no V1.1 lock/current full physical PASS. Current R18B baseline separate and R19 full scene stock after sufficient actual current light.",
+  "owner_scope": "R19 actual prior light still rejected; R20 targeted only existing4 light intensities/wide warm wall wash. Actual wall/ceiling albedo already cream, no material edit, no camera/pose/actor/geometry/props changes. Same forward source F76/n38 PTS19456; no reverse timeline, mirror/flip. One actual standard GitHub original-camera still, no current full production stock/physical PASS or V1.1 lock. R18B actual full stock baseline separate.",
   "prior_native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
   "current_preflight_sha256": {
     "R18B-current-local-n38-stock.json": "f897fc68868464b1e6769b0a91daa126527990138140e10680c868a3cb59cafe",
@@ -82,5 +82,19 @@
     "authenticated-r18b-gh-53158563695-actual-scene-diagnostic-receipt.json": "13b32fe089c00f16e2ff31b94c950ad02e369aa0a2d195e20a1e572cfbfe1530",
     "authenticated-r18b-gh-53158563695-root-actual-jobs.json": "d29e2ad54aba417761cfade5cc068c580453cd325fcdb8e270bfa72a34cf6176"
   },
-  "source_timeline_direction": "forward_exact_chronological_pts_no_reverse_or_mirror"
+  "source_timeline_direction": "forward_exact_chronological_pts_no_reverse_or_mirror",
+  "r20_lighting_prior_native_sha256": "a3235fe1fd30ac6504c42450ed2f62a1f0daa4cb8f805babdeb62ad65b67e852",
+  "current_r20_light_preflight_sha256": {
+    "R20-current-local-n38-stock.json": "2f7ada5a67fd2c58558855c724adfca049dd8194cec66ef3f57e5a3cb9d07f4c",
+    "R20-local-n38-receipt.json": "da4d0ee04083bf7b904ba28b5055430098a819dfee7e9d4ea2e0343aff043503",
+    "R20-actual-light-only-proof.json": "2178317053ed0d03442a671be6344653df202fa12bbcbb5f4b90122b2c7ce9f3",
+    "R20-source-R19-light-observations.json": "7048f57853c149bde97681d0e7d687057e0c6a3e26f52a60763ef45890ab8200"
+  },
+  "actual_r19_prior_receipts_sha256": {
+    "authenticated-r19-gh-53160772402-SHA256SUMS": "7473cd9f0b110e8bacaf8e38e15ea43513cc3755ee8f4d19b2c7cd51a6a91662",
+    "authenticated-r19-gh-53160772402-actual-one-frame-stock-receipt.json": "47b0b4898a44f76802dddce4bced14e1246098240a121f03c1b610e894c21098",
+    "authenticated-r19-gh-53160772402-actual-runtime.json": "cc8a07eceb8e159b40e4099e26f44a6ad7eead8ddd4b126a08eb0b165db03927",
+    "authenticated-r19-gh-53160772402-actual-scene-diagnostic-receipt.json": "23220ce830119ca8d6e6a63bf50f58300f3cd45f3d8b696610f66528d458fb44",
+    "authenticated-r19-gh-53160772402-root-actual-jobs.json": "14d16dd4479ee0ac4057f1d2f805870d4cc4f9e28575b01da993cd81368093c0"
+  }
 }
