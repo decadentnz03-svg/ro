@@ -1,0 +1,104 @@
+# STAGING ONLY: disabled text, not an active GitHub workflow or actual authorization.
+name: JAX SUPERHERO R5d two standard no-render material diagnostics
+on:
+  push:
+    branches: [jax/superhero-r5d-material-diagnostic]
+    paths:
+      - '.github/workflows/jax-superhero-r5d-material-diagnostic.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-superhero-r5d-material-diagnostic
+  cancel-in-progress: false
+jobs:
+  diagnose:
+    if: false
+    name: R5d material diagnostic ${{ matrix.label }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        label: [LEFT, RIGHT]
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: '__EXACT_IMMUTABLE_DOCS_PATH__'
+      WORKFLOW_FILE: '.github/workflows/jax-superhero-r5d-material-diagnostic.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/SUPERHERO-R5d-material-diagnostic.json'
+      DIAG_LABEL: ${{ matrix.label }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify exact approved no-render diagnostic scope and immutable recipe
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/superhero-r5d-material-diagnostic'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "__EXACT_DOCS_MANIFEST_SHA256__  $DOCS_PATH/manifest.json" | sha256sum -c -
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,re
+          sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          base=Path(os.environ["DOCS_PATH"]);a=json.loads(Path(os.environ["AUTH_PIN"]).read_text())
+          assert a["status"]=="ROOT_AUTHORIZED_SPECIFIC_TWO_RUNNER_NO_RENDER_MATERIAL_DIAGNOSTIC"
+          assert re.fullmatch(r"[0-9a-f]{64}",a["authorization_basis_sha256"])
+          assert a["workflow_sha256"]==sha(os.environ["WORKFLOW_FILE"])
+          assert a["recipe_manifest_sha256"]==sha(base/"manifest.json")
+          assert a["diagnostic_adapter_sha256"]==sha(base/"scripts/github_runner_scene001_R5d_material_diagnostic.py")
+          assert a["diagnostic_native_helper_sha256"]==sha(base/"scripts/diagnose_scene001_R5d_material_state.py")
+          assert a["diagnostic_cash_helper_sha256"]==sha(base/"scripts/repair_scene001_R5d_remote_cash_readability_diagnostic.py")
+          assert a["diagnostic_preupload_verifier_sha256"]==sha(base/"scripts/verify_R5d_material_diagnostic_derived.py")
+          assert a["runtime_recipe_sha256"]==sha(base/"SH-R5d-matrix-runtime-setup.txt")
+          assert a["matrix_policy_sha256"]==sha(base/"SH-R5d-matrix-policy.json")
+          assert a["official_cloud_release_receipt_sha256"]=="9e529f631e9df7bf74912d5b1acfa5762cc7b676310824ac001fe3dc34393829"
+          assert a["approved_cloud_scene_basis_sha256"]=="a5a4a032c274208a543f2d553d061f7390542544703af1ac3100eb923b78d1f0"
+          assert a["official_cloud_current_native_sha256"]=="cd942f1e81a94bad3b719e9eb65bc9737321e29ac60a64273d352b7aa3b5c2dc"
+          assert a["source_sha256"]=="1fb65bca6280e2b672f08f1c8c21cfad56dd462c204f2fa3059e9a435c564133"
+          assert a["diagnostic_labels"]==["LEFT","RIGHT"] and a["diagnostic_ordinals"]==[48,77,90,93] and a["render_permitted"] is False
+          assert a["historical_matrix_run_id"]==52875389891 and a["historical_matrix_artifact_ids"]==[18292623673,18292413604]
+          assert a["approved_cloud_numeric_anchor_manifest_sha256"]==sha(base/"matrix-approved-cloud-numeric-anchors.json")=="c03da1e4f2c5237d3b5b97b8c94d63f8128dcd3be25bc94562cb892b3125b125"
+          with open(os.environ["GITHUB_ENV"],"a") as f:
+              for k in ["authorization_basis_sha256","workflow_sha256","matrix_policy_sha256","runtime_recipe_sha256"]:
+                  f.write(k.upper()+"="+a[k]+"\n")
+          PY
+      - name: Prepare verified Blender and pinned public runtime
+        shell: bash
+        run: bash "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt"
+      - name: Rebuild fresh native and diagnose actual material component hashes without render
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/github_runner_scene001_R5d_material_diagnostic.py" \
+            --docs "$DOCS_PATH" --output "$PWD/diagnostic-output" --blender "$RUNNER_TEMP/blender/blender" \
+            --diagnostic-id "$DIAG_LABEL" --authorization-basis-sha256 "$AUTHORIZATION_BASIS_SHA256" \
+            --workflow-file "$WORKFLOW_FILE" --workflow-sha256 "$WORKFLOW_SHA256" \
+            --runtime-recipe "$DOCS_PATH/SH-R5d-matrix-runtime-setup.txt" --runtime-recipe-sha256 "$RUNTIME_RECIPE_SHA256" \
+            --matrix-policy "$DOCS_PATH/SH-R5d-matrix-policy.json" --matrix-policy-sha256 "$MATRIX_POLICY_SHA256" \
+            --blender-archive "$RUNNER_TEMP/blender.tar.xz" --official-blender-archive-sha256 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6
+      - name: Verify actual no-render material metadata only
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/scripts/verify_R5d_material_diagnostic_derived.py" \
+            --output "$PWD/diagnostic-output" --docs "$DOCS_PATH" --label "$DIAG_LABEL" \
+            --workflow "$WORKFLOW_FILE" --auth-hash "$AUTHORIZATION_BASIS_SHA256"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: SUPERHERO-R5d-material-diagnostic-${{ matrix.label }}-JSON-only
+          path: diagnostic-output/
+          if-no-files-found: error
+          retention-days: 3
+# No render, video, scene approval, stitching or automated semantic waiver.

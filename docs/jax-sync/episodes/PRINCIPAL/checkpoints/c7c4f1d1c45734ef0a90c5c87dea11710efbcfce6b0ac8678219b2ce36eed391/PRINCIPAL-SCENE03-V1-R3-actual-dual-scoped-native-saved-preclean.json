@@ -1,0 +1,34 @@
+{
+  "status": "Actual exact dual-scoped R3 native save; independent physical/source review pending. No render or scene approval.",
+  "episode": "PRINCIPAL",
+  "scene": "SCENE03",
+  "version": "V1",
+  "source_ordinals": [
+    275,
+    466
+  ],
+  "frames": 192,
+  "previous_R2_native_sha256": "9166888aa83979d86d06bc192179ce84220d669ca104bff04e8c36f5c3f96472",
+  "actual_R3_scope_sha256": "029ab19563b632e4d5514737ba8baeab2c21d1b866fe8947635924c255a13b5c",
+  "actual_QA5_scope_receipt_sha256": "27beb715bcbb9e27d2615069bc941d947ef1c4dd23d55ff4cc6927408db68e91",
+  "actual_root_scope_receipt_sha256": "f59bf76d92a95acd2bd358f03d87026608f40472270f1050ab6d468baacf8b2a",
+  "actual_R3_native_sha256": "984e63cf33907f0706cf8aa5f5cadea2519c4554131559f559e6236ba030f52a",
+  "actual_R3_author_readback_sha256": "0d69b6ff3137af28da52928472d6cd353b25e3cbf56603d70fda41a7b3c6bba0",
+  "actual_author_save_exit_utc": "2027-01-01T01:42:29.290595160Z",
+  "measured_native_authoring_motion_only": {
+    "previous_max_root_motion_discontinuity_m": 1.392,
+    "current_max_root_step_m": 0.2657499224004153,
+    "current_min_actual_sole_world_gap_m": -0.004367513582110405,
+    "P07_current_same_held_test_center_projected_x_normalized": 0.702,
+    "P07_previous_same_held_test_center_projected_x_normalized": 1.1
+  },
+  "actual_remaining_source_requires_correction": [
+    "P06 actor and worksheet screen x centers share about +0.21 required offset; source coherent same camera shift pending direct native proof.",
+    "Actual source f337\u2192338 sheet positional displacement about .377m, same rigid native grip before real desk placement requires correcting contact location and continuity.",
+    "Actual independent all192 mesh/BVH, rig, Misc and source checks pending before any source anchor render."
+  ],
+  "original_scene_build_scope_unchanged": true,
+  "rendered_frame_count": 0,
+  "prior_candidate_immutable": true,
+  "no_source_or_private_native_published": true
+}

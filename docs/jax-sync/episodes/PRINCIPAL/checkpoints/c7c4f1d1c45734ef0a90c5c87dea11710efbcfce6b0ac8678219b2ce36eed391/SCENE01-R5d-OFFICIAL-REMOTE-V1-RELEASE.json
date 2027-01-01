@@ -1,0 +1,57 @@
+{
+  "status": "OFFICIAL_REMOTE_ACTUAL_DUAL_INDEPENDENT_SOURCE_SCENE_PASS",
+  "episode": "PRINCIPAL",
+  "scene_id": "SCENE01",
+  "scene_number": 1,
+  "version": "V1",
+  "source_sha256": "aecc03f6061811819399625638e9268feda546d54be36248199711124be41dfc",
+  "source_first": 0,
+  "source_last": 129,
+  "source_fps": 60,
+  "original_source_context_following": [
+    130,
+    173
+  ],
+  "actual_final_checker_exit": 0,
+  "actual_final_checker_status": "REMOTE_EVIDENCE_AND_DUAL_REVIEW_STRUCTURE_PASS",
+  "actual_checker_sha256": "36f009ee3a48656dc10308b02bab86ae55e262337e7e0ef5a89a38144e36d6a7",
+  "actual_checker_pinned_commit": "02da3961225af7e0731050e2ac4a895f8df5b2c6",
+  "actual_checker_protocol": "principal-r5d-full/1",
+  "actual_formal_evidence_basis_sha256": "44cedb910a78241b1ca86a199672316ff5e0946ee55b3990bb4dcf7c874e12ad",
+  "actual_dual_signed_packet_sha256": "3ae2789b2dc63334ed400321649838025946a133a454182aa707fd6a66592882",
+  "actual_remote_fresh_native_sha256": "f86f6f502e5f29fc2f081189f8d60f36570498319188c63d4a22f7568b4ebc1a",
+  "actual_remote_head": "3e5e6589f9daf96986d21f776240c4208ae07a26",
+  "actual_remote_run_id": 52878194283,
+  "actual_remote_artifact_id": 18296450974,
+  "actual_remote_artifact_sha256": "ad5d6dae562204f417698f7525fe0e55a098bb5c6480cc1c078fce68e7e9f896",
+  "actual_derived_user_preview_sha256": "bb95d91453f396c315705bd635c6d9f4c5419beca438a0debb940a7365bf384e",
+  "actual_remote_full_native_frame_count": 130,
+  "actual_qa5_root_genuine_reviews": [
+    {
+      "role": "qa5",
+      "reviewer_id": "QA5 independent reviewer",
+      "decision": "PASS",
+      "reviewed_utc": "2026-12-31T02:17:14.062968Z",
+      "evidence_basis_sha256": "44cedb910a78241b1ca86a199672316ff5e0946ee55b3990bb4dcf7c874e12ad",
+      "live_observation_sha256": "fb9e148f07851a97b179cf070ccef7ff01b92f1df4788b346f0dd153b031ebb8"
+    },
+    {
+      "role": "root",
+      "reviewer_id": "Root coordinator",
+      "decision": "PASS",
+      "reviewed_utc": "2026-12-31T02:18:41Z",
+      "evidence_basis_sha256": "44cedb910a78241b1ca86a199672316ff5e0946ee55b3990bb4dcf7c874e12ad",
+      "live_observation_sha256": "5056c3dc5af0c8670b2cb94a764a481a8b2465a4fb57738319f63f16c8e334f6"
+    }
+  ],
+  "actual_issue_retests_count": 12,
+  "actual_checker_source_and_derived_media_current": true,
+  "explicit_source_material_residuals_not_pixel_parity": "Early lens push/framing, hair/arm/clipper foreshortening and donor texture/shadow details residual acknowledged independently; source physical action, story timing, camera cut and owner roles passed. User received corrected whole actual GH video.",
+  "separate_cloud_actual_R5d_native_sha256": "025f9316a5334715908e51168ca15afa4014f7782fc928d8e48e9b039912af8c",
+  "separate_cloud_actual_65_frames_natural_boundary_stop": true,
+  "separate_cloud_is_not_complete_or_mixed": true,
+  "future_scene_scope": "Do not treat remote complete evidence as local canonical native scene; later scene requires fresh proper predecessor/inbound linkage and authorization, no fake local checkpoint or unsigned gate.",
+  "public_ordinary_release_note": "Actual official Scene01 remote V1 pass; both independent material source reviews + final actual checker exit0. No pixel parity claim, no raw native/source/audio public. Exact user-corrected scene video delivered. Native hosted file remained runner; separate editable private corrected cloud native preserved, partial cloud65 stopped at natural boundary. Later V1/V2 work requires new scope and proper predecessor link. Reviewer role labels are public-safe aliases; actual private signed review byte hashes and timestamps are unchanged.",
+  "actual_private_official_release_receipt_sha256": "57356447aee5bf0a22b8f7b83456a8ef17ec9380690272fe5c407241ac888c0c",
+  "actual_checker_log_sha256": "1d5feadb4fb82c1c1f6fdeda6b0d9c49d47b7e1d711ffe721be68fea910075ec"
+}

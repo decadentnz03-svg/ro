@@ -1,0 +1,53 @@
+{
+  "transport": "authorized GitHub connector live read",
+  "role": "qa5",
+  "reviewer_id": "REPLACE_ACTUAL_INDEPENDENT_ID",
+  "observed_utc": "REPLACE ACTUAL UTC",
+  "run": {
+    "id": 0,
+    "head_sha": "0000000000000000000000000000000000000000",
+    "head_branch": "REPLACE",
+    "repository": {
+      "full_name": "REPLACE"
+    },
+    "head_repository": {
+      "full_name": "REPLACE"
+    },
+    "workflow_id": 0,
+    "path": "REPLACE",
+    "run_attempt": 0,
+    "event": "push",
+    "status": "REPLACE",
+    "conclusion": "REPLACE",
+    "created_at": "REPLACE ACTUAL UTC",
+    "updated_at": "REPLACE ACTUAL UTC"
+  },
+  "job": {
+    "id": 0,
+    "run_id": 0,
+    "name": "REPLACE",
+    "status": "REPLACE",
+    "conclusion": "REPLACE",
+    "steps": []
+  },
+  "artifact": {
+    "id": 0,
+    "name": "REPLACE",
+    "expired": true,
+    "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "size_in_bytes": 0,
+    "created_at": "REPLACE ACTUAL UTC",
+    "workflow_run": {
+      "id": 0,
+      "head_sha": "0000000000000000000000000000000000000000",
+      "head_branch": "REPLACE"
+    }
+  },
+  "commit": {
+    "sha": "0000000000000000000000000000000000000000"
+  },
+  "pinned_files": {},
+  "job_log_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "verified_contract_basis_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "verified_contract_notes": "REPLACE ACTUAL INDEPENDENT REVIEW"
+}

@@ -1,0 +1,44 @@
+{
+  "status": "ACTUAL_EXACT_SELECTED_OFFICIALLY_REVIEWED_MASTERS_AND_SIGNED_EDGE_ONLY",
+  "episode": "SUPERHERO",
+  "selected_left_scene1_provider": "ACTUAL_OFFICIAL_CLOUD_R5d",
+  "selected_left_scene1_master": {
+    "sha256": "67aa1d87601d074ef744eb88b0cde6f56312a8792d9310ac43ed31156427741d",
+    "bytes": 47661815,
+    "frame_count": 102,
+    "fps": 30,
+    "width": 540,
+    "height": 960,
+    "time_base": "1/60000",
+    "all_displayed_PTS_exact": true
+  },
+  "selected_right_scene2_provider": "ACTUAL_OFFICIAL_CLOUD_R3g",
+  "selected_right_scene2_master": {
+    "sha256": "81727b1f25375b90daba596c10ab35481dfe8265f90289553440e7615c22d954",
+    "bytes": 68192325,
+    "frame_count": 148,
+    "fps": 30,
+    "width": 540,
+    "height": 960,
+    "time_base": "1/15360",
+    "all_displayed_PTS_exact": true
+  },
+  "actual_signed_whole_basis_left": "a5a4a032c274208a543f2d553d061f7390542544703af1ac3100eb923b78d1f0",
+  "actual_signed_whole_basis_right": "c9922521f845310a0b2146ba3635416003aab6e9970b0fe67cd91ad93fa9f438",
+  "actual_signed_inbound_basis_sha256": "4b1c54e7e76ad13e67e0a7aa5d80751ff083133a2ff232048472e9597b9966a9",
+  "actual_signed_inbound_cut_proof_sha256": "e5a239a1a87671b72d283fd6b852796c9e7084aeac44ca775248105ac7558a23",
+  "actual_selected_master_edge_decoded_RGB_proof_rows_sha256": "1159b86d0ceb93aa363644b8710373bf4a58634f8ba51484dd02f10479175b43",
+  "actual_exact_edge_ordinals": [
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "actual_direct_edge_all_exact": true,
+  "alternate_GH_scene1_not_selected_or_mixed": true,
+  "actual_no_new_rerender_or_production_approval": true
+}

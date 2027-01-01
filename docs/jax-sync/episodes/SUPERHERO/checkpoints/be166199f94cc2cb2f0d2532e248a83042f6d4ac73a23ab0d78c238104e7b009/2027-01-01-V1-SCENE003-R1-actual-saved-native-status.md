@@ -1,0 +1,5 @@
+# SUPERHERO actual source candidate R1 saved — 2027-01-01 UTC
+
+Current V1 third semantic scene source-native candidate successfully saved after actual current 144 source timeline physical, source-owner hand/contact and current camera containment guard all passed; actual original 16 fixed native rigs matched. Actual save process exited 0 at 03:05:14 UTC. Prior immutable officially approved V1 scenes and current genuine START remain unchanged. The initial save-only run reached actual physical evaluation but failed proof serialization because of a source manifest key; its error is retained. The corrected author changed the authenticated source-hash key lookup and fail-fast logging only, with no native geometry, pose or camera changes. Current clean-reopen actual source anchors queued, not yet reviewed; not official scene approval. 
+
+Separate V2 current uniform 180-frame silent diagnostic has 76 actual current native/runtime frames verified and privately preserved; previous design/cross-provider pixels not reused. Full source/whole silent viewer diagnostic pending. No source, native, rig, frames or private records are included in this ordinary status.
