@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "scope": "ACTUAL ORIGINAL CAMERA SCENE DIAGNOSTIC ONLY; no V1.1 lock or full stock approval",
+  "native_sha256": "85b5db7d1cc36b73b1a06b237181f2348e7acf6091918a086a1f693cc04315b9",
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "output_ordinal": 626,
+  "blender_frame": 627,
+  "source_ordinal": 1252,
+  "source_pts": 320512,
+  "time_base": "1/15360",
+  "run_id": 53175104671,
+  "job_id": 164665819923,
+  "admission_sha256": "345770b089a07179ae9d45a03a8ecea73dcf0532946f03172c098cd1b1f28d12",
+  "camera_state": {
+    "scene": "JFCH01 S03 | Mehr H\u00e4user als der Weihnachtsmann",
+    "frame": 627,
+    "camera": "S03_CAM04_dog_bed_to_door",
+    "position": [
+      5.400000095367432,
+      -3.1500000953674316,
+      3.1500000953674316
+    ],
+    "forward": [
+      0.04601653665304184,
+      0.8743144273757935,
+      -0.48317351937294006
+    ],
+    "up": [
+      0.025395024567842484,
+      0.4825056791305542,
+      0.8755245804786682
+    ],
+    "lens": 44.0,
+    "camera_type": "PERSP",
+    "engine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "resolution_percentage": 100,
+    "scene_object_count": 635
+  },
+  "render_lifecycle": [
+    {
+      "event": "render_pre",
+      "state": {
+        "scene": "JFCH01 S03 | Mehr H\u00e4user als der Weihnachtsmann",
+        "frame": 627,
+        "camera": "S03_CAM04_dog_bed_to_door",
+        "position": [
+          5.400000095367432,
+          -3.1500000953674316,
+          3.1500000953674316
+        ],
+        "forward": [
+          0.04601653665304184,
+          0.8743144273757935,
+          -0.48317351937294006
+        ],
+        "up": [
+          0.025395024567842484,
+          0.4825056791305542,
+          0.8755245804786682
+        ],
+        "lens": 44.0,
+        "camera_type": "PERSP",
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 635
+      }
+    },
+    {
+      "event": "render_post",
+      "state": {
+        "scene": "JFCH01 S03 | Mehr H\u00e4user als der Weihnachtsmann",
+        "frame": 627,
+        "camera": "S03_CAM04_dog_bed_to_door",
+        "position": [
+          5.400000095367432,
+          -3.1500000953674316,
+          3.1500000953674316
+        ],
+        "forward": [
+          0.04601653665304184,
+          0.8743144273757935,
+          -0.48317351937294006
+        ],
+        "up": [
+          0.025395024567842484,
+          0.4825056791305542,
+          0.8755245804786682
+        ],
+        "lens": 44.0,
+        "camera_type": "PERSP",
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 635
+      }
+    }
+  ],
+  "camera_and_scene_same_before_after": true,
+  "rendered_frames": 1,
+  "actual_png_sha256": "0e5c002746561a489cffa8aef64418c20c084025158f2b6786ee575e7230eb13",
+  "actual_png_bytes": 2304641,
+  "file": "n626.png"
+}
