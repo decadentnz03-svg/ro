@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "purpose": "scene_representative_diagnostic_only_no_v11_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep01-r17c-diagnostic",
+  "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+  "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
+  "spec_sha256": "7e7ab181a639d5c97fda876708278e210dc03771d74030f1d9d56ad352030021",
+  "contract_sha256": "8450ad458c401782022dcbdd174de42081b17181821fe8e9389115d49b8381df",
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "source_clock_sha256": "dec159e250745d85e8564a914dd0fcbdd94d688767558ba9245dba7302ddfbd6",
+  "donor_snapshot_sha256": "6100a86bebc23e965599b33d32359ee0fe6ab8b9a6041a885ce66d55e306bd69",
+  "output_ordinal": 38,
+  "blender_frame": 39,
+  "source_ordinal": 76,
+  "source_pts": 19456,
+  "time_base": "1/15360",
+  "render_only_one_png": true,
+  "review_live_external_dependencies": [],
+  "expected_original_camera": "S01 / Das erste Päckli",
+  "prior_full_stock_native_evidence_sha256": "54b7dc8d82728d978b8ae6366d3f061044919e87497527a07e5681ececdcc0d1",
+  "prior_actual_provider_evidence_sha256": {
+    "authenticated-gh-53150403399-derived-n38-stock.json": "3035e5a861931bdbf7f851bdafa29f5652b86d7e652ba83d12417feb2c79ca4b",
+    "authenticated-gh-53150403399-n38-extraction-proof.json": "ef4b5fb6d6121a069988b9b3c090ead6bd46bcf950ea77dd9dbf605964740a91",
+    "authenticated-gh-53150403399-prepare-result.json": "892b01c5040d3723f0576791f456cc2041d2090a477c76bfc30148062cf31528",
+    "authenticated-gh-53150403399-runtime.json": "dc8791ecfb426060caa164394b2b5494de5c8162e037d10a9fe6a96bf9c22126",
+    "authenticated-gh-53150403399-shard-jobs.json": "3c83a43f076b33a14a2039c4f24b7010835dc06d8d19502f3d88ddd538a6f0b7",
+    "authenticated-gh-53150403399-terminal-readback.json": "c1a88106d80a9c9cdfe53710fd7b87e76daebe3123d31e6b8df6d9b8eaa7a31e"
+  },
+  "tool_sha256": {
+    "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8",
+    "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
+    "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
+    "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
+    "scene_diagnostic_admission.py": "5d7e498a4d61da891bd0b3a949a2d9b4f80b34ed2f282a1508dd8a1a546922cc",
+    "scene_diagnostic_blender.py": "5ecab7761f421de53163c177d1aa97bd61e6a461bc2ee69af16c1ce2d23735df",
+    "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+    "style_guard.py": "212d15beabe04e2adb767ec96140e8b3ba9ee1a400bc77e9add8eab22d36e2f6",
+    "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
+  },
+  "owner_scope": "Kay 21:20 revised one representative standalone actual source/native image review; n38 equivalent source f76, original camera, owner approved prior characters. Main actions precise; noncritical situation clear, no perfection loops. Producer source-left/render-right graphics/lighting/layout and key interactions, QA and Kay in parallel. Prior actual full stock 271 numerical pass, independent physical candidate adjudication remains pending. Review-only no stock v1 init/lock or scene video. Root only publish and one standard GH runner."
+}
