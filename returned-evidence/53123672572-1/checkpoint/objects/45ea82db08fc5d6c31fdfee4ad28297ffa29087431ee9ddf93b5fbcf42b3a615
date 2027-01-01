@@ -1,0 +1,974 @@
+{
+  "schema": 1,
+  "style": "stylized_3d_roblox_cartoon",
+  "duration_policy": "source_clock_unchanged",
+  "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+  "source_clock_sha256": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032",
+  "story_sha256": "2f24a5e061a45d0d8d6ca3c768bf04a77e690c0397c919811b8423e0f4d937b1",
+  "donor_snapshot_sha256": "9888defdad90246001c5e60784dc6d4f2010843c4de870f3e32fa7d780c53bce",
+  "source_roles": {
+    "fam.narrator": {
+      "source_actor_id": "source/fam.narrator",
+      "role": "Redhead exact family donor; not historic TCH-REDHEAD shirt/face unless actual donor matches approved newer image",
+      "location": "Home green platform, move to purple, return for the closing game screen.",
+      "family_role": "older_black_hair_son",
+      "story_lead": true,
+      "whole_source_role_rationale": "Redhead exact family donor; not historic TCH-REDHEAD shirt/face unless actual donor matches approved newer image Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "fam.father": {
+      "source_actor_id": "source/fam.father",
+      "role": "muscular canonical + outfit and exact rig verification",
+      "location": "Home green platform, move to purple, return for the closing game screen.",
+      "family_role": "muscular_dad",
+      "story_lead": false,
+      "whole_source_role_rationale": "muscular canonical + outfit and exact rig verification Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "fam.mother": {
+      "source_actor_id": "source/fam.mother",
+      "role": "SL.CH.MOM_REAL candidate, NOT transformed or Grandma",
+      "location": "Home green platform, move to purple, return for the closing game screen.",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "SL.CH.MOM_REAL candidate, NOT transformed or Grandma Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "fam.grandmother": {
+      "source_actor_id": "source/fam.grandmother",
+      "role": "separate grey roll hairstyle, glasses/kimono-knit; new source-grounded asset on permitted original rigid system unless matching known donor",
+      "location": "Home green platform, move to purple, return for the closing game screen.",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "separate grey roll hairstyle, glasses/kimono-knit; new source-grounded asset on permitted original rigid system unless matching known donor Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "blue.blond": {
+      "source_actor_id": "source/blue.blond",
+      "role": "right-side actor in red destruction and blue teammate at blue bed",
+      "location": "Source floating team platform: blue. Blue-blond alone visits the red platform in its example.",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "right-side actor in red destruction and blue teammate at blue bed Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "blue.long-dark": {
+      "source_actor_id": "source/blue.long-dark",
+      "role": "reaction/guard; blue team",
+      "location": "Source floating team platform: blue",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "reaction/guard; blue team Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "yellow.dark-short": {
+      "source_actor_id": "source/yellow.dark-short",
+      "role": "yellow winning example; team member at yellow bed",
+      "location": "Source floating team platform: yellow",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "yellow winning example; team member at yellow bed Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "yellow.rust-hair": {
+      "source_actor_id": "source/yellow.rust-hair",
+      "role": "visible on right of initial yellow bed; at head of yellow bed during Dad landing",
+      "location": "Source floating team platform: yellow",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "visible on right of initial yellow bed; at head of yellow bed during Dad landing Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "red.blond-long": {
+      "source_actor_id": "source/red.blond-long",
+      "role": "left foreground at red bed; vanishes on defeat",
+      "location": "Source floating team platform: red",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "left foreground at red bed; vanishes on defeat Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "red.rust-hair": {
+      "source_actor_id": "source/red.rust-hair",
+      "role": "rear red uniform; recoils then vanishes; not yellow member despite hair similarity",
+      "location": "Source floating team platform: red",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "rear red uniform; recoils then vanishes; not yellow member despite hair similarity Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "purple.blond-leader": {
+      "source_actor_id": "source/purple.blond-leader",
+      "role": "headset, dances on intact stone",
+      "location": "Source floating team platform: purple",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "headset, dances on intact stone Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "purple.short-dark": {
+      "source_actor_id": "source/purple.short-dark",
+      "role": "headset, near left of stone in overhead Mom sequence",
+      "location": "Source floating team platform: purple",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "headset, near left of stone in overhead Mom sequence Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    },
+    "purple.long-brown": {
+      "source_actor_id": "source/purple.long-brown",
+      "role": "headset near other stone edge",
+      "location": "Source floating team platform: purple",
+      "family_role": "other",
+      "story_lead": false,
+      "whole_source_role_rationale": "headset near other stone edge Source picture/shot evidence and exclusion of younger brother in source-role dossier.",
+      "role_evidence": {
+        "path": "source-roles-evidence.json",
+        "sha256": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23"
+      }
+    }
+  },
+  "targets": {
+    "Redhead": {
+      "donor_id": "canonical shared Redhead",
+      "donor_source_actor_id": null,
+      "family_role": "redhead_older_main",
+      "canonical_actor_id": "Redhead",
+      "story_assignment": "lead",
+      "identity_overrides": {},
+      "wardrobe": "preserve",
+      "outfit_intent": "Keep native approved red/black jacket, black shirt, star, jeans, original red hair, face and native scale.",
+      "outfit_elements": {
+        "outer": "red_black_streetwear_jacket",
+        "inner": "black_shirt",
+        "necklace": "star",
+        "pants": "jeans"
+      },
+      "outfit_witness_pending": "Independent GH three-view + paired source witness still required. Technical-only Redhead donor verification is distinct.",
+      "outfit_witness": {
+        "path": "redhead-outfit-witness.json",
+        "sha256": "61033ab0c7341a055375d4d246b84843396d198da4eee361e0d286560977f722"
+      }
+    },
+    "DAD_TANK": {
+      "donor_id": "Father: genuine Family-pinned assets/cast/Dad-V4.blend SHA 62d363bd11a9ce364422d9e2ad0037ac485710b99201294994c72134c6aba557",
+      "donor_source_actor_id": "source/fam.father",
+      "family_role": "muscular_dad",
+      "canonical_actor_id": "DAD_TANK",
+      "story_assignment": "muscular canonical + outfit and exact rig verification",
+      "identity_overrides": {},
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve source candidate Dad-V4 original cocoa sculpted torso, Honey skin, midnight trousers, authentic Pal Hair: no tint or borrowed SL.CH.DAD_TANK look. Same muscular father role."
+    },
+    "MOM_REAL": {
+      "donor_id": "SL.CH.MOM_REAL genuine original-pinned base actor constructor (32 actor-only objects); independent face59 and mint wardrobe exact.",
+      "donor_source_actor_id": "source/fam.mother",
+      "family_role": "other",
+      "canonical_actor_id": "MOM_REAL",
+      "story_assignment": "SL.CH.MOM_REAL candidate, NOT transformed or Grandma",
+      "identity_overrides": {},
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve authentic Mom base pale hair, mint knit, white collar, pale legs; no unrelated optional blue sunglasses."
+    },
+    "fam.grandmother": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor fam.grandmother",
+      "donor_source_actor_id": "source/fam.grandmother",
+      "family_role": "other",
+      "canonical_actor_id": "fam.grandmother",
+      "story_assignment": "separate grey roll hairstyle, glasses/kimono-knit; new source-grounded asset on permitted original rigid system unless matching known donor",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "blue.blond": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor blue.blond",
+      "donor_source_actor_id": "source/blue.blond",
+      "family_role": "other",
+      "canonical_actor_id": "blue.blond",
+      "story_assignment": "right-side actor in red destruction and blue teammate at blue bed",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "blue.long-dark": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor blue.long-dark",
+      "donor_source_actor_id": "source/blue.long-dark",
+      "family_role": "other",
+      "canonical_actor_id": "blue.long-dark",
+      "story_assignment": "reaction/guard; blue team",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "yellow.dark-short": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor yellow.dark-short",
+      "donor_source_actor_id": "source/yellow.dark-short",
+      "family_role": "other",
+      "canonical_actor_id": "yellow.dark-short",
+      "story_assignment": "yellow winning example; team member at yellow bed",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "yellow.rust-hair": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor yellow.rust-hair",
+      "donor_source_actor_id": "source/yellow.rust-hair",
+      "family_role": "other",
+      "canonical_actor_id": "yellow.rust-hair",
+      "story_assignment": "visible on right of initial yellow bed; at head of yellow bed during Dad landing",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "red.blond-long": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor red.blond-long",
+      "donor_source_actor_id": "source/red.blond-long",
+      "family_role": "other",
+      "canonical_actor_id": "red.blond-long",
+      "story_assignment": "left foreground at red bed; vanishes on defeat",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "red.rust-hair": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor red.rust-hair",
+      "donor_source_actor_id": "source/red.rust-hair",
+      "family_role": "other",
+      "canonical_actor_id": "red.rust-hair",
+      "story_assignment": "rear red uniform; recoils then vanishes; not yellow member despite hair similarity",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "purple.blond-leader": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor purple.blond-leader",
+      "donor_source_actor_id": "source/purple.blond-leader",
+      "family_role": "other",
+      "canonical_actor_id": "purple.blond-leader",
+      "story_assignment": "headset, dances on intact stone",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "purple.short-dark": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor purple.short-dark",
+      "donor_source_actor_id": "source/purple.short-dark",
+      "family_role": "other",
+      "canonical_actor_id": "purple.short-dark",
+      "story_assignment": "headset, near left of stone in overhead Mom sequence",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    },
+    "purple.long-brown": {
+      "donor_id": "EP02 original role-neutral pre-costume independent actor purple.long-brown",
+      "donor_source_actor_id": "source/purple.long-brown",
+      "family_role": "other",
+      "canonical_actor_id": "purple.long-brown",
+      "story_assignment": "headset near other stone edge",
+      "identity_overrides": {},
+      "wardrobe": "new_design",
+      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+    }
+  },
+  "mapping": {
+    "fam.narrator": {
+      "actor": "Redhead",
+      "change_intent": "canonical_family_recast",
+      "why": "Owner-mandated Jax cast as source older-brother narrator, first-person source story intact."
+    },
+    "fam.father": {
+      "actor": "DAD_TANK",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "fam.mother": {
+      "actor": "MOM_REAL",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "fam.grandmother": {
+      "actor": "fam.grandmother",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "blue.blond": {
+      "actor": "blue.blond",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "blue.long-dark": {
+      "actor": "blue.long-dark",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "yellow.dark-short": {
+      "actor": "yellow.dark-short",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "yellow.rust-hair": {
+      "actor": "yellow.rust-hair",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "red.blond-long": {
+      "actor": "red.blond-long",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "red.rust-hair": {
+      "actor": "red.rust-hair",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "purple.blond-leader": {
+      "actor": "purple.blond-leader",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "purple.short-dark": {
+      "actor": "purple.short-dark",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    },
+    "purple.long-brown": {
+      "actor": "purple.long-brown",
+      "change_intent": "retain_role",
+      "why": "Keep the same individual causal role; not a disguised imported school actor."
+    }
+  },
+  "role_anchors": [
+    {
+      "role": "fam.narrator",
+      "scene": "sky01",
+      "output_ordinal": 8,
+      "part_id": "Redhead | Head",
+      "expected_world_xyz": [
+        7.3694,
+        -6.7361,
+        3.915
+      ],
+      "tolerance": 0.015,
+      "why": "The family narrator is on the established green home island while explaining the sky arena."
+    }
+  ],
+  "beats": [
+    {
+      "source_ordinals": [
+        0,
+        52
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "Unusual household game takes place on floating turf.",
+      "intent": "Establish a narrator alone over the void. The playing field, not a real home.",
+      "prop_ids": [
+        "bed.green"
+      ]
+    },
+    {
+      "source_ordinals": [
+        53,
+        114
+      ],
+      "roles": [
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "event": "A pair in blue flanks their home bed.",
+      "intent": "Defend a bed. Color/bed custody is clear before defeat.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        115,
+        188
+      ],
+      "roles": [
+        "yellow.dark-short",
+        "yellow.rust-hair"
+      ],
+      "event": "Yellow bedding matches two yellow players.",
+      "intent": "Give the next island its own bed. Readable second opponent and a contrast.",
+      "prop_ids": [
+        "bed.yellow"
+      ]
+    },
+    {
+      "source_ordinals": [
+        189,
+        272
+      ],
+      "roles": [
+        "red.blond-long",
+        "red.rust-hair",
+        "blue.blond"
+      ],
+      "event": "Blond blue visitor attacks red bed; red pair reacts and vanishes.",
+      "intent": "Try to survive by guarding red. Someone else breaks your bed, you are out.",
+      "prop_ids": [
+        "bed.red"
+      ]
+    },
+    {
+      "source_ordinals": [
+        273,
+        338
+      ],
+      "roles": [
+        "yellow.dark-short"
+      ],
+      "event": "Yellow teammate celebrates at his own surviving bed.",
+      "intent": "Remain in the match. The mirror rule (keep it and win).",
+      "prop_ids": [
+        "bed.yellow"
+      ]
+    },
+    {
+      "source_ordinals": [
+        339,
+        395
+      ],
+      "roles": [
+        "fam.father",
+        "fam.grandmother",
+        "fam.narrator"
+      ],
+      "event": "Dad, Grandma and the narrator form one green team.",
+      "intent": "Defend our green bed. Dad and Jax can leave Grandma behind.",
+      "prop_ids": [
+        "bed.green"
+      ]
+    },
+    {
+      "source_ordinals": [
+        396,
+        455
+      ],
+      "roles": [
+        "fam.grandmother"
+      ],
+      "event": "Grandma is knitting; bed and needles remain visible.",
+      "intent": "Deter challengers. Rivals are afraid without her attacking anybody.",
+      "prop_ids": [
+        "bed.green",
+        "knitting",
+        "knitting-needle-left",
+        "knitting-needle-right"
+      ]
+    },
+    {
+      "source_ordinals": [
+        456,
+        521
+      ],
+      "roles": [
+        "fam.grandmother"
+      ],
+      "event": "Grandma settles at the green bed.",
+      "intent": "Guard rather than pursue. Home stays protected.",
+      "prop_ids": [
+        "bed.green",
+        "knitting",
+        "knitting-needle-left",
+        "knitting-needle-right"
+      ]
+    },
+    {
+      "source_ordinals": [
+        522,
+        559
+      ],
+      "roles": [
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "event": "Blue homeside players recoil, arms lift.",
+      "intent": "Evaluate approaching Grandma. No one goes near her.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        560,
+        645
+      ],
+      "roles": [
+        "fam.father",
+        "fam.narrator"
+      ],
+      "event": "Jax starts one green block by the void; Dad does not wait.",
+      "intent": "Get across. Bridge is unfinished.",
+      "prop_ids": [
+        "incomplete-green-bridge"
+      ]
+    },
+    {
+      "source_ordinals": [
+        646,
+        663
+      ],
+      "roles": [
+        "fam.father",
+        "fam.narrator"
+      ],
+      "event": "Dad takes off from the ledge.",
+      "intent": "Skip building. Flight is a choice, not teleportation.",
+      "prop_ids": [
+        "incomplete-green-bridge"
+      ]
+    },
+    {
+      "source_ordinals": [
+        664,
+        718
+      ],
+      "roles": [
+        "fam.father",
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "event": "Dad flies across the gap.",
+      "intent": "Reach the opponents. Blue bed lies at the destination.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        719,
+        794
+      ],
+      "roles": [
+        "fam.father",
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "event": "He sits his weight on the blue bed.",
+      "intent": "Break an ordinary bed. It buckles, blue players register the loss.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        795,
+        838
+      ],
+      "roles": [
+        "fam.father"
+      ],
+      "event": "Dad springs off, leaving blue.",
+      "intent": "Continue streak. The pattern escalates.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        839,
+        868
+      ],
+      "roles": [
+        "fam.father",
+        "yellow.rust-hair",
+        "yellow.dark-short"
+      ],
+      "event": "Yellow pair sees the same landing break their bed.",
+      "intent": "Repeat at the next island. Repetition establishes expectation.",
+      "prop_ids": [
+        "bed.yellow"
+      ]
+    },
+    {
+      "source_ordinals": [
+        869,
+        967
+      ],
+      "roles": [
+        "fam.father"
+      ],
+      "event": "Dad arcs toward the next island over clouds.",
+      "intent": "Find what remains. All ordinary beds lose; purple is the exception.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        968,
+        1065
+      ],
+      "roles": [
+        "fam.father",
+        "fam.narrator",
+        "purple.short-dark",
+        "purple.long-brown",
+        "purple.blond-leader"
+      ],
+      "event": "Three purple players display it, surrounded in team gear.",
+      "intent": "Protect the last bed. An ordinary bed tactic cannot be assumed.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1066,
+        1136
+      ],
+      "roles": [
+        "purple.blond-leader"
+      ],
+      "event": "Close shows dark stone panels, already containing a seam.",
+      "intent": "Understand stronger object. Seam is not a break.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1137,
+        1201
+      ],
+      "roles": [
+        "purple.short-dark",
+        "purple.long-brown"
+      ],
+      "event": "Purple gamer taps/strikes corner, small game glints.",
+      "intent": "Try strength against stone. Bed stays in one position.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1202,
+        1244
+      ],
+      "roles": [
+        "fam.father",
+        "purple.long-brown"
+      ],
+      "event": "Dad swings a genuine arm toward stone.",
+      "intent": "Use force. No displacement after impact.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1245,
+        1299
+      ],
+      "roles": [
+        "fam.father",
+        "purple.blond-leader"
+      ],
+      "event": "Dad leaps then lands with both feet.",
+      "intent": "Try mass instead. Stone still holds.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1300,
+        1394
+      ],
+      "roles": [
+        "purple.blond-leader"
+      ],
+      "event": "Blond headset leader dances on stone.",
+      "intent": "Celebrate prematurely. Confidence draws Jax’s barb.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1395,
+        1431
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "Jax addresses the leader.",
+      "intent": "Call out boast. The only pro on this team is the bed.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1432,
+        1520
+      ],
+      "roles": [
+        "fam.father",
+        "purple.blond-leader",
+        "fam.narrator"
+      ],
+      "event": "Reverse returns to the leader and intact stone.",
+      "intent": "Show the addressee. Joke lands; nobody has won.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1521,
+        1580
+      ],
+      "roles": [
+        "fam.mother"
+      ],
+      "event": "Mother calls; she is not the elderly guard.",
+      "intent": "Call everyone to dinner. Nobody answers, so she comes herself.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1581,
+        1673
+      ],
+      "roles": [
+        "fam.father",
+        "fam.mother",
+        "fam.narrator",
+        "purple.blond-leader"
+      ],
+      "event": "Mother enters at the purple island; Dad is in line of travel.",
+      "intent": "Fetch absent family. Slipper introduced before release.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1674,
+        1728
+      ],
+      "roles": [
+        "fam.mother"
+      ],
+      "event": "Mom raises and throws her white/blue slipper at him.",
+      "intent": "Get Dad’s attention. She is not targeting the bed.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1729,
+        1829
+      ],
+      "roles": [
+        "fam.father",
+        "fam.mother",
+        "purple.short-dark",
+        "purple.blond-leader",
+        "fam.narrator"
+      ],
+      "event": "Dad ducks; slipper passes him and accidentally strikes stone.",
+      "intent": "Avoid slipper. No person is struck.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1830,
+        1904
+      ],
+      "roles": [
+        "fam.father",
+        "fam.mother",
+        "purple.short-dark",
+        "purple.blond-leader",
+        "fam.narrator"
+      ],
+      "event": "After the drop, halves shift apart; rivals react.",
+      "intent": "Resolve matchup. Actual separation, not the preexisting groove, wins the game.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1905,
+        2003
+      ],
+      "roles": [
+        "fam.father",
+        "fam.narrator",
+        "fam.grandmother",
+        "fam.mother"
+      ],
+      "event": "Family looks toward SKY BEDS loading display.",
+      "intent": "Read consequence next day. New day, new rule.",
+      "prop_ids": [
+        "bed.green",
+        "game-rule-screen"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2004,
+        2043
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "Loading bar and NEW RULE headline appear.",
+      "intent": "Set up prohibition. Do not reveal the rule early.",
+      "prop_ids": [
+        "game-rule-screen"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2044,
+        2085
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "NO SLIPPERS and a crossed-out sandal appear.",
+      "intent": "Reveal payoff. Earlier accidental weapon-of-comedy becomes a ban.",
+      "prop_ids": [
+        "game-rule-screen"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2086,
+        2155
+      ],
+      "roles": [
+        "fam.narrator",
+        "fam.mother",
+        "fam.grandmother"
+      ],
+      "event": "Jax addresses the viewer; Mom calmly holds slipper behind him.",
+      "intent": "Invite viewer participation. Comment if your mother would win.",
+      "prop_ids": [
+        "bed.green",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2156,
+        2225
+      ],
+      "roles": [
+        "fam.narrator",
+        "fam.mother",
+        "fam.grandmother"
+      ],
+      "event": "Slightly wider portrait and second pose follow.",
+      "intent": "Hold invitation. Clear release of tension.",
+      "prop_ids": [
+        "bed.green",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2226,
+        2237
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "Bright warm six-frame cutaway.",
+      "intent": "Finish on the original edit rhythm. No additional subplot/time; music tail remains separately documented.",
+      "prop_ids": []
+    }
+  ],
+  "project": {
+    "id": "jax_family",
+    "branch": "jax-family",
+    "commit": "b4cb036572b96b840bb7bb04b553ddd0688717d7",
+    "lifecycle": "new",
+    "canonical_donor_evidence": {
+      "path": "canonical-donor-evidence.json",
+      "sha256": "896c24e80791dc1ef2e1ea93cb8f1951fcbe27f4d16d300b7bd00515e6bb7116"
+    }
+  },
+  "language_policy": {
+    "mode": "jax_family_3_de_ch_20270101",
+    "episode_id": "JFCH02",
+    "owner_prompt_sha256": "bffc9e349fcdb01bbf6ef88c6a7c940181afd33a4b2eee4eb785a1b271b63a5a",
+    "script": "de-CH",
+    "subtitle": "de-CH",
+    "voice": "de-CH",
+    "source_locator_sha256": "9299a00487275faf7c9e2b057b351466a4b12ec396bc4c76fc3e4d25f99eb00a"
+  },
+  "dialogue_script": {
+    "path": "sprechertext.de-CH.txt",
+    "sha256": "1c70004d5da6f3a80061d4f982a24e09b130cd49a3d8c924888634de610a2c02"
+  },
+  "script_language_review": "Schweizer Standarddeutsch; eigener Text mit ss und Schweizer Anführungszeichen. Schrift gegen die Handlung geprüft; unabhängiges Hörurteil, Tempo und Betonung noch offen.",
+  "admission_state": "C04 reopened V1.1 after actual provider C03 offstage intersection visibility. Exact independent full13 donor unchanged. New actual full provider collection required; no pixels or lock.",
+  "audience_locale": "de-CH"
+}

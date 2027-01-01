@@ -1,0 +1,305 @@
+{
+  "files": {
+    "A5-actual-provider-ground-pairs.json": "b7025392b86528188caa5c86e1b5e6414dc0c35a34d28fabd8aaa6b5ba1e369b",
+    "A5-current-provider-physical.json": "30943a4f3b36ddd6fe0b7d452e1a1be31f359d248399b91d278750d91e98ce2c",
+    "C03-actual-preflight.json": "4a0b87606286079b5557155fa4a6c081f509166c6e8579d699d181b588340a9c",
+    "C04-actual-provider-stock-technical.json": "5c7dcb640225b07568b06f08f8dd9b43b9ec2474b405045a69b8291225fef1f6",
+    "C04-bed-assembly-evidence.json": "867aeed063a568cb5db32e715b38066dc0b8fcec7c038088bd8b6908af58ba0c",
+    "C04-current-occlusion.json": "49e8b9838a95a17fac2d8c8468aa12fd651ffb1dee78f920816ba13d07d27a44",
+    "C04-provider-candidate-dispositions.json": "cd09145bfb68d324b8c8fb23b2afe97816bfda1096db622145743e3f29ab7a9a",
+    "C04-targeted-provider-regressions.json": "3a84d585eeedb69cd6a4f383ecd5c02c88def837e87f7a6fc444c692ea7f6713",
+    "EP02_STORY_AND_QA.md": "0cc504d2609201760c90aff40af0ebeea198777c798bae2c7e9167c2db80c231",
+    "canonical-donor-evidence.json": "896c24e80791dc1ef2e1ea93cb8f1951fcbe27f4d16d300b7bd00515e6bb7116",
+    "episode-contract.json": "45ea82db08fc5d6c31fdfee4ad28297ffa29087431ee9ddf93b5fbcf42b3a615",
+    "face-frustum-rays.json": "154ae391cf557262b1788eebdb4b6ca8fce2c77a5735c8adfdfc4d600666abab",
+    "inventory.json": "fb4a60649d3abf902d4bc622bd92d0086fccac93b4771df85e49267af792e028",
+    "locked-story-draft.json": "2f24a5e061a45d0d8d6ca3c768bf04a77e690c0397c919811b8423e0f4d937b1",
+    "native-actual.json": "a78c0e76ca14b5a5850da394dc1f8ebde0bc457430093ae6ac1b809e3c4ca7fc",
+    "native.blend": "7365076cd65f7e9979998a5b1df15fc7496d82e46892497210fe6bd72e2b8db9",
+    "offstage-parking-authoring.json": "eafaa09328af4ff489f8aa490c3b22386e7f5d143b6fbb3c12918ba93b5cdeb5",
+    "physical-A5-root-signoff.json": "ff923f5ca1300e5f146e6a8051c51027433ca1e6162051ffbced89e8a73520e2",
+    "physical-assessment.json": "b81b69588d61a96d3f6a4a037d88a229551d6571d4163a30338c1ecd3e1ecc87",
+    "public-native-path-proof.json": "a1ee150c77c38fa9f139dac2815b1b13c8c07a56ead0a5dea1a07d81c44bc719",
+    "redhead-outfit-witness.json": "61033ab0c7341a055375d4d246b84843396d198da4eee361e0d286560977f722",
+    "scene-assets.json": "729047170bc286edc09f39dfcf68dbc3647dbc3f0219d9b6410921d74884f8c3",
+    "sky01-cinematic-draft.json": "cbc8e412ab65b859c669c90d3e747024793c9d46f2aae81255095e051f13afdf",
+    "sky01-cues.de-CH.json": "32afa9d7e8e246a45caef75f9233971f251b12adeb9e7fa2a01de3b35588bcae",
+    "source-camera-evidence.json": "006854dcc476f7e2e2f513d290cf3972eae67608b6694a97de6ad493c722206b",
+    "source-clock.json": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032",
+    "source-roles-evidence.json": "091ca3f9ca4f3d29a56646810c4c33e5373212bb24fd8420c38db60142fa4d23",
+    "spec.json": "d2cfa8f626dd7a45239fcd8b1afd1d4c99e1f8f994941a98948e7a0b61551ee0",
+    "sprechertext.de-CH.txt": "1c70004d5da6f3a80061d4f982a24e09b130cd49a3d8c924888634de610a2c02",
+    "upstream-13-donors.json": "9888defdad90246001c5e60784dc6d4f2010843c4de870f3e32fa7d780c53bce"
+  },
+  "schema": 1,
+  "scope": "exact raw attempt lineage; art/physical QA is separate",
+  "spec": {
+    "asset_ledger": "scene-assets.json",
+    "attempt": "C04",
+    "audience_locale": "de-CH",
+    "backend": "github-actions-ubuntu-cpu-cycles",
+    "blender_first_frame": 1,
+    "cinematic_plan": "sky01-cinematic-draft.json",
+    "dependencies": [
+      "A5-actual-provider-ground-pairs.json",
+      "A5-current-provider-physical.json",
+      "C03-actual-preflight.json",
+      "C04-actual-provider-stock-technical.json",
+      "C04-bed-assembly-evidence.json",
+      "C04-current-occlusion.json",
+      "C04-provider-candidate-dispositions.json",
+      "C04-targeted-provider-regressions.json",
+      "EP02_STORY_AND_QA.md",
+      "canonical-donor-evidence.json",
+      "episode-contract.json",
+      "face-frustum-rays.json",
+      "inventory.json",
+      "locked-story-draft.json",
+      "native-actual.json",
+      "offstage-parking-authoring.json",
+      "physical-A5-root-signoff.json",
+      "physical-assessment.json",
+      "public-native-path-proof.json",
+      "redhead-outfit-witness.json",
+      "scene-assets.json",
+      "sky01-cinematic-draft.json",
+      "sky01-cues.de-CH.json",
+      "source-camera-evidence.json",
+      "source-roles-evidence.json",
+      "sprechertext.de-CH.txt",
+      "upstream-13-donors.json"
+    ],
+    "donor_snapshot": "upstream-13-donors.json",
+    "engine": "CYCLES",
+    "episode": "JFCH02",
+    "execution_policy": "github_actions_only",
+    "inventory": "inventory.json",
+    "native_blend": "native.blend",
+    "native_cast_policy": "source_locked_scene_roster_v1",
+    "native_evidence": "native-actual.json",
+    "output_ordinals": [
+      0,
+      169
+    ],
+    "physical_review": "physical-assessment.json",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "scene": "sky01",
+    "scene_cue_sheet": {
+      "path": "sky01-cues.de-CH.json",
+      "sha256": "32afa9d7e8e246a45caef75f9233971f251b12adeb9e7fa2a01de3b35588bcae"
+    },
+    "schema": 1,
+    "source_clock": "source-clock.json",
+    "stage": "V1.1",
+    "story_lock": "locked-story-draft.json",
+    "style_contract": "episode-contract.json",
+    "workflow": "stylized_stages"
+  },
+  "style_state": {
+    "art_sha256": "7d9d055cfbbb9ebe1880a2e92e5b1959dc72d2c74a591524219581c6f6d92670",
+    "audio_policy": {
+      "delivery_language": "de-CH",
+      "dialogue_script_sha256": "1c70004d5da6f3a80061d4f982a24e09b130cd49a3d8c924888634de610a2c02",
+      "episode": "JFCH02",
+      "lifecycle": "new",
+      "mode": "jax_family_3_de_ch_20270101",
+      "project_id": "jax_family",
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "synthetic_fixture": false
+    },
+    "cinematic_report": {
+      "scene": "sky01",
+      "segments": [
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/green/home",
+          "mid_camera": {
+            "active": "CAM01_narrator",
+            "forward": [
+              0.461130381,
+              0.886789322,
+              -0.031037658
+            ],
+            "lens": 33.0,
+            "ortho_scale": 6.0,
+            "position": [
+              5.087585926,
+              -10.78292942,
+              2.57801199
+            ],
+            "type": "PERSP",
+            "up": [
+              0.014319286,
+              0.027537156,
+              0.999518156
+            ]
+          },
+          "range": [
+            0,
+            26
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+          "transition": "start",
+          "view_reuse_reason": "Introduce figure above void; tilt from feet/edge up toward face or ease back to reveal sky islands."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/blue",
+          "mid_camera": {
+            "active": "CAM02_blue-bed",
+            "forward": [
+              0.0,
+              0.985664427,
+              -0.168717384
+            ],
+            "lens": 20.416601181,
+            "ortho_scale": 6.0,
+            "position": [
+              28.630495071,
+              -8.521874428,
+              4.204208851
+            ],
+            "type": "PERSP",
+            "up": [
+              0.0,
+              0.168717384,
+              0.985664427
+            ]
+          },
+          "range": [
+            27,
+            57
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+          "transition": "cut",
+          "view_reuse_reason": "Blue pair brackets blue bed; pan/dolly to learn platform spacing."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/yellow",
+          "mid_camera": {
+            "active": "CAM03_yellow-bed",
+            "forward": [
+              -0.053976119,
+              0.96534133,
+              -0.255348235
+            ],
+            "lens": 17.803501129,
+            "ortho_scale": 6.0,
+            "position": [
+              49.276313782,
+              3.656784534,
+              2.984338045
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.014255285,
+              0.254950047,
+              0.966849148
+            ]
+          },
+          "range": [
+            58,
+            94
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+          "transition": "cut",
+          "view_reuse_reason": "Color-coded yellow bed and yellow team; no new rule."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/red",
+          "mid_camera": {
+            "active": "CAM04_rule-example",
+            "forward": [
+              -0.491108984,
+              0.840054989,
+              -0.230476618
+            ],
+            "lens": 20.58685112,
+            "ortho_scale": 6.0,
+            "position": [
+              -21.807514191,
+              12.860974312,
+              3.544608593
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.116320819,
+              0.198969707,
+              0.973077774
+            ]
+          },
+          "range": [
+            95,
+            136
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+          "transition": "cut",
+          "view_reuse_reason": "Blond blue opponent screen-right extends one arm; red pair sees splinters and is removed; red female blond near left and brown/orange-haired player at back, not three blues."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/yellow",
+          "mid_camera": {
+            "active": "CAM05_win-example",
+            "forward": [
+              -0.048524652,
+              0.995284557,
+              -0.083989024
+            ],
+            "lens": 35.0,
+            "ortho_scale": 6.0,
+            "position": [
+              49.237495422,
+              -0.670882821,
+              3.220000029
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.004089992,
+              0.083889365,
+              0.996466696
+            ]
+          },
+          "range": [
+            137,
+            169
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+          "transition": "cut",
+          "view_reuse_reason": "Dark-haired yellow-clad player front center; separate cheer/confetti beat on intact bed."
+        }
+      ]
+    },
+    "contract_sha256": "45ea82db08fc5d6c31fdfee4ad28297ffa29087431ee9ddf93b5fbcf42b3a615",
+    "fixed_sha256": "60798a09b041b59de9a9130980aa4568b4535aa37ec25100fa1f2fbbd406169d",
+    "snapshot_sha256": "a78c0e76ca14b5a5850da394dc1f8ebde0bc457430093ae6ac1b809e3c4ca7fc",
+    "stage": "V1.1"
+  },
+  "tools": {
+    "blender_binary": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+    "cinematic_guard": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
+    "family_policy": "5354dcb4e45346ae3c3a7c34567f0d0be4183f907a4737019fc323873952bb31",
+    "pillow_version": "11.0.0",
+    "pinned_receipt_helper": "933e741f5feb10d61487e78a9c530dfed336b6b1527895ab5807c6102145d4b7",
+    "python_tool": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+    "runner_policy": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
+    "style_collector": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+    "style_guard": "566b8b3ae8f7ca34035084d0c5de660b6f1924fa39fe3cc7f24d9cd78ee1d32e",
+    "worker": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8"
+  }
+}
