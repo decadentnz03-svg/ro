@@ -1,0 +1,75 @@
+{
+  "binding": {
+    "anchor": 8,
+    "core": [
+      [
+        8,
+        8
+      ],
+      [
+        42,
+        42
+      ],
+      [
+        77,
+        77
+      ],
+      [
+        105,
+        105
+      ],
+      [
+        132,
+        132
+      ],
+      [
+        151,
+        151
+      ]
+    ],
+    "fixture_test_only": false,
+    "job_evidence_sha256": "abb560e39193c3bc536a94f05b757aad7222596f129e141a1ac34b60d07b25a5",
+    "job_sha256": "4eea9c38b41cdcce642faeeb60c3e3a99b737920f6a8473dea36223d402a123c",
+    "plan_sha256": "e27a8ef5aa7221cd7e7ba520ff8b28800c64ccb489e1b3d5ddd80b377abcbd12",
+    "proof_sha256": "7b12fe4eb04f2fc141c151b9e55143cadaef7462f0b72cdda023c4f1dd335be8",
+    "run": {
+      "job_id": 164504418114,
+      "job_key": "witness-native-v11",
+      "repository": "decadentnz03-svg/ro",
+      "run_attempt": 1,
+      "run_id": 53123672572,
+      "runner_name": "GitHub Actions 1000000723",
+      "workflow_commit": "a2a38e55677d4fff5303bb7ecb8832e7fa3fe5c5"
+    },
+    "schema": 1,
+    "shard": "shard-01"
+  },
+  "frames": {
+    "105": {
+      "file_sha256": "3fb586fa8bd67c624275b38268e89f6430b4d24383f444748ac9391c2f90dc05",
+      "rgb_sha256": "1881523a826529c42055a7c4090c0e101258e9cccbca08daad63602219b8627e"
+    },
+    "132": {
+      "file_sha256": "9e0a5cc53b1b1a4b2d209eb35974346659c3be53b28be421067ee438d5c6bcbe",
+      "rgb_sha256": "6053c8b7a836cd02b6772b6d881c50ce5b646fb5adf3fc1de0a77786301b1ba6"
+    },
+    "151": {
+      "file_sha256": "625dbfbd9da2751a5c82d786145cff0ee5c180135467b45bb98f8d982ef95e27",
+      "rgb_sha256": "afb1eaa473ae2cdd9309da8adc0f123b8420b75f623d4d0496c8c8953fd3dade"
+    },
+    "42": {
+      "file_sha256": "7e226eb6921f50e8766ec0c9ef0ab9d55d153b5f8b5e5b8711b2ff2bea516fc4",
+      "rgb_sha256": "08bac45a70bd0a73a2950993d5cfe6dba50ca9cd5f571c4dbee7b7589c788c0c"
+    },
+    "77": {
+      "file_sha256": "78772d6ac6a4f9e8661340ccd8f731986a7ba075a646e783f13d42c6a43c6441",
+      "rgb_sha256": "cfdc15baccc52ec5149693813d7a4233c29c9c6b9954ae1c3e62a8d382eb6c0f"
+    },
+    "8": {
+      "file_sha256": "e3153a52236a4d198cb51a64833f0f2ac0560f57ce3438dcf03644c4f8ac9ba1",
+      "rgb_sha256": "df5095e2d1a2de16f9b3ee41b165dfed2b003f782abd9d3c804ba2737420bea2"
+    }
+  },
+  "schema": 1,
+  "status": "runner_output_pending_external_provider_verification"
+}
