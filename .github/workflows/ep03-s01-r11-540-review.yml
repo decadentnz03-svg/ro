@@ -39,7 +39,7 @@ jobs:
           cd "$RUNNER_TEMP"
           curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/$file"
           curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/blender-${BLENDER_VERSION}.sha256"
-          grep -E "^[0-9a-fA-F]{64} +\*${file//./\\.}$" "blender-${BLENDER_VERSION}.sha256" > exact-blender.sha256
+          grep -E "^[0-9a-fA-F]{64} +\*?${file//./\\.}$" "blender-${BLENDER_VERSION}.sha256" > exact-blender.sha256
           test "$(wc -l < exact-blender.sha256)" -eq 1
           sha256sum --check exact-blender.sha256
           tar -xJf "$file"
