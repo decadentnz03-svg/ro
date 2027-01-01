@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "purpose": "internal_review_only_speed_benchmark_no_stock_or_approval",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep03-s02-r7-540-speed-benchmark",
+  "native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
+  "spec_sha256": "1ea2ea466297311fbd45eb30b5d236e5fedc3c8786967b5da014a8efd2751490",
+  "inventory_sha256": "be94628ec438ecf44ee1ee720c1d2259dd56817c4cec08ffd37799694c04cec2",
+  "donor_snapshot_sha256": "3f0ff472986495df633a65656420a28f27025d9e6e6631b2d7fa8dfc350084fb",
+  "contract_sha256": "35affa9851cf4a0602aa9e13da4928d409a3d5b856d606b38892165108ab1d6f",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "output_ordinal": 244,
+  "source_ordinal": 488,
+  "source_pts": 124928,
+  "time_base": "1/15360",
+  "blender_frame": 105,
+  "native_resolution": [
+    1080,
+    1920
+  ],
+  "native_eevee_render_samples": 64,
+  "review_resolution": [
+    540,
+    960
+  ],
+  "review_eevee_render_samples": 16,
+  "render_only_one_png": true,
+  "review_live_external_dependencies": [],
+  "same_native_local_oneframe_sha256": "5a7dce74b4719c25827e66d9a3b86d7d30786e4634c9def9e5dba8f24d8f91e7",
+  "exact_current_tail_delta_sha256": "db9278f757aef28ab6648ec1952c8594b78f22e4626cb34b22a5afde719eff88",
+  "actual_approved_R6_receipt_sha256": "7113487c3f4637edb7a43ec597fb81971d8eb75e59d78cc40e31a63581cb068d",
+  "actual_approved_R6_image_sha256": "a612e5ba247767553c3ca4bb3189f848bb75ff97b23aca99cfe2c3fd7e95346a",
+  "tool_sha256": {
+    "benchmark_admission.py": "d9d0e174cc37cfa2346c2ca6357fb7aa037f80a3dc7b0594bc72906a567da24a",
+    "benchmark_blender.py": "fd5e509cb0c873a616e6a044a9caed888f27bad6a804028431aef03886ac43fd",
+    "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+    "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+    "style_guard.py": "a61d248583372b055fd85e7591e25467a0a71c49a63138448ea96820695144ad",
+    "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
+    "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
+    "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
+    "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8"
+  },
+  "scope": "Root-authorized internal one 540p review-only TAA16 speed benchmark, compare actual visual to downscaled prior approved same visible R6 n244. No production sample or native mutation, no user approval image; later full current R7 stock mandatory for preview."
+}
