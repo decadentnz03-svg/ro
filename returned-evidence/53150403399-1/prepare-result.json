@@ -1,0 +1,538 @@
+{
+  "checks": {
+    "active_roles": [
+      "Brother",
+      "DAD | R6",
+      "FR01.Grandma",
+      "FR01.Uncle",
+      "Mom",
+      "Redhead",
+      "TCH-PRINCIPAL"
+    ],
+    "actual_role_anchors": [
+      {
+        "actor": "Redhead",
+        "error": 4.895058548259412e-10,
+        "output_ordinal": 34,
+        "role": "lead",
+        "tolerance": 0.001
+      }
+    ],
+    "cinematic": {
+      "scene": "S01",
+      "segments": [
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "family-house",
+          "mid_camera": {
+            "active": "S01 / Die Türe",
+            "forward": [
+              0.125719547,
+              0.989358246,
+              -0.073245257
+            ],
+            "lens": 35.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -1.14245677,
+              -8.690638542,
+              3.015605211
+            ],
+            "type": "PERSP",
+            "up": [
+              0.009233164,
+              0.072660998,
+              0.997313976
+            ]
+          },
+          "range": [
+            0,
+            24
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "33dafe0d4f73089899d24307a7ae20db3a31335366cc7fc3f78adb72a44a46dc",
+          "transition": "start",
+          "view_reuse_reason": "Reverse and close cuts reflect source-based handoff chronology, not repeated dialogue-only cuts."
+        },
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "family-house",
+          "mid_camera": {
+            "active": "S01 / Das erste Päckli",
+            "forward": [
+              -0.548285007,
+              -0.754649639,
+              -0.360399127
+            ],
+            "lens": 28.0,
+            "ortho_scale": 6.0,
+            "position": [
+              3.069705009,
+              4.549489975,
+              4.433133125
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.211837202,
+              -0.291569084,
+              0.932798147
+            ]
+          },
+          "range": [
+            25,
+            50
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "d996e11a412683088344c9b9405dfd7e88f40a919514de5e9fcc5ef3b390370b",
+          "transition": "cut",
+          "view_reuse_reason": "Source exact repeated reverse lead-left/Grandma-right exchange intentionally echoes year after year; preserve gift-owner comic loop."
+        },
+        {
+          "actual_distinct_art_hits": 3,
+          "location_id": "family-house",
+          "mid_camera": {
+            "active": "S01 / Keiner mag ihn",
+            "forward": [
+              -0.03779912,
+              0.996816695,
+              -0.070198208
+            ],
+            "lens": 32.0,
+            "ortho_scale": 6.0,
+            "position": [
+              0.297732055,
+              -8.590190887,
+              3.145788193
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.002659995,
+              0.070147797,
+              0.997533143
+            ]
+          },
+          "range": [
+            51,
+            77
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "d996e11a412683088344c9b9405dfd7e88f40a919514de5e9fcc5ef3b390370b",
+          "transition": "cut",
+          "view_reuse_reason": "Reverse and close cuts reflect source-based handoff chronology, not repeated dialogue-only cuts."
+        },
+        {
+          "actual_distinct_art_hits": 3,
+          "location_id": "family-house",
+          "mid_camera": {
+            "active": "S01 / Mutter schiebt weiter",
+            "forward": [
+              0.0,
+              0.959628463,
+              -0.281270534
+            ],
+            "lens": 32.0,
+            "ortho_scale": 6.0,
+            "position": [
+              0.022283673,
+              -4.620940685,
+              4.436739922
+            ],
+            "type": "PERSP",
+            "up": [
+              0.0,
+              0.281270534,
+              0.959628463
+            ]
+          },
+          "range": [
+            78,
+            99
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "d996e11a412683088344c9b9405dfd7e88f40a919514de5e9fcc5ef3b390370b",
+          "transition": "cut",
+          "view_reuse_reason": "Reverse and close cuts reflect source-based handoff chronology, not repeated dialogue-only cuts."
+        },
+        {
+          "actual_distinct_art_hits": 3,
+          "location_id": "family-house",
+          "mid_camera": {
+            "active": "S01 / Der nächste Empfänger",
+            "forward": [
+              0.659010708,
+              -0.682425857,
+              -0.316227645
+            ],
+            "lens": 32.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -3.94722414,
+              4.808075428,
+              4.435278893
+            ],
+            "type": "PERSP",
+            "up": [
+              0.219670147,
+              -0.227475077,
+              0.948683381
+            ]
+          },
+          "range": [
+            100,
+            129
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "33dafe0d4f73089899d24307a7ae20db3a31335366cc7fc3f78adb72a44a46dc",
+          "transition": "cut",
+          "view_reuse_reason": "Reverse and close cuts reflect source-based handoff chronology, not repeated dialogue-only cuts."
+        },
+        {
+          "actual_distinct_art_hits": 5,
+          "location_id": "neighbor-snow-path",
+          "mid_camera": {
+            "active": "S01 / Der Heimweg",
+            "forward": [
+              -0.384115368,
+              0.862736762,
+              -0.328847408
+            ],
+            "lens": 36.0,
+            "ortho_scale": 6.0,
+            "position": [
+              2.392439365,
+              25.647521973,
+              4.382735252
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.133754313,
+              0.300417036,
+              0.944383085
+            ]
+          },
+          "range": [
+            130,
+            166
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "33dafe0d4f73089899d24307a7ae20db3a31335366cc7fc3f78adb72a44a46dc",
+          "transition": "cut",
+          "view_reuse_reason": "Reverse and close cuts reflect source-based handoff chronology, not repeated dialogue-only cuts."
+        },
+        {
+          "actual_distinct_art_hits": 5,
+          "location_id": "neighbor-snow-path",
+          "mid_camera": {
+            "active": "S01 / Zurück bei Oma",
+            "forward": [
+              0.443360895,
+              0.833840728,
+              -0.328847557
+            ],
+            "lens": 44.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -2.523699284,
+              25.732349396,
+              4.382735252
+            ],
+            "type": "PERSP",
+            "up": [
+              0.154384553,
+              0.290355116,
+              0.944383025
+            ]
+          },
+          "range": [
+            167,
+            187
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "33dafe0d4f73089899d24307a7ae20db3a31335366cc7fc3f78adb72a44a46dc",
+          "transition": "cut",
+          "view_reuse_reason": "Reverse and close cuts reflect source-based handoff chronology, not repeated dialogue-only cuts."
+        },
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "family-house",
+          "mid_camera": {
+            "active": "S01 / Wieder Weihnachten",
+            "forward": [
+              -0.548285007,
+              -0.754649639,
+              -0.360399127
+            ],
+            "lens": 28.0,
+            "ortho_scale": 6.0,
+            "position": [
+              3.069705009,
+              4.549489975,
+              4.433133125
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.211837202,
+              -0.291569084,
+              0.932798147
+            ]
+          },
+          "range": [
+            188,
+            213
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "d996e11a412683088344c9b9405dfd7e88f40a919514de5e9fcc5ef3b390370b",
+          "transition": "cut",
+          "view_reuse_reason": "Source exact repeated reverse lead-left/Grandma-right exchange intentionally echoes year after year; preserve gift-owner comic loop."
+        },
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "family-house",
+          "mid_camera": {
+            "active": "S01 / Unverkennbar",
+            "forward": [
+              0.363069862,
+              0.928281188,
+              -0.080463916
+            ],
+            "lens": 41.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -1.411782146,
+              -4.452286243,
+              3.371530294
+            ],
+            "type": "PERSP",
+            "up": [
+              0.029309064,
+              0.074936159,
+              0.996757627
+            ]
+          },
+          "range": [
+            214,
+            233
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "d996e11a412683088344c9b9405dfd7e88f40a919514de5e9fcc5ef3b390370b",
+          "transition": "cut",
+          "view_reuse_reason": "Reverse and close cuts reflect source-based handoff chronology, not repeated dialogue-only cuts."
+        },
+        {
+          "actual_distinct_art_hits": 3,
+          "location_id": "family-house",
+          "mid_camera": {
+            "active": "S01 / Damals vor meiner Geburt",
+            "forward": [
+              -0.399828911,
+              0.899595678,
+              -0.175683022
+            ],
+            "lens": 37.840000153,
+            "ortho_scale": 6.0,
+            "position": [
+              4.728120804,
+              -6.46312809,
+              4.390770912
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.077061526,
+              0.157999665,
+              0.984427571
+            ]
+          },
+          "range": [
+            234,
+            270
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Both separately authored physical house and snow path are present in same native scene at y offsets 0/30. Collector global art signature includes both; actual camera travels to separate geometry at source outdoor cut, not relabeling single set.",
+          "set_structure": "33dafe0d4f73089899d24307a7ae20db3a31335366cc7fc3f78adb72a44a46dc",
+          "transition": "cut",
+          "view_reuse_reason": "Narrative loop deliberately recurs in household transfer setups, preserving geography and gift timing."
+        }
+      ]
+    },
+    "status": "FULL actual merged stock numerical cinematic and role/identity/asset scopes; physical candidate adjudication and stock init still pending."
+  },
+  "frames": 271,
+  "global_numerical_gate_ok": true,
+  "native_evidence_sha256": "54b7dc8d82728d978b8ae6366d3f061044919e87497527a07e5681ececdcc0d1",
+  "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+  "rendered_frames": 0,
+  "scope": "actual stock native evidence six shards, exact whole-source scene numerical role/cinematic preflight; independent physical candidate decisions and full stock init not yet complete.",
+  "shards": [
+    {
+      "blender_first_frame": 1,
+      "collection_spec_sha256": "657a9d8de781531c2d90c2bec482ec7531d4fc94e382d4738b5d11a243dc6b58",
+      "frames": 45,
+      "full_spec_sha256": "7e7ab181a639d5c97fda876708278e210dc03771d74030f1d9d56ad352030021",
+      "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
+      "job_id": 164588068789,
+      "manifest_sha256": "7219ebb0e3f95900081ee1c22fee073a08e1ede5cf2d03ba13a064d635ac12ee",
+      "native_evidence_sha256": "67eb4e6ff19a3917d0715c6e17a96cd83a71bcbefdb31710e305827ce1a3963a",
+      "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+      "range": [
+        0,
+        44
+      ],
+      "rendered_frames": 0,
+      "return_commit": "3e96351ff5171e0704da7d6857f1f9a3f13f4862",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep01-stock-return-53150403399-1-00",
+      "runner_name": "GitHub Actions 1000000759",
+      "schema": 1,
+      "shard": "00",
+      "static_sha256": "aae99536b3fc8a21e70af14ace400f10706efd4d7c6d8c4e9e7380cbf4e35627",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164588068789,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 46,
+      "collection_spec_sha256": "484e39b4b09c4a966a2c61219fcc98fca993f645d9d44a3d667b0ecaffc5b24c",
+      "frames": 45,
+      "full_spec_sha256": "7e7ab181a639d5c97fda876708278e210dc03771d74030f1d9d56ad352030021",
+      "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
+      "job_id": 164588069209,
+      "manifest_sha256": "d0aa856ba6a9bf3ad9c8dc8bfa50d5a1d720fab5881a15505619410b68d6cfd7",
+      "native_evidence_sha256": "f28f1dc626455447e5da52f1345c26a73544c1bf609e0598e4315b03db4e473d",
+      "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+      "range": [
+        45,
+        89
+      ],
+      "rendered_frames": 0,
+      "return_commit": "d19b46a1b77a8334294451aeaa23f4ba58d61d6a",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep01-stock-return-53150403399-1-01",
+      "runner_name": "GitHub Actions 1000000764",
+      "schema": 1,
+      "shard": "01",
+      "static_sha256": "aae99536b3fc8a21e70af14ace400f10706efd4d7c6d8c4e9e7380cbf4e35627",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164588069209,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 91,
+      "collection_spec_sha256": "258ae13c412092249311e10d6842b446073eea44edf9aeb2cb3d2f43fc696bf6",
+      "frames": 45,
+      "full_spec_sha256": "7e7ab181a639d5c97fda876708278e210dc03771d74030f1d9d56ad352030021",
+      "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
+      "job_id": 164588069055,
+      "manifest_sha256": "2f13f2eaaaa72f04cdac114e3264027c0cbce9f7f8f8e67f30ca6e974492bb85",
+      "native_evidence_sha256": "c6dd082e9f53eef3ec5ff035f135b8f64d39417a8e28735cbf9a2c544f74de4a",
+      "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+      "range": [
+        90,
+        134
+      ],
+      "rendered_frames": 0,
+      "return_commit": "7d54757a9d157e8847cab18093caeebc8d463656",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep01-stock-return-53150403399-1-02",
+      "runner_name": "GitHub Actions 1000000760",
+      "schema": 1,
+      "shard": "02",
+      "static_sha256": "aae99536b3fc8a21e70af14ace400f10706efd4d7c6d8c4e9e7380cbf4e35627",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164588069055,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 136,
+      "collection_spec_sha256": "56b1f5c91a39fcfc7d4cb3f14f3ac871d5b7e00bcf44d9ab11460266813788df",
+      "frames": 45,
+      "full_spec_sha256": "7e7ab181a639d5c97fda876708278e210dc03771d74030f1d9d56ad352030021",
+      "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
+      "job_id": 164588069173,
+      "manifest_sha256": "8a850beb4e4760094753101b180dcc7980d8290512a7eb8c57ba4ee0583eee13",
+      "native_evidence_sha256": "95c829c687a17ca70e7724a512e3b809c64a1cee8e529f07503ecb113007280b",
+      "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+      "range": [
+        135,
+        179
+      ],
+      "rendered_frames": 0,
+      "return_commit": "0fe38edc48bf1ed396542cf38e68bc724d030cf4",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep01-stock-return-53150403399-1-03",
+      "runner_name": "GitHub Actions 1000000761",
+      "schema": 1,
+      "shard": "03",
+      "static_sha256": "aae99536b3fc8a21e70af14ace400f10706efd4d7c6d8c4e9e7380cbf4e35627",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164588069173,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 181,
+      "collection_spec_sha256": "97cf4112d11665d086ae433c9bac1d4a341577916a4f26208bc712b70b0a168f",
+      "frames": 45,
+      "full_spec_sha256": "7e7ab181a639d5c97fda876708278e210dc03771d74030f1d9d56ad352030021",
+      "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
+      "job_id": 164588069126,
+      "manifest_sha256": "ca345623cbce20449578de5119392b1a52e0424fe545ff3a45b495c68b3de4ee",
+      "native_evidence_sha256": "53ed2d314da43ddd665d2bb82e0c21633607ab946f28f7da76c693a9bd3f70b4",
+      "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+      "range": [
+        180,
+        224
+      ],
+      "rendered_frames": 0,
+      "return_commit": "23f4b5adeca539c11ad57fac9ef92c0c22438294",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep01-stock-return-53150403399-1-04",
+      "runner_name": "GitHub Actions 1000000763",
+      "schema": 1,
+      "shard": "04",
+      "static_sha256": "aae99536b3fc8a21e70af14ace400f10706efd4d7c6d8c4e9e7380cbf4e35627",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164588069126,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 226,
+      "collection_spec_sha256": "5c59dc7444866d6a54336c202c33b7dd6a218a5247dad98b23e76179f4ed38d9",
+      "frames": 46,
+      "full_spec_sha256": "7e7ab181a639d5c97fda876708278e210dc03771d74030f1d9d56ad352030021",
+      "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
+      "job_id": 164588069207,
+      "manifest_sha256": "596c612bdb56867abac0b2877beb73b0f6d9be6d079a6a9e4c80cc0296c0dba6",
+      "native_evidence_sha256": "8a8009200aa6eb13f12fdd977a8e24382d572ae20872ce775913484e352ab41f",
+      "native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
+      "range": [
+        225,
+        270
+      ],
+      "rendered_frames": 0,
+      "return_commit": "e4ee3e8c155d23df5742bfa90c92055cfc5cceb9",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep01-stock-return-53150403399-1-05",
+      "runner_name": "GitHub Actions 1000000762",
+      "schema": 1,
+      "shard": "05",
+      "static_sha256": "aae99536b3fc8a21e70af14ace400f10706efd4d7c6d8c4e9e7380cbf4e35627",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164588069207,
+      "terminal_status": "completed"
+    }
+  ]
+}
