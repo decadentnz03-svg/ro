@@ -1,0 +1,66 @@
+name: Jax Doorbell · 11 review stills
+on:
+  push:
+    branches: [review/jax-doorbell-11]
+permissions:
+  contents: read
+concurrency:
+  group: doorbell-review
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'decadentnz03-svg/ro'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 37
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      LP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          repository: 18032010thanh-stack/jaxstory
+          ref: 2ae611e48c945a2ec8ca9e4eaf038c248f755edd
+          path: project
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/studio/history/
+      - name: Install Blender and the Jax Studio cast dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends blender libegl1 libegl-mesa0 libgl1-mesa-dri
+          python3 -m venv .venv
+          .venv/bin/pip install --disable-pip-version-check -q -r project/studio/renderer.txt
+      - name: Fetch licensed 3D assets and HDRI
+        run: python3 doorbell/fetch_assets.py "$RUNNER_TEMP/doorbell-assets"
+      - name: Stage all eleven poses with approved AI1 rigs
+        working-directory: project/jax_donut
+        run: |
+          PYTHONPATH=../../doorbell:.:../studio:.. ../../.venv/bin/python ../../doorbell/export_cast.py "$RUNNER_TEMP/doorbell-cast"
+      - name: Render the eleven portrait stills
+        run: |
+          blender -b -t 4 --python-exit-code 1 --python doorbell/render.py --             "$RUNNER_TEMP/doorbell-assets" "$RUNNER_TEMP/doorbell-cast" "$GITHUB_WORKSPACE/doorbell-stills"
+      - name: Validate the image set
+        run: |
+          .venv/bin/python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          stills = sorted(Path('doorbell-stills').glob('*.png'))
+          assert len(stills) == 11
+          for index, path in enumerate(stills, 1):
+              with Image.open(path) as image:
+                  assert image.size == (1080, 1920) and path.name.startswith(f'{index:02d}_')
+                  image.verify()
+          PY
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: JAX-Doorbell-11-PNG
+          path: doorbell-stills/*.png
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
