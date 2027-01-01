@@ -1,0 +1,4562 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "ff268065dd00a6262cc4900ccc30e94b67172ba2c3e476036c20740b872c3c6e",
+  "plan_sha256": "dcc8d6a0fe8eb535956189b0dc528d0c5398443b2f135f62e7ecc2fc37608cee",
+  "shard": "02",
+  "source_range": [
+    90,
+    134
+  ],
+  "common_anchor_ordinal": 38,
+  "rendered_ordinals": [
+    38,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+  ],
+  "run_id": 53166482841,
+  "job_id": 164638578071,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "//_runner_only"
+  },
+  "temporary_resolution_percentage": 50,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 38,
+      "source_F": 76,
+      "source_pts": 19456,
+      "time_base": "1/15360",
+      "blender_frame": 39,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3499999940395355,
+        5.199999809265137,
+        3.4000000953674316
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -7.987076600102228e-08
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.05322424512633e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.479198932647705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000038.png",
+      "bytes": 570670,
+      "png_sha256": "4f1636a2c661704a893a243385c0ebb76aa88ccabbeb37b1cd174517702b81d1"
+    },
+    {
+      "n": 90,
+      "source_F": 180,
+      "source_pts": 46080,
+      "time_base": "1/15360",
+      "blender_frame": 91,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.616827964782715,
+        4.435534477233887
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          8.972220655323326e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.785158634185791
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000090.png",
+      "bytes": 561434,
+      "png_sha256": "511c61705673e2ec20d2c77549695543e4003653033a5d14bc0b3f8457a672e6"
+    },
+    {
+      "n": 91,
+      "source_F": 182,
+      "source_pts": 46592,
+      "time_base": "1/15360",
+      "blender_frame": 92,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.612715244293213,
+        4.434329032897949
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000091.png",
+      "bytes": 561078,
+      "png_sha256": "1949d3e08d3d33da39f6d1ef19738616327f0f46144780b1a425c177bd7f5e57"
+    },
+    {
+      "n": 92,
+      "source_F": 184,
+      "source_pts": 47104,
+      "time_base": "1/15360",
+      "blender_frame": 93,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.608602523803711,
+        4.433123588562012
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000092.png",
+      "bytes": 561653,
+      "png_sha256": "5cba999313a31a7644bd7fb55ffa7b2fa207d20d1daab3115e99cec920647c1f"
+    },
+    {
+      "n": 93,
+      "source_F": 186,
+      "source_pts": 47616,
+      "time_base": "1/15360",
+      "blender_frame": 94,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.604489803314209,
+        4.431918144226074
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000093.png",
+      "bytes": 562187,
+      "png_sha256": "796ff68c499872bfd1fea2a5c5a6d4b94fd4dfb884dd94e74acb0bea4e647c7b"
+    },
+    {
+      "n": 94,
+      "source_F": 188,
+      "source_pts": 48128,
+      "time_base": "1/15360",
+      "blender_frame": 95,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.600377082824707,
+        4.430712699890137
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000094.png",
+      "bytes": 562007,
+      "png_sha256": "1fa16158d4e30da40c7c101eba52fa6af0cad540dbd937b51c47ef6e1d361ac3"
+    },
+    {
+      "n": 95,
+      "source_F": 190,
+      "source_pts": 48640,
+      "time_base": "1/15360",
+      "blender_frame": 96,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.596264362335205,
+        4.429507255554199
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000095.png",
+      "bytes": 564243,
+      "png_sha256": "16c689b5d287c50b09ff7f327280f8f813a6453c23ad7ec98666b325c8dc665b"
+    },
+    {
+      "n": 96,
+      "source_F": 192,
+      "source_pts": 49152,
+      "time_base": "1/15360",
+      "blender_frame": 97,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.592151641845703,
+        4.428301811218262
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000096.png",
+      "bytes": 564934,
+      "png_sha256": "d6b496d279c4df39575094ec6cd36d4029de53bf83f65bc2b530fd0dee185933"
+    },
+    {
+      "n": 97,
+      "source_F": 194,
+      "source_pts": 49664,
+      "time_base": "1/15360",
+      "blender_frame": 98,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.588038921356201,
+        4.427096366882324
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000097.png",
+      "bytes": 564949,
+      "png_sha256": "bee778be6cb478c51dfe2aa105235205cb8c460001afdba18d3db79f6cf8671f"
+    },
+    {
+      "n": 98,
+      "source_F": 196,
+      "source_pts": 50176,
+      "time_base": "1/15360",
+      "blender_frame": 99,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.583926200866699,
+        4.425890922546387
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000098.png",
+      "bytes": 563962,
+      "png_sha256": "7dfb5966f258c0aae3714d51590e5a34f18ee2e9a76d37c18c59146b90b109a6"
+    },
+    {
+      "n": 99,
+      "source_F": 198,
+      "source_pts": 50688,
+      "time_base": "1/15360",
+      "blender_frame": 100,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.579813480377197,
+        4.424685478210449
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000099.png",
+      "bytes": 563841,
+      "png_sha256": "ff99a4941766b408dc5fcd5b034addb54ace050f6fe708fb55394bcbb46cebb2"
+    },
+    {
+      "n": 100,
+      "source_F": 200,
+      "source_pts": 51200,
+      "time_base": "1/15360",
+      "blender_frame": 101,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9779021739959717,
+        4.83984375,
+        4.449999809265137
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000100.png",
+      "bytes": 563005,
+      "png_sha256": "8aabca93dba693cf02aa2d8eeb58d150c1a45b8adff97db3820e84c350ea5cc2"
+    },
+    {
+      "n": 101,
+      "source_F": 202,
+      "source_pts": 51712,
+      "time_base": "1/15360",
+      "blender_frame": 102,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9758570194244385,
+        4.837725639343262,
+        4.449018478393555
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000101.png",
+      "bytes": 562244,
+      "png_sha256": "3d794f4334102e7c0d6ed4b924da7660f97f70f81160846a28225e22947fe22b"
+    },
+    {
+      "n": 102,
+      "source_F": 204,
+      "source_pts": 52224,
+      "time_base": "1/15360",
+      "blender_frame": 103,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9738118648529053,
+        4.835608005523682,
+        4.448037147521973
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000102.png",
+      "bytes": 562333,
+      "png_sha256": "b3fedd9b45ecf0ad35d1f417362b090e03db3473a1ca0818ecee8af3f530391b"
+    },
+    {
+      "n": 103,
+      "source_F": 206,
+      "source_pts": 52736,
+      "time_base": "1/15360",
+      "blender_frame": 104,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.971766471862793,
+        4.833489894866943,
+        4.447055816650391
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000103.png",
+      "bytes": 561561,
+      "png_sha256": "5dabd875b2b529a4846e1495d98db52e7e9fdf7ad59e475189f7688312996a24"
+    },
+    {
+      "n": 104,
+      "source_F": 208,
+      "source_pts": 53248,
+      "time_base": "1/15360",
+      "blender_frame": 105,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9697213172912598,
+        4.831372261047363,
+        4.44607400894165
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000104.png",
+      "bytes": 561106,
+      "png_sha256": "e716ed0693997f2d3f5f449fe67b0b009fc6bac75831983474e1ddeefb653071"
+    },
+    {
+      "n": 105,
+      "source_F": 210,
+      "source_pts": 53760,
+      "time_base": "1/15360",
+      "blender_frame": 106,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9676761627197266,
+        4.829254150390625,
+        4.445092678070068
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000105.png",
+      "bytes": 560513,
+      "png_sha256": "79df9f2d95acbe19f77db826f68838b3c116ba2340681f85f2bf1237931dfca7"
+    },
+    {
+      "n": 106,
+      "source_F": 212,
+      "source_pts": 54272,
+      "time_base": "1/15360",
+      "blender_frame": 107,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9656310081481934,
+        4.827136516571045,
+        4.444111347198486
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000106.png",
+      "bytes": 560183,
+      "png_sha256": "4b2b79538f5a1f745e2e938909ac892812d05829e340e8509eafbb4991e9c8e8"
+    },
+    {
+      "n": 107,
+      "source_F": 214,
+      "source_pts": 54784,
+      "time_base": "1/15360",
+      "blender_frame": 108,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.96358585357666,
+        4.825018405914307,
+        4.443130016326904
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000107.png",
+      "bytes": 560157,
+      "png_sha256": "ab56f3f74874941ba6015102c6656c016410ed5a079918f2899e206221fb74b3"
+    },
+    {
+      "n": 108,
+      "source_F": 216,
+      "source_pts": 55296,
+      "time_base": "1/15360",
+      "blender_frame": 109,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.961540460586548,
+        4.822900772094727,
+        4.442148685455322
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000108.png",
+      "bytes": 560512,
+      "png_sha256": "d12fffc33dc4ce9ef0650f9cb401d33a35a1b9df5667b4b8084b3e5d553ef425"
+    },
+    {
+      "n": 109,
+      "source_F": 218,
+      "source_pts": 55808,
+      "time_base": "1/15360",
+      "blender_frame": 110,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9594953060150146,
+        4.820782661437988,
+        4.44116735458374
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000109.png",
+      "bytes": 560061,
+      "png_sha256": "c05d73ea4cba6cab9dbf85a039a3279197b7a60c66b3066b71e05ce335d33380"
+    },
+    {
+      "n": 110,
+      "source_F": 220,
+      "source_pts": 56320,
+      "time_base": "1/15360",
+      "blender_frame": 111,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9574501514434814,
+        4.818665027618408,
+        4.440186023712158
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000110.png",
+      "bytes": 559383,
+      "png_sha256": "9ccbc90392eb4b85a0fc02938a2f8d5cbacc765ea0dd09f6388565faadf18f48"
+    },
+    {
+      "n": 111,
+      "source_F": 222,
+      "source_pts": 56832,
+      "time_base": "1/15360",
+      "blender_frame": 112,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9554049968719482,
+        4.81654691696167,
+        4.439204216003418
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000111.png",
+      "bytes": 558875,
+      "png_sha256": "8e0939b582c67a1f277f3efa0e5afa8155f643e3cf4bf3fc547fed99b01130ec"
+    },
+    {
+      "n": 112,
+      "source_F": 224,
+      "source_pts": 57344,
+      "time_base": "1/15360",
+      "blender_frame": 113,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.953359842300415,
+        4.81442928314209,
+        4.438222885131836
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000112.png",
+      "bytes": 558407,
+      "png_sha256": "4aea9874552539befaee35aae3903c22034c66c198866aa1c1cb0bb90de2a787"
+    },
+    {
+      "n": 113,
+      "source_F": 226,
+      "source_pts": 57856,
+      "time_base": "1/15360",
+      "blender_frame": 114,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9513144493103027,
+        4.812311172485352,
+        4.437241554260254
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.799999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000113.png",
+      "bytes": 558258,
+      "png_sha256": "90cdaf8633cf9df23213bf131de9ac7fa21c0c1fe96b522800fcdfec11b9e1d9"
+    },
+    {
+      "n": 114,
+      "source_F": 228,
+      "source_pts": 58368,
+      "time_base": "1/15360",
+      "blender_frame": 115,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9492692947387695,
+        4.8101935386657715,
+        4.436260223388672
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1277064970727224e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.8021605014801025
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000114.png",
+      "bytes": 557651,
+      "png_sha256": "c6d0e5f2e8a601df1e96036f1f97f2f1e4f4d2364a89b67e868acbc99f911ad4"
+    },
+    {
+      "n": 115,
+      "source_F": 230,
+      "source_pts": 58880,
+      "time_base": "1/15360",
+      "blender_frame": 116,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9472241401672363,
+        4.808075428009033,
+        4.43527889251709
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.7638138767069904e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.8240153789520264
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000115.png",
+      "bytes": 557636,
+      "png_sha256": "392ba713a404f1535d5d8ef36134c84925578072bd524117489144b734e8348c"
+    },
+    {
+      "n": 116,
+      "source_F": 232,
+      "source_pts": 59392,
+      "time_base": "1/15360",
+      "blender_frame": 117,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.945178985595703,
+        4.805957794189453,
+        4.434297561645508
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.499258920986904e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.8550970554351807
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000116.png",
+      "bytes": 557803,
+      "png_sha256": "8182c0a1ab7ead101fe3ccfd9bba4bbe26b9312b782c98d21e463d6acb3310a0"
+    },
+    {
+      "n": 117,
+      "source_F": 234,
+      "source_pts": 59904,
+      "time_base": "1/15360",
+      "blender_frame": 118,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.943133592605591,
+        4.803839683532715,
+        4.433316230773926
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1172693348271423e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.8774895668029785
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000117.png",
+      "bytes": 557785,
+      "png_sha256": "e1e149bdb774747fa0b3efbf062f7b43b0512f94ee045cdb77beb3daeee29ec1"
+    },
+    {
+      "n": 118,
+      "source_F": 236,
+      "source_pts": 60416,
+      "time_base": "1/15360",
+      "blender_frame": 119,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9410884380340576,
+        4.801722049713135,
+        4.432334899902344
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000118.png",
+      "bytes": 558032,
+      "png_sha256": "6984ecb61c0d1593f2010403f98c1cb78b5d3e8d87cdda0b9b9eb9a3900f20e8"
+    },
+    {
+      "n": 119,
+      "source_F": 238,
+      "source_pts": 60928,
+      "time_base": "1/15360",
+      "blender_frame": 120,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9390432834625244,
+        4.7996039390563965,
+        4.4313530921936035
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000119.png",
+      "bytes": 557759,
+      "png_sha256": "5b692d97b6c6abb29d869429a7de67bb5a855e6874d4bb6bfcc4927034fcbfa6"
+    },
+    {
+      "n": 120,
+      "source_F": 240,
+      "source_pts": 61440,
+      "time_base": "1/15360",
+      "blender_frame": 121,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.936998128890991,
+        4.797486305236816,
+        4.4303717613220215
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000120.png",
+      "bytes": 557439,
+      "png_sha256": "ce33a6dda72794bed49578bece5d98f2dc710ee11cf6252dbed4b63efcad8dd0"
+    },
+    {
+      "n": 121,
+      "source_F": 242,
+      "source_pts": 61952,
+      "time_base": "1/15360",
+      "blender_frame": 122,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.934952974319458,
+        4.795368194580078,
+        4.4293904304504395
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 16
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 1.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000121.png",
+      "bytes": 557818,
+      "png_sha256": "f22fe7107c783ff5f8a34b52a5e51a64af895b657c0d48362ed71f27145b0bf9"
+    },
+    {
+      "n": 122,
+      "source_F": 244,
+      "source_pts": 62464,
+      "time_base": "1/15360",
+      "blender_frame": 123,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9329075813293457,
+        4.793250560760498,
+        4.428409099578857
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 17
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 1.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000122.png",
+      "bytes": 557789,
+      "png_sha256": "1de846206a0b27f8c5f5e74bdeeb1e723e3d55cadb59597e52fe882cc07b4bb5"
+    },
+    {
+      "n": 123,
+      "source_F": 246,
+      "source_pts": 62976,
+      "time_base": "1/15360",
+      "blender_frame": 124,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9308624267578125,
+        4.79113245010376,
+        4.427427768707275
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 17
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 1.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000123.png",
+      "bytes": 558769,
+      "png_sha256": "ea311444bfe7e864acdb8b19864e08b86478d0019a72b64404ed89366958e03a"
+    },
+    {
+      "n": 124,
+      "source_F": 248,
+      "source_pts": 63488,
+      "time_base": "1/15360",
+      "blender_frame": 125,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9288172721862793,
+        4.78901481628418,
+        4.426446437835693
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 17
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 1.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000124.png",
+      "bytes": 559320,
+      "png_sha256": "74f9f54560b7ecebe77ee7c5a24e2f06685b8654bf486474033e88927afa07ce"
+    },
+    {
+      "n": 125,
+      "source_F": 250,
+      "source_pts": 64000,
+      "time_base": "1/15360",
+      "blender_frame": 126,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.926772117614746,
+        4.786896705627441,
+        4.425465106964111
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 17
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 1.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000125.png",
+      "bytes": 559715,
+      "png_sha256": "2d214089e7775f454e6a99ff702c539a0e3b84012784e087cb8aa9adb80c34d7"
+    },
+    {
+      "n": 126,
+      "source_F": 252,
+      "source_pts": 64512,
+      "time_base": "1/15360",
+      "blender_frame": 127,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.924726963043213,
+        4.784779071807861,
+        4.424483299255371
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 17
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 1.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000126.png",
+      "bytes": 560415,
+      "png_sha256": "a83635000becf9f4bad13a1a3557b1e115aafabb5d1c1163e54a5a4a983da6de"
+    },
+    {
+      "n": 127,
+      "source_F": 254,
+      "source_pts": 65024,
+      "time_base": "1/15360",
+      "blender_frame": 128,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9226815700531006,
+        4.782660961151123,
+        4.423501968383789
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 17
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 1.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000127.png",
+      "bytes": 560374,
+      "png_sha256": "6029f5904c642856d22d1f735c181c503c2dd186c8a22c734bb1b4c411c93033"
+    },
+    {
+      "n": 128,
+      "source_F": 256,
+      "source_pts": 65536,
+      "time_base": "1/15360",
+      "blender_frame": 129,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.9206364154815674,
+        4.780543327331543,
+        4.422520637512207
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 17
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 1.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000128.png",
+      "bytes": 560961,
+      "png_sha256": "21b8b12d87f580164a68043336c6a0268c0f620ba33391533f31835388aee5bc"
+    },
+    {
+      "n": 129,
+      "source_F": 258,
+      "source_pts": 66048,
+      "time_base": "1/15360",
+      "blender_frame": 130,
+      "camera": "S01 / Der nächste Empfänger",
+      "position": [
+        -3.918591260910034,
+        4.778425216674805,
+        4.421539306640625
+      ],
+      "forward": [
+        0.6590107083320618,
+        -0.682425856590271,
+        -0.31622764468193054
+      ],
+      "up": [
+        0.2196701467037201,
+        -0.22747507691383362,
+        0.9486833810806274
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "FR01.Uncle",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Uncle": 20,
+        "TCH-PRINCIPAL": 17
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.880000114440918
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 1.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000129.png",
+      "bytes": 560976,
+      "png_sha256": "cb23a85f3bb7a65903219eb45a0a1589296cd1deae580aaad34eaade50dd3e45"
+    },
+    {
+      "n": 130,
+      "source_F": 260,
+      "source_pts": 66560,
+      "time_base": "1/15360",
+      "blender_frame": 131,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.4126052856445312,
+        25.60222816467285,
+        4.400000095367432
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.7009673118591309
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.999998092651367
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000130.png",
+      "bytes": 518690,
+      "png_sha256": "31fe494bbabc7a8f5abd1c60e2fc25fb9798af9b534fd6392668ae0d7b6eec03"
+    },
+    {
+      "n": 131,
+      "source_F": 262,
+      "source_pts": 67072,
+      "time_base": "1/15360",
+      "blender_frame": 132,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.411484956741333,
+        25.60474395751953,
+        4.399041175842285
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.6303315162658691
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.962568283081055
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000131.png",
+      "bytes": 519975,
+      "png_sha256": "e357694a95a3d2f8f46792e89cf446e88294b6f405daf180d81b40366906c6e0"
+    },
+    {
+      "n": 132,
+      "source_F": 264,
+      "source_pts": 67584,
+      "time_base": "1/15360",
+      "blender_frame": 133,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.4103646278381348,
+        25.607261657714844,
+        4.3980817794799805
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.5598740577697754
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.928232192993164
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000132.png",
+      "bytes": 520523,
+      "png_sha256": "8be71b5fae726edb4e06d12d2d012c30e8a6caf62cef3107397970591dc637b8"
+    },
+    {
+      "n": 133,
+      "source_F": 266,
+      "source_pts": 68096,
+      "time_base": "1/15360",
+      "blender_frame": 134,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.4092442989349365,
+        25.609777450561523,
+        4.397122859954834
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.4896862506866455
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.9006290435791
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000133.png",
+      "bytes": 522122,
+      "png_sha256": "304e89defd2e2ec3a6aae460efdde658b2b010e7a864485c0816e49636dff6c6"
+    },
+    {
+      "n": 134,
+      "source_F": 268,
+      "source_pts": 68608,
+      "time_base": "1/15360",
+      "blender_frame": 135,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.4081239700317383,
+        25.612293243408203,
+        4.396163463592529
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.4198594093322754
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.88275146484375
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000134.png",
+      "bytes": 522993,
+      "png_sha256": "d62258b06abd820be3ed4ff4e894a907392d265241fb5d8c137e6f1f5f418af6"
+    }
+  ]
+}
