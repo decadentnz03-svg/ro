@@ -5,7 +5,7 @@
   "source_sha256": "a9513999bad24335b1f974724e890994ce5ae5c1c7d3d234d8b86d756f27cef2",
   "source_clock_sha256": "33778eb0eca48dfbd897d9c7a8e7ce6c84688e4c63ba9dac073d184731be35a3",
   "story_sha256": "55610c2fbf6f72b48c780261fe52bdf1f6aaf35d31164a6fa595e78343ff01a7",
-  "donor_snapshot_sha256": "6b5a99d56aef0ff4447ef315bc3dc4ffa6fcda7ada7aeb2cfdc7aa84d4051b5e",
+  "donor_snapshot_sha256": "43cefbffe3ef394b578a36ce0d1968dce9ab48d1702a6228a6416e991e1326e2",
   "audience_locale": "de-CH",
   "source_roles": {
     "lead": {
@@ -876,15 +876,15 @@
     {
       "scene": "S01",
       "role": "lead",
-      "output_ordinal": 124,
+      "output_ordinal": 148,
       "part_id": "root",
       "expected_world_xyz": [
-        1.5014393329620361,
-        -1.2840383052825928,
-        2.6999998092651367
+        3.381681442,
+        -2.13063097,
+        2.699999809
       ],
       "tolerance": 0.001,
-      "why": "Actual evaluated older narrator opens empty refrigerator, exact canonical Redhead, separate shorter dog-print sibling remains distinct."
+      "why": "Source matched reveal beat f296: narrator visible on right beside readable empty fridge, hand near head"
     },
     {
       "scene": "S01",
@@ -892,12 +892,12 @@
       "output_ordinal": 148,
       "part_id": "root",
       "expected_world_xyz": [
-        4.92,
-        -4.2,
-        2.76
+        5.539999962,
+        -4.449999809,
+        2.75999999
       ],
       "tolerance": 0.001,
-      "why": "Exact approved existing distinct younger Brother intentionally cropped at source right edge, source actual F296."
+      "why": "Source matched reveal beat f296: separate cropped younger Brother banana right, source-backed contextual cameo"
     }
   ],
   "project": {
@@ -907,7 +907,7 @@
     "lifecycle": "new",
     "canonical_donor_evidence": {
       "path": "canonical-donor-evidence.json",
-      "sha256": "aa4cc12998906c8320c23952f02c3cbcb9ab56530f98686cbad50cb38f714263"
+      "sha256": "26202e1463fb170544765d79479370876aabd806783d25c6f89fd19bd575c1f5"
     }
   },
   "language_policy": {

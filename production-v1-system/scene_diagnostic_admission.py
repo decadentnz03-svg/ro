@@ -1,11 +1,11 @@
-"""One exact saved EP04 R10 source representative; not V1.1 init, approval or full-scene lock."""
+"""One exact saved EP04 R11 source representative; not V1.1 init, approval or full-scene lock."""
 import hashlib,json,math,os,sys
 from pathlib import Path
 HERE=Path(__file__).resolve().parent;sys.path.insert(0,str(HERE))
 import v1,style_guard as style,family_policy as family
 H=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
-N='7dce3a97dc5e73fbd0b63e744b3e53cc9d1a34887c7017b84b6794a068e689dc'
-BR='refs/heads/jax-family/de-ch-20270101/ep04-r10-diagnostic';REPO='decadentnz03-svg/ro';ORD=148
+N='92e47e5eba34c78d8e1c1ab1eab6afb59f9151e6708df9f97320e73281e4db3e'
+BR='refs/heads/jax-family/de-ch-20270101/ep04-r11-diagnostic';REPO='decadentnz03-svg/ro';ORD=148
 def rd(p):return json.loads(Path(p).read_text())
 def data_gate(root,actual,plan):
  root=Path(root);s=rd(root/'spec.json');clock=rd(root/s['source_clock']);c=rd(root/s['style_contract']);inv=rd(root/s['inventory']);donor=rd(root/s['donor_snapshot']);deps=set(s['dependencies'])
@@ -21,25 +21,26 @@ def data_gate(root,actual,plan):
  assert all(set(actual[k])=={str(ORD)}for k in ('frames','diagnostics','cinematic'))
  active=style.native_cast_required(root,s,c,clock,deps,inv,actual,donor);style.donor_coverage(root,s,c,deps,donor,set(c['targets']));language=family.language(root,c,s,deps);family.family_roles(root,c,s,deps);style.asset_checks(root,inv,rd(root/s['asset_ledger']))
  assert set(active)=={'Brother','DAD | R6','Redhead'} and len(donor['actor_identities'])==9
- assert all(actual['actor_identities'][r]==donor['actor_identities'][r] for r in active)
- assert H(root/'R10-provider-n148.json')==plan['exact_provider_n148_sha256'];prior=rd(root/'R10-provider-n148.json')
+ assert all(actual['actor_identities'][actor]==donor['actor_identities'][actor] for actor in active)
+ assert not c['targets']['Redhead']['identity_overrides'] and actual['actor_identities']['Redhead']['face']==plan['exact_Redhead_source_face_sha256']=='1da023eb1f6d0b058ff391179cf89fe6177d56ae6f229ae50046d09686b5af79'
+ assert H(root/'R11-owner-face-acting-scope.json')==plan['owner_face_scope_sha256'] and rd(root/'R11-owner-face-acting-scope.json')['raw_sha256']=='d1cdc19369db65d7d6303b54f40b95542259d3c83fe20ee280e50b8e4615a1a7'
+ assert H(root/'R11-neutral-donor-expression-proof.json')==plan['neutral_expression_proof_sha256'] and rd(root/'R11-neutral-donor-expression-proof.json')['selector_default']==0.0
+ assert H(root/'R11-local-n148-stock.json')==plan['exact_local_n148_stock_sha256'];prior=rd(root/'R11-local-n148-stock.json')
  assert prior['native_sha256']==N and prior['frame_range']==[148,148] and prior['actor_identities']==actual['actor_identities']
- assert H(root/'R10-provider-readback.json')==plan['prior_provider_readback_sha256'];pr=rd(root/'R10-provider-readback.json')
- assert pr['run_id']==53148502748 and pr['conclusion']=='success' and pr['head_sha']=='83607c5e508386e6fb1bd37fdc75f0c0110ad00e' and pr['return_commit']=='a81ac48450580f7f8cfc9b53beac593828cfa090' and pr['decoded_native_evidence_sha256']==plan['prior_provider_full_snapshot_sha256']=='fdc89f86d53692d520a17a99dae421b21e13773b6968eea93d7bd4a96ee2624d' and pr['actual_ordinals']==149 and pr['sha256sum_verified']
- assert len(pr['jobs'])==1 and pr['jobs'][0]['id']==164582139312 and pr['jobs'][0]['conclusion']=='success'
  fr=actual['frames'][str(ORD)];sf=prior['frames'][str(ORD)]
  assert set(fr['fixed']['cast'])==active and set(fr['art'])==set(inv['art']) and set(fr['fixed']['prop_motion'])==set(inv['prop_anchors'])
- assert fr['fixed']==sf['fixed'] and fr['art']==sf['art'],'current actual source frame fixed state or art differs from full provider n148'
+ assert fr['fixed']==sf['fixed'] and fr['art']==sf['art'],'actual current n148 fixed state or art differs from scoped preflight'
  cam=actual['cinematic'][str(ORD)];old=prior['cinematic'][str(ORD)]
  assert fr['fixed']['active_camera']==cam['camera']['active']==old['camera']['active']=='Jax / empty fridge' and not cam['camera_inside_closed_solid'] and not cam['near_clip_geometry']
  assert math.dist(cam['camera']['position'],old['camera']['position'])<1e-5 and math.dist(cam['camera']['forward'],old['camera']['forward'])<1e-5 and math.dist(cam['camera']['up'],old['camera']['up'])<1e-5 and abs(cam['camera']['lens']-old['camera']['lens'])<1e-5
- assert H(root/'R10-cameo-visibility.json')==plan['producer_cameo_scope_sha256']
- vis=rd(root/'R10-cameo-visibility.json');assert [v['n']for v in vis]==list(range(118,149)) and all(not v['Brother_vs_Redhead_BVH_pairs'] and not v['banana_vs_Redhead_BVH_pairs'] for v in vis)
- assert vis[-1]['banana_hide_render'] is False and vis[-1]['Brother_arm_screen'][0]<1<vis[-1]['Brother_arm_screen'][2]
- assert H(root/'R10-targeted-evaluated.json')==plan['producer_targeted_actor_art_sha256']
- q=rd(root/'R10-targeted-evaluated.json');assert q['actual']['House 02 • bathroom / window surround vs Bathroom mirror']==0 and q['actual']['House 02 • bathroom / window glass vs Bathroom mirror']==0
+ assert H(root/'R11-n148-scoped.json')==plan['producer_scoped_n148_geometry_sha256'];scope=rd(root/'R11-n148-scoped.json')
+ assert scope['native_sha256']==N and scope['ordinal']==148 and scope['actual_face_selector']==1.0
+ assert not scope['actor_cross'] and not scope['banana_vs_Redhead'] and not scope['actor_fridge_collision_candidates']
+ assert scope['raised_arm_head_BVH']==scope['raised_arm_hair_BVH']==0 and all(abs(v)<1e-6 for v in scope['visible_sole_minimum_z'].values())
+ assert sum(r['hit']=='Refrigerator / cabinet back'for r in scope['cavity_rays'])>=6 and all(r['hit']=='House 01 • kitchen / floor'for r in scope['floor_rays'])
+ assert scope['Brother_arm_bbox'][0]<1<scope['Brother_arm_bbox'][2] and scope['banana_bbox'][0]<1
  beat=next(b for b in c['beats'] if b['source_ordinals'][0]<=296<=b['source_ordinals'][1]);assert set(c['mapping'][r]['actor'] for r in beat['roles'])=={'Redhead','Brother'}
- return {'actual_active3':sorted(active),'actual_full9':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':296,'exact_role_props_art_same_R10_full_provider_n148':True,'prior_provider_run_id':53148502748,'scope':'SCENE DIAGNOSTIC ONLY: exact current one-frame actual identity/geometry admission; authenticated full R10 stock state reference, no V1.1 lock or final visual/physical/code QA approval'}
+ return {'actual_active3':sorted(active),'actual_full9':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':296,'exact_role_props_art_same_R11_scoped_preflight_n148':True,'scope':'SCENE DIAGNOSTIC ONLY: exact current one-frame actual identity/geometry admission; scoped R11 local preflight only, no V1.1 lock or final visual/physical/code QA approval'}
 def main():
  root=Path(sys.argv[1]).resolve();out=Path(sys.argv[2]).resolve();plan=rd(root/'scene-diagnostic-plan.json');actual=rd(out/'actual-one-frame-stock.json');receipt=rd(out/'actual-one-frame-stock-receipt.json');rt=rd(out/'actual-runtime.json');env=os.environ
  assert env.get('GITHUB_ACTIONS')=='true' and env.get('RUNNER_ENVIRONMENT')=='github-hosted' and env.get('GITHUB_REPOSITORY')==REPO and env.get('GITHUB_REF')==BR

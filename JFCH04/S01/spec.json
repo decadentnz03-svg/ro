@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "JFCH04",
   "scene": "S01",
-  "attempt": "actual-native-r10",
+  "attempt": "actual-native-r11-reveal-review-only",
   "workflow": "stylized_stages",
   "stage": "V1.1",
   "audience_locale": "de-CH",
@@ -86,7 +86,13 @@
     "R10-targeted-evaluated.json",
     "R9-provider-readback.json",
     "r10_cameo_visibility.py",
-    "r10_targeted.py"
+    "r10_targeted.py",
+    "fix_R11_reveal.py",
+    "R11-reveal-delta.json",
+    "R11-n148-scoped.json",
+    "R11-local-n148-stock.json",
+    "R11-owner-face-acting-scope.json",
+    "R11-neutral-donor-expression-proof.json"
   ],
-  "status": "Actual R10 narrow actor-cross fix, same approved active3 scope. Fresh GH full149 nonrender stock collection only prior to single representative PNG. No physical approval/render."
+  "status": "R11 scoped source representative candidate only. Exact one-frame diagnostic, full motion/gait/code/physical QA and rerun before video; no V1.1 lock."
 }
