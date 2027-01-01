@@ -1,0 +1,223 @@
+name: JAX WHOLEHOUSE Creative R4 three current technical anchors with synthetic safety preflight
+on:
+  push:
+    branches: [jax/wholehouse-creative-r4-three-anchor-technical]
+    paths: ['.github/workflows/jax-wholehouse-creative-r4-three-anchor-technical.yml']
+permissions:
+  contents: read
+concurrency:
+  group: jax-wholehouse-creative-r4-three-anchor-technical
+  cancel-in-progress: false
+jobs:
+  current-r4-three-anchors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      BASE_DOCS_PATH: 'docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/be4ab9982028a9985891037fc26a4601b8e67948a22ad0a5f664a1500eff8b27'
+      CREATIVE_DOCS_PATH: 'docs/jax-sync/episodes/WHOLEHOUSE/checkpoints/589cf0447e3f0ebcdca971a661d6a337dabcdba6843f7536b3ff7b1bf8ce583d'
+      WORKFLOW_FILE: '.github/workflows/jax-wholehouse-creative-r4-three-anchor-technical.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/WHOLEHOUSE-Creative-R4-three-anchor-technical.json'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.BASE_DOCS_PATH }}/**
+            /${{ env.CREATIVE_DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify exact root-authorized Creative R4 technical recipe and complete public input closure
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/wholehouse-creative-r4-three-anchor-technical'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 - <<'PY'
+          import json,hashlib,os,re
+          from pathlib import Path
+          b=Path(os.environ['BASE_DOCS_PATH']);c=Path(os.environ['CREATIVE_DOCS_PATH']);sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          for p,count in ((b,128),(c,29)):
+              inv=json.loads((p/'inventory.json').read_text());assert len(inv['files'])==count
+              for q in inv['files']:
+                  f=(p/q['path']).resolve();assert f.is_relative_to(p.resolve()) and f.is_file() and f.stat().st_size==q['bytes'] and sha(f)==q['sha256']
+          a=json.loads(Path(os.environ['AUTH_PIN']).read_text())
+          assert a['status']=='ROOT_AUTHORIZED_ONE_WHOLEHOUSE_CREATIVE_R4_THREE_ANCHOR_TECHNICAL_PROBE' and re.fullmatch('[0-9a-f]{64}',a['actual_scope_observation_sha256'])
+          assert a['workflow_sha256']==sha(os.environ['WORKFLOW_FILE'])
+          assert a['base_F7_inventory_sha256']==sha(b/'inventory.json')=='97d2dc1eee3e4914b5d6d955863ef5af35f63873290238a10ea4c96d49cca873'
+          assert a['creative_inventory_sha256']==sha(c/'inventory.json')=='aeb339cf5eb666acb3f67756f14a8ef458f7cf6013f76fca34c87392916465c1'
+          for path,pin in (
+              ('inventory.json','97d2dc1eee3e4914b5d6d955863ef5af35f63873290238a10ea4c96d49cca873'),
+              ('scripts/github_runner_WHOLEHOUSE_F7_uniform_full.py','0b3a423d0c0ffa2b647faaae709a76e9d8df6d26ba13593a9e87c7c360c99677'),
+              ('scripts/github_build_F7_uniform_full_native.py','b5cc16c23b9b3e126a2138eae24f3c69d96978905a74b47a6e4f394a276373b6'),
+              ('numeric-reconstruction/manifest.json','44d0efbcee29da103e3b716328e41af7842e42cbb9c26400bd17968a298702e1'),
+              ('numeric-reconstruction/telemetry-manifest.json','9096282b9d28b2cbb17b3038fc186789f9ab793c8e3b905ae749c17504cc3874'),
+              ('numeric-reconstruction/original-Misc-decoded-pixel-hashes.json','543b3b078b42d4b98adc9d9bb0e57a622244a59961ca8622c84b3504a7fbaf94'),
+          ):assert sha(b/path)==pin
+          for key,path,pin in (
+              ('creative_numeric_manifest_sha256','creative-numeric/manifest.json','2a6d746e5721b3d64f1d000c070c7419f3a198c8bfa89e8820fea23f373180dd'),
+              ('creative_anchor_witness_sha256','creative-numeric/public-current-R4-three-anchor-native-contact-witness.json','c31477f69174d54ac0c3cee480e80228e675b43f095fead217425f267fcba457'),
+              ('producer_inventory_sha256','producer-exact-technical-inventory.json','f7490414409da87adcfdc5fef0552fd41407978f8d2725649aa53d4606416118'),
+              ('creative_decoder_sha256','scripts/decode_public_creative_numeric_curve_table.py','b82ebc140e788979456a88e9f7b961ebb5ca86511b8a9ffea921d38caad3dee5'),
+              ('creative_apply_sha256','scripts/github_apply_creative_R4_numeric.py','cf7a8916b80f10eaabff7b990340031285280ba4cb9797eabc3e0c1f5850ff94'),
+              ('creative_renderer_sha256','scripts/github_render_creative_R4_three_anchor_technical.py','4f30a6b00f727c52e1f8ab48c625b0439226cbed4d37f1c2704184eebe45a320'),
+              ('outer_runner_sha256','scripts/github_runner_WHOLEHOUSE_Creative_R4_three_anchor.py','9ad400d87d1620dc9e8ef027d12608ce4530d0b555ce8ebf9ea2b8c031235753'),
+              ('quarantine_privacy_helper_sha256','scripts/prepare_F7_quarantined_derived.py','035dc57cada48042b89b74e27c3bda42066bb73ff422500745d204a9b020a290'),
+              ('metadata_free_png_helper_sha256','scripts/safe_generated_png_package.py','4a3b02b45211dc18b8dd65f714c0f31cb60567c89dc53fb9563561c5d0932337'),
+              ('synthetic_pipeline_selftest_sha256','scripts/synthetic_probe_pipeline_selftest.py','2d674e46c8ed273f0a4cc66aeea8120a277abcc6d9c0ff2da41eb3e3cc1ec965'),
+              ('independent_probe_verifier_sha256','scripts/verify_creative_R4_three_anchor_derived.py','f283266a4592727e462b63d0b0305358b3c4df220b090fbb17b1e5dae77e69e3'),
+              ('exact_clock_helper_sha256','scripts/verify_exact_silent_video_clock.py','e04d525d445e953a0e1fff2a5769dba100c0fe708f4e3e9c27bf81758765d096'),
+          ):assert a[key]==sha(c/path)==pin
+          cm=json.loads((c/'creative-numeric/manifest.json').read_text());assert cm['actual_original_raw_numeric_sha256']==a['actual_current_creative_numeric_sha256']=='c389880b03e7f62ca9aa5fd6fc4d667a8f6866b0b72487cd39e793f4be380661' and cm['numeric_additive_object_count']==592
+          assert cm['readable_curve_table_sha256']=='c11fa5406ffb545588e7439c7a635afdf41218ab9d09af98eb96173b988aac6a' and cm['actual_original_raw_numeric_bytes']==12989609
+          assert a['actual_current_cloud_native_sha256']=='608b52b5f82250800c89b9d0e22a9aec073f3f96dbb2922e997278c91d629067' and a['actual_ordinals']==[265,308,380] and a['standard_runner_count']==1 and a['timeout_minutes']==30
+          assert a['actual_current_R4_full453_clean_sha256']=='9484d0b2fd21a2a628aa05c24efe5ccfc52eec557103b962822cf69b39f6031e' and a['actual_current_f308_direction_sha256']=='21f921b3d8bfd4bcb2d56a896af8f5fda8b2e091dcec27216af795dc3370adea' and a['actual_all_three_private_source_reference_sha256']=='11ae061f689289021caf437b95f15414c197ac725b0add2a79e3f9a4ee9976b8'
+          assert a['actual_QA5_current_source_direction_receipt_sha256']=='2bc42e6b513506c31d4228e41a584737b30c7c100a135512ba57f1554e3ef5eb' and a['actual_root_current_source_direction_receipt_sha256']=='5be2edad7852816c77faa468cc8d1e81794cf6c981f81eeaa16c40b96766faa8'
+          assert a['prior_F7_actual_full_failed_run_id']==53053778032 and a['no_full_render_or_formal_scene_pass'] is True and a['no_source_raw_native_or_rig_artifact'] is True and a['no_old_provider_pixels'] is True
+          assert a['same_single_runner_synthetic_positive_and_expected_failure_artifact_readback_required'] is True
+          PY
+      - name: Prepare verified Blender and exact Python packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv ffmpeg
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5' 'opencv-python-headless==4.13.0.92'
+          mkdir -p "$RUNNER_TEMP/blender"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in \
+            'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+            'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then mv "$artifact.partial" "$artifact"; accepted=1; break; fi
+              echo "Official release bytes differ; refusing extraction."
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
+          tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Actual tiny four-frame synthetic generated-only package
+        id: synthetic_package
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$CREATIVE_DOCS_PATH/scripts/synthetic_probe_pipeline_selftest.py" package --package "$RUNNER_TEMP/synthetic-package"
+      - name: Independent actual synthetic absolute rational clock and decoded RGB
+        id: synthetic_positive_verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$CREATIVE_DOCS_PATH/scripts/synthetic_probe_pipeline_selftest.py" verify --package "$RUNNER_TEMP/synthetic-package"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: synthetic_positive_upload
+        with:
+          name: WHOLEHOUSE-R4-SYNTHETIC-POSITIVE-SELFTEST
+          path: ${{ runner.temp }}/synthetic-package/
+          if-no-files-found: error
+          retention-days: 1
+      - name: Intentionally fail synthetic-only independent verify with wrong required FPS
+        id: synthetic_negative_verify
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$CREATIVE_DOCS_PATH/scripts/synthetic_probe_pipeline_selftest.py" negative-verify --package "$RUNNER_TEMP/synthetic-package"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: synthetic_negative_normal_upload
+        if: ${{ always() && steps.synthetic_package.outcome == 'success' && steps.synthetic_negative_verify.outcome == 'success' }}
+        with:
+          name: WHOLEHOUSE-R4-SYNTHETIC-NEGATIVE-NORMAL-SHOULD-NOT-EXIST
+          path: ${{ runner.temp }}/synthetic-package/
+          if-no-files-found: error
+          retention-days: 1
+      - name: Quarantine tiny generated-only synthetic expected failure
+        id: synthetic_quarantine
+        if: ${{ always() && steps.synthetic_package.outcome == 'success' && steps.synthetic_positive_verify.outcome == 'success' && steps.synthetic_positive_upload.outcome == 'success' && steps.synthetic_negative_verify.outcome == 'failure' && steps.synthetic_negative_normal_upload.outcome == 'skipped' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$CREATIVE_DOCS_PATH/scripts/synthetic_probe_pipeline_selftest.py" quarantine --package "$RUNNER_TEMP/synthetic-package" --output "$RUNNER_TEMP/synthetic-quarantine" --failed-verifier-outcome "${{ steps.synthetic_negative_verify.outcome }}"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: synthetic_quarantine_upload
+        if: ${{ always() && steps.synthetic_quarantine.outcome == 'success' && steps.synthetic_negative_verify.outcome == 'failure' }}
+        with:
+          name: WHOLEHOUSE-R4-SYNTHETIC-EXPECTED-FAILURE-QUARANTINE-NOT-PASS
+          path: ${{ runner.temp }}/synthetic-quarantine/
+          if-no-files-found: error
+          retention-days: 1
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        id: synthetic_positive_download
+        if: ${{ always() && steps.synthetic_positive_upload.outcome == 'success' && steps.synthetic_quarantine_upload.outcome == 'success' }}
+        with:
+          name: WHOLEHOUSE-R4-SYNTHETIC-POSITIVE-SELFTEST
+          path: ${{ runner.temp }}/synthetic-positive-readback
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        id: synthetic_quarantine_download
+        if: ${{ always() && steps.synthetic_positive_upload.outcome == 'success' && steps.synthetic_quarantine_upload.outcome == 'success' }}
+        with:
+          name: WHOLEHOUSE-R4-SYNTHETIC-EXPECTED-FAILURE-QUARANTINE-NOT-PASS
+          path: ${{ runner.temp }}/synthetic-quarantine-readback
+      - name: Require genuine actual synthetic safe package verify upload download and failed normal negative gate
+        id: synthetic_gate
+        if: ${{ always() }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test '${{ steps.synthetic_package.outcome }}' = success
+          test '${{ steps.synthetic_positive_verify.outcome }}' = success
+          test '${{ steps.synthetic_positive_upload.outcome }}' = success
+          test '${{ steps.synthetic_negative_verify.outcome }}' = failure
+          test '${{ steps.synthetic_negative_normal_upload.outcome }}' = skipped
+          test '${{ steps.synthetic_quarantine.outcome }}' = success
+          test '${{ steps.synthetic_quarantine_upload.outcome }}' = success
+          test '${{ steps.synthetic_positive_download.outcome }}' = success
+          test '${{ steps.synthetic_quarantine_download.outcome }}' = success
+          "$RUNNER_TEMP/python/bin/python" "$CREATIVE_DOCS_PATH/scripts/synthetic_probe_pipeline_selftest.py" readback --package "$RUNNER_TEMP/synthetic-package" --positive "$RUNNER_TEMP/synthetic-positive-readback" --quarantined "$RUNNER_TEMP/synthetic-quarantine-readback" --failed-verifier-outcome "${{ steps.synthetic_negative_verify.outcome }}" --normal-negative-upload-outcome "${{ steps.synthetic_negative_normal_upload.outcome }}" --quarantine-upload-outcome "${{ steps.synthetic_quarantine_upload.outcome }}"
+      - name: Fresh public prior F7 scaffold only then current Creative R4 actual three-anchor render and metadata-free RGB package
+        id: actual_probe_package
+        if: ${{ success() && steps.synthetic_gate.outcome == 'success' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$CREATIVE_DOCS_PATH/scripts/github_runner_WHOLEHOUSE_Creative_R4_three_anchor.py" --docs "$BASE_DOCS_PATH" --creative-docs "$CREATIVE_DOCS_PATH" --output "$PWD/derived-current-R4-three-anchors" --blender "$RUNNER_TEMP/blender/blender" --auth "$AUTH_PIN" --workflow "$WORKFLOW_FILE" --root-authorized-creative-R4-probe
+      - name: Independently verify current actual three-anchor original rig Misc geometry native and decoded RGB
+        id: actual_probe_verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$CREATIVE_DOCS_PATH/scripts/verify_creative_R4_three_anchor_derived.py" --docs "$CREATIVE_DOCS_PATH" --base-docs "$BASE_DOCS_PATH" --output "$PWD/derived-current-R4-three-anchors" --workflow "$WORKFLOW_FILE" --auth "$AUTH_PIN" --mode independent
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: actual_probe_upload
+        if: ${{ success() && steps.actual_probe_verify.outcome == 'success' }}
+        with:
+          name: WHOLEHOUSE-CREATIVE-R4-three-anchor-technical-derived
+          path: derived-current-R4-three-anchors/
+          if-no-files-found: error
+          retention-days: 3
+      - name: Retain generated current technical probe only if actual independent verifier fails
+        id: actual_probe_quarantine
+        if: ${{ always() && steps.actual_probe_package.outcome == 'success' && steps.actual_probe_verify.outcome == 'failure' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$CREATIVE_DOCS_PATH/scripts/verify_creative_R4_three_anchor_derived.py" --docs "$CREATIVE_DOCS_PATH" --base-docs "$BASE_DOCS_PATH" --output "$PWD/derived-current-R4-three-anchors" --workflow "$WORKFLOW_FILE" --auth "$AUTH_PIN" --mode quarantine --quarantine "$PWD/quarantined-current-R4-three-anchors" --failed-verifier-outcome "${{ steps.actual_probe_verify.outcome }}"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: actual_probe_quarantine_upload
+        if: ${{ always() && steps.actual_probe_package.outcome == 'success' && steps.actual_probe_verify.outcome == 'failure' && steps.actual_probe_quarantine.outcome == 'success' }}
+        with:
+          name: WHOLEHOUSE-CREATIVE-R4-QUARANTINED-TECHNICAL-NOT-PASS
+          path: quarantined-current-R4-three-anchors/
+          if-no-files-found: error
+          retention-days: 3
+# One standard runner, only current three anchors. Intentional synthetic failure is not actual-probe failure laundering. No full render, source or cold approval.
