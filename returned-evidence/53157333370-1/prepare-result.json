@@ -1,0 +1,319 @@
+{
+  "checks": {
+    "active_roles": [
+      "DAD_TANK",
+      "Redhead",
+      "blue.blond",
+      "blue.long-dark",
+      "fam.grandmother",
+      "purple.blond-leader",
+      "purple.long-brown",
+      "purple.short-dark",
+      "red.blond-long",
+      "red.rust-hair",
+      "yellow.dark-short",
+      "yellow.rust-hair"
+    ],
+    "actual_role_anchors": [
+      {
+        "actor": "Redhead",
+        "error": 1.1755890693861856e-05,
+        "output_ordinal": 8,
+        "role": "fam.narrator",
+        "tolerance": 0.015
+      }
+    ],
+    "cinematic": {
+      "scene": "sky01",
+      "segments": [
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/green/home",
+          "mid_camera": {
+            "active": "CAM01_narrator",
+            "forward": [
+              -0.241089553,
+              0.970273495,
+              -0.021097124
+            ],
+            "lens": 25.5,
+            "ortho_scale": 6.0,
+            "position": [
+              8.774999619,
+              -11.909999847,
+              2.842499971
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.005087439,
+              0.020474603,
+              0.999777436
+            ]
+          },
+          "range": [
+            0,
+            26
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "start",
+          "view_reuse_reason": "Actual continuous orbit pulls back from pleased narrator to reveal source green bed and source Dad/Grandma cameo left. No unrelated reaction cut."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/blue",
+          "mid_camera": {
+            "active": "CAM02_blue-bed",
+            "forward": [
+              0.018005732,
+              0.971224606,
+              -0.23748377
+            ],
+            "lens": 26.5,
+            "ortho_scale": 6.0,
+            "position": [
+              28.630495071,
+              -8.521874428,
+              4.204208851
+            ],
+            "type": "PERSP",
+            "up": [
+              0.004402005,
+              0.237442896,
+              0.971391499
+            ]
+          },
+          "range": [
+            27,
+            57
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Blue pair at opposite sides of own bed, source close bed-led flanks and one raised greeting arm; preserve readable head/bed relationship."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/yellow",
+          "mid_camera": {
+            "active": "CAM03_yellow-bed",
+            "forward": [
+              -0.011423917,
+              0.946005285,
+              -0.323949814
+            ],
+            "lens": 32.625,
+            "ortho_scale": 6.0,
+            "position": [
+              -1.384530663,
+              64.564025879,
+              4.404337883
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.003911718,
+              0.32392621,
+              0.946074307
+            ]
+          },
+          "range": [
+            58,
+            94
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Yellow bed deliberately dominant in source close view; two players cropped toward frame edges, inward clasp reaction."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/red",
+          "mid_camera": {
+            "active": "CAM04_rule-example",
+            "forward": [
+              -0.295879781,
+              0.901385725,
+              -0.316162765
+            ],
+            "lens": 34.410610199,
+            "ortho_scale": 6.0,
+            "position": [
+              -22.092987061,
+              12.999999046,
+              3.508844376
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.098604128,
+              0.300393254,
+              0.948704898
+            ]
+          },
+          "range": [
+            95,
+            136
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source red shot camera close enough to focus on critical red defender and blue visitor; near blonde progressively crops left as source, supported red bed reads, source contact n103 unchanged, defender red rust slightly closer safe position and blue hand response before n119. Original purple context remains distant; owner no exact pixel pose clone for unimportant background."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "Sky-Beds/one-continuous-floating-arena/yellow",
+          "mid_camera": {
+            "active": "CAM05_win-example",
+            "forward": [
+              -0.048524652,
+              0.995284557,
+              -0.083989024
+            ],
+            "lens": 35.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -1.173344135,
+              59.856361389,
+              3.220000029
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.004089992,
+              0.083889365,
+              0.996466696
+            ]
+          },
+          "range": [
+            137,
+            169
+          ],
+          "scene": "sky01",
+          "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Winner centered in front of intact own yellow bed, source stern one-fist/actual n157 joy and n159–160 both hands rise/hop, partial teammate at right."
+        }
+      ]
+    },
+    "status": "FULL actual merged stock numerical cinematic and role/identity/asset scopes; physical candidate adjudication and stock init still pending."
+  },
+  "frames": 170,
+  "global_numerical_gate_ok": true,
+  "native_evidence_sha256": "89f33d1e31d8b2d300d969267fb312926846fcc4fe2f0809f189b4e43c505485",
+  "native_sha256": "f40e9336461c7875380bb229fbb64dbee948394086f496af35a882e0d17a0a05",
+  "rendered_frames": 0,
+  "scope": "actual stock native evidence four shards, exact whole-source scene numerical role/cinematic preflight; independent physical candidate decisions and full stock init not yet complete.",
+  "shards": [
+    {
+      "blender_first_frame": 1,
+      "collection_spec_sha256": "77eb1e1406b0ef97c28f87c35e542d313cc670ba38b15e4334935525f5f13593",
+      "frames": 43,
+      "full_spec_sha256": "a8a653f238147aa847a6b2de60c3ce5cbd45e4428e4373b43219cb773f5f8a33",
+      "inventory_sha256": "f93612ff0d6406e6025f24d4eccf8c33a1f36b479eb8904bb6acf7d13e62bb62",
+      "job_id": 164609795773,
+      "manifest_sha256": "0a1b88b5971787fbda4b7b6fbae10053563d0dbd5d8825280cadac094d85f7da",
+      "native_evidence_sha256": "faba51d9c6e3fa0a5e50bfe6ea8d954eeded1749dee6dd4ce351fd3d7ba4b69a",
+      "native_sha256": "f40e9336461c7875380bb229fbb64dbee948394086f496af35a882e0d17a0a05",
+      "range": [
+        0,
+        42
+      ],
+      "rendered_frames": 0,
+      "return_commit": "a46b90bfea7011751a3c1309acb03dce216d3d03",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep02-c12-stock-return-53157333370-1-00",
+      "runner_name": "GitHub Actions 1000000776",
+      "schema": 1,
+      "shard": "00",
+      "static_sha256": "63453c8d8738feb239175447b653cc81ebcbc0f579f1f0b9a9e75491b629058c",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164609795773,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 44,
+      "collection_spec_sha256": "cb3485a3c4b9f893b93ff0bbd7be61841bbef02434d06525f6a2357973327970",
+      "frames": 42,
+      "full_spec_sha256": "a8a653f238147aa847a6b2de60c3ce5cbd45e4428e4373b43219cb773f5f8a33",
+      "inventory_sha256": "f93612ff0d6406e6025f24d4eccf8c33a1f36b479eb8904bb6acf7d13e62bb62",
+      "job_id": 164609795696,
+      "manifest_sha256": "e2c4f0296f72ed97e1db0de3245d3d77fb16d2bfe895b0d6f86d071c0a5312e5",
+      "native_evidence_sha256": "7eecd0e82b7e9742e3da211f9286af51da25366f79a7a8f259f8fa5574f5e452",
+      "native_sha256": "f40e9336461c7875380bb229fbb64dbee948394086f496af35a882e0d17a0a05",
+      "range": [
+        43,
+        84
+      ],
+      "rendered_frames": 0,
+      "return_commit": "e3a7f54b1b1c6705af77acd32cffb9e1ee86a187",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep02-c12-stock-return-53157333370-1-01",
+      "runner_name": "GitHub Actions 1000000775",
+      "schema": 1,
+      "shard": "01",
+      "static_sha256": "63453c8d8738feb239175447b653cc81ebcbc0f579f1f0b9a9e75491b629058c",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164609795696,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 86,
+      "collection_spec_sha256": "d5021db92d91e2c971de754d4a391082fdbb0d0fc4b9f0b714cbdc828c0685ba",
+      "frames": 42,
+      "full_spec_sha256": "a8a653f238147aa847a6b2de60c3ce5cbd45e4428e4373b43219cb773f5f8a33",
+      "inventory_sha256": "f93612ff0d6406e6025f24d4eccf8c33a1f36b479eb8904bb6acf7d13e62bb62",
+      "job_id": 164609795721,
+      "manifest_sha256": "3621656348635578cc6343e61fde6f8abb79a0fa3325d57eefeffa507cbc2572",
+      "native_evidence_sha256": "4a20a10e760a749bb1eeed2a052f1871b645e7179217b20ceb50500dbf9e569a",
+      "native_sha256": "f40e9336461c7875380bb229fbb64dbee948394086f496af35a882e0d17a0a05",
+      "range": [
+        85,
+        126
+      ],
+      "rendered_frames": 0,
+      "return_commit": "acf2a9fd655ddf8dfd9390a822a51f2e4f12a7ed",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep02-c12-stock-return-53157333370-1-02",
+      "runner_name": "GitHub Actions 1000000777",
+      "schema": 1,
+      "shard": "02",
+      "static_sha256": "63453c8d8738feb239175447b653cc81ebcbc0f579f1f0b9a9e75491b629058c",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164609795721,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 128,
+      "collection_spec_sha256": "ae6291277879539081c5802fce5e8afeff49619aeed1f66a0208974a75e044c4",
+      "frames": 43,
+      "full_spec_sha256": "a8a653f238147aa847a6b2de60c3ce5cbd45e4428e4373b43219cb773f5f8a33",
+      "inventory_sha256": "f93612ff0d6406e6025f24d4eccf8c33a1f36b479eb8904bb6acf7d13e62bb62",
+      "job_id": 164609795401,
+      "manifest_sha256": "b3ec322f78dac8075f9b718830e183d10d012dbfbbbe15db73728eac61383094",
+      "native_evidence_sha256": "e7258f33b690885dfc50dd7205072de31fc7f5dcfd8313ca876f1c784094817d",
+      "native_sha256": "f40e9336461c7875380bb229fbb64dbee948394086f496af35a882e0d17a0a05",
+      "range": [
+        127,
+        169
+      ],
+      "rendered_frames": 0,
+      "return_commit": "0ece1ab9d21daae67a355243929da809b5761eaa",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep02-c12-stock-return-53157333370-1-03",
+      "runner_name": "GitHub Actions 1000000774",
+      "schema": 1,
+      "shard": "03",
+      "static_sha256": "63453c8d8738feb239175447b653cc81ebcbc0f579f1f0b9a9e75491b629058c",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164609795401,
+      "terminal_status": "completed"
+    }
+  ]
+}
