@@ -1,0 +1,977 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
+  "plan_sha256": "857a98bb4e32671ba922a3fc0255ae2aeecb3af8c6abd8297275f44ce42e16aa",
+  "shard": "05",
+  "source_range": [
+    213,
+    226
+  ],
+  "common_anchor_ordinal": 244,
+  "rendered_ordinals": [
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    244
+  ],
+  "run_id": 53174705389,
+  "job_id": 164664556942,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "/tmp/",
+    "eevee_render_samples": 64
+  },
+  "temporary_resolution_percentage": 50,
+  "temporary_eevee_render_samples": 16,
+  "restored_native_eevee_render_samples": 64,
+  "restored_native_resolution_percentage": 100,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 213,
+      "source_F": 426,
+      "source_pts": 109056,
+      "time_base": "1/15360",
+      "blender_frame": 74,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -6.0,
+        3.75
+      ],
+      "forward": [
+        0.0,
+        0.9999361634254456,
+        -0.01129874587059021
+      ],
+      "up": [
+        0.0,
+        0.01129874587059021,
+        0.9999361634254456
+      ],
+      "lens": 38.0,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 213 D outline",
+        "S02 DE-CH Caption 213 D white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000213.png",
+      "bytes": 565505,
+      "png_sha256": "a1dd3799758398dd2b30ac22dcd351bd0ff3ed4e4c5cb8b14441a8c075f5b506"
+    },
+    {
+      "n": 214,
+      "source_F": 428,
+      "source_pts": 109568,
+      "time_base": "1/15360",
+      "blender_frame": 75,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -6.206250190734863,
+        3.7437500953674316
+      ],
+      "forward": [
+        0.0,
+        0.999834418296814,
+        -0.01820644736289978
+      ],
+      "up": [
+        0.0,
+        0.01820644736289978,
+        0.999834418296814
+      ],
+      "lens": 38.125,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 213 D outline",
+        "S02 DE-CH Caption 213 D white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000214.png",
+      "bytes": 564552,
+      "png_sha256": "5f973538ddf44d8d45dc276d0354a1129bf9f834083c58e2e6da4a589bb2a720"
+    },
+    {
+      "n": 215,
+      "source_F": 430,
+      "source_pts": 110080,
+      "time_base": "1/15360",
+      "blender_frame": 76,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -6.412499904632568,
+        3.737499952316284
+      ],
+      "forward": [
+        0.0,
+        0.9996846318244934,
+        -0.02511352300643921
+      ],
+      "up": [
+        0.0,
+        0.02511352300643921,
+        0.9996846318244934
+      ],
+      "lens": 38.25,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 213 D outline",
+        "S02 DE-CH Caption 213 D white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000215.png",
+      "bytes": 567733,
+      "png_sha256": "cf7e2e7a83971aabe461f55f983d1dd9af228fba4b16601c8bde469ffabf0c18"
+    },
+    {
+      "n": 216,
+      "source_F": 432,
+      "source_pts": 110592,
+      "time_base": "1/15360",
+      "blender_frame": 77,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -6.618750095367432,
+        3.731250047683716
+      ],
+      "forward": [
+        0.0,
+        0.9994873404502869,
+        -0.03201925754547119
+      ],
+      "up": [
+        0.0,
+        0.03201925754547119,
+        0.9994873404502869
+      ],
+      "lens": 38.375,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 213 D outline",
+        "S02 DE-CH Caption 213 D white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000216.png",
+      "bytes": 569324,
+      "png_sha256": "32574d311f1891ae0f4165dc19010770141c4fd6c5de307ab66c8f1b395dac1a"
+    },
+    {
+      "n": 217,
+      "source_F": 434,
+      "source_pts": 111104,
+      "time_base": "1/15360",
+      "blender_frame": 78,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -6.824999809265137,
+        3.7249999046325684
+      ],
+      "forward": [
+        0.0,
+        0.9992421865463257,
+        -0.03892374038696289
+      ],
+      "up": [
+        0.0,
+        0.03892374038696289,
+        0.9992421865463257
+      ],
+      "lens": 38.5,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 213 D outline",
+        "S02 DE-CH Caption 213 D white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000217.png",
+      "bytes": 569939,
+      "png_sha256": "20951832297b2e968042bae02497a5057a4112f71b2ab600d519d8bdb3210509"
+    },
+    {
+      "n": 218,
+      "source_F": 436,
+      "source_pts": 111616,
+      "time_base": "1/15360",
+      "blender_frame": 79,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -7.03125,
+        3.71875
+      ],
+      "forward": [
+        0.0,
+        0.998949408531189,
+        -0.04582619667053223
+      ],
+      "up": [
+        0.0,
+        0.04582619667053223,
+        0.998949408531189
+      ],
+      "lens": 38.625,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 213 D outline",
+        "S02 DE-CH Caption 213 D white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000218.png",
+      "bytes": 579834,
+      "png_sha256": "cc54d25dc5116211b610ac8dab8f644fdbaf867e64d1aced6aef23a2c55286c4"
+    },
+    {
+      "n": 219,
+      "source_F": 438,
+      "source_pts": 112128,
+      "time_base": "1/15360",
+      "blender_frame": 80,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -7.237500190734863,
+        3.7125000953674316
+      ],
+      "forward": [
+        0.0,
+        0.9986090064048767,
+        -0.05272659659385681
+      ],
+      "up": [
+        0.0,
+        0.05272659659385681,
+        0.9986090064048767
+      ],
+      "lens": 38.75,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000219.png",
+      "bytes": 577303,
+      "png_sha256": "d27c926e1fb8d991d3b9778c8fa584da5d4796ea920bb02a4822d9d007b9fe36"
+    },
+    {
+      "n": 220,
+      "source_F": 440,
+      "source_pts": 112640,
+      "time_base": "1/15360",
+      "blender_frame": 81,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -7.443750381469727,
+        3.706249952316284
+      ],
+      "forward": [
+        0.0,
+        0.9982209801673889,
+        -0.05962410569190979
+      ],
+      "up": [
+        0.0,
+        0.05962410569190979,
+        0.9982209801673889
+      ],
+      "lens": 38.875,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000220.png",
+      "bytes": 576305,
+      "png_sha256": "10b9db3d209844a93177fc672206208006e47421024d8d5618050b046395bf9d"
+    },
+    {
+      "n": 221,
+      "source_F": 442,
+      "source_pts": 113152,
+      "time_base": "1/15360",
+      "blender_frame": 82,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.25,
+        -7.650000095367432,
+        3.700000047683716
+      ],
+      "forward": [
+        0.0,
+        0.9977851510047913,
+        -0.06651902198791504
+      ],
+      "up": [
+        0.0,
+        0.06651902198791504,
+        0.9977851510047913
+      ],
+      "lens": 39.0,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000221.png",
+      "bytes": 575922,
+      "png_sha256": "55286988f456bac08b9ef189c8d365c8ff4a31b3322dc730f3ed74615e3afa50"
+    },
+    {
+      "n": 222,
+      "source_F": 444,
+      "source_pts": 113664,
+      "time_base": "1/15360",
+      "blender_frame": 83,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.255882263183594,
+        -7.630882263183594,
+        3.6955883502960205
+      ],
+      "forward": [
+        0.0,
+        0.997806191444397,
+        -0.06620252132415771
+      ],
+      "up": [
+        0.0,
+        0.06620252132415771,
+        0.997806191444397
+      ],
+      "lens": 39.02941131591797,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000222.png",
+      "bytes": 575862,
+      "png_sha256": "930d29daf5dd55a973a10430a645be9a9fb219d65ea28ec6a25f705b5600381c"
+    },
+    {
+      "n": 223,
+      "source_F": 446,
+      "source_pts": 114176,
+      "time_base": "1/15360",
+      "blender_frame": 84,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.2617645263671875,
+        -7.611764907836914,
+        3.691176414489746
+      ],
+      "forward": [
+        0.0,
+        0.9978272318840027,
+        -0.06588584184646606
+      ],
+      "up": [
+        0.0,
+        0.06588584184646606,
+        0.9978272318840027
+      ],
+      "lens": 39.05882263183594,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000223.png",
+      "bytes": 576294,
+      "png_sha256": "0dbba8523720953fac13c259b8255daee911e5df7653f070c504ecae4b1875ca"
+    },
+    {
+      "n": 224,
+      "source_F": 448,
+      "source_pts": 114688,
+      "time_base": "1/15360",
+      "blender_frame": 85,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.2676472663879395,
+        -7.592647075653076,
+        3.686764717102051
+      ],
+      "forward": [
+        0.0,
+        0.9978480935096741,
+        -0.06556907296180725
+      ],
+      "up": [
+        0.0,
+        0.06556907296180725,
+        0.9978480935096741
+      ],
+      "lens": 39.088233947753906,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000224.png",
+      "bytes": 576549,
+      "png_sha256": "5b3d7ff5249299d10edb7ac5bdb2c2cdd661dbaf35586281fe990f85a787f623"
+    },
+    {
+      "n": 225,
+      "source_F": 450,
+      "source_pts": 115200,
+      "time_base": "1/15360",
+      "blender_frame": 86,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.273529529571533,
+        -7.5735297203063965,
+        3.6823530197143555
+      ],
+      "forward": [
+        0.0,
+        0.9978687167167664,
+        -0.06525260210037231
+      ],
+      "up": [
+        0.0,
+        0.06525260210037231,
+        0.9978687167167664
+      ],
+      "lens": 39.117645263671875,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000225.png",
+      "bytes": 576650,
+      "png_sha256": "66b6575ea734dc94417b44a4f5a377fbbd0d9548c1601107b0a55a9e5b1f0467"
+    },
+    {
+      "n": 226,
+      "source_F": 452,
+      "source_pts": 115712,
+      "time_base": "1/15360",
+      "blender_frame": 87,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.279411792755127,
+        -7.554411888122559,
+        3.67794132232666
+      ],
+      "forward": [
+        0.0,
+        0.9978894591331482,
+        -0.06493592262268066
+      ],
+      "up": [
+        0.0,
+        0.06493592262268066,
+        0.9978894591331482
+      ],
+      "lens": 39.14706039428711,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000226.png",
+      "bytes": 576692,
+      "png_sha256": "024adec9b630837ac285c6fd23aa8fad9f7f1d92f8c2652c073c64ffb77c1073"
+    },
+    {
+      "n": 244,
+      "source_F": 488,
+      "source_pts": 124928,
+      "time_base": "1/15360",
+      "blender_frame": 105,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.385293960571289,
+        -7.210294246673584,
+        3.59852933883667
+      ],
+      "forward": [
+        0.0,
+        0.9982439875602722,
+        -0.059235334396362305
+      ],
+      "up": [
+        0.0,
+        0.059235334396362305,
+        0.9982439875602722
+      ],
+      "lens": 39.67647171020508,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000244.png",
+      "bytes": 594172,
+      "png_sha256": "142f1b20e16c5ca9b69a1351e49c882a29834908b678a0a5b74a0d59f6d5cd9a"
+    }
+  ]
+}
