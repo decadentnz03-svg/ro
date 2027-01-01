@@ -1,0 +1,351 @@
+{
+  "checks": {
+    "active_roles": [
+      "Brother",
+      "DAD | R6",
+      "Redhead"
+    ],
+    "actual_role_anchors": [
+      {
+        "actor": "Redhead",
+        "error": 0.0,
+        "output_ordinal": 148,
+        "role": "lead",
+        "tolerance": 0.001
+      },
+      {
+        "actor": "Brother",
+        "error": 0.0,
+        "output_ordinal": 148,
+        "role": "younger",
+        "tolerance": 0.001
+      }
+    ],
+    "cinematic": {
+      "scene": "S01",
+      "segments": [
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "kitchen",
+          "mid_camera": {
+            "active": "Fridge effort",
+            "forward": [
+              -0.806963563,
+              0.514177084,
+              -0.290571541
+            ],
+            "lens": 28.0,
+            "ortho_scale": 6.0,
+            "position": [
+              7.400000095,
+              -2.700000048,
+              3.531819105
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.245053992,
+              0.156142205,
+              0.956853271
+            ]
+          },
+          "range": [
+            0,
+            24
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Three separately authored physical room layouts coexist at y=0/25/50 in native global set signature; genuine location movement and different actual furnishings/camera, not renamed backdrop.",
+          "set_structure": "7139aaa75816da2e1c41316832e0c35f0062432f62d3d0ee0faff46da85a87c7",
+          "transition": "start",
+          "view_reuse_reason": "Purposeful new angle or actual separate location for source failures."
+        },
+        {
+          "actual_distinct_art_hits": 3,
+          "location_id": "kitchen",
+          "mid_camera": {
+            "active": "Grip / effort close",
+            "forward": [
+              -0.581995428,
+              0.769021511,
+              -0.264362037
+            ],
+            "lens": 33.257629395,
+            "ortho_scale": 6.0,
+            "position": [
+              7.023241043,
+              -5.453412533,
+              5.0
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.159533143,
+              0.210799515,
+              0.964423537
+            ]
+          },
+          "range": [
+            25,
+            36
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Three separately authored physical room layouts coexist at y=0/25/50 in native global set signature; genuine location movement and different actual furnishings/camera, not renamed backdrop.",
+          "set_structure": "7139aaa75816da2e1c41316832e0c35f0062432f62d3d0ee0faff46da85a87c7",
+          "transition": "cut",
+          "view_reuse_reason": "Purposeful new angle or actual separate location for source failures."
+        },
+        {
+          "actual_distinct_art_hits": 3,
+          "location_id": "kitchen",
+          "mid_camera": {
+            "active": "Falls back on kitchen floor",
+            "forward": [
+              -0.354306102,
+              0.632356524,
+              -0.688906729
+            ],
+            "lens": 43.849502563,
+            "ortho_scale": 6.0,
+            "position": [
+              5.533333302,
+              -6.179058552,
+              6.992157936
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.336737096,
+              0.600999653,
+              0.724850059
+            ]
+          },
+          "range": [
+            37,
+            52
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Three separately authored physical room layouts coexist at y=0/25/50 in native global set signature; genuine location movement and different actual furnishings/camera, not renamed backdrop.",
+          "set_structure": "7139aaa75816da2e1c41316832e0c35f0062432f62d3d0ee0faff46da85a87c7",
+          "transition": "cut",
+          "view_reuse_reason": "Purposeful new angle or actual separate location for source failures."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "bathroom",
+          "mid_camera": {
+            "active": "The toothbrush",
+            "forward": [
+              0.785602808,
+              0.582655489,
+              -0.208184808
+            ],
+            "lens": 40.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -4.800000191,
+              21.200000763,
+              4.190000057
+            ],
+            "type": "PERSP",
+            "up": [
+              0.167214423,
+              0.124017097,
+              0.978089571
+            ]
+          },
+          "range": [
+            53,
+            83
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Three separately authored physical room layouts coexist at y=0/25/50 in native global set signature; genuine location movement and different actual furnishings/camera, not renamed backdrop.",
+          "set_structure": "7139aaa75816da2e1c41316832e0c35f0062432f62d3d0ee0faff46da85a87c7",
+          "transition": "cut",
+          "view_reuse_reason": "Purposeful new angle or actual separate location for source failures."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "lounge",
+          "mid_camera": {
+            "active": "Even the sign",
+            "forward": [
+              0.037506305,
+              0.993541121,
+              -0.107096285
+            ],
+            "lens": 41.848484039,
+            "ortho_scale": 6.0,
+            "position": [
+              0.400000036,
+              40.381816864,
+              4.199999809
+            ],
+            "type": "PERSP",
+            "up": [
+              0.004040021,
+              0.107020102,
+              0.994248748
+            ]
+          },
+          "range": [
+            84,
+            117
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Three separately authored physical room layouts coexist at y=0/25/50 in native global set signature; genuine location movement and different actual furnishings/camera, not renamed backdrop.",
+          "set_structure": "7139aaa75816da2e1c41316832e0c35f0062432f62d3d0ee0faff46da85a87c7",
+          "transition": "cut",
+          "view_reuse_reason": "Purposeful new angle or actual separate location for source failures."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "kitchen",
+          "mid_camera": {
+            "active": "Jax / empty fridge",
+            "forward": [
+              0.750386477,
+              0.660897434,
+              -0.01161322
+            ],
+            "lens": 41.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -3.0,
+              -6.599999905,
+              3.0
+            ],
+            "type": "PERSP",
+            "up": [
+              0.008715004,
+              0.007675692,
+              0.999932587
+            ]
+          },
+          "range": [
+            118,
+            148
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Three separately authored physical room layouts coexist at y=0/25/50 in native global set signature; genuine location movement and different actual furnishings/camera, not renamed backdrop.",
+          "set_structure": "7139aaa75816da2e1c41316832e0c35f0062432f62d3d0ee0faff46da85a87c7",
+          "transition": "cut",
+          "view_reuse_reason": "Actual same refrigerator setting returns for end motive; new medium angle and body turn reveal actual empty shelves."
+        }
+      ]
+    },
+    "status": "FULL actual merged stock numerical cinematic and role/identity/asset scopes; physical candidate adjudication and stock init still pending."
+  },
+  "frames": 149,
+  "global_numerical_gate_ok": true,
+  "native_evidence_sha256": "e527eb77637498c889518aeff1bc391320cf349e46c2742cf08b1fc0aef5eca5",
+  "native_sha256": "2ff4c40b5724cb5d64bab119a2705473ac6dc2a1672769a33987798ea0b9f9d6",
+  "rendered_frames": 0,
+  "scope": "actual stock native evidence four shards, exact whole-source scene numerical role/cinematic preflight; independent physical candidate decisions and full stock init not yet complete.",
+  "shards": [
+    {
+      "blender_first_frame": 1,
+      "collection_spec_sha256": "73251427344cf7aa4c27f12716a39f17a23ff3e7ca7d848e6a937151897b01c8",
+      "frames": 38,
+      "full_spec_sha256": "0094018c3b7dcf85a4324b50ee49c3011a286b0921345f48d01b2ba1cfbe7ff1",
+      "inventory_sha256": "6eb3265136d3a00003870dca3260a0c98b7988865304b89b5d80ef449ec35dcb",
+      "job_id": 164629060205,
+      "manifest_sha256": "be04f82b78253d6ed798ef5f944048d2c690866316bc2338782629922d656a94",
+      "native_evidence_sha256": "5d2935a10331f2d5bd489b9d2d34dc778886321bc8fd6bc1203733d04ff4249c",
+      "native_sha256": "2ff4c40b5724cb5d64bab119a2705473ac6dc2a1672769a33987798ea0b9f9d6",
+      "range": [
+        0,
+        37
+      ],
+      "rendered_frames": 0,
+      "return_commit": "ec1c50e5e414c77fa35e6d1c1ed83d5053b7a81f",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep04-r13-stock-return-53163460868-1-00",
+      "runner_name": "GitHub Actions 1000000823",
+      "schema": 1,
+      "shard": "00",
+      "static_sha256": "5654f2f84b29fcf7607b0fe50ea8ab0c553f739be4314a88b85fc4f9bf332878",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164629060205,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 39,
+      "collection_spec_sha256": "e47cf114c7ee2b02e4bd0f33e9d47f936f8445498b6da37ddecf450ea464891f",
+      "frames": 37,
+      "full_spec_sha256": "0094018c3b7dcf85a4324b50ee49c3011a286b0921345f48d01b2ba1cfbe7ff1",
+      "inventory_sha256": "6eb3265136d3a00003870dca3260a0c98b7988865304b89b5d80ef449ec35dcb",
+      "job_id": 164629060495,
+      "manifest_sha256": "2fc7bbeab1bd75210a6fcf64b05e98e6fa67795999096f057ce7ca4000025e1f",
+      "native_evidence_sha256": "c15a953779efa97e1999667f7a9aab937aa5df81ccd2fb7e862b71d69d2903e1",
+      "native_sha256": "2ff4c40b5724cb5d64bab119a2705473ac6dc2a1672769a33987798ea0b9f9d6",
+      "range": [
+        38,
+        74
+      ],
+      "rendered_frames": 0,
+      "return_commit": "b7eb699f4235658c6fc8b004a52b339901e8434a",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep04-r13-stock-return-53163460868-1-01",
+      "runner_name": "GitHub Actions 1000000824",
+      "schema": 1,
+      "shard": "01",
+      "static_sha256": "5654f2f84b29fcf7607b0fe50ea8ab0c553f739be4314a88b85fc4f9bf332878",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164629060495,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 76,
+      "collection_spec_sha256": "59a806d7ea29896d5aa143a959da3788e372c3432f5b9015e4dfa6a687e4f7b6",
+      "frames": 37,
+      "full_spec_sha256": "0094018c3b7dcf85a4324b50ee49c3011a286b0921345f48d01b2ba1cfbe7ff1",
+      "inventory_sha256": "6eb3265136d3a00003870dca3260a0c98b7988865304b89b5d80ef449ec35dcb",
+      "job_id": 164629060498,
+      "manifest_sha256": "1564c923352c229c56be4a81436e972f45623e90959a18c955b1bf23b00e0fe5",
+      "native_evidence_sha256": "95b51e3ab801e95b5218583b32aa5fa2bb7483f6a9541eed8a5dc0e62dae593a",
+      "native_sha256": "2ff4c40b5724cb5d64bab119a2705473ac6dc2a1672769a33987798ea0b9f9d6",
+      "range": [
+        75,
+        111
+      ],
+      "rendered_frames": 0,
+      "return_commit": "8b7833351cf436d4dce25ceed021624bfd5a96b9",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep04-r13-stock-return-53163460868-1-02",
+      "runner_name": "GitHub Actions 1000000825",
+      "schema": 1,
+      "shard": "02",
+      "static_sha256": "5654f2f84b29fcf7607b0fe50ea8ab0c553f739be4314a88b85fc4f9bf332878",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164629060498,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 113,
+      "collection_spec_sha256": "6f8558e0dede42403b01289cf128f924ce0d7243d39be309feff4d7032cdf1cf",
+      "frames": 37,
+      "full_spec_sha256": "0094018c3b7dcf85a4324b50ee49c3011a286b0921345f48d01b2ba1cfbe7ff1",
+      "inventory_sha256": "6eb3265136d3a00003870dca3260a0c98b7988865304b89b5d80ef449ec35dcb",
+      "job_id": 164629060577,
+      "manifest_sha256": "42dccf69abcb56a3b69fd341892d0f9c917f9cb48094446977756a34438878e2",
+      "native_evidence_sha256": "552664059a6a915a145c6e662d1cfdcb1416005fefe5c164000e1c202aed349d",
+      "native_sha256": "2ff4c40b5724cb5d64bab119a2705473ac6dc2a1672769a33987798ea0b9f9d6",
+      "range": [
+        112,
+        148
+      ],
+      "rendered_frames": 0,
+      "return_commit": "44a8e88c2f88e3809e4aa6cc1c089fadaf866717",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep04-r13-stock-return-53163460868-1-03",
+      "runner_name": "GitHub Actions 1000000826",
+      "schema": 1,
+      "shard": "03",
+      "static_sha256": "5654f2f84b29fcf7607b0fe50ea8ab0c553f739be4314a88b85fc4f9bf332878",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164629060577,
+      "terminal_status": "completed"
+    }
+  ]
+}
