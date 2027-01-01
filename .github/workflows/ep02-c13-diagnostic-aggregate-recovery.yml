@@ -33,8 +33,12 @@ jobs:
           sudo apt-get install -y -qq ffmpeg
           command -v ffmpeg
           command -v ffprobe
-          ffmpeg -version | head -n 1
-          ffprobe -version | head -n 1
+          ffmpeg -version
+          ffprobe -version
+          ffmpeg -hide_banner -demuxers > "$RUNNER_TEMP/ffmpeg-demuxers.txt" 2>&1
+          ffmpeg -hide_banner -encoders > "$RUNNER_TEMP/ffmpeg-encoders.txt" 2>&1
+          grep -E '(^|[[:space:]])image2([[:space:]]|$)' "$RUNNER_TEMP/ffmpeg-demuxers.txt"
+          grep -F 'libx264' "$RUNNER_TEMP/ffmpeg-encoders.txt"
       - name: Reverify all actual old jobs, immutable PNGs and strict failure; diagnostic merge only
         shell: bash
         env:

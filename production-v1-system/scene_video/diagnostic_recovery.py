@@ -10,6 +10,7 @@ REPO='decadentnz03-svg/ro'
 BRANCH='refs/heads/jax-family/de-ch-20270101/ep02-c13-diagnostic-aggregate-recovery'
 OLD_COMMIT='a835c1acde61594c3e70b46f963e7f341e539294'
 FAILED_TOOL_ONLY_PARENT='39b9f7eb6f0c41431db204771da7c4d52240e29f'
+FAILED_ENCODE_PARENT='1e1fd03f528f60cdf7f109b3c05d7452868c2a11'
 OLD_RUN=53160615813
 OLD_AGG_JOB=164623584740
 INITIAL_COMMIT='2a37525039d7e33af5ad2d970878a885e09bb722'
@@ -63,6 +64,22 @@ def exact_core(plan,receipts):
   need(set(map(int,rr['frames']))==set(range(lo,hi+1))|{0} and rr['frames']['0']['rgb_sha256']==anchor,'missing/extra actual original frames')
   for n in range(lo,hi+1):need(n not in owner,'overlapping core');owner[n]=sh
  need(set(owner)==set(range(170)),'incomplete core union');return owner
+def encode_review_sequence(paths_by_n,records,ordered,preview,logpath):
+ """Direct immutable PNG file sequence; no subprocess pipe or optional muxer timescale flags."""
+ need(set(paths_by_n)==set(range(170)) and set(records)==set(map(str,range(170))) and not ordered.exists() and not preview.exists(),'wrong exact encode scope')
+ ordered.mkdir()
+ for n in range(170):
+  src=paths_by_n[n];need(H(src)==records[str(n)]['file_sha256'],'actual original PNG changed before encode')
+  dst=ordered/f'preview_{n:08d}.png';os.link(src,dst)
+  need(H(dst)==records[str(n)]['file_sha256'],'hardlinked original PNG differs')
+ cmd=['ffmpeg','-hide_banner','-v','warning','-nostdin','-framerate','30','-start_number','0','-i',str(ordered/'preview_%08d.png'),'-frames:v','170','-an','-c:v','libx264','-pix_fmt','yuv420p','-preset','fast','-crf','18','-threads','2','-movflags','+faststart',str(preview)]
+ result=subprocess.run(cmd,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+ logpath.write_bytes(result.stdout)
+ if result.returncode:
+  print('ACTUAL_FFMPEG_EXIT',result.returncode,'ACTUAL_FFMPEG_STDERR_BEGIN',result.stdout.decode('utf-8','replace'),'ACTUAL_FFMPEG_STDERR_END',flush=True)
+  raise ValueError('actual direct PNG-sequence encode failed; stderr logged above')
+ need(preview.is_file() and preview.stat().st_size>0,'actual direct sequence encode absent')
+ return cmd
 def main(a):
  import scene_parallel_video as old
  import runner_policy as runners
@@ -71,12 +88,14 @@ def main(a):
  e=os.environ;root=Path.cwd();out=a.out.resolve();need(not out.exists(),'output exists')
  need(e.get('GITHUB_ACTIONS')=='true' and e.get('RUNNER_ENVIRONMENT')=='github-hosted' and e.get('GITHUB_REPOSITORY')==REPO and e.get('GITHUB_REF')==BRANCH and git('rev-parse','HEAD')==e.get('GITHUB_SHA'),'actual dedicated GH hosted recovery only')
  need(H(Path(old.__file__))==LEGACY_SHA and H(Path(runners.__file__))==RUNNER_POLICY_SHA and pillow=='11.0.0','original strict tools changed')
- need([x.split()[1]for x in git('cat-file','-p',e['GITHUB_SHA']).splitlines()if x.startswith('parent ')]==[FAILED_TOOL_ONLY_PARENT],'retry not exact tool-failed recovery child')
+ need([x.split()[1]for x in git('cat-file','-p',e['GITHUB_SHA']).splitlines()if x.startswith('parent ')]==[FAILED_ENCODE_PARENT],'second retry not exact encode-failed recovery child')
+ subprocess.run(['git','fetch','--no-tags','--depth=1','origin',FAILED_ENCODE_PARENT],check=True)
+ need([x.split()[1]for x in git('cat-file','-p',FAILED_ENCODE_PARENT).splitlines()if x.startswith('parent ')]==[FAILED_TOOL_ONLY_PARENT],'encode failed parent not exact first tool-failed child')
  subprocess.run(['git','fetch','--no-tags','--depth=1','origin',FAILED_TOOL_ONLY_PARENT],check=True)
  need([x.split()[1]for x in git('cat-file','-p',FAILED_TOOL_ONLY_PARENT).splitlines()if x.startswith('parent ')]==[OLD_COMMIT],'failed recovery parent not exact original-source child')
  subprocess.run(['git','fetch','--no-tags','--depth=1','origin',OLD_COMMIT],check=True)
  expected_paths={'.github/workflows/ep02-c13-diagnostic-aggregate-recovery.yml','EP02_DIAGNOSTIC_RECOVERY_SHA256SUMS','production-v1-system/scene_video/diagnostic_recovery.py'}
- need(set(git('diff','--name-only',OLD_COMMIT,FAILED_TOOL_ONLY_PARENT).splitlines())==expected_paths and set(git('diff','--name-only',FAILED_TOOL_ONLY_PARENT,e['GITHUB_SHA']).splitlines())==expected_paths,'recovery retry includes unauthorized non-tool changes')
+ need(all(set(git('diff','--name-only',a,b).splitlines())==expected_paths for a,b in ((OLD_COMMIT,FAILED_TOOL_ONLY_PARENT),(FAILED_TOOL_ONLY_PARENT,FAILED_ENCODE_PARENT),(FAILED_ENCODE_PARENT,e['GITHUB_SHA']))),'recovery retry includes unauthorized non-tool/encode changes')
  repo=rd(a.repo);r0=rd(a.old_run);need(repo['full_name']==REPO and repo['private']is False and repo['visibility']=='public','wrong actual repo')
  need(r0['id']==OLD_RUN and r0['run_attempt']==1 and r0['head_sha']==OLD_COMMIT and r0['status']=='completed' and r0['conclusion']=='failure','original run did not terminally fail exact aggregate')
  oldenv={'GITHUB_SHA':OLD_COMMIT,'GITHUB_RUN_ID':str(OLD_RUN),'GITHUB_RUN_ATTEMPT':'1'}
@@ -124,15 +143,8 @@ def main(a):
    records[str(n)]={'file_sha256':fr['file_sha256'],'decoded_rgb_sha256':fr['rgb_sha256'],'actual_camera_lifecycle':life[sh]['frames'][str(n)],'actual_provider_origin':{'provider':'github_actions','run':receipts[sh]['binding']['run'],'actual_original_job_sha256':JOB_SHA,'actual_runner_receipt_sha256':receipts[sh]['receipt_sha256'],'actual_anchor_rgb_sha256':receipts[sh]['frames']['0']['rgb_sha256'],'original_strict_RGB_admission':False,'diagnostic_only':True,'artifact_readback_sha256':H(out/f'{sh}-artifact-readback.json')}};paths_by_n[n]=f
   wr(out/'exact-preview-ordinal-provenance.json',{'schema':1,'scope':'Actual 170 original core PNGs, original exact stock RGB gate FAILED; separate bounded diagnostic 540 preview only, not production raw/picture/stage lock.','stock_job_sha256':JOB_SHA,'frames':records})
   preview=out/'scene-preview-540x960.mp4'
-  with (out/'preview-encode.log').open('wb')as log:
-   proc=subprocess.Popen(['ffmpeg','-hide_banner','-v','warning','-nostdin','-f','image2pipe','-framerate','30','-c:v','png','-i','-','-an','-c:v','libx264','-pix_fmt','yuv420p','-preset','fast','-crf','18','-threads','2','-video_track_timescale','30000','-movie_timescale','48000','-movflags','+faststart',str(preview)],stdin=subprocess.PIPE,stdout=log,stderr=log)
-   try:
-    with proc.stdin:
-     for n in range(170):
-      need(H(paths_by_n[n])==records[str(n)]['file_sha256'],'original PNG mutated'); 
-      with paths_by_n[n].open('rb')as f:shutil.copyfileobj(f,proc.stdin)
-   finally:code=proc.wait()
-   need(code==0,'actual ordered preview encode failed')
+  cmd=encode_review_sequence(paths_by_n,records,tmp/'ordered-original-pngs',preview,out/'preview-encode.log')
+  wr(out/'actual-preview-encode-method.json',{'scope':'Exact 170 sequential original PNG hardlinks; no image2pipe, no filters or flips, no optional timescale flags; ffprobe exact CFR and silent check follows.','command':cmd,'actual_raw_frames':170,'source_ordinals_chronological':True})
   pp=v1.probe_video(preview);need(pp=={'size':[540,960],'frames':170,'fps':'30/1'},'actual preview timing/size changed')
   au=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','a','-show_entries','stream=index','-of','json',str(preview)],text=True));need(au['streams']==[],'unexpected audio')
   wr(out/'preview-receipt.json',{**pp,'preview_sha256':H(preview),'stock_job_sha256':JOB_SHA,'native_sha256':NATIVE,'actual_full_stock_sha256':STOCK,'ordinal_provenance_sha256':H(out/'exact-preview-ordinal-provenance.json'),'original_render_run':OLD_RUN,'actual_recovery_run':int(e['GITHUB_RUN_ID']),'actual_recovery_job':current['id'],'strict_stock_RGB_gate':'FAIL_UNCHANGED','diagnostic_only':True,'actual_anchor_bound_sha256':H(out/'bounded-actual-anchor-diagnostic.json'),'scope':'ACTUAL 540p DIAGNOSTIC REVIEW ONLY all170 unmodified original core PNGs, exact original stock RGB gate FAILED due 1/255 sparse differences, no stock picture/V1.1 approval. Full original-source paired frame QA pending.'})
