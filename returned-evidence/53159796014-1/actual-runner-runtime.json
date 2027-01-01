@@ -1,0 +1,126 @@
+{
+  "attempt": "1",
+  "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+  "commit": "1af2532f0cdb9d1c967e44a9f0b756ed09caf9b7",
+  "ref": "refs/heads/jax-family/de-ch-20270101/ep01",
+  "repository": "decadentnz03-svg/ro",
+  "run": "53159796014",
+  "runner_environment": "github-hosted",
+  "shards": [
+    {
+      "actual_job_id": 164617520199,
+      "attempt": "1",
+      "blender": "Blender 4.3.2",
+      "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+      "commit": "1af2532f0cdb9d1c967e44a9f0b756ed09caf9b7",
+      "graphics_probe": "name of display: :99\ndisplay: :99  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: Mesa (0xffffffff)\n    Device: llvmpipe (LLVM 15.0.7, 256 bits) (0xffffffff)\n    Version: 23.2.1\n    Accelerated: no\n    Video memory: 15987MB\n    Unified memory: yes\n    Preferred profile: core (0x1)\n    Max core profile version: 4.5\n    Max compat profile version: 4.5\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nMemory info (GL_ATI_meminfo):\n    VBO free memory - total: 31 MB, largest block: 31 MB\n    VBO free aux. memory - total: 14607 MB, largest block: 14607 MB\n    Texture free memory - total: 31 MB, largest block: 31 MB\n    Texture free aux. memory - total: 14607 MB, largest block: 14607 MB\n    Renderbuffer free memory - total: 31 MB, largest block: 31 MB\n    Renderbuffer free aux. memory - total: 14607 MB, largest block: 14607 MB\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 4293225209 MB\n    Total available memory: 4293241196 MB\n    Currently available dedicated video memory: 31 MB\nOpenGL vendor string: Mesa\nOpenGL renderer string: llvmpipe (LLVM 15.0.7, 256 bits)\nOpenGL core profile version string: 4.5 (Core Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL core profile shading language version string: 4.50\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.5 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL shading language version string: 4.50\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+      "job": "stock-shard-00",
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep01",
+      "repo_visibility": "public",
+      "repository": "decadentnz03-svg/ro",
+      "run": "53159796014",
+      "runner_environment": "github-hosted",
+      "runner_labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_name": "GitHub Actions 1000000793",
+      "stage": "actual stock shard collection only; no image or V1.1 lock"
+    },
+    {
+      "actual_job_id": 164617520107,
+      "attempt": "1",
+      "blender": "Blender 4.3.2",
+      "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+      "commit": "1af2532f0cdb9d1c967e44a9f0b756ed09caf9b7",
+      "graphics_probe": "name of display: :99\ndisplay: :99  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: Mesa (0xffffffff)\n    Device: llvmpipe (LLVM 15.0.7, 256 bits) (0xffffffff)\n    Version: 23.2.1\n    Accelerated: no\n    Video memory: 15988MB\n    Unified memory: yes\n    Preferred profile: core (0x1)\n    Max core profile version: 4.5\n    Max compat profile version: 4.5\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nMemory info (GL_ATI_meminfo):\n    VBO free memory - total: 31 MB, largest block: 31 MB\n    VBO free aux. memory - total: 14975 MB, largest block: 14975 MB\n    Texture free memory - total: 31 MB, largest block: 31 MB\n    Texture free aux. memory - total: 14975 MB, largest block: 14975 MB\n    Renderbuffer free memory - total: 31 MB, largest block: 31 MB\n    Renderbuffer free aux. memory - total: 14975 MB, largest block: 14975 MB\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 4294634254 MB\n    Total available memory: 4294650243 MB\n    Currently available dedicated video memory: 31 MB\nOpenGL vendor string: Mesa\nOpenGL renderer string: llvmpipe (LLVM 15.0.7, 256 bits)\nOpenGL core profile version string: 4.5 (Core Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL core profile shading language version string: 4.50\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.5 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL shading language version string: 4.50\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+      "job": "stock-shard-01",
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep01",
+      "repo_visibility": "public",
+      "repository": "decadentnz03-svg/ro",
+      "run": "53159796014",
+      "runner_environment": "github-hosted",
+      "runner_labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_name": "GitHub Actions 1000000794",
+      "stage": "actual stock shard collection only; no image or V1.1 lock"
+    },
+    {
+      "actual_job_id": 164617520168,
+      "attempt": "1",
+      "blender": "Blender 4.3.2",
+      "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+      "commit": "1af2532f0cdb9d1c967e44a9f0b756ed09caf9b7",
+      "graphics_probe": "name of display: :99\ndisplay: :99  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: Mesa (0xffffffff)\n    Device: llvmpipe (LLVM 15.0.7, 256 bits) (0xffffffff)\n    Version: 23.2.1\n    Accelerated: no\n    Video memory: 15988MB\n    Unified memory: yes\n    Preferred profile: core (0x1)\n    Max core profile version: 4.5\n    Max compat profile version: 4.5\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nMemory info (GL_ATI_meminfo):\n    VBO free memory - total: 31 MB, largest block: 31 MB\n    VBO free aux. memory - total: 14525 MB, largest block: 14525 MB\n    Texture free memory - total: 31 MB, largest block: 31 MB\n    Texture free aux. memory - total: 14525 MB, largest block: 14525 MB\n    Renderbuffer free memory - total: 31 MB, largest block: 31 MB\n    Renderbuffer free aux. memory - total: 14525 MB, largest block: 14525 MB\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 715815 MB\n    Total available memory: 731803 MB\n    Currently available dedicated video memory: 31 MB\nOpenGL vendor string: Mesa\nOpenGL renderer string: llvmpipe (LLVM 15.0.7, 256 bits)\nOpenGL core profile version string: 4.5 (Core Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL core profile shading language version string: 4.50\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.5 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL shading language version string: 4.50\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+      "job": "stock-shard-02",
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep01",
+      "repo_visibility": "public",
+      "repository": "decadentnz03-svg/ro",
+      "run": "53159796014",
+      "runner_environment": "github-hosted",
+      "runner_labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_name": "GitHub Actions 1000000795",
+      "stage": "actual stock shard collection only; no image or V1.1 lock"
+    },
+    {
+      "actual_job_id": 164617520046,
+      "attempt": "1",
+      "blender": "Blender 4.3.2",
+      "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+      "commit": "1af2532f0cdb9d1c967e44a9f0b756ed09caf9b7",
+      "graphics_probe": "name of display: :99\ndisplay: :99  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: Mesa (0xffffffff)\n    Device: llvmpipe (LLVM 15.0.7, 256 bits) (0xffffffff)\n    Version: 23.2.1\n    Accelerated: no\n    Video memory: 15988MB\n    Unified memory: yes\n    Preferred profile: core (0x1)\n    Max core profile version: 4.5\n    Max compat profile version: 4.5\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nMemory info (GL_ATI_meminfo):\n    VBO free memory - total: 31 MB, largest block: 31 MB\n    VBO free aux. memory - total: 14547 MB, largest block: 14547 MB\n    Texture free memory - total: 31 MB, largest block: 31 MB\n    Texture free aux. memory - total: 14547 MB, largest block: 14547 MB\n    Renderbuffer free memory - total: 31 MB, largest block: 31 MB\n    Renderbuffer free aux. memory - total: 14547 MB, largest block: 14547 MB\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 1040169 MB\n    Total available memory: 1056157 MB\n    Currently available dedicated video memory: 31 MB\nOpenGL vendor string: Mesa\nOpenGL renderer string: llvmpipe (LLVM 15.0.7, 256 bits)\nOpenGL core profile version string: 4.5 (Core Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL core profile shading language version string: 4.50\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.5 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL shading language version string: 4.50\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+      "job": "stock-shard-03",
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep01",
+      "repo_visibility": "public",
+      "repository": "decadentnz03-svg/ro",
+      "run": "53159796014",
+      "runner_environment": "github-hosted",
+      "runner_labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_name": "GitHub Actions 1000000792",
+      "stage": "actual stock shard collection only; no image or V1.1 lock"
+    },
+    {
+      "actual_job_id": 164617519786,
+      "attempt": "1",
+      "blender": "Blender 4.3.2",
+      "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+      "commit": "1af2532f0cdb9d1c967e44a9f0b756ed09caf9b7",
+      "graphics_probe": "name of display: :99\ndisplay: :99  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: Mesa (0xffffffff)\n    Device: llvmpipe (LLVM 15.0.7, 256 bits) (0xffffffff)\n    Version: 23.2.1\n    Accelerated: no\n    Video memory: 15988MB\n    Unified memory: yes\n    Preferred profile: core (0x1)\n    Max core profile version: 4.5\n    Max compat profile version: 4.5\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nMemory info (GL_ATI_meminfo):\n    VBO free memory - total: 31 MB, largest block: 31 MB\n    VBO free aux. memory - total: 14587 MB, largest block: 14587 MB\n    Texture free memory - total: 31 MB, largest block: 31 MB\n    Texture free aux. memory - total: 14587 MB, largest block: 14587 MB\n    Renderbuffer free memory - total: 31 MB, largest block: 31 MB\n    Renderbuffer free aux. memory - total: 14587 MB, largest block: 14587 MB\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 786909 MB\n    Total available memory: 802897 MB\n    Currently available dedicated video memory: 31 MB\nOpenGL vendor string: Mesa\nOpenGL renderer string: llvmpipe (LLVM 15.0.7, 256 bits)\nOpenGL core profile version string: 4.5 (Core Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL core profile shading language version string: 4.50\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.5 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL shading language version string: 4.50\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+      "job": "stock-shard-04",
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep01",
+      "repo_visibility": "public",
+      "repository": "decadentnz03-svg/ro",
+      "run": "53159796014",
+      "runner_environment": "github-hosted",
+      "runner_labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_name": "GitHub Actions 1000000791",
+      "stage": "actual stock shard collection only; no image or V1.1 lock"
+    },
+    {
+      "actual_job_id": 164617520426,
+      "attempt": "1",
+      "blender": "Blender 4.3.2",
+      "blender_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+      "commit": "1af2532f0cdb9d1c967e44a9f0b756ed09caf9b7",
+      "graphics_probe": "name of display: :99\ndisplay: :99  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: Mesa (0xffffffff)\n    Device: llvmpipe (LLVM 15.0.7, 256 bits) (0xffffffff)\n    Version: 23.2.1\n    Accelerated: no\n    Video memory: 15987MB\n    Unified memory: yes\n    Preferred profile: core (0x1)\n    Max core profile version: 4.5\n    Max compat profile version: 4.5\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nMemory info (GL_ATI_meminfo):\n    VBO free memory - total: 31 MB, largest block: 31 MB\n    VBO free aux. memory - total: 14603 MB, largest block: 14603 MB\n    Texture free memory - total: 31 MB, largest block: 31 MB\n    Texture free aux. memory - total: 14603 MB, largest block: 14603 MB\n    Renderbuffer free memory - total: 31 MB, largest block: 31 MB\n    Renderbuffer free aux. memory - total: 14603 MB, largest block: 14603 MB\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 4293070338 MB\n    Total available memory: 4293086326 MB\n    Currently available dedicated video memory: 31 MB\nOpenGL vendor string: Mesa\nOpenGL renderer string: llvmpipe (LLVM 15.0.7, 256 bits)\nOpenGL core profile version string: 4.5 (Core Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL core profile shading language version string: 4.50\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.5 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL shading language version string: 4.50\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.2.1-1ubuntu3.1~22.04.4\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+      "job": "stock-shard-05",
+      "ref": "refs/heads/jax-family/de-ch-20270101/ep01",
+      "repo_visibility": "public",
+      "repository": "decadentnz03-svg/ro",
+      "run": "53159796014",
+      "runner_environment": "github-hosted",
+      "runner_labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_name": "GitHub Actions 1000000796",
+      "stage": "actual stock shard collection only; no image or V1.1 lock"
+    }
+  ],
+  "stage": "parallel six actual provider collections aggregated, NO render/V1.1 lock"
+}
