@@ -1,0 +1,113 @@
+name: JFCH02 S01 C14 four exact stock native collections (no render)
+on:
+  push:
+    branches: ["jax-family/de-ch-20270101/ep02-c14-production-s01"]
+    paths: [".github/workflows/ep02-s01-c14-stock-parallel.yml"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stock-shards:
+    name: stock-shard-${{ matrix.shard }}
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c14-production-s01'
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: ["00", "01", "02", "03"]
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    env:
+      BLENDER_VERSION: "4.3.2"
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      LIBGL_ALWAYS_SOFTWARE: "1"
+      STOCK_SHARD: ${{ matrix.shard }}
+    steps:
+      - name: Check out exact committed preparation scope
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Install exact official Blender and verification tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          file=blender-${BLENDER_VERSION}-linux-x64.tar.xz
+          base=https://download.blender.org/release/Blender4.3
+          cd "$RUNNER_TEMP"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/$file"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/blender-${BLENDER_VERSION}.sha256"
+          grep -E "^[0-9a-fA-F]{64} +\*?${file//./\\.}$" "blender-${BLENDER_VERSION}.sha256" > exact-blender.sha256
+          test "$(wc -l < exact-blender.sha256)" -eq 1
+          sha256sum --check exact-blender.sha256
+          tar -xJf "$file"
+          printf '%s\n' "$RUNNER_TEMP/blender-${BLENDER_VERSION}-linux-x64" >> "$GITHUB_PATH"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg xvfb mesa-utils libgl1-mesa-dri
+          python -m pip install --disable-pip-version-check Pillow==11.0.0
+      - name: Collect exact stock shard with independent temporary spec
+        shell: bash
+        env:
+          GH_COLLECT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
+          test "$GITHUB_REF" = refs/heads/jax-family/de-ch-20270101/ep02-c14-production-s01
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/provider-repository-readback.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/provider-jobs-readback.json"
+          unset GH_COLLECT_TOKEN
+          sha256sum --check EP02_S01_STOCK_TOOL_SHA256SUMS
+          python -B production-v1-system/stock_shards/s01_c14_parallel.py collect --root JFCH02/S01 --shard "$STOCK_SHARD" --out "returned-stock-shards/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/$STOCK_SHARD" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
+      - name: Return only this shard to its unique immutable generated branch
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash production-v1-system/stock_shards/push-generated-stock.sh shard "$STOCK_SHARD"
+  stock-aggregate:
+    name: stock-aggregate
+    needs: stock-shards
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c14-production-s01'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Check out exact original committed preparation scope
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Verify all four terminal standard jobs and merge exact stock evidence
+        shell: bash
+        env:
+          GH_COLLECT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
+          test "$GITHUB_REF" = refs/heads/jax-family/de-ch-20270101/ep02-c14-production-s01
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/provider-repository-readback.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/provider-jobs-readback.json"
+          unset GH_COLLECT_TOKEN
+          sha256sum --check EP02_S01_STOCK_TOOL_SHA256SUMS
+          python -B production-v1-system/stock_shards/s01_c14_parallel.py merge --root JFCH02/S01 --out "returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
+      - name: Return exact merged native evidence only to dedicated EP02 branch
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash production-v1-system/stock_shards/push-generated-stock.sh aggregate
+      - name: Fail closed if the genuine global numerical gate failed
+        shell: bash
+        run: |
+          python -B -c 'import json,os; p="returned-evidence/"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"]+"/prepare-result.json"; assert json.load(open(p))["global_numerical_gate_ok"] is True, "Actual numerical scope failed; returned evidence remains for diagnosis; no render admission."'

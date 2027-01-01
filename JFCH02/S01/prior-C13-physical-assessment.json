@@ -1,0 +1,929 @@
+{
+  "schema": 1,
+  "producer": "/root/a2_bed",
+  "qa": "/root/a5_qa",
+  "root": "/root",
+  "native_sha256": "1d7a9f7e27979b960b299a7184adffe44deb3d876203658c9654e4f023f89ec2",
+  "snapshot_sha256": "d007aaacadc3d714a97d6a41d7be89ef138cf5f2678bdb0be65c439dc201b375",
+  "method": "actual_loaded_native_review",
+  "status": "PASS",
+  "scope": "NUMERICAL PHYSICAL ONLY. C13 actual current full170 independently validated; exact 540 preview code/scene QA pending, no stock V1.1 visual lock.",
+  "ranges": [
+    {
+      "range": [
+        0,
+        169
+      ],
+      "checks": {
+        "ground_support": {
+          "status": "PASS",
+          "basis": "Exact current C13 actual all170 support-ray data equals C12; visible 2930 actor sole+2720 own-bed leg provider rows, 46040 actual direct sole support rays, max abs bottom 3.5762786865234375e−7 BU / direct ray 4.43419111206822e−7 BU; no unresolved support. Existing C12 actual 37028 source role foot vertex rays and intended winner hops, no failures."
+        },
+        "prop_contact_collision": {
+          "status": "PASS",
+          "basis": "Actual C13 all source actor/prop/art states equal independently measured C12. Full C12 actual 23460 cross groups, no unintended actor-prop/cross-actor or nonadjacent self; source n103 right arm contact .00100004673 BU; visible physical mattress split and debris after n108 (C11 owner approved). Exact actual six measured same-bed joints bounded to intended source inset/layer, no cross assembly or detached-piece intersection; hidden alternate geometry explicitly classified."
+        },
+        "environment_collision": {
+          "status": "PASS",
+          "basis": "Exact current 18675 actual provider occurrences /136 pairs all170 same as fully adjudicated C12. Visible actual sole/bedleg support, ordinary and purple half assembly, 616 visible same-red-bed fracture joins, 5115 hidden rows; all current visibility/role motion/art state identical to C12. No unresolved pair."
+        },
+        "frustum": {
+          "status": "PASS",
+          "basis": "Current actual full170 exact provider cinema camera data vs producer clean saved C13 source-key fit within1e-5; no inside closed solid or near-clip, five original cuts and actual cinematic depths1/2/2/2/1. Blue pan, elevated yellow push and winner slow push fixed per owner22:17; actual narrator/red n0..26,95..136 camera unchanged from accepted C11/C12. Direct source key boxes/rays and deliberate source crop only; 540 perceptual visual comparison pending."
+        },
+        "occlusion": {
+          "status": "PASS",
+          "basis": "Numerical source role/camera placement and actual source-relative meaningful key points, active depth/cinema verified full current170; source expected intentional foreground crop and distant role substitutions. No visual/perceptual approval; actual 540 every-frame paired QA with original required."
+        },
+        "continuity": {
+          "status": "PASS",
+          "basis": "Actual current170 n0..169, F0..338 even mapped exact, 12 active/full13 donors, exact 6 props/109 art all170, source expression/FX ledger all170 exact actual, no changes in C13 besides source camera paths; bed break n108 after n103 strike and red elimination n127→n128, bed remains. Actual source scene preview QA pending."
+        }
+      },
+      "reviewed_intersections": [
+        {
+          "actor": "BlondDark | Left Leg",
+          "art": "island.purple",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 1.1920929e-07 BU."
+        },
+        {
+          "actor": "BlondDark | Right Leg",
+          "art": "island.purple",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 1.1920929e-07 BU."
+        },
+        {
+          "actor": "CatBlack | Left Leg",
+          "art": "island.purple",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 1.1920929e-07 BU."
+        },
+        {
+          "actor": "CatBlack | Right Leg",
+          "art": "island.purple",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.05000532e-07 BU."
+        },
+        {
+          "actor": "Grandma | Left Leg",
+          "art": "island.green",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.05000532e-07 BU."
+        },
+        {
+          "actor": "Grandma | Right Leg",
+          "art": "island.green",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 1.1920929e-07 BU."
+        },
+        {
+          "actor": "Lead | Left Leg",
+          "art": "island.purple",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 1.1920929e-07 BU."
+        },
+        {
+          "actor": "Lead | Right Leg",
+          "art": "island.purple",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 1.1920929e-07 BU."
+        },
+        {
+          "actor": "Sky02 blue.blond BlondWhite | Left Leg",
+          "art": "island.blue",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 128 occurrences from actual C12. Actual visible own island support 128 rows, 1536 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 1.1920929e-07 BU."
+        },
+        {
+          "actor": "Sky02 blue.blond BlondWhite | Left Leg",
+          "art": "island.red",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 42 occurrences from actual C12. Actual visible own island support 42 rows, 504 direct rays, max |bottom gap| 3.57627869e-07 BU, max |ray gap| 4.43419111e-07 BU."
+        },
+        {
+          "actor": "Sky02 blue.blond BlondWhite | Right Leg",
+          "art": "island.blue",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 128 occurrences from actual C12. Actual visible own island support 128 rows, 1536 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 5.23731956e-08 BU."
+        },
+        {
+          "actor": "Sky02 blue.blond BlondWhite | Right Leg",
+          "art": "island.red",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 42 occurrences from actual C12. Actual visible own island support 42 rows, 504 direct rays, max |bottom gap| 3.57627869e-07 BU, max |ray gap| 3.57627869e-07 BU."
+        },
+        {
+          "actor": "Sky02 blue.long-dark Brunette | Left Leg",
+          "art": "island.blue",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.05000532e-07 BU."
+        },
+        {
+          "actor": "Sky02 blue.long-dark Brunette | Right Leg",
+          "art": "island.blue",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.05000532e-07 BU."
+        },
+        {
+          "actor": "Sky02 red.rust-hair AuburnPlaid | Left Leg",
+          "art": "island.red",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 128 rows, 1536 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.90791775e-07 BU. Actual 42 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "Sky02 red.rust-hair AuburnPlaid | Right Leg",
+          "art": "island.red",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 128 rows, 1536 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.90791775e-07 BU. Actual 42 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "Sky02 yellow.dark-short SkyBlue | Left Leg",
+          "art": "island.yellow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 147 occurrences from actual C12. Actual visible own island support 147 rows, 1764 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.05000532e-07 BU."
+        },
+        {
+          "actor": "Sky02 yellow.dark-short SkyBlue | Right Leg",
+          "art": "island.yellow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 147 occurrences from actual C12. Actual visible own island support 147 rows, 1764 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.05000532e-07 BU."
+        },
+        {
+          "actor": "Sky02 yellow.rust-hair AuburnPlaid | Left Leg",
+          "art": "island.yellow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.05000532e-07 BU."
+        },
+        {
+          "actor": "Sky02 yellow.rust-hair AuburnPlaid | Right Leg",
+          "art": "island.yellow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 2040 direct rays, max |bottom gap| 1.1920929e-07 BU, max |ray gap| 2.05000532e-07 BU."
+        },
+        {
+          "actor": "bed.blue.blanket",
+          "art": "bed.blue.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.blanket",
+          "art": "bed.blue.pillow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.frame",
+          "art": "bed.blue.headboard",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.frame",
+          "art": "bed.blue.leg.-0.68.-0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.frame",
+          "art": "bed.blue.leg.-0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.frame",
+          "art": "bed.blue.leg.0.68.-0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.frame",
+          "art": "bed.blue.leg.0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.frame",
+          "art": "bed.blue.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.headboard",
+          "art": "bed.blue.leg.-0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.headboard",
+          "art": "bed.blue.leg.0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.headboard",
+          "art": "bed.blue.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed blue (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.blue.leg.-0.68.-0.91",
+          "art": "island.blue",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.blue.leg.-0.68.0.91",
+          "art": "island.blue",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.blue.leg.0.68.-0.91",
+          "art": "island.blue",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.blue.leg.0.68.0.91",
+          "art": "island.blue",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.green.blanket",
+          "art": "bed.green.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.blanket",
+          "art": "bed.green.pillow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.frame",
+          "art": "bed.green.headboard",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.frame",
+          "art": "bed.green.leg.-0.68.-0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.frame",
+          "art": "bed.green.leg.-0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.frame",
+          "art": "bed.green.leg.0.68.-0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.frame",
+          "art": "bed.green.leg.0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.frame",
+          "art": "bed.green.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.headboard",
+          "art": "bed.green.leg.-0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.headboard",
+          "art": "bed.green.leg.0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.headboard",
+          "art": "bed.green.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed green (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.green.leg.-0.68.-0.91",
+          "art": "island.green",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.green.leg.-0.68.0.91",
+          "art": "island.green",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.green.leg.0.68.-0.91",
+          "art": "island.green",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.green.leg.0.68.0.91",
+          "art": "island.green",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.purple.-1.headboard",
+          "art": "bed.purple.-1.slab",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly bed.purple.half.-1 (bedrock_same_half_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.purple.-1.pillow",
+          "art": "bed.purple.-1.slab",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly bed.purple.half.-1 (bedrock_same_half_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.purple.1.headboard",
+          "art": "bed.purple.1.slab",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly bed.purple.half.1 (bedrock_same_half_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.purple.1.pillow",
+          "art": "bed.purple.1.slab",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly bed.purple.half.1 (bedrock_same_half_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.red.blanket",
+          "art": "bed.red.break.blanket.left",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.blanket",
+          "art": "bed.red.break.blanket.right",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.blanket",
+          "art": "bed.red.break.mattress.left",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.blanket",
+          "art": "bed.red.break.mattress.right",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.blanket",
+          "art": "bed.red.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 108 intentional same native semantic bed assembly Semantic bed red (ordinary_same_assembly); no other assembly or actor. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.blanket",
+          "art": "bed.red.pillow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 137 occurrences from actual C12. Actual 108 intentional same native semantic bed assembly Semantic bed red (ordinary_same_assembly); no other assembly or actor. Actual 29 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.left",
+          "art": "bed.red.break.foam-fragment.on-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.left",
+          "art": "bed.red.break.headboard.jagged-stumps",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.left",
+          "art": "bed.red.break.wood-fragment.on-floor",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.left",
+          "art": "bed.red.break.wood-fragment.on-left-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.left",
+          "art": "bed.red.break.wood-fragment.on-right-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.left",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.right",
+          "art": "bed.red.break.blanket.left",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.right",
+          "art": "bed.red.break.foam-fragment.on-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.right",
+          "art": "bed.red.break.headboard.jagged-stumps",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.right",
+          "art": "bed.red.break.wood-fragment.on-floor",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.right",
+          "art": "bed.red.break.wood-fragment.on-left-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.right",
+          "art": "bed.red.break.wood-fragment.on-right-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.blanket.right",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.foam-fragment.on-top",
+          "art": "bed.red.break.wood-fragment.on-floor",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.foam-fragment.on-top",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.headboard.jagged-stumps",
+          "art": "bed.red.break.wood-fragment.on-right-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.headboard.jagged-stumps",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.left",
+          "art": "bed.red.break.blanket.left",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 12; preserved physical bed fracture, not a cross-assembly collision. Actual authored bedding surface layer or attached broken wooden headboard mount, not detached-piece contact; exact direct source geometry and prior approved broken-bed image. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.left",
+          "art": "bed.red.break.blanket.right",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.left",
+          "art": "bed.red.break.foam-fragment.on-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.left",
+          "art": "bed.red.break.headboard.jagged-stumps",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 7; preserved physical bed fracture, not a cross-assembly collision. new same-bed headboard seam at mattress back only (0.020 BU), not mattress crossing frame; actual anchor y-axis overlap measured [0.01999986171722412, 0.01999986171722412], exact relevant art state static across all 62 rows. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.left",
+          "art": "bed.red.break.wood-fragment.on-floor",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.left",
+          "art": "bed.red.break.wood-fragment.on-left-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.left",
+          "art": "bed.red.break.wood-fragment.on-right-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.left",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.right",
+          "art": "bed.red.break.blanket.left",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.right",
+          "art": "bed.red.break.blanket.right",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 12; preserved physical bed fracture, not a cross-assembly collision. Actual authored bedding surface layer or attached broken wooden headboard mount, not detached-piece contact; exact direct source geometry and prior approved broken-bed image. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.right",
+          "art": "bed.red.break.headboard.jagged-stumps",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 12; preserved physical bed fracture, not a cross-assembly collision. new same-bed headboard seam at mattress back only (0.055 BU), not mattress crossing frame; actual anchor y-axis overlap measured [0.0550001859664917, 0.0550001859664917], exact relevant art state static across all 62 rows. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.right",
+          "art": "bed.red.break.mattress.left",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.right",
+          "art": "bed.red.break.wood-fragment.on-left-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.right",
+          "art": "bed.red.break.wood-fragment.on-right-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.mattress.right",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.wood-fragment.on-floor",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.wood-fragment.on-left-top",
+          "art": "bed.red.break.foam-fragment.on-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.wood-fragment.on-left-top",
+          "art": "bed.red.break.wood-fragment.on-floor",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.wood-fragment.on-left-top",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.wood-fragment.on-right-top",
+          "art": "bed.red.break.foam-fragment.on-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.wood-fragment.on-right-top",
+          "art": "bed.red.break.wood-fragment.on-floor",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.wood-fragment.on-right-top",
+          "art": "bed.red.break.wood-fragment.on-left-top",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.break.wood-fragment.on-right-top",
+          "art": "island.green",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 108 occurrences from actual C12. Actual 108 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.frame",
+          "art": "bed.red.break.headboard.jagged-stumps",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 4; preserved physical bed fracture, not a cross-assembly collision. Actual authored bedding surface layer or attached broken wooden headboard mount, not detached-piece contact; exact direct source geometry and prior approved broken-bed image."
+        },
+        {
+          "actor": "bed.red.frame",
+          "art": "bed.red.break.mattress.left",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 11; preserved physical bed fracture, not a cross-assembly collision. new mattress supported on old frame, same .02 inset as old intact; actual anchor z-axis overlap measured [0.02000001072883606, 0.02000001072883606], exact relevant art state static across all 62 rows."
+        },
+        {
+          "actor": "bed.red.frame",
+          "art": "bed.red.break.mattress.right",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 11; preserved physical bed fracture, not a cross-assembly collision. new mattress supported on old frame, same .02 inset as old intact; actual anchor z-axis overlap measured [0.02000001072883606, 0.02000001072883606], exact relevant art state static across all 62 rows."
+        },
+        {
+          "actor": "bed.red.frame",
+          "art": "bed.red.leg.-0.68.-0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed red (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.red.frame",
+          "art": "bed.red.leg.-0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed red (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.red.frame",
+          "art": "bed.red.leg.0.68.-0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed red (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.red.frame",
+          "art": "bed.red.leg.0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed red (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.red.frame",
+          "art": "bed.red.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 108 intentional same native semantic bed assembly Semantic bed red (ordinary_same_assembly); no other assembly or actor. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.leg.-0.68.-0.91",
+          "art": "island.red",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.red.leg.-0.68.0.91",
+          "art": "bed.red.break.headboard.jagged-stumps",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 6; preserved physical bed fracture, not a cross-assembly collision. Actual authored bedding surface layer or attached broken wooden headboard mount, not detached-piece contact; exact direct source geometry and prior approved broken-bed image."
+        },
+        {
+          "actor": "bed.red.leg.-0.68.0.91",
+          "art": "island.red",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.red.leg.0.68.-0.91",
+          "art": "island.red",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 1.71582485e-07 BU."
+        },
+        {
+          "actor": "bed.red.leg.0.68.0.91",
+          "art": "bed.red.break.headboard.jagged-stumps",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 visible same red bed joint BVH rows, max triangle pairs 6; preserved physical bed fracture, not a cross-assembly collision. Actual authored bedding surface layer or attached broken wooden headboard mount, not detached-piece contact; exact direct source geometry and prior approved broken-bed image."
+        },
+        {
+          "actor": "bed.red.leg.0.68.0.91",
+          "art": "island.red",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.red.mattress",
+          "art": "bed.red.break.blanket.left",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.mattress",
+          "art": "bed.red.break.blanket.right",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.mattress",
+          "art": "bed.red.break.headboard.jagged-stumps",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.mattress",
+          "art": "bed.red.break.mattress.left",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.mattress",
+          "art": "bed.red.break.mattress.right",
+          "status": "FALSE_POSITIVE",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 62 occurrences from actual C12. Actual 62 alternate mesh rows have at least one render-hidden object; source n108 old and new physical mesh visibility swapped, source elimination timing retained. Collector sees hidden geometry conservatively."
+        },
+        {
+          "actor": "bed.red.pillow",
+          "art": "bed.red.break.blanket.left",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 29 occurrences from actual C12. Actual 29 visible same red bed joint BVH rows, max triangle pairs 7; preserved physical bed fracture, not a cross-assembly collision. same source normal layered pillow/blanket .05 as old intact; actual anchor z-axis overlap measured [0.04999995231628418, 0.04999995231628418], exact relevant art state static across all 29 rows."
+        },
+        {
+          "actor": "bed.red.pillow",
+          "art": "bed.red.break.blanket.right",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 29 occurrences from actual C12. Actual 29 visible same red bed joint BVH rows, max triangle pairs 7; preserved physical bed fracture, not a cross-assembly collision. same source normal layered pillow/blanket .05 as old intact; actual anchor z-axis overlap measured [0.04999995231628418, 0.04999995231628418], exact relevant art state static across all 29 rows."
+        },
+        {
+          "actor": "bed.yellow.blanket",
+          "art": "bed.yellow.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.blanket",
+          "art": "bed.yellow.pillow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.frame",
+          "art": "bed.yellow.headboard",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.frame",
+          "art": "bed.yellow.leg.-0.68.-0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.frame",
+          "art": "bed.yellow.leg.-0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.frame",
+          "art": "bed.yellow.leg.0.68.-0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.frame",
+          "art": "bed.yellow.leg.0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.frame",
+          "art": "bed.yellow.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.headboard",
+          "art": "bed.yellow.leg.-0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.headboard",
+          "art": "bed.yellow.leg.0.68.0.91",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.headboard",
+          "art": "bed.yellow.mattress",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual 170 intentional same native semantic bed assembly Semantic bed yellow (ordinary_same_assembly); no other assembly or actor."
+        },
+        {
+          "actor": "bed.yellow.leg.-0.68.-0.91",
+          "art": "island.yellow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.yellow.leg.-0.68.0.91",
+          "art": "island.yellow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.yellow.leg.0.68.-0.91",
+          "art": "island.yellow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        },
+        {
+          "actor": "bed.yellow.leg.0.68.0.91",
+          "art": "island.yellow",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Exact current C13 actual ordered candidate pair unchanged all 170 occurrences from actual C12. Actual visible own island support 170 rows, 680 direct rays, max |bottom gap| 0 BU, max |ray gap| 8.57912426e-08 BU."
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "C13-A5-independent-current-actual-data-attestation.json",
+      "sha256": "9a62a8a1a10716a4ee112a30b0810605499334a179eaebe257a14c8b64af89a2"
+    },
+    {
+      "path": "C13-root-current-numerical-and-preview-capacity-signoff.json",
+      "sha256": "9fd383030072fc9e8de664e5fab10ef0c6ecb39ee463b63197a943572f7073ca"
+    },
+    {
+      "path": "C13-actual-C12-provider-comparison.json",
+      "sha256": "2c74be7cba5182c8c5141490c669b9f91f6e930fd3d119116b119fe5a8addb0f"
+    },
+    {
+      "path": "C12-actual-provider-support-review-final.json",
+      "sha256": "9cf7c529cd11a029095c14a00e2fbfa442efc1bbbe06350a5cda517d68b0835a"
+    },
+    {
+      "path": "C12-actual-fracture-contact-depth.json",
+      "sha256": "efab60673f5777c8f1f8eeb86bcace3677a2b9e997f2d8fdd91deaeee5d9bf62"
+    },
+    {
+      "path": "physical-native-C12.json",
+      "sha256": "7977ab3eb787e7a1e7a5a4a565435bb10c76c01502ee4089f14df1a3534f62ba"
+    },
+    {
+      "path": "C12-expression-source-ledger-plan.json",
+      "sha256": "d96a166381b3ce3c132c4aaf2027cf6030e874c0aacac896393be9ce49ace107"
+    },
+    {
+      "path": "C13-actual-expression-fx-retest.json",
+      "sha256": "a28b4fd7be9de7190564818cb6cb7edc6b096dbdc53d5905e2d6fad061fd8398"
+    },
+    {
+      "path": "C13-actual-source-camera-retest.json",
+      "sha256": "9bc9ee95fe9ae3df9ab4dc470e2b6b2dc829b65c7821c387dfe0e872aba62a6e"
+    },
+    {
+      "path": "C13-exact-source-camera-fit.json",
+      "sha256": "c14fb441b876a43792ec2c2ff72237ec989df827893ff797fd2140ee375689c7"
+    },
+    {
+      "path": "C11-owner-base-still-approval.json",
+      "sha256": "a22f2cfe16582dcc9862ff63f6b635cfbece60d26ce2a88b90fc6b63db0e5feb"
+    },
+    {
+      "path": "C11-damage-actual-physical-projection.json",
+      "sha256": "dc0d9c5e2674ca2e8b7ee0528147290e0a21f1af5b9e5291435506a9b412f198"
+    },
+    {
+      "path": "C11-blue-hand-close-fit.json",
+      "sha256": "952368360707491678159fc6ab4d4cae5253da129e72cfed7d5b8a64a35414e2"
+    },
+    {
+      "path": "actual-runner-runtime.json",
+      "sha256": "fe5611087b4e21f7badd93b6970ece67ca02aa959982d38572de5145d6b8626f"
+    },
+    {
+      "path": "actual-provider-prepare-result.json",
+      "sha256": "462da4e4812ee5724b7223adccb03db26744538d974bef4a7734dd5ac99d950e"
+    },
+    {
+      "path": "actual-completed-provider-readback.json",
+      "sha256": "664e2557baa4ebff880b36f8a868b8ddab05de18a2e5809a9a739373280b0891"
+    }
+  ]
+}
