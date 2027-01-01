@@ -22,7 +22,7 @@ git add -- "$out/"
 while IFS= read -r p; do
   case "$p" in "$out/"*) ;; *) exit 2;; esac
 done < <(git diff --cached --name-only)
-git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH01 R17C $mode stock evidence run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT ${2:-}"
+git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH01 R18B $mode stock evidence run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT ${2:-}"
 export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
 cat > "$GIT_ASKPASS" <<'ASKPASS'
 #!/bin/sh

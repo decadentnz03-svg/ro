@@ -1,0 +1,129 @@
+{
+  "scope": "Producer visually inspected exact user-supplied source f76 and previous actual R17C render. Source visible composition manually approximated from same image for framing decisions, not camera calibration/pixel-tracing. Candidate bounds/ray results are actual native in-memory projection at f39 before save; fresh saved-native targeted proof and actual GitHub still remain mandatory.",
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "source_ordinal": 76,
+  "source_pts": 19456,
+  "time_base": "1/15360",
+  "source_exact_decoded_png_sha256": "3a8e4fa7692e1a9b016b6340831f788be204052a4b053d58d099b3499861b7db",
+  "current_native_sha256": "d07cef262b7e5ff31a810a113ab268496fcefbb96e2337af18e9370c92ac4c88",
+  "source_observed": "Frame f76: both facing inward in near-level side two-shot, lead left partially cropped, Grandma on right at similar apparent height, decorated brown present held between torsos prominently; no tree foreground. Source repeat reverse motif n25–50 and188–213. Preserve relative on-screen roles, source camera timing/push and hands. Prior actual scene shoulder blocked transfer.",
+  "approx_source_visible_ndc_bbox_xyxy_order": "xmin,xmax,ymin,ymax",
+  "approx_source_observed_boxes": {
+    "lead_head": [
+      0,
+      0.31,
+      0.61,
+      0.82
+    ],
+    "Grandma_head": [
+      0.64,
+      0.945,
+      0.564,
+      0.74
+    ],
+    "parcel": [
+      0.13,
+      0.53,
+      0.435,
+      0.614
+    ]
+  },
+  "prior_actual_camera_projection": {
+    "lead_to_Grandma_head_height_ratio": 1.83,
+    "lead_to_Grandma_head_width_ratio": 1.869,
+    "gift_projected_bbox": [
+      0.345,
+      0.603,
+      0.524,
+      0.638
+    ],
+    "lead_head_bbox": [
+      0.002,
+      0.417,
+      0.515,
+      0.709
+    ],
+    "Grandma_head_bbox": [
+      0.682,
+      0.904,
+      0.563,
+      0.669
+    ],
+    "lead_arm_tip_first_hits_of_9": 3,
+    "Grandma_arm_tip_first_hits_of_9": 2,
+    "camera_world_pos": [
+      3.069705009460449,
+      4.549489974975586,
+      4.433133125305176
+    ],
+    "camera_lens_mm": 28.0
+  },
+  "selected_source_side_camera_projection": {
+    "lead_to_Grandma_head_height_ratio": 1.266,
+    "lead_to_Grandma_head_width_ratio": 1.402,
+    "gift_projected_bbox": [
+      0.366,
+      0.576,
+      0.526,
+      0.627
+    ],
+    "lead_head_bbox": [
+      -0.116,
+      0.24,
+      0.583,
+      0.759
+    ],
+    "Grandma_head_bbox": [
+      0.701,
+      0.955,
+      0.55,
+      0.689
+    ],
+    "lead_arm_tip_first_hits_of_9": 9,
+    "Grandma_arm_tip_first_hits_of_9": 7,
+    "camera_world_pos": [
+      0.3499999940395355,
+      5.199999809265137,
+      3.4000000953674316
+    ],
+    "camera_lens_mm": 26.0
+  },
+  "selected_position_aim": [
+    -0.15,
+    0.75,
+    2.65
+  ],
+  "source_tree_cutaway_exact_names": [
+    "R5 seasonal tree actual trunk",
+    "R5 seasonal tree grounded base",
+    "glass bauble",
+    "glass bauble.001",
+    "glass bauble.002",
+    "glass bauble.003",
+    "glass bauble.004",
+    "glass bauble.005",
+    "glass bauble.006",
+    "glass bauble.007",
+    "glass bauble.008",
+    "glass bauble.009",
+    "glass bauble.010",
+    "glass bauble.011",
+    "glass bauble.012",
+    "glass bauble.013",
+    "glass bauble.014",
+    "seasonal tree",
+    "seasonal tree.001",
+    "seasonal tree.002"
+  ],
+  "source_cutaway_ranges": [
+    [
+      25,
+      50
+    ],
+    [
+      188,
+      213
+    ]
+  ],
+  "remaining_differences": "Current approved actor head/body shapes and source-timed rigid parcel pose differ from original; source parcel projected width larger and offset more left. No fabricated exact 3D source extrinsic: next actual user/A5 image judges whether key handoff now matches. Exact current same pose used, source angle/relative head height closer, not arbitrary readability angle."
+}

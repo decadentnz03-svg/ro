@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Exact R17C nonrender evidence collection and aggregate; no production stage approval."""
+"""Exact R18B nonrender evidence collection and aggregate; no production stage approval."""
 import argparse, hashlib, json, math, os, pathlib, re, shutil, subprocess, sys, tempfile, gzip
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 import v1, style_guard as style, family_policy as family, cinematic_guard as cinema
-NATIVE="4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393"
-SPEC="7e7ab181a639d5c97fda876708278e210dc03771d74030f1d9d56ad352030021"
+NATIVE="d07cef262b7e5ff31a810a113ab268496fcefbb96e2337af18e9370c92ac4c88"
+SPEC="0a36e71beb12330904cbb720b8899e1cee0f7ca5e9578e06e84d14b0ace7c5ad"
 INVENTORY="d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc"
 COLLECTOR="0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9"
 V1="684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
