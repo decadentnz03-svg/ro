@@ -1,0 +1,10 @@
+JAX FAMILY / AGENT LOG STANDARD — V6 (2027-01-01)
+Each agent maintains their own .txt diary; Root is the sole writer to the dedicated agent-logs GitHub branch, no workflows on this branch. Append after EACH distinct task or meaningful blocker: code/authoring, workflow code/change, actual GitHub run, visual QA, fix/retest, handoff. Do not delay user images to upload logs.
+Use this compact format:
+UTC | VN (+07) | AGENT | EP/SCENE/ROLE | TASK
+Action/code/commit/run/job: exact observed identifiers (or N/A)
+Evidence SHA and actual result: technical/actual visual/approval distinguished
+Iterations: code +x / provider render +y / QA +z (observed; unknown if historical; don't invent)
+Issue ID, observed problem, cause or INVESTIGATING, fix/new basis, actual retest/decision:
+Avoidable lesson / next blocker:
+No private data, Library IDs, credentials, local paths, raw input media/rig/audio, or sensitive logs. Public GitHub operation identifiers + non-sensitive exact hashes are sufficient. Mark prior historical entries MIGRATED/RECORDED AT current time; don't invent old timestamps. Maintain append-only V5 FAIL -> ACK -> FIX -> ACTUAL RETEST ledger; visual issues need real new pictures, not numerical-only PASS. 360° appearance, actual provider receipts, producer self-review and A5 then owner approval remain separate gates. Root coordinates up to20 standard free GitHub jobs only if actually available; no local render, no paid runners, no root workflow on log branch.
