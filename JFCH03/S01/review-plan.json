@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "purpose": "source_clock_540p_scene_review_only_no_v11_stage_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep03-r11-production-s01",
+  "native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "shards": {
+    "00": [
+      0,
+      34
+    ],
+    "01": [
+      35,
+      69
+    ],
+    "02": [
+      70,
+      104
+    ],
+    "03": [
+      105,
+      139
+    ]
+  },
+  "preview_resolution": [
+    540,
+    960
+  ],
+  "preview_fps": "30/1",
+  "temporary_resolution_percentage": 50,
+  "common_anchor_ordinal": 100,
+  "review_only_anchor_rgb_policy": {
+    "prefer_exact": true,
+    "bounded_diagnostic_max_channel": 1,
+    "bounded_diagnostic_max_changed_fraction": 0.001,
+    "not_stock_production": true
+  },
+  "authorization": {
+    "free_standard_only": true,
+    "project_max_parallel": 20,
+    "allocated_preview_shards": 4,
+    "root_approved_after_full_stock": true,
+    "scope": "Root current exact numerical R11 stock physical admission; review-only 540p as Kay requested, current provider cohort four standard workers, common RGB exact preferred, bounded diagnostic-only actual <=1 channel and <=.1% pixels if real anchor mismatch. No V1.1 or production raw."
+  },
+  "current_full_stock_snapshot_sha256": "f1ad2a83b6bb8fd737e4b6d36ef71b9ae4dd594a8445a1841ededfb55d391661",
+  "spec_sha256": "38a36e9fb659fee6e67a53e65969ff867ed977df3f9e86c5589b90a2591b862e",
+  "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+  "contract_sha256": "0ae29a7cdd05fe2c340f091384a4321c09a67b1e887c1ec80b08d8c132089515",
+  "physical_sha256": "c980606b0d939b2aafc63aa37f1ae77fe4b62db644bef2719dc2dee59b494a58",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "donor_sha256": "df2cf3de7b2a44dc263d1d1db5f45df97b24c2754f3ed7461dc911e683b6ac88",
+  "expression_ledger_sha256": "6135a70c57b7204878d50a7e0af0778a033d4c97115b0d6f5f0f2c8653ec09a4",
+  "native_fx_proof_sha256": "274dcf1d20d52e8e5b3ceb2b4870f32ad202f4f3bf9875e618966b9747fbbd2e",
+  "exact_visible_pose_delta_sha256": "bafa473afd6c62c9219545babaf836526d947d6399c00db66a95f4c41fdba9b9",
+  "stock_fixed_sha256": "6e371aab1804e66bc3c960ea8c3c2b95f4294347cfcedbd5f96ec27cd3ac3d6d",
+  "stock_art_sha256": "0ed5c718b7bfdf745607c058d61f92c9e6d36581e9f6dcbed753f4d3d7060bb5",
+  "actual_current_stock_return": {
+    "provider_run": 53160518970,
+    "provider_attempt": 1,
+    "workflow_commit": "6ee491d91b5dcba174bf30a099268e6013ddb4ad",
+    "return_commit": "7c67c329a9f7b65469b6ae0a62d5f0f4f675244e",
+    "aggregate_job_id": 164624417371,
+    "return_folder": "returned-evidence/53160518970-1",
+    "manifest_sha256": "1037eb9f76800f6f81db56eda2e33b6fc042ecd20882c982bdcd630f1c7cb3d3",
+    "prepare_result_sha256": "ba3c2a642e96a63c6c593df41f25c270c541753705e2e24b15a648c382ae0cb3"
+  },
+  "review_tools": {
+    "review_540_lane.py": "f35b00f0ee8840132ace53f49c30946dc12e7007a82991257c8217c538e2a668",
+    "review_540_blender.py": "2737010326f3053e1e722dbd52a7f9c27ff763b94a40a8be44372a1f14b9a116"
+  }
+}
