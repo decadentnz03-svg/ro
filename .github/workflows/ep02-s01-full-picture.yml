@@ -1,0 +1,127 @@
+# REVIEW ONLY: actual full stock admission required, no V1.1/raw lock; owner-approved C11 base and exact current C13 saved scene.
+name: JFCH02 actual 540p S01 review-only preview (parallel exact camera)
+on:
+  push:
+    branches: ["jax-family/de-ch-20270101/ep02-c13-production-s01"]
+    paths: [".github/workflows/ep02-s01-full-picture.yml"]
+permissions:
+  contents: write
+  actions: read
+env:
+  JOB_DIR: "JFCH02/S01"
+  EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01"
+  BLENDER_VERSION: "4.3.2"
+  PYTHONUNBUFFERED: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+  LIBGL_ALWAYS_SOFTWARE: "1"
+jobs:
+  prepare:
+    name: prepare-scene-job
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    outputs:
+      shards: ${{ steps.initial.outputs.shards }}
+      initial_commit: ${{ steps.initial.outputs.initial_commit }}
+      initial_ref: ${{ steps.initial.outputs.initial_ref }}
+      initial_prefix: ${{ steps.initial.outputs.initial_prefix }}
+      initial_manifest: ${{ steps.initial.outputs.initial_manifest }}
+      plan_sha: ${{ steps.initial.outputs.plan_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Exact official Blender and stock tools
+        shell: bash
+        run: bash production-v1-system/scene_video/install-official-stock.sh
+      - name: Actual full stock admission, authenticated partition and remote immutable input checkpoint
+        id: initial
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_RETURN_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/repo.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_RETURN_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/jobs.json"
+          prefix="returned-render-initial/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          capacity_jobs="$(python -B -c 'import json; print(json.load(open("JFCH02/S01/production-video-plan.json"))["actual_capacity_jobs_path"])')"
+          env -u GH_RETURN_TOKEN python -B production-v1-system/scene_video/scene_parallel_video.py initial --root "$JOB_DIR" --out "$prefix" --repo "$RUNNER_TEMP/repo.json" --jobs "$RUNNER_TEMP/jobs.json" --capacity-jobs "$capacity_jobs"
+          refname="$(python -B -c 'import json,os; p=json.load(open("JFCH02/S01/production-video-plan.json")); print(p["initial_return_ref_prefix"]+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"])')"
+          bash production-v1-system/scene_video/push-generated-video.sh "$prefix" "$refname"
+          python -B - "$prefix" "$refname" <<'PY'
+          import json,sys,os,pathlib,hashlib,subprocess
+          p=pathlib.Path(sys.argv[1]);plan=json.loads((p/'runner-plan.json').read_text());ck=json.loads((p/'initial-checkpoint-receipt.json').read_text())
+          with open(os.environ['GITHUB_OUTPUT'],'a')as f:
+              for k,v in {'shards':json.dumps(sorted(plan['shards']),separators=(',',':')),'initial_commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'initial_ref':sys.argv[2],'initial_prefix':str(p),'initial_manifest':ck['manifest_sha256'],'plan_sha':hashlib.sha256((p/'runner-plan.json').read_bytes()).hexdigest()}.items():f.write(k+'='+v+'\n')
+          PY
+  render-shards:
+    name: render-${{ matrix.shard }}
+    needs: prepare
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: ${{ fromJson(needs.prepare.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Exact official Blender and stock tools
+        run: bash production-v1-system/scene_video/install-official-stock.sh
+      - name: Independently restore immutable stock input checkpoint and render assigned 540p review-only frames
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHARD: ${{ matrix.shard }}
+          INITIAL_REF: ${{ needs.prepare.outputs.initial_ref }}
+          INITIAL_PREFIX: ${{ needs.prepare.outputs.initial_prefix }}
+          INITIAL_COMMIT: ${{ needs.prepare.outputs.initial_commit }}
+          INITIAL_MANIFEST: ${{ needs.prepare.outputs.initial_manifest }}
+          PLAN_SHA: ${{ needs.prepare.outputs.plan_sha }}
+        run: |
+          set -euo pipefail
+          set +x
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_RETURN_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/jobs.json"
+          prefix="returned-render-shards/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/$SHARD"
+          env -u GH_RETURN_TOKEN python -B production-v1-system/scene_video/scene_parallel_video.py worker --root "$JOB_DIR" --out "$prefix" --jobs "$RUNNER_TEMP/jobs.json" --shard "$SHARD" --initial-ref "$INITIAL_REF" --initial-prefix "$INITIAL_PREFIX" --initial-commit "$INITIAL_COMMIT" --initial-manifest "$INITIAL_MANIFEST" --plan-sha "$PLAN_SHA"
+          refname="$(python -B -c 'import json,os; p=json.load(open("JFCH02/S01/production-video-plan.json")); print(p["shard_return_ref_prefix"]+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"]+"-"+os.environ["SHARD"])')"
+          bash production-v1-system/scene_video/push-generated-video.sh "$prefix" "$refname"
+  aggregate:
+    name: aggregate-scene-picture
+    needs: [prepare, render-shards]
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Exact official Blender and stock tools
+        run: bash production-v1-system/scene_video/install-official-stock.sh
+      - name: Authenticate all actual terminal preview shards, original camera/PTS/common RGB and merge 540p preview
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INITIAL_REF: ${{ needs.prepare.outputs.initial_ref }}
+          INITIAL_PREFIX: ${{ needs.prepare.outputs.initial_prefix }}
+          INITIAL_COMMIT: ${{ needs.prepare.outputs.initial_commit }}
+          INITIAL_MANIFEST: ${{ needs.prepare.outputs.initial_manifest }}
+          PLAN_SHA: ${{ needs.prepare.outputs.plan_sha }}
+        run: |
+          set -euo pipefail
+          set +x
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_RETURN_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/jobs.json"
+          prefix="returned-render-scenes/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          env -u GH_RETURN_TOKEN python -B production-v1-system/scene_video/scene_parallel_video.py aggregate --root "$JOB_DIR" --out "$prefix" --jobs "$RUNNER_TEMP/jobs.json" --initial-ref "$INITIAL_REF" --initial-prefix "$INITIAL_PREFIX" --initial-commit "$INITIAL_COMMIT" --initial-manifest "$INITIAL_MANIFEST" --plan-sha "$PLAN_SHA"
+          bash production-v1-system/scene_video/push-generated-video.sh "$prefix" "$GITHUB_REF"

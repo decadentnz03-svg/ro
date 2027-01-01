@@ -1,0 +1,199 @@
+{
+  "fixed_sha256": "6294f4b957d665682354e0120eea95380bffca8bad9009a31e22368e38dd06ef",
+  "snapshot_sha256": "d007aaacadc3d714a97d6a41d7be89ef138cf5f2678bdb0be65c439dc201b375",
+  "stage": "V1.1",
+  "contract_sha256": "a9b7494821a91f4a6b30b946168a67ce7c7fcb2d5d73c9321435dae22d4c8dcd",
+  "audio_policy": {
+    "episode": "JFCH02",
+    "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+    "mode": "jax_family_3_de_ch_20270101",
+    "delivery_language": "de-CH",
+    "dialogue_script_sha256": "1c70004d5da6f3a80061d4f982a24e09b130cd49a3d8c924888634de610a2c02",
+    "project_id": "jax_family",
+    "lifecycle": "new",
+    "synthetic_fixture": false
+  },
+  "cinematic_report": {
+    "scene": "sky01",
+    "segments": [
+      {
+        "scene": "sky01",
+        "range": [
+          0,
+          26
+        ],
+        "transition": "start",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/green/home",
+        "mid_camera": {
+          "active": "CAM01_narrator",
+          "forward": [
+            -0.241089553,
+            0.970273495,
+            -0.021097124
+          ],
+          "lens": 25.5,
+          "ortho_scale": 6.0,
+          "position": [
+            8.774999619,
+            -11.909999847,
+            2.842499971
+          ],
+          "type": "PERSP",
+          "up": [
+            -0.005087439,
+            0.020474603,
+            0.999777436
+          ]
+        },
+        "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+        "actual_distinct_art_hits": 1,
+        "view_reuse_reason": "Actual continuous orbit pulls back from pleased narrator to reveal source green bed and source Dad/Grandma cameo left. No unrelated reaction cut.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      },
+      {
+        "scene": "sky01",
+        "range": [
+          27,
+          57
+        ],
+        "transition": "cut",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/blue",
+        "mid_camera": {
+          "active": "CAM02_blue-bed",
+          "forward": [
+            -0.07785432,
+            0.920960605,
+            -0.381798536
+          ],
+          "lens": 26.387277603,
+          "ortho_scale": 6.0,
+          "position": [
+            30.087026596,
+            -8.495984077,
+            5.179816246
+          ],
+          "type": "PERSP",
+          "up": [
+            -0.032161001,
+            0.380441606,
+            0.924245536
+          ]
+        },
+        "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+        "actual_distinct_art_hits": 2,
+        "view_reuse_reason": "Exact observed source blue bed pan left and gradual approach n27–57; keep source flanking actors and intended partial crop.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      },
+      {
+        "scene": "sky01",
+        "range": [
+          58,
+          94
+        ],
+        "transition": "cut",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/yellow",
+        "mid_camera": {
+          "active": "CAM03_yellow-bed",
+          "forward": [
+            -0.045792997,
+            0.821820557,
+            -0.567903101
+          ],
+          "lens": 35.11359787,
+          "ortho_scale": 6.0,
+          "position": [
+            -0.762077093,
+            65.227615356,
+            5.211900234
+          ],
+          "type": "PERSP",
+          "up": [
+            -0.031595342,
+            0.567023456,
+            0.823095381
+          ]
+        },
+        "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+        "actual_distinct_art_hits": 2,
+        "view_reuse_reason": "Source yellow bed elevated stronger push, exact original close framing n58–94 and edge-cropped team members.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      },
+      {
+        "scene": "sky01",
+        "range": [
+          95,
+          136
+        ],
+        "transition": "cut",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/red",
+        "mid_camera": {
+          "active": "CAM04_rule-example",
+          "forward": [
+            -0.295879781,
+            0.901385725,
+            -0.316162765
+          ],
+          "lens": 34.410610199,
+          "ortho_scale": 6.0,
+          "position": [
+            -22.092987061,
+            12.999999046,
+            3.508844376
+          ],
+          "type": "PERSP",
+          "up": [
+            -0.098604128,
+            0.300393254,
+            0.948704898
+          ]
+        },
+        "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+        "actual_distinct_art_hits": 2,
+        "view_reuse_reason": "Source red shot camera close enough to focus on critical red defender and blue visitor; near blonde progressively crops left as source, supported red bed reads, source contact n103 unchanged, defender red rust slightly closer safe position and blue hand response before n119. Original purple context remains distant; owner no exact pixel pose clone for unimportant background.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      },
+      {
+        "scene": "sky01",
+        "range": [
+          137,
+          169
+        ],
+        "transition": "cut",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/yellow",
+        "mid_camera": {
+          "active": "CAM05_win-example",
+          "forward": [
+            0.072483748,
+            0.997072518,
+            -0.024339229
+          ],
+          "lens": 44.530181885,
+          "ortho_scale": 6.0,
+          "position": [
+            -1.874210596,
+            59.310810089,
+            2.932510853
+          ],
+          "type": "PERSP",
+          "up": [
+            0.001764711,
+            0.024275215,
+            0.999703765
+          ]
+        },
+        "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+        "actual_distinct_art_hits": 1,
+        "view_reuse_reason": "Continuous gradual winner push n137–169, follow original source growing silhouette and bed behind; no camera cut/jump from n157 expression/FX.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      }
+    ]
+  },
+  "art_sha256": "5798e6b130ba573e8f549df38fb7374a0f2ccdd6135b2f154946b02f9263c01e",
+  "status": "ACTUAL CURRENT FULL STOCK VALIDATE PASS NUMERICAL ONLY",
+  "actual_native_sha256": "1d7a9f7e27979b960b299a7184adffe44deb3d876203658c9654e4f023f89ec2",
+  "actual_provider_snapshot_sha256": "d007aaacadc3d714a97d6a41d7be89ef138cf5f2678bdb0be65c439dc201b375",
+  "actual_provider_run": 53158867835,
+  "physical_assessment_sha256": "0e806fbdba68f769aa198b80b10923b5446609ac55eb96bd17e23e94cd771d43",
+  "no_local_job_init_or_render": true,
+  "next": "Authorized genuine 540 review-only actual scene preview, original full source paired-frame QA; no V1.1 lock."
+}
