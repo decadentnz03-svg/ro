@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "scope": "ACTUAL ORIGINAL CAMERA SCENE DIAGNOSTIC ONLY; no V1.1 lock or full stock approval",
+  "native_sha256": "e2da7297f86003cd741172bd89c14b18a045bb6f1e1fe54f38aac2be899145f1",
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "output_ordinal": 325,
+  "blender_frame": 326,
+  "source_ordinal": 650,
+  "source_pts": 166400,
+  "time_base": "1/15360",
+  "run_id": 53173043799,
+  "job_id": 164659316821,
+  "admission_sha256": "a34745bed827241ff9c672bec585972833edf5564c9d379ff976ec78371ffeef",
+  "camera_state": {
+    "scene": "JFCH01 S02 | Der unzerst\u00f6rbare Kuchen",
+    "frame": 326,
+    "camera": "S02_CAM03_knife_pressure",
+    "position": [
+      -0.30000001192092896,
+      -6.400000095367432,
+      5.599999904632568
+    ],
+    "forward": [
+      -0.09109227359294891,
+      0.8274214267730713,
+      -0.5541444420814514
+    ],
+    "up": [
+      -0.06064034253358841,
+      0.5508164763450623,
+      0.8324205875396729
+    ],
+    "lens": 46.0,
+    "camera_type": "PERSP",
+    "engine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "resolution_percentage": 100,
+    "scene_object_count": 504
+  },
+  "render_lifecycle": [
+    {
+      "event": "render_pre",
+      "state": {
+        "scene": "JFCH01 S02 | Der unzerst\u00f6rbare Kuchen",
+        "frame": 326,
+        "camera": "S02_CAM03_knife_pressure",
+        "position": [
+          -0.30000001192092896,
+          -6.400000095367432,
+          5.599999904632568
+        ],
+        "forward": [
+          -0.09109227359294891,
+          0.8274214267730713,
+          -0.5541444420814514
+        ],
+        "up": [
+          -0.06064034253358841,
+          0.5508164763450623,
+          0.8324205875396729
+        ],
+        "lens": 46.0,
+        "camera_type": "PERSP",
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 504
+      }
+    },
+    {
+      "event": "render_post",
+      "state": {
+        "scene": "JFCH01 S02 | Der unzerst\u00f6rbare Kuchen",
+        "frame": 326,
+        "camera": "S02_CAM03_knife_pressure",
+        "position": [
+          -0.30000001192092896,
+          -6.400000095367432,
+          5.599999904632568
+        ],
+        "forward": [
+          -0.09109227359294891,
+          0.8274214267730713,
+          -0.5541444420814514
+        ],
+        "up": [
+          -0.06064034253358841,
+          0.5508164763450623,
+          0.8324205875396729
+        ],
+        "lens": 46.0,
+        "camera_type": "PERSP",
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 504
+      }
+    }
+  ],
+  "camera_and_scene_same_before_after": true,
+  "rendered_frames": 1,
+  "actual_png_sha256": "d190421fa17b3860b1052d78454a89feaa444026c13af2dac0630fa3c15cf4dc",
+  "actual_png_bytes": 2797584,
+  "file": "n325.png"
+}
