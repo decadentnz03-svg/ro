@@ -1,0 +1,4444 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "ff268065dd00a6262cc4900ccc30e94b67172ba2c3e476036c20740b872c3c6e",
+  "plan_sha256": "dcc8d6a0fe8eb535956189b0dc528d0c5398443b2f135f62e7ecc2fc37608cee",
+  "shard": "00",
+  "source_range": [
+    0,
+    44
+  ],
+  "common_anchor_ordinal": 38,
+  "rendered_ordinals": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "run_id": 53166482841,
+  "job_id": 164638578460,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "//_runner_only"
+  },
+  "temporary_resolution_percentage": 50,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 0,
+      "source_F": 0,
+      "source_pts": 0,
+      "time_base": "1/15360",
+      "blender_frame": 1,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.149999976158142,
+        -8.75,
+        3.0199999809265137
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.2266929149627686
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.438274621963501
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000000.png",
+      "bytes": 526477,
+      "png_sha256": "13a8d146895fda761f55d10eb28cd1b2a9910d08b19386c51f3e9f65449363fe"
+    },
+    {
+      "n": 1,
+      "source_F": 2,
+      "source_pts": 512,
+      "time_base": "1/15360",
+      "blender_frame": 2,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1493713855743408,
+        -8.7450532913208,
+        3.0196337699890137
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1751787662506104
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.02739119529724121
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4488861560821533
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000001.png",
+      "bytes": 526908,
+      "png_sha256": "cb0c67c54282f27598162895b9fde46843958b31cfb60773d4d3ea00a94ee2f0"
+    },
+    {
+      "n": 2,
+      "source_F": 4,
+      "source_pts": 1024,
+      "time_base": "1/15360",
+      "blender_frame": 3,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1487427949905396,
+        -8.740106582641602,
+        3.0192675590515137
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1237640380859375
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.053285956382751465
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.456254005432129
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000002.png",
+      "bytes": 527213,
+      "png_sha256": "1337a75e9992a051bb0eac1cd7736dedd0f04c7413eeb061749c9a638a272be7"
+    },
+    {
+      "n": 3,
+      "source_F": 6,
+      "source_pts": 1536,
+      "time_base": "1/15360",
+      "blender_frame": 4,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1481142044067383,
+        -8.735159873962402,
+        3.0189013481140137
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0724945068359375
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.07578933238983154
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4598379135131836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000003.png",
+      "bytes": 527174,
+      "png_sha256": "5df719bd385cbf4913e009db65fd8511ab18c4c3ef207128c7b3af951e0a8063"
+    },
+    {
+      "n": 4,
+      "source_F": 8,
+      "source_pts": 2048,
+      "time_base": "1/15360",
+      "blender_frame": 5,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.147485613822937,
+        -8.730213165283203,
+        3.0185351371765137
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0214169025421143
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.09321391582489014
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.459348201751709
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000004.png",
+      "bytes": 527172,
+      "png_sha256": "0a9f9c8f3eebbd8d26b16ae6b0c53b18ff0219efa5bbdbf1bd2cb514bb544e6c"
+    },
+    {
+      "n": 5,
+      "source_F": 10,
+      "source_pts": 2560,
+      "time_base": "1/15360",
+      "blender_frame": 6,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1468570232391357,
+        -8.725266456604004,
+        3.0181689262390137
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.9705765247344971
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.1042337417602539
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.454676866531372
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000005.png",
+      "bytes": 527505,
+      "png_sha256": "c1689f6fa46aae8bdbdff5e1bc02d86a256c09c0fae65e6e52b5bd7fc685141e"
+    },
+    {
+      "n": 6,
+      "source_F": 12,
+      "source_pts": 3072,
+      "time_base": "1/15360",
+      "blender_frame": 7,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1462284326553345,
+        -8.720319747924805,
+        3.0178027153015137
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.9200198650360107
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.10800385475158691
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4458093643188477
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000006.png",
+      "bytes": 527340,
+      "png_sha256": "7dee996c7d3fbb5e6bf9432301cee2ab70a3dfed6525589d423ff14a1673c310"
+    },
+    {
+      "n": 7,
+      "source_F": 14,
+      "source_pts": 3584,
+      "time_base": "1/15360",
+      "blender_frame": 8,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1455998420715332,
+        -8.715372085571289,
+        3.0174362659454346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.8694629669189453
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.1042337417602539
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.454676866531372
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000007.png",
+      "bytes": 528375,
+      "png_sha256": "e91e334fb468f38f1378a190cb8aa93debbb734aef60aa03d992e2cc5725ab58"
+    },
+    {
+      "n": 8,
+      "source_F": 16,
+      "source_pts": 4096,
+      "time_base": "1/15360",
+      "blender_frame": 9,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.144971251487732,
+        -8.71042537689209,
+        3.0170700550079346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.8186225891113281
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.09321391582489014
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.459348201751709
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000008.png",
+      "bytes": 528176,
+      "png_sha256": "31933107f658f6f43d7befa18dc797b16e51beff3418bf9c95e8bb14a5bc72f7"
+    },
+    {
+      "n": 9,
+      "source_F": 18,
+      "source_pts": 4608,
+      "time_base": "1/15360",
+      "blender_frame": 10,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1443426609039307,
+        -8.70547866821289,
+        3.0167038440704346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.7675449848175049
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.07578933238983154
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4598379135131836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000009.png",
+      "bytes": 529211,
+      "png_sha256": "b93923fa3d9a8bc35d04eb52a517f98072a862bd5b973b8c075db8bc613bb66f"
+    },
+    {
+      "n": 10,
+      "source_F": 20,
+      "source_pts": 5120,
+      "time_base": "1/15360",
+      "blender_frame": 11,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1437140703201294,
+        -8.700531959533691,
+        3.0163376331329346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.7162754535675049
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.053285956382751465
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.456254005432129
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000010.png",
+      "bytes": 529722,
+      "png_sha256": "492ffae16850192fc1cae836f4dc26a86ad2f62155beab72bb0d74e7fa0f9ddf"
+    },
+    {
+      "n": 11,
+      "source_F": 22,
+      "source_pts": 5632,
+      "time_base": "1/15360",
+      "blender_frame": 12,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1430854797363281,
+        -8.695585250854492,
+        3.0159714221954346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.664860725402832
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.02739119529724121
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4488861560821533
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000011.png",
+      "bytes": 530042,
+      "png_sha256": "3561925b92e0aa69e3b466045413950b39f550b229dc9971916005474ce905fa"
+    },
+    {
+      "n": 12,
+      "source_F": 24,
+      "source_pts": 6144,
+      "time_base": "1/15360",
+      "blender_frame": 13,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1424567699432373,
+        -8.690638542175293,
+        3.0156052112579346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.6133465766906738
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.438274621963501
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000012.png",
+      "bytes": 530511,
+      "png_sha256": "9f17934c7e1006eb8b3e5124dadfd9a933b161f8276a049f37f1997bbf6a9021"
+    },
+    {
+      "n": 13,
+      "source_F": 26,
+      "source_pts": 6656,
+      "time_base": "1/15360",
+      "blender_frame": 14,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.141828179359436,
+        -8.685691833496094,
+        3.0152390003204346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.5618324279785156
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.02739095687866211
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4488861560821533
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000013.png",
+      "bytes": 530393,
+      "png_sha256": "7a1e7a40e855ead9ba20a47b28984e058971015144e9f3cdadd489ceea550934"
+    },
+    {
+      "n": 14,
+      "source_F": 28,
+      "source_pts": 7168,
+      "time_base": "1/15360",
+      "blender_frame": 15,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1411995887756348,
+        -8.680745124816895,
+        3.0148727893829346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.5104176998138428
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.05328571796417236
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.456254005432129
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000014.png",
+      "bytes": 530668,
+      "png_sha256": "dfa4559fe946116949d0914f82795984303a1b72b8261004256a53a7777dedb7"
+    },
+    {
+      "n": 15,
+      "source_F": 30,
+      "source_pts": 7680,
+      "time_base": "1/15360",
+      "blender_frame": 16,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1405709981918335,
+        -8.675798416137695,
+        3.0145065784454346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.4591481685638428
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.07578909397125244
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4598379135131836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000015.png",
+      "bytes": 530138,
+      "png_sha256": "9ac4123af48b51f7270aa065ba6fc92df559df1110dfee4d114c3074c4d62566"
+    },
+    {
+      "n": 16,
+      "source_F": 32,
+      "source_pts": 8192,
+      "time_base": "1/15360",
+      "blender_frame": 17,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1399424076080322,
+        -8.670851707458496,
+        3.0141403675079346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.40807032585144043
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.09321367740631104
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.459348201751709
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000016.png",
+      "bytes": 530285,
+      "png_sha256": "24c1de7e14020d134f178b58eaa5008eed4e7489a47865e19f64329e590dd484"
+    },
+    {
+      "n": 17,
+      "source_F": 34,
+      "source_pts": 8704,
+      "time_base": "1/15360",
+      "blender_frame": 18,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.139313817024231,
+        -8.665904998779297,
+        3.0137741565704346
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.35723018646240234
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.1042335033416748
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.454676866531372
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000017.png",
+      "bytes": 530012,
+      "png_sha256": "cbac73c9c8b0042b591f2fe6e945fc17c03ba3f88449e2c53b0ce037418a6579"
+    },
+    {
+      "n": 18,
+      "source_F": 36,
+      "source_pts": 9216,
+      "time_base": "1/15360",
+      "blender_frame": 19,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1386852264404297,
+        -8.660957336425781,
+        3.0134077072143555
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.3066732883453369
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.10800361633300781
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4458093643188477
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000018.png",
+      "bytes": 529627,
+      "png_sha256": "a0ec6a39753155d9afcd6731bb29b35267d4522433bb92913c8968db1b3a94ec"
+    },
+    {
+      "n": 19,
+      "source_F": 38,
+      "source_pts": 9728,
+      "time_base": "1/15360",
+      "blender_frame": 20,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1380566358566284,
+        -8.656010627746582,
+        3.0130414962768555
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.2561163902282715
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.1042335033416748
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.454676866531372
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000019.png",
+      "bytes": 530035,
+      "png_sha256": "94bd47abfd0467445e025b7b1b4ebe4d65d5cf48e4a8f218b6ea546d6483a87b"
+    },
+    {
+      "n": 20,
+      "source_F": 40,
+      "source_pts": 10240,
+      "time_base": "1/15360",
+      "blender_frame": 21,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1374280452728271,
+        -8.651063919067383,
+        3.0126752853393555
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.2052762508392334
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.09321367740631104
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.459348201751709
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000020.png",
+      "bytes": 530157,
+      "png_sha256": "89f34cd940bf699b563f9424b57109f8ff98b686c9a590d535d32146235d1586"
+    },
+    {
+      "n": 21,
+      "source_F": 42,
+      "source_pts": 10752,
+      "time_base": "1/15360",
+      "blender_frame": 22,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1367994546890259,
+        -8.646117210388184,
+        3.0123090744018555
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.15419840812683105
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.07578909397125244
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4598379135131836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000021.png",
+      "bytes": 530419,
+      "png_sha256": "16bfe4bcc71b0abbe600cb6578e0f58bb11310d91bede2890387fc2031141f44"
+    },
+    {
+      "n": 22,
+      "source_F": 44,
+      "source_pts": 11264,
+      "time_base": "1/15360",
+      "blender_frame": 23,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1361708641052246,
+        -8.641170501708984,
+        3.0119428634643555
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.10292911529541016
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.05328571796417236
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.456254005432129
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000022.png",
+      "bytes": 530386,
+      "png_sha256": "a00da877bd7015cdafe0102adb03b5ab15967c640409b2c4f60241c353ac5420"
+    },
+    {
+      "n": 23,
+      "source_F": 46,
+      "source_pts": 11776,
+      "time_base": "1/15360",
+      "blender_frame": 24,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.1355422735214233,
+        -8.636223793029785,
+        3.0115766525268555
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.051514267921447754
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.02739095687866211
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4488861560821533
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000023.png",
+      "bytes": 530513,
+      "png_sha256": "36cd7879009853603131e45ee32a988d2402ca6f7d4ed7d2dcbd512508e99b74"
+    },
+    {
+      "n": 24,
+      "source_F": 48,
+      "source_pts": 12288,
+      "time_base": "1/15360",
+      "blender_frame": 25,
+      "camera": "S01 / Die Türe",
+      "position": [
+        -1.134913682937622,
+        -8.631277084350586,
+        3.0112104415893555
+      ],
+      "forward": [
+        0.12571954727172852,
+        0.9893582463264465,
+        -0.07324525713920593
+      ],
+      "up": [
+        0.009233163669705391,
+        0.07266099750995636,
+        0.9973139762878418
+      ],
+      "lens": 35.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 18
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.438274621963501
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000024.png",
+      "bytes": 530116,
+      "png_sha256": "3611aec8418b1400245f38710f251a87fe90a2582fe347be74bc7b62a4ce025e"
+    },
+    {
+      "n": 25,
+      "source_F": 50,
+      "source_pts": 12800,
+      "time_base": "1/15360",
+      "blender_frame": 26,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.35515373945236206,
+        5.24586820602417,
+        3.4077308177948
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 115
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 1.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000025.png",
+      "bytes": 566755,
+      "png_sha256": "90376254a34ece799d0aa08fd8bd180290269da0776d12968427e95a200dd92e"
+    },
+    {
+      "n": 26,
+      "source_F": 52,
+      "source_pts": 13312,
+      "time_base": "1/15360",
+      "blender_frame": 27,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.35475730895996094,
+        5.242340087890625,
+        3.4071362018585205
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 115
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 1.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000026.png",
+      "bytes": 567444,
+      "png_sha256": "713583ae4b95b22f4f7be1977d3f5bd7c11f57da7a24d68d9eb444a91e76e0a2"
+    },
+    {
+      "n": 27,
+      "source_F": 54,
+      "source_pts": 13824,
+      "time_base": "1/15360",
+      "blender_frame": 28,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3543608486652374,
+        5.238811492919922,
+        3.406541585922241
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 115
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 1.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000027.png",
+      "bytes": 567745,
+      "png_sha256": "3635613678d3cec45ca5080719a739cadde9b426332422943149334245a29ace"
+    },
+    {
+      "n": 28,
+      "source_F": 56,
+      "source_pts": 14336,
+      "time_base": "1/15360",
+      "blender_frame": 29,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3539644181728363,
+        5.235283374786377,
+        3.405946731567383
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 115
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 1.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000028.png",
+      "bytes": 567675,
+      "png_sha256": "382bf75409bdc8068f730ae04cbe69535cbb705f66e0b5d2f4292375b735458a"
+    },
+    {
+      "n": 29,
+      "source_F": 58,
+      "source_pts": 14848,
+      "time_base": "1/15360",
+      "blender_frame": 30,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3535679578781128,
+        5.231754779815674,
+        3.4053521156311035
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 115
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 1.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000029.png",
+      "bytes": 568699,
+      "png_sha256": "9c60ea77362307d93d939488fc2d329d4b5bfdbc2c03217b03c559397aff1e15"
+    },
+    {
+      "n": 30,
+      "source_F": 60,
+      "source_pts": 15360,
+      "time_base": "1/15360",
+      "blender_frame": 31,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.35317152738571167,
+        5.228226661682129,
+        3.404757499694824
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 115
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 1.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000030.png",
+      "bytes": 569754,
+      "png_sha256": "deb823f8aa63d1985274d459f83f7a61adbd839a6c452755045b9340b29dde9d"
+    },
+    {
+      "n": 31,
+      "source_F": 62,
+      "source_pts": 15872,
+      "time_base": "1/15360",
+      "blender_frame": 32,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.35277509689331055,
+        5.224698066711426,
+        3.404162883758545
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 115
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 1.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000031.png",
+      "bytes": 570467,
+      "png_sha256": "2994735b59738add1a72905f9fa97d9c9f5dc3e0448213e49b943bb84753845f"
+    },
+    {
+      "n": 32,
+      "source_F": 64,
+      "source_pts": 16384,
+      "time_base": "1/15360",
+      "blender_frame": 33,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.35237863659858704,
+        5.221169948577881,
+        3.4035682678222656
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000032.png",
+      "bytes": 573956,
+      "png_sha256": "7afd0be479e77776804712d6def0c4df8b933c667c6014d75e186ff6d3747c91"
+    },
+    {
+      "n": 33,
+      "source_F": 66,
+      "source_pts": 16896,
+      "time_base": "1/15360",
+      "blender_frame": 34,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3519822061061859,
+        5.217641353607178,
+        3.4029734134674072
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000033.png",
+      "bytes": 572845,
+      "png_sha256": "e4e7333ee5ced6602a2333634c61bad87f7986099e23e2bd663f9744ddb646d8"
+    },
+    {
+      "n": 34,
+      "source_F": 68,
+      "source_pts": 17408,
+      "time_base": "1/15360",
+      "blender_frame": 35,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3515857458114624,
+        5.214113235473633,
+        3.402378797531128
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000034.png",
+      "bytes": 572586,
+      "png_sha256": "e17d08e2b42baf0440681d218b2a449f72d39582d330131f5c3fbbbee3d1efdd"
+    },
+    {
+      "n": 35,
+      "source_F": 70,
+      "source_pts": 17920,
+      "time_base": "1/15360",
+      "blender_frame": 36,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3511893153190613,
+        5.21058464050293,
+        3.4017841815948486
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000035.png",
+      "bytes": 570321,
+      "png_sha256": "823b042e409559d88990a5eb6759926afe10c4a070ecac33722e18aa2f6ce65b"
+    },
+    {
+      "n": 36,
+      "source_F": 72,
+      "source_pts": 18432,
+      "time_base": "1/15360",
+      "blender_frame": 37,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.35079288482666016,
+        5.207056522369385,
+        3.4011895656585693
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3999998569488525
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000036.png",
+      "bytes": 570571,
+      "png_sha256": "a901687de1d831866715b1ebe185f95710ce47231dff0e3ef02e8c0d88f08c8c"
+    },
+    {
+      "n": 37,
+      "source_F": 74,
+      "source_pts": 18944,
+      "time_base": "1/15360",
+      "blender_frame": 38,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.35039642453193665,
+        5.203527927398682,
+        3.40059494972229
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.172016652617458e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1519404097271035e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.4040417671203613
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000037.png",
+      "bytes": 570752,
+      "png_sha256": "3799edb5664670c8b94324494356a9bc102e2aacd11e1cb1c3505a89cb341a69"
+    },
+    {
+      "n": 38,
+      "source_F": 76,
+      "source_pts": 19456,
+      "time_base": "1/15360",
+      "blender_frame": 39,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3499999940395355,
+        5.199999809265137,
+        3.4000000953674316
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -7.987076600102228e-08
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.05322424512633e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.479198932647705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000038.png",
+      "bytes": 570670,
+      "png_sha256": "283f76fbc82d0f91f9262988295477aa121f9bd05003c5d9f1b8b38f16c6bbc1"
+    },
+    {
+      "n": 39,
+      "source_F": 78,
+      "source_pts": 19968,
+      "time_base": "1/15360",
+      "blender_frame": 40,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.349603533744812,
+        5.196471214294434,
+        3.3994054794311523
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.69129785124278e-08
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.538333252592565e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5858168601989746
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000039.png",
+      "bytes": 570588,
+      "png_sha256": "d432612c3869072eb1f4e3bac20a0358027bdd7f16c2396da663cea518bf1c42"
+    },
+    {
+      "n": 40,
+      "source_F": 80,
+      "source_pts": 20480,
+      "time_base": "1/15360",
+      "blender_frame": 41,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3492071032524109,
+        5.192943096160889,
+        3.398810863494873
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000040.png",
+      "bytes": 570846,
+      "png_sha256": "4b5e99684bfff125c0e6921cb08d09195a052d4e4ed581e1e53e86d12837e024"
+    },
+    {
+      "n": 41,
+      "source_F": 82,
+      "source_pts": 20992,
+      "time_base": "1/15360",
+      "blender_frame": 42,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.34881067276000977,
+        5.1894145011901855,
+        3.3982162475585938
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000041.png",
+      "bytes": 570277,
+      "png_sha256": "88a74c52dad3a1d236ff910a890a5277fe3db3fe15374897b80b8b3dd6deb511"
+    },
+    {
+      "n": 42,
+      "source_F": 84,
+      "source_pts": 21504,
+      "time_base": "1/15360",
+      "blender_frame": 43,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.34841421246528625,
+        5.185886383056641,
+        3.3976216316223145
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000042.png",
+      "bytes": 570247,
+      "png_sha256": "feb1566faf4297c9fee92f0e1698a1e5377ac8a4dc6d503f4f030f682e10afc7"
+    },
+    {
+      "n": 43,
+      "source_F": 86,
+      "source_pts": 22016,
+      "time_base": "1/15360",
+      "blender_frame": 44,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.34801778197288513,
+        5.1823577880859375,
+        3.397026777267456
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000043.png",
+      "bytes": 571356,
+      "png_sha256": "89742eb71297d42a9c267d52d658541ee8f3003c6ba19dbc27d3056ca0909847"
+    },
+    {
+      "n": 44,
+      "source_F": 88,
+      "source_pts": 22528,
+      "time_base": "1/15360",
+      "blender_frame": 45,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3476213216781616,
+        5.178829669952393,
+        3.3964321613311768
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000044.png",
+      "bytes": 570998,
+      "png_sha256": "05af264e58473e8afbcf7afe6bf56c685efdae5f2006bdbe36b709f2cf343b2d"
+    }
+  ]
+}
