@@ -1,0 +1,40 @@
+name: Jax Doorbell · package rendered stills
+on:
+  push:
+    branches: [review/jax-doorbell-gallery]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  package:
+    if: github.repository == 'decadentnz03-svg/ro'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Fetch the verified 11 PNGs from the render run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 53172621018 --repo "$GITHUB_REPOSITORY" -n JAX-Doorbell-11-PNG -D stills
+      - name: Make a lightweight review copy
+        run: |
+          python3 -m venv .preview
+          .preview/bin/pip install --disable-pip-version-check -q Pillow==11.3.0
+          .preview/bin/python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          view = Path('review')
+          view.mkdir()
+          paths = sorted(Path('stills').glob('*.png'))
+          assert len(paths)==11
+          for path in paths:
+              with Image.open(path) as im:
+                  assert im.size==(1080,1920)
+                  im.thumbnail((648,1152),Image.Resampling.LANCZOS)
+                  im.save(view/(path.stem+'.jpg'), quality=93, subsampling=0)
+          PY
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: JAX-Doorbell-11-Review
+          path: review/*.jpg
+          if-no-files-found: error
+          retention-days: 14
