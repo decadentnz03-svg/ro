@@ -4,8 +4,8 @@
   "duration_policy": "source_clock_unchanged",
   "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
   "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
-  "story_sha256": "4b72eeec63e88534a621295e6390f51c1fb35fe9cb890d79d6ab01376838bb0c",
-  "donor_snapshot_sha256": "17fd6e3743866b9f7655f3c987d9c41f15eef332ea980573754ef7ee5bbe587b",
+  "story_sha256": "11d543f7d2b40377c0b66f7bb3ffd0f8e9f09bfb07573538479f5006a3794cf8",
+  "donor_snapshot_sha256": "29ab8e82906161727827a45e22f591bfcb61319644efd488c9adde0f92978a7d",
   "source_roles": {
     "lead": {
       "source_actor_id": "older_black_hair_narrator_son",
@@ -16,7 +16,7 @@
       "whole_source_role_rationale": "source older brother narrates sister first, later asks to spell his own name Full actual sequence continuity recorded in source-role proof.",
       "role_evidence": {
         "path": "source-role-evidence.json",
-        "sha256": "83241b9dee638d3411002334d7acae5cfdd44b9849db0a7716d4a8d526671143"
+        "sha256": "fd06836a832d664e863123a2b52be36f8ff76146df731bda5c5dc19c97d3ab8a"
       }
     },
     "sister": {
@@ -28,7 +28,7 @@
       "whole_source_role_rationale": "very young sister, spells words wrongly but is adored; drives the repeated gag Full actual sequence continuity recorded in source-role proof.",
       "role_evidence": {
         "path": "source-role-evidence.json",
-        "sha256": "83241b9dee638d3411002334d7acae5cfdd44b9849db0a7716d4a8d526671143"
+        "sha256": "fd06836a832d664e863123a2b52be36f8ff76146df731bda5c5dc19c97d3ab8a"
       }
     },
     "dad": {
@@ -40,7 +40,7 @@
       "whole_source_role_rationale": "muscular father receives the wrong MAMA label, bakes/carries wrong cake/rake product and joins family gag Full actual sequence continuity recorded in source-role proof.",
       "role_evidence": {
         "path": "source-role-evidence.json",
-        "sha256": "83241b9dee638d3411002334d7acae5cfdd44b9849db0a7716d4a8d526671143"
+        "sha256": "fd06836a832d664e863123a2b52be36f8ff76146df731bda5c5dc19c97d3ab8a"
       }
     },
     "mom": {
@@ -52,7 +52,7 @@
       "whole_source_role_rationale": "mother dotes on sister, points at cat, melts into couch at misspelling and later sews the child name onto backpack Full actual sequence continuity recorded in source-role proof.",
       "role_evidence": {
         "path": "source-role-evidence.json",
-        "sha256": "83241b9dee638d3411002334d7acae5cfdd44b9849db0a7716d4a8d526671143"
+        "sha256": "fd06836a832d664e863123a2b52be36f8ff76146df731bda5c5dc19c97d3ab8a"
       }
     },
     "dog": {
@@ -64,7 +64,7 @@
       "whole_source_role_rationale": "existing yellow family pet; wrongly labelled cow; real dog later shares renamed cat payoff Full actual sequence continuity recorded in source-role proof.",
       "role_evidence": {
         "path": "source-role-evidence.json",
-        "sha256": "83241b9dee638d3411002334d7acae5cfdd44b9849db0a7716d4a8d526671143"
+        "sha256": "fd06836a832d664e863123a2b52be36f8ff76146df731bda5c5dc19c97d3ab8a"
       }
     },
     "cat": {
@@ -76,7 +76,7 @@
       "whole_source_role_rationale": "mom points at cat; receives incorrect dog-name; later cat sleeps in doghouse Full actual sequence continuity recorded in source-role proof.",
       "role_evidence": {
         "path": "source-role-evidence.json",
-        "sha256": "83241b9dee638d3411002334d7acae5cfdd44b9849db0a7716d4a8d526671143"
+        "sha256": "fd06836a832d664e863123a2b52be36f8ff76146df731bda5c5dc19c97d3ab8a"
       }
     },
     "grandpa": {
@@ -88,19 +88,19 @@
       "whole_source_role_rationale": "grandpa is family spelling enforcer, grades wrong birthday card; finally praises misspelled resulting potato-name gag Full actual sequence continuity recorded in source-role proof.",
       "role_evidence": {
         "path": "source-role-evidence.json",
-        "sha256": "83241b9dee638d3411002334d7acae5cfdd44b9849db0a7716d4a8d526671143"
+        "sha256": "fd06836a832d664e863123a2b52be36f8ff76146df731bda5c5dc19c97d3ab8a"
       }
     }
   },
   "targets": {
     "Redhead": {
-      "donor_id": "Redhead · genuine actual R3 neutral donor 9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+      "donor_id": "Redhead · final genuine R4 neutral donor e627fa18759e0afb1e44d51f00b4f61c330d44faccf9398244738fdd210347d3",
       "canonical_actor_id": "Redhead",
       "family_role": "redhead_older_main",
       "donor_source_actor_id": null,
       "story_assignment": "lead",
       "wardrobe": "preserve",
-      "outfit_intent": "Preserve exact R3 real donor wardrobe and identity by actor. R3 revised source-specific appearance/expressions documented; no arbitrary identity override, look owner approval pending.",
+      "outfit_intent": "Preserve exact final real R4 donor wardrobe, six core identity and role; source-motivated exact genuine humanoid expression only, no arbitrary identity override, owner look approval pending.",
       "identity_overrides": {},
       "outfit_elements": {
         "outer": "red_black_streetwear_jacket",
@@ -110,67 +110,67 @@
       },
       "outfit_witness": {
         "path": "redhead-outfit-witness.json",
-        "sha256": "8e224a0694b1723866d18e69cb21e5b58730f8f90a206b6bc0a542835f1a4d2a"
+        "sha256": "e3e840fe40a90d65d3916274f31e39b7507c0879eb0f0f46369b165765823843"
       }
     },
     "SISTER03": {
-      "donor_id": "SISTER03 · genuine actual R3 neutral donor 9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+      "donor_id": "SISTER03 · final genuine R4 neutral donor e627fa18759e0afb1e44d51f00b4f61c330d44faccf9398244738fdd210347d3",
       "canonical_actor_id": "SISTER03",
       "family_role": "other",
       "donor_source_actor_id": "baby_white_hair_girl",
       "story_assignment": "sister",
       "wardrobe": "preserve",
-      "outfit_intent": "Preserve exact R3 real donor wardrobe and identity by actor. R3 revised source-specific appearance/expressions documented; no arbitrary identity override, look owner approval pending.",
+      "outfit_intent": "Preserve exact final real R4 donor wardrobe, six core identity and role; source-motivated exact genuine humanoid expression only, no arbitrary identity override, owner look approval pending.",
       "identity_overrides": {}
     },
     "DAD | R6": {
-      "donor_id": "DAD | R6 · genuine actual R3 neutral donor 9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+      "donor_id": "DAD | R6 · final genuine R4 neutral donor e627fa18759e0afb1e44d51f00b4f61c330d44faccf9398244738fdd210347d3",
       "canonical_actor_id": "DAD | R6",
       "family_role": "muscular_dad",
       "donor_source_actor_id": "muscular_dad",
       "story_assignment": "dad",
       "wardrobe": "preserve",
-      "outfit_intent": "Preserve exact R3 real donor wardrobe and identity by actor. R3 revised source-specific appearance/expressions documented; no arbitrary identity override, look owner approval pending.",
+      "outfit_intent": "Preserve exact final real R4 donor wardrobe, six core identity and role; source-motivated exact genuine humanoid expression only, no arbitrary identity override, owner look approval pending.",
       "identity_overrides": {}
     },
     "MOM_REAL": {
-      "donor_id": "MOM_REAL · genuine actual R3 neutral donor 9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+      "donor_id": "MOM_REAL · final genuine R4 neutral donor e627fa18759e0afb1e44d51f00b4f61c330d44faccf9398244738fdd210347d3",
       "canonical_actor_id": "MOM_REAL",
       "family_role": "other",
       "donor_source_actor_id": "pale_longhair_mint_mom",
       "story_assignment": "mom",
       "wardrobe": "preserve",
-      "outfit_intent": "Preserve exact R3 real donor wardrobe and identity by actor. R3 revised source-specific appearance/expressions documented; no arbitrary identity override, look owner approval pending.",
+      "outfit_intent": "Preserve exact final real R4 donor wardrobe, six core identity and role; source-motivated exact genuine humanoid expression only, no arbitrary identity override, owner look approval pending.",
       "identity_overrides": {}
     },
     "DOG03": {
-      "donor_id": "DOG03 · genuine actual R3 neutral donor 9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+      "donor_id": "DOG03 · final genuine R4 neutral donor e627fa18759e0afb1e44d51f00b4f61c330d44faccf9398244738fdd210347d3",
       "canonical_actor_id": "DOG03",
       "family_role": "other",
       "donor_source_actor_id": "family_dog",
       "story_assignment": "dog",
       "wardrobe": "preserve",
-      "outfit_intent": "Preserve exact R3 real donor wardrobe and identity by actor. R3 revised source-specific appearance/expressions documented; no arbitrary identity override, look owner approval pending.",
+      "outfit_intent": "Preserve exact final real R4 donor wardrobe, six core identity and role; source-motivated exact genuine humanoid expression only, no arbitrary identity override, owner look approval pending.",
       "identity_overrides": {}
     },
     "CAT03": {
-      "donor_id": "CAT03 · genuine actual R3 neutral donor 9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+      "donor_id": "CAT03 · final genuine R4 neutral donor e627fa18759e0afb1e44d51f00b4f61c330d44faccf9398244738fdd210347d3",
       "canonical_actor_id": "CAT03",
       "family_role": "other",
       "donor_source_actor_id": "brown_white_cat",
       "story_assignment": "cat",
       "wardrobe": "preserve",
-      "outfit_intent": "Preserve exact R3 real donor wardrobe and identity by actor. R3 revised source-specific appearance/expressions documented; no arbitrary identity override, look owner approval pending.",
+      "outfit_intent": "Preserve exact final real R4 donor wardrobe, six core identity and role; source-motivated exact genuine humanoid expression only, no arbitrary identity override, owner look approval pending.",
       "identity_overrides": {}
     },
     "GRANDPA03": {
-      "donor_id": "GRANDPA03 · genuine actual R3 neutral donor 9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+      "donor_id": "GRANDPA03 · final genuine R4 neutral donor e627fa18759e0afb1e44d51f00b4f61c330d44faccf9398244738fdd210347d3",
       "canonical_actor_id": "GRANDPA03",
       "family_role": "other",
       "donor_source_actor_id": "yellow_hat_grandpa",
       "story_assignment": "grandpa",
       "wardrobe": "preserve",
-      "outfit_intent": "Preserve exact R3 real donor wardrobe and identity by actor. R3 revised source-specific appearance/expressions documented; no arbitrary identity override, look owner approval pending.",
+      "outfit_intent": "Preserve exact final real R4 donor wardrobe, six core identity and role; source-motivated exact genuine humanoid expression only, no arbitrary identity override, owner look approval pending.",
       "identity_overrides": {}
     }
   },
@@ -222,7 +222,7 @@
         "sister",
         "mom"
       ],
-      "event": "Tiny sister stands on the actual two-level C/V alphabet stack, thrilled; older brother at image left raises both arms with huge worried eyes/open mouth, mother at right grins with hands forward while separate toy cubes fly.",
+      "event": "Tiny sister stands on the actual two-level C/V alphabet stack, thrilled; older brother at image left raises both arms with huge worried eyes/open mouth, mother at right grins with hands forward while separate toy cubes fly. Actual original source lead expression MISC102; sister MISC47, Mom MISC59.",
       "intent": "Introduce sister agency and comic contrast before wrong words. Dad/dog not visible in this shot.",
       "prop_ids": []
     },
@@ -251,7 +251,7 @@
         "dog"
       ],
       "event": "Source same camera pans right, first orange M block enters around n58/59 while COW and dog still visible, at n60 both dog and Dad visible; MOM blocks settled n66. Dad raises real screen-left hand toward face n72–81. Localized MAMA four letters preserve wrong parent.",
-      "intent": "Actual continuous C1/C2 pan with overlapping previous word; source wrong MOM not PAPA. Camera/props no fake cut or disappearance.",
+      "intent": "Actual continuous C1/C2 pan with overlapping previous word; source wrong MOM not PAPA. Camera/props no fake cut or disappearance. Dad source smirking eyes/curved grin, genuine MISC4 candidate; exact native panel only, visual review pending.",
       "prop_ids": []
     },
     {
@@ -277,7 +277,7 @@
         "mom",
         "dad"
       ],
-      "event": "Hard cut n115: Mom image LEFT foreground, muscular Dad CENTER REAR; older brother image RIGHT distressed hand to forehead. Sister/dog not visible. Mom worry eyes/open mouth through n130 then grin; Dad raises one hand then lowers/smiles; Jax worried.",
+      "event": "Hard cut n115: Mom image LEFT foreground, muscular Dad CENTER REAR; older brother image RIGHT distressed hand to forehead. Sister/dog not visible. Mom worry eyes/open mouth through n127, both Mom and Dad change to exact source closed-eye grin at n128/F256; Dad raises one hand then lowers/smiles; Jax worried. Original lead source MISC20 throughout group, Dad source smile MISC4 candidate until n127 and exact MISC59 n128.",
       "intent": "Family cannot tell her no; preserve relative role arrangement and emotional contrast; do not force all-cast tableau.",
       "prop_ids": []
     },
@@ -488,7 +488,7 @@
     "lifecycle": "new",
     "canonical_donor_evidence": {
       "path": "canonical-donor-evidence.json",
-      "sha256": "0e81cb9f00370fbb42591a9194add49c30b28cc46656defe015df59af2b90b78"
+      "sha256": "42c9b95165eae289873b829fcaefaa0c027fa49017698e9ef5fc7edf60867e6e"
     }
   },
   "audience_locale": "de-CH",

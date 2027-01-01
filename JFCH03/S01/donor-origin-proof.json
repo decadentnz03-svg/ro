@@ -1,5 +1,5 @@
 {
-  "donor_native_sha256": "9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+  "donor_native_sha256": "e627fa18759e0afb1e44d51f00b4f61c330d44faccf9398244738fdd210347d3",
   "role_source_sha256": {
     "Redhead": "4a38fab770a6f7e6a7e0402f221c1cdabdc6b7f78d9de7b164945c0c6fa844da",
     "DAD | R6": "62d363bd11a9ce364422d9e2ad0037ac485710b99201294994c72134c6aba557",
@@ -38,15 +38,13 @@
       "Sister · black sleeve",
       "Sister · black sleeve.001",
       "Sister · charcoal torso",
+      "Sister · exact genuine Misc47 face surface",
       "Sister · front swept fringe 0",
       "Sister · front swept fringe 1",
       "Sister · front swept fringe 2",
       "Sister · front swept fringe 3",
       "Sister · front swept fringe 4",
       "Sister · front swept fringe 5",
-      "Sister · graphic curved smile",
-      "Sister · graphic dot eye 0",
-      "Sister · graphic dot eye 1",
       "Sister · head joint",
       "Sister · platinum hair crown base",
       "Sister · rounded game cylinder head",
@@ -84,6 +82,7 @@
       "Brain freeze.012",
       "Brain freeze.013",
       "DAD | R6",
+      "Dad · genuine Misc face surface 4-59",
       "Fine",
       "Fine.001",
       "Fine.002",
@@ -364,6 +363,12 @@
       "CAT03 Head",
       "CAT03 Tail",
       "CAT03 Torso",
+      "CAT03 actual tabby flank stripe 0",
+      "CAT03 actual tabby flank stripe 1",
+      "CAT03 actual tabby flank stripe 2",
+      "CAT03 actual tabby flank stripe 3",
+      "CAT03 actual tabby flank stripe 4",
+      "CAT03 actual tabby flank stripe 5",
       "CAT03 chest/body",
       "CAT03 ear pink inset -1",
       "CAT03 ear pink inset 1",
@@ -375,12 +380,17 @@
       "CAT03 fore shin 1",
       "CAT03 head form",
       "CAT03 nose",
+      "CAT03 original pet mouth -1",
+      "CAT03 original pet mouth 1",
       "CAT03 pointed ear -1",
       "CAT03 pointed ear 1",
       "CAT03 rear limb -1",
       "CAT03 rear limb 1",
       "CAT03 rear shin -1",
       "CAT03 rear shin 1",
+      "CAT03 stylized tabby forehead stripe 0",
+      "CAT03 stylized tabby forehead stripe 1",
+      "CAT03 stylized tabby forehead stripe 2",
       "CAT03 tail rounded segment 0",
       "CAT03 tail rounded segment 1",
       "CAT03 tail rounded segment 2",
@@ -447,5 +457,29 @@
       "sha256": "5b7da0f840836969eb0f2df1fae712c287d54176032162e883273a28cfb244c1"
     },
     "source_roles": "Dad/Redhead/Cat/Grandpa all six actual identity digests unchanged; Mom only face digest changed; Dog appearance only; sister same actor hierarchy but revised actual rig/rest and appearance. No unrelated rig replacement."
+  },
+  "genuine_r3_donor_native_sha256": "9b491e0d0567f68edcbdb58290dce46811a7d2fee1ffcb4e5740cc073c993cf8",
+  "R4_exact_misc_and_cat_only": {
+    "source_expression_proof": {
+      "path": "r4-misc-source-review.json",
+      "sha256": "1a15026f8b4aa88a3ea6cdc265dc4014ae8c87daef40093d4d54f897ce8f0385"
+    },
+    "actual_scene_face_proof": {
+      "path": "r4-exact-misc-scene-proof.json",
+      "sha256": "7ee0bcc6744b79241d1b6dd25c7642ac79ea36a41d03c63873a29487b7738020"
+    },
+    "actual_neutral_face_proof": {
+      "path": "r4-exact-misc-neutral-proof.json",
+      "sha256": "caa91b03efc85d401f69fd0c45103c03fc5bf94e703d36e9db98478c956e7938"
+    },
+    "cat_origin": {
+      "path": "cat-donor-origin-proof.json",
+      "sha256": "0539ec1819d048acacdbf2d5ee6f9c97d2b11ad5e6383e8867f85709c3b0e036"
+    },
+    "cat_only_extract": {
+      "path": "cat-only-extract-proof.json",
+      "sha256": "e3a3d6c2af935765073a0592a7ab265e6cc368af46bddf48948bd7f76ee2e76f"
+    },
+    "rig_core": "Actual exact R3 core meshes and pivots unchanged, humanoid only exact genuine Misc, original pet coat/face changes. No new scene2, no appearance approval."
   }
 }

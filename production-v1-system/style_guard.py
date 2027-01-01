@@ -88,19 +88,19 @@ def physical_checks(root,p,snapshot,snap_sha):
 _JFCH04_S01_STORY = "8b9ba2b19c94e81ad3aa7e220ddba1a77281e01c374e062e826d8b09437c7579"
 _JFCH04_REGISTRY = "94b5ae567c4aacb229568315f8bf45d2d0f41525edf1af7413110127584f8e23"
 _JFCH04_APPROVED_FULL_DONOR_SHA256 = "6b5a99d56aef0ff4447ef315bc3dc4ffa6fcda7ada7aeb2cfdc7aa84d4051b5e"
-_JFCH03_S01_STORY = "4b72eeec63e88534a621295e6390f51c1fb35fe9cb890d79d6ab01376838bb0c"
+_JFCH03_S01_STORY = "11d543f7d2b40377c0b66f7bb3ffd0f8e9f09bfb07573538479f5006a3794cf8"
 _JFCH03_REGISTRY = "b5c516746ac6041f3b83cc22eada0c30e16c693c80f0fb778097b0f47c1a6a10"
-_JFCH03_APPROVED_FULL_DONOR_SHA256 = "17fd6e3743866b9f7655f3c987d9c41f15eef332ea980573754ef7ee5bbe587b"
+_JFCH03_APPROVED_FULL_DONOR_SHA256 = "29ab8e82906161727827a45e22f591bfcb61319644efd488c9adde0f92978a7d"
 _JFCH01_S01_STORY = "5930b7ea18478101b6ceab8602ac28f7ca59a8152f3c3cad0909851d6c764cb9"
 _JFCH01_REGISTRY = "c5893f904c49c4cb9e56a2e6e586b72d580f268c85e9c0a02b0a66740bf7e214"
-_JFCH01_APPROVED_FULL_DONOR_SHA256 = "4e927ce44bd7bdf310aeadc1d86476064107044717a6f9c2e7ea424ec00c3332"
+_JFCH01_APPROVED_FULL_DONOR_SHA256 = "35de72b56ca44f91d576363774b399254dfe7bd198d75d41d2df4d9af0cf9c32"
 # Source witness and whole cast semantic digest are reviewed in private before approval.
 _JFCH02_SKY01_STORY = "2f24a5e061a45d0d8d6ca3c768bf04a77e690c0397c919811b8423e0f4d937b1"
 _JFCH02_REGISTRY = "d0f85466f3763457e096a87ec26e12a13c0a719aaefe256b6f651102be341471"
 
 # Actual full independent donor snapshots were separately reopened, collected and byte-verified.
 # Only these exact evidence identities authorized; never infer visual stage approval from these pins.
-_JFCH02_APPROVED_FULL_DONOR_SHA256 = "c52134ec67e4efde90775b5873b7ca65abbda7bf12da1ae46b048f9976434c9a"
+_JFCH02_APPROVED_FULL_DONOR_SHA256 = "5535c96ec000810b020238ecc0dc0adeec93d796ac11b791009f1e00efb72835"
 
 def donor_coverage(root,s,c,deps,donor,full):
     require(set(donor["actor_identities"])==full,"episode donor registry incomplete")

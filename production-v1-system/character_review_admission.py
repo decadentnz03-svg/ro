@@ -41,7 +41,11 @@ for a in active:
  elif target['wardrobe']=='new_design':
   assert all(new[k]!=old[k] for k in ('wardrobe_design','wardrobe_appearance')),f'new wardrobe design and appearance must both actually differ: {a}'
  else:raise ValueError('invalid stock wardrobe policy')
-assert {x['actor'] for x in plan['portraits']}==active and len(set(x['id'] for x in [*plan['portraits'],*plan['positions']]))==len(plan['portraits'])+len(plan['positions'])
+# Kay explicitly requests only A3 self-built actor looks first; production active role and full7 donor checks above are unchanged. Exact two selected current source rows, no position/scene render.
+assert plan['review_scope']=='ep03_self_built_active_SISTER03_DOG03_only' and plan['positions']==[]
+assert {(x['actor'],x['output_ordinal'])for x in plan['portraits']}=={('SISTER03',100),('DOG03',52)} and len(plan['portraits'])==2 and len(set(x['id']for x in plan['portraits']))==2
+lineage=read('self-built-role-provenance.json');assert 'self-built-role-provenance.json' in deps and plan['self_built_role_provenance_sha256']==sha(P/'self-built-role-provenance.json')
+assert {(x['actor'],x['source_role'],x['actual_source_n'])for x in lineage['self_built_active']}=={('SISTER03','sister',100),('DOG03','dog',52)} and len(lineage['self_built_active'])==2
 for row in plan['portraits']+plan['positions']:
  n=row['output_ordinal'];i=clock['output_to_source_ordinal'][n]
  assert s['output_ordinals'][0]<=n<=s['output_ordinals'][1] and row['source_ordinal']==i and row['source_pts']==clock['source_pts'][i] and row['time_base']==clock['time_base']

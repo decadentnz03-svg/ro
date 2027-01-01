@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "purpose": "character_review_only_no_scene_lock",
+  "review_scope": "ep03_self_built_active_SISTER03_DOG03_only",
   "repository": "decadentnz03-svg/ro",
   "branch": "refs/heads/jax-family/de-ch-20270101/ep03",
-  "native_sha256": "0413a9aca2a3fd6fde30195356bf04e9bffe473bf3de5d1bf8ce52de4ff74a73",
+  "native_sha256": "5d26fcf116aa14a302eeffa8554a8b6db05a9fe49f9bf5a1d8cfb86f680689b6",
   "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
   "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
-  "donor_snapshot_sha256": "17fd6e3743866b9f7655f3c987d9c41f15eef332ea980573754ef7ee5bbe587b",
+  "donor_snapshot_sha256": "29ab8e82906161727827a45e22f591bfcb61319644efd488c9adde0f92978a7d",
+  "self_built_role_provenance_sha256": "3da28fb4f635d399545d31734b0b1e4703589835ab52bade3792f0454e3734ce",
   "review_live_external_dependencies": [],
   "tool_sha256": {
-    "character_review_admission.py": "a3f95faa7600fd0a42e1a2192b8e3264718ff15af1dd86e9b05d15530295a872",
-    "character_review_blender.py": "78a564fd91189e0657089235675afddc6bb3ab244bf6c5bc35915c24dbebfaa0",
+    "character_review_admission.py": "2dce866e71fd58578c03124f567a7470dbab667b2fdad6f9f42f382d7acf00f8",
+    "character_review_blender.py": "144512bff2505757ec6fe6e872c373ffaa1cb2711e52fea8f3345dc7e7f30c7b",
     "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
     "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
-    "style_guard.py": "67a68db981f42d24c68ccf14904477be49c85f9e64e83bbecdb1916b1510d756",
+    "style_guard.py": "d0c87988d8bd66470dad7d5017aa879f93e338288b357430940f4527e1cfa2ce",
     "family_policy.py": "5354dcb4e45346ae3c3a7c34567f0d0be4183f907a4737019fc323873952bb31",
     "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
     "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
@@ -21,19 +23,7 @@
   },
   "portraits": [
     {
-      "id": "Jax-final-worry",
-      "output_ordinal": 127,
-      "source_ordinal": 254,
-      "source_pts": 65024,
-      "time_base": "1/15360",
-      "actor": "Redhead",
-      "role": "lead",
-      "source_role_id": "older_black_hair_narrator_son",
-      "actor_root_part_id": "Redhead",
-      "yaw_deg": 0
-    },
-    {
-      "id": "Sister-joyful-pose",
+      "id": "SISTER03-self-built-design",
       "output_ordinal": 100,
       "source_ordinal": 200,
       "source_pts": 51200,
@@ -42,10 +32,16 @@
       "role": "sister",
       "source_role_id": "baby_white_hair_girl",
       "actor_root_part_id": "SISTER03 · jüngere Schwester",
-      "yaw_deg": 0
+      "yaw_deg": 0,
+      "source_reference_crop_xyxy_1080": [
+        90,
+        830,
+        600,
+        1715
+      ]
     },
     {
-      "id": "Dog-happy-KUH",
+      "id": "DOG03-self-built-design",
       "output_ordinal": 52,
       "source_ordinal": 104,
       "source_pts": 26624,
@@ -54,128 +50,14 @@
       "role": "dog",
       "source_role_id": "family_dog",
       "actor_root_part_id": "DOG03 · Hund",
-      "yaw_deg": 0
-    },
-    {
-      "id": "Dad-MAMA-hand-reaction",
-      "output_ordinal": 75,
-      "source_ordinal": 150,
-      "source_pts": 38400,
-      "time_base": "1/15360",
-      "actor": "DAD | R6",
-      "role": "dad",
-      "source_role_id": "muscular_dad",
-      "actor_root_part_id": "DAD | R6",
-      "yaw_deg": 0
-    },
-    {
-      "id": "Mom-MISC59-joy",
-      "output_ordinal": 100,
-      "source_ordinal": 200,
-      "source_pts": 51200,
-      "time_base": "1/15360",
-      "actor": "MOM_REAL",
-      "role": "mom",
-      "source_role_id": "pale_longhair_mint_mom",
-      "actor_root_part_id": "Mom",
-      "yaw_deg": 0
-    },
-    {
-      "id": "Mom-MISC76-worry",
-      "output_ordinal": 127,
-      "source_ordinal": 254,
-      "source_pts": 65024,
-      "time_base": "1/15360",
-      "actor": "MOM_REAL",
-      "role": "mom",
-      "source_role_id": "pale_longhair_mint_mom",
-      "actor_root_part_id": "Mom",
-      "yaw_deg": 0
+      "yaw_deg": 0,
+      "source_reference_crop_xyxy_1080": [
+        290,
+        650,
+        620,
+        1330
+      ]
     }
   ],
-  "positions": [
-    {
-      "id": "position-opening-family-stack",
-      "output_ordinal": 20,
-      "source_ordinal": 40,
-      "source_pts": 10240,
-      "time_base": "1/15360",
-      "roles": [
-        "lead",
-        "sister",
-        "mom"
-      ]
-    },
-    {
-      "id": "position-dog-KUH",
-      "output_ordinal": 52,
-      "source_ordinal": 104,
-      "source_pts": 26624,
-      "time_base": "1/15360",
-      "roles": [
-        "sister",
-        "dog",
-        "dad"
-      ]
-    },
-    {
-      "id": "position-pan-dog-and-Dad",
-      "output_ordinal": 60,
-      "source_ordinal": 120,
-      "source_pts": 30720,
-      "time_base": "1/15360",
-      "roles": [
-        "sister",
-        "dad",
-        "dog"
-      ]
-    },
-    {
-      "id": "position-Dad-MAMA",
-      "output_ordinal": 75,
-      "source_ordinal": 150,
-      "source_pts": 38400,
-      "time_base": "1/15360",
-      "roles": [
-        "sister",
-        "dad",
-        "dog"
-      ]
-    },
-    {
-      "id": "position-Mom-sister-affection",
-      "output_ordinal": 100,
-      "source_ordinal": 200,
-      "source_pts": 51200,
-      "time_base": "1/15360",
-      "roles": [
-        "sister",
-        "mom"
-      ]
-    },
-    {
-      "id": "position-family-worry",
-      "output_ordinal": 127,
-      "source_ordinal": 254,
-      "source_pts": 65024,
-      "time_base": "1/15360",
-      "roles": [
-        "lead",
-        "mom",
-        "dad"
-      ]
-    },
-    {
-      "id": "position-family-grin-payoff",
-      "output_ordinal": 135,
-      "source_ordinal": 270,
-      "source_pts": 69120,
-      "time_base": "1/15360",
-      "roles": [
-        "lead",
-        "mom",
-        "dad"
-      ]
-    }
-  ]
+  "positions": []
 }

@@ -1,8 +1,8 @@
-name: JFCH03 S01 character look and relative placement review only
+name: JFCH03 S01 three self-built character isolated design reviews only
 on:
   push:
     branches: ["jax-family/de-ch-20270101/ep03"]
-    paths: [".github/workflows/ep03-s01-character-review.yml", "JFCH03/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+    paths: [".github/workflows/ep03-r4-self-built-look.yml", "JFCH03/S01/**", "JFCH03/CAT03-donor-look/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
 permissions:
   contents: write
   actions: read
@@ -13,6 +13,7 @@ jobs:
     timeout-minutes: 45
     env:
       JOB_DIR: "JFCH03/S01"
+      CAT_DIR: "JFCH03/CAT03-donor-look"
       EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep03"
       EXPECTED_REPO: "decadentnz03-svg/ro"
       BLENDER_VERSION: "4.3.2"
@@ -103,7 +104,37 @@ jobs:
           for x in rows:
               f=p/x['file'];assert f.stat().st_size==x['bytes'] and hashlib.sha256(f.read_bytes()).hexdigest()==x['real_render_sha256']
               with Image.open(f) as im:assert list(im.size)==x['size']==[540,960];im.verify()
+              events=x['render_lifecycle_evidence'];assert {r['phase'] for r in events}=={'render_pre','render_post'} and all(r['same_expected_scene_camera_objects'] and r['selected_owner_objects_present'] and r['actual_native_frame1']==x['source_actual_native_frame1'] and r['exact_appearance_state_equal_source'] and r['actual_appearance_state_sha256']==x['source_actual_appearance_state_sha256'] for r in events)
+              if x['kind']=='focused-role':
+                  cam=x['camera_evidence'];assert cam['foreign_source_actor_objects']==0 and cam['marker_count']==0 and cam['effective_source_owner_visibility_equal'] and cam['actual_focus_pose_sha256_equal_source'] and cam['confirmed_actual_after_render_pose_sha256']==x['source_native_pose_sha256'] and cam['original_source_scene_unchanged_after_focus']
+                  assert all(r['camera_count']==1 and r['marker_count']==0 and r['camera']==cam['camera_object'] and r['scene']==cam['focus_scene'] for r in events)
+              else:
+                  assert all(r['camera']==x['native_original_scene_camera'] for r in events)
           print(f"Actual verified {len(rows)} review PNGs. No scene/V1.1 lock.")
+          PY
+      - name: Actual separate existing CAT03 donor-only admission and isolated design PNG
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-character-review"
+          (cd "$CAT_DIR"; sha256sum --check CAT_DONOR_SHA256SUMS)
+          work="$RUNNER_TEMP/jfch-cat-donor-only"; mkdir "$work"
+          for f in native.blend inventory.json rest-provenance.json spec.json source-clock.json; do cp "$CAT_DIR/$f" "$work/$f"; done
+          python production-v1-system/v1.py style-collect "$work" "$out/cat-actual-one-frame-stock.json" --threads 2 > "$out/cat-actual-one-frame-stock-receipt.json"
+          python production-v1-system/cat_donor_admission.py "$JOB_DIR" "$CAT_DIR" "$out"
+          xvfb-run -a blender --disable-autoexec -b "$CAT_DIR/native.blend" -t 2 --python-exit-code 1 --python production-v1-system/cat_donor_blender.py -- "$CAT_DIR" "$out" > "$out/cat-donor-render.log" 2>&1
+          python - <<'PY'
+          import pathlib,os,json,hashlib
+          from PIL import Image
+          p=pathlib.Path(f"returned-evidence/{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}-character-review")
+          r=json.loads((p/'cat-donor-render-receipt.json').read_text());plan=json.loads(pathlib.Path(os.environ['CAT_DIR'],'cat-donor-look-plan.json').read_text());f=p/r['file']
+          assert r['status']=='ACTUAL_CAT03_DONOR_DESIGN_PNG_ONLY' and r['native_sha256']==plan['native_sha256'] and r['source_reference_output_ordinal']==162 and r['source_reference_source_ordinal']==324 and r['source_reference_pts']==82944 and r['actual_donor_native_frame1']==1 and r['run_id']==int(os.environ['GITHUB_RUN_ID'])
+          assert f.stat().st_size==r['bytes'] and hashlib.sha256(f.read_bytes()).hexdigest()==r['real_render_sha256']
+          with Image.open(f) as im: assert list(im.size)==r['size']==[540,960];im.verify()
+          ev=r['render_lifecycle_evidence'];cm=r['camera_evidence'];assert {x['phase'] for x in ev}=={'render_pre','render_post'}
+          assert all(x['same_expected_scene_camera_objects'] and x['selected_owner_objects_present'] and x['camera_count']==1 and x['marker_count']==0 and x['actual_native_frame1']==1 and x['scene']==cm['focus_scene'] and x['camera']==cm['camera_object'] and x['exact_appearance_state_equal_source'] and x['actual_appearance_state_sha256']==r['actual_appearance_state_sha256'] for x in ev)
+          assert cm['foreign_source_actor_objects']==0 and cm['actual_focus_pose_sha256_equal_source'] and cm['effective_source_owner_visibility_equal']
+          print('CAT03 actual isolated neutral donor PNG verified; explicitly not active S01 or S02.')
           PY
       - name: Return generated review proof only to exact dedicated branch (no artifacts)
         shell: bash
@@ -124,6 +155,7 @@ jobs:
           out=pathlib.Path(sys.argv[1]);plan=json.loads(pathlib.Path(sys.argv[2],'character-review-plan.json').read_text())
           fixed={'provider-repository-readback.json','provider-current-job-readback.json','actual-runtime.json','actual-one-frame-stock.json','actual-one-frame-stock-receipt.json','character-review-admission.json','actual-blender-character.log','actual-character-review-render-receipt.json'}
           fixed|={'png/'+r['id']+'.png' for r in plan['portraits']+plan['positions']}
+          fixed|={'cat-actual-one-frame-stock.json','cat-actual-one-frame-stock-receipt.json','cat-donor-admission.json','cat-donor-render.log','cat-donor-render-receipt.json','png/CAT03-self-built-design.png'}
           actual={p.relative_to(out).as_posix() for p in out.rglob('*') if p.is_file()}
           assert actual==fixed and all(not p.is_symlink() for p in out.rglob('*'))
           PY
@@ -132,7 +164,7 @@ jobs:
           while IFS= read -r file; do
             case "$file" in "$out/"*) ;; *) exit 2;; esac
           done < <(git diff --cached --name-only)
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S01 review-only character and role-position PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S01 review-only three self-built character PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
           export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
           cat > "$GIT_ASKPASS" <<'ASKPASS'
           #!/bin/sh

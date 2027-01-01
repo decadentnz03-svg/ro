@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "roots": {
+    "Redhead": "Redhead",
+    "SISTER03": "SISTER03 · jüngere Schwester",
+    "DAD | R6": "DAD | R6",
+    "MOM_REAL": "Mom",
+    "DOG03": "DOG03 · Hund",
+    "CAT03": "CAT03",
+    "GRANDPA03": "FR01.Grandpa"
+  },
+  "actual_native_sha256": "b3b70f601743288b8abf4b41f192fb78e1cf8fb1c6494662f53406b34b1c5f5d",
+  "rests": {
+    "CAT03": {
+      "CAT03": {
+        "name": "CAT03",
+        "parent": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": "root placement separate"
+      },
+      "CAT03 Head": {
+        "name": "CAT03 Head",
+        "parent": "CAT03 Torso",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          -0.54,
+          0.24
+        ]
+      },
+      "CAT03 Tail": {
+        "name": "CAT03 Tail",
+        "parent": "CAT03 Torso",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.83,
+          0.08
+        ]
+      },
+      "CAT03 Torso": {
+        "name": "CAT03 Torso",
+        "parent": "CAT03",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          1.03
+        ]
+      },
+      "CAT03 fore limb -1": {
+        "name": "CAT03 fore limb -1",
+        "parent": "CAT03",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          -0.235,
+          -0.36,
+          1.03
+        ]
+      },
+      "CAT03 fore limb 1": {
+        "name": "CAT03 fore limb 1",
+        "parent": "CAT03",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.235,
+          -0.36,
+          1.03
+        ]
+      },
+      "CAT03 rear limb -1": {
+        "name": "CAT03 rear limb -1",
+        "parent": "CAT03",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          -0.235,
+          0.63,
+          1.03
+        ]
+      },
+      "CAT03 rear limb 1": {
+        "name": "CAT03 rear limb 1",
+        "parent": "CAT03",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.235,
+          0.63,
+          1.03
+        ]
+      }
+    }
+  },
+  "material_roles": {
+    "CAT03 actual tabby flank stripe 0": {
+      "0": "hair"
+    },
+    "CAT03 actual tabby flank stripe 1": {
+      "0": "hair"
+    },
+    "CAT03 actual tabby flank stripe 2": {
+      "0": "hair"
+    },
+    "CAT03 actual tabby flank stripe 3": {
+      "0": "hair"
+    },
+    "CAT03 actual tabby flank stripe 4": {
+      "0": "hair"
+    },
+    "CAT03 actual tabby flank stripe 5": {
+      "0": "hair"
+    },
+    "CAT03 chest/body": {
+      "0": "hair"
+    },
+    "CAT03 ear pink inset -1": {
+      "0": "skin"
+    },
+    "CAT03 ear pink inset 1": {
+      "0": "skin"
+    },
+    "CAT03 eye -1": {
+      "0": "face"
+    },
+    "CAT03 eye 1": {
+      "0": "face"
+    },
+    "CAT03 fore shin -1": {
+      "0": "hair"
+    },
+    "CAT03 fore shin 1": {
+      "0": "hair"
+    },
+    "CAT03 head form": {
+      "0": "hair"
+    },
+    "CAT03 nose": {
+      "0": "face"
+    },
+    "CAT03 original pet mouth -1": {
+      "0": "face"
+    },
+    "CAT03 original pet mouth 1": {
+      "0": "face"
+    },
+    "CAT03 pointed ear -1": {
+      "0": "hair"
+    },
+    "CAT03 pointed ear 1": {
+      "0": "hair"
+    },
+    "CAT03 rear shin -1": {
+      "0": "hair"
+    },
+    "CAT03 rear shin 1": {
+      "0": "hair"
+    },
+    "CAT03 stylized tabby forehead stripe 0": {
+      "0": "hair"
+    },
+    "CAT03 stylized tabby forehead stripe 1": {
+      "0": "hair"
+    },
+    "CAT03 stylized tabby forehead stripe 2": {
+      "0": "hair"
+    },
+    "CAT03 tail rounded segment 0": {
+      "0": "hair"
+    },
+    "CAT03 tail rounded segment 1": {
+      "0": "hair"
+    },
+    "CAT03 tail rounded segment 2": {
+      "0": "hair"
+    },
+    "CAT03 tail rounded segment 3": {
+      "0": "hair"
+    },
+    "CAT03 tail rounded segment 4": {
+      "0": "hair"
+    },
+    "CAT03 tail rounded segment 5": {
+      "0": "hair"
+    },
+    "CAT03 tail rounded segment 6": {
+      "0": "hair"
+    },
+    "CAT03 vertical pupil -1": {
+      "0": "face"
+    },
+    "CAT03 vertical pupil 1": {
+      "0": "face"
+    },
+    "CAT03 white chest": {
+      "0": "hair"
+    },
+    "CAT03 white muzzle": {
+      "0": "hair"
+    },
+    "CAT03 white paw -1 fore": {
+      "0": "hair"
+    },
+    "CAT03 white paw -1 rear": {
+      "0": "hair"
+    },
+    "CAT03 white paw 1 fore": {
+      "0": "hair"
+    },
+    "CAT03 white paw 1 rear": {
+      "0": "hair"
+    },
+    "CAT03 white side left": {
+      "0": "hair"
+    },
+    "CAT03 white side right": {
+      "0": "hair"
+    }
+  },
+  "note": "Mixed source R6 sleeve and skin slots wholly preserved; face+skin hashed as face. Dad body sculpt input and canonical Misc pack unchanged. No dummy actor; animal fur classified actual coat."
+}
