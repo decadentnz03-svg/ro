@@ -1,0 +1,13 @@
+{
+  "status": "PENDING_CURRENT_R7_FULL_GH_NATIVE_COLLECTION",
+  "native_sha256": "c1c5b0f783e20da9a0472ed48ede4496692a8f66ea5ecb23f4bf602ea5db3cc3",
+  "producer_actual_data_only": {
+    "path": "physical-preflight-r7-final.json",
+    "sha256": "fcb4eff3b58262d434bb72b0f3f7523d198e5e4ab87aa2bdd123201d41aabac4"
+  },
+  "current_scope": {
+    "path": "r7-scene-targeted-data-evidence.json",
+    "sha256": "ad3294258eeb6c40402f87bcdf73598254c3bf0bb79b817022e62c8f2ef89eb5"
+  },
+  "reason": "Same real source S01 targeted scene correction, current data-only all140 visible candidate BVH/support/own limbs, no defects. Prior R6 full stock/PNG historical only; fresh actual GH current native image gate required. No current visual pass or effects."
+}

@@ -1,0 +1,23 @@
+{
+  "native_sha256": "5d26fcf116aa14a302eeffa8554a8b6db05a9fe49f9bf5a1d8cfb86f680689b6",
+  "previous_real_r3_native_sha256": "0413a9aca2a3fd6fde30195356bf04e9bffe473bf3de5d1bf8ce52de4ff74a73",
+  "all_31_actual_humanoid_core_geometry_UV_unchanged": true,
+  "actual_fixed_object_rows_all_140": 84980,
+  "unchanged_evaluated_world_transform_visibility_per_object": 607,
+  "intentional_hidden_neutral_Dad_Showoff_objects": 89,
+  "all_89_original_local_parent_bone_matrix_basis_and_inverse_exact": true,
+  "difference": "Only prior Showoff.* now intentionally hidden during real Misc4/59 active source expression, evaluated world motion may not update hidden objects; no claim hidden matrices unchanged. Actual original body/root/camera/props/room pose unchanged. Revised pet eye/mouth geometry and new face panel intentionally excluded.",
+  "actual_source_expression_state_coverage": 140,
+  "source_state_verified": true,
+  "actual_actor_design_gate": "Data-only. R4 still no GHA appearance, no stock V1.1 or scene lock.",
+  "source_refs": [
+    {
+      "path": "r4-native-expression-state-proof.json",
+      "sha256": "3e7838bc273905e4cb458980134148c5664ca5ed1bdc68223e76e22c36c01627"
+    },
+    {
+      "path": "r3-previous-core-proof.json",
+      "sha256": "3181145a9fdc91e2ed3e5aecd3a397fa14dfe495c8ceee1845c87090619870c8"
+    }
+  ]
+}

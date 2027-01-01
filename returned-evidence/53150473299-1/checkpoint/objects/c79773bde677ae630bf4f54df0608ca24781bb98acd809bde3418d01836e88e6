@@ -1,0 +1,1741 @@
+{
+  "schema": 1,
+  "roots": {
+    "Redhead": "Redhead",
+    "SISTER03": "SISTER03 · jüngere Schwester",
+    "DAD | R6": "DAD | R6",
+    "MOM_REAL": "Mom",
+    "DOG03": "DOG03 · Hund",
+    "CAT03": "CAT03",
+    "GRANDPA03": "FR01.Grandpa"
+  },
+  "actual_native_sha256": "c1c5b0f783e20da9a0472ed48ede4496692a8f66ea5ecb23f4bf602ea5db3cc3",
+  "rests": {
+    "Redhead": {
+      "Face.004": {
+        "name": "Face.004",
+        "parent": "Redhead Head",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          0.5
+        ]
+      },
+      "Redhead": {
+        "name": "Redhead",
+        "parent": null,
+        "scale": [
+          0.87,
+          0.87,
+          0.87
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": "root placement separate"
+      },
+      "Redhead Head": {
+        "name": "Redhead Head",
+        "parent": "Redhead",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "Redhead Left Arm": {
+        "name": "Redhead Left Arm",
+        "parent": "Redhead",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          -1.0,
+          0.0,
+          0.5
+        ]
+      },
+      "Redhead Left Leg": {
+        "name": "Redhead Left Leg",
+        "parent": "Redhead",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          -0.5,
+          0.0,
+          -1.0
+        ]
+      },
+      "Redhead Right Arm": {
+        "name": "Redhead Right Arm",
+        "parent": "Redhead",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          1.0,
+          0.0,
+          0.5
+        ]
+      },
+      "Redhead Right Leg": {
+        "name": "Redhead Right Leg",
+        "parent": "Redhead",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.5,
+          0.0,
+          -1.0
+        ]
+      },
+      "Redhead Torso": {
+        "name": "Redhead Torso",
+        "parent": "Redhead",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "SISTER03": {
+      "SISTER03 · jüngere Schwester": {
+        "name": "SISTER03 · jüngere Schwester",
+        "parent": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": "root placement separate"
+      },
+      "Sister hip -1": {
+        "name": "Sister hip -1",
+        "parent": "SISTER03 · jüngere Schwester",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          -0.267,
+          0.0,
+          1.04
+        ]
+      },
+      "Sister hip 1": {
+        "name": "Sister hip 1",
+        "parent": "SISTER03 · jüngere Schwester",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.267,
+          0.0,
+          1.04
+        ]
+      },
+      "Sister shoulder -1": {
+        "name": "Sister shoulder -1",
+        "parent": "Sister · torso joint",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          -0.6,
+          0.0,
+          0.66
+        ]
+      },
+      "Sister shoulder 1": {
+        "name": "Sister shoulder 1",
+        "parent": "Sister · torso joint",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.6,
+          0.0,
+          0.66
+        ]
+      },
+      "Sister · head joint": {
+        "name": "Sister · head joint",
+        "parent": "Sister · torso joint",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          0.81
+        ]
+      },
+      "Sister · torso joint": {
+        "name": "Sister · torso joint",
+        "parent": "SISTER03 · jüngere Schwester",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          1.04
+        ]
+      }
+    },
+    "DAD | R6": {},
+    "MOM_REAL": {
+      "Face": {
+        "name": "Face",
+        "parent": "Mom Head",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          0.5
+        ]
+      },
+      "Mom": {
+        "name": "Mom",
+        "parent": null,
+        "scale": [
+          0.95,
+          0.95,
+          0.95
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": "root placement separate"
+      },
+      "Mom Head": {
+        "name": "Mom Head",
+        "parent": "Mom",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "Mom Left Arm": {
+        "name": "Mom Left Arm",
+        "parent": "Mom",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          -1.0,
+          0.0,
+          0.5
+        ]
+      },
+      "Mom Left Leg": {
+        "name": "Mom Left Leg",
+        "parent": "Mom",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          -0.5,
+          0.0,
+          -1.0
+        ]
+      },
+      "Mom Right Arm": {
+        "name": "Mom Right Arm",
+        "parent": "Mom",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          1.0,
+          0.0,
+          0.5
+        ]
+      },
+      "Mom Right Leg": {
+        "name": "Mom Right Leg",
+        "parent": "Mom",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.5,
+          0.0,
+          -1.0
+        ]
+      },
+      "Mom Torso": {
+        "name": "Mom Torso",
+        "parent": "Mom",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Mom | Hair accessory anchor": {
+        "name": "Mom | Hair accessory anchor",
+        "parent": "Mom Head",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DOG03": {
+      "DOG03 · Hund": {
+        "name": "DOG03 · Hund",
+        "parent": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": "root placement separate"
+      },
+      "Dog body pivot": {
+        "name": "Dog body pivot",
+        "parent": "DOG03 · Hund",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.0,
+          1.08
+        ]
+      },
+      "Dog head pivot": {
+        "name": "Dog head pivot",
+        "parent": "Dog body pivot",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          -0.54,
+          0.45
+        ]
+      },
+      "Dog tail pivot": {
+        "name": "Dog tail pivot",
+        "parent": "Dog body pivot",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotation_mode": "XYZ",
+        "local_joint_point": [
+          0.0,
+          0.9,
+          0.34
+        ]
+      }
+    }
+  },
+  "material_roles": {
+    "Redhead hair": {
+      "0": "hair"
+    },
+    "Redhead | Head": {
+      "0": "face"
+    },
+    "Redhead | Left Arm": {
+      "0": "skin"
+    },
+    "Redhead | Left Leg": {
+      "0": "wardrobe"
+    },
+    "Redhead | Right Arm": {
+      "0": "wardrobe"
+    },
+    "Redhead | Right Leg": {
+      "0": "wardrobe"
+    },
+    "Redhead | Torso": {
+      "0": "wardrobe"
+    },
+    "Sister shirt butterfly embroidery -1": {
+      "0": "wardrobe"
+    },
+    "Sister shirt butterfly embroidery 1": {
+      "0": "wardrobe"
+    },
+    "Sister shirt label A | actual glyph mesh": {
+      "0": "wardrobe"
+    },
+    "Sister shirt label B | actual glyph mesh": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda ear -1 -1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda ear -1 1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda ear 1 -1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda ear 1 1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda eye patch -1 -1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda eye patch -1 1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda eye patch 1 -1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda eye patch 1 1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda mouth mark -1 -1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda mouth mark -1 1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda mouth mark 1 -1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda mouth mark 1 1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda nose -1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe panda nose 1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe whole closed white panda -1": {
+      "0": "wardrobe"
+    },
+    "Sister shoe whole closed white panda 1": {
+      "0": "wardrobe"
+    },
+    "Sister · 360 full layered platinum hair cap": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-00": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-01": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-02": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-03": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-04": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-05": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-06": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-07": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-08": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-09": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-10": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-11": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-12": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-13": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-14": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-15": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-16": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-17": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-18": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 00-19": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-00": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-01": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-02": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-03": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-04": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-05": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-06": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-07": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-08": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-09": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-10": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-11": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-12": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-13": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-14": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-15": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-16": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 01-17": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-00": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-01": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-02": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-03": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-04": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-05": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-06": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-07": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-08": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-09": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-10": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-11": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-12": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-13": {
+      "0": "hair"
+    },
+    "Sister · 360 swept hair lock 02-14": {
+      "0": "hair"
+    },
+    "Sister · black sleeve": {
+      "0": "wardrobe"
+    },
+    "Sister · black sleeve.001": {
+      "0": "wardrobe"
+    },
+    "Sister · charcoal torso": {
+      "0": "wardrobe"
+    },
+    "Sister · exact genuine Misc47 face surface": {
+      "0": "face"
+    },
+    "Sister · rounded game cylinder head": {
+      "0": "skin"
+    },
+    "Sister · snow leg": {
+      "0": "wardrobe"
+    },
+    "Sister · snow leg.001": {
+      "0": "wardrobe"
+    },
+    "Brain freeze": {
+      "0": "face"
+    },
+    "Brain freeze.001": {
+      "0": "face"
+    },
+    "Brain freeze.002": {
+      "0": "face"
+    },
+    "Brain freeze.003": {
+      "0": "face"
+    },
+    "Brain freeze.004": {
+      "0": "face"
+    },
+    "Brain freeze.005": {
+      "0": "face"
+    },
+    "Brain freeze.006": {
+      "0": "face"
+    },
+    "Brain freeze.007": {
+      "0": "face"
+    },
+    "Brain freeze.008": {
+      "0": "face"
+    },
+    "Brain freeze.009": {
+      "0": "face"
+    },
+    "Brain freeze.010": {
+      "0": "face"
+    },
+    "Brain freeze.011": {
+      "0": "face"
+    },
+    "Brain freeze.012": {
+      "0": "face"
+    },
+    "Brain freeze.013": {
+      "0": "face"
+    },
+    "Dad · genuine Misc face surface 4-59": {
+      "0": "face"
+    },
+    "Fine": {
+      "0": "face"
+    },
+    "Fine.001": {
+      "0": "face"
+    },
+    "Fine.002": {
+      "0": "face"
+    },
+    "Fine.003": {
+      "0": "face"
+    },
+    "Fine.004": {
+      "0": "face"
+    },
+    "Fine.005": {
+      "0": "face"
+    },
+    "Fine.006": {
+      "0": "face"
+    },
+    "Fine.007": {
+      "0": "face"
+    },
+    "Fine.008": {
+      "0": "face"
+    },
+    "Fine.009": {
+      "0": "face"
+    },
+    "Fine.010": {
+      "0": "face"
+    },
+    "Fine.011": {
+      "0": "face"
+    },
+    "Fine.012": {
+      "0": "face"
+    },
+    "Fine.013": {
+      "0": "face"
+    },
+    "Fine.014": {
+      "0": "face"
+    },
+    "Fine.015": {
+      "0": "face"
+    },
+    "Fine.016": {
+      "0": "face"
+    },
+    "Fine.017": {
+      "0": "face"
+    },
+    "Fine.018": {
+      "0": "face"
+    },
+    "Fine.019": {
+      "0": "face"
+    },
+    "Fine.020": {
+      "0": "face"
+    },
+    "Fine.021": {
+      "0": "face"
+    },
+    "Fine.022": {
+      "0": "face"
+    },
+    "Fine.023": {
+      "0": "face"
+    },
+    "Fine.024": {
+      "0": "face"
+    },
+    "Fine.025": {
+      "0": "face"
+    },
+    "Fine.026": {
+      "0": "face"
+    },
+    "Fine.027": {
+      "0": "face"
+    },
+    "Fine.028": {
+      "0": "face"
+    },
+    "Fine.029": {
+      "0": "face"
+    },
+    "Fine.030": {
+      "0": "face"
+    },
+    "Fine.031": {
+      "0": "face"
+    },
+    "Fine.032": {
+      "0": "face"
+    },
+    "Fine.033": {
+      "0": "face"
+    },
+    "Fine.034": {
+      "0": "face"
+    },
+    "Fine.035": {
+      "0": "face"
+    },
+    "Fine.036": {
+      "0": "face"
+    },
+    "Fine.037": {
+      "0": "face"
+    },
+    "Fine.038": {
+      "0": "face"
+    },
+    "Fine.039": {
+      "0": "face"
+    },
+    "Fine.040": {
+      "0": "face"
+    },
+    "Fine.041": {
+      "0": "face"
+    },
+    "Fine.042": {
+      "0": "face"
+    },
+    "Fine.043": {
+      "0": "face"
+    },
+    "Fine.044": {
+      "0": "face"
+    },
+    "Fine.045": {
+      "0": "face"
+    },
+    "Fine.046": {
+      "0": "face"
+    },
+    "Fine.047": {
+      "0": "face"
+    },
+    "Fine.048": {
+      "0": "face"
+    },
+    "Fine.049": {
+      "0": "face"
+    },
+    "Fine.050": {
+      "0": "face"
+    },
+    "Fine.051": {
+      "0": "face"
+    },
+    "Fine.052": {
+      "0": "face"
+    },
+    "Fine.053": {
+      "0": "face"
+    },
+    "Fine.054": {
+      "0": "face"
+    },
+    "Fine.055": {
+      "0": "face"
+    },
+    "Fine.056": {
+      "0": "face"
+    },
+    "Fine.057": {
+      "0": "face"
+    },
+    "Fine.058": {
+      "0": "face"
+    },
+    "Fine.059": {
+      "0": "face"
+    },
+    "Fine.060": {
+      "0": "face"
+    },
+    "Fine.061": {
+      "0": "face"
+    },
+    "Fine.062": {
+      "0": "face"
+    },
+    "Fine.063": {
+      "0": "face"
+    },
+    "Fine.064": {
+      "0": "face"
+    },
+    "Fine.065": {
+      "0": "face"
+    },
+    "Fine.066": {
+      "0": "face"
+    },
+    "Fine.067": {
+      "0": "face"
+    },
+    "Fine.068": {
+      "0": "face"
+    },
+    "Fine.069": {
+      "0": "face"
+    },
+    "Fine.070": {
+      "0": "face"
+    },
+    "Fine.071": {
+      "0": "face"
+    },
+    "Fine.072": {
+      "0": "face"
+    },
+    "Fine.073": {
+      "0": "face"
+    },
+    "Fine.074": {
+      "0": "face"
+    },
+    "Fine.075": {
+      "0": "face"
+    },
+    "Fine.076": {
+      "0": "face"
+    },
+    "Left Arm | sculpt": {
+      "0": "skin"
+    },
+    "Left Hand | sculpt": {
+      "0": "skin"
+    },
+    "Left Leg | sculpt": {
+      "0": "wardrobe"
+    },
+    "Nope": {
+      "0": "face"
+    },
+    "Nope.001": {
+      "0": "face"
+    },
+    "Nope.002": {
+      "0": "face"
+    },
+    "Nope.003": {
+      "0": "face"
+    },
+    "Nope.004": {
+      "0": "face"
+    },
+    "Nope.005": {
+      "0": "face"
+    },
+    "Nope.006": {
+      "0": "face"
+    },
+    "Pal Hair | 63690008": {
+      "0": "hair"
+    },
+    "R6 | Head": {
+      "0": "skin"
+    },
+    "R6 | Left Arm": {
+      "0": "skin"
+    },
+    "R6 | Left Leg": {
+      "0": "wardrobe"
+    },
+    "R6 | Right Arm": {
+      "0": "skin"
+    },
+    "R6 | Right Leg": {
+      "0": "wardrobe"
+    },
+    "R6 | Torso": {
+      "0": "wardrobe"
+    },
+    "Right Arm | sculpt": {
+      "0": "skin"
+    },
+    "Right Hand | sculpt": {
+      "0": "skin"
+    },
+    "Right Leg | sculpt": {
+      "0": "wardrobe"
+    },
+    "Showoff": {
+      "0": "face"
+    },
+    "Showoff.001": {
+      "0": "face"
+    },
+    "Showoff.002": {
+      "0": "face"
+    },
+    "Showoff.003": {
+      "0": "face"
+    },
+    "Showoff.004": {
+      "0": "face"
+    },
+    "Showoff.005": {
+      "0": "face"
+    },
+    "Showoff.006": {
+      "0": "face"
+    },
+    "Showoff.007": {
+      "0": "face"
+    },
+    "Showoff.008": {
+      "0": "face"
+    },
+    "Showoff.009": {
+      "0": "face"
+    },
+    "Showoff.010": {
+      "0": "face"
+    },
+    "Showoff.011": {
+      "0": "face"
+    },
+    "Showoff.012": {
+      "0": "face"
+    },
+    "Showoff.013": {
+      "0": "face"
+    },
+    "Showoff.014": {
+      "0": "face"
+    },
+    "Showoff.015": {
+      "0": "face"
+    },
+    "Showoff.016": {
+      "0": "face"
+    },
+    "Showoff.017": {
+      "0": "face"
+    },
+    "Showoff.018": {
+      "0": "face"
+    },
+    "Showoff.019": {
+      "0": "face"
+    },
+    "Showoff.020": {
+      "0": "face"
+    },
+    "Showoff.021": {
+      "0": "face"
+    },
+    "Showoff.022": {
+      "0": "face"
+    },
+    "Showoff.023": {
+      "0": "face"
+    },
+    "Showoff.024": {
+      "0": "face"
+    },
+    "Showoff.025": {
+      "0": "face"
+    },
+    "Showoff.026": {
+      "0": "face"
+    },
+    "Showoff.027": {
+      "0": "face"
+    },
+    "Showoff.028": {
+      "0": "face"
+    },
+    "Showoff.029": {
+      "0": "face"
+    },
+    "Showoff.030": {
+      "0": "face"
+    },
+    "Showoff.031": {
+      "0": "face"
+    },
+    "Showoff.032": {
+      "0": "face"
+    },
+    "Showoff.033": {
+      "0": "face"
+    },
+    "Showoff.034": {
+      "0": "face"
+    },
+    "Showoff.035": {
+      "0": "face"
+    },
+    "Showoff.036": {
+      "0": "face"
+    },
+    "Showoff.037": {
+      "0": "face"
+    },
+    "Showoff.038": {
+      "0": "face"
+    },
+    "Showoff.039": {
+      "0": "face"
+    },
+    "Showoff.040": {
+      "0": "face"
+    },
+    "Showoff.041": {
+      "0": "face"
+    },
+    "Showoff.042": {
+      "0": "face"
+    },
+    "Showoff.043": {
+      "0": "face"
+    },
+    "Showoff.044": {
+      "0": "face"
+    },
+    "Showoff.045": {
+      "0": "face"
+    },
+    "Showoff.046": {
+      "0": "face"
+    },
+    "Showoff.047": {
+      "0": "face"
+    },
+    "Showoff.048": {
+      "0": "face"
+    },
+    "Showoff.049": {
+      "0": "face"
+    },
+    "Showoff.050": {
+      "0": "face"
+    },
+    "Showoff.051": {
+      "0": "face"
+    },
+    "Showoff.052": {
+      "0": "face"
+    },
+    "Showoff.053": {
+      "0": "face"
+    },
+    "Showoff.054": {
+      "0": "face"
+    },
+    "Showoff.055": {
+      "0": "face"
+    },
+    "Showoff.056": {
+      "0": "face"
+    },
+    "Showoff.057": {
+      "0": "face"
+    },
+    "Showoff.058": {
+      "0": "face"
+    },
+    "Showoff.059": {
+      "0": "face"
+    },
+    "Showoff.060": {
+      "0": "face"
+    },
+    "Showoff.061": {
+      "0": "face"
+    },
+    "Showoff.062": {
+      "0": "face"
+    },
+    "Showoff.063": {
+      "0": "face"
+    },
+    "Showoff.064": {
+      "0": "face"
+    },
+    "Showoff.065": {
+      "0": "face"
+    },
+    "Showoff.066": {
+      "0": "face"
+    },
+    "Showoff.067": {
+      "0": "face"
+    },
+    "Showoff.068": {
+      "0": "face"
+    },
+    "Showoff.069": {
+      "0": "face"
+    },
+    "Showoff.070": {
+      "0": "face"
+    },
+    "Showoff.071": {
+      "0": "face"
+    },
+    "Showoff.072": {
+      "0": "face"
+    },
+    "Showoff.073": {
+      "0": "face"
+    },
+    "Showoff.074": {
+      "0": "face"
+    },
+    "Showoff.075": {
+      "0": "face"
+    },
+    "Showoff.076": {
+      "0": "face"
+    },
+    "Showoff.077": {
+      "0": "face"
+    },
+    "Showoff.078": {
+      "0": "face"
+    },
+    "Showoff.079": {
+      "0": "face"
+    },
+    "Showoff.080": {
+      "0": "face"
+    },
+    "Showoff.081": {
+      "0": "face"
+    },
+    "Showoff.082": {
+      "0": "face"
+    },
+    "Showoff.083": {
+      "0": "face"
+    },
+    "Showoff.084": {
+      "0": "face"
+    },
+    "Showoff.085": {
+      "0": "face"
+    },
+    "Showoff.086": {
+      "0": "face"
+    },
+    "Showoff.087": {
+      "0": "face"
+    },
+    "Showoff.088": {
+      "0": "face"
+    },
+    "System crash": {
+      "0": "face"
+    },
+    "System crash.001": {
+      "0": "face"
+    },
+    "System crash.002": {
+      "0": "face"
+    },
+    "System crash.003": {
+      "0": "face"
+    },
+    "System crash.004": {
+      "0": "face"
+    },
+    "System crash.005": {
+      "0": "face"
+    },
+    "System crash.006": {
+      "0": "face"
+    },
+    "Torso | sculpt": {
+      "0": "wardrobe"
+    },
+    "Who me": {
+      "0": "skin"
+    },
+    "Who me.001": {
+      "0": "skin"
+    },
+    "Who me.002": {
+      "0": "skin"
+    },
+    "Who me.003": {
+      "0": "skin"
+    },
+    "Who me.004": {
+      "0": "skin"
+    },
+    "Who me.005": {
+      "0": "skin"
+    },
+    "Who me.006": {
+      "0": "skin"
+    },
+    "Who me.007": {
+      "0": "skin"
+    },
+    "Who me.008": {
+      "0": "skin"
+    },
+    "Who me.009": {
+      "0": "skin"
+    },
+    "Who me.010": {
+      "0": "skin"
+    },
+    "Who me.011": {
+      "0": "skin"
+    },
+    "Who me.012": {
+      "0": "skin"
+    },
+    "Who me.013": {
+      "0": "skin"
+    },
+    "Who me.014": {
+      "0": "skin"
+    },
+    "Who me.015": {
+      "0": "skin"
+    },
+    "Who me.016": {
+      "0": "skin"
+    },
+    "Who me.017": {
+      "0": "skin"
+    },
+    "Who me.018": {
+      "0": "skin"
+    },
+    "Who me.019": {
+      "0": "skin"
+    },
+    "Who me.020": {
+      "0": "skin"
+    },
+    "Who me.021": {
+      "0": "skin"
+    },
+    "Who me.022": {
+      "0": "skin"
+    },
+    "Mom hair / crown": {
+      "0": "hair",
+      "1": "hair",
+      "2": "hair",
+      "3": "hair",
+      "4": "hair",
+      "5": "hair",
+      "6": "hair",
+      "7": "hair"
+    },
+    "Mom hair / face lock -1:0": {
+      "0": "hair"
+    },
+    "Mom hair / face lock -1:1": {
+      "0": "hair"
+    },
+    "Mom hair / face lock -1:2": {
+      "0": "hair"
+    },
+    "Mom hair / face lock 1:0": {
+      "0": "hair"
+    },
+    "Mom hair / face lock 1:1": {
+      "0": "hair"
+    },
+    "Mom hair / face lock 1:2": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 0": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 1": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 2": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 3": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 4": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 5": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 6": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 7": {
+      "0": "hair"
+    },
+    "Mom hair / fringe 8": {
+      "0": "hair"
+    },
+    "Mom hair / straight curtain": {
+      "0": "hair",
+      "1": "hair",
+      "2": "hair",
+      "3": "hair",
+      "4": "hair",
+      "5": "hair",
+      "6": "hair",
+      "7": "hair"
+    },
+    "Mom | Head": {
+      "0": "face"
+    },
+    "Mom | Left Arm": {
+      "0": "skin"
+    },
+    "Mom | Left Leg": {
+      "0": "wardrobe"
+    },
+    "Mom | Right Arm": {
+      "0": "wardrobe"
+    },
+    "Mom | Right Leg": {
+      "0": "wardrobe"
+    },
+    "Mom | Torso": {
+      "0": "wardrobe"
+    },
+    "Dog black nose": {
+      "0": "face"
+    },
+    "Dog body": {
+      "0": "hair"
+    },
+    "Dog droopy ear": {
+      "0": "hair"
+    },
+    "Dog droopy ear.001": {
+      "0": "hair"
+    },
+    "Dog eye": {
+      "0": "face"
+    },
+    "Dog eye black pupil -1": {
+      "0": "face"
+    },
+    "Dog eye black pupil 1": {
+      "0": "face"
+    },
+    "Dog eye subtle white glint -1": {
+      "0": "face"
+    },
+    "Dog eye subtle white glint 1": {
+      "0": "face"
+    },
+    "Dog eye.001": {
+      "0": "face"
+    },
+    "Dog foot": {
+      "0": "hair"
+    },
+    "Dog foot.001": {
+      "0": "hair"
+    },
+    "Dog foot.002": {
+      "0": "hair"
+    },
+    "Dog foot.003": {
+      "0": "hair"
+    },
+    "Dog fur forehead tuft 0": {
+      "0": "hair"
+    },
+    "Dog fur forehead tuft 1": {
+      "0": "hair"
+    },
+    "Dog fur forehead tuft 2": {
+      "0": "hair"
+    },
+    "Dog fur forehead tuft 3": {
+      "0": "hair"
+    },
+    "Dog fur forehead tuft 4": {
+      "0": "hair"
+    },
+    "Dog fur forehead tuft 5": {
+      "0": "hair"
+    },
+    "Dog fur forehead tuft 6": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-0": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-1": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-14": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-2": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-3": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-4": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-5": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-6": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-7": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 0-8": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-0": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-1": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-12": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-13": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-14": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-2": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-3": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-4": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-5": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-6": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-7": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-8": {
+      "0": "hair"
+    },
+    "Dog fur neck feather 1-9": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-0-0": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-0-1": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-0-2": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-0-3": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-0-4": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-0-5": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-1-0": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-1-1": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-1-2": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-1-3": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-1-4": {
+      "0": "hair"
+    },
+    "Dog fur side feather -1-1-5": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-0-0": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-0-1": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-0-2": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-0-3": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-0-4": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-0-5": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-1-0": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-1-1": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-1-2": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-1-3": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-1-4": {
+      "0": "hair"
+    },
+    "Dog fur side feather 1-1-5": {
+      "0": "hair"
+    },
+    "Dog fur tail feather -1-0": {
+      "0": "hair"
+    },
+    "Dog fur tail feather -1-1": {
+      "0": "hair"
+    },
+    "Dog fur tail feather -1-2": {
+      "0": "hair"
+    },
+    "Dog fur tail feather -1-3": {
+      "0": "hair"
+    },
+    "Dog fur tail feather -1-4": {
+      "0": "hair"
+    },
+    "Dog fur tail feather 1-0": {
+      "0": "hair"
+    },
+    "Dog fur tail feather 1-1": {
+      "0": "hair"
+    },
+    "Dog fur tail feather 1-2": {
+      "0": "hair"
+    },
+    "Dog fur tail feather 1-3": {
+      "0": "hair"
+    },
+    "Dog fur tail feather 1-4": {
+      "0": "hair"
+    },
+    "Dog head": {
+      "0": "hair"
+    },
+    "Dog muzzle": {
+      "0": "skin"
+    },
+    "Dog red collar": {
+      "0": "wardrobe"
+    },
+    "Dog tag": {
+      "0": "wardrobe"
+    },
+    "Dog tag loop": {
+      "0": "wardrobe"
+    },
+    "Dog tail": {
+      "0": "hair"
+    },
+    "Dog · connected rear haunch": {
+      "0": "hair"
+    },
+    "Dog · connected shoulder flesh": {
+      "0": "hair"
+    },
+    "Dog · happy open mouth": {
+      "0": "face"
+    },
+    "Dog · real neck for 360 collar": {
+      "0": "wardrobe"
+    },
+    "Dog · red panting tongue": {
+      "0": "face"
+    }
+  },
+  "note": "Mixed source R6 sleeve and skin slots wholly preserved; face+skin hashed as face. Dad body sculpt input and canonical Misc pack unchanged. No dummy actor; animal fur classified actual coat."
+}
