@@ -5,7 +5,7 @@
   "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
   "source_clock_sha256": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032",
   "story_sha256": "2f24a5e061a45d0d8d6ca3c768bf04a77e690c0397c919811b8423e0f4d937b1",
-  "donor_snapshot_sha256": "c52134ec67e4efde90775b5873b7ca65abbda7bf12da1ae46b048f9976434c9a",
+  "donor_snapshot_sha256": "5535c96ec000810b020238ecc0dc0adeec93d796ac11b791009f1e00efb72835",
   "source_roles": {
     "fam.narrator": {
       "source_actor_id": "source/fam.narrator",
@@ -173,7 +173,7 @@
       "story_assignment": "lead",
       "identity_overrides": {},
       "wardrobe": "preserve",
-      "outfit_intent": "Keep native approved red/black jacket, black shirt, star, jeans, original red hair, face and native scale.",
+      "outfit_intent": "Preserve native canonical red/black jacket, black shirt, star, jeans, original red hair, native R6 scale/rig/skin/UV; owner requires source-matched genuine Misc face state while retaining canonical original private base MISC18.",
       "outfit_elements": {
         "outer": "red_black_streetwear_jacket",
         "inner": "black_shirt",
@@ -183,7 +183,7 @@
       "outfit_witness_pending": "Independent GH three-view + paired source witness still required. Technical-only Redhead donor verification is distinct.",
       "outfit_witness": {
         "path": "redhead-outfit-witness.json",
-        "sha256": "a75ab6bd1f8d9389891d7bb247b7534d7df3cb5bd96fadf1eeedc4075d4d5bb6"
+        "sha256": "519f270be530414f8071e96fea2050b0ad5df543371f6351f0b59861e7cacca0"
       }
     },
     "DAD_TANK": {
@@ -952,7 +952,7 @@
     "lifecycle": "new",
     "canonical_donor_evidence": {
       "path": "canonical-donor-evidence.json",
-      "sha256": "b92cf00d3f75c1c88f0e1eddd0dd7c290feafeb1123469d1021f5bbbc5382cce"
+      "sha256": "584a4ad55d4dd7a5fd09bd82323dcf659b77a458dc568fec3ef9f76dba81ab3c"
     }
   },
   "language_policy": {
@@ -969,6 +969,6 @@
     "sha256": "1c70004d5da6f3a80061d4f982a24e09b130cd49a3d8c924888634de610a2c02"
   },
   "script_language_review": "Schweizer Standarddeutsch; eigener Text mit ss und Schweizer Anführungszeichen. Schrift gegen die Handlung geprüft; unabhängiges Hörurteil, Tempo und Betonung noch offen.",
-  "admission_state": "OWNER CHARACTER-FIRST REVIEW ONLY. C04 actual GHA picture rejected; C05/C06 private intermediate never dispatched, C06B actual style candidate not approved. All exact stock scene V1.1/V1.2 evaluations and full per-frame source QA still required; no production stage lock. VFX hidden now until base/appearance approved; no further environment polish.",
+  "admission_state": "OWNER AUTHORED SIX INDIVIDUAL CHARACTER REVIEW ONLY. Prior C06B actual witness rejected; no group frame, no environment/VFX polish, no later scene, no V1.1 lock. Exact current protected roles and full donor verified independently only after A5 pin.",
   "audience_locale": "de-CH"
 }

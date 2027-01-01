@@ -41,7 +41,27 @@ for a in active:
  elif target['wardrobe']=='new_design':
   assert all(new[k]!=old[k] for k in ('wardrobe_design','wardrobe_appearance')),f'new wardrobe design and appearance must both actually differ: {a}'
  else:raise ValueError('invalid stock wardrobe policy')
-assert {x['actor'] for x in plan['portraits']}==active and len(set(x['id'] for x in [*plan['portraits'],*plan['positions']]))==len(plan['portraits'])+len(plan['positions'])
+# Owner authored-individual request: exact six source-specific producer-built active roles, not canonical actors.
+# Full 7 actual scene identities and full13 genuine independent donor coverage above remain unchanged.
+authored={'blue.blond','blue.long-dark','yellow.dark-short','yellow.rust-hair','red.blond-long','red.rust-hair'}
+assert s['episode']=='JFCH02' and s['scene']=='sky01' and plan['selection_scope']=='producer_authored_individual_roles_owner_20270101_1117'
+assert not plan['positions'] and active==authored|{'Redhead'} and {x['actor'] for x in plan['portraits']}==authored
+assert len(plan['portraits'])==6 and len({x['id'] for x in plan['portraits']})==6
+assert set(plan['exact_authored_role_face_states'])==authored
+proof=read('C07M2-genuine-Misc-donor-evidence.json')
+assert proof['new_donor_native_sha256']==donor['native_sha256'] and proof['authorized_archive_sha256']=='4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f'
+assert sum(1 for x in proof['roles'] if x in active)==7
+for actor in authored:
+    q=proof['roles'][actor]
+    assert len(q['states'])>=1 and q['head_object'] in {v['object'] for v in inv['actors'][actor]['parts']}
+    declared=plan['exact_authored_role_face_states'][actor]
+    assert declared['head_object']==q['head_object'] and declared['states']==q['states']
+    assert declared['selectors']==q['selectors']
+    assert all(re.fullmatch(r'[0-9a-f]{64}',z['source_png_sha256']) and re.fullmatch(r'[0-9a-f]{64}',z['packed_bytes_sha256']) and z['archive_member']=='RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.%04d.png'%z['misc_index'] for z in q['states'])
+    row=next(v for v in plan['portraits'] if v['actor']==actor)
+    matches=[z for z in q['states'] if z['misc_index']==row['expected_misc_index']]
+    assert len(matches)==1 and matches[0]['packed_bytes_sha256']==row['expected_misc_packed_sha256']
+    assert row['expected_misc_index'] in {x['misc_index'] for x in q['states']}
 for row in plan['portraits']+plan['positions']:
  n=row['output_ordinal'];i=clock['output_to_source_ordinal'][n]
  assert s['output_ordinals'][0]<=n<=s['output_ordinals'][1] and row['source_ordinal']==i and row['source_pts']==clock['source_pts'][i] and row['time_base']==clock['time_base']
