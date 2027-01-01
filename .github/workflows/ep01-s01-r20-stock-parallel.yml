@@ -1,8 +1,8 @@
-name: JFCH01 S01 R18B six exact stock native collections (no render)
+name: JFCH01 S01 R20 six exact stock native collections (no render)
 on:
   push:
     branches: ["jax-family/de-ch-20270101/ep01"]
-    paths: [".github/workflows/ep01-s01-r18b-stock-parallel.yml"]
+    paths: [".github/workflows/ep01-s01-r20-stock-parallel.yml"]
 permissions:
   contents: write
   actions: read
@@ -63,7 +63,7 @@ jobs:
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/provider-repository-readback.json"
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/provider-jobs-readback.json"
           unset GH_COLLECT_TOKEN
-          python -B production-v1-system/stock_shards/r18b_parallel.py collect --root JFCH01/S01 --shard "$STOCK_SHARD" --out "returned-stock-shards/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/$STOCK_SHARD" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
+          python -B production-v1-system/stock_shards/r20_parallel.py collect --root JFCH01/S01 --shard "$STOCK_SHARD" --out "returned-stock-shards/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/$STOCK_SHARD" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
       - name: Return only this shard to its unique immutable generated branch
         shell: bash
         env:
@@ -99,7 +99,7 @@ jobs:
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/provider-repository-readback.json"
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/provider-jobs-readback.json"
           unset GH_COLLECT_TOKEN
-          python -B production-v1-system/stock_shards/r18b_parallel.py merge --root JFCH01/S01 --out "returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
+          python -B production-v1-system/stock_shards/r20_parallel.py merge --root JFCH01/S01 --out "returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
       - name: Return exact merged native evidence only to dedicated EP01 branch
         shell: bash
         env:
