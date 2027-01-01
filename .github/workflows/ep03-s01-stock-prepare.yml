@@ -65,7 +65,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,pathlib
           p=pathlib.Path('JFCH03/S01');a=json.loads((p/'native.json').read_text())
-          assert a['native_sha256']=='498201f5c75110e59a092d2c611ffd2b520ac89d07066f8d45d51ff53481ed4f'
+          assert a['native_sha256']=='d758869a39ede977ee88481c577e4c44060b9d5484a926342e70e261787f8e80'
           assert a['frame_range']==[0,139] and len(a['diagnostics'])==140
           report={'native_sha256':a['native_sha256'],'native_evidence_sha256':hashlib.sha256((p/'native.json').read_bytes()).hexdigest(),'frames':140,'rendered_frames':0,'status':'NONRENDER_NATIVE_EVIDENCE_COLLECTED; actual independent intersection/physical/cinematic review, final contract and stock init still required.'}
           (p/'prepare-result.json').write_text(json.dumps(report,indent=2)+'\n')

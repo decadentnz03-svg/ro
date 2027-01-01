@@ -1,0 +1,86 @@
+{
+  "previous_provider": {
+    "run_id": "53121907284",
+    "job_id": "164498870801",
+    "return_commit": "32d2a46da2ab55248284e144d7784bc44192c0bd",
+    "native_sha256": "498201f5c75110e59a092d2c611ffd2b520ac89d07066f8d45d51ff53481ed4f",
+    "actual_snapshot_sha256": "fe8806b091af213b0a29da0a5f630aa14262dd63abddf3c3aea1e6f6ba11920c",
+    "actual_ordinals": 140,
+    "actual_cinematic_failure": "n127 of group final shot zero distinct art hits; four empty background rays despite source-backed indoor depth requirement",
+    "a5_actual_numerical_old_basis": "31,729 rows: 24,389 hidden, 3920 support tangency, 1788 visible toy floor and 1632 same letter anchored design; zero visible distinct actor/prop unresolved. Old basis only, not carried as approval."
+  },
+  "new_native_sha256": "d758869a39ede977ee88481c577e4c44060b9d5484a926342e70e261787f8e80",
+  "actual_source_clock_unchanged": true,
+  "changed_scope": "Original mint room only: extend original plank floors to camera foreground, close actual room side walls/upper back/ceiling, separate underlayment top −0.05 from actual unchanged finished plank top z0, no duplicate coplanar face to cause flicker. Original lights inside roof. Source scene, original actor/camera/prop transform visibility unchanged. No stock native collector or witness on corrected hash yet.",
+  "fixed_evaluated_rows": 64120,
+  "fixed_digest_before_after": "d78fabcf272c409c10ccb9d098f2e93fdbfb4e5f4405588540ca93ce2fbae54b",
+  "n127_art_hits_before": 0,
+  "n127_art_hits_after": 3,
+  "actual_foot_probe_summary": {
+    "Redhead | Left Leg": {
+      "worst_min_world_z": -1e-07,
+      "max_nearest_floor_gap": 1e-07,
+      "sampled_ordinals": 6
+    },
+    "Redhead | Right Leg": {
+      "worst_min_world_z": -1e-07,
+      "max_nearest_floor_gap": 1e-07,
+      "sampled_ordinals": 6
+    },
+    "Sister · snow leg": {
+      "worst_min_world_z": 0.0,
+      "max_nearest_floor_gap": 0.0,
+      "sampled_ordinals": 6
+    },
+    "Sister · snow leg.001": {
+      "worst_min_world_z": 0.0,
+      "max_nearest_floor_gap": 0.0,
+      "sampled_ordinals": 6
+    },
+    "Mom | Left Leg": {
+      "worst_min_world_z": -1e-07,
+      "max_nearest_floor_gap": 1e-07,
+      "sampled_ordinals": 6
+    },
+    "Mom | Right Leg": {
+      "worst_min_world_z": -1e-07,
+      "max_nearest_floor_gap": 1e-07,
+      "sampled_ordinals": 6
+    },
+    "Left Leg | sculpt": {
+      "worst_min_world_z": 1.5e-06,
+      "max_nearest_floor_gap": 1.5e-06,
+      "sampled_ordinals": 6
+    },
+    "Right Leg | sculpt": {
+      "worst_min_world_z": 0.0,
+      "max_nearest_floor_gap": 0.0,
+      "sampled_ordinals": 6
+    },
+    "Dog foot": {
+      "worst_min_world_z": 0.0,
+      "max_nearest_floor_gap": 0.0,
+      "sampled_ordinals": 6
+    },
+    "Dog foot.001": {
+      "worst_min_world_z": 0.0,
+      "max_nearest_floor_gap": 0.0,
+      "sampled_ordinals": 6
+    },
+    "Dog foot.002": {
+      "worst_min_world_z": 0.0,
+      "max_nearest_floor_gap": 0.0,
+      "sampled_ordinals": 6
+    },
+    "Dog foot.003": {
+      "worst_min_world_z": 0.0,
+      "max_nearest_floor_gap": 0.0,
+      "sampled_ordinals": 6
+    }
+  },
+  "new_retest_scope": "Producer bmesh/dg actual bounded ray and foot checks on exact saved file, no render. New provider stock complete native evidence and new independent A5 review needed.",
+  "measured_references": {
+    "R2-room-previous-measurement.json": "58dbd4795e152ac0a8aad747c970e7c32ea3039820bdaf6ee1a15a194c8ab6b9",
+    "R2-room-corrected-measurement.json": "2c97f0f2de90a566b4ef44f52df6110e90a54cd03c1fd52d985fd9cdf9bc0f02"
+  }
+}
