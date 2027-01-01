@@ -139,8 +139,8 @@
       "rays": [
         {
           "category": "art",
-          "depth": 5.804773,
-          "object": "bed.red.mattress"
+          "depth": 5.756795,
+          "object": "bed.red.break.blanket.right"
         },
         {
           "category": "actor_or_none",
@@ -2346,7 +2346,7 @@
             0.644130647,
             13.084433556
           ],
-          "first_hit": "bed.red.headboard",
+          "first_hit": "Sky02 red.rust-hair AuburnPlaid | Torso",
           "origin_world": [
             -27.700000763,
             25.350000381,
@@ -5453,7 +5453,7 @@
             0.567013621,
             13.327945709
           ],
-          "first_hit": "bed.red.blanket",
+          "first_hit": "bed.red.break.wood-fragment.on-right-top",
           "origin_world": [
             -27.878326416,
             24.936841965,
@@ -5479,7 +5479,7 @@
             0.57216996,
             13.965731621
           ],
-          "first_hit": "bed.red.blanket",
+          "first_hit": "bed.red.break.wood-fragment.on-right-top",
           "origin_world": [
             -27.52167511,
             25.763158798,
@@ -5492,7 +5492,7 @@
             0.644130647,
             13.084433556
           ],
-          "first_hit": "bed.red.headboard",
+          "first_hit": "Sky02 red.rust-hair AuburnPlaid | Torso",
           "origin_world": [
             -27.700000763,
             25.350000381,
@@ -7143,9 +7143,24 @@
           6
         ],
         [
-          "bed.red.frame",
-          "bed.red.headboard",
-          4
+          "bed.red.blanket",
+          "bed.red.break.mattress.right",
+          14
+        ],
+        [
+          "bed.red.blanket",
+          "bed.red.break.mattress.left",
+          12
+        ],
+        [
+          "bed.red.blanket",
+          "bed.red.break.blanket.right",
+          10
+        ],
+        [
+          "bed.red.blanket",
+          "bed.red.break.blanket.left",
+          14
         ],
         [
           "bed.red.frame",
@@ -7173,18 +7188,18 @@
           4
         ],
         [
-          "bed.red.headboard",
-          "bed.red.leg.-0.68.0.91",
-          6
+          "bed.red.frame",
+          "bed.red.break.mattress.right",
+          11
         ],
         [
-          "bed.red.headboard",
-          "bed.red.leg.0.68.0.91",
-          6
+          "bed.red.frame",
+          "bed.red.break.mattress.left",
+          11
         ],
         [
-          "bed.red.headboard",
-          "bed.red.mattress",
+          "bed.red.frame",
+          "bed.red.break.headboard.jagged-stumps",
           4
         ],
         [
@@ -7198,6 +7213,11 @@
           4
         ],
         [
+          "bed.red.leg.-0.68.0.91",
+          "bed.red.break.headboard.jagged-stumps",
+          6
+        ],
+        [
           "bed.red.leg.0.68.-0.91",
           "island.red",
           4
@@ -7206,6 +7226,46 @@
           "bed.red.leg.0.68.0.91",
           "island.red",
           4
+        ],
+        [
+          "bed.red.leg.0.68.0.91",
+          "bed.red.break.headboard.jagged-stumps",
+          6
+        ],
+        [
+          "bed.red.mattress",
+          "bed.red.break.mattress.right",
+          18
+        ],
+        [
+          "bed.red.mattress",
+          "bed.red.break.mattress.left",
+          22
+        ],
+        [
+          "bed.red.mattress",
+          "bed.red.break.blanket.right",
+          12
+        ],
+        [
+          "bed.red.mattress",
+          "bed.red.break.blanket.left",
+          12
+        ],
+        [
+          "bed.red.mattress",
+          "bed.red.break.headboard.jagged-stumps",
+          12
+        ],
+        [
+          "bed.red.pillow",
+          "bed.red.break.blanket.right",
+          7
+        ],
+        [
+          "bed.red.pillow",
+          "bed.red.break.blanket.left",
+          7
         ],
         [
           "bed.yellow.blanket",
@@ -7301,6 +7361,26 @@
           "bed.purple.1.pillow",
           "bed.purple.1.slab",
           4
+        ],
+        [
+          "bed.red.break.mattress.right",
+          "bed.red.break.blanket.right",
+          12
+        ],
+        [
+          "bed.red.break.mattress.right",
+          "bed.red.break.headboard.jagged-stumps",
+          12
+        ],
+        [
+          "bed.red.break.mattress.left",
+          "bed.red.break.blanket.left",
+          12
+        ],
+        [
+          "bed.red.break.mattress.left",
+          "bed.red.break.headboard.jagged-stumps",
+          7
         ]
       ],
       "support_rays": [
@@ -7513,14 +7593,23 @@
         "bed.purple.1.headboard": "bcc2c733e369fd4dfd42344a6ba15c8092d81a376bed83fc5b9d1fe942263c69",
         "bed.purple.1.pillow": "f363e5ea19c58aca25d7b400dfd5e4c4299474a523d0e3becf448272a8417b62",
         "bed.purple.1.slab": "b270de30c80fbfa2e68bff811267e2297288f08aebd2a71ee9e08e6ef0ca6585",
-        "bed.red.blanket": "93765283470eb6b9f17f1783f371ee9cbbcd48a055ccb23ec7d21f1ff57a4053",
+        "bed.red.blanket": "fbda6896b8411f848b0a801eb96412c96da1216e159fd55cc0c7e3a350eb9753",
+        "bed.red.break.blanket.left": "72f0d3c1a79b3c0f3f9dfe52e2b32cc9fec0092d67b6dd06cf246d7cbd019f9f",
+        "bed.red.break.blanket.right": "750117447d3c1e55826a765b2f2315bca93dd9bc6dd512c353fe27963e4a1380",
+        "bed.red.break.foam-fragment.on-top": "32797bd651f046be958c4dbc7f9138bf0b6081c53a325a09500f099493d1c0f0",
+        "bed.red.break.headboard.jagged-stumps": "bb421129470c189a4e47580b3eb76140e731ca3defabf57dbc1e6cbbf4a1a132",
+        "bed.red.break.mattress.left": "4a1259144b19b3060fd2e4ee8a3366e0c85984842544f10bdb13472568e2f997",
+        "bed.red.break.mattress.right": "ed0ee2bde25bea32b017d44561d01acc2302bfb611b9b8f139c1c82ef4f55f79",
+        "bed.red.break.wood-fragment.on-floor": "35642f54e604043ffc5d32221dc8bb6f9589690504947641203bc9e7ee2e1965",
+        "bed.red.break.wood-fragment.on-left-top": "464fcc3345dbd40f430623d62e48f4551063baeb99a719e764219e1e4ae160f7",
+        "bed.red.break.wood-fragment.on-right-top": "52c7214729a91151e05ccd66e3bd576fd39d01c4a243a5efee580fd2e44fbdb8",
         "bed.red.frame": "f620df9588ac15d281b2b5a32c6fbe8881fee10602ba729e9a53a546414557fc",
-        "bed.red.headboard": "e253def9f262333bae167fbdd2428a973fca3d596d0932ab43fbab521aa45933",
+        "bed.red.headboard": "0ebbd0baa51deea9eca6ccad3d3bcadf9574f90bf3c4c5ffbf7d1f59170bbe8d",
         "bed.red.leg.-0.68.-0.91": "0974479b4860377e9cf3e3c6bdc0833f71dba262afc61b258804e0827bc0e063",
         "bed.red.leg.-0.68.0.91": "825d112d92f4e927499243c35f419c53fe389a7d929184a5acffcba491b582a9",
         "bed.red.leg.0.68.-0.91": "068e452cbc048c2c9ff2e2b27bb94ec928a7e067836225de663fa0c5e3afd803",
         "bed.red.leg.0.68.0.91": "7923965d9f5c9900358ba23b2174ca270ee88fabf4c09e04dadcbcff81ba6a57",
-        "bed.red.mattress": "14ec09a743172065ddf1c9c296c5a8aec7bf1bae5a03f657ea5d366acd85ae31",
+        "bed.red.mattress": "d1537f3624e0c7630cd05c6af4fd44764655331f42454cfd8c2c08ddf8f400bc",
         "bed.red.pillow": "4de4f8497d5162391ef1a720334f5d84f06470fa114c6a5dbbe71349b6bc3ac8",
         "bed.yellow.blanket": "44d1fba0c2e5bff81e8a22f068497f9cc086ea9eecbc87373850db7cd8556cce",
         "bed.yellow.frame": "7be52e66b9d07227a4eadb61911a9ddbc29187d2a1e895808937e1c5b3d46339",
@@ -10854,10 +10943,10 @@
       }
     }
   },
-  "inventory_sha256": "c3a1996c5b4092d17b59c4410c1a13d9b59905d6123c87bff67b2165b4c617f3",
+  "inventory_sha256": "cf959c56680a16214e2d7706390596b72b0945f3596e08663d5adaf29ab83801",
   "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
   "method": "actual-loaded-blender-style-v1",
-  "native_sha256": "fd3af1f8f1b54ce1ed3f6771b9000db562dd5b45ca1502b46d4948646a671170",
+  "native_sha256": "d5daf555c1050da25895ace3b36b8fc381fa4de2bff511f8b5264a5737050427",
   "prop_anchors": {
     "bed.blue": "Semantic bed blue",
     "bed.green": "Semantic bed green",

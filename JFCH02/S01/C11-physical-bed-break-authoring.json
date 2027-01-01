@@ -1,0 +1,249 @@
+{
+  "scope": "Source-required actual physical red bed break as Kay requested 21:38. Exact prestrike original model remains through n107, physical swap at n108 following exact n103 strike. Real two jagged mattress/red blanket pieces exposing foam/structural gap, broken jagged wood headboard and solid detachable wood/foam pieces made from exact existing wood/linen/red materials. Three debris pieces physically arc n108\u2013119 then supported; one rests on actual grass. Rendered smoke/particles/text remain hidden/deferred. No actor/material/world/light/camera edits.",
+  "prior_native_sha256": "fd3af1f8f1b54ce1ed3f6771b9000db562dd5b45ca1502b46d4948646a671170",
+  "current_native_sha256": "d5daf555c1050da25895ace3b36b8fc381fa4de2bff511f8b5264a5737050427",
+  "inventory_sha256": "cf959c56680a16214e2d7706390596b72b0945f3596e08663d5adaf29ab83801",
+  "new_actual_solids": [
+    {
+      "object": "bed.red.break.mattress.right",
+      "material": "linen",
+      "real_closed_mesh_vertices": 22,
+      "faces": 13,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        0.19227273762226105,
+        0.00818181037902832,
+        0.5100001096725464
+      ],
+      "prestrike_park_local": [
+        -35.0,
+        0.0,
+        -90.0
+      ],
+      "motion": "supported fractured bed state"
+    },
+    {
+      "object": "bed.red.break.mattress.left",
+      "material": "linen",
+      "real_closed_mesh_vertices": 22,
+      "faces": 13,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        -0.28727275133132935,
+        -0.026818230748176575,
+        0.5100001096725464
+      ],
+      "prestrike_park_local": [
+        -37.0,
+        0.0,
+        -93.0
+      ],
+      "motion": "supported fractured bed state"
+    },
+    {
+      "object": "bed.red.break.blanket.right",
+      "material": "red",
+      "real_closed_mesh_vertices": 20,
+      "faces": 12,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        0.25547826290130615,
+        -0.1340000182390213,
+        0.6270001530647278
+      ],
+      "prestrike_park_local": [
+        -39.0,
+        0.0,
+        -96.0
+      ],
+      "motion": "supported fractured bed state"
+    },
+    {
+      "object": "bed.red.break.blanket.left",
+      "material": "red",
+      "real_closed_mesh_vertices": 20,
+      "faces": 12,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        -0.3375217318534851,
+        -0.1690000295639038,
+        0.6270001530647278
+      ],
+      "prestrike_park_local": [
+        -41.0,
+        0.0,
+        -99.0
+      ],
+      "motion": "supported fractured bed state"
+    },
+    {
+      "object": "bed.red.break.headboard.jagged-stumps",
+      "material": "wood",
+      "real_closed_mesh_vertices": 28,
+      "faces": 16,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        0.01571429893374443,
+        1.010000228881836,
+        0.6289286017417908
+      ],
+      "prestrike_park_local": [
+        -43.0,
+        0.0,
+        -102.0
+      ],
+      "motion": "supported fractured bed state"
+    },
+    {
+      "object": "bed.red.break.wood-fragment.on-right-top",
+      "material": "wood",
+      "real_closed_mesh_vertices": 16,
+      "faces": 10,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        0.39890503883361816,
+        -0.29087865352630615,
+        0.7099999189376831
+      ],
+      "prestrike_park_local": [
+        -45.0,
+        0.0,
+        -105.0
+      ],
+      "motion": "physical impact arc then supported rest"
+    },
+    {
+      "object": "bed.red.break.wood-fragment.on-left-top",
+      "material": "wood",
+      "real_closed_mesh_vertices": 16,
+      "faces": 10,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        -0.41803672909736633,
+        0.11559771746397018,
+        0.7020000219345093
+      ],
+      "prestrike_park_local": [
+        -47.0,
+        0.0,
+        -108.0
+      ],
+      "motion": "physical impact arc then supported rest"
+    },
+    {
+      "object": "bed.red.break.foam-fragment.on-top",
+      "material": "linen",
+      "real_closed_mesh_vertices": 10,
+      "faces": 7,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        -0.42600002884864807,
+        -0.4899999797344208,
+        0.7070000767707825
+      ],
+      "prestrike_park_local": [
+        -49.0,
+        0.0,
+        -111.0
+      ],
+      "motion": "physical impact arc then supported rest"
+    },
+    {
+      "object": "bed.red.break.wood-fragment.on-floor",
+      "material": "wood",
+      "real_closed_mesh_vertices": 16,
+      "faces": 10,
+      "parent": "Semantic bed red",
+      "rest_local_center": [
+        0.31243303418159485,
+        -1.3228144645690918,
+        0.036000002175569534
+      ],
+      "prestrike_park_local": [
+        -51.0,
+        0.0,
+        -114.0
+      ],
+      "motion": "supported fractured bed state"
+    }
+  ],
+  "old_original_meshes_replaced_at_n108": [
+    "mattress",
+    "blanket",
+    "headboard"
+  ],
+  "all_old_world_grass_light_hash_unchanged": [
+    "5b1534a777f5d2aad916cd2404e461688b576c2a1e85b99479a0f826fcd46675",
+    "1e54522a5447b165f172fee4a2e8b708acaca46282b63666656dee323af6e295",
+    {
+      "Cloud-filtered key": [
+        1.4800000190734863,
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          [
+            0.702122748,
+            0.416924953,
+            -0.57723242,
+            0.0
+          ],
+          [
+            -0.548558414,
+            0.833568335,
+            -0.065172821,
+            0.0
+          ],
+          [
+            0.453990519,
+            0.362405002,
+            0.813974977,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "Soft reflected fill": [
+        0.36000001430511475,
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          [
+            -0.556369543,
+            -0.763359785,
+            0.328229785,
+            0.0
+          ],
+          [
+            0.640030086,
+            -0.141779363,
+            0.755155683,
+            0.0
+          ],
+          [
+            -0.529919267,
+            0.630222559,
+            0.567454934,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    }
+  ]
+}

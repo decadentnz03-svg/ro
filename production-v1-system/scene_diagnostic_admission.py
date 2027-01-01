@@ -4,8 +4,8 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent;sys.path.insert(0,str(HERE))
 import v1,style_guard as style,family_policy as family
 H=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
-N='fd3af1f8f1b54ce1ed3f6771b9000db562dd5b45ca1502b46d4948646a671170'
-BR='refs/heads/jax-family/de-ch-20270101/ep02-c10-diagnostic';REPO='decadentnz03-svg/ro';ORD=119
+N='d5daf555c1050da25895ace3b36b8fc381fa4de2bff511f8b5264a5737050427'
+BR='refs/heads/jax-family/de-ch-20270101/ep02-c11-diagnostic';REPO='decadentnz03-svg/ro';ORD=119
 def rd(p):return json.loads(Path(p).read_text())
 def data_gate(root,actual,plan):
  root=Path(root);s=rd(root/'spec.json');clock=rd(root/s['source_clock']);c=rd(root/s['style_contract']);inv=rd(root/s['inventory']);donor=rd(root/s['donor_snapshot']);deps=set(s['dependencies'])
@@ -27,18 +27,29 @@ def data_gate(root,actual,plan):
   if r in neutral:assert a==z
   else:assert all(a[k]==z[k]for k in ('rig','skin','hair','face'))and all(a[k]!=z[k]for k in ('wardrobe_appearance','wardrobe_design'))
  assert H(root/'C10-targeted-oneframe-stock.json')==plan['prior_local_identity_sha256'] and actual['actor_identities']==rd(root/'C10-targeted-oneframe-stock.json')['actor_identities']
- assert H(root/'C10-targeted-n119-local.json')==plan['exact_local_n119_stock_sha256']
- local=rd(root/'C10-targeted-n119-local.json');fr=actual['frames'][str(ORD)];sf=local['frames'][str(ORD)]
+ assert H(root/'C11-targeted-n119-local.json')==plan['exact_local_n119_stock_sha256']
+ local=rd(root/'C11-targeted-n119-local.json');fr=actual['frames'][str(ORD)];sf=local['frames'][str(ORD)]
  assert set(fr['fixed']['cast'])==active and set(fr['art'])==set(inv['art']) and set(fr['fixed']['prop_motion'])==set(inv['prop_anchors'])
  assert fr['fixed']['cast']==sf['fixed']['cast'] and fr['fixed']['prop_motion']==sf['fixed']['prop_motion'] and fr['art']==sf['art'],'actual source frame protected role/prop/art state differs from preflight'
  cam=actual['cinematic'][str(ORD)];old=local['cinematic'][str(ORD)]
  assert fr['fixed']['active_camera']==cam['camera']['active']==old['camera']['active']=='CAM04_rule-example' and not cam['camera_inside_closed_solid'] and not cam['near_clip_geometry']
  assert math.dist(cam['camera']['position'],old['camera']['position'])<1e-5 and math.dist(cam['camera']['forward'],old['camera']['forward'])<1e-5 and math.dist(cam['camera']['up'],old['camera']['up'])<1e-5 and abs(cam['camera']['lens']-old['camera']['lens'])<1e-5
- assert H(root/'physical-native-C10.json')==plan['producer_actual_full170_nonrender_physical_sha256'];phys=rd(root/'physical-native-C10.json')
+ assert H(root/'physical-native-C11.json')==plan['producer_actual_full170_nonrender_physical_sha256'];phys=rd(root/'physical-native-C11.json')
  assert phys['native_sha256']==N and phys['counts']['actual_sole_vertex_rays']==37028 and not phys['cross_actor_or_prop_triangle_candidates'] and not phys['nonadjacent_self_or_long_hair_body_candidates'] and not phys['ground_failures']
- assert H(root/'C10-source-visibility-projection.json')==plan['producer_projection_sha256']
- pr=next(x for x in rd(root/'C10-source-visibility-projection.json')['rows']if x['ordinal']==ORD)
+ assert H(root/'C11-source-visibility-projection.json')==plan['producer_projection_sha256']
+ pr=next(x for x in rd(root/'C11-source-visibility-projection.json')['rows']if x['ordinal']==ORD)
  assert pr['actors']['red.blond-long']['projected_world_visible_mesh_bbox'][2]<.08 and pr['actors']['red.rust-hair']['actual_first_visible_owner_rays']>0 and pr['actors']['blue.blond']['actual_first_visible_owner_rays']>0
+ assert H(root/'C11-damage-actual-physical-projection.json')==plan['actual_bed_damage_proof_sha256']
+ dam=rd(root/'C11-damage-actual-physical-projection.json');assert dam['native_sha256']==N and not dam['failures'] and not dam['detached_piece_triangle_intersections']
+ assert len(dam['detached_actual_supports'])==27
+ prior=rd(root/'C10-targeted-n119-local.json');assert H(root/'C10-targeted-n119-local.json')==plan['prior_C10_exact_n119_sha256']
+ assert actual['frames'][str(ORD)]['fixed']==prior['frames'][str(ORD)]['fixed'] and actual['actor_identities']==prior['actor_identities']
+ p=prior['frames'][str(ORD)]['art'];q=actual['frames'][str(ORD)]['art']
+ assert {k for k in p if q.get(k)!=p[k]}=={'bed.red.blanket','bed.red.mattress','bed.red.headboard'}
+ new=set(q)-set(p);assert len(new)==9 and all(x.startswith('bed.red.break.') for x in new)
+ pre=next(r for r in dam['actual_sampled_visibility'] if r['n']==107);after=next(r for r in dam['actual_sampled_visibility'] if r['n']==108);now=next(r for r in dam['actual_sampled_visibility'] if r['n']==119)
+ assert all(not pre['actual_visible'][r] and after['actual_visible'][r] and now[r]['visible_actual_surface_rays']>0 for r in new)
+ assert all(pre['actual_visible'][r] and not after['actual_visible'][r] for r in ('bed.red.blanket','bed.red.mattress','bed.red.headboard'))
  beat=next(x for x in c['beats']if x['source_ordinals'][0]<=238<=x['source_ordinals'][1]);assert set([c['mapping'][r]['actor']for r in beat['roles']])<=active
  return {'actual_active12':sorted(active),'actual_full13':sorted(donor['actor_identities']),'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':238,'exact_role_props_art_same_current_local_n119':True,'scope':'SCENE DIAGNOSTIC ONLY; actual one-frame identity/geometric admission, producer prior all170 local geometry, no full actual stock or production PASS, no V1.1 lock'}
 def main():
