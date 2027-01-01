@@ -1,19 +1,19 @@
-name: JFCH02 S01 six authored individual character reviews only
+name: JFCH02 S01 two exact current six hair repaired roles, three angles each, review only
 on:
   push:
-    branches: ["jax-family/de-ch-20270101/ep02"]
-    paths: [".github/workflows/ep02-s01-character-review.yml", "JFCH02/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+    branches: ["jax-family/de-ch-20270101/ep02-hair-blue"]
+    paths: [".github/workflows/ep02-hair-blue.yml", "JFCH02/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
 permissions:
   contents: write
   actions: read
 jobs:
   character-review-only:
-    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02'
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-hair-blue'
     runs-on: ubuntu-22.04
     timeout-minutes: 45
     env:
       JOB_DIR: "JFCH02/S01"
-      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep02"
+      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep02-hair-blue"
       EXPECTED_REPO: "decadentnz03-svg/ro"
       BLENDER_VERSION: "4.3.2"
       PYTHONUNBUFFERED: "1"
@@ -139,7 +139,7 @@ jobs:
           while IFS= read -r file; do
             case "$file" in "$out/"*) ;; *) exit 2;; esac
           done < <(git diff --cached --name-only)
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH02 S01 review-only character and role-position PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH02 S01 review-only current hair repair PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
           export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
           cat > "$GIT_ASKPASS" <<'ASKPASS'
           #!/bin/sh
