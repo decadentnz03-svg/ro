@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "JFCH04",
   "scene": "S01",
-  "attempt": "actual-native-r11-reveal-review-only",
+  "attempt": "actual-native-r12-source-context-review-only",
   "workflow": "stylized_stages",
   "stage": "V1.1",
   "audience_locale": "de-CH",
@@ -92,7 +92,16 @@
     "R11-n148-scoped.json",
     "R11-local-n148-stock.json",
     "R11-owner-face-acting-scope.json",
-    "R11-neutral-donor-expression-proof.json"
+    "R11-neutral-donor-expression-proof.json",
+    "add_R12_source_kitchen.py",
+    "R12-kitchen-context-delta.json",
+    "fix_R12_camera_source.py",
+    "R12-camera-motion-delta.json",
+    "R12-source-expression-timeline.json",
+    "fix_R12_wall_clearance.py",
+    "R12-context-clearance-delta.json",
+    "R12-n148-scoped.json",
+    "R12-local-n148-stock.json"
   ],
-  "status": "R11 scoped source representative candidate only. Exact one-frame diagnostic, full motion/gait/code/physical QA and rerun before video; no V1.1 lock."
+  "status": "R12 owner-requested visible source kitchen cupboards/clock, scoped representative only; full149 actual source camera/motion/stance/code/QA before video."
 }

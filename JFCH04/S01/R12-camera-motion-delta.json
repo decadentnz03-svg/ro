@@ -1,0 +1,86 @@
+{
+  "previous_native_sha256": "98437b95e77839142ce2e242ce42d13c7002d993c53b8ba093277ac715767de4",
+  "scope": "Only final source shot camera keyed n118\u2013148 from source projection anchor fit and n132\u2013134 narrow left arm shelf clearance. Main story and final R11 pose retained. Source camera source-fit approximate based on current native environment; fresh full physical/gait QA and full source review before video.",
+  "source_camera_keys": {
+    "118": {
+      "location": [
+        -4.2,
+        -6.6,
+        3.0
+      ],
+      "look": [
+        1.6,
+        -0.3,
+        2.6
+      ],
+      "lens": 39,
+      "source_reference_ordinal": 236,
+      "source_pts": 60416
+    },
+    "126": {
+      "location": [
+        -4.2,
+        -6.6,
+        3.0
+      ],
+      "look": [
+        1.6,
+        -0.3,
+        2.6
+      ],
+      "lens": 39,
+      "source_reference_ordinal": 252,
+      "source_pts": 64512
+    },
+    "133": {
+      "location": [
+        -3.0,
+        -6.6,
+        3.0
+      ],
+      "look": [
+        2.8,
+        -0.3,
+        2.9
+      ],
+      "lens": 41,
+      "source_reference_ordinal": 266,
+      "source_pts": 68096
+    },
+    "141": {
+      "location": [
+        -3.0,
+        -6.6,
+        3.0
+      ],
+      "look": [
+        3.6,
+        -0.8,
+        2.9
+      ],
+      "lens": 41,
+      "source_reference_ordinal": 282,
+      "source_pts": 72192
+    },
+    "148": {
+      "location": [
+        -2.0,
+        -6.5,
+        3.5
+      ],
+      "look": [
+        3.95,
+        -0.6,
+        2.6
+      ],
+      "lens": 43,
+      "source_reference_ordinal": 296,
+      "source_pts": 75776
+    }
+  },
+  "arm_y_delta": {
+    "132": 0.04,
+    "133": 0.12,
+    "134": 0.04
+  }
+}

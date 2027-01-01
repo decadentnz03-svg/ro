@@ -14,7 +14,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "1c78808e684e5d83d34553dee15a5cbe661baebddaf2c198093d277b8fed0549"
+        "sha256": "2ae5ca0f1a1d54a9ae24db9abc12cbfb0bf5420db37e5ea3c58980f186ca1503"
       },
       "camera_intent": "Kitchen: weakened Dad strains to open the fridge, fails.",
       "location_id": "kitchen",
@@ -45,7 +45,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "1c78808e684e5d83d34553dee15a5cbe661baebddaf2c198093d277b8fed0549"
+        "sha256": "2ae5ca0f1a1d54a9ae24db9abc12cbfb0bf5420db37e5ea3c58980f186ca1503"
       },
       "camera_intent": "Tighter framing of futile fridge grip.",
       "location_id": "kitchen",
@@ -76,7 +76,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "1c78808e684e5d83d34553dee15a5cbe661baebddaf2c198093d277b8fed0549"
+        "sha256": "2ae5ca0f1a1d54a9ae24db9abc12cbfb0bf5420db37e5ea3c58980f186ca1503"
       },
       "camera_intent": "Grip releases and Dad falls back seated beside fridge.",
       "location_id": "kitchen",
@@ -107,7 +107,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "1c78808e684e5d83d34553dee15a5cbe661baebddaf2c198093d277b8fed0549"
+        "sha256": "2ae5ca0f1a1d54a9ae24db9abc12cbfb0bf5420db37e5ea3c58980f186ca1503"
       },
       "camera_intent": "Bathroom: cannot even lift blue toothbrush at basin.",
       "location_id": "bathroom",
@@ -138,7 +138,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "1c78808e684e5d83d34553dee15a5cbe661baebddaf2c198093d277b8fed0549"
+        "sha256": "2ae5ca0f1a1d54a9ae24db9abc12cbfb0bf5420db37e5ea3c58980f186ca1503"
       },
       "camera_intent": "Lounge: HELP sign overbalances Dad.",
       "location_id": "lounge",
@@ -169,18 +169,18 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "1c78808e684e5d83d34553dee15a5cbe661baebddaf2c198093d277b8fed0549"
+        "sha256": "2ae5ca0f1a1d54a9ae24db9abc12cbfb0bf5420db37e5ea3c58980f186ca1503"
       },
       "camera_intent": "Older boy opens fridge, finds empty shelves and explains banana shortage. Source intentional right-edge crop of distinct younger Brother, partial banana n135–148.",
       "location_id": "kitchen",
       "reason": "reveal",
       "reason_detail": "motivation for later recovery; nobody else conflated; cameo intentionally cropped; not a required full-face hero; source-referenced producer image review.",
       "transition": "cut",
-      "motion_expected": false,
+      "motion_expected": true,
       "continuous_path_limits": {
-        "max_step_world": 0.001,
-        "max_turn_degrees": 0.1,
-        "basis": "Actual authored fixed purposeful montage lens each shot; source shows distinct rapid cut reactions. Hold camera stable during each effort, no required moving optical beat."
+        "max_step_world": 0.4,
+        "max_turn_degrees": 5.0,
+        "basis": "Source final continuous slight tracking and zoom n118–148. Actual R12 keyed source-fit best camera path, not a cut within shot; full actual per-ordinal validation before scene video."
       },
       "depth_context": "interior",
       "minimum_distinct_art_hits": 2,
