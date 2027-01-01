@@ -1,0 +1,142 @@
+name: JAX PRINCIPAL creative V2 R4 distinct technical f104 probe
+on:
+  push:
+    branches: [jax/principal-v2-r4-technical-f104]
+    paths:
+      - '.github/workflows/jax-principal-v2-r4-technical-f104.yml'
+permissions:
+  contents: read
+concurrency:
+  group: jax-principal-v2-r4-technical-f104
+  cancel-in-progress: false
+jobs:
+  probe-f104:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      DOCS_PATH: 'docs/jax-sync/episodes/PRINCIPAL/checkpoints/c1ccc1c81992f655bb9b378f7543408f12b5e84dbde2d729f732fb54756f5187'
+      WORKFLOW_FILE: '.github/workflows/jax-principal-v2-r4-technical-f104.yml'
+      AUTH_PIN: 'docs/jax-sync/matrix-dispatch-pins/PRINCIPAL-V2-R4-technical-f104.json'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /${{ env.DOCS_PATH }}/**
+            /${{ env.WORKFLOW_FILE }}
+            /${{ env.AUTH_PIN }}
+      - name: Verify exact authorized public V2 numeric recipe and one f104 scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'decadentnz03-svg/ro'
+          test "$GITHUB_REF" = 'refs/heads/jax/principal-v2-r4-technical-f104'
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "8a1a4ef359fe4083c61353c25a7e704bae3fa2d6626ad7cdce532281d4303139  $DOCS_PATH/manifest.json" | sha256sum -c -
+          python3 - <<'PY'
+          import json,hashlib,os,re
+          from pathlib import Path
+          p=Path(os.environ["DOCS_PATH"]);v=p/"ci-public-principal-v2-r4";sha=lambda x:hashlib.sha256(Path(x).read_bytes()).hexdigest()
+          m=json.loads((p/"manifest.json").read_text())["files"]
+          for name,r in m.items():
+              f=(p/name).resolve();assert f.is_relative_to(p.resolve()) and f.is_file() and sha(f)==r["sha256"]
+          auth=json.loads(Path(os.environ["AUTH_PIN"]).read_text())
+          assert auth["status"]=="ROOT_AUTHORIZED_ONE_PRINCIPAL_V2_R4_F104_TECHNICAL_PROBE"
+          assert re.fullmatch(r"[0-9a-f]{64}",auth["actual_scope_observation_sha256"])
+          assert auth["workflow_sha256"]==sha(os.environ["WORKFLOW_FILE"])
+          assert auth["manifest_sha256"]==sha(p/"manifest.json")
+          assert auth["adapter_sha256"]==sha(v/"prepare_and_render_public_V2_ci.py")=="3e5ef4b974c1f0e8f5aca6db77a66ab4ec5844516b950d17466024ac38eb2624"
+          assert auth["numeric_sha256"]==sha(v/"SCENE01-V2-actual-current-native-numeric-recipe.json")=="d3ee4d9e80fccf3b9650e328d54e1195f6b4606be832911798e013fd35973a54"
+          assert auth["technical_scope_sha256"]==sha(v/"technical-probe-scope.json")=="4c0bd1dc6b4cc271978ca77a937dc744d66cd7f1fdebad602723ddc600b62d5e"
+          assert auth["native_audit_sha256"]==sha(v/"ci_native_contact_readback_V2.py")=="25b9287b96524fd0ce2749a69d65605185009b79df28e34acb84c5927738b06a"
+          assert auth["numeric_apply_sha256"]==sha(v/"ci_apply_public_numeric_principal_V2.py")=="511402a71695d3b09e36c0f44f9bef6aa02613ba9c8dee7ca8e5302cafed0958"
+          assert auth["render_script_sha256"]==sha(v/"ci_render_numeric_scene01_V2.py")=="40747e7715a38418c6f205bdbee33dfb747cd114024fcccf521d92a47bdcb349"
+          assert auth["prior_R3_actual_technical_probe_run"]==52897493164 and auth["prior_R3_full214_run"]==52898637861 and auth["no_old_probe_cloud_or_other_provider_pixels"] is True
+          assert auth["actual_cloud_direction_native_sha256"]=="e29c9a158ce3738c7f00fca8757de0d3965915f5487334bbc0aff259cf37e8f7"
+          assert auth["ordinal"]==104 and auth["standard_runner_count"]==1 and auth["no_full_dispatch"] is True and auth["no_source_cold_or_final_pass"] is True
+          PY
+      - name: Prepare real Blender, FFmpeg, and pinned open runtime tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv ffmpeg time
+          ffmpeg -hide_banner -encoders | grep libx264rgb
+          python3 -m venv "$RUNNER_TEMP/python"
+          "$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5'
+          mkdir -p "$RUNNER_TEMP/blender"
+          artifact="$RUNNER_TEMP/blender.tar.xz"
+          pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+          accepted=0
+          for url in \
+            'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+            'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+            rm -f -- "$artifact.partial"
+            if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+              if echo "$pinned  $artifact.partial" | sha256sum -c -; then
+                mv "$artifact.partial" "$artifact"; accepted=1; break
+              fi
+              echo "Official download bytes did not match previously verified release; refusing extraction."
+            fi
+          done
+          test "$accepted" = 1
+          echo "$pinned  $artifact" | sha256sum -c -
+          tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version
+      - name: Rebuild fresh distinct creative native and actual all214 readback, render only f104
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" "$DOCS_PATH/ci-public-principal-v2-r4/prepare_and_render_public_V2_ci.py" --payload "$DOCS_PATH" --work "$RUNNER_TEMP/principal-v2-r4-f104-fresh-ci" --output "$PWD/derived-v2-probe-output" --blender "$RUNNER_TEMP/blender/blender" --frames 104
+      - name: Verify actual internal f104 generated-only artifact and native world readback
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/python/bin/python" - <<'PY'
+          from pathlib import Path
+          import json,hashlib,os,re
+          from PIL import Image
+          d=Path("derived-v2-probe-output")
+          expected={"actual-public-reconstruction.json","actual-native-readback.json","actual-runner-frame-hashes.json","actual-full-render-receipt.json","INTERNAL-CI-V2-SMOKE-f0104.png","README.txt"}
+          assert {x.name for x in d.iterdir()}==expected and all(x.is_file() and not x.is_symlink() for x in d.iterdir())
+          sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          r=json.loads((d/"actual-full-render-receipt.json").read_text());m=json.loads((d/"actual-runner-frame-hashes.json").read_text());n=json.loads((d/"actual-native-readback.json").read_text());b=json.loads((d/"actual-public-reconstruction.json").read_text())
+          assert r["github_run_id"]==os.environ["GITHUB_RUN_ID"] and r["github_workflow_commit"]==os.environ["GITHUB_SHA"]
+          native=r["actual_native_sha256"];assert re.fullmatch(r"[0-9a-f]{64}",native) and native==m["actual_fresh_native_sha256"]==n["actual_current_native_sha256"]==b["actual_fresh_native_sha256"] and native!=m["reference_local_native_sha256"]
+          assert m["reference_local_native_sha256"]=="e29c9a158ce3738c7f00fca8757de0d3965915f5487334bbc0aff259cf37e8f7"
+          assert r["actual_frame_count"]==1 and r["full_candidate_only_if_214"] is False and r["source_cold_QA_pending"] is True and m["no_cold_or_final_PASS"] is True and m["separate_lineage_do_not_mix"] is True
+          assert m["numeric_recipe_sha256"]==n["actual_numeric_sha256"]==b["actual_numeric_recipe_sha256"]=="d3ee4d9e80fccf3b9650e328d54e1195f6b4606be832911798e013fd35973a54"
+          assert n["fresh_public_V2"] is True and n["original_source_media_available"] is False and n["no_current_cold_or_final_PASS"] and n["global_shadows"] is True
+          assert len(n["native_original_body_rig_diff"])==12 and len(n["required_packed_native_misc_actual"])==4
+          assert [x["ordinal"] for x in n["actual_current_all214_rows"]]==list(range(214)) and not n["actual_native_Misc_or_grip_errors"] and not n["actual_unintended_contact_candidates"]
+          rows=n["actual_current_all214_rows"]
+          assert all("actual_R4_scoped_cutter_hair_contacts" in x and x["V2_output_pts"]==x["ordinal"]*1000 and all(z["source_intended_attached_hair_edge_only"] for z in x["actual_R4_scoped_cutter_hair_contacts"]) for x in rows)
+          assert rows[104]["misc_current"]==rows[105]["misc_current"]==rows[106]["misc_current"]==77 and rows[107]["misc_current"]==102 and rows[104]["camera_id"]=="V2_cam_C_clip_crown"
+          assert rows[104]["hair_attachment_influence"]==1.0 and rows[105]["hair_attachment_influence"]==0.0 and rows[106]["hair_attachment_influence"]==0.0
+          assert all(rows[k]["teeth_head_BVH_overlap"]==0 and rows[k]["clipper_grip_gap"]<.0001 for k in (104,105,106,107))
+          witness=rows[104]["actual_R4_scoped_cutter_hair_contacts"]
+          assert any(z["actual_clip_mesh"]=="Clipper silver tooth 1" and z["actual_hair_mesh"]=="Jax hair" and z["actual_triangle_pairs"]>0 and abs(z["actual_sample_tool_surface_depth_m"]-.01329488935880363)<.002 for z in witness)
+          assert not any(rows[k]["actual_R4_scoped_cutter_hair_contacts"] for k in (105,106,107))
+          assert b["actual_native_original_12_R6_geometry_parent_pivot"] and b["actual_original_native_Misc_all214"] and b["actual_numeric_transform_camera_track_all214"] and b["actual_font_objects_hidden"] and b["no_audio_and_no_words"] and b["not_formal_scene_pass"]
+          assert r["frame_manifest_sha256"]==sha(d/"actual-runner-frame-hashes.json") and r["actual_native_readback_sha256"]==sha(d/"actual-native-readback.json")
+          assert len(m["actual_frames"])==1;f=m["actual_frames"][0];png=d/"INTERNAL-CI-V2-SMOKE-f0104.png"
+          assert f["ordinal"]==104 and f["creative_output_pts_numeric"]==104000 and f["creative_output_timebase"]=="1/60000" and f["actual_render_sha256"]==sha(png)
+          with Image.open(png) as im:
+              assert im.size==(360,640) and hashlib.sha256(im.convert("RGB").tobytes()).hexdigest()==f["actual_render_decoded_rgb_sha256"]
+          proof={"actual_run_id":os.environ["GITHUB_RUN_ID"],"actual_run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"actual_head":os.environ["GITHUB_SHA"],"actual_workflow_sha256":sha(os.environ["WORKFLOW_FILE"]),"actual_manifest_sha256":"8a1a4ef359fe4083c61353c25a7e704bae3fa2d6626ad7cdce532281d4303139","actual_public_auth_pin_sha256":sha(os.environ["AUTH_PIN"]),"actual_native_sha256":native,"actual_ordinal":104,"actual_output_sha256":{k:sha(d/k) for k in expected},"source_cold_final_pending":True,"no_native_or_raw_source_artifact":True}
+          (d/"actual-runner-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
+          print("ACTUAL GITHUB PRINCIPAL V2 INTERNAL F104 ONLY",native,sha(png),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: PRINCIPAL-V2-R4-technical-f104-internal
+          path: derived-v2-probe-output/
+          if-no-files-found: error
+          retention-days: 3
+# One standard runner. No full scene dispatch, source or cold approval.
