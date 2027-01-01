@@ -33,8 +33,13 @@ old=prior('prior-character-review-plan.json');actual=prior('actual-one-frame-sto
 input_lines={line.split(maxsplit=1)[1].removeprefix('*'):line.split(maxsplit=1)[0] for line in oldinputs.read_text().splitlines()}
 for n,h in pin['basis'].items():assert input_lines[n]==h
 assert oldrt['character_manifest_sha256']==sha(oldinputs) and oldrt['run_id']==pin['run'] and oldrt['job_id']==pin['job'] and oldrt['commit']==pin['commit']
-prior_jobs=[j for j in completed['jobs'] if j['id']==pin['job'] and j['run_id']==pin['run'] and j['head_sha']==pin['commit']]
-assert len(prior_jobs)==1 and prior_jobs[0]['status']=='completed' and prior_jobs[0]['conclusion']=='success' and prior_jobs[0]['runner_name']==oldrt['runner'] and 'ubuntu-22.04'in prior_jobs[0]['labels']
+# Completed provider connector readback is intentionally a reduced job schema (id/run/status/steps);
+# link it to the exact prior full in-progress provider API job record for commit/runner labels.
+prior_jobs=[j for j in completed['jobs'] if j['id']==pin['job'] and j['run_id']==pin['run']]
+assert len(prior_jobs)==1 and prior_jobs[0]['status']=='completed' and prior_jobs[0]['conclusion']=='success' and prior_jobs[0]['name']==oldrt['job_key']
+assert all(z['status']=='completed' and z['conclusion']=='success' for z in prior_jobs[0]['steps'])
+prior_full_jobs=[j for j in prior('provider-current-job-readback.json')['jobs'] if j['id']==pin['job'] and j['run_id']==pin['run'] and j['head_sha']==pin['commit']]
+assert len(prior_full_jobs)==1 and prior_full_jobs[0]['status']=='in_progress' and prior_full_jobs[0]['name']==oldrt['job_key'] and prior_full_jobs[0]['runner_name']==oldrt['runner'] and 'ubuntu-22.04' in prior_full_jobs[0]['labels'] and prior_full_jobs[0]['run_attempt']==oldrt['attempt']
 assert oldrt['runner_environment']=='github-hosted' and oldrt['repository']=='decadentnz03-svg/ro'
 assert old['purpose']=='character_review_only_no_scene_lock' and old['selection_scope']==pin['prior_source_selection_scope'] and not old['positions']
 assert oldadm['status']=='REVIEW_ONLY_ADMITTED_NO_PRODUCTION_LOCK' and oldadm['plan_sha256']==sha(R/'prior-character-review-plan.json') and oldadm['actual_snapshot_sha256']==sha(R/'actual-one-frame-stock.json') and oldadm['provider_actual_runtime_sha256']==sha(R/'actual-runtime.json') and oldadm['actual_collector_receipt_sha256']==sha(R/'actual-one-frame-stock-receipt.json')
