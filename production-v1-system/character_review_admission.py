@@ -41,27 +41,44 @@ for a in active:
  elif target['wardrobe']=='new_design':
   assert all(new[k]!=old[k] for k in ('wardrobe_design','wardrobe_appearance')),f'new wardrobe design and appearance must both actually differ: {a}'
  else:raise ValueError('invalid stock wardrobe policy')
-# Owner authored-individual request: exact six source-specific producer-built active roles, not canonical actors.
-# Full 7 actual scene identities and full13 genuine independent donor coverage above remain unchanged.
+# Owner-directed exception: current six hair-only repaired; exactly two per independent
+# branch, three complementary views per actual source-role pose. No new supporting roles.
 authored={'blue.blond','blue.long-dark','yellow.dark-short','yellow.rust-hair','red.blond-long','red.rust-hair'}
-assert s['episode']=='JFCH02' and s['scene']=='sky01' and plan['selection_scope']=='producer_authored_individual_roles_owner_20270101_1117'
-assert not plan['positions'] and active==authored|{'Redhead'} and {x['actor'] for x in plan['portraits']}==authored
+shards={'blue':{'blue.blond','blue.long-dark'},'yellow':{'yellow.dark-short','yellow.rust-hair'},'red':{'red.blond-long','red.rust-hair'}}
+assert s['episode']=='JFCH02' and s['scene']=='sky01' and plan['selection_scope']=='owner_20270101_1213_current_six_hair_only_angles'
+assert plan['angle_shard'] in shards and plan['branch']=='refs/heads/jax-family/de-ch-20270101/ep02-hair-'+plan['angle_shard']
+selected=shards[plan['angle_shard']];assert not plan['positions'] and active==authored|{'Redhead'} and {x['actor'] for x in plan['portraits']}==selected
 assert len(plan['portraits'])==6 and len({x['id'] for x in plan['portraits']})==6
-assert set(plan['exact_authored_role_face_states'])==authored
-proof=read('C07M2-genuine-Misc-donor-evidence.json')
-assert proof['new_donor_native_sha256']==donor['native_sha256'] and proof['authorized_archive_sha256']=='4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f'
+assert set(plan['exact_authored_role_face_states'])==selected
+proof=read('C07M2-genuine-Misc-donor-evidence.json');hair=read('C08H2-final-scope-evidence.json')
+assert proof['new_donor_native_sha256']==hair['previous_c07m2_independent_donor_native_sha256'] and proof['authorized_archive_sha256']=='4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f'
 assert sum(1 for x in proof['roles'] if x in active)==7
-for actor in authored:
+assert hair['new_full13_donor_native_sha256']==donor['native_sha256'] and hair['new_full13_donor_stock_sha256']==sha(P/s['donor_snapshot'])
+assert hair['new_scene_native_sha256']==plan['native_sha256'] and set(hair['hair_changed_active_roles'])==authored
+assert hair['selected_a1_grandma_existing_actor_only_sha256']=='d76a9be738d2055670f476fa845cbfdca27eb563e9e863bdc3d2353a73683da0'
+assert c['targets']['fam.grandmother']['canonical_actor_id']=='FR01.Grandma' and c['targets']['fam.grandmother']['wardrobe']=='preserve' and 'fam.grandmother' not in active
+assert donor['actor_identities']['fam.grandmother']==hair['a1_grandma_source_stock_identity']
+assert hair['other_future_purple_donors_provisional_not_scene_admitted']==['purple.blond-leader','purple.long-brown','purple.short-dark']
+pose={'blue.blond':34,'blue.long-dark':34,'yellow.dark-short':151,'yellow.rust-hair':58,'red.blond-long':95,'red.rust-hair':105}
+faces={'blue.blond':1,'blue.long-dark':1,'yellow.dark-short':17,'yellow.rust-hair':47,'red.blond-long':47,'red.rust-hair':29}
+for actor in selected:
     q=proof['roles'][actor]
     assert len(q['states'])>=1 and q['head_object'] in {v['object'] for v in inv['actors'][actor]['parts']}
     declared=plan['exact_authored_role_face_states'][actor]
     assert declared['head_object']==q['head_object'] and declared['states']==q['states']
     assert declared['selectors']==q['selectors']
     assert all(re.fullmatch(r'[0-9a-f]{64}',z['source_png_sha256']) and re.fullmatch(r'[0-9a-f]{64}',z['packed_bytes_sha256']) and z['archive_member']=='RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.%04d.png'%z['misc_index'] for z in q['states'])
-    row=next(v for v in plan['portraits'] if v['actor']==actor)
-    matches=[z for z in q['states'] if z['misc_index']==row['expected_misc_index']]
-    assert len(matches)==1 and matches[0]['packed_bytes_sha256']==row['expected_misc_packed_sha256']
-    assert row['expected_misc_index'] in {x['misc_index'] for x in q['states']}
+    rows=[v for v in plan['portraits'] if v['actor']==actor]
+    assert len(rows)==3 and {v['view_angle']:v['yaw_deg'] for v in rows}=={'front':0,'back':180,'side':-90 if actor=='red.blond-long' else 90}
+    for row in rows:
+      assert row['output_ordinal']==pose[actor] and row['expected_misc_index']==faces[actor]
+      matches=[z for z in q['states'] if z['misc_index']==row['expected_misc_index']]
+      assert len(matches)==1 and matches[0]['packed_bytes_sha256']==row['expected_misc_packed_sha256']
+      ref=row['angle_source_reference_ordinal'];refn=row['angle_source_reference_output_ordinal']
+      assert type(refn) is int and 0<=refn<len(clock['output_to_source_ordinal']) and clock['output_to_source_ordinal'][refn]==ref
+      assert row['angle_source_reference_pts']==clock['source_pts'][ref] and row['angle_source_reference_time_base']==clock['time_base'] and row['angle_source_reference_visibility'].strip()
+      refbeat=next(x for x in c['beats'] if x['source_ordinals'][0]<=ref<=x['source_ordinals'][1]);assert row['role'] in refbeat['roles']
+      assert row['source_angle_pose_notice']=='REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose.'
 for row in plan['portraits']+plan['positions']:
  n=row['output_ordinal'];i=clock['output_to_source_ordinal'][n]
  assert s['output_ordinals'][0]<=n<=s['output_ordinals'][1] and row['source_ordinal']==i and row['source_pts']==clock['source_pts'][i] and row['time_base']==clock['time_base']

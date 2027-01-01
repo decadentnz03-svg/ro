@@ -1,0 +1,43 @@
+{
+  "previous_candidate_sha256": "58252d4317271fae9203ef5afdb779f60b7b646230a59b2a1d406fcef161e43e",
+  "new_donor_sha256": "f3ad0772cf0dd2daaeda3411b12e967524918cd02d37c4164be1a1c72a63d554",
+  "fit_constraint_sha256": "56bc0d46476a52d2167446949a9bcfecb3b99c37552614701a1db046ca0b0716",
+  "source_role_pose_preserved": true,
+  "only_two_existing_new_long_hair_meshes_sets_modified": {
+    "blue.long-dark": [
+      {
+        "name": "Sky02 blue.long-dark Brunette Head C08H continuous real nape ma",
+        "max_rear_shift": 0.7647563281819787,
+        "moved_groups": 536
+      },
+      {
+        "name": "Sky02 blue.long-dark Brunette Head C08H continuous outer side-b",
+        "max_rear_shift": 0.0,
+        "moved_groups": 0
+      },
+      {
+        "name": "Sky02 blue.long-dark Brunette Head C08H continuous outer si",
+        "max_rear_shift": 0.21892494236236978,
+        "moved_groups": 15
+      }
+    ],
+    "red.blond-long": [
+      {
+        "name": "Sky02 red.blond-long Orange Head C08H continuous real nape mant",
+        "max_rear_shift": 0.7894985602058099,
+        "moved_groups": 878
+      },
+      {
+        "name": "Sky02 red.blond-long Orange Head C08H continuous outer side-bac",
+        "max_rear_shift": 0.29312380606760235,
+        "moved_groups": 15
+      },
+      {
+        "name": "Sky02 red.blond-long Orange Head C08H continuous outer side",
+        "max_rear_shift": 0.2351675986441663,
+        "moved_groups": 11
+      }
+    ]
+  },
+  "method": "Actual all170 source head\u2192torso matrices; independent actual donor rear mantle homologous inner/outer vertex group and each strand ring retain local thickness; continuous shiftdown rear clearance, no rig/body/wardrobe change. No local render."
+}

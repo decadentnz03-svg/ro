@@ -2,86 +2,18 @@
   "schema": 1,
   "purpose": "character_review_only_no_scene_lock",
   "repository": "decadentnz03-svg/ro",
-  "branch": "refs/heads/jax-family/de-ch-20270101/ep02",
   "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
   "source_clock_sha256": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032",
-  "native_sha256": "5f4b34b14843e018b995c53fc1d82e695731afb883611746d1eb9e21a1a81b90",
-  "donor_snapshot_sha256": "5535c96ec000810b020238ecc0dc0adeec93d796ac11b791009f1e00efb72835",
-  "selection_scope": "producer_authored_individual_roles_owner_20270101_1117",
   "review_live_external_dependencies": [],
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep02-hair-yellow",
+  "selection_scope": "owner_20270101_1213_current_six_hair_only_angles",
+  "angle_shard": "yellow",
+  "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+  "donor_snapshot_sha256": "58b4af2961498e88722bd8d59ee1fe7f0ab159c09f33d579a780e44578929cb3",
+  "positions": [],
   "portraits": [
     {
-      "id": "EP02_role_blue-blond_n034",
-      "actor": "blue.blond",
-      "yaw_deg": 0,
-      "role_intent": "friendly_front_team_role",
-      "output_ordinal": 34,
-      "source_ordinal": 68,
-      "source_pts": 17408,
-      "time_base": "1/15360",
-      "role": "blue.blond",
-      "source_role_id": "source/blue.blond",
-      "expected_misc_index": 1,
-      "expected_misc_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
-    },
-    {
-      "id": "EP02_role_blue-long-dark_n034",
-      "actor": "blue.long-dark",
-      "yaw_deg": 0,
-      "role_intent": "dark_long_hair_role",
-      "output_ordinal": 34,
-      "source_ordinal": 68,
-      "source_pts": 17408,
-      "time_base": "1/15360",
-      "role": "blue.long-dark",
-      "source_role_id": "source/blue.long-dark",
-      "expected_misc_index": 1,
-      "expected_misc_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
-    },
-    {
-      "id": "EP02_role_yellow-rust-hair_n058",
-      "actor": "yellow.rust-hair",
-      "yaw_deg": -5,
-      "role_intent": "yellow_rust_hair_flank",
-      "output_ordinal": 58,
-      "source_ordinal": 116,
-      "source_pts": 29696,
-      "time_base": "1/15360",
-      "role": "yellow.rust-hair",
-      "source_role_id": "source/yellow.rust-hair",
-      "expected_misc_index": 47,
-      "expected_misc_packed_sha256": "87876f90139ba09ce819cfa50f83912fbe2d224e880ab2dd8750e0c7bd73f185"
-    },
-    {
-      "id": "EP02_role_red-blond-long_n095",
-      "actor": "red.blond-long",
-      "yaw_deg": -96,
-      "role_intent": "red_long_blonde_source_back_side",
-      "output_ordinal": 95,
-      "source_ordinal": 190,
-      "source_pts": 48640,
-      "time_base": "1/15360",
-      "role": "red.blond-long",
-      "source_role_id": "source/red.blond-long",
-      "expected_misc_index": 47,
-      "expected_misc_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
-    },
-    {
-      "id": "EP02_role_red-rust-hair_n105",
-      "actor": "red.rust-hair",
-      "yaw_deg": -15,
-      "role_intent": "red_rust_fear_reaction",
-      "output_ordinal": 105,
-      "source_ordinal": 210,
-      "source_pts": 53760,
-      "time_base": "1/15360",
-      "role": "red.rust-hair",
-      "source_role_id": "source/red.rust-hair",
-      "expected_misc_index": 29,
-      "expected_misc_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
-    },
-    {
-      "id": "EP02_role_yellow-dark-short_n151",
+      "id": "EP02_C08H2_yellow-dark-short_front",
       "actor": "yellow.dark-short",
       "yaw_deg": 0,
       "role_intent": "stern_one_fist_airborne",
@@ -92,136 +24,122 @@
       "role": "yellow.dark-short",
       "source_role_id": "source/yellow.dark-short",
       "expected_misc_index": 17,
-      "expected_misc_packed_sha256": "949ba5c0ac7ebc70e29c791aa05dae0a15a149016b25faa2f1c3d518a68f0d52"
+      "expected_misc_packed_sha256": "949ba5c0ac7ebc70e29c791aa05dae0a15a149016b25faa2f1c3d518a68f0d52",
+      "view_angle": "front",
+      "angle_source_reference_ordinal": 302,
+      "angle_source_reference_output_ordinal": 151,
+      "angle_source_reference_pts": 77312,
+      "angle_source_reference_time_base": "1/15360",
+      "angle_source_reference_visibility": "Source front winner and hair.",
+      "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+    },
+    {
+      "id": "EP02_C08H2_yellow-dark-short_back",
+      "actor": "yellow.dark-short",
+      "yaw_deg": 180,
+      "role_intent": "stern_one_fist_airborne",
+      "output_ordinal": 151,
+      "source_ordinal": 302,
+      "source_pts": 77312,
+      "time_base": "1/15360",
+      "role": "yellow.dark-short",
+      "source_role_id": "source/yellow.dark-short",
+      "expected_misc_index": 17,
+      "expected_misc_packed_sha256": "949ba5c0ac7ebc70e29c791aa05dae0a15a149016b25faa2f1c3d518a68f0d52",
+      "view_angle": "back",
+      "angle_source_reference_ordinal": 850,
+      "angle_source_reference_output_ordinal": 425,
+      "angle_source_reference_pts": 217600,
+      "angle_source_reference_time_base": "1/15360",
+      "angle_source_reference_visibility": "Source rear-3Q; not full straight rear, different pose.",
+      "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+    },
+    {
+      "id": "EP02_C08H2_yellow-dark-short_side",
+      "actor": "yellow.dark-short",
+      "yaw_deg": 90,
+      "role_intent": "stern_one_fist_airborne",
+      "output_ordinal": 151,
+      "source_ordinal": 302,
+      "source_pts": 77312,
+      "time_base": "1/15360",
+      "role": "yellow.dark-short",
+      "source_role_id": "source/yellow.dark-short",
+      "expected_misc_index": 17,
+      "expected_misc_packed_sha256": "949ba5c0ac7ebc70e29c791aa05dae0a15a149016b25faa2f1c3d518a68f0d52",
+      "view_angle": "side",
+      "angle_source_reference_ordinal": 850,
+      "angle_source_reference_output_ordinal": 425,
+      "angle_source_reference_pts": 217600,
+      "angle_source_reference_time_base": "1/15360",
+      "angle_source_reference_visibility": "Source rear/side 3Q different pose.",
+      "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+    },
+    {
+      "id": "EP02_C08H2_yellow-rust-hair_front",
+      "actor": "yellow.rust-hair",
+      "yaw_deg": 0,
+      "role_intent": "yellow_rust_hair_flank",
+      "output_ordinal": 58,
+      "source_ordinal": 116,
+      "source_pts": 29696,
+      "time_base": "1/15360",
+      "role": "yellow.rust-hair",
+      "source_role_id": "source/yellow.rust-hair",
+      "expected_misc_index": 47,
+      "expected_misc_packed_sha256": "87876f90139ba09ce819cfa50f83912fbe2d224e880ab2dd8750e0c7bd73f185",
+      "view_angle": "front",
+      "angle_source_reference_ordinal": 116,
+      "angle_source_reference_output_ordinal": 58,
+      "angle_source_reference_pts": 29696,
+      "angle_source_reference_time_base": "1/15360",
+      "angle_source_reference_visibility": "Source front partial at frame edge.",
+      "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+    },
+    {
+      "id": "EP02_C08H2_yellow-rust-hair_back",
+      "actor": "yellow.rust-hair",
+      "yaw_deg": 180,
+      "role_intent": "yellow_rust_hair_flank",
+      "output_ordinal": 58,
+      "source_ordinal": 116,
+      "source_pts": 29696,
+      "time_base": "1/15360",
+      "role": "yellow.rust-hair",
+      "source_role_id": "source/yellow.rust-hair",
+      "expected_misc_index": 47,
+      "expected_misc_packed_sha256": "87876f90139ba09ce819cfa50f83912fbe2d224e880ab2dd8750e0c7bd73f185",
+      "view_angle": "back",
+      "angle_source_reference_ordinal": 116,
+      "angle_source_reference_output_ordinal": 58,
+      "angle_source_reference_pts": 29696,
+      "angle_source_reference_time_base": "1/15360",
+      "angle_source_reference_visibility": "SOURCE REAR NOT VISIBLE; source front partial only.",
+      "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+    },
+    {
+      "id": "EP02_C08H2_yellow-rust-hair_side",
+      "actor": "yellow.rust-hair",
+      "yaw_deg": 90,
+      "role_intent": "yellow_rust_hair_flank",
+      "output_ordinal": 58,
+      "source_ordinal": 116,
+      "source_pts": 29696,
+      "time_base": "1/15360",
+      "role": "yellow.rust-hair",
+      "source_role_id": "source/yellow.rust-hair",
+      "expected_misc_index": 47,
+      "expected_misc_packed_sha256": "87876f90139ba09ce819cfa50f83912fbe2d224e880ab2dd8750e0c7bd73f185",
+      "view_angle": "side",
+      "angle_source_reference_ordinal": 850,
+      "angle_source_reference_output_ordinal": 425,
+      "angle_source_reference_pts": 217600,
+      "angle_source_reference_time_base": "1/15360",
+      "angle_source_reference_visibility": "Source partial distant side hair, occluded.",
+      "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
     }
   ],
-  "positions": [],
   "exact_authored_role_face_states": {
-    "blue.blond": {
-      "head_object": "Sky02 blue.blond BlondWhite | Head",
-      "states": [
-        {
-          "misc_index": 1,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0001.png",
-          "source_png_sha256": "6da0747aacb433124e0efa680989f073ec288b865d944051059ca4f50e2368e0",
-          "packed_image_name": "blue.blond genuine Misc 01 alpha matte",
-          "packed_bytes_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        },
-        {
-          "misc_index": 8,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0008.png",
-          "source_png_sha256": "91dac6a9f93dc54b1f9a02c07ad10f4e02e8493bb94cc936c281f1e0a0c730df",
-          "packed_image_name": "blue.blond genuine Misc 08 alpha matte",
-          "packed_bytes_sha256": "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        }
-      ],
-      "selectors": [
-        {
-          "name": "Native source Misc selector blue.blond_0008",
-          "alternate": 8,
-          "initial_factor": 0.0
-        }
-      ]
-    },
-    "blue.long-dark": {
-      "head_object": "Sky02 blue.long-dark Brunette | Head",
-      "states": [
-        {
-          "misc_index": 1,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0001.png",
-          "source_png_sha256": "6da0747aacb433124e0efa680989f073ec288b865d944051059ca4f50e2368e0",
-          "packed_image_name": "blue.long-dark genuine Misc 01 alpha matte",
-          "packed_bytes_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        }
-      ],
-      "selectors": []
-    },
-    "yellow.rust-hair": {
-      "head_object": "Sky02 yellow.rust-hair AuburnPlaid | Head",
-      "states": [
-        {
-          "misc_index": 47,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
-          "source_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
-          "packed_image_name": "yellow.rust-hair genuine Misc 47 alpha matte",
-          "packed_bytes_sha256": "87876f90139ba09ce819cfa50f83912fbe2d224e880ab2dd8750e0c7bd73f185",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        }
-      ],
-      "selectors": []
-    },
-    "red.blond-long": {
-      "head_object": "Sky02 red.blond-long Orange | Head",
-      "states": [
-        {
-          "misc_index": 47,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
-          "source_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
-          "packed_image_name": "red.blond-long genuine Misc 47 alpha matte",
-          "packed_bytes_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        },
-        {
-          "misc_index": 29,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0029.png",
-          "source_png_sha256": "ba62999a897f225aa2fa12e65556f8575cf91f2e5d8d7c2aa17934e82054076f",
-          "packed_image_name": "red.blond-long genuine Misc 29 alpha matte",
-          "packed_bytes_sha256": "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        }
-      ],
-      "selectors": [
-        {
-          "name": "Native source Misc selector red.blond-long_0029",
-          "alternate": 29,
-          "initial_factor": 0.0
-        }
-      ]
-    },
-    "red.rust-hair": {
-      "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
-      "states": [
-        {
-          "misc_index": 47,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
-          "source_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
-          "packed_image_name": "red.rust-hair genuine Misc 47 alpha matte",
-          "packed_bytes_sha256": "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        },
-        {
-          "misc_index": 29,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0029.png",
-          "source_png_sha256": "ba62999a897f225aa2fa12e65556f8575cf91f2e5d8d7c2aa17934e82054076f",
-          "packed_image_name": "red.rust-hair genuine Misc 29 alpha matte",
-          "packed_bytes_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        },
-        {
-          "misc_index": 77,
-          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0077.png",
-          "source_png_sha256": "1f36d035f4388906b34616587dcb63bcd941ccd11a13f905ac50abbeb3510633",
-          "packed_image_name": "red.rust-hair genuine Misc 77 alpha matte",
-          "packed_bytes_sha256": "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262",
-          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
-        }
-      ],
-      "selectors": [
-        {
-          "name": "Native source Misc selector red.rust-hair_0029",
-          "alternate": 29,
-          "initial_factor": 0.0
-        },
-        {
-          "name": "Native source Misc selector red.rust-hair_0077",
-          "alternate": 77,
-          "initial_factor": 0.0
-        }
-      ]
-    },
     "yellow.dark-short": {
       "head_object": "Sky02 yellow.dark-short SkyBlue | Head",
       "states": [
@@ -249,18 +167,32 @@
           "initial_factor": 0.0
         }
       ]
+    },
+    "yellow.rust-hair": {
+      "head_object": "Sky02 yellow.rust-hair AuburnPlaid | Head",
+      "states": [
+        {
+          "misc_index": 47,
+          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+          "source_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+          "packed_image_name": "yellow.rust-hair genuine Misc 47 alpha matte",
+          "packed_bytes_sha256": "87876f90139ba09ce819cfa50f83912fbe2d224e880ab2dd8750e0c7bd73f185",
+          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
+        }
+      ],
+      "selectors": []
     }
   },
-  "status": "REVIEW ONLY: six self-authored role source-matched portraits first, no canonical/group/environment. Actual real pixels, self review then independent A5 then Kay; no look approval or scene stage lock.",
+  "status": "Owner requested six existing hair/nape-only repairs and existing A1 Grandma full donor future only. Actual new native first-frame stock policy at authentic new GitHub standard runner required, fresh real front/back/side PNG. Not a scene or appearance lock, no paid runner, no group/FX.",
   "tool_sha256": {
     "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8",
-    "character_review_admission.py": "65869db50e87d991a07b8c9596ac0d5c9c0c11e33347833650d5daa5edb046dc",
-    "character_review_blender.py": "fae2d2ce453bcc47c9a6573ccb0bb49580d03b0e162f6620f3d7b9ed1de030c3",
+    "character_review_admission.py": "681a96847eabed6ad7a3dc056398479e32f98cef3fb8d0ddb53b1a2afd8526cf",
+    "character_review_blender.py": "4c63ca46d0ace4cfb31df11aff78707447ac4b4b7819bd0eadbf31716799d44d",
     "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
     "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
     "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
     "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
-    "style_guard.py": "a590fbcacb3b53a070fce64707ce603281d5a8060e5b9082df9ed10527555d21",
+    "style_guard.py": "d62dc0937c618ab8f05fe61ec9dccb670f5fa0a6aa9e8d4da78b63592da9a642",
     "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
   }
 }
