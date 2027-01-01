@@ -1,6 +1,6 @@
 {
   "private_native_sha256": "00518ecc38b3c2f0aaa7a05a82f83a9da5362f80a14a446dd65cfd615c230812",
-  "public_native_sha256": "73b7cdef1e7e5e9de14fa02d4aa480c639b98958a753ca86903e092848feddcd",
+  "public_native_sha256": "7365076cd65f7e9979998a5b1df15fc7496d82e46892497210fe6bd72e2b8db9",
   "change": "Blender official make_paths_relative on separate copy, 134 historical append references made relative, packed images already relative. No geometry/skin/face/rig/camera/timing/audio modifications. No external source duplicate or private filesystem paths.",
   "stock_evaluated_n0_exact_all_fields_except_native_file_sha": true,
   "all_170_native_regression_probes": {
@@ -25,5 +25,8 @@
     0,
     0
   ],
-  "scope": "Actual non-render evidence only, not stage lock or visual approval."
+  "scope": "Actual non-render evidence only, not stage lock or visual approval.",
+  "previous_verified_public_basis_sha256": "73b7cdef1e7e5e9de14fa02d4aa480c639b98958a753ca86903e092848feddcd",
+  "C04_change": "Only source-inactive root parking to resolve actual provider frusta collision. Prior path-normalization unchanged. Native active stock role hashes and camera/prop state exactly compared with actual previous provider.",
+  "C04_regression_sha256": "3a84d585eeedb69cd6a4f383ecd5c02c88def837e87f7a6fc444c692ea7f6713"
 }
