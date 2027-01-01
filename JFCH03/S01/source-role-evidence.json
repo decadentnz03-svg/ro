@@ -1,0 +1,261 @@
+{
+  "full_source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "source_fps": "60/1",
+  "whole_source_roles": {
+    "lead": {
+      "source_actor_id": "older_black_hair_narrator_son",
+      "role": "source older brother narrates sister first, later asks to spell his own name",
+      "family_role": "older_black_hair_son",
+      "story_lead": true,
+      "location": "family living room, later street/bus",
+      "target": "Redhead"
+    },
+    "sister": {
+      "source_actor_id": "baby_white_hair_girl",
+      "role": "very young sister, spells words wrongly but is adored; drives the repeated gag",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "playroom blocks and family farewell",
+      "target": "SISTER03"
+    },
+    "dad": {
+      "source_actor_id": "muscular_dad",
+      "role": "muscular father receives the wrong MAMA label, bakes/carries wrong cake/rake product and joins family gag",
+      "family_role": "muscular_dad",
+      "story_lead": false,
+      "location": "living room + school sendoff",
+      "target": "DAD | R6"
+    },
+    "mom": {
+      "source_actor_id": "pale_longhair_mint_mom",
+      "role": "mother dotes on sister, points at cat, melts into couch at misspelling and later sews the child name onto backpack",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room and later table, outside",
+      "target": "MOM_REAL"
+    },
+    "dog": {
+      "source_actor_id": "family_dog",
+      "role": "existing yellow family pet; wrongly labelled cow; real dog later shares renamed cat payoff",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room, later doghouse",
+      "target": "DOG03"
+    },
+    "cat": {
+      "source_actor_id": "brown_white_cat",
+      "role": "mom points at cat; receives incorrect dog-name; later cat sleeps in doghouse",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room, outside",
+      "target": "CAT03"
+    },
+    "grandpa": {
+      "source_actor_id": "yellow_hat_grandpa",
+      "role": "grandpa is family spelling enforcer, grades wrong birthday card; finally praises misspelled resulting potato-name gag",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room",
+      "target": "GRANDPA03"
+    }
+  },
+  "full_beats": [
+    {
+      "source_ordinals": [
+        0,
+        83
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dad",
+        "mom"
+      ],
+      "event": "The tiny sister has learned spelling amid colourful flying alphabet blocks; older brother frames the problem",
+      "intent": "Introduce charming source-specific sister, family and real toys before wrong-word gag.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        84,
+        115
+      ],
+      "roles": [
+        "sister",
+        "dog"
+      ],
+      "event": "She gives the actual dog the word COW -> German KUH",
+      "intent": "Dog remains dog; the wrong word, not species change, is visual joke.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        116,
+        163
+      ],
+      "roles": [
+        "sister",
+        "dad"
+      ],
+      "event": "Gives muscular father the wrong MOM -> MAMA label",
+      "intent": "Father indistinguishable from no other actor; preserve source wrong word.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        164,
+        229
+      ],
+      "roles": [
+        "sister",
+        "mom"
+      ],
+      "event": "Mother finds her adorable, hearts, and the misspelling is tolerated",
+      "intent": "Affection not criticism; daughter and mother together.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        230,
+        279
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "dad"
+      ],
+      "event": "Family cannot tell her no; return to group tableau",
+      "intent": "Establish family acquiescence before concrete cat gag.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        280,
+        511
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "cat"
+      ],
+      "event": "Mother points at cat; sister spells a wrong dog word; mother melts into couch with delight",
+      "intent": "Keep incorrect spelling as cause and affection as payoff; German localization must keep error in letters.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        512,
+        763
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dog",
+        "cat"
+      ],
+      "event": "Cat now is called dog and sleeps in doghouse while real dog sleeps inside",
+      "intent": "Maintain named pets and actual house change; no swapped actor identity.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        764,
+        1023
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dad"
+      ],
+      "event": "Sister wants cake, spells rake; Dad produces a rake with birthday candles instead",
+      "intent": "German cake/rake mistranslation needs explicit semantic-preserving word pair before later scene work.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        1024,
+        1453
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dad",
+        "grandpa"
+      ],
+      "event": "Narrator calls grumpy spelling Grandpa; he marks mistakes on signs and birthday card",
+      "intent": "Set strict spelling expectation for his own eventual odd reaction, preserve birthday context and grading.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        1454,
+        1947
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "grandpa",
+        "mom",
+        "dad"
+      ],
+      "event": "Sister spells POTATO at Grandpa; everyone waits, he calls it perfect; she hugs Grandpa while lead is puzzled",
+      "intent": "Spelling test unexpectedly approves mistaken identification; translate word and card consistently.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        1948,
+        2357
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "dad",
+        "grandpa"
+      ],
+      "event": "Lead asks her to spell his own name; she affectionately spells POOP and family joyously accepts it; Mom sews wrong label onto backpack",
+      "intent": "Use e.g. KAKA or PIPI only after later German cue/word timing review; humorous embarrassment, no invented lead identity.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        2358,
+        2795
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "dad",
+        "grandpa",
+        "dog"
+      ],
+      "event": "Next morning bus comes; family stands outside with matching huge farewell banner and backpack label; lead embarrassed, end card",
+      "intent": "Same wrong name across bag/banner/end payoff; preserve final exact narrative clock.",
+      "prop_ids": []
+    }
+  ],
+  "source_replacement_owner_authority": "f39de1fb2eec777a395bfad99e0853e63d719c4915bc61729057d2c2c01b5bbc",
+  "roles_scope": {
+    "scene": "S01",
+    "source_ordinals": [
+      0,
+      279
+    ],
+    "output_ordinals": [
+      0,
+      139
+    ],
+    "active_roles": [
+      "lead",
+      "sister",
+      "dad",
+      "mom",
+      "dog"
+    ]
+  },
+  "evidence": "Chronological supplied source contact sheets and caption sampling, source actor role/appearance rationale from complete supplied source, actual first scene authoring. No raw source frames in package."
+}

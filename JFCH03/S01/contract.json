@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "style": "stylized_3d_roblox_cartoon",
+  "duration_policy": "source_clock_unchanged",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "story_sha256": "a3b7166a9d2ac630402f9c1a86f8f61d8500da45be30a4391faa4e24ec3af6de",
+  "donor_snapshot_sha256": "e33697b46e7d53284f91bbf380b331dc8047152191fc363af30e2f1167b6bb54",
+  "source_roles": {
+    "lead": {
+      "source_actor_id": "older_black_hair_narrator_son",
+      "role": "source older brother narrates sister first, later asks to spell his own name",
+      "family_role": "older_black_hair_son",
+      "story_lead": true,
+      "location": "family living room, later street/bus",
+      "whole_source_role_rationale": "source older brother narrates sister first, later asks to spell his own name Full actual sequence continuity recorded in source-role proof.",
+      "role_evidence": {
+        "path": "source-role-evidence.json",
+        "sha256": "2b0e3500a6b99badfa38f3fd4654b80c5611ad70007dce7e8384d0787e48460a"
+      }
+    },
+    "sister": {
+      "source_actor_id": "baby_white_hair_girl",
+      "role": "very young sister, spells words wrongly but is adored; drives the repeated gag",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "playroom blocks and family farewell",
+      "whole_source_role_rationale": "very young sister, spells words wrongly but is adored; drives the repeated gag Full actual sequence continuity recorded in source-role proof.",
+      "role_evidence": {
+        "path": "source-role-evidence.json",
+        "sha256": "2b0e3500a6b99badfa38f3fd4654b80c5611ad70007dce7e8384d0787e48460a"
+      }
+    },
+    "dad": {
+      "source_actor_id": "muscular_dad",
+      "role": "muscular father receives the wrong MAMA label, bakes/carries wrong cake/rake product and joins family gag",
+      "family_role": "muscular_dad",
+      "story_lead": false,
+      "location": "living room + school sendoff",
+      "whole_source_role_rationale": "muscular father receives the wrong MAMA label, bakes/carries wrong cake/rake product and joins family gag Full actual sequence continuity recorded in source-role proof.",
+      "role_evidence": {
+        "path": "source-role-evidence.json",
+        "sha256": "2b0e3500a6b99badfa38f3fd4654b80c5611ad70007dce7e8384d0787e48460a"
+      }
+    },
+    "mom": {
+      "source_actor_id": "pale_longhair_mint_mom",
+      "role": "mother dotes on sister, points at cat, melts into couch at misspelling and later sews the child name onto backpack",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room and later table, outside",
+      "whole_source_role_rationale": "mother dotes on sister, points at cat, melts into couch at misspelling and later sews the child name onto backpack Full actual sequence continuity recorded in source-role proof.",
+      "role_evidence": {
+        "path": "source-role-evidence.json",
+        "sha256": "2b0e3500a6b99badfa38f3fd4654b80c5611ad70007dce7e8384d0787e48460a"
+      }
+    },
+    "dog": {
+      "source_actor_id": "family_dog",
+      "role": "existing yellow family pet; wrongly labelled cow; real dog later shares renamed cat payoff",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room, later doghouse",
+      "whole_source_role_rationale": "existing yellow family pet; wrongly labelled cow; real dog later shares renamed cat payoff Full actual sequence continuity recorded in source-role proof.",
+      "role_evidence": {
+        "path": "source-role-evidence.json",
+        "sha256": "2b0e3500a6b99badfa38f3fd4654b80c5611ad70007dce7e8384d0787e48460a"
+      }
+    },
+    "cat": {
+      "source_actor_id": "brown_white_cat",
+      "role": "mom points at cat; receives incorrect dog-name; later cat sleeps in doghouse",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room, outside",
+      "whole_source_role_rationale": "mom points at cat; receives incorrect dog-name; later cat sleeps in doghouse Full actual sequence continuity recorded in source-role proof.",
+      "role_evidence": {
+        "path": "source-role-evidence.json",
+        "sha256": "2b0e3500a6b99badfa38f3fd4654b80c5611ad70007dce7e8384d0787e48460a"
+      }
+    },
+    "grandpa": {
+      "source_actor_id": "yellow_hat_grandpa",
+      "role": "grandpa is family spelling enforcer, grades wrong birthday card; finally praises misspelled resulting potato-name gag",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room",
+      "whole_source_role_rationale": "grandpa is family spelling enforcer, grades wrong birthday card; finally praises misspelled resulting potato-name gag Full actual sequence continuity recorded in source-role proof.",
+      "role_evidence": {
+        "path": "source-role-evidence.json",
+        "sha256": "2b0e3500a6b99badfa38f3fd4654b80c5611ad70007dce7e8384d0787e48460a"
+      }
+    }
+  },
+  "targets": {
+    "Redhead": {
+      "donor_id": "Redhead · actual genuine episode donor 07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
+      "canonical_actor_id": "Redhead",
+      "family_role": "redhead_older_main",
+      "donor_source_actor_id": null,
+      "story_assignment": "lead",
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve exact genuine donor native wardrobe/identity; original source-specific costume if first authored, localized text design already included in donor. No change at V1.1.",
+      "identity_overrides": {},
+      "outfit_elements": {
+        "outer": "red_black_streetwear_jacket",
+        "inner": "black_shirt",
+        "necklace": "star",
+        "pants": "jeans"
+      },
+      "outfit_witness": {
+        "path": "redhead-outfit-witness.json",
+        "sha256": "8e224a0694b1723866d18e69cb21e5b58730f8f90a206b6bc0a542835f1a4d2a"
+      }
+    },
+    "SISTER03": {
+      "donor_id": "SISTER03 · actual genuine episode donor 07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
+      "canonical_actor_id": "SISTER03",
+      "family_role": "other",
+      "donor_source_actor_id": "baby_white_hair_girl",
+      "story_assignment": "sister",
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve exact genuine donor native wardrobe/identity; original source-specific costume if first authored, localized text design already included in donor. No change at V1.1.",
+      "identity_overrides": {}
+    },
+    "DAD | R6": {
+      "donor_id": "DAD | R6 · actual genuine episode donor 07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
+      "canonical_actor_id": "DAD | R6",
+      "family_role": "muscular_dad",
+      "donor_source_actor_id": "muscular_dad",
+      "story_assignment": "dad",
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve exact genuine donor native wardrobe/identity; original source-specific costume if first authored, localized text design already included in donor. No change at V1.1.",
+      "identity_overrides": {}
+    },
+    "MOM_REAL": {
+      "donor_id": "MOM_REAL · actual genuine episode donor 07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
+      "canonical_actor_id": "MOM_REAL",
+      "family_role": "other",
+      "donor_source_actor_id": "pale_longhair_mint_mom",
+      "story_assignment": "mom",
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve exact genuine donor native wardrobe/identity; original source-specific costume if first authored, localized text design already included in donor. No change at V1.1.",
+      "identity_overrides": {}
+    },
+    "DOG03": {
+      "donor_id": "DOG03 · actual genuine episode donor 07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
+      "canonical_actor_id": "DOG03",
+      "family_role": "other",
+      "donor_source_actor_id": "family_dog",
+      "story_assignment": "dog",
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve exact genuine donor native wardrobe/identity; original source-specific costume if first authored, localized text design already included in donor. No change at V1.1.",
+      "identity_overrides": {}
+    },
+    "CAT03": {
+      "donor_id": "CAT03 · actual genuine episode donor 07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
+      "canonical_actor_id": "CAT03",
+      "family_role": "other",
+      "donor_source_actor_id": "brown_white_cat",
+      "story_assignment": "cat",
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve exact genuine donor native wardrobe/identity; original source-specific costume if first authored, localized text design already included in donor. No change at V1.1.",
+      "identity_overrides": {}
+    },
+    "GRANDPA03": {
+      "donor_id": "GRANDPA03 · actual genuine episode donor 07cd846736cdbb5f9b42be6017fbafc168c3c5254ae121945629b0715f3b60da",
+      "canonical_actor_id": "GRANDPA03",
+      "family_role": "other",
+      "donor_source_actor_id": "yellow_hat_grandpa",
+      "story_assignment": "grandpa",
+      "wardrobe": "preserve",
+      "outfit_intent": "Preserve exact genuine donor native wardrobe/identity; original source-specific costume if first authored, localized text design already included in donor. No change at V1.1.",
+      "identity_overrides": {}
+    }
+  },
+  "mapping": {
+    "lead": {
+      "actor": "Redhead",
+      "change_intent": "canonical_family_recast",
+      "why": "source specifically older brother protagonist, canonical actual native Redhead cast from family rule"
+    },
+    "sister": {
+      "actor": "SISTER03",
+      "change_intent": "retain_role",
+      "why": "same story role and dedicated genuine donor identity; no role conflation"
+    },
+    "dad": {
+      "actor": "DAD | R6",
+      "change_intent": "retain_role",
+      "why": "same story role and dedicated genuine donor identity; no role conflation"
+    },
+    "mom": {
+      "actor": "MOM_REAL",
+      "change_intent": "retain_role",
+      "why": "same story role and dedicated genuine donor identity; no role conflation"
+    },
+    "dog": {
+      "actor": "DOG03",
+      "change_intent": "retain_role",
+      "why": "same story role and dedicated genuine donor identity; no role conflation"
+    },
+    "cat": {
+      "actor": "CAT03",
+      "change_intent": "retain_role",
+      "why": "same story role and dedicated genuine donor identity; no role conflation"
+    },
+    "grandpa": {
+      "actor": "GRANDPA03",
+      "change_intent": "retain_role",
+      "why": "same story role and dedicated genuine donor identity; no role conflation"
+    }
+  },
+  "beats": [
+    {
+      "source_ordinals": [
+        0,
+        83
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dad",
+        "mom"
+      ],
+      "event": "The tiny sister has learned spelling amid colourful flying alphabet blocks; older brother frames the problem",
+      "intent": "Introduce charming source-specific sister, family and real toys before wrong-word gag.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        84,
+        115
+      ],
+      "roles": [
+        "sister",
+        "dog"
+      ],
+      "event": "She gives the actual dog the word COW -> German KUH",
+      "intent": "Dog remains dog; the wrong word, not species change, is visual joke.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        116,
+        163
+      ],
+      "roles": [
+        "sister",
+        "dad"
+      ],
+      "event": "Gives muscular father the wrong MOM -> MAMA label",
+      "intent": "Father indistinguishable from no other actor; preserve source wrong word.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        164,
+        229
+      ],
+      "roles": [
+        "sister",
+        "mom"
+      ],
+      "event": "Mother finds her adorable, hearts, and the misspelling is tolerated",
+      "intent": "Affection not criticism; daughter and mother together.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        230,
+        279
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "dad"
+      ],
+      "event": "Family cannot tell her no; return to group tableau",
+      "intent": "Establish family acquiescence before concrete cat gag.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        280,
+        511
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "cat"
+      ],
+      "event": "Mother points at cat; sister spells a wrong dog word; mother melts into couch with delight",
+      "intent": "Keep incorrect spelling as cause and affection as payoff; German localization must keep error in letters.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        512,
+        763
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dog",
+        "cat"
+      ],
+      "event": "Cat now is called dog and sleeps in doghouse while real dog sleeps inside",
+      "intent": "Maintain named pets and actual house change; no swapped actor identity.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        764,
+        1023
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dad"
+      ],
+      "event": "Sister wants cake, spells rake; Dad produces a rake with birthday candles instead",
+      "intent": "German cake/rake mistranslation needs explicit semantic-preserving word pair before later scene work.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        1024,
+        1453
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dad",
+        "grandpa"
+      ],
+      "event": "Narrator calls grumpy spelling Grandpa; he marks mistakes on signs and birthday card",
+      "intent": "Set strict spelling expectation for his own eventual odd reaction, preserve birthday context and grading.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        1454,
+        1947
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "grandpa",
+        "mom",
+        "dad"
+      ],
+      "event": "Sister spells POTATO at Grandpa; everyone waits, he calls it perfect; she hugs Grandpa while lead is puzzled",
+      "intent": "Spelling test unexpectedly approves mistaken identification; translate word and card consistently.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        1948,
+        2357
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "dad",
+        "grandpa"
+      ],
+      "event": "Lead asks her to spell his own name; she affectionately spells POOP and family joyously accepts it; Mom sews wrong label onto backpack",
+      "intent": "Use e.g. KAKA or PIPI only after later German cue/word timing review; humorous embarrassment, no invented lead identity.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        2358,
+        2795
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "dad",
+        "grandpa",
+        "dog"
+      ],
+      "event": "Next morning bus comes; family stands outside with matching huge farewell banner and backpack label; lead embarrassed, end card",
+      "intent": "Same wrong name across bag/banner/end payoff; preserve final exact narrative clock.",
+      "prop_ids": []
+    }
+  ],
+  "role_anchors": [
+    {
+      "scene": "S01",
+      "role": "lead",
+      "output_ordinal": 0,
+      "part_id": "Redhead",
+      "expected_world_xyz": [
+        -3.25,
+        0.9,
+        2.61
+      ],
+      "tolerance": 0.015,
+      "why": "Source older sibling stands left of baby sister behind letter block toys. Exact native authored lead placement unscaled canonical."
+    }
+  ],
+  "project": {
+    "id": "jax_family",
+    "branch": "jax-family",
+    "commit": "b4cb036572b96b840bb7bb04b553ddd0688717d7",
+    "lifecycle": "new",
+    "canonical_donor_evidence": {
+      "path": "canonical-donor-evidence.json",
+      "sha256": "786a6464e3c342eef864eab88e870ee99088614b5a0f63c11f5c7f2c7b46dd1d"
+    }
+  },
+  "audience_locale": "de-CH",
+  "language_policy": {
+    "episode_id": "JFCH03",
+    "mode": "jax_family_replacements_3_4_de_ch_20270101",
+    "script": "de-CH",
+    "voice": "de-CH",
+    "subtitle": "de-CH",
+    "owner_prompt_sha256": "bffc9e349fcdb01bbf6ef88c6a7c940181afd33a4b2eee4eb785a1b271b63a5a",
+    "replacement_authority_sha256": "f39de1fb2eec777a395bfad99e0853e63d719c4915bc61729057d2c2c01b5bbc",
+    "source_locator_sha256": "b448854df4927575f7e67fd2f067e038b1958d36ba7aede8d28aa8e7c3bb0743"
+  },
+  "dialogue_script": {
+    "path": "script.de-CH.txt",
+    "sha256": "23f0aee8ab90d2f10d023f42f8ede2c783ab4526bbdd8baa007b570638dde9a8"
+  },
+  "script_language_review": "de-CH Swiss spelling incl süss, all first scene localized visible text; source English combined stereo. Actual dub/listening/level and source-mix fidelity pending."
+}
