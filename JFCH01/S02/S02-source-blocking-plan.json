@@ -1,0 +1,433 @@
+{
+  "scope": "S02 separate first blocking preparation under owner latest do not wait GH. User-approved existing actor rigs and room/gift geometry; current R20 lighting candidate inherited and may follow actual owner correction. No render, no scene approval.",
+  "original_source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "source_clock_sha256": "dec159e250745d85e8564a914dd0fcbdd94d688767558ba9245dba7302ddfbd6",
+  "source_story_sha256": "76dfd7024bd99e9e224d16a0731f8a265d9414ec2987b19650e453f061936115",
+  "output_ordinals": [
+    271,
+    487
+  ],
+  "native_frames": [
+    272,
+    488
+  ],
+  "source_frames": [
+    542,
+    975
+  ],
+  "selected_output_source_even": true,
+  "no_reverse_mirror": true,
+  "source_camera_beats": [
+    {
+      "camera": "S02_CAM01_family_table",
+      "ordinals": [
+        271,
+        292
+      ],
+      "native_frames": [
+        272,
+        293
+      ],
+      "mapped_source_frames": [
+        542,
+        584
+      ],
+      "mapped_source_pts": [
+        138752,
+        149504
+      ],
+      "full_original_beat_source_frames": [
+        542,
+        584
+      ],
+      "roles": [
+        "father",
+        "lead",
+        "younger",
+        "mother"
+      ],
+      "source_visual_intent": "Dad left foreground leans toward same gift on low bare wood table; lead behind center-right, younger right partial; Mother behind Dad. Source near frontal medium-wide, table long axis horizontal; modest push.",
+      "candidate_world_camera_position": [
+        0.55,
+        -6.15,
+        5.1
+      ],
+      "candidate_world_aim": [
+        -0.2,
+        -0.4,
+        2.65
+      ],
+      "candidate_lens_mm": 25,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    },
+    {
+      "camera": "S02_CAM02_open_wrap",
+      "ordinals": [
+        293,
+        309
+      ],
+      "native_frames": [
+        294,
+        310
+      ],
+      "mapped_source_frames": [
+        586,
+        618
+      ],
+      "mapped_source_pts": [
+        150016,
+        158208
+      ],
+      "full_original_beat_source_frames": [
+        585,
+        618
+      ],
+      "roles": [
+        "father",
+        "lead",
+        "younger",
+        "mother"
+      ],
+      "source_visual_intent": "Source small cut/reframe wider side table, ribbon comes off between Dad and lead; white puffs reserved FX later.",
+      "candidate_world_camera_position": [
+        0.4,
+        -6.2,
+        5.0
+      ],
+      "candidate_world_aim": [
+        -0.2,
+        -0.6,
+        2.55
+      ],
+      "candidate_lens_mm": 25,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    },
+    {
+      "camera": "S02_CAM03_knife_pressure",
+      "ordinals": [
+        310,
+        336
+      ],
+      "native_frames": [
+        311,
+        337
+      ],
+      "mapped_source_frames": [
+        620,
+        672
+      ],
+      "mapped_source_pts": [
+        158720,
+        172032
+      ],
+      "full_original_beat_source_frames": [
+        619,
+        672
+      ],
+      "roles": [
+        "father",
+        "lead",
+        "mother"
+      ],
+      "source_visual_intent": "Source close oblique overhead table, Dad broad front body and bent head, Mom context right behind. Hand/knife/gift top visible before reaction.",
+      "candidate_world_camera_position": [
+        -1.1,
+        -5.5,
+        5.4
+      ],
+      "candidate_world_aim": [
+        -0.85,
+        -1.5,
+        2.6
+      ],
+      "candidate_lens_mm": 32,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    },
+    {
+      "camera": "S02_CAM04_knife_snap",
+      "ordinals": [
+        337,
+        353
+      ],
+      "native_frames": [
+        338,
+        354
+      ],
+      "mapped_source_frames": [
+        674,
+        706
+      ],
+      "mapped_source_pts": [
+        172544,
+        180736
+      ],
+      "full_original_beat_source_frames": [
+        673,
+        707
+      ],
+      "roles": [
+        "father",
+        "lead",
+        "mother"
+      ],
+      "source_visual_intent": "Source medium frontal reaction; blade separate n338 airborne n343, falls and persists on bare left wood. Dad hand retains handle, lead shock.",
+      "candidate_world_camera_position": [
+        0.0,
+        -6.1,
+        5.2
+      ],
+      "candidate_world_aim": [
+        -0.8,
+        -1.15,
+        2.25
+      ],
+      "candidate_lens_mm": 26,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    },
+    {
+      "camera": "S02_CAM05_hammer_raise",
+      "ordinals": [
+        354,
+        374
+      ],
+      "native_frames": [
+        355,
+        375
+      ],
+      "mapped_source_frames": [
+        708,
+        748
+      ],
+      "mapped_source_pts": [
+        181248,
+        191488
+      ],
+      "full_original_beat_source_frames": [
+        708,
+        749
+      ],
+      "roles": [
+        "father",
+        "lead",
+        "mother"
+      ],
+      "source_visual_intent": "Source wider to contain right hand/hammer overhead n364 then strike n374; gift fixed on table, blade/ribbon floor continuity.",
+      "candidate_world_camera_position": [
+        0.2,
+        -6.5,
+        5.65
+      ],
+      "candidate_world_aim": [
+        -0.9,
+        -1.15,
+        2.95
+      ],
+      "candidate_lens_mm": 25,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    },
+    {
+      "camera": "S02_CAM06_hammer_bent",
+      "ordinals": [
+        375,
+        391
+      ],
+      "native_frames": [
+        376,
+        392
+      ],
+      "mapped_source_frames": [
+        750,
+        782
+      ],
+      "mapped_source_pts": [
+        192000,
+        200192
+      ],
+      "full_original_beat_source_frames": [
+        750,
+        783
+      ],
+      "roles": [
+        "father",
+        "lead",
+        "mother"
+      ],
+      "source_visual_intent": "Source tighter oblique Dad and lead reaction, hammer handle bends not box; actual hand/striking tool silhouette.",
+      "candidate_world_camera_position": [
+        -0.2,
+        -5.5,
+        4.7
+      ],
+      "candidate_world_aim": [
+        -0.8,
+        -1.5,
+        2.75
+      ],
+      "candidate_lens_mm": 31,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    },
+    {
+      "camera": "S02_CAM07_drop_floor",
+      "ordinals": [
+        392,
+        432
+      ],
+      "native_frames": [
+        393,
+        433
+      ],
+      "mapped_source_frames": [
+        784,
+        864
+      ],
+      "mapped_source_pts": [
+        200704,
+        221184
+      ],
+      "full_original_beat_source_frames": [
+        784,
+        864
+      ],
+      "roles": [
+        "father",
+        "lead",
+        "mother"
+      ],
+      "source_visual_intent": "Source Dad holds gift off table n402–406, release ~408, falling n410, actual floor break by n414, intact gift in ring/hole; camera follow downward and preserve table beside impact.",
+      "candidate_world_camera_position": [
+        -0.1,
+        -6.3,
+        5.8
+      ],
+      "candidate_world_aim": [
+        -1.4,
+        -1.9,
+        2.65
+      ],
+      "candidate_lens_mm": 25,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    },
+    {
+      "camera": "S02_CAM08_brother_attempt",
+      "ordinals": [
+        433,
+        465
+      ],
+      "native_frames": [
+        434,
+        466
+      ],
+      "mapped_source_frames": [
+        866,
+        930
+      ],
+      "mapped_source_pts": [
+        221696,
+        238080
+      ],
+      "full_original_beat_source_frames": [
+        865,
+        930
+      ],
+      "roles": [
+        "younger",
+        "lead",
+        "father",
+        "mother"
+      ],
+      "source_visual_intent": "Source low front younger center foreground, Mom left, Dad center back, lead right; child lifts same object out of hole n442, eats attempt, colored pieces fly n458–465; actual hole remains.",
+      "candidate_world_camera_position": [
+        0.0,
+        -5.4,
+        3.6
+      ],
+      "candidate_world_aim": [
+        -1.2,
+        -1.9,
+        1.85
+      ],
+      "candidate_lens_mm": 28,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    },
+    {
+      "camera": "S02_CAM09_rock_aside",
+      "ordinals": [
+        466,
+        487
+      ],
+      "native_frames": [
+        467,
+        488
+      ],
+      "mapped_source_frames": [
+        932,
+        974
+      ],
+      "mapped_source_pts": [
+        238592,
+        249344
+      ],
+      "full_original_beat_source_frames": [
+        931,
+        975
+      ],
+      "roles": [
+        "younger",
+        "lead",
+        "father",
+        "mother"
+      ],
+      "source_visual_intent": "Source distinct cut to child kneeling on green rug, gray rock held to mouth n476, smiling; Dad left behind and older lead right/partial. Separate small rock, not gift chip; current source themed tree behind.",
+      "candidate_world_camera_position": [
+        0.2,
+        -4.4,
+        2.9
+      ],
+      "candidate_world_aim": [
+        0.0,
+        0.7,
+        1.75
+      ],
+      "candidate_lens_mm": 31,
+      "status": "initial native source-backed candidate; actual projection and later visual review required"
+    }
+  ],
+  "source_prop_timing": {
+    "wrap_removal": [
+      293,
+      301
+    ],
+    "knife_pressure": [
+      310,
+      336
+    ],
+    "knife_snap_first_separated": 338,
+    "blade_airborne_at": 343,
+    "blade_on_floor_by": 364,
+    "hammer_raise": [
+      354,
+      364
+    ],
+    "hammer_impact": 374,
+    "hammer_bent": [
+      375,
+      391
+    ],
+    "gift_held_off_table": [
+      402,
+      406
+    ],
+    "gift_release_target": 408,
+    "gift_airborne_at": 410,
+    "actual_floor_break_by": 414,
+    "child_lift_visible_by": 442,
+    "spit_colored_pieces": [
+      458,
+      465
+    ],
+    "rock_to_mouth": 476
+  },
+  "asset_strategy": "Approved current room/sofa/rug/tree/hero parcel actual same. Current approved scene inventory checked: no low coffee table/knife/hammer/floor hole/rock asset. Source shapes are simple fitted tabletop furniture and specialized stylized prop gags, author separate true 3D source-specific props from current materials. No old rejected scene/set/camera/motion reused; query existing source asset library if exact compatible props available prior to full admission.",
+  "motion_catalog_scope": "Known pinned Roblox R6 motion catalog 030/031/051 walk ordinary locomotion, 025/026 run, 010–014 idle. S02 key motion specialized seated/carry/knife/hammer/drop/contact/spit and source actual pose, no verified matching stock or off-platform rights for Creator Store clip. Author exact world-grounded native poses with actual prop contacts. Source child rock kneel and Dad short weight shifts require native contact not generic walk substitution.",
+  "status": "SOURCE_BLOCKING_PREPARED; actual native blocking, genuine selector application, exact new scoped per-scene identity/stock guard and full QA pending; not source/video visual approval."
+}

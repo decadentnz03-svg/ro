@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "scene": "S02",
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "segments": [
+    {
+      "range": [
+        271,
+        292
+      ],
+      "source_ordinals": [
+        542,
+        584
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Dad left foreground leans toward same gift on low bare wood table; lead behind center-right, younger right partial; Mother behind Dad. Source near frontal medium-wide, table long axis horizontal; modest push.",
+      "location_id": "family-house",
+      "reason": "scene_start",
+      "reason_detail": "Dad left foreground leans toward same gift on low bare wood table; lead behind center-right, younger right partial; Mother behind Dad. Source near frontal medium-wide, table long axis horizontal; modest push.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Source interior visible actual family geography, foreground table/parcel or floor hole, middle cast, background actual room, no source pixel trace.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "start",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    },
+    {
+      "range": [
+        293,
+        309
+      ],
+      "source_ordinals": [
+        586,
+        618
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Source small cut/reframe wider side table, ribbon comes off between Dad and lead; white puffs reserved FX later.",
+      "location_id": "family-house",
+      "reason": "reveal",
+      "reason_detail": "Source small cut/reframe wider side table, ribbon comes off between Dad and lead; white puffs reserved FX later.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Source interior visible actual family geography, foreground table/parcel or floor hole, middle cast, background actual room, no source pixel trace.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    },
+    {
+      "range": [
+        310,
+        336
+      ],
+      "source_ordinals": [
+        620,
+        672
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Source close oblique overhead table, Dad broad front body and bent head, Mom context right behind. Hand/knife/gift top visible before reaction.",
+      "location_id": "family-house",
+      "reason": "action_follow",
+      "reason_detail": "Source close oblique overhead table, Dad broad front body and bent head, Mom context right behind. Hand/knife/gift top visible before reaction.",
+      "depth_context": "closeup",
+      "minimum_distinct_art_hits": 1,
+      "depth_reason": "Source kitchen-table family action, actual near tool/gift/hand and floor/table/room context; close source frame intentionally prioritizes foreground actor and intact hero.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    },
+    {
+      "range": [
+        337,
+        353
+      ],
+      "source_ordinals": [
+        674,
+        706
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Source medium frontal reaction; blade separate n338 airborne n343, falls and persists on bare left wood. Dad hand retains handle, lead shock.",
+      "location_id": "family-house",
+      "reason": "reaction",
+      "reason_detail": "Source medium frontal reaction; blade separate n338 airborne n343, falls and persists on bare left wood. Dad hand retains handle, lead shock.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Source interior visible actual family geography, foreground table/parcel or floor hole, middle cast, background actual room, no source pixel trace.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    },
+    {
+      "range": [
+        354,
+        374
+      ],
+      "source_ordinals": [
+        708,
+        748
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Source wider to contain right hand/hammer overhead n364 then strike n374; gift fixed on table, blade/ribbon floor continuity.",
+      "location_id": "family-house",
+      "reason": "action_follow",
+      "reason_detail": "Source wider to contain right hand/hammer overhead n364 then strike n374; gift fixed on table, blade/ribbon floor continuity.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Source interior visible actual family geography, foreground table/parcel or floor hole, middle cast, background actual room, no source pixel trace.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    },
+    {
+      "range": [
+        375,
+        391
+      ],
+      "source_ordinals": [
+        750,
+        782
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Source tighter oblique Dad and lead reaction, hammer handle bends not box; actual hand/striking tool silhouette.",
+      "location_id": "family-house",
+      "reason": "reveal",
+      "reason_detail": "Source tighter oblique Dad and lead reaction, hammer handle bends not box; actual hand/striking tool silhouette.",
+      "depth_context": "closeup",
+      "minimum_distinct_art_hits": 1,
+      "depth_reason": "Source kitchen-table family action, actual near tool/gift/hand and floor/table/room context; close source frame intentionally prioritizes foreground actor and intact hero.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    },
+    {
+      "range": [
+        392,
+        432
+      ],
+      "source_ordinals": [
+        784,
+        864
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Source Dad holds gift off table n402–406, release ~408, falling n410, actual floor break by n414, intact gift in ring/hole; camera follow downward and preserve table beside impact.",
+      "location_id": "family-house",
+      "reason": "action_follow",
+      "reason_detail": "Source Dad holds gift off table n402–406, release ~408, falling n410, actual floor break by n414, intact gift in ring/hole; camera follow downward and preserve table beside impact.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Source interior visible actual family geography, foreground table/parcel or floor hole, middle cast, background actual room, no source pixel trace.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    },
+    {
+      "range": [
+        433,
+        465
+      ],
+      "source_ordinals": [
+        866,
+        930
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Source low front younger center foreground, Mom left, Dad center back, lead right; child lifts same object out of hole n442, eats attempt, colored pieces fly n458–465; actual hole remains.",
+      "location_id": "family-house",
+      "reason": "reaction",
+      "reason_detail": "Source low front younger center foreground, Mom left, Dad center back, lead right; child lifts same object out of hole n442, eats attempt, colored pieces fly n458–465; actual hole remains.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Source interior visible actual family geography, foreground table/parcel or floor hole, middle cast, background actual room, no source pixel trace.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    },
+    {
+      "range": [
+        466,
+        487
+      ],
+      "source_ordinals": [
+        932,
+        974
+      ],
+      "source_evidence": {
+        "path": "S02-source-blocking-plan.json",
+        "sha256": "5206f886aeab01b81fa266dfa3253a53b9a0f1f1ef7b431fe476839e270492f9"
+      },
+      "camera_intent": "Source distinct cut to child kneeling on green rug, gray rock held to mouth n476, smiling; Dad left behind and older lead right/partial. Separate small rock, not gift chip; current source themed tree behind.",
+      "location_id": "family-house",
+      "reason": "punchline",
+      "reason_detail": "Source distinct cut to child kneeling on green rug, gray rock held to mouth n476, smiling; Dad left behind and older lead right/partial. Separate small rock, not gift chip; current source themed tree behind.",
+      "depth_context": "closeup",
+      "minimum_distinct_art_hits": 1,
+      "depth_reason": "Source kitchen-table family action, actual near tool/gift/hand and floor/table/room context; close source frame intentionally prioritizes foreground actor and intact hero.",
+      "depth_layers": "table or floor/hero nearest, actors and physical sofa, room walls and furniture behind.",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.07,
+        "max_turn_degrees": 2.5,
+        "basis": "Source-backed authored .10 BU per-shot push, same source exact cut boundaries, shot7 motivated .42 elevation tilt downward and .16 shot8 push; bounds from native author path, actual full stock re-evaluation mandatory."
+      },
+      "view_reuse_reason": "Source returns to near similar table/cake view only for changing action knife/hammer/transfer; actual camera cut and zoom follow source.",
+      "set_reuse_reason": "This is the same exact family living-room continuous source year; set reused as same location, not relabeled extra scene."
+    }
+  ]
+}

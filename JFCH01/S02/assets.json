@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "assets": {
+    "house-geometry": {
+      "category": "architecture",
+      "method": "self_build",
+      "provenance": "Actual source R3/R5 self-built room architecture and R17 real front wall/crown/base trim with camera-safe cutaway shown only source reverse room cuts. Exact existing cameras/actors/props unchanged; no prebuilt map or copied images.",
+      "fit_note": "Source warm cream living-room reverse background, actual closed structure; R17 measured all 52 reverse frames 121 rays/frame old void442→0; all near subject visibility exact. Source cutaway opened only for off-room front camera; same native room with actual floor/ceiling/side walls. R17B moved only new wall/crown/base .36 BU within same actual floor after raw stock near-plane candidates on hidden wall; exact all271 raw near retest zero, actual visible reverse closure still no void. R17C three actual cutaway mesh flags render+viewport synchronized by existing source cuts, exact raw stock all ten original depth criteria and 271 near tests pass; no source geometry edit or validator waiver."
+    },
+    "snow-exterior": {
+      "category": "environment",
+      "method": "self_build",
+      "provenance": "Actual new R3 authored terrain, garden path, own detached house and snow conifers. R5 source witness correction in native; R6 non-photoreal game palette. No new environment refinement after owner character-first rule.",
+      "fit_note": "Separate neighboring exterior with fixed path support and clear actors, preserves loop from neighbor to Oma. R17 existing slate path own cool gray material, exact geometry/feet unchanged. Existing source sky kept; no new cloud, source snow particles handled V1.2 after base."
+    },
+    "living-sofa": {
+      "category": "furniture",
+      "method": "self_build",
+      "provenance": "Actual new R3 primitive upholstered sofa mesh set, own construction. R5 source witness correction in native; R6 non-photoreal game palette. No new environment refinement after owner character-first rule.",
+      "fit_note": "Width & depth scaled to original native R6 household scene, no environment relabel."
+    },
+    "christmas-decoration": {
+      "category": "other",
+      "method": "self_build",
+      "provenance": "R3 seasonal tree, glass balls and small canvas built as scoped simple geometry. R5 source witness correction in native; R6 non-photoreal game palette. No new environment refinement after owner character-first rule.",
+      "fit_note": "Household seasonal visual clue Christmas; no unrelated asset hunt needed."
+    },
+    "hero-wrapped-present": {
+      "category": "other",
+      "method": "self_build",
+      "provenance": "Actual original R3 rigid parcel/ribbons/bow. R17 original procedural dot layout retained, brown paper alternating red and green dots and red ribbon/bow source-derived; no source pixels copied, all physical geometry/anchor/contact unchanged.",
+      "fit_note": "Same exact rigid gift geometry/anchor held throughout; original stylized color wrap motif, no source pixels copied. Actual expression/ownership review and stock gate pending."
+    },
+    "S02-table": {
+      "category": "furniture",
+      "method": "self_build",
+      "provenance": "Actual native low coffee table authored primitive wood top and legs for source existing family room, same source setup; no ready-set or external texture.",
+      "fit_note": "Correct source rigid top/legs at 1.77 BU supporting the intact cake, art never changes source hero scale."
+    },
+    "S02-knife": {
+      "category": "specialized_small",
+      "method": "self_build",
+      "provenance": "Actual stylized kitchen-tool handle and separate cartoon blade native, used only as fictional comic pressure/snapping prop.",
+      "fit_note": "Source separate visibly broken blade persists on actual floor, same intact cake, not a real functioning weapon design.",
+      "search_attempts": [
+        {
+          "query": "GitHub connected search query knife, repository 18032010thanh-stack/jaxstory top5",
+          "outcome": "Actual default-branch indexed connector search returned zero results. This does not rule out non-indexed branch assets."
+        }
+      ],
+      "fallback_reason": "No verified compatible authorized native prop located by targeted repo search; source cartoon independently separated snapping prop is simple original native geometry and no external licensing or rig import required."
+    },
+    "S02-hammer": {
+      "category": "specialized_small",
+      "method": "self_build",
+      "provenance": "Actual stylized cartoon hammer native with separate bent-handle animation for source gag.",
+      "fit_note": "Separate actual prop, source strike and bend timing; unchanged cake body.",
+      "search_attempts": [
+        {
+          "query": "GitHub connected search query hammer, repository 18032010thanh-stack/jaxstory top5",
+          "outcome": "Actual default-branch indexed connector search returned zero results. This does not rule out non-indexed branch assets."
+        }
+      ],
+      "fallback_reason": "No verified compatible authorized articulated stylized native prop located; simple original cartoon geometry preserves source bend without importing another scene or unknown rights."
+    },
+    "S02-floor-damage": {
+      "category": "architecture",
+      "method": "self_build",
+      "provenance": "Actual existing source wooden floor geometry retained preimpact; specific true Boolean plank cavity and separate loose plank mesh bits appear at source n414.",
+      "fit_note": "Source impact floor hole actual geometry, not texture or guessed collapse; intact gift remains."
+    },
+    "S02-comic-bits": {
+      "category": "other",
+      "method": "self_build",
+      "provenance": "Actual separate simple red-green geometry for source child spit gag.",
+      "fit_note": "Source n458–465 visible emitted color pieces, nonphysical FX placeholder; no damage to hero block."
+    },
+    "S02-rock-snack": {
+      "category": "other",
+      "method": "self_build",
+      "provenance": "Actual independent stylized gray pebble and low dish original native, separate source comic aside.",
+      "fit_note": "Source distinct gray stone, never claimed broken gift fragment."
+    }
+  }
+}
