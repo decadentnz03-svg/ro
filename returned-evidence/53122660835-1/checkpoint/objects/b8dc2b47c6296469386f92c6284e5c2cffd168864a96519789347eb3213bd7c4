@@ -1,0 +1,21 @@
+{
+  "first": 38,
+  "frames": {
+    "38": {
+      "bytes": 1789848,
+      "decoded_rgb_sha256": "068100c0d31bce1b6ed2c6421f8448e2cedf2d8d449bb89fdcf1254558d627e7",
+      "file": "render_00000038.png",
+      "file_sha256": "89754b518b3184326bcd885b6f637b8456deffa399b679b065f31184d1f9072a",
+      "height": 1920,
+      "width": 1080
+    }
+  },
+  "kind": "raw",
+  "last": 38,
+  "lock_sha256": "4f012d7e11e44c95119766bd8c74256094d73dbc9731d87c2e69ba5e2e6be42c",
+  "missing_at_record": [],
+  "pattern": "render_(?P<frame>\\d{8})\\.png",
+  "recorded_count": 1,
+  "schema": 1,
+  "scope": "file/decode integrity only, not source motion or physical/visual QA"
+}
