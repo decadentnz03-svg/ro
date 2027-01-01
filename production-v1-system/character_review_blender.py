@@ -181,8 +181,7 @@ def main():
  a=sys.argv[sys.argv.index('--')+1:];P=Path(a[0]);out=Path(a[1]);admit=Path(a[2]);plan=json.loads((P/'character-review-plan.json').read_text());approval=json.loads(admit.read_text());source=bpy.context.scene
  assert os.environ.get('GITHUB_ACTIONS')=='true' and os.environ.get('RUNNER_ENVIRONMENT')=='github-hosted'
  assert os.environ.get('GITHUB_REPOSITORY')==plan['repository'] and os.environ.get('GITHUB_REF')==plan['branch'] and os.environ.get('GITHUB_RUN_ID','').isdigit()
- assert not plan['positions'] and len(plan['portraits'])==4 and plan['selection_scope']=='producer_authored_existing_four_NEUTRAL_DONORS_only'
- assert plan['source_comparison_pose']=='NEUTRAL_DONOR_NOT_SOURCE_SCENE_POSE'
+ assert not plan['positions'] and len(plan['portraits'])==6 and len({r['actor']for r in plan['portraits']})==2 and plan['selection_scope']=='producer_authored_current_native_supplemental_angles_only'
  assert plan['purpose']=='character_review_only_no_scene_lock' and approval['status']=='REVIEW_ONLY_ADMITTED_NO_PRODUCTION_LOCK'
  assert sha(Path(bpy.data.filepath))==plan['native_sha256']==approval['native_sha256'] and sha(P/'character-review-plan.json')==approval['plan_sha256']
  spec=json.loads((P/'spec.json').read_text());inv=json.loads((P/spec['inventory']).read_text())
@@ -216,7 +215,7 @@ def main():
     cam=source.camera;metadata={'native_active_camera':cam.name,'camera_world':list(cam.matrix_world.translation),'lens':cam.data.lens,'exact_source_native_scene_camera_and_all_actors_unchanged':True}
     raise AssertionError('Owner authored-individual only: no source group image')
     d=activate(source,f);assert pose_digest(names,d)==rawpose and source.camera==expected
-   rr={'kind':kind,'row':row,'source_sha256':plan['source_sha256'],'native_sha256':plan['native_sha256'],'source_actual_native_frame1':f,'source_native_pose_sha256':rawpose,'native_original_scene_camera':original,'real_render_sha256':sha(file),'bytes':file.stat().st_size,'size':[540,960],'file':str(file.relative_to(out)),'camera_evidence':metadata,'render_lifecycle_evidence':events,'scope':'Actual existing neutral donor diagnostic only; source reference role matched, no source-scene pose/costume claim, not scene advance or approval.'}
+   rr={'kind':kind,'row':row,'source_sha256':plan['source_sha256'],'native_sha256':plan['native_sha256'],'source_actual_native_frame1':f,'source_native_pose_sha256':rawpose,'native_original_scene_camera':original,'real_render_sha256':sha(file),'bytes':file.stat().st_size,'size':[540,960],'file':str(file.relative_to(out)),'camera_evidence':metadata,'render_lifecycle_evidence':events,'scope':'Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval.'}
    receipts.append(rr);(out/'partial-review-receipt.json').write_text(json.dumps({'rows':receipts},indent=2)+'\n');print('Actual review PNG',row['id'],rr['real_render_sha256'],flush=True)
  assert sha(Path(bpy.data.filepath))==plan['native_sha256'] and {o.name for o in source.objects}==source_objects and marker_signature(source)==base_markers
  (out/'actual-character-review-render-receipt.json').write_text(json.dumps({'schema':1,'scope':'Actual GHA review-only isolated actor focus and original scene position renders. No V1.1 stock chunk or appearance/scene approval.','repository':os.environ['GITHUB_REPOSITORY'],'branch':os.environ['GITHUB_REF'],'commit':os.environ['GITHUB_SHA'],'run_id':int(os.environ['GITHUB_RUN_ID']),'run_attempt':int(os.environ['GITHUB_RUN_ATTEMPT']),'job_key':os.environ['GITHUB_JOB'],'runner_name':os.environ['RUNNER_NAME'],'native_sha256':plan['native_sha256'],'plan_sha256':approval['plan_sha256'],'rows':receipts},indent=2)+'\n')

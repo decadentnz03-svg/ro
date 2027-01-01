@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "purpose": "character_review_only_no_scene_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep02-neutral-donors",
+  "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+  "source_clock_sha256": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032",
+  "native_sha256": "f9c59654b13eb342f8663b0954be8051eca6aa17b283089eb6ab7e16ba22279e",
+  "donor_snapshot_sha256": "5535c96ec000810b020238ecc0dc0adeec93d796ac11b791009f1e00efb72835",
+  "selection_scope": "producer_authored_existing_four_NEUTRAL_DONORS_only",
+  "source_comparison_pose": "NEUTRAL_DONOR_NOT_SOURCE_SCENE_POSE",
+  "reference_sky01_native_sha256": "5f4b34b14843e018b995c53fc1d82e695731afb883611746d1eb9e21a1a81b90",
+  "reference_sky01_actual_stock_sha256": "a2b18afbf740ed2b61afef1e641f5b22e2cd6512e739da683138f11cb6b369cd",
+  "review_live_external_dependencies": [],
+  "positions": [],
+  "portraits": [
+    {
+      "id": "EP02_neutral_fam-grandmother",
+      "actor": "fam.grandmother",
+      "role": "fam.grandmother",
+      "source_role_id": "source/fam.grandmother",
+      "output_ordinal": 0,
+      "actual_native_frame1": 1,
+      "source_reference_output_ordinal": 214,
+      "source_ordinal": 428,
+      "source_pts": 109568,
+      "time_base": "1/15360",
+      "yaw_deg": 0,
+      "expected_misc_index": 17,
+      "expected_misc_packed_sha256": "32afb63f32e8e9dcbac2f05679c7c815bb45ea4c3c1212564bd7aaa87e381f11",
+      "role_intent": "Existing neutral donor base only; source reference role/character look comparison, not same source pose/costume. Unfinished."
+    },
+    {
+      "id": "EP02_neutral_purple-blond-leader",
+      "actor": "purple.blond-leader",
+      "role": "purple.blond-leader",
+      "source_role_id": "source/purple.blond-leader",
+      "output_ordinal": 0,
+      "actual_native_frame1": 1,
+      "source_reference_output_ordinal": 675,
+      "source_ordinal": 1350,
+      "source_pts": 345600,
+      "time_base": "1/15360",
+      "yaw_deg": 0,
+      "expected_misc_index": 122,
+      "expected_misc_packed_sha256": "6dcda5fad969fd55825a0d384b71f59269d6a96b88b7511ee46e81f6e99f5b55",
+      "role_intent": "Existing neutral donor base only; source reference role/character look comparison, not same source pose/costume. Unfinished."
+    },
+    {
+      "id": "EP02_neutral_purple-short-dark",
+      "actor": "purple.short-dark",
+      "role": "purple.short-dark",
+      "source_role_id": "source/purple.short-dark",
+      "output_ordinal": 0,
+      "actual_native_frame1": 1,
+      "source_reference_output_ordinal": 592,
+      "source_ordinal": 1184,
+      "source_pts": 303104,
+      "time_base": "1/15360",
+      "yaw_deg": 65,
+      "expected_misc_index": 102,
+      "expected_misc_packed_sha256": "4e7fe766652547be931a5b2af7cdf67dc46889b0df355c631618d7317c2c4259",
+      "role_intent": "Existing neutral donor base only; source reference role/character look comparison, not same source pose/costume. Unfinished."
+    },
+    {
+      "id": "EP02_neutral_purple-long-brown",
+      "actor": "purple.long-brown",
+      "role": "purple.long-brown",
+      "source_role_id": "source/purple.long-brown",
+      "output_ordinal": 0,
+      "actual_native_frame1": 1,
+      "source_reference_output_ordinal": 512,
+      "source_ordinal": 1024,
+      "source_pts": 262144,
+      "time_base": "1/15360",
+      "yaw_deg": -20,
+      "expected_misc_index": 24,
+      "expected_misc_packed_sha256": "f50fd11e05e16252029c0ab46d3f83a9f67f6d8a868b90bfbbd7e6d715172aad",
+      "role_intent": "Existing neutral donor base only; source reference role/character look comparison, not same source pose/costume. Unfinished."
+    }
+  ],
+  "exact_authored_role_face_states": {
+    "fam.grandmother": {
+      "head_object": "Sky02 fam.grandmother BlondWhite | Head",
+      "states": [
+        {
+          "misc_index": 17,
+          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0017.png",
+          "source_png_sha256": "7ad1b9d150e6eb8f75d4d19d4fc61fc017c72827445c85bbe7e96efb97cb0b02",
+          "packed_image_name": "fam.grandmother genuine Misc 17 alpha matte",
+          "packed_bytes_sha256": "32afb63f32e8e9dcbac2f05679c7c815bb45ea4c3c1212564bd7aaa87e381f11",
+          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
+        }
+      ],
+      "selectors": []
+    },
+    "purple.blond-leader": {
+      "head_object": "Sky02 purple.blond-leader BlondWhite | Head",
+      "states": [
+        {
+          "misc_index": 122,
+          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0122.png",
+          "source_png_sha256": "c6bfb4887b8f82f48b242fdfa8b5d237b97003d7e6a48165042bc6ed1dd889c2",
+          "packed_image_name": "purple.blond-leader genuine Misc 122 alpha matte",
+          "packed_bytes_sha256": "6dcda5fad969fd55825a0d384b71f59269d6a96b88b7511ee46e81f6e99f5b55",
+          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
+        }
+      ],
+      "selectors": []
+    },
+    "purple.short-dark": {
+      "head_object": "Sky02 purple.short-dark SkyBlue | Head",
+      "states": [
+        {
+          "misc_index": 102,
+          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0102.png",
+          "source_png_sha256": "589580ef67fc9f6850b37e442e2b1ec2f3f2cc17d9362d5986d93f726f611d6b",
+          "packed_image_name": "purple.short-dark genuine Misc 102 alpha matte",
+          "packed_bytes_sha256": "4e7fe766652547be931a5b2af7cdf67dc46889b0df355c631618d7317c2c4259",
+          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
+        }
+      ],
+      "selectors": []
+    },
+    "purple.long-brown": {
+      "head_object": "Sky02 purple.long-brown Brunette | Head",
+      "states": [
+        {
+          "misc_index": 24,
+          "archive_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0024.png",
+          "source_png_sha256": "2846c82eb97b1f7c9fddf114e8bde4b1db530fcc5e1f2e8111677099a56e3d15",
+          "packed_image_name": "purple.long-brown genuine Misc 24 alpha matte",
+          "packed_bytes_sha256": "f50fd11e05e16252029c0ab46d3f83a9f67f6d8a868b90bfbbd7e6d715172aad",
+          "provenance": "Exact immutable archive member alpha composite over unchanged present role skin diffuse; same scoped 384x384 native texture recipe as independently verified canonical Mom selector; no redrawn graphics."
+        }
+      ],
+      "selectors": []
+    }
+  },
+  "state": "Existing four author-built neutral role donors only. True R6 source body, original hair/basic costume/accessories authored, genuine Misc face. No later scene advancement, no costume lock, no V1.1 approval.",
+  "tool_sha256": {
+    "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8",
+    "character_review_admission.py": "69ceb0d891ec85ec8616a9075b71f3bfec02c8b14b02abe680531e4f0c55d117",
+    "character_review_blender.py": "5f63b19a39bec3fa630104d3e258716ef7f187cbc42f836d2c0fc2f6954e3b8d",
+    "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
+    "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
+    "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
+    "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+    "style_guard.py": "a590fbcacb3b53a070fce64707ce603281d5a8060e5b9082df9ed10527555d21",
+    "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
+  }
+}

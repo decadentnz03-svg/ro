@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "workflow": "stylized_stages",
+  "stage": "V1.1",
+  "episode": "JFCH02",
+  "scene": "neutral_donor_gallery_not_scene",
+  "attempt": "C07M2-four-neutral-authored-donors",
+  "backend": "github-actions-ubuntu-cpu-cycles",
+  "native_blend": "native.blend",
+  "inventory": "inventory.json",
+  "dependencies": [
+    "C07M2-genuine-Misc-donor-evidence.json",
+    "actual-four-focus-data-proof.json",
+    "canonical-donor-evidence.json",
+    "episode-contract.json",
+    "extract-proof.json",
+    "future-four-body-proof.json",
+    "inventory.json",
+    "locked-story-draft.json",
+    "redhead-outfit-witness.json",
+    "sky01-cues.de-CH.json",
+    "source-roles-evidence.json",
+    "source-sky01-active-stock.json",
+    "source-sky01-inventory.json",
+    "source-sky01-spec.json",
+    "sprechertext.de-CH.txt",
+    "upstream-13-donors.json",
+    "character-review-plan.json"
+  ],
+  "output_ordinals": [
+    0,
+    0
+  ],
+  "blender_first_frame": 1,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "engine": "CYCLES",
+  "audience_locale": "de-CH",
+  "execution_policy": "github_actions_only",
+  "source_clock": "source-clock.json",
+  "style_contract": "episode-contract.json",
+  "donor_snapshot": "upstream-13-donors.json",
+  "source_reference_policy": "existing_neutral_donor_not_a_production_scene"
+}
