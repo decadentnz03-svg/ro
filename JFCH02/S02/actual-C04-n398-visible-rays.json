@@ -1,0 +1,209 @@
+{
+  "scope": "Actual native current n398 camera, render-enabled mesh BVH first hit sampling (not pixels/render). No original source pixels in result.",
+  "native_sha256": "f4603827b4dd053c692eea1bbb44945dd8c3891cdff4e4e64524faa776305517",
+  "n": 398,
+  "source_f": 796,
+  "camera": "S02 actual source camera 398",
+  "rows": [
+    {
+      "name": "R6 | Head",
+      "bbox_ndc": [
+        0.42982253432273865,
+        0.570177435874939,
+        0.6324975490570068,
+        0.714389979839325
+      ],
+      "visible_samples": 259,
+      "first_hit_owner_counts": {
+        "DAD_TANK": 259
+      }
+    },
+    {
+      "name": "Dad \u00b7 S02 existing genuine Misc5-1 face surface",
+      "bbox_ndc": [
+        0.4317338466644287,
+        0.5688093304634094,
+        0.6322986483573914,
+        0.7138747572898865
+      ],
+      "visible_samples": 163,
+      "first_hit_owner_counts": {
+        "DAD_TANK": 163
+      }
+    },
+    {
+      "name": "Torso | sculpt",
+      "bbox_ndc": [
+        0.30787116289138794,
+        0.6921278834342957,
+        0.43284404277801514,
+        0.6622353792190552
+      ],
+      "visible_samples": 181,
+      "first_hit_owner_counts": {
+        "DAD_TANK": 181
+      }
+    },
+    {
+      "name": "Sky02 blue.blond BlondWhite | Head",
+      "bbox_ndc": [
+        0.07460664957761765,
+        0.16437874734401703,
+        0.4945615530014038,
+        0.5471720695495605
+      ],
+      "visible_samples": 257,
+      "first_hit_owner_counts": {
+        "blue.blond": 257
+      }
+    },
+    {
+      "name": "Sky02 blue.long-dark Brunette | Head",
+      "bbox_ndc": [
+        0.8363530039787292,
+        0.9240046143531799,
+        0.4910952150821686,
+        0.5425304174423218
+      ],
+      "visible_samples": 259,
+      "first_hit_owner_counts": {
+        "blue.long-dark": 259
+      }
+    },
+    {
+      "name": "bed.blue.break.mattress.right",
+      "bbox_ndc": [
+        0.49274662137031555,
+        0.6941548585891724,
+        0.3535970151424408,
+        0.45458993315696716
+      ],
+      "visible_samples": 19,
+      "first_hit_owner_counts": {
+        "bed.blue.frame": 3,
+        "bed.blue.break.blanket.right": 1,
+        "DAD_TANK": 11,
+        "bed.blue.break.mattress.right": 3,
+        "bed.blue.break.headboard.jagged-stumps": 1
+      }
+    },
+    {
+      "name": "bed.blue.break.mattress.left",
+      "bbox_ndc": [
+        0.29043906927108765,
+        0.49285560846328735,
+        0.35180097818374634,
+        0.45353788137435913
+      ],
+      "visible_samples": 20,
+      "first_hit_owner_counts": {
+        "bed.blue.frame": 3,
+        "DAD_TANK": 14,
+        "bed.blue.break.blanket.left": 1,
+        "bed.blue.break.mattress.left": 1,
+        "bed.blue.break.headboard.jagged-stumps": 1
+      }
+    },
+    {
+      "name": "bed.blue.break.blanket.right",
+      "bbox_ndc": [
+        0.5069299340248108,
+        0.6950269937515259,
+        0.3794941306114197,
+        0.4506094753742218
+      ],
+      "visible_samples": 18,
+      "first_hit_owner_counts": {
+        "bed.blue.break.mattress.right": 3,
+        "bed.blue.break.blanket.right": 4,
+        "DAD_TANK": 11
+      }
+    },
+    {
+      "name": "bed.blue.break.blanket.left",
+      "bbox_ndc": [
+        0.2895975410938263,
+        0.47966262698173523,
+        0.3778166174888611,
+        0.44950026273727417
+      ],
+      "visible_samples": 18,
+      "first_hit_owner_counts": {
+        "DAD_TANK": 16,
+        "bed.blue.break.blanket.left": 2
+      }
+    },
+    {
+      "name": "bed.blue.break.headboard.jagged-stumps",
+      "bbox_ndc": [
+        0.32980796694755554,
+        0.670292317867279,
+        0.40633171796798706,
+        0.49802157282829285
+      ],
+      "visible_samples": 26,
+      "first_hit_owner_counts": {
+        "bed.blue.break.blanket.left": 2,
+        "bed.blue.break.blanket.right": 2,
+        "DAD_TANK": 19,
+        "bed.blue.break.headboard.jagged-stumps": 1,
+        "bed.blue.break.wood-fragment.on-left-top": 2
+      }
+    },
+    {
+      "name": "bed.blue.break.wood-fragment.on-right-top",
+      "bbox_ndc": [
+        0.5568487048149109,
+        0.6266388893127441,
+        0.4438930153846741,
+        0.46918171644210815
+      ],
+      "visible_samples": 16,
+      "first_hit_owner_counts": {
+        "DAD_TANK": 15,
+        "bed.blue.break.wood-fragment.on-right-top": 1
+      }
+    },
+    {
+      "name": "bed.blue.break.wood-fragment.on-left-top",
+      "bbox_ndc": [
+        0.3577961027622223,
+        0.4405044913291931,
+        0.45210355520248413,
+        0.4665909707546234
+      ],
+      "visible_samples": 16,
+      "first_hit_owner_counts": {
+        "bed.blue.break.wood-fragment.on-left-top": 3,
+        "DAD_TANK": 13
+      }
+    },
+    {
+      "name": "bed.blue.break.foam-fragment.on-top",
+      "bbox_ndc": [
+        0.388285756111145,
+        0.44575074315071106,
+        0.43787044286727905,
+        0.4581936299800873
+      ],
+      "visible_samples": 10,
+      "first_hit_owner_counts": {
+        "DAD_TANK": 10
+      }
+    },
+    {
+      "name": "bed.blue.break.wood-fragment.on-floor",
+      "bbox_ndc": [
+        0.5400628447532654,
+        0.615138053894043,
+        0.27143925428390503,
+        0.2907160520553589
+      ],
+      "visible_samples": 15,
+      "first_hit_owner_counts": {
+        "island.blue": 1,
+        "bed.blue.break.wood-fragment.on-floor": 14
+      }
+    }
+  ]
+}

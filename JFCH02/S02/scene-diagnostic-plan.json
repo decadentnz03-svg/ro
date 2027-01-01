@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "purpose": "scene_representative_diagnostic_only_no_v11_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep02-s02-diagnostic",
+  "native_sha256": "f4603827b4dd053c692eea1bbb44945dd8c3891cdff4e4e64524faa776305517",
+  "inventory_sha256": "bc4c926d9647af1000e087a0950df01e6d4e1e61929acafc0ec707cd6c9a9365",
+  "spec_sha256": "f1a268d187c0dd0b696b600e1d5ad7b46901c805a2fea31e847c8b9056be4f88",
+  "source_clock_sha256": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032",
+  "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+  "donor_snapshot_sha256": "c5b6cd840e1d757bc97d2abe87ca5d9cb6073de9dd46eba6acbd5e9d85da42a7",
+  "contract_sha256": "39727a5956bb0ced21d7111c8f96632b9dbc2b053111b4a36a3728e569d0f107",
+  "output_ordinal": 398,
+  "blender_frame": 229,
+  "source_ordinal": 796,
+  "source_pts": 203776,
+  "time_base": "1/15360",
+  "render_only_one_png": true,
+  "review_live_external_dependencies": [],
+  "source_timeline_direction": "forward_exact_chronological_pts_no_reverse_or_mirror",
+  "tool_sha256": {
+    "scene_diagnostic_admission.py": "532e3e93f1215aab1e54e73c03440c8819d6b5ae59fc1b3366853534482d853d",
+    "scene_diagnostic_blender.py": "ea9fc8c261dc96ab953aad6dc2d746889f457291ef0a3c6030d3cf1b48e5c957",
+    "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+    "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+    "style_guard.py": "0a5094aa14b9be1c5922823bd4ee56357d803c170de75866ccac688b962abe4a",
+    "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
+    "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
+    "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
+    "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8"
+  },
+  "current_preflight_sha256": {
+    "actual-current-n398-stock.json": "9ca0b694bee4b1cc655d9843488e2d16c323c5fcfd39f8c1d2ce8c86571124f4",
+    "actual-C03-physical-all314.json": "445157585e71370540a671cc464042e6c0afdb0a31c1ee2f79abd8590ce825cc",
+    "actual-C04-exact-frame-parity.json": "8ec6d5e86c0230e52f705f525fa5ab3da49ff0e430eeb8b148b9ed0097a05478",
+    "actual-C04-n398-visible-rays.json": "04eafba41e789f523abdc1102c7762d0ede41541e32fa7eaa6942ab457ec5047",
+    "actual-C03-seat-nearest.json": "60f18cc0d8a729c9b67ab592fae1b3f0a7a78d61a3412e3859d44225877e2df5",
+    "actual-C04-expression-source-proof.json": "c483e31ee076f1d854105f1f532b35eee713b0e5870fff6453d589ddddbf198a",
+    "actual-independent-neutral-expression-source-proof.json": "d4f104161d1d207505ac8d93f9e121e7451a97b01f5186acdf2c97698cf7adf7",
+    "old-independent-C09-exact-restored-stock.json": "8a9054da12a479a4f4abf3cbd968fec2962acc5a2642ee1dd87f2398e7c1c8bc",
+    "old-independent-C09-restored-comparison.json": "9b879f70df7da6aa1a85c2750bfddbdad1e78fb06fd81cbab4c1691f849d9eec"
+  }
+}

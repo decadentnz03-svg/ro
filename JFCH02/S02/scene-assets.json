@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "assets": {
+    "sky-islands": {
+      "category": "environment",
+      "method": "self_build",
+      "provenance": "Authored five game-accessible floating islands composed from native ring meshes with exposed rock and grassy caps. No download/map reuse.",
+      "fit_note": "Owner 21:14 explicitly grass approved; unchanged grass/rock geometry/material, light and old C04 cloud shader. No environment/style tweak; C10 red camera only."
+    },
+    "ordinary-beds": {
+      "category": "furniture",
+      "method": "self_build",
+      "provenance": "Original low-poly bed legs, wood frame, headboards, blankets, pillows and current cradle events in scene. C11 physically split red mattress/blanket and broken headboard, detached physical wood and foam fragments from existing material/parent, original bed unchanged through n107 and actual break from n108; no effect pretending damage.",
+      "fit_note": "Exact actual source physical C11 broken bed base accepted; C12 intact through n107, source hit n103 actual .001 BU, real jagged break + detached solids n108+, bed persists after actor removal at n128. Source FX dust/poof not substitute for actual geometry. S02 real physical blue damage n394/yellow n425, actual bed pieces derived from accepted prior fracture geometry with same existing blue/yellow material, real seated support and physical damage retained."
+    },
+    "bedrock-bed": {
+      "category": "furniture",
+      "method": "self_build",
+      "provenance": "Exact scoped previously authored same-episode R8 native 68cecb969d9a3ff499c0bc65f6ceb76abc83d40156db702276b065c7e1169508. Only two existing purple bed half semantic anchors and six child meshes appended, actual geometry/material unchanged; no cast or timeline reused. See C09A-source-blocking-authoring.json.",
+      "fit_note": "Existing black bedrock bed in distant Purple scene context, source-backed F238/F252 team. Relative island and prop coordinates moved together; no new design."
+    },
+    "contactFX": {
+      "category": "other",
+      "method": "self_build",
+      "provenance": "Original same-project non-solid golden feedback meshes reused; C12 source visual-only dust and elimination puffs, winner confetti and gold, self-built from native Blender mesh/transparent material. No external visual asset or source pixels.",
+      "fit_note": "Actual source impact begins n103, physical break n108, dust n109–126, translucent elimination puff n127–136, winner gold/confetti n157–169; affects appearance only, not solid support/collision or main character identity."
+    },
+    "grandma-knitting": {
+      "category": "specialized_small",
+      "method": "self_build",
+      "provenance": "Source actual F396–520 Grandma red rectangle, two yellow needles and green yarn on bed. Simple native box + horizontal knitted bands, two small cylinders and spherical yarn using prior approved props materials, all solid actual mesh and contact. No external/source pixels.",
+      "fit_note": "Real cloth held at chest with needles; green yarn beside her on bed. Source exact source behavior/placement. This is craft prop, not a weapon.",
+      "search_attempts": [
+        {
+          "query": "approved prior JFCH02 C13 scene-assets current immutable inventory knitting needle yarn",
+          "outcome": "No prior knitting donor in exact current source scene asset ledger."
+        },
+        {
+          "query": "authorized Family pinned jaxstory repository tree b4cb… knitting needle yarn wool filenames",
+          "outcome": "Actual GitHub public tree API returned HTTP403; no verified exact native found."
+        },
+        {
+          "query": "GitHub connected file search 18032010thanh-stack/jaxstory knitting yarn needles",
+          "outcome": "Actual indexed default branch code search returned zero results; not evidence all branches lack the asset."
+        }
+      ],
+      "fallback_reason": "No verified licensed source-compatible knit prop in available approved inventory. Exact tiny simple low-poly source props come from genuine source shape semantics and existing palette, no arbitrary downloaded/unlicensed model."
+    },
+    "incomplete-green-bridge": {
+      "category": "other",
+      "method": "self_build",
+      "provenance": "Three actual native unit blocks, material exact approved green blanket palette, source chronological appearing steps n287/297/305. Incomplete bridge gap preserved.",
+      "fit_note": "Source simple 3 block gameplay feature and Dad jumps rather than finishing bridge."
+    }
+  }
+}
