@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Exact R10 nonrender evidence collection and aggregate; no production stage approval."""
+"""Exact R11 nonrender evidence collection and aggregate; no production stage approval."""
 import argparse, hashlib, json, math, os, pathlib, re, shutil, subprocess, sys, tempfile, gzip
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 import v1, style_guard as style, family_policy as family, cinematic_guard as cinema
-NATIVE="3e3bcb3a45e8d8e575b6de386cb12e39ebfacabcdf7d947271a4424c5fc0077e"
-SPEC="6261650fa1db198152105424bf88b3798efacca4db90486b37d2e74ca7f4de2d"
+NATIVE="0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127"
+SPEC="e5f0ddb3b61a95edad41fe428eac315114ec1dcc9db3ee4a5197df885a9223a1"
 INVENTORY="5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db"
 COLLECTOR="0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9"
 V1="684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
@@ -15,7 +15,7 @@ SHARDS={"00":(0,34),"01":(35,69),"02":(70,104),"03":(105,139)}
 DYNAMIC=("frames","diagnostics","cinematic")
 RANGE=("frame_range","blender_first_frame")
 REPO="decadentnz03-svg/ro"
-BRANCH="refs/heads/jax-family/de-ch-20270101/ep03"
+BRANCH="refs/heads/jax-family/de-ch-20270101/ep03-r11-production-s01"
 STATIC={"schema","method","native_sha256","inventory_sha256","actor_identities","roles","prop_anchors","cameras","fps","resolution","engine","camera_render_mapping","limits"}
 
 def need(x,msg):
@@ -100,7 +100,7 @@ def unpack(dir):
     need(raw==data(result),"noncanonical stock serialization")
     return result,hashlib.sha256(raw).hexdigest()
 def return_ref(shard,e):
-    return f"refs/heads/jax-family/de-ch-20270101/ep03-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
+    return f"refs/heads/jax-family/de-ch-20270101/ep03-r11-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
 def collect(args):
     e=env();root=args.root.resolve();s,_=cfg(root)
     shard=args.shard
