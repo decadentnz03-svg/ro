@@ -9,7 +9,7 @@
       "wardrobe_design": "359334c17d0f797f08afb62b6f8516b544fbfa4121ed779bd03b8e9de19edad7"
     },
     "DAD | R6": {
-      "face": "5be40d5c02cf7e1014f64e60343d9ea72c1f22f9638978f6f13c41d6b3fa0836",
+      "face": "1446e203d60ba5f3e60bad6153bf79b4d5625d3dc65125292bbd93e283a25fcc",
       "hair": "06e56e45cc5a6e68065eea2e6c9fdad02d5d67d4be1e5d6cd8654f5baf32bcda",
       "rig": "6a4a5848f4458676280131026b71a6e4be05ab24e4569286a1dbf79787844cc1",
       "skin": "d81269b05c492c0e6c46f0cc6a327fdcefc2bef25ffd39bf56597ceb64eff36d",
@@ -516,6 +516,19 @@
             26.0,
             0.0,
             1.379999995
+          ]
+        },
+        "Dad · genuine Misc20 source face surface": {
+          "center_ndc": [
+            -0.096415773,
+            0.522309542,
+            42.350734711
+          ],
+          "first_hit": "Dad · genuine Misc20 source face surface",
+          "origin_world": [
+            0.0,
+            0.0,
+            7.55464983
           ]
         },
         "Fine": {
@@ -3423,7 +3436,7 @@
             0.52287662,
             42.329811096
           ],
-          "first_hit": "R6 | Head",
+          "first_hit": "Dad · genuine Misc20 source face surface",
           "origin_world": [
             0.0,
             0.0,
@@ -3436,7 +3449,7 @@
             0.522309542,
             42.350734711
           ],
-          "first_hit": "R6 | Head",
+          "first_hit": "Dad · genuine Misc20 source face surface",
           "origin_world": [
             0.0,
             0.0,
@@ -5831,6 +5844,11 @@
               0.0,
               0.0
             ],
+            "Dad · genuine Misc20 source face surface": [
+              0.0,
+              0.0,
+              7.55464983
+            ],
             "Fine": [
               0.0,
               0.0,
@@ -8050,7 +8068,7 @@
         "cameras": "df4d3f37c98d2ebfa41278f44586f0a4d1166e6edf43b28e5befc7ad1fce04b5",
         "cast": {
           "Brother": "2d23b5a23a8652508d1c0450738dcffd212e53f553319f31362549bb0f595923",
-          "DAD | R6": "5e50b29fbe48ce7c750fe53b9cfb102427e3a5ff0f3cbb8461ded2007d81eb68",
+          "DAD | R6": "b7b6b4d91e28ec53dc649f9a693228e4d2acabc7df48633baabf087272366270",
           "JFCH04.Karen": "5c88786cece8f6d937f85a79744ad3c0bca7e2871a4b77ff9f6e6ca03e39ad4d",
           "JFCH04.ParkBlue": "aa9f6c7d6409b6e5727f796e2321e5f3bd159570e0bdbfe0262bbf9ec4605815",
           "JFCH04.ParkBrown": "2aaf5220f15be7ef3bab46fffac6e8df787d59013457daa223eefa7ed93530e5",
@@ -8063,10 +8081,10 @@
       }
     }
   },
-  "inventory_sha256": "3327a433cd2db4d5d3c6684dcdfa590ff868c1ab83999ac653be8affb583f253",
+  "inventory_sha256": "7c1f331c0c44effd07ae0df4f86cf71af45fa8b61de706d16c3c86bdc9c9a328",
   "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
   "method": "actual-loaded-blender-style-v1",
-  "native_sha256": "daf4f5edf2b8fe8f212f7df3a494ba6832da1cf2a42c5ea25ee2da9d3f01913b",
+  "native_sha256": "aa53d9dc3e5e7722c8e596901f1b34f833b3cbc33eee58e0609937563fe8b7fe",
   "prop_anchors": {},
   "resolution": [
     1080,
@@ -8338,6 +8356,13 @@
       {
         "object": "DAD | R6",
         "part_id": "root"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dad · genuine Misc20 source face surface",
+        "part_id": "Dad · genuine Misc20 source face surface"
       },
       {
         "material_roles": {

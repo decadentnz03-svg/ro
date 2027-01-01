@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Exact R13 nonrender evidence collection and aggregate; no production stage approval."""
+"""Exact R14 nonrender evidence collection and aggregate; no production stage approval."""
 import argparse, hashlib, json, math, os, pathlib, re, shutil, subprocess, sys, tempfile, gzip
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 import v1, style_guard as style, family_policy as family, cinematic_guard as cinema
-NATIVE="2ff4c40b5724cb5d64bab119a2705473ac6dc2a1672769a33987798ea0b9f9d6"
-SPEC="0094018c3b7dcf85a4324b50ee49c3011a286b0921345f48d01b2ba1cfbe7ff1"
-INVENTORY="6eb3265136d3a00003870dca3260a0c98b7988865304b89b5d80ef449ec35dcb"
+NATIVE="1c0f92cc314aa151df54b9e4c3d6f8ce60d10156f43e64f1f722f68fb48ebc3e"
+SPEC="e6bc3fea3c8112ef24c650ee89fede4daddb2cdcd2f45385e494e4d593259fca"
+INVENTORY="0d148fff0ab8dd016615a58f527e8b05919335ed180691e7a9f39e47ea930793"
 COLLECTOR="0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9"
 V1="684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
 FULL=[0,148]
@@ -15,7 +15,7 @@ SHARDS={"00":(0,37),"01":(38,74),"02":(75,111),"03":(112,148)}
 DYNAMIC=("frames","diagnostics","cinematic")
 RANGE=("frame_range","blender_first_frame")
 REPO="decadentnz03-svg/ro"
-BRANCH="refs/heads/jax-family/de-ch-20270101/ep04-r13-production-s01"
+BRANCH="refs/heads/jax-family/de-ch-20270101/ep04-r14-production-s01"
 STATIC={"schema","method","native_sha256","inventory_sha256","actor_identities","roles","prop_anchors","cameras","fps","resolution","engine","camera_render_mapping","limits"}
 
 def need(x,msg):
@@ -101,7 +101,7 @@ def unpack(dir):
     need(raw==data(result),"noncanonical stock serialization")
     return result,hashlib.sha256(raw).hexdigest()
 def return_ref(shard,e):
-    return f"refs/heads/jax-family/de-ch-20270101/ep04-r13-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
+    return f"refs/heads/jax-family/de-ch-20270101/ep04-r14-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
 def collect(args):
     e=env();root=args.root.resolve();s,_=cfg(root)
     shard=args.shard
@@ -167,7 +167,7 @@ def global_assess(root,s,clock,snap):
             pos=snap["frames"][str(n)]["fixed"]["actor_anchors"][a][x["part_id"]]
             err=math.dist(pos,x["expected_world_xyz"]);need(err<=x["tolerance"],"actual role anchor differs")
             anchors.append({"actor":a,"role":x["role"],"output_ordinal":n,"error":err,"tolerance":x["tolerance"]})
-    localcam=read(root/"R13-actual-source-camera-retest.json")
+    localcam=read(root/"R14-actual-source-camera-retest.json")
     need(localcam["native_sha256"]==NATIVE and not localcam["failures"] and len(localcam["all149_actual_cinematic"])==149,"current actual source camera preflight absent")
     for n in range(149):
         actual=snap["cinematic"][str(n)]["camera"];refcam=localcam["all149_actual_cinematic"][n]["cinematic"]["camera"]

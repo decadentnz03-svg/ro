@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "JFCH04",
   "scene": "S01",
-  "attempt": "actual-native-r13-recovered-source-physics-production-stock",
+  "attempt": "actual-native-r14-exact-source-Dad20-production-stock",
   "workflow": "stylized_stages",
   "stage": "V1.1",
   "audience_locale": "de-CH",
@@ -117,7 +117,14 @@
     "R13-targeted-actual.json",
     "fix_R13_early_reframe.py",
     "R13-early-reframe-delta.json",
-    "physical.pending.json"
+    "physical.pending.json",
+    "patch_R14_genuine_Dad20.py",
+    "R14-Dad20-panel-proof.json",
+    "R14-Dad20-neutral-donor-proof.json",
+    "R14-protected-Dad-face-scope.json",
+    "R14_face_current_retest.py",
+    "R14-actual-face-local-collision.json",
+    "R14-actual-source-camera-retest.json"
   ],
-  "status": "R12 n148 approved by Kay; R13 exact source native action/physical hinge, current actual camera full149 and targeted collision proof. Await provider full149 nonrender stock and independent A5 physical/code QA. No render admission, no V1.1 lock."
+  "status": "R14 exact genuine Dad source face20 visible n84–117 only, approved R12 final unchanged, R13 source physics baseline unchanged. Await actual full149 provider and independent A5 current physical/code gate before 540 review."
 }
