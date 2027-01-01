@@ -1,0 +1,971 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
+  "plan_sha256": "857a98bb4e32671ba922a3fc0255ae2aeecb3af8c6abd8297275f44ce42e16aa",
+  "shard": "00",
+  "source_range": [
+    140,
+    155
+  ],
+  "common_anchor_ordinal": 244,
+  "rendered_ordinals": [
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    244
+  ],
+  "run_id": 53174705389,
+  "job_id": 164664557325,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "/tmp/",
+    "eevee_render_samples": 64
+  },
+  "temporary_resolution_percentage": 50,
+  "temporary_eevee_render_samples": 16,
+  "restored_native_eevee_render_samples": 64,
+  "restored_native_resolution_percentage": 100,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 140,
+      "source_F": 280,
+      "source_pts": 71680,
+      "time_base": "1/15360",
+      "blender_frame": 1,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.800000190734863,
+        -11.800000190734863,
+        4.800000190734863
+      ],
+      "forward": [
+        0.09716253727674484,
+        0.9753620624542236,
+        -0.19806170463562012
+      ],
+      "up": [
+        0.019633116200566292,
+        0.19708621501922607,
+        0.9801896214485168
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 140 IHR outline",
+        "S02 DE-CH Caption 140 IHR white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000140.png",
+      "bytes": 600042,
+      "png_sha256": "17b714eb4ccd313a4172ef5dd48b3585c285b214932f0645444068d503a63be5"
+    },
+    {
+      "n": 141,
+      "source_F": 282,
+      "source_pts": 72192,
+      "time_base": "1/15360",
+      "blender_frame": 2,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.809677600860596,
+        -11.790322303771973,
+        4.796774387359619
+      ],
+      "forward": [
+        0.0974791944026947,
+        0.9753264784812927,
+        -0.1980811059474945
+      ],
+      "up": [
+        0.019699105992913246,
+        0.19709908962249756,
+        0.9801856875419617
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 141 MAMA outline",
+        "S02 DE-CH Caption 141 MAMA white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000141.png",
+      "bytes": 601404,
+      "png_sha256": "3534112528562edff72c21719bdbe5162942fa4f316d07c3cafbf2b47bbd8279"
+    },
+    {
+      "n": 142,
+      "source_F": 284,
+      "source_pts": 72704,
+      "time_base": "1/15360",
+      "blender_frame": 3,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.819355010986328,
+        -11.780645370483398,
+        4.793548583984375
+      ],
+      "forward": [
+        0.09779582917690277,
+        0.975290834903717,
+        -0.19810053706169128
+      ],
+      "up": [
+        0.019765103235840797,
+        0.1971120685338974,
+        0.9801817536354065
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 141 MAMA outline",
+        "S02 DE-CH Caption 141 MAMA white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000142.png",
+      "bytes": 601011,
+      "png_sha256": "853c3c90304848371dd6d6caaea9c5c45f3577174283b7605b06bc34b04dbad0"
+    },
+    {
+      "n": 143,
+      "source_F": 286,
+      "source_pts": 73216,
+      "time_base": "1/15360",
+      "blender_frame": 4,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.8290324211120605,
+        -11.770967483520508,
+        4.790322780609131
+      ],
+      "forward": [
+        0.09811244904994965,
+        0.9752550721168518,
+        -0.19811996817588806
+      ],
+      "up": [
+        0.019831132143735886,
+        0.19712503254413605,
+        0.9801778197288513
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 141 MAMA outline",
+        "S02 DE-CH Caption 141 MAMA white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000143.png",
+      "bytes": 601216,
+      "png_sha256": "7596563e5f72442fb834f336102792216a9044fed1fd085f3e0ea643e19b6bfd"
+    },
+    {
+      "n": 144,
+      "source_F": 288,
+      "source_pts": 73728,
+      "time_base": "1/15360",
+      "blender_frame": 5,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.838709831237793,
+        -11.761290550231934,
+        4.787096977233887
+      ],
+      "forward": [
+        0.09842905402183533,
+        0.9752193093299866,
+        -0.19813936948776245
+      ],
+      "up": [
+        0.01989714428782463,
+        0.19713780283927917,
+        0.9801740050315857
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 141 MAMA outline",
+        "S02 DE-CH Caption 141 MAMA white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000144.png",
+      "bytes": 601452,
+      "png_sha256": "1f212c96cd294a6b1ebd40b5147d944449484972ea0f2fe99ed7a16890a9a0f0"
+    },
+    {
+      "n": 145,
+      "source_F": 290,
+      "source_pts": 74240,
+      "time_base": "1/15360",
+      "blender_frame": 6,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.848387241363525,
+        -11.751612663269043,
+        4.783871173858643
+      ],
+      "forward": [
+        0.09874562919139862,
+        0.9751832485198975,
+        -0.19815874099731445
+      ],
+      "up": [
+        0.019963178783655167,
+        0.1971505731344223,
+        0.980169951915741
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 141 MAMA outline",
+        "S02 DE-CH Caption 141 MAMA white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000145.png",
+      "bytes": 601330,
+      "png_sha256": "fc3a4a003a4d8328cdb240149f12072d14225fa9e3bb45534041cc52999d26e9"
+    },
+    {
+      "n": 146,
+      "source_F": 292,
+      "source_pts": 74752,
+      "time_base": "1/15360",
+      "blender_frame": 7,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.858064651489258,
+        -11.741935729980469,
+        4.780645370483398
+      ],
+      "forward": [
+        0.09906220436096191,
+        0.9751471281051636,
+        -0.19817814230918884
+      ],
+      "up": [
+        0.020029217004776,
+        0.1971634030342102,
+        0.980165958404541
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 141 MAMA outline",
+        "S02 DE-CH Caption 141 MAMA white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000146.png",
+      "bytes": 601529,
+      "png_sha256": "ceca407c137410308432cdf9bcb135596efd54383c949a8f2b99b3a318724d13"
+    },
+    {
+      "n": 147,
+      "source_F": 294,
+      "source_pts": 75264,
+      "time_base": "1/15360",
+      "blender_frame": 8,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.86774206161499,
+        -11.732257843017578,
+        4.777419567108154
+      ],
+      "forward": [
+        0.09937877953052521,
+        0.9751110076904297,
+        -0.1981976330280304
+      ],
+      "up": [
+        0.020095277577638626,
+        0.1971762329339981,
+        0.9801620841026306
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000147.png",
+      "bytes": 603340,
+      "png_sha256": "4309d7eb1fa7238fcac77e6958510092f90f9dc89b94662f5c28a847661b1b0d"
+    },
+    {
+      "n": 148,
+      "source_F": 296,
+      "source_pts": 75776,
+      "time_base": "1/15360",
+      "blender_frame": 9,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.877419471740723,
+        -11.722580909729004,
+        4.77419376373291
+      ],
+      "forward": [
+        0.09969532489776611,
+        0.9750748872756958,
+        -0.19821694493293762
+      ],
+      "up": [
+        0.020161330699920654,
+        0.19718891382217407,
+        0.9801582098007202
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000148.png",
+      "bytes": 602763,
+      "png_sha256": "f911ddb3644dcd1bedf3e8a0cc4c35536d4d5f07d272a096279a3b9a3134a339"
+    },
+    {
+      "n": 149,
+      "source_F": 298,
+      "source_pts": 76288,
+      "time_base": "1/15360",
+      "blender_frame": 10,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.887096881866455,
+        -11.712903022766113,
+        4.770967960357666
+      ],
+      "forward": [
+        0.10001187026500702,
+        0.9750385284423828,
+        -0.198236346244812
+      ],
+      "up": [
+        0.020227419212460518,
+        0.1972016990184784,
+        0.980154275894165
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000149.png",
+      "bytes": 603214,
+      "png_sha256": "d3465d70321f632fa675259a0adbc522ff2064dc7b64ba90aa8d4767293106a1"
+    },
+    {
+      "n": 150,
+      "source_F": 300,
+      "source_pts": 76800,
+      "time_base": "1/15360",
+      "blender_frame": 11,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.8967742919921875,
+        -11.703226089477539,
+        4.767742156982422
+      ],
+      "forward": [
+        0.10032840073108673,
+        0.9750019311904907,
+        -0.1982557475566864
+      ],
+      "up": [
+        0.020293494686484337,
+        0.19721435010433197,
+        0.9801502227783203
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000150.png",
+      "bytes": 603191,
+      "png_sha256": "871efa4d1c83e07ecaf506ba46462f994968caf0e576cb850fb75eb4457b73ac"
+    },
+    {
+      "n": 151,
+      "source_F": 302,
+      "source_pts": 77312,
+      "time_base": "1/15360",
+      "blender_frame": 12,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.90645170211792,
+        -11.693548202514648,
+        4.764516353607178
+      ],
+      "forward": [
+        0.10064493119716644,
+        0.974965512752533,
+        -0.1982751190662384
+      ],
+      "up": [
+        0.0203595831990242,
+        0.19722704589366913,
+        0.9801464676856995
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000151.png",
+      "bytes": 603420,
+      "png_sha256": "b067c7471abf3d3e481f2a7e5d54c8968820890f607c642c7524db24f30f542c"
+    },
+    {
+      "n": 152,
+      "source_F": 304,
+      "source_pts": 77824,
+      "time_base": "1/15360",
+      "blender_frame": 13,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.916129112243652,
+        -11.683871269226074,
+        4.761290550231934
+      ],
+      "forward": [
+        0.10096141695976257,
+        0.9749286770820618,
+        -0.19829446077346802
+      ],
+      "up": [
+        0.020425695925951004,
+        0.1972396820783615,
+        0.9801424145698547
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000152.png",
+      "bytes": 603177,
+      "png_sha256": "4cd9f78eeea711d9ea4653c3d99c5a969a99ec0eb5fd0968d4b9c00114d3d2f9"
+    },
+    {
+      "n": 153,
+      "source_F": 306,
+      "source_pts": 78336,
+      "time_base": "1/15360",
+      "blender_frame": 14,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.925806522369385,
+        -11.674193382263184,
+        4.7580647468566895
+      ],
+      "forward": [
+        0.1012779176235199,
+        0.9748920202255249,
+        -0.19831398129463196
+      ],
+      "up": [
+        0.020491816103458405,
+        0.19725240767002106,
+        0.9801385998725891
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000153.png",
+      "bytes": 602773,
+      "png_sha256": "ede984d9f50e2644bf8d008a3c8be0a973f360290eba4a060f3642e9a692f0d8"
+    },
+    {
+      "n": 154,
+      "source_F": 308,
+      "source_pts": 78848,
+      "time_base": "1/15360",
+      "blender_frame": 15,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.935483932495117,
+        -11.66451644897461,
+        4.754838943481445
+      ],
+      "forward": [
+        0.10159438848495483,
+        0.9748552441596985,
+        -0.19833311438560486
+      ],
+      "up": [
+        0.020557934418320656,
+        0.19726477563381195,
+        0.9801347851753235
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000154.png",
+      "bytes": 602566,
+      "png_sha256": "a89d516756141bad343071ac44f98fa45c98e63aec858ff416a11e03b9ad6d5a"
+    },
+    {
+      "n": 155,
+      "source_F": 310,
+      "source_pts": 79360,
+      "time_base": "1/15360",
+      "blender_frame": 16,
+      "camera": "S02 01 · Mama zeigt Katze",
+      "position": [
+        -7.94516134262085,
+        -11.654838562011719,
+        4.751613140106201
+      ],
+      "forward": [
+        0.10191084444522858,
+        0.9748181700706482,
+        -0.19835269451141357
+      ],
+      "up": [
+        0.020624063909053802,
+        0.19727756083011627,
+        0.9801307320594788
+      ],
+      "lens": 31.5,
+      "visible_roles": [
+        "CAT03",
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000155.png",
+      "bytes": 602690,
+      "png_sha256": "055f7d23188312e71df9b3668057e206020da749c52d6c3bb2fee2d9af9f2e9c"
+    },
+    {
+      "n": 244,
+      "source_F": 488,
+      "source_pts": 124928,
+      "time_base": "1/15360",
+      "blender_frame": 105,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.385293960571289,
+        -7.210294246673584,
+        3.59852933883667
+      ],
+      "forward": [
+        0.0,
+        0.9982439875602722,
+        -0.059235334396362305
+      ],
+      "up": [
+        0.0,
+        0.059235334396362305,
+        0.9982439875602722
+      ],
+      "lens": 39.67647171020508,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000244.png",
+      "bytes": 594172,
+      "png_sha256": "bbce467f2110685083affded40fe61fcf25e37b3c57619c61893dc9c3a1fc909"
+    }
+  ]
+}
