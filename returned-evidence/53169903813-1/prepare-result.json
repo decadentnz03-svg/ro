@@ -1,0 +1,270 @@
+{
+  "checks": {
+    "active_roles": [
+      "CAT03",
+      "MOM_REAL",
+      "SISTER03"
+    ],
+    "actual_role_anchors": [
+      {
+        "actor": "MOM_REAL",
+        "error": 4.599514882363061e-10,
+        "output_ordinal": 140,
+        "role": "mom",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "CAT03",
+        "error": 3.9535541507262906e-11,
+        "output_ordinal": 140,
+        "role": "cat",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "SISTER03",
+        "error": 3.0871707540383463e-10,
+        "output_ordinal": 207,
+        "role": "sister",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "CAT03",
+        "error": 3.6981814049804866e-10,
+        "output_ordinal": 207,
+        "role": "cat",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "MOM_REAL",
+        "error": 4.64768347570346e-10,
+        "output_ordinal": 244,
+        "role": "mom",
+        "tolerance": 0.015
+      }
+    ],
+    "cinematic": {
+      "scene": "S02",
+      "segments": [
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "family-livingroom",
+          "mid_camera": {
+            "active": "S02 01 · Mama zeigt Katze",
+            "forward": [
+              0.1022273,
+              0.974781036,
+              -0.198371917
+            ],
+            "lens": 31.5,
+            "ortho_scale": 6.0,
+            "position": [
+              -7.95483923,
+              -11.645161629,
+              4.74838686
+            ],
+            "type": "PERSP",
+            "up": [
+              0.020690206,
+              0.197289959,
+              0.980126798
+            ]
+          },
+          "range": [
+            140,
+            171
+          ],
+          "scene": "S02",
+          "set_reuse_reason": "Same family living room actual retained native set.",
+          "set_structure": "dce1ed1d095885650f55f887d9d8074ff6c82a57c778045c466aa8625d4f337b",
+          "transition": "start",
+          "view_reuse_reason": "Original source same room, different motivated shot role/action view."
+        },
+        {
+          "actual_distinct_art_hits": 5,
+          "location_id": "family-livingroom",
+          "mid_camera": {
+            "active": "S02 02 · BUND falsch",
+            "forward": [
+              0.078520685,
+              0.967189968,
+              -0.241615623
+            ],
+            "lens": 30.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -7.488095284,
+              -10.545238495,
+              4.597619057
+            ],
+            "type": "PERSP",
+            "up": [
+              0.019551091,
+              0.240823328,
+              0.970372081
+            ]
+          },
+          "range": [
+            172,
+            212
+          ],
+          "scene": "S02",
+          "set_reuse_reason": "Same family living room actual retained native set.",
+          "set_structure": "dce1ed1d095885650f55f887d9d8074ff6c82a57c778045c466aa8625d4f337b",
+          "transition": "cut",
+          "view_reuse_reason": "Original source same room, different motivated shot role/action view."
+        },
+        {
+          "actual_distinct_art_hits": 3,
+          "location_id": "family-livingroom",
+          "mid_camera": {
+            "active": "S02 03 · Mama schmilzt",
+            "forward": [
+              0.0,
+              0.998051047,
+              -0.062402487
+            ],
+            "lens": 39.382354736,
+            "ortho_scale": 6.0,
+            "position": [
+              7.326470375,
+              -7.401470661,
+              3.642647028
+            ],
+            "type": "PERSP",
+            "up": [
+              0.0,
+              0.062402487,
+              0.998051047
+            ]
+          },
+          "range": [
+            213,
+            255
+          ],
+          "scene": "S02",
+          "set_reuse_reason": "Same family living room actual retained native set.",
+          "set_structure": "dce1ed1d095885650f55f887d9d8074ff6c82a57c778045c466aa8625d4f337b",
+          "transition": "cut",
+          "view_reuse_reason": "Original source same room, different motivated shot role/action view."
+        }
+      ]
+    },
+    "status": "FULL actual merged stock numerical cinematic and role/identity/asset scopes; physical candidate adjudication and stock init still pending."
+  },
+  "frames": 116,
+  "global_numerical_gate_ok": true,
+  "native_evidence_sha256": "fb402e622f43fbd556d08568bd277f2740df8587e0b321356f5813df91529013",
+  "native_sha256": "e66d52b0017126462df1c40bb2dce82c02850805e23afd773350784fc8a9a6fb",
+  "rendered_frames": 0,
+  "scope": "actual stock native evidence four shards, exact whole-source scene numerical role/cinematic preflight; independent physical candidate decisions and full stock init not yet complete.",
+  "shards": [
+    {
+      "blender_first_frame": 1,
+      "collection_spec_sha256": "b82b34f901a148eb043a788252b3cf32fdb31326abdc6c3f09cc60d6d10fcf46",
+      "frames": 29,
+      "full_spec_sha256": "7e3a77590c4304348df55b675b2b8aa87171d981814a451f165838b84d41ae65",
+      "inventory_sha256": "be94628ec438ecf44ee1ee720c1d2259dd56817c4cec08ffd37799694c04cec2",
+      "job_id": 164649409652,
+      "manifest_sha256": "32fbcf4218f5b01b442806ccff1e9104d0410962be7e0e62498d1e57f1f30b57",
+      "native_evidence_sha256": "1588268cd46cdf47b4f12c69173c7ed2dac2386e2b161de7ec28bba385b01f20",
+      "native_sha256": "e66d52b0017126462df1c40bb2dce82c02850805e23afd773350784fc8a9a6fb",
+      "range": [
+        140,
+        168
+      ],
+      "rendered_frames": 0,
+      "return_commit": "d39343218dede0a432bae97524f066965e05a9ef",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-s02-r6-stock-return-53169903813-1-00",
+      "runner_name": "GitHub Actions 1000000870",
+      "schema": 1,
+      "shard": "00",
+      "static_sha256": "b4c13ebf02172e20d8eef24dca3d041ab9a48dde617d38508a2e291f21689c0e",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164649409652,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 30,
+      "collection_spec_sha256": "b0fccc1d8aee927080461bdb9b20ac52b3e50ae1cf596c70367047075f1b373d",
+      "frames": 29,
+      "full_spec_sha256": "7e3a77590c4304348df55b675b2b8aa87171d981814a451f165838b84d41ae65",
+      "inventory_sha256": "be94628ec438ecf44ee1ee720c1d2259dd56817c4cec08ffd37799694c04cec2",
+      "job_id": 164649409813,
+      "manifest_sha256": "5cdc8b3f5fb8e19d0cc666b11dbfa87caa0a8be9bfdcf79e7edffdf955409afe",
+      "native_evidence_sha256": "98c5f9a7385f0135af69a6ce5b271a079abca60617552bdf765163f1afefea4d",
+      "native_sha256": "e66d52b0017126462df1c40bb2dce82c02850805e23afd773350784fc8a9a6fb",
+      "range": [
+        169,
+        197
+      ],
+      "rendered_frames": 0,
+      "return_commit": "c16b6631f701ae397d5f6b06d1985fccddc28b48",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-s02-r6-stock-return-53169903813-1-01",
+      "runner_name": "GitHub Actions 1000000873",
+      "schema": 1,
+      "shard": "01",
+      "static_sha256": "b4c13ebf02172e20d8eef24dca3d041ab9a48dde617d38508a2e291f21689c0e",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164649409813,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 59,
+      "collection_spec_sha256": "bfc158458a256661778df27a9ecd762e8e9db64ada2ed37150eb6312a95b0485",
+      "frames": 29,
+      "full_spec_sha256": "7e3a77590c4304348df55b675b2b8aa87171d981814a451f165838b84d41ae65",
+      "inventory_sha256": "be94628ec438ecf44ee1ee720c1d2259dd56817c4cec08ffd37799694c04cec2",
+      "job_id": 164649409864,
+      "manifest_sha256": "98dd4c70e32ba98f0ff9c042e55ee2489f5890baaef71c0daaaf19b72925a45b",
+      "native_evidence_sha256": "7af3537a359a40128ed16a8dac3c32d5dc620567df7e66225a018525650ef007",
+      "native_sha256": "e66d52b0017126462df1c40bb2dce82c02850805e23afd773350784fc8a9a6fb",
+      "range": [
+        198,
+        226
+      ],
+      "rendered_frames": 0,
+      "return_commit": "c1cc39dba3481ae30d5cd13e6669ed1ac57e95d1",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-s02-r6-stock-return-53169903813-1-02",
+      "runner_name": "GitHub Actions 1000000871",
+      "schema": 1,
+      "shard": "02",
+      "static_sha256": "b4c13ebf02172e20d8eef24dca3d041ab9a48dde617d38508a2e291f21689c0e",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164649409864,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 88,
+      "collection_spec_sha256": "818e6cf3beab68932fc2bf1fdb0c5a1a5a47b32b4738a546159cad12e82f4ca2",
+      "frames": 29,
+      "full_spec_sha256": "7e3a77590c4304348df55b675b2b8aa87171d981814a451f165838b84d41ae65",
+      "inventory_sha256": "be94628ec438ecf44ee1ee720c1d2259dd56817c4cec08ffd37799694c04cec2",
+      "job_id": 164649410033,
+      "manifest_sha256": "746c71ab1e39dac4b23de0fdb64ffcfefacbf0b7035fc8faf00289fc7c589553",
+      "native_evidence_sha256": "937b7b0a90d9a019f23e43bb2300065119bcef9ec81f0bc3c29ec7203b271536",
+      "native_sha256": "e66d52b0017126462df1c40bb2dce82c02850805e23afd773350784fc8a9a6fb",
+      "range": [
+        227,
+        255
+      ],
+      "rendered_frames": 0,
+      "return_commit": "b6c6081343cc976ba2dea5140a33dc85001ad2e7",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-s02-r6-stock-return-53169903813-1-03",
+      "runner_name": "GitHub Actions 1000000872",
+      "schema": 1,
+      "shard": "03",
+      "static_sha256": "b4c13ebf02172e20d8eef24dca3d041ab9a48dde617d38508a2e291f21689c0e",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164649410033,
+      "terminal_status": "completed"
+    }
+  ]
+}
