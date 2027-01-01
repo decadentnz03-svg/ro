@@ -1,5 +1,5 @@
 {
-  "donor_native_sha256": "626b21bc2f557d6049bb1590ab29644d7c7169790f05cf06ec953bfdb4fa0284",
+  "donor_native_sha256": "2ffe39215affa3511b8bc2f31d65693617302f68dde45776031bdb4f0e52d86c",
   "role_source_sha256": {
     "Redhead": "4a38fab770a6f7e6a7e0402f221c1cdabdc6b7f78d9de7b164945c0c6fa844da",
     "DAD | R6": "62d363bd11a9ce364422d9e2ad0037ac485710b99201294994c72134c6aba557",
@@ -598,5 +598,21 @@
       "sha256": "8d99f837715cb4662d23dc54da52883259a72e40fef304c24bb78abcd478c87a"
     },
     "source_actor_hair_geometry": "Exact selected CatBlack four native mesh topology/UV/normal source, same source hair accessory and black material, no CatBlack source outfit/face reused; same canonical R6 standard six body dimensions and native pivots at 1, torso tapered .74, whole actor uniform .52 child. New original reference monochrome wardrobe, exact genuine Misc47 bytes/face UV. Rest six other donors unchanged."
+  },
+  "previous_genuine_r8_donor_native_sha256": "626b21bc2f557d6049bb1590ab29644d7c7169790f05cf06ec953bfdb4fa0284",
+  "R9_owner_color_only": {
+    "scope": {
+      "path": "r9-owner-scope-and-data.json",
+      "sha256": "7fd64df21cb19f5fc4f8c6940b888c76509ad4dd8d2eb73b254e9472c9c1d27d"
+    },
+    "neutral_actor_proof": {
+      "path": "r9-donor-color-proof.json",
+      "sha256": "13ec860e7dc1ebc209b8bd7d0fbda704c9d2b58dce118500293d60631a6d90f9"
+    },
+    "unchanged_R8_geometry": true,
+    "one_actor_appearance_only": [
+      "hair",
+      "wardrobe_appearance"
+    ]
   }
 }

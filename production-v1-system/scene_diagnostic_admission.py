@@ -4,8 +4,8 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent;sys.path.insert(0,str(HERE))
 import v1,style_guard as style,family_policy as family
 H=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
-N='46a31c10918dcc29438e1d39835065f54baa16dbb8ab487d6baa98b2e47bc14a'
-BR='refs/heads/jax-family/de-ch-20270101/ep03-r8-diagnostic';REPO='decadentnz03-svg/ro';ORD=100
+N='aa2bb883eb162e444dd37716412693d23977722504dfa5e5f5997abd537cf4e0'
+BR='refs/heads/jax-family/de-ch-20270101/ep03-r9-diagnostic';REPO='decadentnz03-svg/ro';ORD=100
 def rd(p):return json.loads(Path(p).read_text())
 def data_gate(root,actual,plan):
  root=Path(root);s=rd(root/'spec.json');clock=rd(root/s['source_clock']);c=rd(root/s['style_contract']);inv=rd(root/s['inventory']);donor=rd(root/s['donor_snapshot']);deps=set(s['dependencies'])
@@ -22,20 +22,25 @@ def data_gate(root,actual,plan):
  active=style.native_cast_required(root,s,c,clock,deps,inv,actual,donor);style.donor_coverage(root,s,c,deps,donor,set(c['targets']));language=family.language(root,c,s,deps);family.family_roles(root,c,s,deps);style.asset_checks(root,inv,rd(root/s['asset_ledger']))
  assert len(active)==5 and set(donor['actor_identities'])-active=={'CAT03','GRANDPA03'}
  assert all(actual['actor_identities'][r]==donor['actor_identities'][r]for r in active)
- assert H(root/'R8-current-n100-local-stock.json')==plan['exact_local_n100_stock_sha256']
- local=rd(root/'R8-current-n100-local-stock.json');fr=actual['frames'][str(ORD)];sf=local['frames'][str(ORD)]
+ assert H(root/'R9-current-n100-local-stock.json')==plan['exact_local_n100_stock_sha256']
+ local=rd(root/'R9-current-n100-local-stock.json');fr=actual['frames'][str(ORD)];sf=local['frames'][str(ORD)]
  assert actual['actor_identities']==local['actor_identities'] and set(fr['fixed']['cast'])==active and set(fr['art'])==set(inv['art']) and set(fr['fixed']['prop_motion'])==set(inv['prop_anchors'])
  assert fr['fixed']['cast']==sf['fixed']['cast'] and fr['fixed']['prop_motion']==sf['fixed']['prop_motion'] and fr['art']==sf['art'],'actual source frame protected role/prop/art state differs from preflight'
  cam=actual['cinematic'][str(ORD)];old=local['cinematic'][str(ORD)]
  assert fr['fixed']['active_camera']==cam['camera']['active']==old['camera']['active']=='04 · So süss' and not cam['camera_inside_closed_solid'] and not cam['near_clip_geometry']
  assert math.dist(cam['camera']['position'],old['camera']['position'])<1e-5 and math.dist(cam['camera']['forward'],old['camera']['forward'])<1e-5 and math.dist(cam['camera']['up'],old['camera']['up'])<1e-5 and abs(cam['camera']['lens']-old['camera']['lens'])<1e-5
- assert H(root/'r8-exact-n100-contact-proof.json')==plan['current_source_contact_sha256'];phys=rd(root/'r8-exact-n100-contact-proof.json')
+ assert H(root/'r9-exact-n100-contact-proof.json')==plan['current_source_contact_sha256'];phys=rd(root/'r9-exact-n100-contact-proof.json')
  assert phys['native_sha256']==N and phys['output_ordinal']==100 and phys['actual_scene_role_visible']==['SISTER03','MOM_REAL'] and not phys['actual_Sister_Mom_cross_geometry']
  assert all(r['valid']>=3 for r in phys['actual_two_leg_floor_support'])
  for r in phys['actual_arms_torso_head_hair_pairs']:
   if any('head' in n.lower()or'hair' in n.lower()for n in r['objects'][1:]):assert r['triangle_pairs']==0
  assert H(root/'scene-r8-standard-proof.json')==plan['current_scene_standard_R6_sha256'];rig=rd(root/'scene-r8-standard-proof.json')
- assert H(root/'r8-hair-safe-action-proof.json')==plan['current_hair_safe_pose_sha256'];hair=rd(root/'r8-hair-safe-action-proof.json');assert rig['new_native_sha256']==hair['previous_native_sha256'] and hair['native_sha256']==N
+ assert H(root/'r8-hair-safe-action-proof.json')==plan['current_hair_safe_pose_sha256'];hair=rd(root/'r8-hair-safe-action-proof.json');assert rig['new_native_sha256']==hair['previous_native_sha256'] and hair['native_sha256']=='46a31c10918dcc29438e1d39835065f54baa16dbb8ab487d6baa98b2e47bc14a'
+ assert H(root/'r9-scene-color-proof.json')==plan['current_color_scene_sha256'] and H(root/'r9-donor-color-proof.json')==plan['current_color_donor_sha256'] and H(root/'r9-owner-scope-and-data.json')==plan['owner_scope_sha256']
+ col=rd(root/'r9-scene-color-proof.json');cd=rd(root/'r9-donor-color-proof.json');scope=rd(root/'r9-owner-scope-and-data.json');assert col['previous_native_sha256']==hair['native_sha256'] and col['new_native_sha256']==N and scope['current_full7_donor_snapshot_sha256']==H(root/s['donor_snapshot']) and scope['current_native_sha256']==N
+ for x in [col,cd]:
+  assert x['packed_images_bytes_unchanged'] and x['only_four_material_datablocks_changed'] and x['other_material_graphs_all_unchanged'] and x['original_geometry_transform_visibility_material_slots_all_objects_sha256']==x['current_geometry_transform_visibility_material_slots_all_objects_sha256'] and len(x['exact_changed_materials'])==4
+ assert col['exact_changed_materials']==cd['exact_changed_materials'] and sorted(scope['actual_identity_region_changes_vs_R8']['SISTER03'])==['hair','wardrobe_appearance'] and all(not v for r,v in scope['actual_identity_region_changes_vs_R8'].items()if r!='SISTER03')
  assert len(rig['normal_full_size_standard_R6_core_local_dimensions'])==6 and all(abs(v-.52)<1e-6 for v in rig['root_whole_child_uniform_scale']) and abs(rig['actual_standard_head_to_torso_width_ratio']-.59892)<1e-5 and rig['other_family_pets_actual_raw_object_states_unchanged']
  beat=next(x for x in c['beats']if x['source_ordinals'][0]<=200<=x['source_ordinals'][1]);assert set([c['mapping'][r]['actor']for r in beat['roles']])=={'SISTER03','MOM_REAL'}
  return {'actual_active5':sorted(active),'actual_full7':sorted(donor['actor_identities']),'actual_visible_roles':['SISTER03','MOM_REAL'],'native_camera':cam['camera'],'source_beat':beat['event'],'language':language,'actual_source_ordinal':200,'exact_role_props_art_same_current_local_n100':True,'scope':'SCENE DIAGNOSTIC ONLY; actual one-frame R6 identity and geometry admission, no full actual stock or production PASS, no V1.1 lock'}

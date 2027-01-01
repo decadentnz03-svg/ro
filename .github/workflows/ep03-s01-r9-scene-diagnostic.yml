@@ -1,19 +1,19 @@
-name: JFCH03 R8 single scene representative diagnostic only
+name: JFCH03 R9 single scene representative diagnostic only
 on:
   push:
-    branches: ["jax-family/de-ch-20270101/ep03-r8-diagnostic"]
-    paths: [".github/workflows/ep03-s01-r8-scene-diagnostic.yml"]
+    branches: ["jax-family/de-ch-20270101/ep03-r9-diagnostic"]
+    paths: [".github/workflows/ep03-s01-r9-scene-diagnostic.yml"]
 permissions:
   contents: write
   actions: read
 jobs:
   scene-diagnostic-only:
-    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep03-r8-diagnostic'
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep03-r9-diagnostic'
     runs-on: ubuntu-22.04
     timeout-minutes: 45
     env:
       JOB_DIR: "JFCH03/S01"
-      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep03-r8-diagnostic"
+      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep03-r9-diagnostic"
       EXPECTED_REPO: "decadentnz03-svg/ro"
       BLENDER_VERSION: "4.3.2"
       PYTHONUNBUFFERED: "1"
@@ -79,7 +79,7 @@ jobs:
               q=pathlib.Path(f);assert not q.is_absolute() and '..' not in q.parts
               (work/q).parent.mkdir(parents=True,exist_ok=True);shutil.copy2(P/q,work/q)
           assert plan['output_ordinal']==100 and plan['blender_frame']==101 and spec['output_ordinals']==[0,139] and spec['blender_first_frame']==1
-          one={**spec,'attempt':'R8-diagnostic-oneframe','output_ordinals':[100,100],'blender_first_frame':101}
+          one={**spec,'attempt':'R9-diagnostic-oneframe','output_ordinals':[100,100],'blender_first_frame':101}
           (work/'spec.json').write_text(json.dumps(one,indent=2)+'\n')
           PY
           python -B production-v1-system/v1.py style-collect "$RUNNER_TEMP/jfch-scene-diagnostic-identity" "$out/actual-one-frame-stock.json" --threads 2 > "$out/actual-one-frame-stock-receipt.json"
@@ -124,7 +124,7 @@ jobs:
           (cd "$out"; find . -type f ! -name SHA256SUMS -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS)
           git add -- "$out/"
           while IFS= read -r file; do case "$file" in "$out/"*) ;; *) exit 2;; esac; done < <(git diff --cached --name-only)
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S01 R8 actual one-scene diagnostic PNG $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S01 R9 actual one-scene diagnostic PNG $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
           export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
           cat > "$GIT_ASKPASS" <<'ASKPASS'
           #!/bin/sh

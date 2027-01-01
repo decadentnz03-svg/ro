@@ -1,0 +1,226 @@
+{
+  "mode": "scene",
+  "previous_native_sha256": "46a31c10918dcc29438e1d39835065f54baa16dbb8ab487d6baa98b2e47bc14a",
+  "new_native_sha256": "aa2bb883eb162e444dd37716412693d23977722504dfa5e5f5997abd537cf4e0",
+  "owner_scope": "Kay white hair and arms/legs only; original R8 black cat accessory intentionally kept distinct, head/face and torso scarf unchanged. White fabric visible on entire arms/legs retaining original rib, denim, outline star through luminance remap only.",
+  "exact_changed_materials": [
+    {
+      "material": "Sister R8 black denim right star outline",
+      "users": [
+        "Sister · snow leg.001"
+      ],
+      "type": "visible white base recolor keeping original source swatch pattern and star outline",
+      "prior_texture_source_node": "Mix (Legacy)",
+      "recolor": "clamp(0.94 - 2.1 * grayscale_original_linear); source dark fabric becomes white, contrasting seam/star remains gray",
+      "all_prior_texture_images": [
+        "R8_black_denim.png",
+        "R8_star_outline_denim_front.png"
+      ]
+    },
+    {
+      "material": "Sister R8 dark ribbed sleeve",
+      "users": [
+        "Sister · black sleeve",
+        "Sister · black sleeve.001"
+      ],
+      "type": "visible white base recolor keeping original source swatch pattern and star outline",
+      "prior_texture_source_node": "Image Texture",
+      "recolor": "clamp(0.94 - 2.1 * grayscale_original_linear); source dark fabric becomes white, contrasting seam/star remains gray",
+      "all_prior_texture_images": [
+        "R8_dark_ribbed_sleeve.png"
+      ]
+    },
+    {
+      "material": "Sister R8 true black denim trousers",
+      "users": [
+        "Sister · snow leg"
+      ],
+      "type": "visible white base recolor keeping original source swatch pattern and star outline",
+      "prior_texture_source_node": "Image Texture",
+      "recolor": "clamp(0.94 - 2.1 * grayscale_original_linear); source dark fabric becomes white, contrasting seam/star remains gray",
+      "all_prior_texture_images": [
+        "R8_black_denim.png"
+      ]
+    },
+    {
+      "material": "Sister exact CatBlack09 neutral black hair",
+      "users": [
+        "Sister · hair #09 CatBlack hair"
+      ],
+      "type": "white hair pigment only",
+      "old_base_linear_rgba": [
+        0.008568125776946545,
+        0.00802319310605526,
+        0.009134058840572834,
+        1.0
+      ],
+      "new_base_linear_rgba": [
+        0.9100000262260437,
+        0.9100000262260437,
+        0.9100000262260437,
+        1.0
+      ]
+    }
+  ],
+  "all_original_packed_images_sha256": {
+    "11-arm.png": [
+      "80f6b47fccf733e19939b10628f3e41ed70bcf53b8f447c5be9828e4484c8625"
+    ],
+    "11-body.png": [
+      "a31b0275f370f6fed4d1c365809fc992a3dfe66636d890c7e99133f93be5ba6a"
+    ],
+    "11-L.png": [
+      "e79d508720398fc2cc337103f2d60f28b98f1f9f85d0f3d0e248ea5e86f7fafb"
+    ],
+    "11-R.png": [
+      "e1e57ee37d80cea6419d193c8c0fe8be0166841f43aaf851d63f5ee00a05d2dd"
+    ],
+    "Genuine exact MISC 0004 PNG": [
+      "a224c5eaf96b062c61e4c31f2137f1b1d92b83f482d428ba76d7551a409e5454"
+    ],
+    "Genuine exact MISC 0047 PNG": [
+      "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298"
+    ],
+    "Genuine exact MISC 0059 PNG": [
+      "d3bdf51c4d4a41221ac2861f2b17d05d14411f2e1b698f7a93b314902489ae3e"
+    ],
+    "mint_arm.png": [
+      "055e7aa4af0b08dfe29809fa72236cc824192c2e41666a2492a6c456501fe25a"
+    ],
+    "mint_legs.png": [
+      "b9f320026ca9d9c43321b23cea9dc20a3b64310dea8e3e769fbd3d744ee4ad4d"
+    ],
+    "mint_torso.png": [
+      "622c27b1e2441c118ec2b3720ae851d76a70b884ad77bd7cd8c283afd1865d24"
+    ],
+    "Mom Misc 59": [
+      "86d3a44a01e979ce26010b3b1cf85261e5b8ac431b7d0c629a3ae41783fc4642"
+    ],
+    "Mom Misc 76 | authorised source reaction": [
+      "f20638e67dc3547b324ea0a9f48823f30f574de5ed260f2d6d31b5a6b17a052b"
+    ],
+    "R6_Sister_deCH_front_print.png": [
+      "e21ca9e9bfa60bf5ec2970a11ee764dde1b89dffc0a8f4fd5fb15b7fc6b494cf"
+    ],
+    "R6_Sister_shirt-jersey.png": [
+      "f9f8f3ad5860cc30ef13fb047c4fc2075e21f441ea6278d352d9b9136c9f9d04"
+    ],
+    "R6_Sister_trouser-cotton.png": [
+      "ce2138b98777879d5af066b8907d67ada0f7cfa225dbb6e96f8593060e8198d7"
+    ],
+    "R8_black_denim.png": [
+      "a83e24360391f291bf1e42eba74d6069d48e28eb847bb8cde126cc9df81d009a"
+    ],
+    "R8_dark_ribbed_sleeve.png": [
+      "66d23e04d7da6994d9bf3bb8cb20e9fcefbe58029198d674bea836e933ad5d98"
+    ],
+    "R8_monochrome_back_side.png": [
+      "d12436eb2b75814a1eb6bb88cc89bb567374c8a0555a6bb2c61c0591b02d9bde"
+    ],
+    "R8_monochrome_torso_scarf_front.png": [
+      "2760d83dd3944a365dff7829e3489e39d50478d4956a5feaad7d0d201b8d000b"
+    ],
+    "R8_star_outline_denim_front.png": [
+      "b903d29b801d6e4e0e442b9cf1c157d1365a212468e46e8289aa6e1955e3b1ef"
+    ],
+    "Redhead Misc 102 | exact PNG over unchanged skin": [
+      "32fa8373ccbf3488c5809ba0f6550e55b9a9b45075099cf0bc17a25408ad51c3"
+    ],
+    "Redhead Misc 18": [
+      "e41f18417d7cd67c4c33e277101c731bb227d056449675df957d6cc73e11be65"
+    ],
+    "Redhead Misc 20 | exact PNG over unchanged skin": [
+      "d68eb50f1a14b982786367188e9e5b2bfdaf47e392375c51575ef890810a4d30"
+    ],
+    "redhead_arm.png": [
+      "539be02d091d1604f6b7ba4626a7ac47c1d34d7fa38f59c271754d5a570ec7b0"
+    ],
+    "redhead_leg.png": [
+      "e35e0c290d3368774ed61a38a67b08870d0a99dd50458e7c6ad254596329c406"
+    ],
+    "redhead_torso.png": [
+      "81b63f2a624ca7d648c989ac053e678770b5d5f231739f05b65fa58942118cc1"
+    ],
+    "S01 Alphabet A-blue": [
+      "557281348550581a5d7e33039328c12945577313659ec22d3aae85c5203b4342"
+    ],
+    "S01 Alphabet A-gold": [
+      "1bcba48df235a9109bc0838c2ef834fb3f015974f925afed65ee6bbef6ce7647"
+    ],
+    "S01 Alphabet A-violet": [
+      "117800e0d7b843b2a0b907496225939e842d8a7c32ed65006bae4f02b0b08f16"
+    ],
+    "S01 Alphabet B-coral": [
+      "24a9b2e1b08904fd5912181169130983cd9caf0131e0921f90de9d5b2ce9687a"
+    ],
+    "S01 Alphabet C-blue": [
+      "69e2b775fc2647248752c370d31f970963f45daab57e20a29287290a446950d9"
+    ],
+    "S01 Alphabet D-gold": [
+      "063c0d8256a461a52181edaf396b0e8ce74dac7b83d07480d3a354b178f0c72a"
+    ],
+    "S01 Alphabet H-blue": [
+      "314e9990a82a940e4c7a1bcd78f138ac4b7c47ce760e61bad1888c81661d3689"
+    ],
+    "S01 Alphabet H-violet": [
+      "d753c74087a985c86458644202b8666ed61dcb4bc01abcffbc50d299f46ef89f"
+    ],
+    "S01 Alphabet K-grass": [
+      "ddfb105dd4bbe69389df1e59d1c43bc8f22cb5a139b01448fb0c0fe6625cb387"
+    ],
+    "S01 Alphabet K-violet": [
+      "ad326fb3141c00d8715cd6c6de8e476f67cf6d14517c0b1db2c880eeb49c371d"
+    ],
+    "S01 Alphabet M-coral": [
+      "98b64c140d659f20c0213eab9e38e29f5f9f2badb1a77e8dc3274ba82bc3f170"
+    ],
+    "S01 Alphabet M-grass": [
+      "439522f08412d36c9cfce82256abb8dda3b3400a22d838342b2a048934a773ac"
+    ],
+    "S01 Alphabet N-grass": [
+      "19a43f98be61a585e020af20797eac41ac338e0cfa40a6624d7f945e68dc784f"
+    ],
+    "S01 Alphabet O-blue": [
+      "98313c1c1c500f52980f35c9f1f778ff383e251569d3fd23829f365e0c7c6c6b"
+    ],
+    "S01 Alphabet O-gold": [
+      "a2054288d0e9a5abc17aa24a5ebae9304fee474e4c67c36b58dd85ad53e5241e"
+    ],
+    "S01 Alphabet P-coral": [
+      "bfbbcd617e898653a94c9de3d1672bdc6c59e9466e3ec70dfb5e29497fa9e861"
+    ],
+    "S01 Alphabet R-coral": [
+      "9f285417f4e7cc06294797e35dedd5f46b3477384c52f9b7743cdd9ae2d64114"
+    ],
+    "S01 Alphabet T-grass": [
+      "9be75626d22fca21ff5954250a9b812c103ba087dd1f2b95be8d775e8b07b087"
+    ],
+    "S01 Alphabet U-gold": [
+      "42e7e2c3eb7a6250fc0d49d8c7004b9727993e718bf4592852f91e0d2b13cc23"
+    ],
+    "S01 Alphabet V-gold": [
+      "bbd6972132c31c81d1f258b9f6818595c07736617a4accbc71ec0e76fb3c0802"
+    ],
+    "S01 Alphabet Y-coral": [
+      "49e7cd2800689c839539d4a9d49c3ff828316b8c4f165ee1435591113775780e"
+    ],
+    "S01 Alphabet Z-violet": [
+      "a3f30a82d91109e7113a60acecf01896c170d1f7d6dd89022b68d99051f6c248"
+    ]
+  },
+  "packed_images_bytes_unchanged": true,
+  "original_geometry_transform_visibility_material_slots_all_objects_sha256": "afd98b6612c25288ced9e1cd33c288272ebfb02b52bbf8372c5ef8ee3bce7897",
+  "current_geometry_transform_visibility_material_slots_all_objects_sha256": "afd98b6612c25288ced9e1cd33c288272ebfb02b52bbf8372c5ef8ee3bce7897",
+  "object_count": 756,
+  "only_four_material_datablocks_changed": true,
+  "other_material_graphs_all_unchanged": true,
+  "actual_face_material_graph_sha256": "5bec933ac7f69b2d7cecff9e67aaf6aa406fe088af97cf0722324a950b6b4b70",
+  "actual_head_material_graph_sha256": "4fe8d4bb0a50ed4e459f6d6ad5f803cd2e61122ba8ced3f7862c72b9495e3057",
+  "root_uniform_scale": [
+    0.5199999809265137,
+    0.5199999809265137,
+    0.5199999809265137
+  ],
+  "black_cat_accessories_unchanged": true,
+  "scope": "Material only, no new mesh, no texture pixel modification, no animation or render. Exact actual new stock identities and n100 contact collected separately."
+}
