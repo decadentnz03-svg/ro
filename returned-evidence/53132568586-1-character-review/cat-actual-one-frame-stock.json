@@ -1,0 +1,1235 @@
+{
+  "actor_identities": {
+    "CAT03": {
+      "face": "f1eac86d3663dc1527ef939cb4fa31f6311b3f396083ef1bcbf2b92b91e5b477",
+      "hair": "13eb98a7275a10a7927bdcf3255de663f6f9baae61ed0cc932d980711f343787",
+      "rig": "df6093f476358ecff06e34167ff7019d2ada24e5ee504ddea0fe63c3a7470220",
+      "skin": "1a079cab3fbaef7a3fd926a3ed720296ec2106bdeded262b51733a2ef02ef4e6",
+      "wardrobe_appearance": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "wardrobe_design": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "blender_first_frame": 1,
+  "camera_render_mapping": [
+    1.0,
+    1.0,
+    100,
+    100
+  ],
+  "cameras": [
+    "Collector only, no scene"
+  ],
+  "cinematic": {
+    "0": {
+      "camera": {
+        "active": "Collector only, no scene",
+        "forward": [
+          0.0,
+          0.982424498,
+          -0.186660707
+        ],
+        "lens": 20.0,
+        "ortho_scale": 6.0,
+        "position": [
+          0.0,
+          -100.0,
+          22.0
+        ],
+        "type": "PERSP",
+        "up": [
+          0.0,
+          0.186660707,
+          0.982424498
+        ]
+      },
+      "camera_inside_closed_solid": [],
+      "near_clip_geometry": [],
+      "rays": [
+        {
+          "category": "actor_or_none",
+          "depth": null,
+          "object": null
+        },
+        {
+          "category": "actor_or_none",
+          "depth": null,
+          "object": null
+        },
+        {
+          "category": "actor_or_none",
+          "depth": null,
+          "object": null
+        },
+        {
+          "category": "actor_or_none",
+          "depth": null,
+          "object": null
+        },
+        {
+          "category": "actor_or_none",
+          "depth": null,
+          "object": null
+        }
+      ],
+      "set_structure": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "diagnostics": {
+    "0": {
+      "camera_points": {
+        "CAT03 actual tabby flank stripe 0": {
+          "center_ndc": [
+            0.732032776,
+            0.489474922,
+            102.156707764
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.0,
+            0.0,
+            1.029999971
+          ]
+        },
+        "CAT03 actual tabby flank stripe 1": {
+          "center_ndc": [
+            0.732032776,
+            0.489474922,
+            102.156707764
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.0,
+            0.0,
+            1.029999971
+          ]
+        },
+        "CAT03 actual tabby flank stripe 2": {
+          "center_ndc": [
+            0.732032776,
+            0.489474922,
+            102.156707764
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.0,
+            0.0,
+            1.029999971
+          ]
+        },
+        "CAT03 actual tabby flank stripe 3": {
+          "center_ndc": [
+            0.732032776,
+            0.489474922,
+            102.156707764
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.0,
+            0.0,
+            1.029999971
+          ]
+        },
+        "CAT03 actual tabby flank stripe 4": {
+          "center_ndc": [
+            0.732032776,
+            0.489474922,
+            102.156707764
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.0,
+            0.0,
+            1.029999971
+          ]
+        },
+        "CAT03 actual tabby flank stripe 5": {
+          "center_ndc": [
+            0.732032776,
+            0.489474922,
+            102.156707764
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.0,
+            0.0,
+            1.029999971
+          ]
+        },
+        "CAT03 chest/body": {
+          "center_ndc": [
+            0.731798053,
+            0.490311235,
+            102.260154724
+          ],
+          "first_hit": "CAT03 white muzzle",
+          "origin_world": [
+            24.0,
+            0.129999995,
+            1.159999967
+          ]
+        },
+        "CAT03 ear pink inset -1": {
+          "center_ndc": [
+            0.731535554,
+            0.492300034,
+            101.309661865
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            23.75,
+            -0.73300004,
+            1.710000038
+          ]
+        },
+        "CAT03 ear pink inset 1": {
+          "center_ndc": [
+            0.736410022,
+            0.492300034,
+            101.309661865
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.25,
+            -0.73300004,
+            1.710000038
+          ]
+        },
+        "CAT03 eye -1": {
+          "center_ndc": [
+            0.733159065,
+            0.490962148,
+            101.015129089
+          ],
+          "first_hit": "CAT03 vertical pupil -1",
+          "origin_world": [
+            23.847000122,
+            -1.067000031,
+            1.529999971
+          ]
+        },
+        "CAT03 eye 1": {
+          "center_ndc": [
+            0.73615092,
+            0.490962148,
+            101.015129089
+          ],
+          "first_hit": "CAT03 vertical pupil 1",
+          "origin_world": [
+            24.152999878,
+            -1.067000031,
+            1.529999971
+          ]
+        },
+        "CAT03 fore shin -1": {
+          "center_ndc": [
+            0.73038584,
+            0.486883402,
+            101.879562378
+          ],
+          "first_hit": "CAT03 fore shin -1",
+          "origin_world": [
+            23.76499939,
+            -0.360000014,
+            0.620000005
+          ]
+        },
+        "CAT03 fore shin 1": {
+          "center_ndc": [
+            0.734942198,
+            0.486883402,
+            101.879562378
+          ],
+          "first_hit": "CAT03 fore shin 1",
+          "origin_world": [
+            24.23500061,
+            -0.360000014,
+            0.620000005
+          ]
+        },
+        "CAT03 head form": {
+          "center_ndc": [
+            0.733807504,
+            0.491208673,
+            101.381278992
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.0,
+            -0.700000048,
+            1.5
+          ]
+        },
+        "CAT03 nose": {
+          "center_ndc": [
+            0.734685361,
+            0.490219474,
+            101.002067566
+          ],
+          "first_hit": "CAT03 nose",
+          "origin_world": [
+            24.0,
+            -1.105000019,
+            1.399999976
+          ]
+        },
+        "CAT03 original pet mouth -1": {
+          "center_ndc": [
+            0.733346879,
+            0.490153551,
+            101.58139801
+          ],
+          "first_hit": "CAT03 white muzzle",
+          "origin_world": [
+            24.0,
+            -0.540000021,
+            1.269999981
+          ]
+        },
+        "CAT03 original pet mouth 1": {
+          "center_ndc": [
+            0.733346879,
+            0.490153551,
+            101.58139801
+          ],
+          "first_hit": "CAT03 white muzzle",
+          "origin_world": [
+            24.0,
+            -0.540000021,
+            1.269999981
+          ]
+        },
+        "CAT03 pointed ear -1": {
+          "center_ndc": [
+            0.731528819,
+            0.492303312,
+            101.312606812
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            23.75,
+            -0.730000019,
+            1.710000038
+          ]
+        },
+        "CAT03 pointed ear 1": {
+          "center_ndc": [
+            0.736403167,
+            0.492303312,
+            101.312606812
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.25,
+            -0.730000019,
+            1.710000038
+          ]
+        },
+        "CAT03 rear shin -1": {
+          "center_ndc": [
+            0.728207231,
+            0.488005579,
+            102.852165222
+          ],
+          "first_hit": "CAT03 white side left",
+          "origin_world": [
+            23.76499939,
+            0.629999995,
+            0.620000005
+          ]
+        },
+        "CAT03 rear shin 1": {
+          "center_ndc": [
+            0.732720494,
+            0.488005579,
+            102.852165222
+          ],
+          "first_hit": "CAT03 white chest",
+          "origin_world": [
+            24.23500061,
+            0.629999995,
+            0.620000005
+          ]
+        },
+        "CAT03 stylized tabby forehead stripe 0": {
+          "center_ndc": [
+            0.733346879,
+            0.490153551,
+            101.58139801
+          ],
+          "first_hit": "CAT03 white muzzle",
+          "origin_world": [
+            24.0,
+            -0.540000021,
+            1.269999981
+          ]
+        },
+        "CAT03 stylized tabby forehead stripe 1": {
+          "center_ndc": [
+            0.733346879,
+            0.490153551,
+            101.58139801
+          ],
+          "first_hit": "CAT03 white muzzle",
+          "origin_world": [
+            24.0,
+            -0.540000021,
+            1.269999981
+          ]
+        },
+        "CAT03 stylized tabby forehead stripe 2": {
+          "center_ndc": [
+            0.733346879,
+            0.490153551,
+            101.58139801
+          ],
+          "first_hit": "CAT03 white muzzle",
+          "origin_world": [
+            24.0,
+            -0.540000021,
+            1.269999981
+          ]
+        },
+        "CAT03 tail rounded segment 0": {
+          "center_ndc": [
+            0.730081201,
+            0.491549045,
+            103.023208618
+          ],
+          "first_hit": "CAT03 head form",
+          "origin_world": [
+            24.0,
+            0.919999957,
+            1.230000019
+          ]
+        },
+        "CAT03 tail rounded segment 1": {
+          "center_ndc": [
+            0.730015874,
+            0.492334247,
+            103.138343811
+          ],
+          "first_hit": "CAT03 chest/body",
+          "origin_world": [
+            24.020000458,
+            1.059999943,
+            1.350000024
+          ]
+        },
+        "CAT03 tail rounded segment 2": {
+          "center_ndc": [
+            0.729899466,
+            0.49311772,
+            103.253486633
+          ],
+          "first_hit": "CAT03 tail rounded segment 2",
+          "origin_world": [
+            24.034641266,
+            1.200000048,
+            1.470000029
+          ]
+        },
+        "CAT03 tail rounded segment 3": {
+          "center_ndc": [
+            0.729694545,
+            0.493899435,
+            103.368629456
+          ],
+          "first_hit": "CAT03 tail rounded segment 3",
+          "origin_world": [
+            24.040000916,
+            1.339999914,
+            1.590000033
+          ]
+        },
+        "CAT03 tail rounded segment 4": {
+          "center_ndc": [
+            0.729387879,
+            0.494679421,
+            103.483764648
+          ],
+          "first_hit": "CAT03 tail rounded segment 4",
+          "origin_world": [
+            24.034641266,
+            1.480000019,
+            1.710000038
+          ]
+        },
+        "CAT03 tail rounded segment 5": {
+          "center_ndc": [
+            0.728993356,
+            0.495457679,
+            103.598907471
+          ],
+          "first_hit": "CAT03 tail rounded segment 5",
+          "origin_world": [
+            24.020000458,
+            1.620000005,
+            1.830000043
+          ]
+        },
+        "CAT03 tail rounded segment 6": {
+          "center_ndc": [
+            0.728548646,
+            0.496234208,
+            103.714050293
+          ],
+          "first_hit": "CAT03 tail rounded segment 6",
+          "origin_world": [
+            24.0,
+            1.75999999,
+            1.950000048
+          ]
+        },
+        "CAT03 vertical pupil -1": {
+          "center_ndc": [
+            0.733208954,
+            0.49093762,
+            100.993515015
+          ],
+          "first_hit": "CAT03 vertical pupil -1",
+          "origin_world": [
+            23.847000122,
+            -1.088999987,
+            1.529999971
+          ]
+        },
+        "CAT03 vertical pupil 1": {
+          "center_ndc": [
+            0.736201465,
+            0.49093762,
+            100.993515015
+          ],
+          "first_hit": "CAT03 vertical pupil 1",
+          "origin_world": [
+            24.152999878,
+            -1.088999987,
+            1.529999971
+          ]
+        },
+        "CAT03 white chest": {
+          "center_ndc": [
+            0.733282566,
+            0.489350557,
+            101.609397888
+          ],
+          "first_hit": "CAT03 white muzzle",
+          "origin_world": [
+            24.0,
+            -0.540000021,
+            1.120000005
+          ]
+        },
+        "CAT03 white muzzle": {
+          "center_ndc": [
+            0.734378695,
+            0.490090579,
+            101.13420105
+          ],
+          "first_hit": "CAT03 nose",
+          "origin_world": [
+            24.0,
+            -0.980000019,
+            1.350000024
+          ]
+        },
+        "CAT03 white paw -1 fore": {
+          "center_ndc": [
+            0.730306983,
+            0.484427094,
+            101.91444397
+          ],
+          "first_hit": "CAT03 white paw -1 fore",
+          "origin_world": [
+            23.76499939,
+            -0.410000026,
+            0.169999957
+          ]
+        },
+        "CAT03 white paw -1 rear": {
+          "center_ndc": [
+            0.728129864,
+            0.485572129,
+            102.887039185
+          ],
+          "first_hit": "CAT03 white paw -1 rear",
+          "origin_world": [
+            23.76499939,
+            0.579999983,
+            0.169999957
+          ]
+        },
+        "CAT03 white paw 1 fore": {
+          "center_ndc": [
+            0.734861732,
+            0.484427094,
+            101.91444397
+          ],
+          "first_hit": "CAT03 white paw 1 fore",
+          "origin_world": [
+            24.23500061,
+            -0.410000026,
+            0.169999957
+          ]
+        },
+        "CAT03 white paw 1 rear": {
+          "center_ndc": [
+            0.732641578,
+            0.485572129,
+            102.887039185
+          ],
+          "first_hit": "CAT03 white paw 1 rear",
+          "origin_world": [
+            24.23500061,
+            0.579999983,
+            0.169999957
+          ]
+        },
+        "CAT03 white side left": {
+          "center_ndc": [
+            0.728734016,
+            0.489222318,
+            102.420982361
+          ],
+          "first_hit": "CAT03 white side left",
+          "origin_world": [
+            23.719999313,
+            0.25,
+            0.929999948
+          ]
+        },
+        "CAT03 white side right": {
+          "center_ndc": [
+            0.733532131,
+            0.489308327,
+            102.642715454
+          ],
+          "first_hit": "CAT03 white muzzle",
+          "origin_world": [
+            24.270000458,
+            0.469999999,
+            0.899999976
+          ]
+        }
+      },
+      "intersection_candidates": [],
+      "support_rays": []
+    }
+  },
+  "engine": "BLENDER_EEVEE_NEXT",
+  "fps": "30/1",
+  "frame_range": [
+    0,
+    0
+  ],
+  "frames": {
+    "0": {
+      "art": {},
+      "fixed": {
+        "active_camera": "Collector only, no scene",
+        "actor_anchors": {
+          "CAT03": {
+            "CAT03": [
+              24.0,
+              0.0,
+              0.0
+            ],
+            "CAT03 Head": [
+              24.0,
+              -0.540000021,
+              1.269999981
+            ],
+            "CAT03 Tail": [
+              24.0,
+              0.829999983,
+              1.110000014
+            ],
+            "CAT03 Torso": [
+              24.0,
+              0.0,
+              1.029999971
+            ],
+            "CAT03 actual tabby flank stripe 0": [
+              24.0,
+              0.0,
+              1.029999971
+            ],
+            "CAT03 actual tabby flank stripe 1": [
+              24.0,
+              0.0,
+              1.029999971
+            ],
+            "CAT03 actual tabby flank stripe 2": [
+              24.0,
+              0.0,
+              1.029999971
+            ],
+            "CAT03 actual tabby flank stripe 3": [
+              24.0,
+              0.0,
+              1.029999971
+            ],
+            "CAT03 actual tabby flank stripe 4": [
+              24.0,
+              0.0,
+              1.029999971
+            ],
+            "CAT03 actual tabby flank stripe 5": [
+              24.0,
+              0.0,
+              1.029999971
+            ],
+            "CAT03 chest/body": [
+              24.0,
+              0.129999995,
+              1.159999967
+            ],
+            "CAT03 ear pink inset -1": [
+              23.75,
+              -0.73300004,
+              1.710000038
+            ],
+            "CAT03 ear pink inset 1": [
+              24.25,
+              -0.73300004,
+              1.710000038
+            ],
+            "CAT03 eye -1": [
+              23.847000122,
+              -1.067000031,
+              1.529999971
+            ],
+            "CAT03 eye 1": [
+              24.152999878,
+              -1.067000031,
+              1.529999971
+            ],
+            "CAT03 fore limb -1": [
+              23.76499939,
+              -0.360000014,
+              1.029999971
+            ],
+            "CAT03 fore limb 1": [
+              24.23500061,
+              -0.360000014,
+              1.029999971
+            ],
+            "CAT03 fore shin -1": [
+              23.76499939,
+              -0.360000014,
+              0.620000005
+            ],
+            "CAT03 fore shin 1": [
+              24.23500061,
+              -0.360000014,
+              0.620000005
+            ],
+            "CAT03 head form": [
+              24.0,
+              -0.700000048,
+              1.5
+            ],
+            "CAT03 nose": [
+              24.0,
+              -1.105000019,
+              1.399999976
+            ],
+            "CAT03 original pet mouth -1": [
+              24.0,
+              -0.540000021,
+              1.269999981
+            ],
+            "CAT03 original pet mouth 1": [
+              24.0,
+              -0.540000021,
+              1.269999981
+            ],
+            "CAT03 pointed ear -1": [
+              23.75,
+              -0.730000019,
+              1.710000038
+            ],
+            "CAT03 pointed ear 1": [
+              24.25,
+              -0.730000019,
+              1.710000038
+            ],
+            "CAT03 rear limb -1": [
+              23.76499939,
+              0.629999995,
+              1.029999971
+            ],
+            "CAT03 rear limb 1": [
+              24.23500061,
+              0.629999995,
+              1.029999971
+            ],
+            "CAT03 rear shin -1": [
+              23.76499939,
+              0.629999995,
+              0.620000005
+            ],
+            "CAT03 rear shin 1": [
+              24.23500061,
+              0.629999995,
+              0.620000005
+            ],
+            "CAT03 stylized tabby forehead stripe 0": [
+              24.0,
+              -0.540000021,
+              1.269999981
+            ],
+            "CAT03 stylized tabby forehead stripe 1": [
+              24.0,
+              -0.540000021,
+              1.269999981
+            ],
+            "CAT03 stylized tabby forehead stripe 2": [
+              24.0,
+              -0.540000021,
+              1.269999981
+            ],
+            "CAT03 tail rounded segment 0": [
+              24.0,
+              0.919999957,
+              1.230000019
+            ],
+            "CAT03 tail rounded segment 1": [
+              24.020000458,
+              1.059999943,
+              1.350000024
+            ],
+            "CAT03 tail rounded segment 2": [
+              24.034641266,
+              1.200000048,
+              1.470000029
+            ],
+            "CAT03 tail rounded segment 3": [
+              24.040000916,
+              1.339999914,
+              1.590000033
+            ],
+            "CAT03 tail rounded segment 4": [
+              24.034641266,
+              1.480000019,
+              1.710000038
+            ],
+            "CAT03 tail rounded segment 5": [
+              24.020000458,
+              1.620000005,
+              1.830000043
+            ],
+            "CAT03 tail rounded segment 6": [
+              24.0,
+              1.75999999,
+              1.950000048
+            ],
+            "CAT03 vertical pupil -1": [
+              23.847000122,
+              -1.088999987,
+              1.529999971
+            ],
+            "CAT03 vertical pupil 1": [
+              24.152999878,
+              -1.088999987,
+              1.529999971
+            ],
+            "CAT03 white chest": [
+              24.0,
+              -0.540000021,
+              1.120000005
+            ],
+            "CAT03 white muzzle": [
+              24.0,
+              -0.980000019,
+              1.350000024
+            ],
+            "CAT03 white paw -1 fore": [
+              23.76499939,
+              -0.410000026,
+              0.169999957
+            ],
+            "CAT03 white paw -1 rear": [
+              23.76499939,
+              0.579999983,
+              0.169999957
+            ],
+            "CAT03 white paw 1 fore": [
+              24.23500061,
+              -0.410000026,
+              0.169999957
+            ],
+            "CAT03 white paw 1 rear": [
+              24.23500061,
+              0.579999983,
+              0.169999957
+            ],
+            "CAT03 white side left": [
+              23.719999313,
+              0.25,
+              0.929999948
+            ],
+            "CAT03 white side right": [
+              24.270000458,
+              0.469999999,
+              0.899999976
+            ]
+          }
+        },
+        "cameras": "5a8ea8fc4c0ec16e576e50da9ae07d815c5979c1c80ec11f7302d2adb70767ae",
+        "cast": {
+          "CAT03": "e45f2fe730b03af10ece48b388e65c8abe0c06b6360fbd339e92117631d53144"
+        },
+        "prop_motion": {}
+      }
+    }
+  },
+  "inventory_sha256": "5077f837e3be76ccfa84b28b6f21ce59cdb26f3ec3ab8e17c6dea4ff9d822407",
+  "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
+  "method": "actual-loaded-blender-style-v1",
+  "native_sha256": "b3b70f601743288b8abf4b41f192fb78e1cf8fb1c6494662f53406b34b1c5f5d",
+  "prop_anchors": {},
+  "resolution": [
+    1080,
+    1920
+  ],
+  "roles": {
+    "CAT03": [
+      {
+        "native_joint": true,
+        "object": "CAT03",
+        "part_id": "CAT03",
+        "rest_id": "abbfd1210a70cd21379621febac04ae6d22216839ca091f842abba1529d3cf26"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Head",
+        "part_id": "CAT03 Head",
+        "rest_id": "21853dc65e11d860ac80e48aa7674f348b389ed640b04837f4721f5ce88bb49d"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Tail",
+        "part_id": "CAT03 Tail",
+        "rest_id": "e995688c1044dd379a3ac33af7d424080a71fbb70db49ef3be6565e1848cc0dc"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Torso",
+        "part_id": "CAT03 Torso",
+        "rest_id": "903003b81ae3a652a199ccb4120d351de6612b7ea1388776be3b68d095bcabb2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 actual tabby flank stripe 0",
+        "part_id": "CAT03 actual tabby flank stripe 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 actual tabby flank stripe 1",
+        "part_id": "CAT03 actual tabby flank stripe 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 actual tabby flank stripe 2",
+        "part_id": "CAT03 actual tabby flank stripe 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 actual tabby flank stripe 3",
+        "part_id": "CAT03 actual tabby flank stripe 3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 actual tabby flank stripe 4",
+        "part_id": "CAT03 actual tabby flank stripe 4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 actual tabby flank stripe 5",
+        "part_id": "CAT03 actual tabby flank stripe 5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 chest/body",
+        "part_id": "CAT03 chest/body"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "CAT03 ear pink inset -1",
+        "part_id": "CAT03 ear pink inset -1"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "CAT03 ear pink inset 1",
+        "part_id": "CAT03 ear pink inset 1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye -1",
+        "part_id": "CAT03 eye -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye 1",
+        "part_id": "CAT03 eye 1"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 fore limb -1",
+        "part_id": "CAT03 fore limb -1",
+        "rest_id": "4cc508a16029c235786e2d093945a5ed0736515bfa680d9b99131460dab606f7"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 fore limb 1",
+        "part_id": "CAT03 fore limb 1",
+        "rest_id": "b500e4e1869a7d02c8e81be1151fdec4d138c6d4a708a05d1849ce6c310ee08d"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 fore shin -1",
+        "part_id": "CAT03 fore shin -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 fore shin 1",
+        "part_id": "CAT03 fore shin 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 head form",
+        "part_id": "CAT03 head form"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 nose",
+        "part_id": "CAT03 nose"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 original pet mouth -1",
+        "part_id": "CAT03 original pet mouth -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 original pet mouth 1",
+        "part_id": "CAT03 original pet mouth 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 pointed ear -1",
+        "part_id": "CAT03 pointed ear -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 pointed ear 1",
+        "part_id": "CAT03 pointed ear 1"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 rear limb -1",
+        "part_id": "CAT03 rear limb -1",
+        "rest_id": "263d9663928a2fb80b0e2f817cbb9cd0a554be89681d5759d8270b30139d48b0"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 rear limb 1",
+        "part_id": "CAT03 rear limb 1",
+        "rest_id": "4834d1aee81516872493e059d10c83580bd1dff31bc720355c75f05472c1460b"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 rear shin -1",
+        "part_id": "CAT03 rear shin -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 rear shin 1",
+        "part_id": "CAT03 rear shin 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 stylized tabby forehead stripe 0",
+        "part_id": "CAT03 stylized tabby forehead stripe 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 stylized tabby forehead stripe 1",
+        "part_id": "CAT03 stylized tabby forehead stripe 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 stylized tabby forehead stripe 2",
+        "part_id": "CAT03 stylized tabby forehead stripe 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 0",
+        "part_id": "CAT03 tail rounded segment 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 1",
+        "part_id": "CAT03 tail rounded segment 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 2",
+        "part_id": "CAT03 tail rounded segment 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 3",
+        "part_id": "CAT03 tail rounded segment 3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 4",
+        "part_id": "CAT03 tail rounded segment 4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 5",
+        "part_id": "CAT03 tail rounded segment 5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 6",
+        "part_id": "CAT03 tail rounded segment 6"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 vertical pupil -1",
+        "part_id": "CAT03 vertical pupil -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 vertical pupil 1",
+        "part_id": "CAT03 vertical pupil 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 white chest",
+        "part_id": "CAT03 white chest"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 white muzzle",
+        "part_id": "CAT03 white muzzle"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 white paw -1 fore",
+        "part_id": "CAT03 white paw -1 fore"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 white paw -1 rear",
+        "part_id": "CAT03 white paw -1 rear"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 white paw 1 fore",
+        "part_id": "CAT03 white paw 1 fore"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 white paw 1 rear",
+        "part_id": "CAT03 white paw 1 rear"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 white side left",
+        "part_id": "CAT03 white side left"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 white side right",
+        "part_id": "CAT03 white side right"
+      }
+    ]
+  },
+  "schema": 1
+}
