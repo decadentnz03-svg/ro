@@ -1,0 +1,53 @@
+{
+  "owner_request": "Only characters A3 actually self-built, no sourced/imported full characters counted. Individual actual GH pictures first, root deliver direct images after producer source-left/right self-review.",
+  "self_built_active": [
+    {
+      "actor": "SISTER03",
+      "source_role": "sister",
+      "actual_source_n": 100,
+      "native_rig": "six true rigid core meshes/pivots, own body proportion/hair/wardrobe; genuine exact Misc47 source face"
+    },
+    {
+      "actor": "DOG03",
+      "source_role": "dog",
+      "actual_source_n": 52,
+      "native_rig": "original self-built canine, legs/body/head/tail, bright collar and original pet facial anatomy"
+    }
+  ],
+  "self_built_existing_offstage": [
+    {
+      "actor": "CAT03",
+      "source_role": "cat",
+      "source_reference_n": 162,
+      "source_reference_F": 324,
+      "neutral_native_frame1": 1,
+      "native_rig": "original self-built existing pet donor; source-corrected stylized orange tabby/white front legs/eyes; actual neutral actor-only no scene2"
+    }
+  ],
+  "not_counted_as_A3_self_built": [
+    "Redhead canonical native",
+    "MOM_REAL recovered canonical base",
+    "DAD | R6 exact approved Dad-V4 donor",
+    "GRANDPA03 authentic prior A1 actor-only reuse, only original A3 spectacles accessory"
+  ],
+  "R5_actual_all_sides": {
+    "scope": "Three original producer roles only, actual source design references and complete 360 native. Same source and active membership, no new offstage scene.",
+    "native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+    "full7_donor_sha256": "59efb961b06b5ed89fdca60e941c2b84f9fde0efdae3897da3d5a55c47d98d85",
+    "exact_role_owner_counts": {
+      "SISTER03": 88,
+      "DOG03": 93,
+      "CAT03": 37
+    },
+    "source_angle_evidence": {
+      "path": "r5-source-angle-evidence.json",
+      "sha256": "d795bcc30530728fdb49c6305f99a6f06b77c2fa388a6907d2eea7880d2ec59c"
+    },
+    "current_authoring": {
+      "original_r5_author_sha256": "b6ec7def5ba824d5388c276159bc95a8ffc6686f8b1273567b6539c6587fe637",
+      "attachment_fix_sha256": "1fff2dcf7c149533791ed7ab943cfe9c2d11d9c8fae4eec61e8a7f24ebf312af",
+      "inventory_role_fix_sha256": "c9d5bb28c1e3ccd8cc131ef28c9900b48b3f8da894ab0f9febf99144349ccf19",
+      "actual_r5_full7_code_scope": "Self-built Sister/Dog and existing Cat donor only; all4 canonical other actors identities remain exact R4; genuine human PNG unchanged; no new scene or media render."
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "source_pts_count": 2796,
+  "source_time_base": "1/15360",
+  "source_pts_step": 256,
+  "output_clock": "30/1",
+  "all_mapped_source_images_viewed_sequentially": 1398,
+  "source_ordinals_exact": "F=2*n, n=0..1397; odd 60fps source frames not independently visualized because exact 30fps mapping",
+  "direct_decode_raw_rgb_54x96_sha256": "4c6ca3bd0078ca93d9f645ae8ae077c6c45228c4ca3bd874b8c9c0fcf0ecd5e0",
+  "source_sheets_private": [
+    {
+      "n": [
+        0,
+        139
+      ],
+      "sha256": "b431b715cb008d97004857c0281b72205b765a42ff920f30d257fa664f3a9608"
+    },
+    {
+      "n": [
+        140,
+        279
+      ],
+      "sha256": "4d8a3e960842ecaa053556a420a647fc4e5de71183f9fc15cb7d920c370593bf"
+    },
+    {
+      "n": [
+        280,
+        419
+      ],
+      "sha256": "cada6d7523c024958bed670391888929523ff501b63a526e3d1b1e07e70802e4"
+    },
+    {
+      "n": [
+        420,
+        559
+      ],
+      "sha256": "77aa937d477e88793c98a4d8971cb118b736cfcec9a45e2cbb7427d3699bbbae"
+    },
+    {
+      "n": [
+        560,
+        699
+      ],
+      "sha256": "f4728b7b74c8f9e84242b3263db186a9e7a8b1e77698ef1919889633f2e1bf0e"
+    },
+    {
+      "n": [
+        700,
+        839
+      ],
+      "sha256": "f4ad38c4d85a43ae3da70cd2b600c4026448b21cecf33269ddf50ff70f159149"
+    },
+    {
+      "n": [
+        840,
+        979
+      ],
+      "sha256": "43b0193b6581343e68feed7d667c0989058d4ac83a747c258b78dfb5f6c84f82"
+    },
+    {
+      "n": [
+        980,
+        1119
+      ],
+      "sha256": "5628dfbea271b16bd1eb9f9ffede457e29f6d183195b54bb5c719546ee38cf1e"
+    },
+    {
+      "n": [
+        1120,
+        1259
+      ],
+      "sha256": "00674419084e0463f0d0a063e59f32fcfad0cae0456ad8052d3ef887bc36718e"
+    },
+    {
+      "n": [
+        1260,
+        1397
+      ],
+      "sha256": "1a387af598fef97d10aae3100308dde05a5716277a0cd869f6a661a0ca152166"
+    }
+  ],
+  "detail_frames": [
+    0,
+    10,
+    20,
+    31,
+    41,
+    42,
+    45,
+    48,
+    52,
+    59,
+    60,
+    62,
+    66,
+    72,
+    75,
+    81,
+    82,
+    90,
+    100,
+    109,
+    114,
+    115,
+    120,
+    127,
+    135,
+    139
+  ],
+  "source_audio_review": "Decoded full supplied AAC stereo 2,058,240 pairs/46.672109s, per-beat RMS and peaks in private-source-audio-metrics.json. Visual English captions and picture; no listening/transcription tools established, residual dialogue/M&E unverified, no speech or audio production. Some actual source float windows >0 dBFS peak; source mix retention/voice level and clipping require later audition. No raw frames/audio to GitHub.",
+  "R6_catalog": {
+    "shared_root_branch": "viet/jax-r6-motion",
+    "exact_root_pin": "06547376c2af2385ecaaba183df4e6f8fae10133",
+    "actual_catalog_path": "assets/r6-blender/README.md",
+    "catalog_sha256": "bb2d1333e13775f476c54d23028ef3efb56aae5579b8bf60e28043aae6bf5128",
+    "lookup": "010-014 and 048 generic idles; 054 bodybuilder 10.13s; 062 face-frame 6.62s; 016/017/043 jump, 030/031/051 walk irrelevant because S01 poses standing/stationary and explicit custom raised arms/facepalm/clasp. Source-specific gestures timed to actual n0..139, clips do not provide matching rigid act/prop geometry/role; no imported Action. Creator Store links do not independently prove off-platform reuse; no rights inference.",
+    "branch_proof": "Root-pinned exact Git blob catalog SOURCE_PINS.txt; no extra local branch checkout because no Action selected, root centralized repository check."
+  },
+  "scope": "Producer directly inspected all 1,398 exact source images sequentially in private sheets, source role/camera/word/material evidence refined. This is not continuous audio playback and not future 100% paired target render QA or visual acceptance. S01 only native authored."
+}
