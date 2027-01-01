@@ -1,0 +1,42 @@
+{
+  "command": [
+    "ffmpeg",
+    "-hide_banner",
+    "-v",
+    "warning",
+    "-nostdin",
+    "-framerate",
+    "30",
+    "-start_number",
+    "0",
+    "-i",
+    "/home/runner/work/_temp/ep03-preview-aggregate-67_t0fuu/ordered-original-pngs/preview_%08d.png",
+    "-frames:v",
+    "116",
+    "-an",
+    "-c:v",
+    "libx264",
+    "-pix_fmt",
+    "yuv420p",
+    "-preset",
+    "fast",
+    "-crf",
+    "18",
+    "-threads",
+    "2",
+    "-movflags",
+    "+faststart",
+    "/home/runner/work/ro/ro/returned-preview/53174705389-1/EP03_S02_R7_540p_review_mute.mp4"
+  ],
+  "frames": 116,
+  "global_scene_ordinals": [
+    140,
+    255
+  ],
+  "local_encoded_ordinals": [
+    0,
+    115
+  ],
+  "method": "direct numbered immutable actual PNG hardlinks, no image2pipe or filters, no flip/reverse, no optional timescale flags",
+  "source_ordinals_chronological": true
+}
