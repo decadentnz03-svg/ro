@@ -91,13 +91,13 @@ def print_grade(rgb,f):
     counts=np.bincount(crop.ravel(),minlength=256)
     rank=(counts.cumsum()-.5*counts)*100/crop.size
     # Never smooth through a cut or average the onset of the flash away.
-    radius=0 if 49<=f<=59 else 2
+    radius=0 if 40<=f<=59 else 2
     target=np.mean([REFERENCE['source'][k]['q'] for k in
                     range(max(start,f-radius),min(end,f+radius+1))],axis=0)
     x=np.arange(256)
     lut=np.interp(rank,np.arange(101),target)
     lut=np.convolve(np.pad(lut,(2,2),mode='edge'),[.06,.24,.4,.24,.06],'valid')
-    amount=(.77,.78,.89,.84,.91,.90,.86,.84,.88,.79)[shot]
+    amount=(.77,.78,.98,.84,.91,.90,.86,.84,.88,.79)[shot]
     result=cv2.LUT(y,np.rint(amount*lut+(1-amount)*x).astype('uint8'))
     # Scale darker colours proportionally. Roll bright colours towards white
     # only where pure gain would exceed the display gamut.
@@ -110,7 +110,17 @@ def print_grade(rgb,f):
         # Retain blue chroma in midtones as the room drops into shadow.
         blue=rgb[:,:,2].astype('f')
         mask=np.clip((blue-rgb[:,:,0]-32)/40,0,1)*np.clip((blue-rgb[:,:,1]-16)/32,0,1)
-        out[:,:,2]+=mask*np.maximum(0,.86*blue-out[:,:,2])
+        added=mask*np.maximum(0,.82*blue-out[:,:,2])
+        out[:,:,2]+=added
+        # Pay for the cool reflection with less neutral fill on this fabric.
+        # Keep the Rec.601 luminance close to the shadow curve.
+        cost=.114*added
+        red_cut=np.minimum(out[:,:,0],cost/.886)
+        green_cut=np.minimum(out[:,:,1],(cost-.299*red_cut)/.587)
+        out[:,:,0]-=red_cut
+        out[:,:,1]-=green_cut
+        remaining=np.maximum(0,cost-.299*red_cut-.587*green_cut)
+        out[:,:,2]-=np.minimum(remaining/.114,np.maximum(0,out[:,:,2]-119))
     if shot>=3:
         # Keep ivory in the gate even when one channel reaches the display limit.
         out[:,:,2]-=np.clip((result.astype('f')-208)*.38,0,16)
