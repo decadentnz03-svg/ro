@@ -1,0 +1,138 @@
+{
+  "base_actual_R3b_sha256": "95686eb09419c4590f0559b758ba3f9cc8a1bb0918e448524ae3ac05406b6477",
+  "actual_R4_sha256": "4e1040adfcf159ac0d6018038e1c2f08aba9fa26194d94d8f950b2fdc1052708",
+  "root_xy_fixed_all130": [
+    1.33,
+    1.04
+  ],
+  "native_root_yaw_early_late": [
+    -1,
+    -45
+  ],
+  "jax_native_right_shoulder_xyz_degrees": [
+    -42,
+    -15,
+    -3
+  ],
+  "actual_candidate_bvh_method": "Actual Blender local evaluated triangle polygons transformed by candidate native world matrices; broad AABB filters only then BVH overlap; actual independent all130 reopen required",
+  "pose_phase_solution": {
+    "0": {
+      "q": [
+        0.05707956477999687,
+        -0.9898930191993713,
+        0.07870085537433624,
+        0.10324715822935104
+      ],
+      "tip": [
+        0.48507899045944214,
+        0.550140380859375,
+        5.351029396057129
+      ],
+      "grip": [
+        0.14543010294437408,
+        0.9780353903770447,
+        5.068811893463135
+      ],
+      "blade_min_surface_gap": 0.9724182486534119,
+      "arm_bvh_overlap": 0,
+      "clipper_body_BVH_overlap": 0,
+      "clipper_scalp_BVH_overlap": 0,
+      "max_intentional_tooth_surface_depth": 0.0
+    },
+    "73": {
+      "q": [
+        0.4691791832447052,
+        -0.8650392293930054,
+        0.14860615134239197,
+        0.09743797034025192
+      ],
+      "tip": [
+        -0.731269896030426,
+        0.6743918657302856,
+        4.350412845611572
+      ],
+      "grip": [
+        -0.48609352111816406,
+        1.219059944152832,
+        4.496451377868652
+      ],
+      "blade_min_surface_gap": 0.14679446816444397,
+      "arm_bvh_overlap": 0,
+      "clipper_body_BVH_overlap": 0,
+      "clipper_scalp_BVH_overlap": 0,
+      "max_intentional_tooth_surface_depth": 0.0
+    },
+    "82": {
+      "q": [
+        0.4464820623397827,
+        -0.8825780153274536,
+        0.11374863237142563,
+        0.09365418553352356
+      ],
+      "tip": [
+        -0.6499743461608887,
+        0.6412713527679443,
+        4.429846286773682
+      ],
+      "grip": [
+        -0.44047725200653076,
+        1.2088372707366943,
+        4.539764404296875
+      ],
+      "blade_min_surface_gap": 0.15252113342285156,
+      "arm_bvh_overlap": 0,
+      "clipper_body_BVH_overlap": 0,
+      "clipper_scalp_BVH_overlap": 0,
+      "max_intentional_tooth_surface_depth": 0.0
+    },
+    "97": {
+      "q": [
+        0.43721073865890503,
+        -0.8955721855163574,
+        -0.04166506975889206,
+        0.0711430162191391
+      ],
+      "tip": [
+        -0.4527589976787567,
+        0.45576217770576477,
+        4.439723491668701
+      ],
+      "grip": [
+        -0.4077344536781311,
+        1.0670756101608276,
+        4.488415718078613
+      ],
+      "blade_min_surface_gap": 0.01991070620715618,
+      "arm_bvh_overlap": 0,
+      "clipper_body_BVH_overlap": 0,
+      "clipper_scalp_BVH_overlap": 0,
+      "max_intentional_tooth_surface_depth": 0.0
+    },
+    "106": {
+      "q": [
+        0.4412227272987366,
+        -0.8898206353187561,
+        0.0755871832370758,
+        0.08847717195749283
+      ],
+      "tip": [
+        -0.5983694791793823,
+        0.5949046611785889,
+        4.442668437957764
+      ],
+      "grip": [
+        -0.42894312739372253,
+        1.1786776781082153,
+        4.535436153411865
+      ],
+      "blade_min_surface_gap": 0.138955220580101,
+      "arm_bvh_overlap": 0,
+      "clipper_body_BVH_overlap": 0,
+      "clipper_scalp_BVH_overlap": 0,
+      "max_intentional_tooth_surface_depth": 0.0
+    }
+  },
+  "source_cuff_release_and_hair_track_unchanged": true,
+  "R3b_lights_camera_materials_native_unchanged": true,
+  "no_final_pass": true
+}

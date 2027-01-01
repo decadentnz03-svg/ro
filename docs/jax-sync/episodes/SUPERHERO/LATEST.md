@@ -1,5 +1,5 @@
 # SUPERHERO — latest documentation checkpoint
 
-[Open checkpoint docs](checkpoints/ed1e5aab734dd735691ceb7ad43fce88e9c73dada9789a63efbb7e4466ddd3e3/) · 136 files. [Exact inventory](checkpoints/ed1e5aab734dd735691ceb7ad43fce88e9c73dada9789a63efbb7e4466ddd3e3/CHECKPOINT.json).
+[Open checkpoint docs](checkpoints/88f0e99cfce69a5932831b692d64ebad2fd099435487e8289cf6e0504486203c/) · 137 files. [Exact inventory](checkpoints/88f0e99cfce69a5932831b692d64ebad2fd099435487e8289cf6e0504486203c/CHECKPOINT.json).
 
 This is documentation/recovery evidence, not a visual or scene PASS. Native media/rigs remain private.

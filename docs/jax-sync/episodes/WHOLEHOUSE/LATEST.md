@@ -1,5 +1,5 @@
 # WHOLEHOUSE — latest documentation checkpoint
 
-[Open checkpoint docs](checkpoints/3a452c1085cbc2158ca163f6fddaf9e010f018b827106793504b108994775e25/) · 132 files. [Exact inventory](checkpoints/3a452c1085cbc2158ca163f6fddaf9e010f018b827106793504b108994775e25/CHECKPOINT.json).
+[Open checkpoint docs](checkpoints/d314c6544fbb5667c86addb0bc59db7e27c805ed4a9e0b407ea5c3b314fb2898/) · 133 files. [Exact inventory](checkpoints/d314c6544fbb5667c86addb0bc59db7e27c805ed4a9e0b407ea5c3b314fb2898/CHECKPOINT.json).
 
 This is documentation/recovery evidence, not a visual or scene PASS. Native media/rigs remain private.
