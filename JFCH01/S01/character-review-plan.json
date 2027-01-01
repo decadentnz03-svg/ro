@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "purpose": "character_review_only_no_scene_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep01",
+  "episode": "JFCH01",
+  "scene": "S01",
+  "native_sha256": "588d4d23440bc0ee51f339ab8708235ac8d7ba65ed930ef4860275722f44f470",
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "source_clock_sha256": "dec159e250745d85e8564a914dd0fcbdd94d688767558ba9245dba7302ddfbd6",
+  "donor_snapshot_sha256": "4e927ce44bd7bdf310aeadc1d86476064107044717a6f9c2e7ea424ec00c3332",
+  "review_live_external_dependencies": [],
+  "tool_sha256": {
+    "character_review_admission.py": "efb368e686c0b69bbab8bae16ef4fe5c3530219be52bfdf6413c921d4fc6211f",
+    "character_review_blender.py": "016178987bc89a7cc4a8b26961f5532a1003da9ddecc979fcec14559341c1c54",
+    "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+    "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+    "style_guard.py": "08221a3773fcb4142b4fc10b7869ec80f76941bc59a49577288e258a532a2a52",
+    "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
+    "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
+    "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
+    "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8"
+  },
+  "portraits": [
+    {
+      "id": "grandma_first_give",
+      "role": "grandmother",
+      "source_role_id": "grandmother",
+      "actor": "FR01.Grandma",
+      "output_ordinal": 24,
+      "source_ordinal": 48,
+      "source_pts": 12288,
+      "time_base": "1/15360",
+      "yaw_deg": 20,
+      "source_role_framing_note": "Original f48: cheerful white coiled hair floral elder, full role in source doorway, parcel omitted only focused silhouette review."
+    },
+    {
+      "id": "jax_first_reaction",
+      "role": "lead",
+      "source_role_id": "older-black-haired-son",
+      "actor": "Redhead",
+      "output_ordinal": 38,
+      "source_ordinal": 76,
+      "source_pts": 19456,
+      "time_base": "1/15360",
+      "yaw_deg": -38,
+      "source_role_framing_note": "Original f76: older black-haired source lead left profile concerned gift receiver. Canonical target Redhead red hair red-black jacket/star necklace deliberately source-role recast; exact protected face/rig."
+    },
+    {
+      "id": "brother_front_reaction",
+      "role": "younger",
+      "source_role_id": "younger-black-haired-brother",
+      "actor": "Brother",
+      "output_ordinal": 65,
+      "source_ordinal": 130,
+      "source_pts": 33280,
+      "time_base": "1/15360",
+      "yaw_deg": 24,
+      "source_role_framing_note": "Original f130: separate small brother in center faces family with reaction. Inspect exact child hair/role/body, no confusion with Redhead."
+    },
+    {
+      "id": "brother_back_context",
+      "role": "younger",
+      "source_role_id": "younger-black-haired-brother",
+      "actor": "Brother",
+      "output_ordinal": 83,
+      "source_ordinal": 166,
+      "source_pts": 42496,
+      "time_base": "1/15360",
+      "yaw_deg": 168,
+      "source_role_framing_note": "Original f166: child back/dog print foreground while Mother hands Uncle. Actual source-role position restored; inspect back wardrobe and source role silence."
+    },
+    {
+      "id": "mom_reaction",
+      "role": "mother",
+      "source_role_id": "mother",
+      "actor": "Mom",
+      "output_ordinal": 65,
+      "source_ordinal": 130,
+      "source_pts": 33280,
+      "time_base": "1/15360",
+      "yaw_deg": -12,
+      "source_role_framing_note": "Original f130: pale long-haired Mom mint/cream source wardrobe to right; source startled reaction. Exact verified canonical donor preserved."
+    },
+    {
+      "id": "uncle_receiver",
+      "role": "uncle",
+      "source_role_id": "uncle",
+      "actor": "FR01.Uncle",
+      "output_ordinal": 96,
+      "source_ordinal": 192,
+      "source_pts": 49152,
+      "time_base": "1/15360",
+      "yaw_deg": 22,
+      "source_role_framing_note": "Original f192: split dark/light hair, worried cartoon face, black outfit, source hiking backpack; actual original role art."
+    },
+    {
+      "id": "neighbor_receiver",
+      "role": "neighbor",
+      "source_role_id": "neighbour",
+      "actor": "FR01.Neighbor",
+      "output_ordinal": 119,
+      "source_ordinal": 238,
+      "source_pts": 60928,
+      "time_base": "1/15360",
+      "yaw_deg": -13,
+      "source_role_framing_note": "Original f238: bald Neighbor faces Uncle, stern spectacles/plaid body; source original role art, expression and clothing."
+    },
+    {
+      "id": "dad_historical_context",
+      "role": "father",
+      "source_role_id": "muscular-father",
+      "actor": "DAD | R6",
+      "output_ordinal": 247,
+      "source_ordinal": 494,
+      "source_pts": 126464,
+      "time_base": "1/15360",
+      "yaw_deg": 32,
+      "source_role_framing_note": "Original f494 exact before-birth context source Dad partially cropped at right behind Mother. Focused actual Dad-V4 native strong body/face; source extra f550 only supplementary design reference privately, clearly not same-time, never later-scene production."
+    },
+    {
+      "id": "jax_recognition_disgust",
+      "role": "lead",
+      "source_role_id": "older-black-haired-son",
+      "actor": "Redhead",
+      "output_ordinal": 226,
+      "source_ordinal": 452,
+      "source_pts": 115712,
+      "time_base": "1/15360",
+      "yaw_deg": 12,
+      "source_role_framing_note": "Original f452: source lead recognizes same old parcel, disgust/head attention; native canonical Redhead face atlas protected, actual body/head intent to compare; exact source-face expression variant not silently changed."
+    }
+  ],
+  "positions": [
+    {
+      "id": "position_first_reverse_handoff",
+      "output_ordinal": 38,
+      "source_ordinal": 76,
+      "source_pts": 19456,
+      "time_base": "1/15360",
+      "roles": [
+        "lead",
+        "grandmother"
+      ],
+      "source_relative_position_expectation": "Lead LEFT receiver, Grandma RIGHT giver, actual gift ownership/hands. Source real reverse viewpoint."
+    },
+    {
+      "id": "position_family_refusal",
+      "output_ordinal": 65,
+      "source_ordinal": 130,
+      "source_pts": 33280,
+      "time_base": "1/15360",
+      "roles": [
+        "lead",
+        "younger",
+        "mother"
+      ],
+      "source_relative_position_expectation": "Lead left, distinct younger center, Mother right, family reaction with actual source roles."
+    },
+    {
+      "id": "position_mother_uncle_child_back",
+      "output_ordinal": 83,
+      "source_ordinal": 166,
+      "source_pts": 42496,
+      "time_base": "1/15360",
+      "roles": [
+        "mother",
+        "uncle",
+        "younger"
+      ],
+      "source_relative_position_expectation": "Younger brother actual back foreground, Mother left, Uncle right, gift transfer clear."
+    },
+    {
+      "id": "position_uncle_neighbor_reverse",
+      "output_ordinal": 119,
+      "source_ordinal": 238,
+      "source_pts": 60928,
+      "time_base": "1/15360",
+      "roles": [
+        "uncle",
+        "neighbor"
+      ],
+      "source_relative_position_expectation": "Neighbor left, Uncle foreground right/backpack; actual source door-side handoff role relationships."
+    },
+    {
+      "id": "position_neighbor_grandma_outdoor",
+      "output_ordinal": 147,
+      "source_ordinal": 294,
+      "source_pts": 75264,
+      "time_base": "1/15360",
+      "roles": [
+        "neighbor",
+        "grandmother"
+      ],
+      "source_relative_position_expectation": "Neighbor left, Grandma right, original prop returns; source-relative outdoor actor action only, environment further review after characters."
+    },
+    {
+      "id": "position_historical_parents",
+      "output_ordinal": 247,
+      "source_ordinal": 494,
+      "source_pts": 126464,
+      "time_base": "1/15360",
+      "roles": [
+        "grandmother",
+        "mother",
+        "father"
+      ],
+      "source_relative_position_expectation": "Before-birth Grandma left, Mother near/right, exact contextual father behind, older narrator absent."
+    }
+  ],
+  "expected_review": "Real actual GitHub images. Producer personally composes original exact source on LEFT and new genuine actual renderer on RIGHT, label role/time/actual native/provider; compare silhouette/proportion/source role/expression/gesture/hair/wardrobe and position; repair and retest before independent A5 and Kay appearance acceptance. Not scene V1.1 or final art/FX."
+}

@@ -40,9 +40,9 @@ CH_AUTH="bffc9e349fcdb01bbf6ef88c6a7c940181afd33a4b2eee4eb785a1b271b63a5a"
 CH_OVERRIDE='db5e3e328de78b3558ad88e6a35d09c0d59623774c05328a88f0b7a2915ca099'
 CH_OVERRIDE03='f39de1fb2eec777a395bfad99e0853e63d719c4915bc61729057d2c2c01b5bbc'
 CH_REPLACE_MODE='jax_family_replacements_3_4_de_ch_20270101'
-# EP01 public contract may carry only a hash of the source locator. This other
-# exact commitment binds the same original episode/source/owner fact; not a broad locale exception.
-CH_PUBLIC_BINDINGS={"JFCH01":"c3ac65ec6a16efe076107aca6b0cd088f5c362f74e8c47e455a6171ec386b692"}
+# Explicit public contracts carry only a hash of the source locator. These
+# exact commitments bind the same authorized episode/source/owner facts; not a broad locale exception.
+CH_PUBLIC_BINDINGS={"JFCH01":"c3ac65ec6a16efe076107aca6b0cd088f5c362f74e8c47e455a6171ec386b692","JFCH02":"6bc6426714d1b80ed523f480151d9eef6c36afaccddf316e119511ee8753ffef","JFCH03":"72306a08627dc1ef46bd3670eeca31052ddae0bbf99cea2f924a10136ed1d939","JFCH04":"5dbfb31b8957d9c231f1c910194f43e311e9e27e6aeae1dcb27c44875d74ca87"}
 CH_EPISODES={'JFCH01': 'f6f2a280b39a1176957875bc7053d35cc526aa697b537661a4740f9082ebe7df', 'JFCH02': '54c876915550c65aa6860c8bfe1830c378eb6554e57fbd026f57f0d0e7215e9c', 'JFCH03': 'fa55fe30234cb059d769b384580db911e2fa237cda83db2c6d5d92f2eb4fa6c5', 'JFCH04': '2f6aa757198479ee32b40b8fe5511dd366f2735d5c164043ed1c26efe14076cd'}
 
 def ch_override(ep):

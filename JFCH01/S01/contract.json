@@ -4,7 +4,7 @@
   "duration_policy": "source_clock_unchanged",
   "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
   "source_clock_sha256": "dec159e250745d85e8564a914dd0fcbdd94d688767558ba9245dba7302ddfbd6",
-  "story_sha256": "39854b2365c0ec101500a31be7a0211899b381d107dc0f459f6a24f56cc57b25",
+  "story_sha256": "5930b7ea18478101b6ceab8602ac28f7ca59a8152f3c3cad0909851d6c764cb9",
   "audience_locale": "de-CH",
   "source_roles": {
     "lead": {
@@ -146,7 +146,7 @@
       },
       "outfit_witness": {
         "path": "redhead-outfit-evidence.json",
-        "sha256": "7c8a577f98b0b49ffc72e872ee1ab104bfccc029d73a4b60a46852c4cab2ebd7"
+        "sha256": "0269b2800d2c60f8061aab0218422c5832716f479a3832c2db28717b919e3c16"
       }
     },
     "Brother": {
@@ -170,30 +170,30 @@
       "story_assignment": "supporting_family"
     },
     "FR01.Grandma": {
-      "donor_id": "FR01.Grandma@whole-role-neutral-donor-from-verified-asset-scope",
+      "donor_id": "FR01.Grandma@genuine-neutral-source-specific-original-look-r7",
       "donor_source_actor_id": "grandmother",
       "wardrobe": "preserve",
-      "outfit_intent": "Retain exact donor garment, protected skin/hair/face and rig for distinct source role. Scoped real donor prior to scene lock.",
+      "outfit_intent": "Original flat graphic smiling face and original floral cream/rose/sage garment pattern, same actual R6 joints and coiled silver hair; old visually inappropriate purse hidden only present source S01, later source prop role not removed. Genuine redesigned neutral role donor independently recollected, current exact actor identity fields match this donor; owner visual approval pending. No source pixels copied.",
       "identity_overrides": {},
       "canonical_actor_id": "FR01.Grandma",
       "family_role": "other",
       "story_assignment": "supporting_family"
     },
     "FR01.Uncle": {
-      "donor_id": "FR01.Uncle@whole-role-neutral-donor-from-verified-asset-scope",
+      "donor_id": "FR01.Uncle@genuine-neutral-source-specific-original-look-r7",
       "donor_source_actor_id": "uncle",
       "wardrobe": "preserve",
-      "outfit_intent": "Retain exact donor garment, protected skin/hair/face and rig for distinct source role. Scoped real donor prior to scene lock.",
+      "outfit_intent": "Original graphic worried expression with same source split black/white hairstyle/large hiking accessory silhouette, original flat black outfit. Genuine redesigned neutral role donor independently recollected, current exact actor identity fields match this donor; owner visual approval pending. No source pixels copied.",
       "identity_overrides": {},
       "canonical_actor_id": "FR01.Uncle",
       "family_role": "other",
       "story_assignment": "supporting_family"
     },
     "FR01.Neighbor": {
-      "donor_id": "FR01.Neighbor@whole-role-neutral-donor-from-verified-asset-scope",
+      "donor_id": "FR01.Neighbor@genuine-neutral-source-specific-original-look-r7",
       "donor_source_actor_id": "neighbour",
       "wardrobe": "preserve",
-      "outfit_intent": "Retain exact donor garment, protected skin/hair/face and rig for distinct source role. Scoped real donor prior to scene lock.",
+      "outfit_intent": "Original graphic stern bespectacled face, bald identity, dark brown check jacket and trouser pattern, exact same R6 motion and source role. Genuine redesigned neutral role donor independently recollected, current exact actor identity fields match this donor; owner visual approval pending. No source pixels copied.",
       "identity_overrides": {},
       "canonical_actor_id": "FR01.Neighbor",
       "family_role": "other",
@@ -436,10 +436,11 @@
       ],
       "roles": [
         "grandmother",
-        "mother"
+        "mother",
+        "father"
       ],
-      "event": "Sepia cut before narrator’s birth; past Christmas shows grandmother gifting in same house.",
-      "intent": "Do not place an older boy in the before-birth foreground.",
+      "event": "Sepia cut before narrator’s birth; past Christmas shows grandmother gifting Mother in the same house, muscular father visible as contextual adult behind them.",
+      "intent": "Before narrator birth: Grandma gifts Mother; Dad is contextual background father, not gift owner or receiver. Do not place an older boy in the before-birth foreground.",
       "prop_ids": [
         "gift"
       ]
@@ -936,7 +937,7 @@
     "lifecycle": "new",
     "canonical_donor_evidence": {
       "path": "canonical-donor-evidence.json",
-      "sha256": "c2a0938367c99c6abdce336d12da0d121d377a38440d4427c1165f796da556de"
+      "sha256": "363c7c50db8c06983f35a021f4753f8e56506aa1b08c68be7ccb8d7bdbaa44e2"
     }
   },
   "language_policy": {
@@ -950,9 +951,9 @@
   },
   "dialogue_script": {
     "path": "episode-dialogue.de-CH.txt",
-    "sha256": "f3437777532caea4638a38f395eb0a3deb1fb2accd1610b14619ea8b63803a99"
+    "sha256": "1d4e1876acfce68f0c5b2c10c4393beb6ac64a4e0c52c9c47b8e6cf9660a8bc3"
   },
-  "script_language_review": "Whole source meaning and Swiss Standard German spelling checked against source narrative/captions. Spoken takes and timing still require actual independent review; never claim original stereo separation unchanged.",
-  "scene_focus_choice": "f79–100 actual medium exchange Mom→Uncle omits foreground back of younger child to preserve visible palms/parcel; Brother remains whole source/active actor and distinct explicit reaction f52–78.",
-  "donor_snapshot_sha256": "dfc379349ddf75df5f3c4acb437644afeeea24b418f77eaeb9c6284e9790fbe8"
+  "script_language_review": "Swiss Standard German source semantic text reviewed against actual full chronological source 921 frames and offline ASR of user-supplied mixed English narration; visual captions resolved ASR obvious brick/opening word errors. Actual audible playback not supported, so independent perceptual full-source audition, German spoken takes/timing/voice level and separable licensed original M&E remain pending. No audible equivalence or unchanged-source sound claim.",
+  "scene_focus_choice": "Source context restored: younger Brother back foreground in f79–100, exact Dad contextual background historical f235–271. Source o215–233 partial floral Grandma shoulder is deliberately excluded from tight older-lead same-fruitcake recognition; source non-agent shoulder not a transfer role. Actual role positions matched source screen order at reversed shots, native camera and physical grounded support. Canonical Redhead hair/wardrobe/face identity unchanged intentionally, source disgust/concern per-beat acting and exact protected-expression limitation still subject to actual role image review.",
+  "donor_snapshot_sha256": "4e927ce44bd7bdf310aeadc1d86476064107044717a6f9c2e7ea424ec00c3332"
 }

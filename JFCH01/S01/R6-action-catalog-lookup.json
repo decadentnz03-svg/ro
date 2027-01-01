@@ -1,0 +1,51 @@
+{
+  "repository": "18032010thanh-stack/jaxstory",
+  "motion_catalog_commit": "06547376c2af2385ecaaba183df4e6f8fae10133",
+  "actual_verified_scoped_zip_sha256": "d5d522f49831270a4e168739f0d07d180cae4b3b1fe370009c8bdc3a601fbabe",
+  "verified_readme_sha256": "bb2d1333e13775f476c54d23028ef3efb56aae5579b8bf60e28043aae6bf5128",
+  "targeted_actual_catalog_lookup": [
+    {
+      "catalog_file": "010-idle.blend",
+      "catalog_description": "| [010-idle.blend](./010-idle.blend) | Đứng chờ | Tư thế nền khi nhân vật đứng yên. | 7.78 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "011-idle-2.blend",
+      "catalog_description": "| [011-idle-2.blend](./011-idle-2.blend) | Đứng chờ 2 | Đổi dáng đứng cho nhân vật phụ. | 6.27 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "012-idle-3.blend",
+      "catalog_description": "| [012-idle-3.blend](./012-idle-3.blend) | Đứng chờ 3 | Thêm một tư thế đứng nền. | 10.00 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "013-idle-4.blend",
+      "catalog_description": "| [013-idle-4.blend](./013-idle-4.blend) | Đứng chờ 4 | Phân biệt dáng đứng khi nhiều người chung khung. | 5.93 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "014-idle-5.blend",
+      "catalog_description": "| [014-idle-5.blend](./014-idle-5.blend) | Đứng chờ 5 | Biến thể đứng yên cho dàn nhân vật. | 8.00 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "025-run.blend",
+      "catalog_description": "| [025-run.blend](./025-run.blend) | Chạy | Di chuyển nhanh qua khung hình. | 0.65 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "026-run-2.blend",
+      "catalog_description": "| [026-run-2.blend](./026-run-2.blend) | Chạy 2 | Biến thể chạy cho nhân vật khác. | 0.65 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "030-walk.blend",
+      "catalog_description": "| [030-walk.blend](./030-walk.blend) | Đi bộ | Đi bình thường trong cảnh. | 1.01 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "031-walk-2.blend",
+      "catalog_description": "| [031-walk-2.blend](./031-walk-2.blend) | Đi bộ 2 | Biến thể đi bộ cho nhân vật khác. | 0.98 | [Creator Store](https://create.roblox.com/store/asset/72902007749303) |"
+    },
+    {
+      "catalog_file": "051-walking-animation.blend",
+      "catalog_description": "| [051-walking-animation.blend](./051-walking-animation.blend) | Đi bộ, bản Free R6 | Biến thể đi ở trường, quán hoặc đường phố. | 0.93 | [Creator Store](https://create.roblox.com/store/asset/18218383532) |"
+    }
+  ],
+  "actual_scene_motion_fit": "Grandma doorway approach source o0..24; Neighbor parcel carry walk early o130..141; Grandma return walk o167..187. Catalog generic gait 030/031/051 approximately 1s, prior source carry windows differ and require actual grounded rigid-foot contact plus single prop ownership. No running/sitting/drinking in S01. Source ordinary walking and idle looked up; no clip imported because catalog references Roblox Creator Store with no independently evidenced off-platform commercial motion rights and no verified exact grip/ground fit. Do not falsely claim clip bytes or fit tests downloaded. Authored actual rooted R6 edge-roll support gait using original native joints and source 30fps clock; actual stance/foot prior proof saved, source-specific rigid handoff poses authored. Later ordinary actions must search actual pinned catalog within their scene.",
+  "raw_clip_used": false,
+  "original_action_source": "build.py actual native keys; gait-anchors.json and R5/R8/R9 exact geometry/pose evidence, no random drifting root."
+}

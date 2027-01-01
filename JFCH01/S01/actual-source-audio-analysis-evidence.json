@@ -1,0 +1,45 @@
+{
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "actual_offline_asr_bytes_sha256": "2c4b742970a1e3212a0f03a16ef1a834c182cdc9479ed584b778c1279ceb6065",
+  "local_analysis_wav_sha256": "5ef8a6e364cf17f5c3c6a307aca96b6e55f0e82a32ba70f9a157e5d0fbb97da1",
+  "asr_duration_s": 30.7664375,
+  "actual_regions": [
+    {
+      "start": 0.0,
+      "end": 4.34,
+      "avg_logprob": -0.1545808509904511
+    },
+    {
+      "start": 4.46,
+      "end": 8.08,
+      "avg_logprob": -0.1545808509904511
+    },
+    {
+      "start": 8.12,
+      "end": 13.16,
+      "avg_logprob": -0.1545808509904511
+    },
+    {
+      "start": 13.22,
+      "end": 16.42,
+      "avg_logprob": -0.1545808509904511
+    },
+    {
+      "start": 16.5,
+      "end": 22.62,
+      "avg_logprob": -0.1545808509904511
+    },
+    {
+      "start": 22.64,
+      "end": 27.22,
+      "avg_logprob": -0.1545808509904511
+    },
+    {
+      "start": 27.22,
+      "end": 30.5,
+      "avg_logprob": -0.1535639905411264
+    }
+  ],
+  "actual_language": "en",
+  "source_audio_scope": "Actual user-supplied single mixed AAC signal analyzed offline locally by Faster Whisper 1.1.0 Tiny English int8. No raw media or ASR model/source audio uploaded. Actual full ASR transcription reviewed against exact original source caption visual order all 921 selected frames; obvious ASR errors opening syllables/break vs brick resolved from original captions, no protected audio reconstruction. Actual audible playback not supported by current model, hence human/audio perceptual audition and independent German voice/music/SFX separation still pending; do not claim heard or unchanged stems. Source ASR located privately, public includes timing/digest only."
+}

@@ -1,0 +1,148 @@
+name: JFCH01 S01 character look and relative placement review only
+on:
+  push:
+    branches: ["jax-family/de-ch-20270101/ep01"]
+    paths: [".github/workflows/ep01-character-review-only.yml", "JFCH01/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  character-review-only:
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep01'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    env:
+      JOB_DIR: "JFCH01/S01"
+      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep01"
+      EXPECTED_REPO: "decadentnz03-svg/ro"
+      BLENDER_VERSION: "4.3.2"
+      PYTHONUNBUFFERED: "1"
+      LIBGL_ALWAYS_SOFTWARE: "1"
+    steps:
+      - name: Check out exact authorized source-role review inputs
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Install exact official Blender, native graphics and verification tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          file=blender-$BLENDER_VERSION-linux-x64.tar.xz
+          base=https://download.blender.org/release/Blender4.3
+          cd "$RUNNER_TEMP"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/$file"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/blender-$BLENDER_VERSION.sha256"
+          grep -E "^[0-9a-fA-F]{64} +\*?${file//./\\.}$" "blender-$BLENDER_VERSION.sha256" > exact-blender.sha256
+          test "$(wc -l < exact-blender.sha256)" -eq 1
+          sha256sum --check exact-blender.sha256
+          tar -xJf "$file"
+          printf '%s\n' "$RUNNER_TEMP/blender-$BLENDER_VERSION-linux-x64" >> "$GITHUB_PATH"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg xvfb mesa-utils libgl1-mesa-dri
+          python -m pip install --disable-pip-version-check Pillow==11.0.0
+      - name: Actual provider runtime and exact source-native identity review admission
+        shell: bash
+        env:
+          GH_REVIEW_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$GITHUB_REPOSITORY" = "$EXPECTED_REPO"
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          (cd "$JOB_DIR"; sha256sum --check CHARACTER_REVIEW_SHA256SUMS)
+          out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-character-review"
+          mkdir -p "$out"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_REVIEW_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$EXPECTED_REPO" > "$out/provider-repository-readback.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_REVIEW_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$EXPECTED_REPO/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$out/provider-current-job-readback.json"
+          unset GH_REVIEW_TOKEN
+          python - <<'PY'
+          import os,pathlib,json,hashlib,shutil,subprocess,platform
+          P=pathlib.Path(os.environ['JOB_DIR']);out=pathlib.Path(f"returned-evidence/{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}-character-review")
+          spec=json.loads((P/'spec.json').read_text());plan=json.loads((P/'character-review-plan.json').read_text());repo=json.loads((out/'provider-repository-readback.json').read_text());jobs=json.loads((out/'provider-current-job-readback.json').read_text())['jobs']
+          assert repo['full_name']==os.environ['EXPECTED_REPO'] and repo['visibility']=='public' and not repo['private']
+          j=[x for x in jobs if x['name']==os.environ['GITHUB_JOB'] and x['runner_name']==os.environ['RUNNER_NAME'] and x['head_sha']==os.environ['GITHUB_SHA']]
+          assert len(j)==1 and j[0]['status']=='in_progress' and j[0]['id']>0 and 'ubuntu-22.04' in j[0]['labels']
+          assert j[0]['run_id']==int(os.environ['GITHUB_RUN_ID']) and j[0]['run_attempt']==int(os.environ['GITHUB_RUN_ATTEMPT'])
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          assert plan['native_sha256']==sha(P/spec['native_blend'])
+          assert plan['repository']==os.environ['GITHUB_REPOSITORY'] and plan['branch']==os.environ['GITHUB_REF']
+          assert plan['purpose']=='character_review_only_no_scene_lock'
+          runtime={'scope':'Actual current GH standard public character review-only; no inference of completed job or stock scene/V1.1 approval.','provider':'github_actions','repository':repo['full_name'],'branch':plan['branch'],'commit':os.environ['GITHUB_SHA'],'run_id':j[0]['run_id'],'attempt':j[0]['run_attempt'],'job_id':j[0]['id'],'job_key':os.environ['GITHUB_JOB'],'runner':j[0]['runner_name'],'runner_environment':os.environ['RUNNER_ENVIRONMENT'],'runner_labels':j[0]['labels'],'character_manifest_sha256':sha(P/'CHARACTER_REVIEW_SHA256SUMS'),'blender_binary_sha256':sha(pathlib.Path(shutil.which('blender'))),'blender_version':subprocess.check_output(['blender','--version'],text=True).splitlines()[0],'os':platform.platform(),'glx':subprocess.check_output(['xvfb-run','-a','glxinfo','-B'],text=True)}
+          assert runtime['blender_version'].startswith('Blender 4.3.2')
+          (out/'actual-runtime.json').write_text(json.dumps(runtime,indent=2)+'\n')
+          work=pathlib.Path(os.environ['RUNNER_TEMP'])/'jfch-character-identity';work.mkdir()
+          for f in (spec['native_blend'],spec['source_clock'],spec['inventory'],*plan['review_live_external_dependencies']):
+              if f in plan['review_live_external_dependencies']:assert f in spec['dependencies']
+              q=pathlib.Path(f);assert not q.is_absolute() and '..' not in q.parts
+              (work/q).parent.mkdir(parents=True,exist_ok=True);shutil.copy2(P/q,work/q)
+          one=spec.copy();one['attempt']='character-review-identity';one['output_ordinals']=[spec['output_ordinals'][0],spec['output_ordinals'][0]]
+          (work/'spec.json').write_text(json.dumps(one,indent=2)+'\n')
+          PY
+          python production-v1-system/v1.py style-collect "$RUNNER_TEMP/jfch-character-identity" "$out/actual-one-frame-stock.json" --threads 2 > "$out/actual-one-frame-stock-receipt.json"
+          python production-v1-system/character_review_admission.py "$JOB_DIR" "$out/actual-one-frame-stock.json" "$out/character-review-admission.json"
+      - name: Actual native character-focused and source-relative position review PNGs only
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-character-review"
+          native="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["native_blend"])' "$JOB_DIR/spec.json")"
+          xvfb-run -a blender --disable-autoexec -b "$JOB_DIR/$native" -t 2 --python-exit-code 1 --python production-v1-system/character_review_blender.py -- "$JOB_DIR" "$out" "$out/character-review-admission.json" > "$out/actual-blender-character.log" 2>&1
+          python - <<'PY'
+          import pathlib,os,json,hashlib
+          from PIL import Image
+          p=pathlib.Path(f"returned-evidence/{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}-character-review")
+          r=json.loads((p/'actual-character-review-render-receipt.json').read_text());plan=json.loads(pathlib.Path(os.environ['JOB_DIR'],'character-review-plan.json').read_text())
+          assert r['native_sha256']==plan['native_sha256'] and r['run_id']==int(os.environ['GITHUB_RUN_ID'])
+          rows=r['rows'];assert len(rows)==len(plan['portraits'])+len(plan['positions'])
+          assert {x['row']['id'] for x in rows}=={x['id'] for x in plan['portraits']+plan['positions']}
+          for x in rows:
+              f=p/x['file'];assert f.stat().st_size==x['bytes'] and hashlib.sha256(f.read_bytes()).hexdigest()==x['real_render_sha256']
+              with Image.open(f) as im:assert list(im.size)==x['size']==[540,960];im.verify()
+          print(f"Actual verified {len(rows)} review PNGs. No scene/V1.1 lock.")
+          PY
+      - name: Return generated review proof only to exact dedicated branch (no artifacts)
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REPOSITORY" = "$EXPECTED_REPO"
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          remote="$(git remote get-url origin)"
+          case "$remote" in "https://github.com/$EXPECTED_REPO"|"https://github.com/$EXPECTED_REPO.git") ;; *) exit 2;; esac
+          out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-character-review"
+          python - "$out" "$JOB_DIR" <<'PY'
+          import pathlib,json,sys
+          out=pathlib.Path(sys.argv[1]);plan=json.loads(pathlib.Path(sys.argv[2],'character-review-plan.json').read_text())
+          fixed={'provider-repository-readback.json','provider-current-job-readback.json','actual-runtime.json','actual-one-frame-stock.json','actual-one-frame-stock-receipt.json','character-review-admission.json','actual-blender-character.log','actual-character-review-render-receipt.json'}
+          fixed|={'png/'+r['id']+'.png' for r in plan['portraits']+plan['positions']}
+          actual={p.relative_to(out).as_posix() for p in out.rglob('*') if p.is_file()}
+          assert actual==fixed and all(not p.is_symlink() for p in out.rglob('*'))
+          PY
+          (cd "$out"; find . -type f ! -name SHA256SUMS -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS)
+          git add -- "$out/"
+          while IFS= read -r file; do
+            case "$file" in "$out/"*) ;; *) exit 2;; esac
+          done < <(git diff --cached --name-only)
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH01 S01 review-only character and role-position PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *) printf '%s\n' "$GH_RETURN_TOKEN" ;;
+          esac
+          ASKPASS
+          chmod 0700 "$GIT_ASKPASS"
+          remote_head="$(git ls-remote origin "$EXPECTED_BRANCH" | cut -f1)"
+          test "$remote_head" = "$GITHUB_SHA"
+          git push origin "HEAD:$EXPECTED_BRANCH"
+          unset GH_RETURN_TOKEN GIT_ASKPASS

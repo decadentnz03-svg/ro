@@ -1,0 +1,32 @@
+{
+  "native_sha256": "16b2db606443ccccd10b59ae942f642322a22152d4d1c87ec079b654c8fd4c57",
+  "raw_targeted_evidence_sha256": "a8f51d327439779429ceb900152299e0914d6b0a1b25b72a2878f4b6334752ca",
+  "actual_face_and_named_hair_min_rays": {
+    "G": 5,
+    "J": 4,
+    "gift": 8,
+    "B": 9,
+    "M": 7,
+    "U": 7,
+    "N": 4,
+    "D": 8
+  },
+  "brother_reaction_min_rays": 9,
+  "historical_actual_plantar_surface_rows": 222,
+  "actual_plantar_support_failures": [],
+  "max_actual_plantar_support_gap": 4.9359165132045746e-05,
+  "max_actual_plantar_penetration": 1.7136335372924805e-07,
+  "nonphysical_support_probe_exclusions": {
+    "object_names": [
+      "R6 | Left Leg",
+      "R6 | Right Leg"
+    ],
+    "rows": 74,
+    "basis": "Dad original source has sculpted external legs and internal R6 articulation block. Actual sole bottom sculpt z~0 and R6 internal block z=.184; support rays correctly only against actual external plantar geometry. This is not a missing-support failure, not excluded from actual collision/actor identities. Raw both probe rows retained."
+  },
+  "new_changed_intersections": 120,
+  "visible_positive_interior_depth_max": 0.0,
+  "actual_head_parcel_crop_count": 0,
+  "actual_any_severe_head_parcel_occlusion_count": 0,
+  "actual_full_provider_and_visual_gate_pending": true
+}
