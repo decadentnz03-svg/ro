@@ -34,7 +34,20 @@ jobs:
       - name: Install Blender and the Jax Studio cast dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends blender python3-numpy libegl1 libegl-mesa0 libgl1-mesa-dri
+          sudo apt-get install -y --no-install-recommends libegl1 libegl-mesa0 libgl1-mesa-dri libxrender1 libxi6 libxkbcommon0 libsm6
+          archive=blender-4.3.2-linux-x64.tar.xz
+          digest=4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6
+          for mirror in https://download.blender.org/release https://ftp.halifax.rwth-aachen.de/blender/release https://mirror.clarkson.edu/blender/release; do
+            if curl -fsSL --retry 1 --max-time 95 "$mirror/Blender4.3/$archive" -o "$RUNNER_TEMP/$archive" &&
+               printf '%s  %s\n' "$digest" "$RUNNER_TEMP/$archive" | sha256sum --check; then
+              break
+            fi
+          done
+          printf '%s  %s\n' "$digest" "$RUNNER_TEMP/$archive" | sha256sum --check
+          mkdir "$RUNNER_TEMP/blender"
+          tar -xJf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP/blender" --strip-components=1
+          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/blender/blender" --version
           python3 -m venv .venv
           .venv/bin/pip install --disable-pip-version-check -q -r project/studio/renderer.txt
       - name: Fetch licensed 3D assets and HDRI
