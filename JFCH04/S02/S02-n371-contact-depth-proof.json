@@ -1,0 +1,103 @@
+{
+  "native_sha256": "4f1fbc7166e9208e178407e49d32b3d147436b3ca85dfdba7bf19d779ec97fc6",
+  "ordinal": 371,
+  "source_F": 742,
+  "actual_ball_contacts": [
+    {
+      "mesh": "Brother | Head",
+      "overlaps": 0,
+      "inside_ball_vertex_depth": [
+        0,
+        0
+      ],
+      "inside_actor_vertex_depth": [
+        0,
+        0
+      ]
+    },
+    {
+      "mesh": "Brother | Left Arm",
+      "overlaps": 6,
+      "inside_ball_vertex_depth": [
+        0,
+        0
+      ],
+      "inside_actor_vertex_depth": [
+        0,
+        0
+      ]
+    },
+    {
+      "mesh": "Brother | Right Arm",
+      "overlaps": 6,
+      "inside_ball_vertex_depth": [
+        0.0007184658898040652,
+        2
+      ],
+      "inside_actor_vertex_depth": [
+        0,
+        0
+      ]
+    }
+  ],
+  "actual_R6_adjacent_seams": [
+    {
+      "pair": [
+        "Brother | Head",
+        "Brother | Torso"
+      ],
+      "joint": "Brother Head",
+      "actual_overlap_triangles": 86,
+      "conservative_joint_radius_max": 0.5757625354225451,
+      "actual_max_vertex_inside_depth": [
+        [
+          0.09311342239379883,
+          202
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "pair": [
+        "Brother | Left Arm",
+        "Brother | Torso"
+      ],
+      "joint": "Brother Left Arm",
+      "actual_overlap_triangles": 23,
+      "conservative_joint_radius_max": 1.3067368385005358,
+      "actual_max_vertex_inside_depth": [
+        [
+          0.0687408447265625,
+          6
+        ],
+        [
+          0.04307000711560249,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        "Brother | Right Arm",
+        "Brother | Torso"
+      ],
+      "joint": "Brother Right Arm",
+      "actual_overlap_triangles": 20,
+      "conservative_joint_radius_max": 1.0477681495622095,
+      "actual_max_vertex_inside_depth": [
+        [
+          0.25600099563598633,
+          6
+        ],
+        [
+          0.046162329614162445,
+          2
+        ]
+      ]
+    }
+  ],
+  "scope": "actual local signed vertex inside depth and conservative triangle overlap around original joints; no render, perceptual source review remains"
+}

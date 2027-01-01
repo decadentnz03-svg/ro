@@ -1,0 +1,227 @@
+{
+  "native_sha256": "4f1fbc7166e9208e178407e49d32b3d147436b3ca85dfdba7bf19d779ec97fc6",
+  "ordinal": 371,
+  "blender_frame": 223,
+  "source_ordinal": 742,
+  "source_pts": 189952,
+  "actual_camera": "Brother catches eats source",
+  "render_only_one_png": true,
+  "actual_visible_roles": [
+    "Brother",
+    "DAD | R6",
+    "SISTER03"
+  ],
+  "role_bbox": {
+    "DAD | R6": [
+      0.4730078876018524,
+      0.16947919130325317,
+      1.0678380727767944,
+      0.5655710697174072
+    ],
+    "Brother": [
+      0.1287233680486679,
+      0.29713958501815796,
+      0.8420439958572388,
+      0.7677297294139862
+    ],
+    "SISTER03": [
+      -0.28741782903671265,
+      0.45857077836990356,
+      0.030303139239549637,
+      0.671787828207016
+    ]
+  },
+  "prop_bbox": {
+    "Soccer ball actual black pentagons white hexagons": [
+      0.35190439224243164,
+      0.33700376749038696,
+      0.596464216709137,
+      0.47736066579818726
+    ],
+    "Warning sign white board": [
+      0.5806446075439453,
+      0.17792606353759766,
+      1.0314154624938965,
+      0.3206895589828491
+    ],
+    "Left Leg | sculpt": [
+      0.716463029384613,
+      0.1699543595314026,
+      0.8684182167053223,
+      0.33491426706314087
+    ],
+    "Right Leg | sculpt": [
+      0.6102245450019836,
+      0.16947919130325317,
+      0.7442311644554138,
+      0.3348568081855774
+    ]
+  },
+  "actor_cross": [],
+  "Brother_ball_contacts": {
+    "Brother | Head": {
+      "actual_nearest": 0.003916101745251442,
+      "actual_overlap": 0
+    },
+    "Brother | Left Arm": {
+      "actual_nearest": 0.0019137142768438364,
+      "actual_overlap": 6
+    },
+    "Brother | Right Arm": {
+      "actual_nearest": 0.0007184659126817319,
+      "actual_overlap": 6
+    }
+  },
+  "Brother_own_part_candidates": [
+    [
+      "Brother | Head",
+      "Brother | Torso",
+      86
+    ],
+    [
+      "Brother | Left Arm",
+      "Brother | Torso",
+      23
+    ],
+    [
+      "Brother | Right Arm",
+      "Brother | Torso",
+      20
+    ]
+  ],
+  "actual_all_art_visible_candidates": [
+    [
+      "DAD | R6",
+      "Left Arm | sculpt",
+      "Park shrub 0",
+      318
+    ],
+    [
+      "DAD | R6",
+      "Pal Hair | 63690008",
+      "Park shrub 0",
+      61
+    ],
+    [
+      "DAD | R6",
+      "Pal Hair | 63690008",
+      "Park shrub 1",
+      96
+    ],
+    [
+      "DAD | R6",
+      "Pal Hair | 63690008",
+      "Park shrub 2",
+      193
+    ],
+    [
+      "DAD | R6",
+      "R6 | Head",
+      "Park shrub 0",
+      79
+    ],
+    [
+      "DAD | R6",
+      "R6 | Head",
+      "Park shrub 1",
+      71
+    ],
+    [
+      "DAD | R6",
+      "R6 | Head",
+      "Park shrub 2",
+      97
+    ],
+    [
+      "DAD | R6",
+      "Right Arm | sculpt",
+      "Park shrub 1",
+      262
+    ],
+    [
+      "DAD | R6",
+      "Torso | sculpt",
+      "Park shrub 0",
+      422
+    ],
+    [
+      "DAD | R6",
+      "Torso | sculpt",
+      "Park shrub 1",
+      427
+    ],
+    [
+      "DAD | R6",
+      "Torso | sculpt",
+      "Park shrub 2",
+      366
+    ],
+    [
+      "Brother",
+      "Brother | Left Arm",
+      "Soccer ball actual black pentagons white hexagons",
+      6
+    ],
+    [
+      "Brother",
+      "Brother | Left Leg",
+      "Park grassy field",
+      12
+    ],
+    [
+      "Brother",
+      "Brother | Left Leg",
+      "Main pale sidewalk",
+      12
+    ],
+    [
+      "Brother",
+      "Brother | Right Arm",
+      "Soccer ball actual black pentagons white hexagons",
+      6
+    ],
+    [
+      "Brother",
+      "Brother | Right Leg",
+      "Park grassy field",
+      12
+    ],
+    [
+      "Brother",
+      "Brother | Right Leg",
+      "Main pale sidewalk",
+      11
+    ],
+    [
+      "Brother",
+      "Brother | Right Leg",
+      "Playground orange ground",
+      11
+    ],
+    [
+      "SISTER03",
+      "Sister \u00b7 snow leg",
+      "Park grassy field",
+      12
+    ],
+    [
+      "SISTER03",
+      "Sister \u00b7 snow leg",
+      "Main pale sidewalk",
+      7
+    ],
+    [
+      "SISTER03",
+      "Sister \u00b7 snow leg.001",
+      "Park grassy field",
+      12
+    ],
+    [
+      "SISTER03",
+      "Sister \u00b7 snow leg.001",
+      "Main pale sidewalk",
+      12
+    ]
+  ],
+  "source_note": "Source Brother catches soccer ball at F742 with sign and upside-down Dad legs behind; Dad concealed in shrub intentionally, no assumed baby grip; exact role-face evidence pending scope. Data only, no render."
+}

@@ -1,0 +1,597 @@
+{
+  "schema": 1,
+  "source_sha256": "a9513999bad24335b1f974724e890994ce5ae5c1c7d3d234d8b86d756f27cef2",
+  "scene": "S02",
+  "output_ordinals": [
+    149,
+    430
+  ],
+  "source_inclusive": [
+    297,
+    860
+  ],
+  "count": 282,
+  "fps": "30/1",
+  "source_fps": "60/1",
+  "source_time_base": "1/15360",
+  "source_even_mapping": "F=2*n, PTS512*n; source transition f297 appears n149, source cut 537/539 preserves n269 as one-frame cut",
+  "actual_source_decode_scene_change_candidates_F": [
+    297,
+    385,
+    444,
+    480,
+    537,
+    539,
+    608,
+    679,
+    728,
+    795
+  ],
+  "source_cut_confirmed_by_direct_frame_neighbours": true,
+  "source_camera_shots": [
+    {
+      "output_range": [
+        149,
+        192
+      ],
+      "source_frame_range": [
+        298,
+        384
+      ],
+      "source_pts": [
+        76288,
+        98304
+      ],
+      "camera_id": "family sidewalk side-front",
+      "source_scene_description": "Family approaches park, Jax right front facepalm, Dad taller rear following, Brother left, tiny white-haired baby foreground; curb, brick pillar, trees and distant hills. Source sign partly at left: visible contact ownership to verify before lock; no invented eye catch. Slight source tracking with walk.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        193,
+        221
+      ],
+      "source_frame_range": [
+        386,
+        442
+      ],
+      "source_pts": [
+        98816,
+        113152
+      ],
+      "camera_id": "wide park gate/bench",
+      "source_scene_description": "Native front view SUNNY PARK gate; family enters toward camera, bench foreground; ball airborne by n221 from left approaching Dad. Keep clear physical location and distinct roles.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        222,
+        239
+      ],
+      "source_frame_range": [
+        444,
+        478
+      ],
+      "source_pts": [
+        113664,
+        122368
+      ],
+      "camera_id": "close Dad impact",
+      "source_scene_description": "Source F444 cut to closer Dad side-front; ball hits torso/hip at n233-ish, both arms raise, source real knockback into next shot; camera source tracking native.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        240,
+        268
+      ],
+      "source_frame_range": [
+        480,
+        536
+      ],
+      "source_pts": [
+        122880,
+        137216
+      ],
+      "camera_id": "wide knockback/bush",
+      "source_scene_description": "Source F480 actual camera cut; Dad airborne backward flies to orange playground shrubs, rotates inverted, feet visibly protrude; sign travels then stake near bushes; avoid impossible teleport.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        269,
+        269
+      ],
+      "source_frame_range": [
+        538,
+        538
+      ],
+      "source_pts": [
+        137728,
+        137728
+      ],
+      "camera_id": "single-frame source reaction cut",
+      "source_scene_description": "F538 direct actual cropped Jax left / Brother facepalms, ball rests on grass; one output frame due source F537/539 cuts.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        270,
+        303
+      ],
+      "source_frame_range": [
+        540,
+        606
+      ],
+      "source_pts": [
+        138240,
+        155136
+      ],
+      "camera_id": "brother shield",
+      "source_scene_description": "F540 opposite side source cut, younger at park gate near bush, facepalm then turns shield arms spread, actual angry teeth source Misc134; small white-haired baby separate, upside-down Dad legs behind warning stake.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        304,
+        339
+      ],
+      "source_frame_range": [
+        608,
+        678
+      ],
+      "source_pts": [
+        155648,
+        173568
+      ],
+      "camera_id": "wide kick setup",
+      "source_scene_description": "F608 gate/goal view, ball grounded then kicked/airborne crossing toward Brother; source primary Jax distinct near goal, visitor actors based source visibility.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        340,
+        363
+      ],
+      "source_frame_range": [
+        680,
+        726
+      ],
+      "source_pts": [
+        174080,
+        185856
+      ],
+      "camera_id": "close Brother ball approach",
+      "source_scene_description": "F680 close younger side-front arms extend, tracked incoming ball, source profile angular line expression nearest genuine Misc32; source ball physically moves from upper head into mouth area.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        364,
+        397
+      ],
+      "source_frame_range": [
+        728,
+        794
+      ],
+      "source_pts": [
+        186368,
+        203264
+      ],
+      "camera_id": "close catch/eat/payoff",
+      "source_scene_description": "F728 actual cut, Brother front, ball genuine held at mouth around F742, disappears only after contact/eat causal beat; exact source confident narrow eyes smile Misc24 at F790, Dad inverted feet and sign behind.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    },
+    {
+      "output_range": [
+        398,
+        430
+      ],
+      "source_frame_range": [
+        796,
+        860
+      ],
+      "source_pts": [
+        203776,
+        220160
+      ],
+      "camera_id": "wide visitors cease",
+      "source_scene_description": "F796 wide gate/goal, red shirt and blonde blue plaid distinct players near goal, Jax separate right; ball grounded after stop. Source no invented third visitor unless physically seen.",
+      "camera_policy": "native chronological no reverse/mirror/flip; original source camera angle/framing/cut/zoom"
+    }
+  ],
+  "source_role_inventory": {
+    "primary": [
+      "DAD | R6",
+      "Redhead",
+      "Brother",
+      "SISTER03"
+    ],
+    "support_existing": [
+      "JFCH04.ParkRed",
+      "JFCH04.ParkBlue"
+    ],
+    "note": "Source cropped Jax at n269 and baby cameo/inverted Dad preserve only actual source visibility; original whole-source beat may need narrowly updated exact cameo role metadata after review."
+  },
+  "source_expression_map": [
+    {
+      "actor_id": "DAD | R6",
+      "output_ordinals": [
+        149,
+        221
+      ],
+      "source_even_frames": [
+        298,
+        442
+      ],
+      "source_PTS": [
+        76288,
+        113152
+      ],
+      "source_reference_frame": 342,
+      "source_reference_PTS": 87552,
+      "intended_expression": "small black eyes/downturned mouth source tired weak face; closest genuine tone, no exact source texture equality claimed",
+      "genuine_Misc_ID": 41,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0041.png",
+        "sha256": "3480c2ceea8a88d6e3b69a6faadb5daff498f03b0b27a64b11e4e62ab9695db3"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "DAD | R6",
+      "output_ordinals": [
+        222,
+        239
+      ],
+      "source_even_frames": [
+        444,
+        478
+      ],
+      "source_PTS": [
+        113664,
+        122368
+      ],
+      "source_reference_frame": 466,
+      "source_reference_PTS": 119296,
+      "intended_expression": "source side impact/hair occludes face; prior source-continuity weak expression, do not invent hidden ID",
+      "genuine_Misc_ID": 41,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0041.png",
+        "sha256": "3480c2ceea8a88d6e3b69a6faadb5daff498f03b0b27a64b11e4e62ab9695db3"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "DAD | R6",
+      "output_ordinals": [
+        240,
+        268
+      ],
+      "source_even_frames": [
+        480,
+        536
+      ],
+      "source_PTS": [
+        122880,
+        137216
+      ],
+      "source_reference_frame": 480,
+      "source_reference_PTS": 122880,
+      "intended_expression": "source knockback briefly visible, then face buried/inverted; maintain source continuity, no new expression art",
+      "genuine_Misc_ID": 41,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0041.png",
+        "sha256": "3480c2ceea8a88d6e3b69a6faadb5daff498f03b0b27a64b11e4e62ab9695db3"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Redhead",
+      "output_ordinals": [
+        149,
+        221
+      ],
+      "source_even_frames": [
+        298,
+        442
+      ],
+      "source_PTS": [
+        76288,
+        113152
+      ],
+      "source_reference_frame": 342,
+      "source_reference_PTS": 87552,
+      "intended_expression": "source foreground facepalm/worried, earlier approved exact Misc135 suitable source concern; hand motion primary, source exact facial pixel equality not claimed",
+      "genuine_Misc_ID": 135,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0135.png",
+        "sha256": "d1cdc19369db65d7d6303b54f40b95542259d3c83fe20ee280e50b8e4615a1a7"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Redhead",
+      "output_ordinals": [
+        269,
+        269
+      ],
+      "source_even_frames": [
+        538,
+        538
+      ],
+      "source_PTS": [
+        137728,
+        137728
+      ],
+      "source_reference_frame": 538,
+      "source_reference_PTS": 137728,
+      "intended_expression": "cropped edge cameo, source face not visible; continuity only",
+      "genuine_Misc_ID": 135,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0135.png",
+        "sha256": "d1cdc19369db65d7d6303b54f40b95542259d3c83fe20ee280e50b8e4615a1a7"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Redhead",
+      "output_ordinals": [
+        304,
+        339
+      ],
+      "source_even_frames": [
+        608,
+        678
+      ],
+      "source_PTS": [
+        155648,
+        173568
+      ],
+      "source_reference_frame": 640,
+      "source_reference_PTS": 163840,
+      "intended_expression": "source face mostly hidden/distant at goal; approved exact existing Misc18 continuity",
+      "genuine_Misc_ID": 18,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0018.png",
+        "sha256": "ff6848713f28423650aa10e341595cff497922b0e7a5cd759ab686ed0b7cfa81"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Redhead",
+      "output_ordinals": [
+        398,
+        430
+      ],
+      "source_even_frames": [
+        796,
+        860
+      ],
+      "source_PTS": [
+        203776,
+        220160
+      ],
+      "source_reference_frame": 828,
+      "source_reference_PTS": 211968,
+      "intended_expression": "source distant goal observer, preserve existing baseline, no guessed detail",
+      "genuine_Misc_ID": 18,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0018.png",
+        "sha256": "ff6848713f28423650aa10e341595cff497922b0e7a5cd759ab686ed0b7cfa81"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Brother",
+      "output_ordinals": [
+        149,
+        221
+      ],
+      "source_even_frames": [
+        298,
+        442
+      ],
+      "source_PTS": [
+        76288,
+        113152
+      ],
+      "source_reference_frame": 342,
+      "source_reference_PTS": 87552,
+      "intended_expression": "partial younger face appears narrow oval eyes/curved grin, exact genuine Misc24 closest source; never substitute Jax",
+      "genuine_Misc_ID": 24,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0024.png",
+        "sha256": "2846c82eb97b1f7c9fddf114e8bde4b1db530fcc5e1f2e8111677099a56e3d15"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Brother",
+      "output_ordinals": [
+        269,
+        276
+      ],
+      "source_even_frames": [
+        538,
+        552
+      ],
+      "source_PTS": [
+        137728,
+        141312
+      ],
+      "source_reference_frame": 538,
+      "source_reference_PTS": 137728,
+      "intended_expression": "source face covered by hands initially, approved donor Misc88 continuity only",
+      "genuine_Misc_ID": 88,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0088.png",
+        "sha256": "7e622845470c8b96dea2d174492ccd73cb21e4510728eee83fc3a904e27ad233"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Brother",
+      "output_ordinals": [
+        277,
+        303
+      ],
+      "source_even_frames": [
+        554,
+        606
+      ],
+      "source_PTS": [
+        141824,
+        155136
+      ],
+      "source_reference_frame": 582,
+      "source_reference_PTS": 148992,
+      "intended_expression": "source actual sharply slanted angry brows and black jagged mouth at F582/F606, exact genuine Misc134 correspondence",
+      "genuine_Misc_ID": 134,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0134.png",
+        "sha256": "b9c8c6f06dfd85a48ba799aa03ebd0781bb676874f34456a1b7617cbcd795a5f"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Brother",
+      "output_ordinals": [
+        340,
+        363
+      ],
+      "source_even_frames": [
+        680,
+        726
+      ],
+      "source_PTS": [
+        174080,
+        185856
+      ],
+      "source_reference_frame": 708,
+      "source_reference_PTS": 181248,
+      "intended_expression": "source side small dot eye/angular mouth line, genuine Misc32 closest source profile; arms open ready for ball",
+      "genuine_Misc_ID": 32,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0032.png",
+        "sha256": "f7d8eb30489693e924d77f9ce45dcb31f1d6e08f4752cc6cc17953becd75920b"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "Brother",
+      "output_ordinals": [
+        364,
+        397
+      ],
+      "source_even_frames": [
+        728,
+        794
+      ],
+      "source_PTS": [
+        186368,
+        203264
+      ],
+      "source_reference_frame": 790,
+      "source_reference_PTS": 202240,
+      "intended_expression": "source actual oval side eye/brows and curved closed grin, exact genuine Misc24 correspondence; ball at mouth F742 then disappears on eat",
+      "genuine_Misc_ID": 24,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0024.png",
+        "sha256": "2846c82eb97b1f7c9fddf114e8bde4b1db530fcc5e1f2e8111677099a56e3d15"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "SISTER03",
+      "output_ordinals": [
+        149,
+        303
+      ],
+      "source_even_frames": [
+        298,
+        606
+      ],
+      "source_PTS": [
+        76288,
+        155136
+      ],
+      "source_reference_frame": 342,
+      "source_reference_PTS": 87552,
+      "intended_expression": "tiny white-haired baby source distant/occluded, approved genuine neutral Misc47 continuity; only animate whenever actual role visible",
+      "genuine_Misc_ID": 47,
+      "exact_member": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+        "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298"
+      },
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "JFCH04.ParkRed",
+      "output_ordinals": [
+        398,
+        430
+      ],
+      "source_even_frames": [
+        796,
+        860
+      ],
+      "source_PTS": [
+        203776,
+        220160
+      ],
+      "source_reference_frame": 828,
+      "source_reference_PTS": 211968,
+      "intended_expression": "visitor too small to read exact face, retain current genuine approved donor state; do not claim source equality",
+      "genuine_Misc_ID": null,
+      "exact_member": null,
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    },
+    {
+      "actor_id": "JFCH04.ParkBlue",
+      "output_ordinals": [
+        398,
+        430
+      ],
+      "source_even_frames": [
+        796,
+        860
+      ],
+      "source_PTS": [
+        203776,
+        220160
+      ],
+      "source_reference_frame": 828,
+      "source_reference_PTS": 211968,
+      "intended_expression": "visitor too small to read exact face, retain current genuine approved donor state; do not claim source equality",
+      "genuine_Misc_ID": null,
+      "exact_member": null,
+      "visibility": "selector state only while source actor actually visible",
+      "native_selector_policy": "constant per beat, preload exact member once, original skin/UV/rig unchanged, no custom face or hidden identity guess"
+    }
+  ],
+  "owner_archive_sha256": "4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f",
+  "native_reuse": "Exact previously approved Dad/Redhead/Brother and current approved white Sister (native donor location verification underway), existing approved ParkRed/ParkBlue; no new supporting model or actor design. Source native existing park assets if actual authorized, otherwise authored architecture/green environment per master using no fake stock. Source FX last, no raw source frames in public repo.",
+  "critical_contact_plan": [
+    "family gait feet planted; actual Dad sign hand ownership verify visible source before attaching",
+    "ball moves physically from goal left toward Dad hip contact F466 then Dad body source knockback/inversion into shrub; source feet visible behind sign",
+    "warning stake and board supported by ground/shrub; source Dad hand board edge visible, no baby hold assumption",
+    "Brother shielding and arm/walking bounded property; ball trajectory toward mouth F742, ball removal only after causal contact/eat",
+    "after source F795 players stop, ball grounded; exact initial video chronological cuts"
+  ],
+  "status": "source planning only, no scene authoring/render/approval."
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "episode": "JFCH04",
+  "scene": "S02",
+  "attempt": "s02-source-one-image-review-only",
+  "workflow": "stylized_stages",
+  "stage": "V1.1",
+  "audience_locale": "de-CH",
+  "scene_cue_sheet": {
+    "path": "cues.de-CH.json",
+    "sha256": "460fedccdf27d5305d80e52f576eed914c38888a613110eb37258b685618917f"
+  },
+  "execution_policy": "github_actions_only",
+  "backend": "github-actions-ubuntu2204-EEVEE_NEXT-software-cpu",
+  "output_ordinals": [
+    149,
+    430
+  ],
+  "blender_first_frame": 1,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "engine": "BLENDER_EEVEE_NEXT",
+  "source_clock": "source-clock.json",
+  "native_blend": "JFCH04_S02_native.blend",
+  "style_contract": "contract.json",
+  "inventory": "inventory.json",
+  "native_evidence": "native.json",
+  "donor_snapshot": "donor.json",
+  "story_lock": "story-clock.json",
+  "asset_ledger": "assets.json",
+  "physical_review": "physical.json",
+  "cinematic_plan": "cinematic.json",
+  "native_cast_policy": "source_locked_scene_roster_v1",
+  "dependencies": [
+    "S02-Redhead-object-color-neutral-proof.json",
+    "S02-actual-anchored-walk-proof.json",
+    "S02-approved-sister-provenance.json",
+    "S02-exact-preloaded-face-proof.json",
+    "S02-local-n371-stock.json",
+    "S02-n371-Dad-hand-pan-delta.json",
+    "S02-n371-contact-depth-proof.json",
+    "S02-n371-scoped-geometry.json",
+    "S02-n371-source-primary-scope-delta.json",
+    "S02-native-source-motion-blocking.json",
+    "S02-primary-source-correction.json",
+    "S02-source-grip-normal-proof.json",
+    "assets.json",
+    "canonical-donor-evidence.json",
+    "contract.json",
+    "cues.de-CH.json",
+    "donor.json",
+    "episode-dialogue.de-CH.txt",
+    "inventory.json",
+    "redhead-outfit-evidence.json",
+    "semantic-registry.json",
+    "source-action-camera-expression.json",
+    "story-clock.json",
+    "whole-source-roles.json"
+  ],
+  "status": "S02 current source representative n371, review-only not V1.1 lock; full current native code/physical/visual QA before video."
+}
