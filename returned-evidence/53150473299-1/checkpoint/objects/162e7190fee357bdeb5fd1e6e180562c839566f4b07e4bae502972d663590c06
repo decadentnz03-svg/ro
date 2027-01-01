@@ -1,0 +1,35 @@
+{
+  "binding": {
+    "anchor": 100,
+    "core": [
+      [
+        100,
+        100
+      ]
+    ],
+    "fixture_test_only": false,
+    "job_evidence_sha256": "27bc27e26f6bdfd38cefc30e1c7a55214a2737d6f3f2f965ecb4e6e59961fe24",
+    "job_sha256": "da905b0de90d8403b01f26a22e85638b283eefccd490ef3182255e84385b51d2",
+    "plan_sha256": "0952f76ea43dddcca7db8d43ce1f293cc0d458b992973ac4d147a3132b559821",
+    "proof_sha256": "28089ce2f989b3337aea43217529abec0e847bd25157f87852df2c747488d351",
+    "run": {
+      "job_id": 164588287428,
+      "job_key": "witness-native-v11",
+      "repository": "decadentnz03-svg/ro",
+      "run_attempt": 1,
+      "run_id": 53150473299,
+      "runner_name": "GitHub Actions 1000000765",
+      "workflow_commit": "7df9b71c25f254ee39d00defaa86016df4cf8172"
+    },
+    "schema": 1,
+    "shard": "shard-01"
+  },
+  "frames": {
+    "100": {
+      "file_sha256": "b516f8d6ff2b6187ca4efaab3b0203e8366d77fc7f48b92a3063438644e99033",
+      "rgb_sha256": "6bc0224da91334d2a546d0d6d0f58aee000d2ab45f5bc635f2d08f0b2a2637ca"
+    }
+  },
+  "schema": 1,
+  "status": "runner_output_pending_external_provider_verification"
+}

@@ -1,0 +1,40 @@
+{
+  "backend": "github_actions",
+  "capacity": {
+    "authorization_sha256": "b900b3aa10180ac2c73187b958317b708d423c2c32e45b989c95a4ee840cd792",
+    "capacity_evidence_sha256": "5b1f8347b48048d5c81750ebe8e63a053367544cf81a12a0b3c1934b3f33ef09",
+    "checked_at_utc": "2027-01-01T14:17:30.939103+00:00",
+    "max_free_parallel_jobs": 1,
+    "repository": "decadentnz03-svg/ro",
+    "root_id": "/root",
+    "run_attempt": 1,
+    "run_id": 53150473299,
+    "sha256": "8c86a8496fe3ebef99b796b435716a2b984ea06f86be92f8cb398ff97cadb7ff",
+    "workflow_commit": "7df9b71c25f254ee39d00defaa86016df4cf8172"
+  },
+  "core": [
+    [
+      100,
+      100
+    ]
+  ],
+  "fixture_test_only": false,
+  "job_sha256": "da905b0de90d8403b01f26a22e85638b283eefccd490ef3182255e84385b51d2",
+  "scene_scope": [
+    0,
+    139
+  ],
+  "schema": 1,
+  "shards": {
+    "shard-01": {
+      "anchor": 100,
+      "core": [
+        [
+          100,
+          100
+        ]
+      ]
+    }
+  },
+  "status": "authorized partition only; not execution or provider verification"
+}
