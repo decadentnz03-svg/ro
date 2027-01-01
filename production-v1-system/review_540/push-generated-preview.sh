@@ -2,17 +2,18 @@
 set -euo pipefail
 set +x
 test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
-test "$GITHUB_REF" = refs/heads/jax-family/de-ch-20270101/ep01
+test "$GITHUB_REF" = refs/heads/jax-family/de-ch-20270101/ep01-r20-production-s01
 test "$RUNNER_ENVIRONMENT" = github-hosted
+test "$GITHUB_ACTIONS" = true
 test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
 case "$(git remote get-url origin)" in https://github.com/decadentnz03-svg/ro|https://github.com/decadentnz03-svg/ro.git) ;; *) exit 2;; esac
 mode="$1"
 if [[ "$mode" == shard ]]; then
   [[ "$2" =~ ^0[0-5]$ ]]
-  out="returned-stock-shards/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/$2"
-  ref="refs/heads/jax-family/de-ch-20270101/ep01-stock-return-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$2"
+  out="returned-preview-shards/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/$2"
+  ref="refs/heads/jax-family/de-ch-20270101/ep01-r20-preview-return-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$2"
 elif [[ "$mode" == aggregate ]]; then
-  out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+  out="returned-preview/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
   ref="$GITHUB_REF"
 else exit 2
 fi
@@ -22,7 +23,7 @@ git add -- "$out/"
 while IFS= read -r p; do
   case "$p" in "$out/"*) ;; *) exit 2;; esac
 done < <(git diff --cached --name-only)
-git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH01 R20 $mode stock evidence run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT ${2:-}"
+git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH01 R20 540p REVIEW ONLY $mode run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT ${2:-}"
 export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
 cat > "$GIT_ASKPASS" <<'ASKPASS'
 #!/bin/sh
