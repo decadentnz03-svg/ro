@@ -1,0 +1,30 @@
+{
+  "source_ordinal_reference": [
+    1096,
+    1138,
+    1140,
+    1180,
+    1224
+  ],
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "actual_existing_donor_stock_sha256": "932bb89984e436b66fcf14dd75e976316c458d8ff1658d228218755946ecdc3d",
+  "existing_base_states": [
+    {
+      "actor": "FR01.Santa",
+      "existing_genuine_misc_base_id": 29,
+      "owner_exact_raw_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0029.png",
+      "raw_sha256": "ba62999a897f225aa2fa12e65556f8575cf91f2e5d8d7c2aa17934e82054076f",
+      "source_match": "Actual source original Santa wide O mouth/arched brows matches M29 existing",
+      "rule": "Reuse exact current authenticated donor material/actor; no new artwork or donor graph state."
+    },
+    {
+      "actor": "FR01.Grandpa",
+      "existing_genuine_misc_base_id": 24,
+      "owner_exact_raw_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0024.png",
+      "raw_sha256": "2846c82eb97b1f7c9fddf114e8bde4b1db530fcc5e1f2e8111677099a56e3d15",
+      "source_match": "Actual source eyes/smirk and existing moustache match M24 existing",
+      "rule": "Reuse exact current authenticated donor material/actor; no new artwork or donor graph state."
+    }
+  ],
+  "source_map_correction": "Earlier proposed Santa102 superseded by actual source atlas match to existing donor M29. Grandpa existing M24, no newly authored expression, user-approved appearance maintained."
+}

@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "original_story_sha256": "76dfd7024bd99e9e224d16a0731f8a265d9414ec2987b19650e453f061936115",
+  "source_range": [
+    976,
+    1284
+  ],
+  "output_range": [
+    488,
+    642
+  ],
+  "native_frames": [
+    489,
+    643
+  ],
+  "source_clock": "F=2*n, PTS=512*n at 1/15360. No reversal/mirror/flip or generated source frames.",
+  "scope": "Source-only S03 blocking preparation while previous scenes running. Original user video manually inspected 13 exact frames plus 14 lateral frames, no local render, no actor remake. Context evidence may require truthful exact scoped story amendment with A5, do not silently modify existing pinned S01/S02.",
+  "source_references": [
+    488,
+    501,
+    515,
+    516,
+    529,
+    545,
+    569,
+    570,
+    590,
+    612,
+    613,
+    626,
+    642
+  ],
+  "street_direction_references": [
+    516,
+    520,
+    524,
+    528,
+    532,
+    536,
+    540,
+    544,
+    548,
+    552,
+    556,
+    560,
+    564,
+    568
+  ],
+  "source_beats_original": [
+    {
+      "output_ordinals": [
+        488,
+        515
+      ],
+      "source_frames_inclusive": [
+        976,
+        1030
+      ],
+      "display_pts_first": "249856",
+      "source_event": "Older brother speaks to Grandma: her cake visits more houses than Santa. Younger boy already finished the rock gag.",
+      "ownership": "First-person speaker is older brother, not foreground younger brother.",
+      "roles": [
+        "lead",
+        "grandmother"
+      ],
+      "source_scene": "S3",
+      "location_id": "room",
+      "camera_intent": "Ensemble starts from older-boy eyeline toward Grandma; keep recipient legible."
+    },
+    {
+      "output_ordinals": [
+        516,
+        569
+      ],
+      "source_frames_inclusive": [
+        1031,
+        1138
+      ],
+      "display_pts_first": "263936",
+      "source_event": "Fast lateral trip past snowy buildings/doorsteps and gift copies; Santa turns in shock.",
+      "ownership": "Metaphorical cutaway; do not place Santa in literal family room.",
+      "roles": [
+        "santa"
+      ],
+      "source_scene": "S3",
+      "location_id": "santa_street",
+      "camera_intent": "Continuous tracking motion, NOT dozens of cuts on high pixel change. Depth layers/parallax."
+    },
+    {
+      "output_ordinals": [
+        570,
+        612
+      ],
+      "source_frames_inclusive": [
+        1139,
+        1225
+      ],
+      "display_pts_first": "291584",
+      "source_event": "Gold-clad seated Grandpa points: give the cake to the dog.",
+      "ownership": "Grandpa is not plaid neighbor; suggestion, not visible handoff.",
+      "roles": [
+        "grandfather"
+      ],
+      "source_scene": "S3",
+      "location_id": "grandpa_corner",
+      "camera_intent": "Hold seated medium as pointing hand directs attention out of shot."
+    },
+    {
+      "output_ordinals": [
+        613,
+        642
+      ],
+      "source_frames_inclusive": [
+        1226,
+        1284
+      ],
+      "display_pts_first": "313856",
+      "source_event": "Golden dog sees box by blue bed, jumps and runs toward white door.",
+      "ownership": "No dog bite. Use single dog from alert→flight, don’t replace with another shot actor.",
+      "roles": [
+        "dog"
+      ],
+      "source_scene": "S3",
+      "location_id": "dog_corner",
+      "camera_intent": "Follow across corner: keep path, bed, hand-sized box and exit in that order."
+    }
+  ],
+  "scene_scope_candidate_roles": {
+    "main_roles": [
+      "lead",
+      "grandmother",
+      "santa",
+      "grandfather",
+      "dog"
+    ],
+    "source_context_roles_n488_515": [
+      "father",
+      "younger"
+    ],
+    "reason": "Actual F976/F1002/F1030 show younger foreground right and Dad behind older lead; they are non-speaking context in this shot, not lead or a transfer role. Original active source beat list only lead+Grandma; amend exact scoped story with QA if visible context restored."
+  },
+  "shots": [
+    {
+      "n": [
+        488,
+        515
+      ],
+      "source": [
+        976,
+        1030
+      ],
+      "roles": [
+        "lead",
+        "grandmother",
+        "younger",
+        "father"
+      ],
+      "camera": "Source same family room table, medium close left older lead speaking beside younger right foreground, Grandma rear right and Dad behind, source slight inward push; core lead identity Redhead, younger distinct. No cake transfer shown. Reuse actual room and approved cast; no old picture or motion."
+    },
+    {
+      "n": [
+        516,
+        569
+      ],
+      "source": [
+        1031,
+        1138
+      ],
+      "roles": [
+        "santa"
+      ],
+      "camera": "New metaphorical snowy street. Source camera travels LATERALLY LEFT relative static façades, all house/window/door landmarks slide RIGHT across frame; Santa enters from screen-left n548, centered n552/n556, exits/cropped screen-right n560..569. Do not reverse/mirror; multiple identical wrapped gift markers on doorsteps are metaphorical copies, not new family ownership. Reuse existing S01 snow house/old cloud/road source-compatible native, adapt distinct multiple real façades, no literal family interior. Source daylight blue sky + snow, subtle source snow FX later only after base."
+    },
+    {
+      "n": [
+        570,
+        612
+      ],
+      "source": [
+        1139,
+        1225
+      ],
+      "roles": [
+        "grandfather"
+      ],
+      "camera": "Source close seated elder in beige wall corner, gold top hat/jacket/white trousers/black shoes on red armchair; one arm extends to screen-left n590..612 as suggestion. This is Grandpa, not Neighbor/Principal. No visible handoff, keep source role-specific prior actor only. Small camera push, source warm room light and floor depth."
+    },
+    {
+      "n": [
+        613,
+        642
+      ],
+      "source": [
+        1226,
+        1284
+      ],
+      "roles": [
+        "dog"
+      ],
+      "camera": "Same exact independent dog body + collar. Source at n613 lying/alert on blue bed with brown cushion on blue rug against cream wall; parcel brown/red-green on floor nearby. n626 dog up/side facing in actual bed, then jumps/lands/leaves to white door; n642 source dog rear moving toward door, no bite/contact with parcel. Separate grounded native dog animation, real bed and floor/paw support; source camera later turns to door, no mirror/reverse."
+    }
+  ],
+  "expression_preload_candidate": [
+    {
+      "role": "Redhead",
+      "output_ordinals": [
+        488,
+        515
+      ],
+      "source_ordinals": [
+        976,
+        1030
+      ],
+      "source_pts": [
+        249856,
+        263680
+      ],
+      "time_base": "1/15360",
+      "member_id": 32,
+      "source_member_path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0032.png",
+      "exact_png_sha256": "f7d8eb30489693e924d77f9ce45dcb31f1d6e08f4752cc6cc17953becd75920b",
+      "source_intent": "Source older brother side profile sober/deadpan, genuine neutral source reaction, mouth not fully visible."
+    },
+    {
+      "role": "Brother",
+      "output_ordinals": [
+        488,
+        515
+      ],
+      "source_ordinals": [
+        976,
+        1030
+      ],
+      "source_pts": [
+        249856,
+        263680
+      ],
+      "time_base": "1/15360",
+      "member_id": 115,
+      "source_member_path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0115.png",
+      "exact_png_sha256": "192ed9790e1664f49988763814e57b3bb697fbcf725c37a740f53d557066f8d4",
+      "source_intent": "Source younger child foreground eyes narrowed/closed and grimace after rock gag; genuine source candidate, not narrator."
+    },
+    {
+      "role": "DAD | R6",
+      "output_ordinals": [
+        488,
+        515
+      ],
+      "source_ordinals": [
+        976,
+        1030
+      ],
+      "source_pts": [
+        249856,
+        263680
+      ],
+      "time_base": "1/15360",
+      "member_id": 20,
+      "source_member_path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png",
+      "exact_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+      "source_intent": "Source Dad behind, wide worried expression continuity from S02; actual partial head, no source front guarantee."
+    },
+    {
+      "role": "FR01.Grandma",
+      "output_ordinals": [
+        488,
+        515
+      ],
+      "source_ordinals": [
+        976,
+        1030
+      ],
+      "source_pts": [
+        249856,
+        263680
+      ],
+      "time_base": "1/15360",
+      "member_id": 47,
+      "source_member_path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+      "exact_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+      "source_intent": "Rear facing; exact owner-approved neutral base continuity, source front not visible."
+    },
+    {
+      "role": "FR01.Santa",
+      "output_ordinals": [
+        548,
+        569
+      ],
+      "source_ordinals": [
+        1096,
+        1138
+      ],
+      "source_pts": [
+        280576,
+        291328
+      ],
+      "time_base": "1/15360",
+      "member_id": 102,
+      "source_member_path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0102.png",
+      "exact_png_sha256": "589580ef67fc9f6850b37e442e2b1ec2f3f2cc17d9362d5986d93f726f611d6b",
+      "source_intent": "Source Santa wide eyes/open startled mouth and raised fists. Closest genuine Misc candidate; source not in camera earlier."
+    }
+  ],
+  "grandpa_dog_face_policy": "Grandpa face source remains same from n570..612, use existing donor base genuine Misc if exact raw member verified; no new art. Dog nondrawn animal mesh/vertex colors no human Misc, original rig only.",
+  "r6_action_policy": "Standard human standing speech/point/seated gestures use exact existing R6 joint pivots; no ordinary locomotion except Santa is source stationary/turn; source moving street camera is not character gait. Dog native armature is a nonhuman rig; author real paw support and bed→floor→door action, no incompatible R6 human clip."
+}

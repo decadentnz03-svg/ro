@@ -6,11 +6,11 @@ root,out=map(Path,sys.argv[sys.argv.index('--')+1:]);plan=json.loads((root/'scen
 assert env.get('GITHUB_ACTIONS')=='true' and env.get('RUNNER_ENVIRONMENT')=='github-hosted' and env.get('GITHUB_REPOSITORY')==plan['repository'] and env.get('GITHUB_REF')==plan['branch']
 assert rt['commit']==env['GITHUB_SHA'] and rt['run_id']==int(env['GITHUB_RUN_ID']) and rt['attempt']==int(env['GITHUB_RUN_ATTEMPT']) and rt['runner']==env['RUNNER_NAME'] and ad['job_id']==rt['job_id']
 assert ad['status']=='REVIEW_ONLY_ADMITTED_NO_V11_LOCK' and ad['plan_sha256']==H(root/'scene-diagnostic-plan.json') and ad['actual_snapshot_sha256']==H(out/'actual-one-frame-stock.json') and ad['actual_runtime_sha256']==H(out/'actual-runtime.json')
-assert H(Path(b.data.filepath))==plan['native_sha256']==ad['native_sha256']=='e2da7297f86003cd741172bd89c14b18a045bb6f1e1fe54f38aac2be899145f1'
-assert plan['output_ordinal']==325 and plan['blender_frame']==326 and plan['source_ordinal']==650 and plan['render_only_one_png'] is True
-s=b.context.scene;s.frame_set(326);b.context.view_layer.update()
+assert H(Path(b.data.filepath))==plan['native_sha256']==ad['native_sha256']=='85b5db7d1cc36b73b1a06b237181f2348e7acf6091918a086a1f693cc04315b9'
+assert plan['output_ordinal']==626 and plan['blender_frame']==627 and plan['source_ordinal']==1252 and plan['render_only_one_png'] is True
+s=b.context.scene;s.frame_set(627);b.context.view_layer.update()
 def state(scene):
- assert scene==s and scene.frame_current==326 and scene.camera.name=='S02_CAM03_knife_pressure'
+ assert scene==s and scene.frame_current==627 and scene.camera.name=='S03_CAM04_dog_bed_to_door'
  q=scene.camera.matrix_world.to_quaternion()
  from mathutils import Vector as V
  return {'scene':scene.name,'frame':scene.frame_current,'camera':scene.camera.name,'position':list(scene.camera.matrix_world.translation),'forward':list(q@V((0,0,-1))),'up':list(q@V((0,1,0))),'lens':scene.camera.data.lens,'camera_type':scene.camera.data.type,'engine':scene.render.engine,'resolution':[scene.render.resolution_x,scene.render.resolution_y],'resolution_percentage':scene.render.resolution_percentage,'scene_object_count':len(scene.objects)}
@@ -20,12 +20,12 @@ events=[]
 def pre(scene,*_):events.append({'event':'render_pre','state':state(scene)})
 def post(scene,*_):events.append({'event':'render_post','state':state(scene)})
 b.app.handlers.render_pre.append(pre);b.app.handlers.render_post.append(post)
-p=out/'n325.png';assert not p.exists()
+p=out/'n626.png';assert not p.exists()
 s.render.image_settings.file_format='PNG';s.render.filepath=str(p.resolve())
 b.ops.render.render(write_still=True,scene=s.name)
 after=state(s)
 assert before==after and [r['event']for r in events]==['render_pre','render_post'] and all(r['state']==before for r in events) and p.is_file()and p.stat().st_size>0
 assert H(Path(b.data.filepath))==plan['native_sha256']
-r={'schema':1,'scope':'ACTUAL ORIGINAL CAMERA SCENE DIAGNOSTIC ONLY; no V1.1 lock or full stock approval','native_sha256':plan['native_sha256'],'source_sha256':plan['source_sha256'],'output_ordinal':325,'blender_frame':326,'source_ordinal':650,'source_pts':166400,'time_base':'1/15360','run_id':rt['run_id'],'job_id':rt['job_id'],'admission_sha256':H(out/'scene-diagnostic-admission.json'),'camera_state':before,'render_lifecycle':events,'camera_and_scene_same_before_after':True,'rendered_frames':1,'actual_png_sha256':H(p),'actual_png_bytes':p.stat().st_size,'file':'n325.png'}
+r={'schema':1,'scope':'ACTUAL ORIGINAL CAMERA SCENE DIAGNOSTIC ONLY; no V1.1 lock or full stock approval','native_sha256':plan['native_sha256'],'source_sha256':plan['source_sha256'],'output_ordinal':626,'blender_frame':627,'source_ordinal':1252,'source_pts':320512,'time_base':'1/15360','run_id':rt['run_id'],'job_id':rt['job_id'],'admission_sha256':H(out/'scene-diagnostic-admission.json'),'camera_state':before,'render_lifecycle':events,'camera_and_scene_same_before_after':True,'rendered_frames':1,'actual_png_sha256':H(p),'actual_png_bytes':p.stat().st_size,'file':'n626.png'}
 (out/'actual-scene-diagnostic-receipt.json').write_text(json.dumps(r,indent=2)+'\n')
-print('Verified one real original-camera still S02 R8 output ordinal 325; no V1.1 lock')
+print('Verified one real original-camera still S03 R5 output ordinal 626; no V1.1 lock')

@@ -90,11 +90,14 @@ _JFCH04_REGISTRY = "94b5ae567c4aacb229568315f8bf45d2d0f41525edf1af7413110127584f
 _JFCH04_APPROVED_FULL_DONOR_SHA256 = "dac42975022ab76ff8edb503ccb5c6825c3c8eac8551ea767d97ea3bbe88f327"
 _JFCH03_S01_STORY = "11d543f7d2b40377c0b66f7bb3ffd0f8e9f09bfb07573538479f5006a3794cf8"
 _JFCH03_S02_STORY = "f3c5d62ffabcd35ca0fec36692fefc5f9ad8044957f3c907528d0f944e0119b3"
+_JFCH03_S03_STORY = "e443cebf78ca422789eb8e4cf3e57fdba3a5e1525e34ef945b1b54eee94c4ecd"
 _JFCH03_REGISTRY = "b5c516746ac6041f3b83cc22eada0c30e16c693c80f0fb778097b0f47c1a6a10"
 _JFCH03_APPROVED_FULL_DONOR_SHA256 = "df2cf3de7b2a44dc263d1d1db5f45df97b24c2754f3ed7461dc911e683b6ac88"
 _JFCH03_S02_APPROVED_FULL_DONOR_SHA256 = "3f0ff472986495df633a65656420a28f27025d9e6e6631b2d7fa8dfc350084fb"
+_JFCH03_S03_APPROVED_FULL_DONOR_SHA256 = "bf5f96f952e298baa0e9679cfb71f1e9e024a3feb89a8881ec3610d75298b8dc"
 _JFCH01_S01_STORY = "76dfd7024bd99e9e224d16a0731f8a265d9414ec2987b19650e453f061936115"
 _JFCH01_S02_STORY = "f30f1760d1937e42db2c6468a7b9b78b3137244b02e38746ce1d955bf0999e3f"
+_JFCH01_S03_STORY = "49b50f0a5a34536b8a70ba4bdb4d8a1c241fd001f365d44acaa492780d2e340b"
 _JFCH01_REGISTRY = "fa6cbd5a44000ce5eac859e7196e9f67980e23b088bc1bb56408f325197d0073"
 _JFCH01_APPROVED_FULL_DONOR_SHA256 = "6100a86bebc23e965599b33d32359ee0fe6ab8b9a6041a885ce66d55e306bd69"
 _JFCH01_S02_APPROVED_FULL_DONOR_SHA256 = "932bb89984e436b66fcf14dd75e976316c458d8ff1658d228218755946ecdc3d"
@@ -114,7 +117,7 @@ def donor_coverage(root,s,c,deps,donor,full):
     for item in donor["actor_identities"].values():
         require(isinstance(item,dict) and fields<=set(item) and all(isinstance(item[k],str) and SHA.fullmatch(item[k]) for k in fields),
                 "expected six actual SHA-256 identity values for every donor, including offstage actors")
-    pin={("JFCH01","S01"):_JFCH01_APPROVED_FULL_DONOR_SHA256,("JFCH01","S02"):_JFCH01_S02_APPROVED_FULL_DONOR_SHA256,("JFCH02","sky01"):_JFCH02_APPROVED_FULL_DONOR_SHA256,("JFCH02","sky02"):_JFCH02_SKY02_APPROVED_FULL_DONOR_SHA256,("JFCH03","S01"):_JFCH03_APPROVED_FULL_DONOR_SHA256,("JFCH03","S02"):_JFCH03_S02_APPROVED_FULL_DONOR_SHA256,("JFCH04","S01"):_JFCH04_APPROVED_FULL_DONOR_SHA256}.get((s["episode"],s["scene"]))
+    pin={("JFCH01","S01"):_JFCH01_APPROVED_FULL_DONOR_SHA256,("JFCH01","S02"):_JFCH01_S02_APPROVED_FULL_DONOR_SHA256,("JFCH01","S03"):_JFCH01_S02_APPROVED_FULL_DONOR_SHA256,("JFCH02","sky01"):_JFCH02_APPROVED_FULL_DONOR_SHA256,("JFCH02","sky02"):_JFCH02_SKY02_APPROVED_FULL_DONOR_SHA256,("JFCH03","S01"):_JFCH03_APPROVED_FULL_DONOR_SHA256,("JFCH03","S02"):_JFCH03_S02_APPROVED_FULL_DONOR_SHA256,("JFCH03","S03"):_JFCH03_S03_APPROVED_FULL_DONOR_SHA256,("JFCH04","S01"):_JFCH04_APPROVED_FULL_DONOR_SHA256}.get((s["episode"],s["scene"]))
     require(pin is not None and s["donor_snapshot"] in deps and
             c["donor_snapshot_sha256"]==pin==digest(path(root,s["donor_snapshot"])) and
             donor["method"]=="actual-loaded-blender-style-v1","independent complete donor evidence not verified/pinned")
@@ -125,7 +128,7 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
     if policy is None:
         require(full==set(inv["actors"])==set(sn["actor_identities"])==set(donor["actor_identities"]),"actor registry not current/native donor inventory")
         return full
-    allowed=((s.get("episode"),s.get("scene")) in {("JFCH01","S01"),("JFCH01","S02"),("JFCH02","sky01"),("JFCH02","sky02"),("JFCH03","S01"),("JFCH03","S02"),("JFCH04","S01")} and s.get("stage") in {"V1.1","V1.2"}
+    allowed=((s.get("episode"),s.get("scene")) in {("JFCH01","S01"),("JFCH01","S02"),("JFCH01","S03"),("JFCH02","sky01"),("JFCH02","sky02"),("JFCH03","S01"),("JFCH03","S02"),("JFCH03","S03"),("JFCH04","S01")} and s.get("stage") in {"V1.1","V1.2"}
              and s.get("workflow")==MODE and s.get("resolution")==[1080,1920] and not s.get("synthetic_fixture",False)
              and c["language_policy"].get("mode")==family.ch_mode(s.get("episode")) and s.get("audience_locale")=="de-CH"
              and c.get("audience_locale")=="de-CH" and policy=="source_locked_scene_roster_v1")
@@ -142,7 +145,9 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
     registry_pin={"JFCH01":_JFCH01_REGISTRY,"JFCH02":_JFCH02_REGISTRY,"JFCH03":_JFCH03_REGISTRY,"JFCH04":_JFCH04_REGISTRY}[ep]
     story_pin={"JFCH01":_JFCH01_S01_STORY,"JFCH02":_JFCH02_SKY01_STORY,"JFCH03":_JFCH03_S01_STORY,"JFCH04":_JFCH04_S01_STORY}[ep]
     if ep=="JFCH01" and s["scene"]=="S02":story_pin=_JFCH01_S02_STORY
+    if ep=="JFCH01" and s["scene"]=="S03":story_pin=_JFCH01_S03_STORY
     if ep=="JFCH03" and s["scene"]=="S02":story_pin=_JFCH03_S02_STORY
+    if ep=="JFCH03" and s["scene"]=="S03":story_pin=_JFCH03_S03_STORY
     if ep=="JFCH02" and s["scene"]=="sky02":story_pin=_JFCH02_SKY02_STORY
     require(hashval(reg)==registry_pin,"unapproved episode cast registry")
     require(s["story_lock"] in deps and c["story_sha256"]==story_pin and digest(path(root,s["story_lock"]))==story_pin,
@@ -155,6 +160,8 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
         ref=story["scene_scope"]
         if s["scene"]=="S02":
             require(ref["scene"]==s["scene"]=="S02" and s["output_ordinals"]==ref["output_ordinals"]==[271,487] and ref["source_ordinals"]==[542,975] and s["blender_first_frame"]==272, "not the exact source-verified Fruitcake S02")
+        elif s["scene"]=="S03":
+            require(ref["scene"]==s["scene"]=="S03" and s["output_ordinals"]==ref["output_ordinals"]==[488,642] and ref["source_ordinals"]==[976,1284] and s["blender_first_frame"]==489,"not the exact source-verified Fruitcake S03")
         else:
             require(ref["scene"]==s["scene"] and s["output_ordinals"]==ref["output_ordinals"]==[0,270],"not the exact Fruitcake S01")
         require(story["source_clock_sha256"]==c["source_clock_sha256"]==digest(path(root,s["source_clock"])) and
@@ -166,14 +173,17 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
             (z["source_frames_inclusive"],z["roles"],z["source_event"],z["ownership"]) for a,z in zip(actual,ordered)),
             "full source-backed Fruitcake beats differ from contract")
         covered(0,len(clock["source_pts"])-1,[x["source_frames_inclusive"] for x in ordered])
-        beats=[x for x in ordered if x["source_scene"]==("S2" if s["scene"]=="S02" else "S1")]
+        beats=[x for x in ordered if x["source_scene"]==("S2" if s["scene"]=="S02" else "S3" if s["scene"]=="S03" else "S1")]
         src_a,src_b=beats[0]["source_frames_inclusive"][0],beats[-1]["source_frames_inclusive"][1]
         if s["scene"]=="S02":
             require([src_a,src_b]==[542,975] and len(beats)==9 and len(clock["source_pts"])==1841 and clock["output_to_source_ordinal"]==list(range(0,1841,2)), "Fruitcake S02 source range/clock differs")
+        elif s["scene"]=="S03":
+            require([src_a,src_b]==[976,1284] and len(beats)==4 and len(clock["source_pts"])==1841 and clock["output_to_source_ordinal"]==list(range(0,1841,2)), "Fruitcake S03 source range/clock differs")
         else:require([src_a,src_b]==[0,541],"Fruitcake first scene source range differs")
         covered(src_a,src_b,[row["source_frames_inclusive"] for row in beats])
         roles=set().union(*(set(row["roles"]) for row in beats))
         if s["scene"]=="S02":require(roles=={"father","lead","mother","younger"} and {mp[r]["actor"] for r in roles}=={"Brother","DAD | R6","Mom","Redhead"},"Fruitcake S02 exact active source roles differ")
+        if s["scene"]=="S03":require(roles=={"dog","father","grandfather","grandmother","lead","santa","younger"} and {mp[r]["actor"] for r in roles}=={"Brother","DAD | R6","FR01.Grandma","FR01.Grandpa","FR01.Santa","Redhead","animal-golden-retriever"},"Fruitcake S03 exact active source roles differ")
         require(roles==set(ref["active_source_roles"]) and {mp[r]["actor"] for r in roles}==set(ref["actual_active_target_actors"]),
                 "Fruitcake active roles changed from source evidence")
     elif ep=="JFCH03":
@@ -181,6 +191,9 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
         if s["scene"]=="S02":
             require(ref["scene"]==s["scene"] and s["output_ordinals"]==ref["output_ordinals"]==[140,255] and ref["source_ordinals"]==[280,511] and set(ref["active_roles"])=={"mom","sister","cat"},
                     "not the exact source-verified Spelling S02")
+        elif s["scene"]=="S03":
+            require(ref["scene"]==s["scene"] and s["output_ordinals"]==ref["output_ordinals"]==[256,364] and ref["source_ordinals"]==[512,729] and set(ref["active_roles"])=={"lead","cat","dog"},
+                    "not the exact source-verified Spelling S03")
         else:
             require(ref["scene"]==s["scene"]=="S01" and s["output_ordinals"]==ref["output_ordinals"]==[0,139] and ref["source_ordinals"]==[0,279],
                     "not the exact Spelling S01")

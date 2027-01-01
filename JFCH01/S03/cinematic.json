@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "scene": "S03",
+  "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+  "segments": [
+    {
+      "range": [
+        488,
+        515
+      ],
+      "source_ordinals": [
+        976,
+        1030
+      ],
+      "source_evidence": {
+        "path": "S03-exact-source-blocking-plan.json",
+        "sha256": "8670aa8c64f68bf93056bbe832e8324152f48b8f5227d9ff7b2ffda0a2c5af81"
+      },
+      "camera_intent": "Source same family room table, medium close left older lead speaking beside younger right foreground, Grandma rear right and Dad behind, source slight inward push; core lead identity Redhead, younger distinct. No cake transfer shown. Reuse actual room and approved cast; no old picture or motion.",
+      "location_id": "family-house",
+      "reason": "scene_start",
+      "reason_detail": "Source same family room table, medium close left older lead speaking beside younger right foreground, Grandma rear right and Dad behind, source slight inward push; core lead identity Redhead, younger distinct. No cake transfer shown. Reuse actual room and approved cast; no old picture or motion.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Actual source foreground room or sidewalk/road and real background architecture, camera stays forward chronology, source action/roles retained. Actual all-frame provider depth gate later.",
+      "depth_layers": "actual table/floor, cast, wall",
+      "transition": "start",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.06,
+        "max_turn_degrees": 2.5,
+        "basis": "Source street lateral movement and dog follow motivated with exact original native camera path, actual future stock measured all frames; no mirror/reversal."
+      },
+      "view_reuse_reason": "Distinct source camera and narrative context in each of four cuts.",
+      "set_reuse_reason": "Same source family house and metaphorical separate snowy street, prior compatible existing assets as scene-only environment."
+    },
+    {
+      "range": [
+        516,
+        569
+      ],
+      "source_ordinals": [
+        1032,
+        1138
+      ],
+      "source_evidence": {
+        "path": "S03-exact-source-blocking-plan.json",
+        "sha256": "8670aa8c64f68bf93056bbe832e8324152f48b8f5227d9ff7b2ffda0a2c5af81"
+      },
+      "camera_intent": "New metaphorical snowy street. Source camera travels LATERALLY LEFT relative static façades, all house/window/door landmarks slide RIGHT across frame; Santa enters from screen-left n548, centered n552/n556, exits/cropped screen-right n560..569. Do not reverse/mirror; multiple identical wrapped gift markers on doorsteps are metaphorical copies, not new family ownership. Reuse existing S01 snow house/old cloud/road source-compatible native, adapt distinct multiple real façades, no literal family interior. Source daylight blue sky + snow, subtle source snow FX later only after base.",
+      "location_id": "snow-street-metaphor",
+      "reason": "reveal",
+      "reason_detail": "New metaphorical snowy street. Source camera travels LATERALLY LEFT relative static façades, all house/window/door landmarks slide RIGHT across frame; Santa enters from screen-left n548, centered n552/n556, exits/cropped screen-right n560..569. Do not reverse/mirror; multiple identical wrapped gift markers on doorsteps are metaphorical copies, not new family ownership. Reuse existing S01 snow house/old cloud/road source-compatible native, adapt distinct multiple real façades, no literal family interior. Source daylight blue sky + snow, subtle source snow FX later only after base.",
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Actual source foreground room or sidewalk/road and real background architecture, camera stays forward chronology, source action/roles retained. Actual all-frame provider depth gate later.",
+      "depth_layers": "asphalt/sidewalk, gift, snowy houses",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.7,
+        "max_turn_degrees": 2.5,
+        "basis": "Source street lateral movement and dog follow motivated with exact original native camera path, actual future stock measured all frames; no mirror/reversal."
+      },
+      "view_reuse_reason": "Distinct source camera and narrative context in each of four cuts.",
+      "set_reuse_reason": "Same source family house and metaphorical separate snowy street, prior compatible existing assets as scene-only environment."
+    },
+    {
+      "range": [
+        570,
+        612
+      ],
+      "source_ordinals": [
+        1140,
+        1224
+      ],
+      "source_evidence": {
+        "path": "S03-exact-source-blocking-plan.json",
+        "sha256": "8670aa8c64f68bf93056bbe832e8324152f48b8f5227d9ff7b2ffda0a2c5af81"
+      },
+      "camera_intent": "Source close seated elder in beige wall corner, gold top hat/jacket/white trousers/black shoes on red armchair; one arm extends to screen-left n590..612 as suggestion. This is Grandpa, not Neighbor/Principal. No visible handoff, keep source role-specific prior actor only. Small camera push, source warm room light and floor depth.",
+      "location_id": "grandpa-room-corner",
+      "reason": "reaction",
+      "reason_detail": "Source close seated elder in beige wall corner, gold top hat/jacket/white trousers/black shoes on red armchair; one arm extends to screen-left n590..612 as suggestion. This is Grandpa, not Neighbor/Principal. No visible handoff, keep source role-specific prior actor only. Small camera push, source warm room light and floor depth.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Actual source foreground room or sidewalk/road and real background architecture, camera stays forward chronology, source action/roles retained. Actual all-frame provider depth gate later.",
+      "depth_layers": "real red seat, Grandpa, cream wall",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.06,
+        "max_turn_degrees": 2.5,
+        "basis": "Source street lateral movement and dog follow motivated with exact original native camera path, actual future stock measured all frames; no mirror/reversal."
+      },
+      "view_reuse_reason": "Distinct source camera and narrative context in each of four cuts.",
+      "set_reuse_reason": "Same source family house and metaphorical separate snowy street, prior compatible existing assets as scene-only environment."
+    },
+    {
+      "range": [
+        613,
+        642
+      ],
+      "source_ordinals": [
+        1226,
+        1284
+      ],
+      "source_evidence": {
+        "path": "S03-exact-source-blocking-plan.json",
+        "sha256": "8670aa8c64f68bf93056bbe832e8324152f48b8f5227d9ff7b2ffda0a2c5af81"
+      },
+      "camera_intent": "Same exact independent dog body + collar. Source at n613 lying/alert on blue bed with brown cushion on blue rug against cream wall; parcel brown/red-green on floor nearby. n626 dog up/side facing in actual bed, then jumps/lands/leaves to white door; n642 source dog rear moving toward door, no bite/contact with parcel. Separate grounded native dog animation, real bed and floor/paw support; source camera later turns to door, no mirror/reverse.",
+      "location_id": "dog-room-corner",
+      "reason": "action_follow",
+      "reason_detail": "Same exact independent dog body + collar. Source at n613 lying/alert on blue bed with brown cushion on blue rug against cream wall; parcel brown/red-green on floor nearby. n626 dog up/side facing in actual bed, then jumps/lands/leaves to white door; n642 source dog rear moving toward door, no bite/contact with parcel. Separate grounded native dog animation, real bed and floor/paw support; source camera later turns to door, no mirror/reverse.",
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 2,
+      "depth_reason": "Actual source foreground room or sidewalk/road and real background architecture, camera stays forward chronology, source action/roles retained. Actual all-frame provider depth gate later.",
+      "depth_layers": "bed/cake or dog, room floor and white door",
+      "transition": "cut",
+      "motion_expected": true,
+      "continuous_path_limits": {
+        "max_step_world": 0.45,
+        "max_turn_degrees": 8.5,
+        "basis": "Source street lateral movement and dog follow motivated with exact original native camera path, actual future stock measured all frames; no mirror/reversal."
+      },
+      "view_reuse_reason": "Distinct source camera and narrative context in each of four cuts.",
+      "set_reuse_reason": "Same source family house and metaphorical separate snowy street, prior compatible existing assets as scene-only environment."
+    }
+  ]
+}
