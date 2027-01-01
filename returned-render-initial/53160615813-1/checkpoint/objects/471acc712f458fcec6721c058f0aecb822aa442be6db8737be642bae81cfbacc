@@ -1,0 +1,642 @@
+{
+  "schema": 1,
+  "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+  "scene_order": [
+    {
+      "id": "sky01",
+      "source_ordinals": [
+        0,
+        338
+      ],
+      "output_ordinals": [
+        0,
+        169
+      ],
+      "name": "Game rules and example"
+    },
+    {
+      "id": "sky02",
+      "source_ordinals": [
+        339,
+        967
+      ],
+      "output_ordinals": [
+        170,
+        483
+      ],
+      "name": "Family guards + Dad destroys ordinary beds"
+    },
+    {
+      "id": "sky03",
+      "source_ordinals": [
+        968,
+        1520
+      ],
+      "output_ordinals": [
+        484,
+        760
+      ],
+      "name": "Purple bedrock exception"
+    },
+    {
+      "id": "sky04",
+      "source_ordinals": [
+        1521,
+        1904
+      ],
+      "output_ordinals": [
+        761,
+        952
+      ],
+      "name": "Dinner call, throw, duck and split"
+    },
+    {
+      "id": "sky05",
+      "source_ordinals": [
+        1905,
+        2237
+      ],
+      "output_ordinals": [
+        953,
+        1118
+      ],
+      "name": "Victory, loading rule and CTA"
+    }
+  ],
+  "beats": [
+    {
+      "source_ordinals": [
+        0,
+        52
+      ],
+      "roles": [
+        "fam.narrator",
+        "fam.grandmother",
+        "fam.father"
+      ],
+      "event": "Narrator opens on green floating home island; camera pulls back revealing Grandma and Dad already beside intact green bed in background left.",
+      "intent": "Establish narrator main and actual home-bed context, family roles visible as silent contextual cameos, not invented lines or new scene.",
+      "prop_ids": [
+        "bed.green"
+      ]
+    },
+    {
+      "source_ordinals": [
+        53,
+        114
+      ],
+      "roles": [
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "event": "Blue team pair flanks centred blue bed, both one-arm smile poses; camera progressively bed-led/crops edges.",
+      "intent": "Defend own blue bed; geography and custody shown before red attack.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        115,
+        188
+      ],
+      "roles": [
+        "yellow.dark-short",
+        "yellow.rust-hair"
+      ],
+      "event": "Yellow pair flank their intact yellow bed; rust hands together, camera deliberately close enough to crop their heads at sides.",
+      "intent": "Each island has one bed. Prop-led framing and source role left/right relation.",
+      "prop_ids": [
+        "bed.yellow"
+      ]
+    },
+    {
+      "source_ordinals": [
+        189,
+        272
+      ],
+      "roles": [
+        "red.blond-long",
+        "red.rust-hair",
+        "blue.blond",
+        "yellow.dark-short",
+        "yellow.rust-hair",
+        "purple.short-dark",
+        "purple.long-brown",
+        "purple.blond-leader"
+      ],
+      "event": "Blue blond attacks red bed from right profile; two red defenders fear/react hands upward. With strike red bed damage/tilt remains visible; n127 source elimination cloud begins, n128–136 red pair visually absent. Distant yellow pair with yellow bed and purple trio with black bedrock actual contextual silhouettes; no foreground action.",
+      "intent": "Cause before consequence; attacker agency side-on, victims preserve source reaction order, damaged bed remains; same original distant context and own beds, no added dialogue. Source late VFX not part of base lock.",
+      "prop_ids": [
+        "bed.red",
+        "bed.yellow",
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        273,
+        338
+      ],
+      "roles": [
+        "yellow.dark-short",
+        "yellow.rust-hair"
+      ],
+      "event": "Winner one fist stern in front of his intact yellow bed; teammate rust sleeve cropped at right. n157 face/winner hand change; n160–169 two arms raised in celebration.",
+      "intent": "Protect own bed and win. Keep camera center winner with intact bed behind, source contextual right-edge teammate and exact celebration progression.",
+      "prop_ids": [
+        "bed.yellow"
+      ]
+    },
+    {
+      "source_ordinals": [
+        339,
+        395
+      ],
+      "roles": [
+        "fam.father",
+        "fam.grandmother",
+        "fam.narrator"
+      ],
+      "event": "Dad, Grandma and the narrator form one green team.",
+      "intent": "Defend our green bed. Dad and Jax can leave Grandma behind.",
+      "prop_ids": [
+        "bed.green"
+      ]
+    },
+    {
+      "source_ordinals": [
+        396,
+        455
+      ],
+      "roles": [
+        "fam.grandmother"
+      ],
+      "event": "Grandma is knitting; bed and needles remain visible.",
+      "intent": "Deter challengers. Rivals are afraid without her attacking anybody.",
+      "prop_ids": [
+        "bed.green",
+        "knitting",
+        "knitting-needle-left",
+        "knitting-needle-right"
+      ]
+    },
+    {
+      "source_ordinals": [
+        456,
+        521
+      ],
+      "roles": [
+        "fam.grandmother"
+      ],
+      "event": "Grandma settles at the green bed.",
+      "intent": "Guard rather than pursue. Home stays protected.",
+      "prop_ids": [
+        "bed.green",
+        "knitting",
+        "knitting-needle-left",
+        "knitting-needle-right"
+      ]
+    },
+    {
+      "source_ordinals": [
+        522,
+        559
+      ],
+      "roles": [
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "event": "Blue homeside players recoil, arms lift.",
+      "intent": "Evaluate approaching Grandma. No one goes near her.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        560,
+        645
+      ],
+      "roles": [
+        "fam.father",
+        "fam.narrator"
+      ],
+      "event": "Jax starts one green block by the void; Dad does not wait.",
+      "intent": "Get across. Bridge is unfinished.",
+      "prop_ids": [
+        "incomplete-green-bridge"
+      ]
+    },
+    {
+      "source_ordinals": [
+        646,
+        663
+      ],
+      "roles": [
+        "fam.father",
+        "fam.narrator"
+      ],
+      "event": "Dad takes off from the ledge.",
+      "intent": "Skip building. Flight is a choice, not teleportation.",
+      "prop_ids": [
+        "incomplete-green-bridge"
+      ]
+    },
+    {
+      "source_ordinals": [
+        664,
+        718
+      ],
+      "roles": [
+        "fam.father",
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "event": "Dad flies across the gap.",
+      "intent": "Reach the opponents. Blue bed lies at the destination.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        719,
+        794
+      ],
+      "roles": [
+        "fam.father",
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "event": "He sits his weight on the blue bed.",
+      "intent": "Break an ordinary bed. It buckles, blue players register the loss.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        795,
+        838
+      ],
+      "roles": [
+        "fam.father"
+      ],
+      "event": "Dad springs off, leaving blue.",
+      "intent": "Continue streak. The pattern escalates.",
+      "prop_ids": [
+        "bed.blue"
+      ]
+    },
+    {
+      "source_ordinals": [
+        839,
+        868
+      ],
+      "roles": [
+        "fam.father",
+        "yellow.rust-hair",
+        "yellow.dark-short"
+      ],
+      "event": "Yellow pair sees the same landing break their bed.",
+      "intent": "Repeat at the next island. Repetition establishes expectation.",
+      "prop_ids": [
+        "bed.yellow"
+      ]
+    },
+    {
+      "source_ordinals": [
+        869,
+        967
+      ],
+      "roles": [
+        "fam.father"
+      ],
+      "event": "Dad arcs toward the next island over clouds.",
+      "intent": "Find what remains. All ordinary beds lose; purple is the exception.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        968,
+        1065
+      ],
+      "roles": [
+        "fam.father",
+        "fam.narrator",
+        "purple.short-dark",
+        "purple.long-brown",
+        "purple.blond-leader"
+      ],
+      "event": "Three purple players display it, surrounded in team gear.",
+      "intent": "Protect the last bed. An ordinary bed tactic cannot be assumed.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1066,
+        1136
+      ],
+      "roles": [
+        "purple.blond-leader"
+      ],
+      "event": "Close shows dark stone panels, already containing a seam.",
+      "intent": "Understand stronger object. Seam is not a break.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1137,
+        1201
+      ],
+      "roles": [
+        "purple.short-dark",
+        "purple.long-brown"
+      ],
+      "event": "Purple gamer taps/strikes corner, small game glints.",
+      "intent": "Try strength against stone. Bed stays in one position.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1202,
+        1244
+      ],
+      "roles": [
+        "fam.father",
+        "purple.long-brown"
+      ],
+      "event": "Dad swings a genuine arm toward stone.",
+      "intent": "Use force. No displacement after impact.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1245,
+        1299
+      ],
+      "roles": [
+        "fam.father",
+        "purple.blond-leader"
+      ],
+      "event": "Dad leaps then lands with both feet.",
+      "intent": "Try mass instead. Stone still holds.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1300,
+        1394
+      ],
+      "roles": [
+        "purple.blond-leader"
+      ],
+      "event": "Blond headset leader dances on stone.",
+      "intent": "Celebrate prematurely. Confidence draws Jax’s barb.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1395,
+        1431
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "Jax addresses the leader.",
+      "intent": "Call out boast. The only pro on this team is the bed.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1432,
+        1520
+      ],
+      "roles": [
+        "fam.father",
+        "purple.blond-leader",
+        "fam.narrator"
+      ],
+      "event": "Reverse returns to the leader and intact stone.",
+      "intent": "Show the addressee. Joke lands; nobody has won.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1521,
+        1580
+      ],
+      "roles": [
+        "fam.mother"
+      ],
+      "event": "Mother calls; she is not the elderly guard.",
+      "intent": "Call everyone to dinner. Nobody answers, so she comes herself.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1581,
+        1673
+      ],
+      "roles": [
+        "fam.father",
+        "fam.mother",
+        "fam.narrator",
+        "purple.blond-leader"
+      ],
+      "event": "Mother enters at the purple island; Dad is in line of travel.",
+      "intent": "Fetch absent family. Slipper introduced before release.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1674,
+        1728
+      ],
+      "roles": [
+        "fam.mother"
+      ],
+      "event": "Mom raises and throws her white/blue slipper at him.",
+      "intent": "Get Dad’s attention. She is not targeting the bed.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1729,
+        1829
+      ],
+      "roles": [
+        "fam.father",
+        "fam.mother",
+        "purple.short-dark",
+        "purple.blond-leader",
+        "fam.narrator"
+      ],
+      "event": "Dad ducks; slipper passes him and accidentally strikes stone.",
+      "intent": "Avoid slipper. No person is struck.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1830,
+        1904
+      ],
+      "roles": [
+        "fam.father",
+        "fam.mother",
+        "purple.short-dark",
+        "purple.blond-leader",
+        "fam.narrator"
+      ],
+      "event": "After the drop, halves shift apart; rivals react.",
+      "intent": "Resolve matchup. Actual separation, not the preexisting groove, wins the game.",
+      "prop_ids": [
+        "stone_half.-1",
+        "stone_half.1",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        1905,
+        2003
+      ],
+      "roles": [
+        "fam.father",
+        "fam.narrator",
+        "fam.grandmother",
+        "fam.mother"
+      ],
+      "event": "Family looks toward SKY BEDS loading display.",
+      "intent": "Read consequence next day. New day, new rule.",
+      "prop_ids": [
+        "bed.green",
+        "game-rule-screen"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2004,
+        2043
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "Loading bar and NEW RULE headline appear.",
+      "intent": "Set up prohibition. Do not reveal the rule early.",
+      "prop_ids": [
+        "game-rule-screen"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2044,
+        2085
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "NO SLIPPERS and a crossed-out sandal appear.",
+      "intent": "Reveal payoff. Earlier accidental weapon-of-comedy becomes a ban.",
+      "prop_ids": [
+        "game-rule-screen"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2086,
+        2155
+      ],
+      "roles": [
+        "fam.narrator",
+        "fam.mother",
+        "fam.grandmother"
+      ],
+      "event": "Jax addresses the viewer; Mom calmly holds slipper behind him.",
+      "intent": "Invite viewer participation. Comment if your mother would win.",
+      "prop_ids": [
+        "bed.green",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2156,
+        2225
+      ],
+      "roles": [
+        "fam.narrator",
+        "fam.mother",
+        "fam.grandmother"
+      ],
+      "event": "Slightly wider portrait and second pose follow.",
+      "intent": "Hold invitation. Clear release of tension.",
+      "prop_ids": [
+        "bed.green",
+        "thrown_slipper"
+      ]
+    },
+    {
+      "source_ordinals": [
+        2226,
+        2237
+      ],
+      "roles": [
+        "fam.narrator"
+      ],
+      "event": "Bright warm six-frame cutaway.",
+      "intent": "Finish on the original edit rhythm. No additional subplot/time; music tail remains separately documented.",
+      "prop_ids": []
+    }
+  ],
+  "source_reasoning_evidence": {
+    "path": "EP02_STORY_AND_QA.md",
+    "sha256": "0cc504d2609201760c90aff40af0ebeea198777c798bae2c7e9167c2db80c231"
+  },
+  "proposed_review_state": "SOURCE S01 scope correction ACTIVE12 (source actual background known roles) only; source visual evidence independently verified; existing donor mapping and current actual native remain separate pending production stock. Mom offstage. No scene lock.",
+  "source_visual_scope_correction": {
+    "path": "source-role-action-ledger.json",
+    "sha256": "e697056bb77ff6944201fc750e8566b54fe89f66bd6ef6743c1087a9373c6beb"
+  }
+}

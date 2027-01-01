@@ -1,0 +1,350 @@
+{
+  "files": {
+    "C05-authoring.json": {
+      "bytes": 1730,
+      "sha256": "10497fe0c357cb7fd3aa09f43bbf351320201d111aff34e4e9eb1a92e21bb228"
+    },
+    "C05-current-occlusion.json": {
+      "bytes": 117009,
+      "sha256": "aa6abf39ae4ebbd4c12a71f91d4480ae66997f2a91554b2452bf2c5a6932cc53"
+    },
+    "C05-event-depth.json": {
+      "bytes": 32854,
+      "sha256": "b8005b3c400908fee198e6faf1082d3427e24e02a8c5c526ba059ac77eadfa21"
+    },
+    "C05-issue-protocol.json": {
+      "bytes": 285,
+      "sha256": "da5060b90e78f6ef961fa4576963e0efa3611b7255366adaec4f61090379d018"
+    },
+    "C05-physical-regressions.json": {
+      "bytes": 18922,
+      "sha256": "8d4aa09cedce8b2b7ca37ccace0fdd3039950c911e77f7bd2eaa0096a8e0f7a6"
+    },
+    "C05-prepare-status.json": {
+      "bytes": 1499,
+      "sha256": "26be82d1447efd8991bb3de6619b87e10ac06ae6f9184dc0161c02680e958d22"
+    },
+    "C05-targeted-stock.json": {
+      "bytes": 8103,
+      "sha256": "372a9dda8ea7a4bc199582a9fca4cda9a95207ce5df81562e12383420941356d"
+    },
+    "C09A-source-blocking-authoring.json": {
+      "bytes": 4728,
+      "sha256": "5cb88fa591fd8908926e3dfc76285fb0514d9e5ede5020ead018ba25c96309b3"
+    },
+    "C09B-projection-refine-proof.json": {
+      "bytes": 1358,
+      "sha256": "13e99b30c7cc625ec2dfea00720c85acd41f4188a2eca7f4b8d3cd259d506476"
+    },
+    "C09C-physical-refine-proof.json": {
+      "bytes": 1033,
+      "sha256": "539b2c1716216ebd745ec18989a83da926c48b5186a36f58f3085b65305c5326"
+    },
+    "C09C-source-visibility-projection.json": {
+      "bytes": 75765,
+      "sha256": "315bd0e57bb05c568e3bd1871359ccb73ee5ffdb626da0f7345290660b8035d6"
+    },
+    "C09D-camera-and-anchor-measurement.json": {
+      "bytes": 74026,
+      "sha256": "d1089abbdd14f2acc204604edfc1b8654f26d95215f90e003a5afe64a57d8739"
+    },
+    "C09D-current-preflight-status.json": {
+      "bytes": 1393,
+      "sha256": "097f9bf98570fff2a8ce3624ca5570b8715fd0e28887b64675c78388b946fdb0"
+    },
+    "C09D-n119-producer-self-review.json": {
+      "bytes": 2602,
+      "sha256": "befe96248084552db6569b8c4419060a102c5fdb78b3bfdd353dcef94634e755"
+    },
+    "C09D-old-cloud-restoration-proof.json": {
+      "bytes": 3367,
+      "sha256": "2b162f63f7b4687585995689a23545d56be355d8fc223090f8b7ea79e0f8d1d1"
+    },
+    "C09D-targeted-oneframe-stock.json": {
+      "bytes": 408994,
+      "sha256": "406505ac4eb97aba3d5e7e608c92421ca85d64c2d579745bcce3876a7f0b1c48"
+    },
+    "C10-camera-and-anchor-measurement.json": {
+      "bytes": 74567,
+      "sha256": "35be2493fd6285066ce7cd2fa5ebe59d5813d3326317513717e3e5c0993cb686"
+    },
+    "C10-camera-fit-safe-solution.json": {
+      "bytes": 3947,
+      "sha256": "d5c40ad1727eb168652a2440de410f15e62a6fc74ca785589c0e95be6140a1e1"
+    },
+    "C10-n119-producer-self-review.json": {
+      "bytes": 2361,
+      "sha256": "591b7266de84cfd4b3f07c6c5c0ce4bfa0f46400e3e1e701c32d00134a367fb0"
+    },
+    "C10-scene-only-authoring.json": {
+      "bytes": 2197,
+      "sha256": "4880dd2ca73876eb7d56c4e10ab0be0c75e7eb5577cbdf6d6561a1b062b600d3"
+    },
+    "C10-source-visibility-projection.json": {
+      "bytes": 75701,
+      "sha256": "c09b330a03df42b52979e2899abaf4dc071115818b071ad9a86da899ff4875cb"
+    },
+    "C10-targeted-oneframe-stock.json": {
+      "bytes": 408994,
+      "sha256": "147a2ee793466f1e6b7c71799e919d1d0899e6424ad04758b26112d7e791253a"
+    },
+    "C11-blue-hand-close-fit.json": {
+      "bytes": 2997,
+      "sha256": "952368360707491678159fc6ab4d4cae5253da129e72cfed7d5b8a64a35414e2"
+    },
+    "C11-damage-actual-physical-projection.json": {
+      "bytes": 50651,
+      "sha256": "dc0d9c5e2674ca2e8b7ee0528147290e0a21f1af5b9e5291435506a9b412f198"
+    },
+    "C11-n119-producer-self-review.json": {
+      "bytes": 2167,
+      "sha256": "aca7efd37ddda78a5641eee8db0fb30db2f03f952e82cb7ecc2869c59c8ee9c0"
+    },
+    "C11-owner-base-still-approval.json": {
+      "bytes": 1069,
+      "sha256": "a22f2cfe16582dcc9862ff63f6b635cfbece60d26ce2a88b90fc6b63db0e5feb"
+    },
+    "C11-physical-bed-break-authoring.json": {
+      "bytes": 6372,
+      "sha256": "7520ab5f902a26a13f05c40643a709ac61ffeec7c358bac4eeedfaa6475e6fc9"
+    },
+    "C11-source-visibility-projection.json": {
+      "bytes": 24710,
+      "sha256": "4055011fabf41a68fd8d4b7d8b56323e978ee5d0e476154798b3f2daa593ef6b"
+    },
+    "C11-targeted-n119-local.json": {
+      "bytes": 410409,
+      "sha256": "27f2920865bbcad5129775d3920294a50dfb2d772b738ca854d6be16d6e1b5bf"
+    },
+    "C12-actual-expression-fx-retest.json": {
+      "bytes": 589439,
+      "sha256": "eb8628840a955353d7c5dee552675346cf0d043276b452a74de537176db28d05"
+    },
+    "C12-actual-fracture-contact-depth.json": {
+      "bytes": 49887,
+      "sha256": "efab60673f5777c8f1f8eeb86bcace3677a2b9e997f2d8fdd91deaeee5d9bf62"
+    },
+    "C12-actual-provider-support-review-final.json": {
+      "bytes": 4485271,
+      "sha256": "9cf7c529cd11a029095c14a00e2fbfa442efc1bbbe06350a5cda517d68b0835a"
+    },
+    "C12-expression-source-ledger-plan.json": {
+      "bytes": 722874,
+      "sha256": "d96a166381b3ce3c132c4aaf2027cf6030e874c0aacac896393be9ce49ace107"
+    },
+    "C12-source-motion-expressions-fx-authoring.json": {
+      "bytes": 3814,
+      "sha256": "e6a7d476b255288f8ed144384c5288aa5fbfcb1fbe665c7c43f53d9745b945fe"
+    },
+    "C12-targeted-oneframe-stock.json": {
+      "bytes": 418059,
+      "sha256": "24c769d9aff7a7cfbce48946475e0c48ca3746d436d7d4f727480908bf197016"
+    },
+    "C13-A5-independent-current-actual-data-attestation.json": {
+      "bytes": 2382,
+      "sha256": "9a62a8a1a10716a4ee112a30b0810605499334a179eaebe257a14c8b64af89a2"
+    },
+    "C13-actual-C12-provider-comparison.json": {
+      "bytes": 68145,
+      "sha256": "2c74be7cba5182c8c5141490c669b9f91f6e930fd3d119116b119fe5a8addb0f"
+    },
+    "C13-actual-expression-fx-retest.json": {
+      "bytes": 589439,
+      "sha256": "a28b4fd7be9de7190564818cb6cb7edc6b096dbdc53d5905e2d6fad061fd8398"
+    },
+    "C13-actual-source-camera-retest.json": {
+      "bytes": 244051,
+      "sha256": "9bc9ee95fe9ae3df9ab4dc470e2b6b2dc829b65c7821c387dfe0e872aba62a6e"
+    },
+    "C13-camera-only-authoring.json": {
+      "bytes": 2592,
+      "sha256": "fee42620bcbba64075db27fc9b89a9b1c3aef723a000165142fce12ff878f535"
+    },
+    "C13-exact-source-camera-fit.json": {
+      "bytes": 26642,
+      "sha256": "c14fb441b876a43792ec2c2ff72237ec989df827893ff797fd2140ee375689c7"
+    },
+    "C13-root-current-numerical-and-preview-capacity-signoff.json": {
+      "bytes": 1662,
+      "sha256": "9fd383030072fc9e8de664e5fab10ef0c6ecb39ee463b63197a943572f7073ca"
+    },
+    "C13-smoothed-source-camera-path.json": {
+      "bytes": 57089,
+      "sha256": "52fddd609ec47c9939d8e82128240e321e982d350ebd4f1c252000406f3bd679"
+    },
+    "C13-targeted-oneframe-stock.json": {
+      "bytes": 418059,
+      "sha256": "80b385b07246dc247efe109d912c8c34f1f503f3282334ab3db97a71a36e64d6"
+    },
+    "EP02_STORY_AND_QA.md": {
+      "bytes": 3740,
+      "sha256": "dafb3365cd2cc76ca7527ac66b2f66af7c2d7f16851c105a8cbcdff4fef91bcd"
+    },
+    "active12-source-registry-draft-proof.json": {
+      "bytes": 2906,
+      "sha256": "9ce39103b59cf68d7c3cf6bdd64f6a800828443afe6bd21aeebd175317f583ea"
+    },
+    "actual-completed-provider-readback.json": {
+      "bytes": 1781,
+      "sha256": "664e2557baa4ebff880b36f8a868b8ddab05de18a2e5809a9a739373280b0891"
+    },
+    "actual-provider-prepare-result.json": {
+      "bytes": 13219,
+      "sha256": "462da4e4812ee5724b7223adccb03db26744538d974bef4a7734dd5ac99d950e"
+    },
+    "actual-runner-runtime.json": {
+      "bytes": 10553,
+      "sha256": "fe5611087b4e21f7badd93b6970ece67ca02aa959982d38572de5145d6b8626f"
+    },
+    "actual-witness-a5-review.json": {
+      "bytes": 4185,
+      "sha256": "5371a321f0330c18a22572e153aa77c3493c9d66082a6734b285e608faa1e5c7"
+    },
+    "canonical-donor-evidence.json": {
+      "bytes": 6765,
+      "sha256": "d9fe8dfa24a7f44de14e7ed17eb385f13b89e1cf7cd66b21f58d399c23daa037"
+    },
+    "capacity-c12/SHA256SUMS": {
+      "bytes": 470,
+      "sha256": "010729bc0ebb2ccfb0cebb46a9d8e7fa2dc07b78c018f39ac5287ae2da8b4806"
+    },
+    "capacity-c12/actual-runner-runtime.json": {
+      "bytes": 10545,
+      "sha256": "3cbcdcee0784fe30648c5833de681d2d09ebc1e90c1b51eb3c9bf084f05993be"
+    },
+    "capacity-c12/prepare-result.json": {
+      "bytes": 13223,
+      "sha256": "17c8b9a4a8906501b101ba581de5573773263c8642178e41d2ef92923346b82e"
+    },
+    "capacity-c12/provider-completed-shard-jobs.json": {
+      "bytes": 15199,
+      "sha256": "02df899a2342b01e8d94b36ff20408b1198c59d6d5381fd6ca9cb4851c2fa6bb"
+    },
+    "capacity-c12/root-actual-jobs.json": {
+      "bytes": 4497,
+      "sha256": "e98612f08358c6795d1ab4a0eb149515beb056b03aa76ab0388a416404c50424"
+    },
+    "episode-contract.json": {
+      "bytes": 38041,
+      "sha256": "a9b7494821a91f4a6b30b946168a67ce7c7fcb2d5d73c9321435dae22d4c8dcd"
+    },
+    "existing-actor-mapping-full13-proof.json": {
+      "bytes": 8895,
+      "sha256": "a1406ee19fbbafc77f4a7d7a47c261f9ae331b4782dfada0826cb88fe368547d"
+    },
+    "free-authorization.json": {
+      "bytes": 1141,
+      "sha256": "6de1665600349238e7af461eff93633dc4b6a817e535631a71c50039279a74a2"
+    },
+    "inventory.json": {
+      "bytes": 162332,
+      "sha256": "f93612ff0d6406e6025f24d4eccf8c33a1f36b479eb8904bb6acf7d13e62bb62"
+    },
+    "job.json": {
+      "bytes": 21540,
+      "sha256": "7c56a01e4e9064a027750330aba26ec7d0b120275a8140765a09e05eb63db335"
+    },
+    "locked-story-draft.json": {
+      "bytes": 15730,
+      "sha256": "471acc712f458fcec6721c058f0aecb822aa442be6db8737be642bae81cfbacc"
+    },
+    "native-actual.json": {
+      "bytes": 49327798,
+      "sha256": "d007aaacadc3d714a97d6a41d7be89ef138cf5f2678bdb0be65c439dc201b375"
+    },
+    "native.blend": {
+      "bytes": 8757825,
+      "sha256": "1d7a9f7e27979b960b299a7184adffe44deb3d876203658c9654e4f023f89ec2"
+    },
+    "physical-assessment.json": {
+      "bytes": 67461,
+      "sha256": "0e806fbdba68f769aa198b80b10923b5446609ac55eb96bd17e23e94cd771d43"
+    },
+    "physical-native-C09C.json": {
+      "bytes": 146724,
+      "sha256": "07327eda55c7f27010e104c89f09ab43df42d71d441d8ac6253b3dbcb0416e41"
+    },
+    "physical-native-C10.json": {
+      "bytes": 146746,
+      "sha256": "a1b089e4ea8026846a807a249bc55905e36380e39ba19908596787b75681912b"
+    },
+    "physical-native-C11.json": {
+      "bytes": 146719,
+      "sha256": "7335d047e441621e96e2dda34bd68082a4441b76bb9c4ade21fc0218ec4298e3"
+    },
+    "physical-native-C12.json": {
+      "bytes": 146766,
+      "sha256": "7977ab3eb787e7a1e7a5a4a565435bb10c76c01502ee4089f14df1a3534f62ba"
+    },
+    "production-video-plan.json": {
+      "bytes": 2198,
+      "sha256": "f2c33112a6e4d65705881f239454e7fce435faf42e2d418a7c896126377bd2db"
+    },
+    "public-locale-verification.json": {
+      "bytes": 1012,
+      "sha256": "56b2df00a73ed30ac22c3a5d444ef69352091b10660604d360c558e8621e51b1"
+    },
+    "redhead-outfit-witness.json": {
+      "bytes": 2759,
+      "sha256": "519f270be530414f8071e96fea2050b0ad5df543371f6351f0b59861e7cacca0"
+    },
+    "scene-assets.json": {
+      "bytes": 2388,
+      "sha256": "7fda77dfdad02ccfe753079f001e07b49b4154e7c31b4f57c50ca7ae03a2bee7"
+    },
+    "sky01-cinematic-draft.json": {
+      "bytes": 8973,
+      "sha256": "c1b0eb7a9cdfef42fb8bfaefde505a145152695ff1ff07f7aea92818fa5d2a34"
+    },
+    "sky01-cues.de-CH.json": {
+      "bytes": 1096,
+      "sha256": "32afa9d7e8e246a45caef75f9233971f251b12adeb9e7fa2a01de3b35588bcae"
+    },
+    "sky01-issue-events.jsonl": {
+      "bytes": 10348,
+      "sha256": "43a010d5d88be6bf3f865f915ec1bdea493f918ac1328289d7c0d724b3e716ea"
+    },
+    "source-camera-evidence.json": {
+      "bytes": 87132,
+      "sha256": "006854dcc476f7e2e2f513d290cf3972eae67608b6694a97de6ad493c722206b"
+    },
+    "source-clock.json": {
+      "bytes": 37555,
+      "sha256": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032"
+    },
+    "source-role-action-ledger.json": {
+      "bytes": 118534,
+      "sha256": "e697056bb77ff6944201fc750e8566b54fe89f66bd6ef6743c1087a9373c6beb"
+    },
+    "source-roles-evidence.json": {
+      "bytes": 16430,
+      "sha256": "fa5802f38779266801aac441aac749a1d7be2738bde8a00b8b028c162d05932d"
+    },
+    "spec.json": {
+      "bytes": 4227,
+      "sha256": "4edbdfee397d35137cdd650ad0e3e028ce530a61585a617e177cec1aaf0a81c1"
+    },
+    "sprechertext.de-CH.txt": {
+      "bytes": 959,
+      "sha256": "1c70004d5da6f3a80061d4f982a24e09b130cd49a3d8c924888634de610a2c02"
+    },
+    "stock-full-preflight-verified.json": {
+      "bytes": 7434,
+      "sha256": "5bc6b6dae197d0bbe70caa72557e90ea7d1564a50f8a75675f960d57146b51f6"
+    },
+    "upstream-13-donors.json": {
+      "bytes": 384914,
+      "sha256": "aefa42878db44b93ceac586ef6a32707d47c5667d010a4aaba4cfe12cc5400c9"
+    }
+  },
+  "job_sha256": "7c56a01e4e9064a027750330aba26ec7d0b120275a8140765a09e05eb63db335",
+  "missing": [
+    [
+      0,
+      169
+    ]
+  ],
+  "schema": 1,
+  "storage": "local staging only; authorized external upload/readback is a separate operation",
+  "verified": 0
+}

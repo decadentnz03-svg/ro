@@ -1,0 +1,78 @@
+{
+  "plan_sha256": "50230d3d139ef778a644fa30f2165182ab3b3d84294979814d4076ad367220c0",
+  "shards": {
+    "shard-01": {
+      "anchor": 0,
+      "core": [
+        [
+          0,
+          20
+        ]
+      ]
+    },
+    "shard-02": {
+      "anchor": 0,
+      "core": [
+        [
+          21,
+          41
+        ]
+      ]
+    },
+    "shard-03": {
+      "anchor": 0,
+      "core": [
+        [
+          42,
+          62
+        ]
+      ]
+    },
+    "shard-04": {
+      "anchor": 0,
+      "core": [
+        [
+          63,
+          84
+        ]
+      ]
+    },
+    "shard-05": {
+      "anchor": 0,
+      "core": [
+        [
+          85,
+          105
+        ]
+      ]
+    },
+    "shard-06": {
+      "anchor": 0,
+      "core": [
+        [
+          106,
+          126
+        ]
+      ]
+    },
+    "shard-07": {
+      "anchor": 0,
+      "core": [
+        [
+          127,
+          147
+        ]
+      ]
+    },
+    "shard-08": {
+      "anchor": 0,
+      "core": [
+        [
+          148,
+          169
+        ]
+      ]
+    }
+  },
+  "status": "authorized partition only; not execution or provider verification"
+}
