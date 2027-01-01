@@ -1,0 +1,70 @@
+{
+  "episode": "JFCH03",
+  "scene": "S02",
+  "locale": "de-CH",
+  "voice_locale": "de-CH",
+  "subtitle_locale": "de-CH",
+  "titles": [],
+  "on_screen_text": [
+    "BUND",
+    "HEIM",
+    "SÜSSEZ",
+    "HEIM",
+    "IHR",
+    "MAMA",
+    "ZEIGTE AUF",
+    "UNSERE",
+    "KATZE",
+    "B",
+    "U",
+    "N",
+    "D",
+    "SCHMOLZ",
+    "INS",
+    "SOFA",
+    "AU!"
+  ],
+  "cues": [
+    {
+      "ordinal_first": 140,
+      "ordinal_last": 175,
+      "locale": "de-CH",
+      "role": "lead narrator",
+      "text": "… ihr widerstehen. Mama zeigte auf unsere Katze."
+    },
+    {
+      "ordinal_first": 176,
+      "ordinal_last": 218,
+      "locale": "de-CH",
+      "role": "lead narrator",
+      "text": "B-U-N-D."
+    },
+    {
+      "ordinal_first": 219,
+      "ordinal_last": 249,
+      "locale": "de-CH",
+      "role": "lead narrator",
+      "text": "Mama schmolz ins Sofa."
+    },
+    {
+      "ordinal_first": 250,
+      "ordinal_last": 255,
+      "locale": "de-CH",
+      "role": "lead narrator",
+      "text": "Au!"
+    }
+  ],
+  "status": "Source-matched native captions and physical misspelled blocks, scene review only; current actual 116 source timeline. No approved voice track or clean M&E.",
+  "deliberate_wrong_answers": {
+    "source_wrong": "BOG",
+    "source_referent": "DOG",
+    "localized_wrong": "BUND",
+    "localized_referent": "HUND",
+    "source_sign_wrong": "HOME SWEAT HOME",
+    "localized_sign_wrong": "HEIM SÜSSEZ HEIM"
+  },
+  "kinetic_caption_source_clock": {
+    "path": "S02-source-timeline.json",
+    "sha256": "9a030cb6a5f2af9b66357bceb797a23a0faab75b1811415d3807e9e82f481d9e"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "scope": "S02 only data plan, no native scene authored yet; original S01 actual donor/scene and family visuals fixed, no new custom character.",
+  "source_anchors": [
+    {
+      "id": "S02-C01",
+      "n": [
+        140,
+        171
+      ],
+      "F": [
+        280,
+        343
+      ],
+      "camera_cut": "hard cut from S01 at 140",
+      "actors": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_actor_placement": "Mom standing image right (~x0.43..0.88 y.27..65), orange cat image left (~x.04..36 y.53..72). Mint wall, orange/yellow wall clock above, yellow cabinet and small dark toaster at back, wood floor; source sees downward oblique rather than front flat group. Mom shoulder/arm points down LEFT to real cat, head turns slightly toward cat n140–160 then forward to lens, source eye/mouth 47. Cat initially side-on toward Mom, head/body reorients slightly toward camera. Both actual real supports on floor. No Sister, Dad, Jax or Dog visible.",
+      "source_camera": "Slow continuous lateral viewpoint shift; clock/cabinet move toward image right while kept Mom right/cat left. Fit source landmarks 140/156/171, no horizontal mirror. Actual original lens/extrinsics unavailable; fit lens equivalent from landmarks only.",
+      "caption_clock": "HER at n140 continuation, then MOM POINTED AT OUR CAT."
+    },
+    {
+      "id": "S02-C02",
+      "n": [
+        172,
+        212
+      ],
+      "F": [
+        344,
+        425
+      ],
+      "camera_cut": "hard cut n172",
+      "actors": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_actor_placement": "Source wide/down-facing shot real orange cat at center-left behind letters, small sister on RIGHT near cabinet, noodle-like arms open, happy face Misc47. Source blue-edged rug on left, yellow cabinet back and wood foreground. Mom is no longer visible. Three source blocks physically approach/drop sequentially B orange n172–177, O yellow n184–191, G blue n197–203, then hold actual source BOG through n212. Cat remains actual cat, no transformation.",
+      "source_camera": "Slow continuous rightward composition shift and foreground depth; source clock by upper edge, large blocks dominate lower center, small child right, cat behind. Source 3 blocks→de-CH 4 tighter blocks BUND, all visible readable phone size, no early correct word. Preserve camera down-angle and source left-right positions.",
+      "caption_clock": "CAT carries to n175, B176–190, O191–203, G204–212."
+    },
+    {
+      "id": "S02-C03",
+      "n": [
+        213,
+        255
+      ],
+      "F": [
+        426,
+        511
+      ],
+      "camera_cut": "hard cut n213",
+      "actors": [
+        "MOM_REAL"
+      ],
+      "source_actor_placement": "Mom central on existing purple sofa with three yellow cushions. n213–215 initially legs straight standing/feet on cushion, hands forward close together, exact new closed-eye/blush Misc126. n216–220 actual sitting motion: hips lower to seat, legs pivot forward and stay supported, arms lower; n220–228 seated with legs extended, source cheerful tilt. First tiny pale mint bead n229–230, n231–236 growing mint blobs around hips/seat, n237–242 drip lobes spill over sofa front, n243–249 form thicker drips, n250–255 full goo hangs down toward floor while actual Mum head/arms/legs still readable, source grin and hearts through n255. No other actor.",
+      "source_camera": "Source close reaction shot slightly low near front, animated retreat/tilt to fit sitting and then holds frontal couch depth; wall colored frames and misspelled sign left. Native original camera perspective anchored n213,220,236,255. Purple sofa front visible; no mirror or swapped sides.",
+      "caption_clock": "G carries n213–218; MOM219–227 MELTED228–238 INTO239–242 THE243–245 COUCH246–249 OUCH250–255. AU! is visible subtitle draft for OUCH; actual source audio not isolated/listened here, final voice timing remains pending."
+    }
+  ],
+  "actual_existing_s01_scene_native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+  "actual_existing_r9_full7_neutral_donor_sha256": "2ffe39215affa3511b8bc2f31d65693617302f68dde45776031bdb4f0e52d86c",
+  "actual_existing_full7_stock_snapshot_sha256": "df2cf3de7b2a44dc263d1d1db5f45df97b24c2754f3ed7461dc911e683b6ac88",
+  "reuse_actor_roles": [
+    "MOM_REAL approved canonical mint R6/Misc59 neutral",
+    "SISTER03 approved normal R6 uniform .52 white #09 bob and white arms/legs plus latest gray scarf/star clothing, exact Misc47",
+    "CAT03 owner approved R5 source orange-tabby genuine native actor (whole body/white limbs/chest, coat+tail, use only actor subtree from exact full7 donor)"
+  ],
+  "reuse_set_objects": [
+    "Existing native S01 purple sofa Sitzbank/Rücken/Untergestell/seitlich and Gelbes Kissen x3, actual floor Mint walls/wood plank/rug, existing orange drawer/Orange Tisch hinten and Schubladen Naht as base cabinet geometry fit source yellow cupboard in source second camera zone; exact original native alphabet block material/mesh/glyph kit, existing original affection heart mesh and camera-oriented de-CH native caption method."
+  ],
+  "new_scope_if_needed": [
+    "Small wall clock and two geometric wall picture frames/ persistent misspelled sign exact owner source likeness; prefer already approved existing suitable asset first, otherwise original simple native source art/letters. Clock not arbitrary new context, use source visible position. Actual mint native 3D melt blobs/drips on sofa seat/front with intentional source contact, preserve approved R6 Mum torso/head/arms/legs and real support; no new character/rig or photorealistic simulation."
+  ],
+  "physical_gates": [
+    "Mom pointing and actual cat floor support with actual quadruped feet; real block fly/drop trajectories with 4 separately anchored glyph assemblies, face camera and no creature/child intersections; n172–212 source sister/cat relative positions correct; S01 own-arm/hair issue lesson precheck all visible poses, especially long bob fixed Sister. Mom couch sit use real leg/hip support seat, no body penetration beyond source intentional melt FX contact; 140..255 all current stock and code gate before video, no source mirror/reversal."
+  ],
+  "source_caption_clock": [
+    [
+      140,
+      140,
+      "HER"
+    ],
+    [
+      141,
+      146,
+      "MOM"
+    ],
+    [
+      147,
+      156,
+      "POINTED"
+    ],
+    [
+      157,
+      158,
+      "AT"
+    ],
+    [
+      159,
+      163,
+      "OUR"
+    ],
+    [
+      164,
+      175,
+      "CAT"
+    ],
+    [
+      176,
+      190,
+      "B"
+    ],
+    [
+      191,
+      203,
+      "O"
+    ],
+    [
+      204,
+      218,
+      "G"
+    ],
+    [
+      219,
+      227,
+      "MOM"
+    ],
+    [
+      228,
+      238,
+      "MELTED"
+    ],
+    [
+      239,
+      242,
+      "INTO"
+    ],
+    [
+      243,
+      245,
+      "THE"
+    ],
+    [
+      246,
+      249,
+      "COUCH"
+    ],
+    [
+      250,
+      255,
+      "OUCH"
+    ]
+  ],
+  "localized_caption_draft": [
+    [
+      140,
+      140,
+      "IHR"
+    ],
+    [
+      141,
+      146,
+      "MAMA"
+    ],
+    [
+      147,
+      158,
+      "ZEIGTE AUF"
+    ],
+    [
+      159,
+      163,
+      "UNSERE"
+    ],
+    [
+      164,
+      175,
+      "KATZE"
+    ],
+    [
+      176,
+      190,
+      "B"
+    ],
+    [
+      191,
+      203,
+      "U"
+    ],
+    [
+      204,
+      208,
+      "N"
+    ],
+    [
+      209,
+      218,
+      "D"
+    ],
+    [
+      219,
+      227,
+      "MAMA"
+    ],
+    [
+      228,
+      238,
+      "SCHMOLZ"
+    ],
+    [
+      239,
+      245,
+      "INS"
+    ],
+    [
+      246,
+      249,
+      "SOFA"
+    ],
+    [
+      250,
+      255,
+      "AU!"
+    ]
+  ],
+  "localized_word_gag": {
+    "correct_german": "HUND",
+    "wrong_german": "BUND",
+    "source_correct": "DOG",
+    "source_wrong": "BOG",
+    "owner_approved": "Root confirmed direct de-CH BUND vs HUND; exact initial letter error, preserve downstream HUND dog label.",
+    "block_events": [
+      {
+        "letter": "B",
+        "n_first": 172,
+        "settled_by": 177,
+        "source_original": "B orange"
+      },
+      {
+        "letter": "U",
+        "n_first": 184,
+        "settled_by": 191,
+        "source_original": "O gold"
+      },
+      {
+        "letter": "N",
+        "n_first": 197,
+        "settled_by": 203,
+        "source_original": "G blue first part German replacement"
+      },
+      {
+        "letter": "D",
+        "n_first": 201,
+        "settled_by": 208,
+        "source_original": "same third phase split to complete four-letter BUND, visible only after arrival; hold full word before reaction213"
+      }
+    ],
+    "source_gag_persistent_sign": {
+      "source": "HOME SWEAT HOME",
+      "correct_de_CH": "HEIM / SÜSSES / HEIM",
+      "wrong_de_CH": "HEIM / SÜSSEZ / HEIM",
+      "first_source_visible_n": 213,
+      "owner": "Root approved source consistent deliberate sign typo; native physical prop persists and Grandpa later marks exact same wrong sign, no early correction."
+    }
+  },
+  "review_before_render": "actual same source character positions and camera keyframe checks for all 3 source shots, 116 exact frame source map, use existing approved donors/face exact member graph, actual full physical/stock QA and user representative protocol/capacity. Only data plan now; no local/GH render."
+}

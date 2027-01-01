@@ -1,0 +1,2852 @@
+{
+  "actor_identities": {
+    "CAT03": {
+      "face": "c1713b0145e2c6f00cc6b01be88ea7b436cc055d2b5c5c25fe08444540d46331",
+      "hair": "3f663c615bde52628e4d497c89ac98fd99c11507ec7de991961c55f37262b60f",
+      "rig": "df6093f476358ecff06e34167ff7019d2ada24e5ee504ddea0fe63c3a7470220",
+      "skin": "640d2a6d357db06c67a2864744a9597fd3a893e9b8c83dba1e838d1e5e7ead30",
+      "wardrobe_appearance": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "wardrobe_design": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "MOM_REAL": {
+      "face": "1e5cf33c0740684bf5b6982fcd65b1fd0193daed1b081ab9829529514ddf694f",
+      "hair": "ce0aa611e5331f680a1aaaf87b6fc702e39fc8ca3c4473762d64a1711edbbb89",
+      "rig": "c1b6c29906674e1e2a61532fb07ccc60cfe4d23cb9adbb39914ef8b8a753b949",
+      "skin": "dc021eace137fef8a2493ccaf20a3a5877516051ba605a40bab68fdc5caf9ed4",
+      "wardrobe_appearance": "1b42e204d807993e959cde760453448971e4e01fd900929ea7990e27a1bf4add",
+      "wardrobe_design": "a877eedc137bc2b7597c5fd80974e3811c8d02ca112058c7275b90fe7d8e87ff"
+    },
+    "SISTER03": {
+      "face": "3bb93c821b63d34e3c8aa60a08f201c9c549d9bb49460bec4d7bfadd3ae2dabf",
+      "hair": "a6fece50fd6c04345d42145e4a6252ed0291b6c235a412325d4c826d1bca8cf5",
+      "rig": "443bf19173ce043a344e159e1dd8b4b58cbd91552bbee108b85ea82892bf35c3",
+      "skin": "40b4916be0a3d56d6e14973c1b2839f75e200832acfb80398e68e9b287c80f42",
+      "wardrobe_appearance": "d97ab427f04ae7441a1ad1e5a5af9b53d229334433b14bc4571a8cab9f6ca6cc",
+      "wardrobe_design": "3d4b78a51f3b6a5221b58169f203e2ad4939db672b44a5ed946613be09d15618"
+    }
+  },
+  "blender_first_frame": 105,
+  "camera_render_mapping": [
+    1.0,
+    1.0,
+    100,
+    100
+  ],
+  "cameras": [
+    "S02 01 · Mama zeigt Katze",
+    "S02 02 · BUND falsch",
+    "S02 03 · Mama schmilzt"
+  ],
+  "cinematic": {
+    "244": {
+      "camera": {
+        "active": "S02 03 · Mama schmilzt",
+        "forward": [
+          0.0,
+          0.998243988,
+          -0.059235334
+        ],
+        "lens": 39.67647171,
+        "ortho_scale": 6.0,
+        "position": [
+          7.385293961,
+          -7.210294247,
+          3.598529339
+        ],
+        "type": "PERSP",
+        "up": [
+          0.0,
+          0.059235334,
+          0.998243988
+        ]
+      },
+      "camera_inside_closed_solid": [],
+      "near_clip_geometry": [],
+      "rays": [
+        {
+          "category": "actor_or_none",
+          "depth": 9.37175,
+          "object": "Mom | Torso"
+        },
+        {
+          "category": "art",
+          "depth": 12.935401,
+          "object": "Terrakotta Vorhang.003"
+        },
+        {
+          "category": "art",
+          "depth": 13.365366,
+          "object": "Fensterlicht.001"
+        },
+        {
+          "category": "art",
+          "depth": 9.677991,
+          "object": "Sofa Untergestell"
+        },
+        {
+          "category": "art",
+          "depth": 9.67799,
+          "object": "Sofa Untergestell"
+        }
+      ],
+      "set_structure": "dce1ed1d095885650f55f887d9d8074ff6c82a57c778045c466aa8625d4f337b"
+    }
+  },
+  "diagnostics": {
+    "244": {
+      "camera_points": {
+        "CAT03 chest/body": {
+          "center_ndc": [
+            -3.333523989,
+            0.193684042,
+            8.397936821
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            1.049999952,
+            1.029999971
+          ]
+        },
+        "CAT03 connected throat bib": {
+          "center_ndc": [
+            -3.333523989,
+            0.193684042,
+            8.397936821
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            1.049999952,
+            1.029999971
+          ]
+        },
+        "CAT03 dark eye socket -1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 dark eye socket 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 ear pink inset -1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 ear pink inset 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 eye -1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 eye 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 eye glint -1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 eye glint 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 fore shin -1": {
+          "center_ndc": [
+            -3.56934309,
+            0.176700875,
+            8.03856945
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.454999924,
+            0.689999938,
+            1.029999971
+          ]
+        },
+        "CAT03 fore shin 1": {
+          "center_ndc": [
+            -3.440464735,
+            0.176700875,
+            8.03856945
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -6.984999657,
+            0.689999938,
+            1.029999971
+          ]
+        },
+        "CAT03 head form": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 nose": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 pointed ear -1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 pointed ear 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 rear shin -1": {
+          "center_ndc": [
+            -3.123829365,
+            0.220150769,
+            9.026830673
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.454999924,
+            1.679999948,
+            1.029999971
+          ]
+        },
+        "CAT03 rear shin 1": {
+          "center_ndc": [
+            -3.009060621,
+            0.220150769,
+            9.026830673
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -6.984999657,
+            1.679999948,
+            1.029999971
+          ]
+        },
+        "CAT03 subtle pet lip -1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 subtle pet lip 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 tail rounded segment 0": {
+          "center_ndc": [
+            -2.991064787,
+            0.238395885,
+            9.221740723
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            1.879999876,
+            1.110000014
+          ]
+        },
+        "CAT03 vertical pupil -1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 vertical pupil 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 whisker -1 0": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 whisker -1 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 whisker -1 2": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 whisker 1 0": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 whisker 1 1": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "CAT03 whisker 1 2": {
+          "center_ndc": [
+            -3.603894949,
+            0.204891115,
+            7.844668865
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -7.21999979,
+            0.509999931,
+            1.269999981
+          ]
+        },
+        "Mom hair / crown": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / face lock -1:0": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / face lock -1:1": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / face lock -1:2": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / face lock 1:0": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / face lock 1:1": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / face lock 1:2": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 0": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 1": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 2": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 3": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 4": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 5": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 6": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 7": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / fringe 8": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom hair / straight curtain": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom | Head": {
+          "center_ndc": [
+            0.470842451,
+            0.683915436,
+            9.751957893
+          ],
+          "first_hit": "Mom | Head",
+          "origin_world": [
+            7.256296158,
+            2.610225201,
+            4.464857578
+          ]
+        },
+        "Mom | Left Arm": {
+          "center_ndc": [
+            0.150697306,
+            0.503116846,
+            9.84611702
+          ],
+          "first_hit": "Mom | Left Arm",
+          "origin_world": [
+            5.825000286,
+            2.619999886,
+            3.039999962
+          ]
+        },
+        "Mom | Left Leg": {
+          "center_ndc": [
+            0.349762052,
+            0.364317298,
+            8.954058647
+          ],
+          "first_hit": "Mom | Left Leg",
+          "origin_world": [
+            6.775000095,
+            1.669999838,
+            2.089999914
+          ]
+        },
+        "Mom | Right Arm": {
+          "center_ndc": [
+            0.78872633,
+            0.503116846,
+            9.84611702
+          ],
+          "first_hit": "Mom | Right Arm",
+          "origin_world": [
+            8.675000191,
+            2.619999886,
+            3.039999962
+          ]
+        },
+        "Mom | Right Leg": {
+          "center_ndc": [
+            0.583626449,
+            0.364317298,
+            8.954058647
+          ],
+          "first_hit": "Mom | Right Leg",
+          "origin_world": [
+            7.724999905,
+            1.669999838,
+            2.089999914
+          ]
+        },
+        "Mom | Torso": {
+          "center_ndc": [
+            0.469711751,
+            0.503116846,
+            9.84611702
+          ],
+          "first_hit": "Mom | Torso",
+          "origin_world": [
+            7.25,
+            2.619999886,
+            3.039999962
+          ]
+        },
+        "Sister · black sleeve": {
+          "center_ndc": [
+            -2.932065725,
+            0.303341925,
+            8.390663147
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -5.679162502,
+            1.086802721,
+            1.773005486
+          ]
+        },
+        "Sister · black sleeve.001": {
+          "center_ndc": [
+            -2.474745512,
+            0.302762866,
+            8.37945652
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -3.923209429,
+            1.075489521,
+            1.771537304
+          ]
+        },
+        "Sister · charcoal torso": {
+          "center_ndc": [
+            -2.672484159,
+            0.274508953,
+            8.466366768
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -4.800000191,
+            1.149999976,
+            1.559999943
+          ]
+        },
+        "Sister · exact genuine Misc47 face surface": {
+          "center_ndc": [
+            -2.68989253,
+            0.387926877,
+            8.420163155
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -4.800000191,
+            1.149999976,
+            2.339999914
+          ]
+        },
+        "Sister · hair #09 Cat ear accessory": {
+          "center_ndc": [
+            -2.684068441,
+            0.349982858,
+            8.435564995
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -4.800000191,
+            1.149999976,
+            2.079999924
+          ]
+        },
+        "Sister · hair #09 Cat ear accessory.001": {
+          "center_ndc": [
+            -2.684068441,
+            0.349982858,
+            8.435564995
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -4.800000191,
+            1.149999976,
+            2.079999924
+          ]
+        },
+        "Sister · hair #09 CatBlack hair": {
+          "center_ndc": [
+            -2.690767765,
+            0.393630445,
+            8.417853355
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -4.800000191,
+            1.149999976,
+            2.378999949
+          ]
+        },
+        "Sister · hair #09 Source cat silhouette accessory body": {
+          "center_ndc": [
+            -2.705288649,
+            0.47135216,
+            8.379717827
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -4.800000191,
+            1.143239975,
+            2.908879757
+          ]
+        },
+        "Sister · rounded game cylinder head": {
+          "center_ndc": [
+            -2.68989253,
+            0.387926877,
+            8.420163155
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -4.800000191,
+            1.149999976,
+            2.339999914
+          ]
+        },
+        "Sister · snow leg": {
+          "center_ndc": [
+            -2.716770172,
+            0.1251968,
+            8.527971268
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -5.06000042,
+            1.149999976,
+            0.519999981
+          ]
+        },
+        "Sister · snow leg.001": {
+          "center_ndc": [
+            -2.582364082,
+            0.1251968,
+            8.527971268
+          ],
+          "first_hit": null,
+          "origin_world": [
+            -4.539999962,
+            1.149999976,
+            0.519999981
+          ]
+        }
+      },
+      "intersection_candidates": [
+        [
+          "Mom | Left Leg",
+          "Sofa Sitzbank",
+          10
+        ],
+        [
+          "Mom | Right Leg",
+          "Sofa Sitzbank",
+          11
+        ],
+        [
+          "CAT03 fore shin -1",
+          "Eiche · Parkett.050",
+          32
+        ],
+        [
+          "CAT03 fore shin 1",
+          "Eiche · Parkett.050",
+          32
+        ],
+        [
+          "CAT03 rear shin -1",
+          "Eiche · Parkett.055",
+          32
+        ],
+        [
+          "CAT03 rear shin 1",
+          "Eiche · Parkett.055",
+          32
+        ],
+        [
+          "CAT03 tail rounded segment 0",
+          "Orange Tisch hinten",
+          48
+        ],
+        [
+          "CAT03 tail rounded segment 0",
+          "Schubladen Naht.001",
+          18
+        ],
+        [
+          "Sister · snow leg",
+          "Eiche · Parkett.051",
+          7
+        ],
+        [
+          "Sister · snow leg",
+          "Eiche · Parkett.056",
+          5
+        ],
+        [
+          "Sister · snow leg.001",
+          "Eiche · Parkett.051",
+          7
+        ],
+        [
+          "Sister · snow leg.001",
+          "Eiche · Parkett.056",
+          5
+        ],
+        [
+          "S02 BUND U body",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND U body",
+          "Eiche · Parkett.047",
+          16
+        ],
+        [
+          "S02 BUND U body",
+          "Eiche · Parkett.052",
+          16
+        ],
+        [
+          "S02 BUND U inner pale face",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND U inner pale face",
+          "Eiche · Parkett.047",
+          8
+        ],
+        [
+          "S02 BUND U inner pale face",
+          "S02 BUND U letter | actual glyph mesh",
+          24
+        ],
+        [
+          "S02 BUND U inner pale face",
+          "S02 BUND D letter | actual glyph mesh",
+          24
+        ],
+        [
+          "S02 BUND U inner pale face",
+          "S02 BUND N letter | actual glyph mesh",
+          40
+        ],
+        [
+          "S02 BUND U inset rim",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND U inset rim",
+          "Eiche · Parkett.047",
+          8
+        ],
+        [
+          "S02 BUND U inset rim",
+          "S02 BUND U letter | actual glyph mesh",
+          24
+        ],
+        [
+          "S02 BUND U inset rim",
+          "S02 BUND D letter | actual glyph mesh",
+          26
+        ],
+        [
+          "S02 BUND U inset rim",
+          "S02 BUND N letter | actual glyph mesh",
+          40
+        ],
+        [
+          "S02 BUND U letter | actual glyph mesh",
+          "Eiche · Parkett.047",
+          78
+        ],
+        [
+          "S02 BUND U letter | actual glyph mesh",
+          "S02 BUND D inner pale face",
+          24
+        ],
+        [
+          "S02 BUND U letter | actual glyph mesh",
+          "S02 BUND D inset rim",
+          24
+        ],
+        [
+          "S02 BUND U letter | actual glyph mesh",
+          "S02 BUND D letter | actual glyph mesh",
+          200
+        ],
+        [
+          "S02 BUND U letter | actual glyph mesh",
+          "S02 BUND N inner pale face",
+          24
+        ],
+        [
+          "S02 BUND U letter | actual glyph mesh",
+          "S02 BUND N inset rim",
+          24
+        ],
+        [
+          "S02 BUND U letter | actual glyph mesh",
+          "S02 BUND N letter | actual glyph mesh",
+          72
+        ],
+        [
+          "S02 BUND D body",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND D body",
+          "Eiche · Parkett.047",
+          16
+        ],
+        [
+          "S02 BUND D body",
+          "Eiche · Parkett.052",
+          16
+        ],
+        [
+          "S02 BUND D inner pale face",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND D inner pale face",
+          "Eiche · Parkett.047",
+          8
+        ],
+        [
+          "S02 BUND D inner pale face",
+          "S02 BUND D letter | actual glyph mesh",
+          24
+        ],
+        [
+          "S02 BUND D inner pale face",
+          "S02 BUND N letter | actual glyph mesh",
+          40
+        ],
+        [
+          "S02 BUND D inset rim",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND D inset rim",
+          "Eiche · Parkett.047",
+          8
+        ],
+        [
+          "S02 BUND D inset rim",
+          "S02 BUND D letter | actual glyph mesh",
+          26
+        ],
+        [
+          "S02 BUND D inset rim",
+          "S02 BUND N letter | actual glyph mesh",
+          40
+        ],
+        [
+          "S02 BUND D letter | actual glyph mesh",
+          "Eiche · Parkett.047",
+          54
+        ],
+        [
+          "S02 BUND D letter | actual glyph mesh",
+          "S02 BUND N inner pale face",
+          24
+        ],
+        [
+          "S02 BUND D letter | actual glyph mesh",
+          "S02 BUND N inset rim",
+          26
+        ],
+        [
+          "S02 BUND D letter | actual glyph mesh",
+          "S02 BUND N letter | actual glyph mesh",
+          68
+        ],
+        [
+          "S02 BUND N body",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND N body",
+          "Eiche · Parkett.047",
+          16
+        ],
+        [
+          "S02 BUND N body",
+          "Eiche · Parkett.052",
+          16
+        ],
+        [
+          "S02 BUND N inner pale face",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND N inner pale face",
+          "Eiche · Parkett.047",
+          8
+        ],
+        [
+          "S02 BUND N inner pale face",
+          "S02 BUND N letter | actual glyph mesh",
+          40
+        ],
+        [
+          "S02 BUND N inset rim",
+          "Echtholz-Unterboden",
+          8
+        ],
+        [
+          "S02 BUND N inset rim",
+          "Eiche · Parkett.047",
+          8
+        ],
+        [
+          "S02 BUND N inset rim",
+          "S02 BUND N letter | actual glyph mesh",
+          40
+        ],
+        [
+          "S02 BUND N letter | actual glyph mesh",
+          "Eiche · Parkett.047",
+          10
+        ],
+        [
+          "S02 BUND B body",
+          "S02 BUND B inset rim",
+          24
+        ],
+        [
+          "S02 BUND B inner pale face",
+          "S02 BUND B inset rim",
+          12
+        ]
+      ],
+      "support_rays": [
+        {
+          "gap": -0.000999689,
+          "object": "Mom | Left Leg",
+          "point": [
+            6.775000095,
+            0.71999985,
+            2.089999914
+          ],
+          "probe": "Mom left"
+        },
+        {
+          "gap": -0.000999689,
+          "object": "Mom | Right Leg",
+          "point": [
+            7.724999905,
+            0.71999985,
+            2.089999914
+          ],
+          "probe": "Mom right"
+        },
+        {
+          "gap": 0.0,
+          "object": "Eiche · Parkett.056",
+          "point": [
+            -5.06000042,
+            1.149999976,
+            0.0
+          ],
+          "probe": "Sister left"
+        },
+        {
+          "gap": 0.0,
+          "object": "Eiche · Parkett.056",
+          "point": [
+            -4.539999962,
+            1.149999976,
+            0.0
+          ],
+          "probe": "Sister right"
+        },
+        {
+          "gap": 0.0,
+          "object": "Eiche · Parkett.055",
+          "point": [
+            -6.984999657,
+            1.601999998,
+            0.0
+          ],
+          "probe": "CAT03 rear shin 1"
+        },
+        {
+          "gap": 0.0,
+          "object": "Eiche · Parkett.050",
+          "point": [
+            -7.454999924,
+            0.611999929,
+            0.0
+          ],
+          "probe": "CAT03 fore shin -1"
+        },
+        {
+          "gap": 0.0,
+          "object": "Eiche · Parkett.055",
+          "point": [
+            -7.454999924,
+            1.601999998,
+            0.0
+          ],
+          "probe": "CAT03 rear shin -1"
+        },
+        {
+          "gap": 0.0,
+          "object": "Eiche · Parkett.050",
+          "point": [
+            -6.984999657,
+            0.611999929,
+            0.0
+          ],
+          "probe": "CAT03 fore shin 1"
+        }
+      ]
+    }
+  },
+  "engine": "BLENDER_EEVEE_NEXT",
+  "fps": "30/1",
+  "frame_range": [
+    244,
+    244
+  ],
+  "frames": {
+    "244": {
+      "art": {
+        "Deckenleiste hinten": "c51272e2db7e0cb90aa6d7e7782eda11af8f7977ee1c6ac5d3a9cf81fb6125f9",
+        "Deckenleiste links": "6deceb99d54d49d1be3d71e191c9ee8a799e9fd05d60ee03fb6f88f07fc86404",
+        "Deckenleiste rechts": "6bbe9afd6c22e4124a70c793762a74a3af4840b20c6913f8c1746f16893480a6",
+        "Diffuse Front": "e6ecd34968374349c4d0c8b7bfe69c5dbdce154e71c994d3dff31f61d9c5181a",
+        "Echtholz-Unterboden": "c7b7dbc4641b0426b72058da4d6c4c593c6795200d7c8c6dcd7111c3a7bd26ad",
+        "Eiche · Parkett": "5af3a66459b0a567f8080b92d1e6ae696412882c9814b347746cd337d8232059",
+        "Eiche · Parkett.001": "63443295d0955a8667541128a2e43d7e6f45a342de74b62064e2cb3c856c277e",
+        "Eiche · Parkett.002": "32bee61ce3a8d209666f3b23cc0d61d295f9ec880196d9a949841548a77f099d",
+        "Eiche · Parkett.003": "c07e39053cdb34cd52db80bc56fd7b53294d2e5663c876bb59ba7184cfcb02e5",
+        "Eiche · Parkett.004": "5ccf1b4d8911556123ebe2a13d69f2e867789f8824b6240b6e0254710ae5a7a2",
+        "Eiche · Parkett.005": "5bf2cc65b89c39c874226bdf69a596d61dc67d9348d8d7faac044b6961f97cd6",
+        "Eiche · Parkett.006": "ae1da31a6db63381d63076c9e92a51d8bacbf47fefdc714494bd279e9c079cd7",
+        "Eiche · Parkett.007": "8f49c67b3977a7a83413c363d7177db55a21e1ea5674bb9a040346f576422be1",
+        "Eiche · Parkett.008": "0b80704229998416b1b6cd0b0ed070228336babace102635dbd67fd92c72ae7a",
+        "Eiche · Parkett.009": "cb369268408320376653bca0313d8a6325ef6df7e0113583c929b6d789d0403a",
+        "Eiche · Parkett.010": "bfe60a10f3b7412e6ffef4dd182bb465aae92a0defff1ba31cfe35cc394ed0d4",
+        "Eiche · Parkett.011": "051e05f321bcda2a6ab2fc49b62c5fb8447dfdd4611fd1596e499f059e443f1c",
+        "Eiche · Parkett.012": "a817863c29a623355d932149cdb92f90e15411ad7443058f57ba104da7893c48",
+        "Eiche · Parkett.013": "e3b55c038b515ee99f51d8e41f70d13d8aca20aca925c46afc4cd306581e398d",
+        "Eiche · Parkett.014": "79f6a885d8b4ab1053f14e1883bc91de14e5728cc6eea7ff1752b3a8eaa80998",
+        "Eiche · Parkett.015": "28c1185939247628cdec2c7ee8d2bb5229e4f17ff6cbe7010bdf3afa624c589e",
+        "Eiche · Parkett.016": "f681024ad972b83d0ef54fcb5596f2f0eed4de1eb275165b77cf21785f2bbd28",
+        "Eiche · Parkett.017": "c713d72d08c88fa3cd0d0981c85f678af2ee722950e9930e0f382b3f11ee6431",
+        "Eiche · Parkett.018": "a3a27e0b69e15bcf93c2de7a0216bbfaae1d36d4df9cb9fa6b6e9f36db442823",
+        "Eiche · Parkett.019": "a03e3c1072d6ddb06300eda0dbe144afb4119ea154c03badadc408eaa9ecfc45",
+        "Eiche · Parkett.020": "2ab68e1b25dbf081095d1d01a054c556befce9732d8475526f5e08b2fb327483",
+        "Eiche · Parkett.021": "5f79f8d77e81a84feef865ad3e52986e86f13abb0cd0acf8ae3c8934657220fe",
+        "Eiche · Parkett.022": "499f58c7ccb829196f9a117fa50eb240d982c57f5ca6c15725f871c03a9823a5",
+        "Eiche · Parkett.023": "8300a6a19934e44fe2407eee6e4affee43f6cc8085c259c25afc42610b330c16",
+        "Eiche · Parkett.024": "bf9c9b7fce954dbfa26be8da7d1a853b846f09e645b7c466db142e690e9c99bb",
+        "Eiche · Parkett.025": "5b22af2a95469faca17d7e5315cd69460faf2f30eef622b4d8a719b2d65c8638",
+        "Eiche · Parkett.026": "f8c91fb4f4775f72a1fabf4b28d368e1228b789240dc8f843b0ae148984f74e1",
+        "Eiche · Parkett.027": "e44b419580a6008ce01d3ff706a1cf09c637843c3ed7e9d7bd649c382ae44c39",
+        "Eiche · Parkett.028": "d9edb0f70b737047b6dba4b3d591571402dadb2cb412fa01004591bc3e19238d",
+        "Eiche · Parkett.029": "46e804b6ff6b34dec93d1c36be5587fd6eef8ff0fc417c3c347dc5a31a831998",
+        "Eiche · Parkett.030": "14bd864cd5708a9be8ca84d57ebddbc7ca2ef36bc7e5dff388026d7a1c9b40ab",
+        "Eiche · Parkett.031": "508fe52cd75aa3896995f338370f98611286b73bc214f9651ac867c4ef91cc02",
+        "Eiche · Parkett.032": "e06b389029d574324cae56a810f14e0f275b9a4feb7c2d0a33d3ec5b4bbeb264",
+        "Eiche · Parkett.033": "19514ae43659833ba37d8e8875a0ea1e92f85c67652a2dde95c75ce11e4882e8",
+        "Eiche · Parkett.034": "a6b853ecb0f11df2485ec07fa326a38e84f169c54bef241d798f3cd763d4015c",
+        "Eiche · Parkett.035": "a6ea09e9abdee0b52e69941363de45d8f8784bf59c0f312f46dbe80c1d9c6806",
+        "Eiche · Parkett.036": "1109c3fe9d5517c732b4277faa38b51078a009b9ce6c0e6abc0af71dc9d4c290",
+        "Eiche · Parkett.037": "54fe95f58ecb450f88023e66c809ffa345c2e1c08eab56ab2e01e6834b529cbd",
+        "Eiche · Parkett.038": "73c0eef38c094e9ed2a221872870615d466132ddf948d02ab2252e3320be6985",
+        "Eiche · Parkett.039": "bf08258a9ce23273bce34a905d53f26dbbd24bdf35235e8abf43df2addae1a60",
+        "Eiche · Parkett.040": "b6e17c56e10012dea28a362d44e9ba0d31836cce456f60f74487da6282a0eaed",
+        "Eiche · Parkett.041": "c687d3cc764fd29329d6c5753bda5ecd97fc76fae86cea7228ae052d366ca4d7",
+        "Eiche · Parkett.042": "951f545d68e7eb6ae310d2e3f16dc790df437f03d1f013156ed98dc850a50bb8",
+        "Eiche · Parkett.043": "927da8e19247c421d104cd5938ed11d117d7f7dff2b9c9cb1152ca36cc650d98",
+        "Eiche · Parkett.044": "65c0fabe7b1b851dc2d75784dde55e9c838eba59cb97a3b2e56100d632381d24",
+        "Eiche · Parkett.045": "822db1dbe93159d0848f394388c6ea566a50852f56533a9b00e3ade216ab0312",
+        "Eiche · Parkett.046": "2f5bddce1a726d8722581fdf7220d83f23cf414f95c8c1164dd483101931a9f8",
+        "Eiche · Parkett.047": "ac7d70ea4a7cc732cdb92a86d9ac789cdea6f5bd641a74566e03400e57a9e1ae",
+        "Eiche · Parkett.048": "9cf6df00bf7e8b1c2694562c4064aa1d8f9cf9bf84b6bb1f015e9062d502a043",
+        "Eiche · Parkett.049": "6092bddfe2eae3fad4b18a0be970fc4762103408341fc8a37475d4585ce387de",
+        "Eiche · Parkett.050": "bd57422a945b3f14c366d86509a3d771a36a40bd425236a9610fdd0f8e551709",
+        "Eiche · Parkett.051": "263d51626ee3029ba27e0eb5e41614af22d8e4710abd1abb4cd5976ee3aef592",
+        "Eiche · Parkett.052": "c85d27b589bea9ee47107453c971e740e3292fde596a059e1d80725ee5a31f98",
+        "Eiche · Parkett.053": "2dd8cd378beec76e82e511f40c353caa11279c4be4444467291643fff073518d",
+        "Eiche · Parkett.054": "3e6292a3649a01d9ffe0865f21c07a6af4f5223c6f627466ca7d4d10389f8222",
+        "Eiche · Parkett.055": "5c5c65fc7fd83b7dcd65a30275b6f09b1c763325637deacaad7d0c2d375ac4e5",
+        "Eiche · Parkett.056": "c37f64ecd01d8548bad23f1424816355ed7e8ba0626020416bb57fd460e8c67e",
+        "Eiche · Parkett.057": "bcaae7d6db1d85b12fdf8a3f1495fb8d30b06ad38683373c9baf2f553b3231a7",
+        "Eiche · Parkett.058": "38693da2fa6ee8da4c12e56e48f4f98a4036d7365793fb595d240eea98fa661f",
+        "Eiche · Parkett.059": "bc6071167bc550d9eae8dff449f578b23dbec54903fcd1fd83b0b3ece1934633",
+        "Eiche · Parkett.060": "ea3bec68143d0d0554d4188d9258b7cc6f47c1b7335acb36e2e0c59c9ea506a7",
+        "Eiche · Parkett.061": "cba14e6aa0191b8dc551f69c27dc2b4dda6bb657ee59df433ca186437926ff09",
+        "Eiche · Parkett.062": "b94d02c97ad5dbed442ea33dcef99cd2be38133a5267519bc3334ea8947dc51d",
+        "Eiche · Parkett.063": "0525565959dac4146a3e5d39b0781144b68454e02b0eb661627e686979598c1f",
+        "Eiche · Parkett.064": "4490864dc4c671684519f92f2a6918bad6d382cbbd8acdce9b5e9474f6180e11",
+        "Eiche · Parkett.065": "b146b25b5b2be3ecd89089ab9ae85f299653b3395483d681e318a7cbfd6afefd",
+        "Eiche · Parkett.066": "d47471eba3420cfdaabb4410a1a9c511dd5c1229e1c565819661b7f5eecf1b88",
+        "Eiche · Parkett.067": "f2579d3f8de9ba25f9586d0cc6df1db4ecdd3573a3e38ea1ab77d565dcfed3ff",
+        "Eiche · Parkett.068": "ff8f3b5a3eaf63d3f21500978b8de11ff32c9994fe6a7a906ba92744da7ce5e2",
+        "Eiche · Parkett.069": "a437d2d9960d20f5d9e3b0d170eb03bae41ad65f03bcfea866b6a1349b1ebf7f",
+        "Eiche · Parkett.070": "67e64d07a4d97392455c5a9b3425c646a5875252856aabfe30ac1c205b5f574c",
+        "Eiche · Parkett.071": "e538163ef59afed03df962b8094a43e9447451dfb7ae24c3e7a4bb84b8b5b896",
+        "Eiche · Parkett.072": "574dffc4ca099e838da737bc40e8155a288d28b1723877441a2e16ba3ce0b611",
+        "Eiche · Parkett.073": "5d9afb7e0c4cbda234bc6798e7d219d44e81b89ddee636309636c7f185321485",
+        "Eiche · Parkett.074": "7ac75d76ef4b028d2dcfff9ec591008db4a12f380ddddcda944322394884117d",
+        "Eiche · Parkett.075": "e42b8b40ef32d4512eed50a18ef32b8a91b44029f91a6829e070aa3245ea9f8c",
+        "Eiche · Parkett.076": "f69538f94a33e423e8c39f19d781a245ab6ed5254cfd8838e82650340f86f134",
+        "Eiche · Parkett.077": "f2710afc13058a3f9932ec983ec88f43e1a52fbf58bed2265a9d4c5023844ae6",
+        "Eiche · Parkett.078": "6a227ac8eb4828234b9e30b8ba6068934e783bdfea187e32ccbb62176857dd77",
+        "Eiche · Parkett.079": "7befd9f8b8798203c01fdd7e217c96a3277232230ec0b0f52cd3dabe87ee5e7a",
+        "Eiche · Parkett.080": "e9b45afaaee6114a693305638a8fb1a85d4ab76f103c6ade29df9f7c06ad8658",
+        "Eiche · Parkett.081": "40ebf5473e72ca349b58b0885a913e7bac9eabe55886bba36ffaf94c67b5a2d7",
+        "Eiche · Parkett.082": "0c32b94600c9b8611525a176b9d48b1b2843c9fa5f97eb5110bec524bd6674f6",
+        "Eiche · Parkett.083": "2df469bab379bc9775edc528728cbc6e57e1e0b35cc21bfd45faaa5f0be6f83d",
+        "Eiche · Parkett.084": "babf96f3f86822ebc6ec568039b9334f7a6328e82c56d42a3f7e363fa6cc057d",
+        "Eiche · Parkett.085": "a7572b1f745d8464a5d171ac248594a27ff0cd16c59a37d03320d575dafcfdd7",
+        "Eiche · Parkett.086": "8030f7fdef20971488c92fc9cccdb573f938aed0969040123c44ac9eb6bf0109",
+        "Eiche · Parkett.087": "0f85daf29c12844ef98e7e11fb97a14e0127340556034c525a7fbfad7a70e9f7",
+        "Eiche · Parkett.088": "8fb2394d72181e2654a2b5513cabb3707e6e4b8f9a72a22bf0754d1408342c9f",
+        "Eiche · Parkett.089": "5d58ed1f8040a92531068c038c7be280b456a746455662492314c9b45e37a6a1",
+        "Eiche · Parkett.090": "9d32b4a04fdaa009b341ffbe506ae1aa7e6f4522ed0de5c0a1e1fef54369a34c",
+        "Eiche · Parkett.091": "196fa5df63484d43d8767abc91565c8b9759aeb85ef42b3afc0db0272a909fc8",
+        "Eiche · Parkett.092": "c72f11b4551fb2cb8d7267fab5a4284a8f912ce5f6a4a5b6fbc3fbe3c75538d1",
+        "Eiche · Parkett.093": "989a344a35f71b701f61d3a08ea58632d1cc0f3f51f71ee41e90ae11da1ef940",
+        "Eiche · Parkett.094": "c9f75d0aad971c561be2f6183922c3fb74ebd953d6bda87dbca5e28966296a9c",
+        "Eiche · Vorderparkett 01-0": "1307d953104e89251dd94835895635cfdc0a4413f775c61a1cba8fca73eed514",
+        "Eiche · Vorderparkett 01-1": "6fc1f58423523ed543e5a9eaddf3db4b8b38a47e9e180b62518385be58a2ec88",
+        "Eiche · Vorderparkett 01-2": "7622a2a9606e12e398d29331f64e7b7094eecf7016c7c6b09a0f28371f1e8ede",
+        "Eiche · Vorderparkett 01-3": "401670172b7f4aa01a6be16407fc832a896b95bd75782e5a3d4c3e589720d64b",
+        "Eiche · Vorderparkett 01-4": "8c05b7ebb022834036f4ad419861fe5345eac7957159a2fe47bfeb8365e685f0",
+        "Eiche · Vorderparkett 02-0": "0a84b20ca16f5830f5c644bd94b9958b69770e6751dedeff516ab58704864c4d",
+        "Eiche · Vorderparkett 02-1": "0d9687de6b81ddc8c4950589c0e7d6192ddfd8b804ef97e6b231cd785fa0bd56",
+        "Eiche · Vorderparkett 02-2": "e7bad55e3d2fbdfe8773fb7fd052aafcd5cfc2093dab709866e9b00eb6be88c5",
+        "Eiche · Vorderparkett 02-3": "088dcdf94058f2a5008e77248bda78cd8d1e8a8f44468c02512086f853930504",
+        "Eiche · Vorderparkett 02-4": "11c3f70b558b670817141b497b3b4eb815c771ae3f99b53d43cbbb83f8fb6463",
+        "Eiche · Vorderparkett 03-0": "ae4fffa1b0f2b00726b59629e6ee3630ba55e9bc0bc69991fa13522cef5dd6bd",
+        "Eiche · Vorderparkett 03-1": "a3400c44c9aeba7ef7573d5389c9ca19da075a29372d6de608375a30b10ce728",
+        "Eiche · Vorderparkett 03-2": "0c55eb7c7b319a98b3e0a677d3b03e1d3917f53706573eb6f82d4bfe6dcada21",
+        "Eiche · Vorderparkett 03-3": "b6991a1d28ecb4d3a06e643201b2baecd00bf2158d3619f2e72b24aae615402d",
+        "Eiche · Vorderparkett 03-4": "bd4460ba786c26f355df2bf42634bb5f1a52562da2dba0789d4c6719808b89ab",
+        "Eiche · Vorderparkett 04-0": "daa35343eddf3b70bcb4f2f72afd6a59d747179170b65936fd7ea2a589cec068",
+        "Eiche · Vorderparkett 04-1": "6c36cf1c6d4cbaa28dac36824c58116b5b502f359ea820bcebe96b9f67102772",
+        "Eiche · Vorderparkett 04-2": "e176d4b73eee9a30ab2e17c803fc5d6adc43a3a25b01263a1c900b53a694f7f8",
+        "Eiche · Vorderparkett 04-3": "07c3271b7b564f40f4466667187ceb2b532512b941656a8c80dd195912c75961",
+        "Eiche · Vorderparkett 04-4": "cedda5cca4608461a0d38b0570fc550979281c672932993ef7552f719c6bcb6d",
+        "Eiche · Vorderparkett 05-0": "664cde6ba81235f98a647f8d55dc9e23c99711c22b6eb0e8046cded5a1d17539",
+        "Eiche · Vorderparkett 05-1": "32e26099d028304185e816071d0ed048c70dfe6300a5c672773f13ac607e5e49",
+        "Eiche · Vorderparkett 05-2": "8e4bdd98d7df42c8c449b8bc8421562ac6f3142668fc3eded60a30670374eb24",
+        "Eiche · Vorderparkett 05-3": "87fffd22495c370ebdb8008e0858a3366d62776009600223f05561ad7a54a0e5",
+        "Eiche · Vorderparkett 05-4": "883c4a16b8b9e504546b26242ce07673fc04727bf9a146df82f8ad9526e0a038",
+        "Eiche · Vorderparkett 06-0": "a64be0878dbdbfde87c90f9e6dcb62e4a51083b33c1de8b99001132193793908",
+        "Eiche · Vorderparkett 06-1": "323dc2c4448d943956df1313265cc617b43ed77e0f89358ac530350867ab0d42",
+        "Eiche · Vorderparkett 06-2": "96e35e5b2b2de41c373afd76b9d5c635e01c5460aa2465699b27e9383816706d",
+        "Eiche · Vorderparkett 06-3": "d4666198ddcfa799bbfef51dad408873abf5fe78300d7cfddaec9897aae1af6f",
+        "Eiche · Vorderparkett 06-4": "b5097f8614ccc3157259c597a18f12012d3e6ab35db46d687980e440bd38598e",
+        "Eiche · Vorderparkett 07-0": "0aaddcbde352e299c38106c882efb018fe8d82d34e6729c54e998bd4b8457c7c",
+        "Eiche · Vorderparkett 07-1": "90f27ddc1fbdeb04e1715ccb53ffb8a4bd4903afca61dd611ac74f6b1e25802a",
+        "Eiche · Vorderparkett 07-2": "b5b79e11150f09513c24144da5e98d2cc4ff4c3b9b7bf32cf0ff671def553164",
+        "Eiche · Vorderparkett 07-3": "2abab30ff3542632920742ad6c9cee6d470389a72b29c9d582b9c4cc778fbc39",
+        "Eiche · Vorderparkett 07-4": "33bbb7c9b2dacc159a2159c45b66d8401e9796c3acd828fcf4248a18c4c96758",
+        "Eiche · Vorderparkett 08-0": "94e6366cc2428057bc37f2d4b7642163a5c8d4eacca31e96294f502a83233f12",
+        "Eiche · Vorderparkett 08-1": "94deacdf2ec78ace7e9d55487bddda27b0bca432227eeb57d5c3d210b2a9f0fc",
+        "Eiche · Vorderparkett 08-2": "e5d79a0bf7fe346464816d31c567ffe2f0c07ab74e5d5422a29d971bf37eccbf",
+        "Eiche · Vorderparkett 08-3": "f66a6affd5ad24af332aa00db6bb28da1f6105e062c58be08c63142ff616f3fb",
+        "Eiche · Vorderparkett 08-4": "5d6819e84bd56ddcf15527aa3829670b19a980f873cf48e9a96b9fe2b7dd0e91",
+        "Eiche · Vorderparkett 09-0": "0d8bc2e30cc95c8f5fbcb2f2a9cf359b3da9cc193da80d4526ccd22e3443b6a4",
+        "Eiche · Vorderparkett 09-1": "664e0572c717d9ca0d01a85954ab72bbea76c373b4a4dd17863313e88ef4f5dd",
+        "Eiche · Vorderparkett 09-2": "22d5eea78f63e1238f9f8a4cea7d8e2183d15e0085db95afa4a57f2f07d1e637",
+        "Eiche · Vorderparkett 09-3": "9df7b4cbcf86d1c82a1fbf7e63d668c7b6acdf350ada6a49cbe46379806a8ae2",
+        "Eiche · Vorderparkett 09-4": "1dd4a325927afdcfc340c3b3348fb503067b5cbd9542b5d2fb574c79a032bced",
+        "Eiche · Vorderparkett 10-0": "74c77cd61bde73e28f57597bad67bd5e15e61a869b4aa9bfeb5511c27757ffa4",
+        "Eiche · Vorderparkett 10-1": "caafb703ea5ab70a4a3b07ea2a17186effcbe02cb96b0872705ffd1f0595914a",
+        "Eiche · Vorderparkett 10-2": "58c1cac434cd9bf0a93e13fe8856981846b5611cbc8346647fadf2db90ea5c43",
+        "Eiche · Vorderparkett 10-3": "21768a479b58b0d3d04f45fd8b5576c9d4e25db5e29b713933971e1d34298a36",
+        "Eiche · Vorderparkett 10-4": "c79d7d8c6ecf979ff9e23b5f982c3e875c39e46c65aebcd5264eac807e5560f8",
+        "Eiche · Vorderparkett 11-0": "6dd9bcbe96b2656844c20c2005ade75daa087553d1cdd0100f2821672f0789d0",
+        "Eiche · Vorderparkett 11-1": "cdc9e5530b1f0528588bcd4121feef9b9802ce9a04dab4916013ec1374878362",
+        "Eiche · Vorderparkett 11-2": "b3eb1acfd1a806b29258ba6a9de9ad97d22c90d66c26ce13732b469e7ff412a4",
+        "Eiche · Vorderparkett 11-3": "65ad8b9e437ac5dfcec4136b49a259ef6b727371dae00d2c703cbbb0d8d77444",
+        "Eiche · Vorderparkett 11-4": "2bb917afa8e9c3a81966a1f2e7c0cf30742bfc5d32ce81c0c99d3b030b43fd8e",
+        "Eiche · Vorderparkett 12-0": "9b04aa7dc41b2bef9dee6924d55a82aa86d065d474256d68da40662fefdc7ca3",
+        "Eiche · Vorderparkett 12-1": "67b0813157ff4e86a3b5d1ddc036c2a3bc8d70cfbc837c0556153829c9442aec",
+        "Eiche · Vorderparkett 12-2": "30ecbec3854b440cca71553a91a870c01d80bfefa26239d762812846851ee6ac",
+        "Eiche · Vorderparkett 12-3": "64b3278c418e6fb20d67aeb1f45041954235f087786643744bad64b3b2199c3b",
+        "Eiche · Vorderparkett 12-4": "2e7431df5bb904be27b303d9a3d473094021f62a950f8f4bf5439e2788520cc4",
+        "Eiche · Vorderparkett 13-0": "abd2930f6fa25eb5fb6cf4dc0d1c794195408bbe9dfbc09bcaf76044fcbee724",
+        "Eiche · Vorderparkett 13-1": "4cf7f0a10c6c16e1f9ff51cc4b024a6a6f71bf434b46d77fa1796b48fe1fbafc",
+        "Eiche · Vorderparkett 13-2": "b6de3a9a431482b5ea99dd43f2c7d4c7b9055db29fb70783a8a1a7702e69a5dc",
+        "Eiche · Vorderparkett 13-3": "b014c8b2163ee1302a5a341d888d3b1ce72a8be1336bcf44e0967733f0f16944",
+        "Eiche · Vorderparkett 13-4": "7ac835e5749b359ef6c5800d4e0053021affe254b1ee93105db6293c83a5ca76",
+        "Eiche · Vorderparkett 14-0": "eea69806d187e51326767a8ccb1769fedf168b0f4ea08e797f5bd33ac3356f91",
+        "Eiche · Vorderparkett 14-1": "29485ad27a1dfab992d6dc9b35271e262acc43cd900921ce1fb54e1dc323692e",
+        "Eiche · Vorderparkett 14-2": "7cc206b29557a7a984461d2802e178eae6ec793f39df76f36233303d1ac32f78",
+        "Eiche · Vorderparkett 14-3": "01fc40dd602b904df6023b486193ec0592be022ac041c1936ff716b1ba8ef5df",
+        "Eiche · Vorderparkett 14-4": "7c2ef0ad98100a97af8a9175cd93c0cf17c577e86a656b0836edaa3807c4193a",
+        "Eiche · Vorderparkett 15-0": "2b3cd1dae6bb03686465b054164e2dc1d53a1fa2bce0353f7b83bd8caa53713d",
+        "Eiche · Vorderparkett 15-1": "c4e1056254559f9152e0f8af67964e43d6c2f638b80deaaa27d850b6cfcaf12b",
+        "Eiche · Vorderparkett 15-2": "4a5954e715ffc23fec755096b78df0603dc1773e26ab53b1a00d3e540c91f513",
+        "Eiche · Vorderparkett 15-3": "324c0985baa45d81ae49501cbce51792d39dd41b8881dbb108ddb2ab83008580",
+        "Eiche · Vorderparkett 15-4": "83367bf626ad3c6509ff2f1350366c3078c91f781b91ddc94269a175688f6986",
+        "Eiche · Vorderparkett 16-0": "b1b52b2b0785c17e4198554b03683e98f2710ba8430061b26f81c1aed6368a4e",
+        "Eiche · Vorderparkett 16-1": "cacf08b572d4d206ad8e6f1647d4b189ff62f617766610f1ff63f3e9e3f4eae6",
+        "Eiche · Vorderparkett 16-2": "b509ed13c0bac21ad55455ccbac3709bbad397e3ebbdfea6a5ee3e9199215e99",
+        "Eiche · Vorderparkett 16-3": "3093418de2fa658179963f879baf75377e4dc692465a1343e7c8e0eecf6daf46",
+        "Eiche · Vorderparkett 16-4": "f731d8fc1de330d2ecc0b086fdab6247fc9483e461618c752b737fd983abccac",
+        "Eiche · Vorderparkett 17-0": "53039139fd3f6b90e911a386ec372665ed23fd8226c35bd60c4574a9434f19d3",
+        "Eiche · Vorderparkett 17-1": "91910d2f9416e2ba82dd1dd2ef7e90956bc9505cd8df2ae7baa96d60833e7619",
+        "Eiche · Vorderparkett 17-2": "86fd57fc0b5080eaf95a3297e90cea4791c19b63127f0f3fb9d3a1641d6ea615",
+        "Eiche · Vorderparkett 17-3": "14097fab76c4d57739fd8a2bb4d4d07c4c09812c1f9df4e7a12e4e801d24bf30",
+        "Eiche · Vorderparkett 17-4": "6325a6babab3b082273658582dbdda099a698a21aeb001fbc346712b717102ca",
+        "Fenster Tageslicht": "4f5c849aebb000af5c466a4744642a72767a912ee0fe6bad65f98650fe455148",
+        "Fensterfassung": "7818c3a4b66dd518e0114e03855b9372295ceb88bf540ef5c3f6d582a7812235",
+        "Fensterfassung.001": "49cb1152c639d368764eb5b8a01eafac3fcb73dbc47b433429f15e0b3c9cc79d",
+        "Fensterlicht": "e09a898f8e7070f2af495247ad71b241ab6f51cff50ea201cd117a0946b7266f",
+        "Fensterlicht.001": "e621bbdf0a4006774d4518a8fb141773eee3f92e3587b341f14d1bb5de19598b",
+        "Fenstersprosse": "9a0058ad0de30e26a6a7f54df4331b55e6fe3ed79c45ac5457e8dee62b624f6c",
+        "Fenstersprosse waagrecht": "5593614137e57ce8775398d2fcb4c93e8f910527142e61a037116e9800141a1a",
+        "Fenstersprosse waagrecht.001": "a6a9574b0be29c433a99b0a1cc9460031a5577a4004d65791fedbfe0dff5d73a",
+        "Fenstersprosse.001": "9e3aa151c3af1296a8e1f7d4d7172488094e316ea9359fd1257c0cb1d9748f62",
+        "Fenstersprosse.002": "9cb60cfc30df49ab9f6270f9fbcce2f3d12ee8c94ae285522e953d673d9545b1",
+        "Fenstersprosse.003": "7f7df53dafa56d66d4125a3665ef281fa01c686b2fdb2f7ff15a6a705e3a1a3d",
+        "Gelbes Kissen": "b1f6f22a6464208dde674c3d0ebf207715a3f004f59d615e7f534ea5372ad477",
+        "Gelbes Kissen.001": "12e966164c41c58372f07d8286dd401888caf1a8b13cc40a853f19def7c6d916",
+        "Gelbes Kissen.002": "c14edb6fffd0b644c3e87a2d97eefacd99e136f4dc5753bda92fb47a72329263",
+        "Kronleiste": "a3fe4a068f3b43121fbbb05933e273ce197b57838b61b7a73286843e1db39770",
+        "Mintwand hinten": "fee03b9b46f80ba90dbdcf9de9ae5083b8b770f9aec8214035927099024a5f01",
+        "Mintwand links": "cf1f8854f8e292e38beeffffd859da00fd78fbe894707e73e1d28d1ea7d7cb11",
+        "Mintwand obere Zone links": "747a42f07f48e3eee26e58cefbcf1db6fc650857c31c293f2155626a23b8ce6b",
+        "Mintwand obere Zone rechts": "dd5ae2dc6435ef2f590f4dbda70eefb53471de08cef4d93c81902b60ba543b6e",
+        "Mintwand oberhalb hinten": "256fae2e784c046f20d9fb8b52749821cddb8d37df2d5b864d047b291491a601",
+        "Mintwand rechts": "3a55c564497cf77d032f8ac4795cf87422103697ff28dc9e1b5b92961ff1fd6e",
+        "Mintwand vorn links": "b1ff8be244eda1d499a91cf3034ffc72083f2bbb44fcb9ad905c35b5891d92fb",
+        "Mintwand vorn rechts": "67cea1f9be6387cf54f73a90d06e2a5f35e5cae4f58c084fcc62ca1af5e318f3",
+        "Orange Tisch hinten": "23731926a97a5b96c71bdd7562ab563d284a06472290dd2b21f5c160dd69d831",
+        "Oranger Tisch Plattenkante": "f12334c2c574d977d8591483506b60569320b761a9fcf4c33fea6891f0aa4de0",
+        "Rim": "981f4c336cf446d0b3e986647602ae1fb6d3a86cd0e0aa66715798f3dc9bd1cd",
+        "S01 original curtain rail 1": "1e1085a331c4843eda6b5edf0292ed8f21564d1efb380c2deddad5bf6a31f9ab",
+        "S01 original curtain rail 2": "367d2685941d0929dfa59fad8ac512519da9a18ef587691e3841f87823229369",
+        "S01 source blue-edge cream rug": "41a85c953162a3d6fd563e20390334eb733a5d1d3235625e030545bb33d43d65",
+        "S02 BUND B body": "6d3acd171a0cd27035031ba46e4676add442131c8218ace73e68640895a0f93d",
+        "S02 BUND B inner pale face": "0d7974bd214d06c9abaf6db2e6952b0400d7213252c0a7333c767e763c88787e",
+        "S02 BUND B inset rim": "c500de9aae8c95f29f48c03e094f6bc56fd2fdeaf076fd178ed140b965527672",
+        "S02 BUND B letter | actual glyph mesh": "75ab226765d0721ba99b09497ac93427d9660a60cefe6a7ecdf66066d44102a5",
+        "S02 BUND D body": "61c98d2e8fa61d07646ddbcb3fe99960b156ccb4c36e487182feefe8c4afcdd7",
+        "S02 BUND D inner pale face": "71386f89f7a73550db20331803fdfdbc119b104fc55641239db697d1cfa8b78b",
+        "S02 BUND D inset rim": "00a23d571adfa96a8914986d23876024507465b2fd121cc49c1414406ed6db83",
+        "S02 BUND D letter | actual glyph mesh": "e595dc87ba9956ffb51a8c04c5cb21a743d9de9ec254adf7c526a1bb91bb9194",
+        "S02 BUND N body": "874f4748a7ddbfa637bd75f046748d94f0316b3e59c039150c6b7b9abd3eb911",
+        "S02 BUND N inner pale face": "be5b136feba9c65f9fadc08d8c42badd8afb8d427815de6d6e9d8c483a65aef7",
+        "S02 BUND N inset rim": "c06546f3c86dbb2c815462a2a3bdb3b19be1ec44bd17b587a2d4ed20189acca3",
+        "S02 BUND N letter | actual glyph mesh": "b8dfdcacfccc10e7148f4f81d8542ad52309f7d47b71b0fff9baff071107454e",
+        "S02 BUND U body": "809851f5de9397021daaeef8c7a74cea7e75e7f16f0f348302f9d1d6eada1241",
+        "S02 BUND U inner pale face": "1277bcdb1216c39fc10e7b190edc6ee02e1f8b74bcc37e332dc8013e1a57fb7e",
+        "S02 BUND U inset rim": "db22628be13b2bee68fd71d7c96463fe67240c84c075d5de8ad8f6627520377d",
+        "S02 BUND U letter | actual glyph mesh": "fbabb23b50dbf37e68e3b5ac11c58b19c6e291a7d8728011a004bbb1802b3b90",
+        "S02 DE-CH Caption 140 IHR outline": "ad0e2dd3c9a4f1c6df970a74f59432dbeb88ffbd485f61b8bdaee5dfe8e91a09",
+        "S02 DE-CH Caption 140 IHR white": "99f92efde6c693cfb73f7b6811dc5254e6a04f3bf0801e7c0ffdfbaedfbc9613",
+        "S02 DE-CH Caption 141 MAMA outline": "0210c9c9b9ef874ff169dab08d09c596a67eb13c25ee32906e0707751d319845",
+        "S02 DE-CH Caption 141 MAMA white": "2a9cfe53661a5f931ec363f9a73cbcd2500ef79b9c59c32ecf7c71205320b1b8",
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline": "1a43b22d7719f19dbbe648464069bf0194e44bcde4880cbb6332b50b8075a8c9",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white": "c813db17d3603b5bdc257a487ec3912bfe36a2336e91d7ef0f1cdfe4698dc8b6",
+        "S02 DE-CH Caption 159 UNSERE outline": "49b90400174252cc08912d0ee92f315e60b209168344b97178b4dc1c990130bb",
+        "S02 DE-CH Caption 159 UNSERE white": "bc4430e5e1f51527f2b45ea1f144e9df19163517df3a564cbdeefd629c97a12a",
+        "S02 DE-CH Caption 164 KATZE outline": "785fe6a19090624e87242f74ef7fe1caab3864aee7548784a9a05c17857a656e",
+        "S02 DE-CH Caption 164 KATZE white": "f142cdf200f549e6eae0a05ea929bc181470dff4514254b441db6e9e8f29891c",
+        "S02 DE-CH Caption 172 KATZE outline": "9a7b8e2908d780b0052d4a9d12038d3d575577f14a9b18440e397ae9454c30e7",
+        "S02 DE-CH Caption 172 KATZE white": "542232cede47a11f5ad5d7f3355068893cbc7293608f58189aa800a91d5a96a4",
+        "S02 DE-CH Caption 176 B outline": "617f9cd541498facc4057d515762f0cff79c9b2e7e10624c15d76a988639bb90",
+        "S02 DE-CH Caption 176 B white": "5cf5f3a23db093c2d4387b69b0383115c1a9a40ff7ddc26dbc19134bbdf9c98c",
+        "S02 DE-CH Caption 191 U outline": "f274539ad23d13b6efe8c624a58b420e233042196e8b9bd45565327eda75143c",
+        "S02 DE-CH Caption 191 U white": "cdd265d4ec278dc96126e237a2e595871cc8cad9f6d0b0461dc4d2b5d2d7f445",
+        "S02 DE-CH Caption 204 N outline": "dbf3f741970f292822fa6002759cfdf97ff30b990781aabed4acfafefac2fd95",
+        "S02 DE-CH Caption 204 N white": "f8caf74204ba678d94fd08f3ebb7e2ee2b1022030a47ea9f9809c1ef68a74c1a",
+        "S02 DE-CH Caption 209 D outline": "8ca0f2b73d1693e7c63696f24fc3993c4b585989b395d5bc9efc381e5d38fecc",
+        "S02 DE-CH Caption 209 D white": "136f6a6794a5f182506497bac63815398a0e0180415d150817670596632bc8ea",
+        "S02 DE-CH Caption 213 D outline": "4a1ba1d40a55d4a1f69fbf17c07009e9b8210a47991568833a3f69ebf0712786",
+        "S02 DE-CH Caption 213 D white": "107edbc2a92b92f713d172f57df35ff317e78f006de275b0964e39c2e8a4e0dd",
+        "S02 DE-CH Caption 219 MAMA outline": "8e6f81241dc5b63098ea0deb662e98f012f60b0821873349dca9a66f554a478a",
+        "S02 DE-CH Caption 219 MAMA white": "b3cdb7dcb448d4ce378b740ec6154ec6cc69b7a63923e69d4c162ae58680e80d",
+        "S02 DE-CH Caption 228 SCHMOLZ outline": "2c42dac9ec49b283269cded977e3b7fd7a3ae3855196db85909b0966f0d95672",
+        "S02 DE-CH Caption 228 SCHMOLZ white": "e132d7eed3ba1be9fb02f3b6e643569d0168d1c6422939b36ddd1b2f237af941",
+        "S02 DE-CH Caption 239 INS outline": "c5afccfd8630f1aa4440484e1bad1359e45ba84a42cd8f2fecf2d316961c27ed",
+        "S02 DE-CH Caption 239 INS white": "2b129c3a8ea14759830ae3e1ab7741046f5fbcff60cdf5b71a7c101e594ca206",
+        "S02 DE-CH Caption 246 SOFA outline": "2e36e106a25a1ec3c774bdadcf2bfafe7ba7a1e405f06fb4656509c69ffafd80",
+        "S02 DE-CH Caption 246 SOFA white": "41ed52543fe54f1604cf7561c7968e25e34325fc5cbb020acafee13ff07e6818",
+        "S02 DE-CH Caption 250 AU! outline": "48afe91c3f4464447cd2c48dd4d5e6fe5f043ce1ef45d53aac12ece7f37f654e",
+        "S02 DE-CH Caption 250 AU! white": "5103b7b0ce78b5aa741b273dde3400744ae5b706fd060b6b1ef4ab442df828e7",
+        "S02 art square 0": "20d30955902a879512821b3debc40361b7e7525083dbcfadebf9f2799bd5395e",
+        "S02 art square 1": "9b89227ebc586b84bda0aa047b7827669b66d2776cd29ba8a6369efb4d8e91ce",
+        "S02 clock center": "2e8effc2b557e73a7d955991f150f885a716ce3938bc5c8a2f586941f5220b18",
+        "S02 clock index 00": "83a3138ff0f60586cf1e322f31d5bbe9eed39cbe3360861726f5a6b501b0fc4e",
+        "S02 clock index 01": "b457f17e9fa148c9f39cd6a33123d338ebd9dfda9e7e8ec83e0ac950f62eea19",
+        "S02 clock index 02": "b088ef31e20ebe6e8811177d7a1b7851588897c492a414253b0471b23476c2bf",
+        "S02 clock index 03": "6d9df37da24d17f57e0716cb5092927f17602341c119dad9c1ccb9d124e25d70",
+        "S02 clock index 04": "d73dc84204eb620e03e8872d891c19d667a6fcf17a372d7b569244018bc556ee",
+        "S02 clock index 05": "4ad34f9f8ad8c07d54ccc6c114fb0faa4e35414a8b22e60dee81dfd14d9c0596",
+        "S02 clock index 06": "292f400ebd3ddbe0b3084be668e73ba2c063d4626e93f74639450ff7da20361e",
+        "S02 clock index 07": "92c5e5f788052122292683c02781df0ee69d0d128a07e9b6121ea532ff1d7837",
+        "S02 clock index 08": "590a656c9e0d0eb26268b2d7fc1b7afb8e6c987e5b91ad8cf5e5be2b83512966",
+        "S02 clock index 09": "94a54be123f535919fbc02f0b4ce8a1a5a3cff9895d43634e77cf7f813c5d98d",
+        "S02 clock index 10": "ee1c49e75929770de470dd9613710d0c113490d023c6bbff15e316de9d7e6f7c",
+        "S02 clock index 11": "12d6f53e0968c422203226a467db8acdabf5b345873cce49ac58a3e0056c68cc",
+        "S02 clock long hand": "aafa256eb7f3b41660295aa30dec4de46da4c6124b2d7f9ea336a4a5985278c0",
+        "S02 clock short hand": "74b35e9cdf8c21ecd0db8c399691c3c001d0feab57ff99660c695a089be7b29e",
+        "S02 clock source second hand": "339b24d0820e8c2678547723a8940af49784a40c562bd708b4a3153bf8cdb735",
+        "S02 persistent typo sign 0 HEIM": "0a526038ea94678263933adcda1c57ebf4ed0433081e8f7afb9c5c8c14412785",
+        "S02 persistent typo sign 1 SÜSSEZ": "46990d8bf1c04d145e6f4d238930a5d49e18fb0a56b2c32b53673db9c0b35cb2",
+        "S02 persistent typo sign 2 HEIM": "4f8b90a33df89d4757e68b9adf63efe4c8451852ad3f70febec6e5c05c9e85cf",
+        "S02 persistent typo sign background": "f7670a91d7864c894dfb2f2958119af4d5d75f07ecfe852bb49c49d523c5e55b",
+        "S02 persistent typo sign cream board": "cd4661b1a5a3b203fe1eb186b331e62c157a15274896135f3c114881e367e008",
+        "S02 simple authored book 0": "c3763f97a8e9f5dd904e61db93a6d52f5ecf7da03f87f0db1798a892e705dce9",
+        "S02 simple authored book 1": "89585c79a8c43d6ec3dc569abf24a9f518b56e285e555420b0c98ee306581639",
+        "S02 simple authored book 2": "a3ae0332015d66fe84d800297c4f9afcc60196e3a8307f4f65839576286eedfd",
+        "S02 simple original toaster cabinet source detail": "06641f0e9bbfd9ea114f91319af2407a3ae5651fcd6b4b29801033a18da1af01",
+        "S02 source affection heart 00": "2a46c6b1984a9ad588da9c8f83e2883a241b608a3cbb1f765f684a0763107953",
+        "S02 source affection heart 01": "c2ff5c75d82ed770625d24c744eb1b54b8cec046de8b22f8299b0d0d282e6b69",
+        "S02 source affection heart 02": "da74a4338e8cf8b4a678b2dd5a7fd4b4c79143ac0f3b20818fde0d41fb2f1200",
+        "S02 source affection heart 03": "96f5cdfb96435173f8dd49b3983ab2867f67e6df75e2a0b7753960f60fa9b91e",
+        "S02 source affection heart 04": "c1d92d96a646657fce056564f49a190163e4f633fcd51bc3bde88caa114a6dd3",
+        "S02 source affection heart 05": "96c7b683a281894a780e908fb63fdbb2daaec47b95fe6fd1956b3cf520218591",
+        "S02 source affection heart 06": "000dc43a6ba452a555785f5a18397a16aa6c3f5c44607f4bae598ae3d926fc24",
+        "S02 source affection heart 07": "2bd7492c4cf50762eec14c8082e6f33857608091442428575d3569b9d93ddd7b",
+        "S02 source cabinet blue edge rug reuse": "f0799a3b6650fa2a3aac58d72da1584e1a419deb7d097ab26914dc2e6c738a40",
+        "S02 source frame 0 block": "2f143c61a08c31b641d9eadcc07416c3d644f59396668b8f6d32065b60def9da",
+        "S02 source frame 0 border": "0d2ba6985faa3f436d8a4e95b136f869ccd2beee09763d9de5d966c48085f7bb",
+        "S02 source frame 0 paper": "517002ceeab27032c35b83aef2da2c90f0435573e300e5ca8d8f1897c37b9e36",
+        "S02 source frame 1 block": "f909a4f678bb59a96926d12f6bec2cf91296ea8a6428e5a02cdde9e3198db56f",
+        "S02 source frame 1 border": "82729c195eff88cc725c10821349592c9f14e887d4577882417bbfa174afa866",
+        "S02 source frame 1 paper": "1c07510efd66a7a1a1dbd98cbadab2aa7830e12e511d498b0fb8aecec1944df3",
+        "S02 source melt seat lobe 00": "66348ac251e6733c80378d19595e1e2c30d16f494d21a01c697d6cbc6d589034",
+        "S02 source melt seat lobe 01": "26b78cb80dbd6fbd4040c5380b813408917de4ff24aff455e9b98991fd694aee",
+        "S02 source melt seat lobe 02": "ed6bbc3568ae1e0f353ed5cb9779367ca90846ef21c835baf6d50f13b6a9b250",
+        "S02 source melt seat lobe 03": "688e786e33e36670277f29db97afcb50eac1aa3b7d9f8e9529dfc3026a3d21ca",
+        "S02 source melt seat lobe 04": "ee39902c7282ec61d80d0abb1c6411c81d34523ac4d4fc4aa4da515fd353b644",
+        "S02 source melt seat lobe 05": "00fda621b101e21c163ceb1a6b2dba340aea0888fadff0d5fb2d81cf71749752",
+        "S02 source melt seat lobe 06": "7fecb2aba7842741e53e094c42d6c1d8b5c0b926a253d25735234cdd1c5ea5e3",
+        "S02 source melt seat lobe 07": "7fb8d7281b4cc550889f41589f56593e95203cd1f8b433f20542aa1cdb848a9e",
+        "S02 source melt seat lobe 08": "e6c5b8945a55c619051f2264750174a5e312e6049a993167daa7cc4bc5b9bd67",
+        "S02 source melt seat lobe 09": "559107504d1a0e01e36c1bd71fd04ca2c19bcd8ad9002ac81faf6797e52acc51",
+        "S02 source melt seat lobe 10": "82c109c468a3e47ff88cf2f62997608e0835b38aebaaa19da99d7b1282aa933c",
+        "S02 source mint front drip 00": "388c5c05fb524697745c9479a2dc9a5abc0065dd137165d183935900a97faee7",
+        "S02 source mint front drip 01": "d72582347d127e32f6c2fe8873e103534f015da8a1ffc0228476efff3817cbe6",
+        "S02 source mint front drip 02": "462883a9171a68b6f436b1457203775d100795c31f9e975a559a1483f72523f6",
+        "S02 source mint front drip 03": "332b76e0899d168d24c17c1fc426a204aa41c90d664700474f4d0393aa1ccf5a",
+        "S02 source mint front drip 04": "77f43efce38c06513cc55be8355e1324209ebabba79ea46b2276d03d179cc9d8",
+        "S02 source mint front drip 05": "a0f61a075697a7800c643c74388ae07abf68342db5891d3a006729a5d6406aa1",
+        "S02 source mint front drip 06": "093259503543a396a72e039c460285e54aa4aa6b5d110572d0ac66628c936143",
+        "S02 source mint front drip 07": "364fc6bc504717eb9e31fad831c2989d79ce5a37e04b5f132342f4640c42517a",
+        "S02 source mint front drip 08": "63f47162e498a9732c76133c745147b79afdf9c594f758c1e318820aed145c0c",
+        "S02 source mint front drip 09": "00d0fb5afb29a86696bffcdf9789238cb4291147e5cc1887f7bd31a58a0a2f5a",
+        "S02 source mint front drip 10": "140b8d6b082c52a6c5bb8fe59ab38bc7acee3976779d7053554378996f4a8e2a",
+        "S02 source mint front drip 11": "490df459912f54ce42bf019243aa8787cae32e17b28533c62ba6d387d7e8c33b",
+        "S02 source wall shelf": "b36f0c018cd3ca0ccd127afd237248abb04d73f3b77c8a3d45593d348f957d26",
+        "S02 toaster top slot -1": "8b269df26a010749087a04b89a7f450268d2c3317130d037826a611fb06e1c96",
+        "S02 toaster top slot 1": "820652e27780c691564ab6191486c75b8f029ea0883c1cfcfe9b66949ae3f023",
+        "S02 wall clock cream face": "39afc8424e21b0e7c1ca7902f28ca1593b4f3d857844eb0c7dab549909dd0057",
+        "S02 wall clock orange rim": "b9d339e8f3bae71c28779e2ca92819b9c68c654b58ea116ee6b7946885312f79",
+        "Schubladen Naht": "a9c582a219f99ec1b25a5939dc50996dc36dfa418d25e468af98d612a5466b31",
+        "Schubladen Naht.001": "ec88f9d380cf28555cf31950d70e7685bff0feca7717b123e0bb731eab4f7141",
+        "Schubladen Naht.002": "6cb50a4d00a8d84bf93abd6380777128b3a31b517ed7d7cd7f10d60e777bcb18",
+        "Seitliche Fussleiste": "19bc4d13885b7409ce7a5686f392d423f1db6f46dab9c7e722bfe0fd2247e678",
+        "Seitliche Fussleiste.001": "24b0325d962b431894f78bba43ce11cf421a0ab737e3a487907a06d8867641c8",
+        "Sockel hinter": "38f902bf9c7dcf93508eee7ffe10b1001d8a217f2f51d5ac0b12ba688f9377d0",
+        "Sockelleiste vorn links": "b36e8927f298baeed23388ed2d27f146fd474f991fc6eb2fc9d6992bd73497b1",
+        "Sockelleiste vorn rechts": "1140726a06649b1614e07114e8b3aa6926d19b84d3530a90844c3a1939213510",
+        "Sofa Rücken": "e014bc159f706f042966d590d2fb9ee6c406dd6a07c13a0aade7e86441433b5a",
+        "Sofa Sitzbank": "4b2c1bd2342c256d9641f0ae8fb4c39a8b770e99259ea6754537cb37ba8ba41e",
+        "Sofa Untergestell": "09d70ae403695c5d3aa04adb6de6f38e364b9b707f2af5e72778af33030f0e38",
+        "Sofa seitlich": "a7964dacff7efa4bbb9bf01ec8783706fdb68d2c7bce916a9e8a886b52534a4d",
+        "Sofa seitlich.001": "f18d827e87490861381ef4b17f06e2562e6c3a8bab56b017dcdebda889fe81d6",
+        "Terrakotta Vorhang": "ba486b8d06896b76ebd8ffe4ea121982114c9bb2557f339c92b5f5d26af64432",
+        "Terrakotta Vorhang.001": "20a7f87c082140b4e4f098b29adfc3a93869182a872c7153e52733d5b05662bd",
+        "Terrakotta Vorhang.002": "2da5d2e049adfd3ebaf87c376b6ef74083ceac5c1526ebb28340743d15779a75",
+        "Terrakotta Vorhang.003": "e11b2dbf17ab677214f4598b423ceabbd29c0d27a53ad3374f78425a158a42a3",
+        "Tür Kassette": "9ca37ffe53f00906027300534c5db927252a60b164b91171feb2ebf22ef8d6d6",
+        "Tür Kassette.001": "c93607176c31acd5bfd2589560bb7956dfaa1b00eceb7cb2eb400cb60438e5b9",
+        "Tür Kassette.002": "c58e0c9912ee68ff9f688cd68a24086a273c4595f944c5864bcfa44248289194",
+        "Tür Kassette.003": "d8b79d2601909893dbdfd9e8f2db9ed27ea2c752b4bc5ab3e13c1d1d5d5f35ec",
+        "Türfassung": "31a3dc94a036998b74ba4e674165950d3517826c872c7257bdc427d205e888c5",
+        "Türknauf": "888474d130d06e07735f1a26a54b6d63e3d46100ffca211cb7bb0badc6624db7",
+        "Türknauf.001": "34afc297a10af4b2007db85e1d5a92b8a3dfded2df4c10d7acfb7a4fec5ee4c3",
+        "Violette Tür": "d2756fbea0b3563761efc7f93c2bb4f2ee022bd8fb80e54efe712a80c466892f",
+        "Violette Tür.001": "be141a8ef05a177b56cf86a6c0c8750bcae138b2edfcd6ca2190c5baa5d111ff",
+        "Wohnzimmer Deckenfläche": "12b6c71e05d30844b5f1c3bf65b93f17cd75d73b48790f0549ecf7b39e3bab16"
+      },
+      "fixed": {
+        "active_camera": "S02 03 · Mama schmilzt",
+        "actor_anchors": {
+          "CAT03": {
+            "CAT03": [
+              -7.21999979,
+              1.049999952,
+              0.0
+            ],
+            "CAT03 Head": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 Tail": [
+              -7.21999979,
+              1.879999876,
+              1.110000014
+            ],
+            "CAT03 Torso": [
+              -7.21999979,
+              1.049999952,
+              1.029999971
+            ],
+            "CAT03 chest/body": [
+              -7.21999979,
+              1.049999952,
+              1.029999971
+            ],
+            "CAT03 connected throat bib": [
+              -7.21999979,
+              1.049999952,
+              1.029999971
+            ],
+            "CAT03 dark eye socket -1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 dark eye socket 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 ear pink inset -1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 ear pink inset 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 eye -1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 eye 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 eye glint -1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 eye glint 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 fore limb -1": [
+              -7.454999924,
+              0.689999938,
+              1.029999971
+            ],
+            "CAT03 fore limb 1": [
+              -6.984999657,
+              0.689999938,
+              1.029999971
+            ],
+            "CAT03 fore shin -1": [
+              -7.454999924,
+              0.689999938,
+              1.029999971
+            ],
+            "CAT03 fore shin 1": [
+              -6.984999657,
+              0.689999938,
+              1.029999971
+            ],
+            "CAT03 head form": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 nose": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 pointed ear -1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 pointed ear 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 rear limb -1": [
+              -7.454999924,
+              1.679999948,
+              1.029999971
+            ],
+            "CAT03 rear limb 1": [
+              -6.984999657,
+              1.679999948,
+              1.029999971
+            ],
+            "CAT03 rear shin -1": [
+              -7.454999924,
+              1.679999948,
+              1.029999971
+            ],
+            "CAT03 rear shin 1": [
+              -6.984999657,
+              1.679999948,
+              1.029999971
+            ],
+            "CAT03 subtle pet lip -1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 subtle pet lip 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 tail rounded segment 0": [
+              -7.21999979,
+              1.879999876,
+              1.110000014
+            ],
+            "CAT03 vertical pupil -1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 vertical pupil 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 whisker -1 0": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 whisker -1 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 whisker -1 2": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 whisker 1 0": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 whisker 1 1": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ],
+            "CAT03 whisker 1 2": [
+              -7.21999979,
+              0.509999931,
+              1.269999981
+            ]
+          },
+          "MOM_REAL": {
+            "Face": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom": [
+              7.25,
+              2.619999886,
+              3.039999962
+            ],
+            "Mom Head": [
+              7.25,
+              2.619999886,
+              3.99000001
+            ],
+            "Mom Left Arm": [
+              6.300000191,
+              2.619999886,
+              3.514999866
+            ],
+            "Mom Left Leg": [
+              6.775000095,
+              2.619999886,
+              2.089999914
+            ],
+            "Mom Right Arm": [
+              8.199999809,
+              2.619999886,
+              3.514999866
+            ],
+            "Mom Right Leg": [
+              7.724999905,
+              2.619999886,
+              2.089999914
+            ],
+            "Mom Torso": [
+              7.25,
+              2.619999886,
+              3.039999962
+            ],
+            "Mom hair / crown": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / face lock -1:0": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / face lock -1:1": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / face lock -1:2": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / face lock 1:0": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / face lock 1:1": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / face lock 1:2": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 0": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 1": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 2": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 3": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 4": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 5": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 6": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 7": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / fringe 8": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom hair / straight curtain": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom | Hair accessory anchor": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom | Head": [
+              7.256296158,
+              2.610225201,
+              4.464857578
+            ],
+            "Mom | Left Arm": [
+              5.825000286,
+              2.619999886,
+              3.039999962
+            ],
+            "Mom | Left Leg": [
+              6.775000095,
+              1.669999838,
+              2.089999914
+            ],
+            "Mom | Right Arm": [
+              8.675000191,
+              2.619999886,
+              3.039999962
+            ],
+            "Mom | Right Leg": [
+              7.724999905,
+              1.669999838,
+              2.089999914
+            ],
+            "Mom | Torso": [
+              7.25,
+              2.619999886,
+              3.039999962
+            ]
+          },
+          "SISTER03": {
+            "SISTER03 · jüngere Schwester": [
+              -4.800000191,
+              1.149999976,
+              0.0
+            ],
+            "Sister hip -1": [
+              -5.06000042,
+              1.149999976,
+              1.039999962
+            ],
+            "Sister hip 1": [
+              -4.539999962,
+              1.149999976,
+              1.039999962
+            ],
+            "Sister shoulder -1": [
+              -5.320000172,
+              1.149999976,
+              1.819999933
+            ],
+            "Sister shoulder 1": [
+              -4.28000021,
+              1.149999976,
+              1.819999933
+            ],
+            "Sister · black sleeve": [
+              -5.679162502,
+              1.086802721,
+              1.773005486
+            ],
+            "Sister · black sleeve.001": [
+              -3.923209429,
+              1.075489521,
+              1.771537304
+            ],
+            "Sister · charcoal torso": [
+              -4.800000191,
+              1.149999976,
+              1.559999943
+            ],
+            "Sister · exact genuine Misc47 face surface": [
+              -4.800000191,
+              1.149999976,
+              2.339999914
+            ],
+            "Sister · hair #09 Cat ear accessory": [
+              -4.800000191,
+              1.149999976,
+              2.079999924
+            ],
+            "Sister · hair #09 Cat ear accessory.001": [
+              -4.800000191,
+              1.149999976,
+              2.079999924
+            ],
+            "Sister · hair #09 CatBlack hair": [
+              -4.800000191,
+              1.149999976,
+              2.378999949
+            ],
+            "Sister · hair #09 Source cat silhouette accessory body": [
+              -4.800000191,
+              1.143239975,
+              2.908879757
+            ],
+            "Sister · head joint": [
+              -4.800000191,
+              1.149999976,
+              2.079999924
+            ],
+            "Sister · rounded game cylinder head": [
+              -4.800000191,
+              1.149999976,
+              2.339999914
+            ],
+            "Sister · snow leg": [
+              -5.06000042,
+              1.149999976,
+              0.519999981
+            ],
+            "Sister · snow leg.001": [
+              -4.539999962,
+              1.149999976,
+              0.519999981
+            ],
+            "Sister · torso joint": [
+              -4.800000191,
+              1.149999976,
+              1.559999943
+            ]
+          }
+        },
+        "cameras": "2735ae8bf2ed577e8235d47c1479a64fa0cbe721fd2285360da58bdd7d7fd659",
+        "cast": {
+          "CAT03": "bad1848ff074c417355b6daa4d17f9a843a6b9beaddec3f69c4de3196eb2fc11",
+          "MOM_REAL": "303ccfd76ed0c022b69a28a5b8ba1e65510c704a8f1716acc50483b0f011ef34",
+          "SISTER03": "e9814ef355880c8f828bfd065a1c230238967d5203136e21757731aa28848604"
+        },
+        "prop_motion": {
+          "S02 BUND B": [
+            [
+              0.904751658,
+              -0.059436921,
+              -0.421772063,
+              -8.850000381
+            ],
+            [
+              0.0,
+              0.990216017,
+              -0.139543116,
+              -2.720000029
+            ],
+            [
+              0.425939471,
+              0.126251861,
+              0.895899594,
+              4.199999809
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "S02 BUND D": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "S02 BUND N": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "S02 BUND U": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "inventory_sha256": "be94628ec438ecf44ee1ee720c1d2259dd56817c4cec08ffd37799694c04cec2",
+  "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
+  "method": "actual-loaded-blender-style-v1",
+  "native_sha256": "e66d52b0017126462df1c40bb2dce82c02850805e23afd773350784fc8a9a6fb",
+  "prop_anchors": {
+    "S02 BUND B": "S02 BUND B",
+    "S02 BUND D": "S02 BUND D",
+    "S02 BUND N": "S02 BUND N",
+    "S02 BUND U": "S02 BUND U"
+  },
+  "resolution": [
+    1080,
+    1920
+  ],
+  "roles": {
+    "CAT03": [
+      {
+        "native_joint": true,
+        "object": "CAT03",
+        "part_id": "CAT03",
+        "rest_id": "abbfd1210a70cd21379621febac04ae6d22216839ca091f842abba1529d3cf26"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Head",
+        "part_id": "CAT03 Head",
+        "rest_id": "21853dc65e11d860ac80e48aa7674f348b389ed640b04837f4721f5ce88bb49d"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Tail",
+        "part_id": "CAT03 Tail",
+        "rest_id": "e995688c1044dd379a3ac33af7d424080a71fbb70db49ef3be6565e1848cc0dc"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Torso",
+        "part_id": "CAT03 Torso",
+        "rest_id": "903003b81ae3a652a199ccb4120d351de6612b7ea1388776be3b68d095bcabb2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 chest/body",
+        "part_id": "CAT03 chest/body"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 connected throat bib",
+        "part_id": "CAT03 connected throat bib"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 dark eye socket -1",
+        "part_id": "CAT03 dark eye socket -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 dark eye socket 1",
+        "part_id": "CAT03 dark eye socket 1"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "CAT03 ear pink inset -1",
+        "part_id": "CAT03 ear pink inset -1"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "CAT03 ear pink inset 1",
+        "part_id": "CAT03 ear pink inset 1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye -1",
+        "part_id": "CAT03 eye -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye 1",
+        "part_id": "CAT03 eye 1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye glint -1",
+        "part_id": "CAT03 eye glint -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye glint 1",
+        "part_id": "CAT03 eye glint 1"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 fore limb -1",
+        "part_id": "CAT03 fore limb -1",
+        "rest_id": "4cc508a16029c235786e2d093945a5ed0736515bfa680d9b99131460dab606f7"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 fore limb 1",
+        "part_id": "CAT03 fore limb 1",
+        "rest_id": "b500e4e1869a7d02c8e81be1151fdec4d138c6d4a708a05d1849ce6c310ee08d"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 fore shin -1",
+        "part_id": "CAT03 fore shin -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 fore shin 1",
+        "part_id": "CAT03 fore shin 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 head form",
+        "part_id": "CAT03 head form"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 nose",
+        "part_id": "CAT03 nose"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 pointed ear -1",
+        "part_id": "CAT03 pointed ear -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 pointed ear 1",
+        "part_id": "CAT03 pointed ear 1"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 rear limb -1",
+        "part_id": "CAT03 rear limb -1",
+        "rest_id": "263d9663928a2fb80b0e2f817cbb9cd0a554be89681d5759d8270b30139d48b0"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 rear limb 1",
+        "part_id": "CAT03 rear limb 1",
+        "rest_id": "4834d1aee81516872493e059d10c83580bd1dff31bc720355c75f05472c1460b"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 rear shin -1",
+        "part_id": "CAT03 rear shin -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 rear shin 1",
+        "part_id": "CAT03 rear shin 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 subtle pet lip -1",
+        "part_id": "CAT03 subtle pet lip -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 subtle pet lip 1",
+        "part_id": "CAT03 subtle pet lip 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 0",
+        "part_id": "CAT03 tail rounded segment 0"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 vertical pupil -1",
+        "part_id": "CAT03 vertical pupil -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 vertical pupil 1",
+        "part_id": "CAT03 vertical pupil 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker -1 0",
+        "part_id": "CAT03 whisker -1 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker -1 1",
+        "part_id": "CAT03 whisker -1 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker -1 2",
+        "part_id": "CAT03 whisker -1 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker 1 0",
+        "part_id": "CAT03 whisker 1 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker 1 1",
+        "part_id": "CAT03 whisker 1 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker 1 2",
+        "part_id": "CAT03 whisker 1 2"
+      }
+    ],
+    "MOM_REAL": [
+      {
+        "native_joint": true,
+        "object": "Face",
+        "part_id": "Face",
+        "rest_id": "251063a84f368590223db7b2fee8e3f25a3de5972cb9bb328426a144d626cfa6"
+      },
+      {
+        "native_joint": true,
+        "object": "Mom",
+        "part_id": "Mom",
+        "rest_id": "1b8ab8e5efe5d287bcef083f9a104021f7ca610e034a2841ba00b7cbcee70ef3"
+      },
+      {
+        "native_joint": true,
+        "object": "Mom Head",
+        "part_id": "Mom Head",
+        "rest_id": "d2844e8d0d7a9bf15cf0dac8a61d71954d353843b585a3d55a0e65e02ba1a3ec"
+      },
+      {
+        "native_joint": true,
+        "object": "Mom Left Arm",
+        "part_id": "Mom Left Arm",
+        "rest_id": "072b95c6362024bae8b7875a32fc533908182f86ada8205126ac7346039bcf91"
+      },
+      {
+        "native_joint": true,
+        "object": "Mom Left Leg",
+        "part_id": "Mom Left Leg",
+        "rest_id": "5b1e4ee184843e761a4df2255d15bf9de3b9fd1eb903afe1c3c5963051594464"
+      },
+      {
+        "native_joint": true,
+        "object": "Mom Right Arm",
+        "part_id": "Mom Right Arm",
+        "rest_id": "e25482ef720f7352c25def79b3fd3b7400614d63299e936e689a25b9730d969d"
+      },
+      {
+        "native_joint": true,
+        "object": "Mom Right Leg",
+        "part_id": "Mom Right Leg",
+        "rest_id": "a242e83b77be9d950d0e500723e106c01e42f58083c4e2d7c64fd5188b2edd7e"
+      },
+      {
+        "native_joint": true,
+        "object": "Mom Torso",
+        "part_id": "Mom Torso",
+        "rest_id": "01778a9438687aea6e89e9591565ffe9828571a64701829524fdae765cbc0c13"
+      },
+      {
+        "material_roles": {
+          "0": "hair",
+          "1": "hair",
+          "2": "hair",
+          "3": "hair",
+          "4": "hair",
+          "5": "hair",
+          "6": "hair",
+          "7": "hair"
+        },
+        "object": "Mom hair / crown",
+        "part_id": "Mom hair / crown"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / face lock -1:0",
+        "part_id": "Mom hair / face lock -1:0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / face lock -1:1",
+        "part_id": "Mom hair / face lock -1:1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / face lock -1:2",
+        "part_id": "Mom hair / face lock -1:2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / face lock 1:0",
+        "part_id": "Mom hair / face lock 1:0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / face lock 1:1",
+        "part_id": "Mom hair / face lock 1:1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / face lock 1:2",
+        "part_id": "Mom hair / face lock 1:2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 0",
+        "part_id": "Mom hair / fringe 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 1",
+        "part_id": "Mom hair / fringe 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 2",
+        "part_id": "Mom hair / fringe 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 3",
+        "part_id": "Mom hair / fringe 3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 4",
+        "part_id": "Mom hair / fringe 4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 5",
+        "part_id": "Mom hair / fringe 5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 6",
+        "part_id": "Mom hair / fringe 6"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 7",
+        "part_id": "Mom hair / fringe 7"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Mom hair / fringe 8",
+        "part_id": "Mom hair / fringe 8"
+      },
+      {
+        "material_roles": {
+          "0": "hair",
+          "1": "hair",
+          "2": "hair",
+          "3": "hair",
+          "4": "hair",
+          "5": "hair",
+          "6": "hair",
+          "7": "hair"
+        },
+        "object": "Mom hair / straight curtain",
+        "part_id": "Mom hair / straight curtain"
+      },
+      {
+        "native_joint": true,
+        "object": "Mom | Hair accessory anchor",
+        "part_id": "Mom | Hair accessory anchor",
+        "rest_id": "c4c64f1f2323277ca86e9a6a15f81fa1eb8661cc12267308a10915b003e9cb80"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Mom | Head",
+        "part_id": "Mom | Head"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "Mom | Left Arm",
+        "part_id": "Mom | Left Arm"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Mom | Left Leg",
+        "part_id": "Mom | Left Leg"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Mom | Right Arm",
+        "part_id": "Mom | Right Arm"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Mom | Right Leg",
+        "part_id": "Mom | Right Leg"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Mom | Torso",
+        "part_id": "Mom | Torso"
+      }
+    ],
+    "SISTER03": [
+      {
+        "native_joint": true,
+        "object": "SISTER03 · jüngere Schwester",
+        "part_id": "SISTER03 · jüngere Schwester",
+        "rest_id": "2cf1973b66c31c81aabd3279a36850e32c777e4d471bf574bd526aa4139071b7"
+      },
+      {
+        "native_joint": true,
+        "object": "Sister hip -1",
+        "part_id": "Sister hip -1",
+        "rest_id": "7ad5c7b53a4f9f33f4240fc2e16721ceeb8e71907074e2c2ae898ee044d78288"
+      },
+      {
+        "native_joint": true,
+        "object": "Sister hip 1",
+        "part_id": "Sister hip 1",
+        "rest_id": "40467d81961a1e83c00849ad4f1a15eab1596f3b09d9b5843819143ab2132c1e"
+      },
+      {
+        "native_joint": true,
+        "object": "Sister shoulder -1",
+        "part_id": "Sister shoulder -1",
+        "rest_id": "f0ad111f3c21338bd5a876ad234c19f03565ec954d3ed9ac8350e09a0e2812c0"
+      },
+      {
+        "native_joint": true,
+        "object": "Sister shoulder 1",
+        "part_id": "Sister shoulder 1",
+        "rest_id": "969ed617eeca4b4de7665db834af822fde223eba2b133141abd3a30fc6a3c1bd"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Sister · black sleeve",
+        "part_id": "Sister · black sleeve"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Sister · black sleeve.001",
+        "part_id": "Sister · black sleeve.001"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Sister · charcoal torso",
+        "part_id": "Sister · charcoal torso"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Sister · exact genuine Misc47 face surface",
+        "part_id": "Sister · exact genuine Misc47 face surface"
+      },
+      {
+        "material_roles": {
+          "0": "hair",
+          "1": "hair"
+        },
+        "object": "Sister · hair #09 Cat ear accessory",
+        "part_id": "Sister · hair #09 Cat ear accessory"
+      },
+      {
+        "material_roles": {
+          "0": "hair",
+          "1": "hair"
+        },
+        "object": "Sister · hair #09 Cat ear accessory.001",
+        "part_id": "Sister · hair #09 Cat ear accessory.001"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · hair #09 CatBlack hair",
+        "part_id": "Sister · hair #09 CatBlack hair"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Sister · hair #09 Source cat silhouette accessory body",
+        "part_id": "Sister · hair #09 Source cat silhouette accessory body"
+      },
+      {
+        "native_joint": true,
+        "object": "Sister · head joint",
+        "part_id": "Sister · head joint",
+        "rest_id": "004e1b8aa90ee2f0b43c861ca70da4abc3182d91ae926b74a07e761db219bbf3"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "Sister · rounded game cylinder head",
+        "part_id": "Sister · rounded game cylinder head"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Sister · snow leg",
+        "part_id": "Sister · snow leg"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Sister · snow leg.001",
+        "part_id": "Sister · snow leg.001"
+      },
+      {
+        "native_joint": true,
+        "object": "Sister · torso joint",
+        "part_id": "Sister · torso joint",
+        "rest_id": "6d3bd686661136a5ea3f47124430006a9e325e01da135b16f45dfb096864627a"
+      }
+    ]
+  },
+  "schema": 1
+}

@@ -1,0 +1,3292 @@
+{
+  "schema": 1,
+  "episode": "JFCH03",
+  "scene": "S02",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "previous_scene_end": [
+    139,
+    278
+  ],
+  "global_output_range": [
+    140,
+    255
+  ],
+  "source_inclusive_range": [
+    280,
+    511
+  ],
+  "next_source_hard_cut": [
+    256,
+    512
+  ],
+  "duration_output": "116/30",
+  "source_timebase": "1/15360",
+  "owner_authorized_boundary": "Kay/Root current direct source cut map n256/F512; old story F488 is not true cut, source Mom continues through n255; no overlap or gap.",
+  "source_shots": [
+    {
+      "id": "S02-C01",
+      "n": [
+        140,
+        171
+      ],
+      "F": [
+        280,
+        343
+      ],
+      "camera_cut": "hard cut from S01 at 140",
+      "actors": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_actor_placement": "Mom standing image right (~x0.43..0.88 y.27..65), orange cat image left (~x.04..36 y.53..72). Mint wall, orange/yellow wall clock above, yellow cabinet and small dark toaster at back, wood floor; source sees downward oblique rather than front flat group. Mom shoulder/arm points down LEFT to real cat, head turns slightly toward cat n140–160 then forward to lens, source eye/mouth 47. Cat initially side-on toward Mom, head/body reorients slightly toward camera. Both actual real supports on floor. No Sister, Dad, Jax or Dog visible.",
+      "source_camera": "Slow continuous lateral viewpoint shift; clock/cabinet move toward image right while kept Mom right/cat left. Fit source landmarks 140/156/171, no horizontal mirror. Actual original lens/extrinsics unavailable; fit lens equivalent from landmarks only.",
+      "caption_clock": "HER at n140 continuation, then MOM POINTED AT OUR CAT."
+    },
+    {
+      "id": "S02-C02",
+      "n": [
+        172,
+        212
+      ],
+      "F": [
+        344,
+        425
+      ],
+      "camera_cut": "hard cut n172",
+      "actors": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_actor_placement": "Source wide/down-facing shot real orange cat at center-left behind letters, small sister on RIGHT near cabinet, noodle-like arms open, happy face Misc47. Source blue-edged rug on left, yellow cabinet back and wood foreground. Mom is no longer visible. Three source blocks physically approach/drop sequentially B orange n172–177, O yellow n184–191, G blue n197–203, then hold actual source BOG through n212. Cat remains actual cat, no transformation.",
+      "source_camera": "Slow continuous rightward composition shift and foreground depth; source clock by upper edge, large blocks dominate lower center, small child right, cat behind. Source 3 blocks→de-CH 4 tighter blocks BUND, all visible readable phone size, no early correct word. Preserve camera down-angle and source left-right positions.",
+      "caption_clock": "CAT carries to n175, B176–190, O191–203, G204–212."
+    },
+    {
+      "id": "S02-C03",
+      "n": [
+        213,
+        255
+      ],
+      "F": [
+        426,
+        511
+      ],
+      "camera_cut": "hard cut n213",
+      "actors": [
+        "MOM_REAL"
+      ],
+      "source_actor_placement": "Mom central on existing purple sofa with three yellow cushions. n213–215 initially legs straight standing/feet on cushion, hands forward close together, exact new closed-eye/blush Misc126. n216–220 actual sitting motion: hips lower to seat, legs pivot forward and stay supported, arms lower; n220–228 seated with legs extended, source cheerful tilt. First tiny pale mint bead n229–230, n231–236 growing mint blobs around hips/seat, n237–242 drip lobes spill over sofa front, n243–249 form thicker drips, n250–255 full goo hangs down toward floor while actual Mum head/arms/legs still readable, source grin and hearts through n255. No other actor.",
+      "source_camera": "Source close reaction shot slightly low near front, animated retreat/tilt to fit sitting and then holds frontal couch depth; wall colored frames and misspelled sign left. Native original camera perspective anchored n213,220,236,255. Purple sofa front visible; no mirror or swapped sides.",
+      "caption_clock": "G carries n213–218; MOM219–227 MELTED228–238 INTO239–242 THE243–245 COUCH246–249 OUCH250–255. AU! is visible subtitle draft for OUCH; actual source audio not isolated/listened here, final voice timing remains pending."
+    }
+  ],
+  "frames": [
+    {
+      "global_output_n": 140,
+      "scene_local_n": 0,
+      "blender_frame_proposal": 1,
+      "source_F": 280,
+      "source_pts": 71680,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b6e73137903fb58ef3ffe63c7cbeca6481f3691b5df2acad99ace01f2c3d3cc2",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "HER",
+      "localized_caption_draft": "IHR",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 141,
+      "scene_local_n": 1,
+      "blender_frame_proposal": 2,
+      "source_F": 282,
+      "source_pts": 72192,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "e15bc578576d5953578f186c5384a4aaecb474c66652d157f3836d9eaafde61d",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 142,
+      "scene_local_n": 2,
+      "blender_frame_proposal": 3,
+      "source_F": 284,
+      "source_pts": 72704,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "f0097c4ce982a074c094f835ea9e218dee8cefdacf13d69c5d11a2667b770b4c",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 143,
+      "scene_local_n": 3,
+      "blender_frame_proposal": 4,
+      "source_F": 286,
+      "source_pts": 73216,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "02bdec2eab611921a3ab9fab834a8f971d04625f91ab018d88d99060e96e0179",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 144,
+      "scene_local_n": 4,
+      "blender_frame_proposal": 5,
+      "source_F": 288,
+      "source_pts": 73728,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c0db56ef53532dec84ca57158d46b08d0ca34da0c866814a9043dd261f0408c1",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 145,
+      "scene_local_n": 5,
+      "blender_frame_proposal": 6,
+      "source_F": 290,
+      "source_pts": 74240,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "9feedce788f3cbe22c4c733b7dcb217eddc0b22cfb96f04daf33475ba2a9c813",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 146,
+      "scene_local_n": 6,
+      "blender_frame_proposal": 7,
+      "source_F": 292,
+      "source_pts": 74752,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "fdcef9503c06a41ec591922916af7238aa115df520c70770ed2fcc584f9eb54b",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 147,
+      "scene_local_n": 7,
+      "blender_frame_proposal": 8,
+      "source_F": 294,
+      "source_pts": 75264,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5ee2fd74aa5f6d13bb17ef9178cf6e3ed82f56555b8bb942c4a7ef78a3bf334c",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 148,
+      "scene_local_n": 8,
+      "blender_frame_proposal": 9,
+      "source_F": 296,
+      "source_pts": 75776,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ee90bf32b9de6a4b170a934112008dc5067c9eff3cbb9aea04778d541d1bb1b2",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 149,
+      "scene_local_n": 9,
+      "blender_frame_proposal": 10,
+      "source_F": 298,
+      "source_pts": 76288,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "1a0f4015f2120b7aa90311e790171c661dcf457334c410b439cd2034b97cd101",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 150,
+      "scene_local_n": 10,
+      "blender_frame_proposal": 11,
+      "source_F": 300,
+      "source_pts": 76800,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "7a94910c0b190e06f03751eac6d49a7a5ebe90572821e91e80d8a2a682ab69c3",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 151,
+      "scene_local_n": 11,
+      "blender_frame_proposal": 12,
+      "source_F": 302,
+      "source_pts": 77312,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "d7f0e7308d6a993ec9c253e019d20292fb7ccc43271accbad3fdcc3fc002533f",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 152,
+      "scene_local_n": 12,
+      "blender_frame_proposal": 13,
+      "source_F": 304,
+      "source_pts": 77824,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4469a29c54f570c76e9ee29709fe350e4b933e9902262a7171e2c7ed155bef6f",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 153,
+      "scene_local_n": 13,
+      "blender_frame_proposal": 14,
+      "source_F": 306,
+      "source_pts": 78336,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "06a1d163a79fc7fe8ba6f3125e770fd6c63f04156107bb4fb7fbf0a0131a5c0b",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 154,
+      "scene_local_n": 14,
+      "blender_frame_proposal": 15,
+      "source_F": 308,
+      "source_pts": 78848,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "67dfd8cfda5c44b99fb4ad6c9afdc8416ba926363cd7dc5e3ad74872a0d18da7",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 155,
+      "scene_local_n": 15,
+      "blender_frame_proposal": 16,
+      "source_F": 310,
+      "source_pts": 79360,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "9e4034fd89d2b255218e63d1c7288df9f89a55999d663aa609a37be80900172f",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 156,
+      "scene_local_n": 16,
+      "blender_frame_proposal": 17,
+      "source_F": 312,
+      "source_pts": 79872,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "90cd48136b862112df38d7a94bde3de435927a0fbac1d46e30f7161ad5c824f3",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "POINTED",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 157,
+      "scene_local_n": 17,
+      "blender_frame_proposal": 18,
+      "source_F": 314,
+      "source_pts": 80384,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "dbe0a3ba025dce6baeb33ad1526df33488a076bb83c5d544883dae083e16a168",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "AT",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 158,
+      "scene_local_n": 18,
+      "blender_frame_proposal": 19,
+      "source_F": 316,
+      "source_pts": 80896,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ea5cda0ab22df4d776065bfdba231286c99629544a233601c760c3a405796187",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "AT",
+      "localized_caption_draft": "ZEIGTE AUF",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 159,
+      "scene_local_n": 19,
+      "blender_frame_proposal": 20,
+      "source_F": 318,
+      "source_pts": 81408,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a0e91abd1c13cdf60ba995067462b6f427f1594fe6be30c5e42ea46985db3559",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSERE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 160,
+      "scene_local_n": 20,
+      "blender_frame_proposal": 21,
+      "source_F": 320,
+      "source_pts": 81920,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c159cd1020be4a3b35cd4eb8136741629b49f41f026bfafb2ec9c6d085cab18e",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSERE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 161,
+      "scene_local_n": 21,
+      "blender_frame_proposal": 22,
+      "source_F": 322,
+      "source_pts": 82432,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "3310902a688b17a60b3ac5578474dfb135a05198682e1d8c7b550b79d7cfe132",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSERE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 162,
+      "scene_local_n": 22,
+      "blender_frame_proposal": 23,
+      "source_F": 324,
+      "source_pts": 82944,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "f5c990f878cc94a4bf99fc59706a01fb30591f44a516a2b68a4036b346b9a59b",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSERE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 163,
+      "scene_local_n": 23,
+      "blender_frame_proposal": 24,
+      "source_F": 326,
+      "source_pts": 83456,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "66adbacd3fe425b2049be08b2bc6b44ebeece31e9b15615e0b8fb542c1a5b00e",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSERE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 164,
+      "scene_local_n": 24,
+      "blender_frame_proposal": 25,
+      "source_F": 328,
+      "source_pts": 83968,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "1aa8324f31a062441e8f6a4a94dcbdd9395f0179f4b7bbdc3869c4435b7ef767",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 165,
+      "scene_local_n": 25,
+      "blender_frame_proposal": 26,
+      "source_F": 330,
+      "source_pts": 84480,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "9b440f7b5fa4da0d87db7561cc33e0296a9a484e4afef53a324daeb1c4178053",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 166,
+      "scene_local_n": 26,
+      "blender_frame_proposal": 27,
+      "source_F": 332,
+      "source_pts": 84992,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "0bb68a3d9b9909086ac2be0095216c5843db84d540e507255dfaad565eb7ca79",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 167,
+      "scene_local_n": 27,
+      "blender_frame_proposal": 28,
+      "source_F": 334,
+      "source_pts": 85504,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6b6ae94424955e123a964dad4923b54b509c37ff126a89bbe2d85e884a10e91f",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 168,
+      "scene_local_n": 28,
+      "blender_frame_proposal": 29,
+      "source_F": 336,
+      "source_pts": 86016,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "82f02e5f6fe6d8bd7bfa86ac03e2c9d82c99d3bbed8e5c7c453b9a362d9674a9",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 169,
+      "scene_local_n": 29,
+      "blender_frame_proposal": 30,
+      "source_F": 338,
+      "source_pts": 86528,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "51d136354931d9854f91c47b1ff39d108fdfe6fce7cba63fb1f93bdfcdb4a6db",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 170,
+      "scene_local_n": 30,
+      "blender_frame_proposal": 31,
+      "source_F": 340,
+      "source_pts": 87040,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ba5de97846f33eb0dbd34a7a03f269d67b61fd359cc973f79531a49736d771df",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 171,
+      "scene_local_n": 31,
+      "blender_frame_proposal": 32,
+      "source_F": 342,
+      "source_pts": 87552,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "f0ddc07eb50ee82bf038b2a1fcab3d9e6ac5a971b742b0942a1dec6a5fc1aead",
+      "source_camera_segment": "S02-C01",
+      "source_visible_roles": [
+        "MOM_REAL",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 172,
+      "scene_local_n": 32,
+      "blender_frame_proposal": 33,
+      "source_F": 344,
+      "source_pts": 88064,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a1b92ef601df598a04c12303c330a37a0afda8d467f31b56b8bc1fe7760c198d",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 173,
+      "scene_local_n": 33,
+      "blender_frame_proposal": 34,
+      "source_F": 346,
+      "source_pts": 88576,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "75cf2cdb7b0ff589b0343cc324ac9d47fe8ea2eac302d9637a720dd70d43f462",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 174,
+      "scene_local_n": 34,
+      "blender_frame_proposal": 35,
+      "source_F": 348,
+      "source_pts": 89088,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4408a7ee83d2fcee8f06d8d07257a56fa91e5d85e0d9d91065a98a0f687a5c5d",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 175,
+      "scene_local_n": 35,
+      "blender_frame_proposal": 36,
+      "source_F": 350,
+      "source_pts": 89600,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4746e787d0458b6cfa264c2b5dd2f571ab88197770099b55c86dec6876e3c10e",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATZE",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 176,
+      "scene_local_n": 36,
+      "blender_frame_proposal": 37,
+      "source_F": 352,
+      "source_pts": 90112,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "7ffe0a1dc3f477bb06e96ab3c2c9d3500f42ce732dc0a23dbb079c01653e255b",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 177,
+      "scene_local_n": 37,
+      "blender_frame_proposal": 38,
+      "source_F": 354,
+      "source_pts": 90624,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "41913a7b54df2222ce8cfdc11439ed14210695fea9a00544cfba439f548b4f50",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 178,
+      "scene_local_n": 38,
+      "blender_frame_proposal": 39,
+      "source_F": 356,
+      "source_pts": 91136,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6cbc67648b4097992632dd9c01c230ce4415a95a23f5e8b460ee9a7e23cf2429",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 179,
+      "scene_local_n": 39,
+      "blender_frame_proposal": 40,
+      "source_F": 358,
+      "source_pts": 91648,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "cab2cd3404f9f5046087d5bbba08dca3de0e2a77a05b05f94ae7322b8b196f87",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 180,
+      "scene_local_n": 40,
+      "blender_frame_proposal": 41,
+      "source_F": 360,
+      "source_pts": 92160,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a331f6008adae87fc1f91c3f0d048ce770c87a70a9497fd9db694842ccd70814",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 181,
+      "scene_local_n": 41,
+      "blender_frame_proposal": 42,
+      "source_F": 362,
+      "source_pts": 92672,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a610f22cd68be788658898fe66e3b46c2f913c7610ad1e33b03014fd44b8b89b",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 182,
+      "scene_local_n": 42,
+      "blender_frame_proposal": 43,
+      "source_F": 364,
+      "source_pts": 93184,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "487e756b996e4dad19a492ecba942e987ec458bbf3eb072ad215e4209f4cd4a0",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 183,
+      "scene_local_n": 43,
+      "blender_frame_proposal": 44,
+      "source_F": 366,
+      "source_pts": 93696,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ae03b21fb5be635e59728d9f9d505def4a9d7f45e423596bd93080c6d3e7a1ec",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 184,
+      "scene_local_n": 44,
+      "blender_frame_proposal": 45,
+      "source_F": 368,
+      "source_pts": 94208,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "998672a1ade7dd0b7d451b6b59248879f63cb2aa65568c202dc656ddbe9d46b9",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 185,
+      "scene_local_n": 45,
+      "blender_frame_proposal": 46,
+      "source_F": 370,
+      "source_pts": 94720,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "86e6f73e7624586c6bd4bcc19361f5d45ec8572d359ba74ce844efe63e15e168",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 186,
+      "scene_local_n": 46,
+      "blender_frame_proposal": 47,
+      "source_F": 372,
+      "source_pts": 95232,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "0761a075813dae01e02dedbe3af7da21277cffc311a3f6e9182c3d69be138431",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 187,
+      "scene_local_n": 47,
+      "blender_frame_proposal": 48,
+      "source_F": 374,
+      "source_pts": 95744,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "32c663e0cef2dacc087e2193f36ff493c51ce5b9ecf3fd94205d02ed6a4759e1",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 188,
+      "scene_local_n": 48,
+      "blender_frame_proposal": 49,
+      "source_F": 376,
+      "source_pts": 96256,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "008ff7e41108cd3cdb8ac9bfa719886535093059967f1cc16f42fed58bee3245",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 189,
+      "scene_local_n": 49,
+      "blender_frame_proposal": 50,
+      "source_F": 378,
+      "source_pts": 96768,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "63b359f4c76a20b51c1340f47e13929530b31cd3c4f0fa6ad8e15be405356201",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 190,
+      "scene_local_n": 50,
+      "blender_frame_proposal": 51,
+      "source_F": 380,
+      "source_pts": 97280,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "da6d9a66bb144abbb2de0f77d49d9cd407edf612859e84b6793d2df3dc065ca9",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "B",
+      "localized_caption_draft": "B",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 191,
+      "scene_local_n": 51,
+      "blender_frame_proposal": 52,
+      "source_F": 382,
+      "source_pts": 97792,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "efbd7d99a0d3efd27e17ae9af95bbd23b0c7dcea09a016c6b4fbd5114ffbb473",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 192,
+      "scene_local_n": 52,
+      "blender_frame_proposal": 53,
+      "source_F": 384,
+      "source_pts": 98304,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "dc3ffdda285faf2d622e3bb89db07600919a8110c05a800fce9875a668390a9d",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 193,
+      "scene_local_n": 53,
+      "blender_frame_proposal": 54,
+      "source_F": 386,
+      "source_pts": 98816,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "586e3fb3d0f9c12af18aae277317b6c0757dea3e7deba19e9ef79fb21393cb2a",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 194,
+      "scene_local_n": 54,
+      "blender_frame_proposal": 55,
+      "source_F": 388,
+      "source_pts": 99328,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "56b6183a3b0635ae5fa2454a7b25c0718203fcf6eabf93166e3af329f6e024c9",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 195,
+      "scene_local_n": 55,
+      "blender_frame_proposal": 56,
+      "source_F": 390,
+      "source_pts": 99840,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "39347387dc301e806b96a2c33a798a8d4aa4266194eef6afeb35213726af4d23",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 196,
+      "scene_local_n": 56,
+      "blender_frame_proposal": 57,
+      "source_F": 392,
+      "source_pts": 100352,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a796ef9ed13718174268691b33598a2602563a7542faa86aaa2409668cb80c2e",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 197,
+      "scene_local_n": 57,
+      "blender_frame_proposal": 58,
+      "source_F": 394,
+      "source_pts": 100864,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5df0fef590254960c6a6f646260d260892f7bddb73d79acc37301096e4abb94a",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 198,
+      "scene_local_n": 58,
+      "blender_frame_proposal": 59,
+      "source_F": 396,
+      "source_pts": 101376,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "8db751cb579df8110351fdebb0f79905dc559c308f8ab8d47314356db13644f9",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 199,
+      "scene_local_n": 59,
+      "blender_frame_proposal": 60,
+      "source_F": 398,
+      "source_pts": 101888,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6ba871f6bc1b7509228ff406de82aa3c59b41d68a27de74e24c6fa3f92f1c614",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 200,
+      "scene_local_n": 60,
+      "blender_frame_proposal": 61,
+      "source_F": 400,
+      "source_pts": 102400,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "68ddb17c418689799a1e63d551863598f50a0fd2a74b6e20d328a1f68a5f023a",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 201,
+      "scene_local_n": 61,
+      "blender_frame_proposal": 62,
+      "source_F": 402,
+      "source_pts": 102912,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5100ef978e6c90573d6b1dbbafb74d8905c8776fb8e99b2345ef8965ce738bd1",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 202,
+      "scene_local_n": 62,
+      "blender_frame_proposal": 63,
+      "source_F": 404,
+      "source_pts": 103424,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "579e7a1192a061e2b872c06b972d65fe324a386540c4c0807ddf5196babe9de4",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 203,
+      "scene_local_n": 63,
+      "blender_frame_proposal": 64,
+      "source_F": 406,
+      "source_pts": 103936,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4a72b2b3db9f526ed3083a88f0ae56fa70916ce5aa13045b512f7e6a656d92ee",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "O",
+      "localized_caption_draft": "U",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 204,
+      "scene_local_n": 64,
+      "blender_frame_proposal": 65,
+      "source_F": 408,
+      "source_pts": 104448,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "dac6bd464235ff70079f0f87cc73f538502d477db50d1859e252ba1555ba031c",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "N",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 205,
+      "scene_local_n": 65,
+      "blender_frame_proposal": 66,
+      "source_F": 410,
+      "source_pts": 104960,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "41210b97bc17024e78c9e984d71d81189c6e9f563e4af8968f47137d5649a67b",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "N",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 206,
+      "scene_local_n": 66,
+      "blender_frame_proposal": 67,
+      "source_F": 412,
+      "source_pts": 105472,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "f1af5018bb3436fcaf784e9eabb5124e0d8b7e2a9f6817c153fe17c563d35122",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "N",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 207,
+      "scene_local_n": 67,
+      "blender_frame_proposal": 68,
+      "source_F": 414,
+      "source_pts": 105984,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "aef98ad33d4df060f1e0344e7bc1389e71db6c9a389937528f3a5601e8e432bc",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "N",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 208,
+      "scene_local_n": 68,
+      "blender_frame_proposal": 69,
+      "source_F": 416,
+      "source_pts": 106496,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "599f11ff3472e75b9b8016806fcd43b2e5f327972b3f9a5a42e95d5350138e93",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "N",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 209,
+      "scene_local_n": 69,
+      "blender_frame_proposal": 70,
+      "source_F": 418,
+      "source_pts": 107008,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6037263794a352c86d778a91747c9df177c8c2e9ecc5bc9fec69a83d64249965",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 210,
+      "scene_local_n": 70,
+      "blender_frame_proposal": 71,
+      "source_F": 420,
+      "source_pts": 107520,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "1ab0f2612c9223f22ed76783539a0f6356fc51e7b87a9c690142e6d871b7a4bb",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 211,
+      "scene_local_n": 71,
+      "blender_frame_proposal": 72,
+      "source_F": 422,
+      "source_pts": 108032,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ec9bb6e7ab035ad3aa5119781c8b8a987cfd1ec98bcfcf6369e5eb3a9cf056cc",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 212,
+      "scene_local_n": 72,
+      "blender_frame_proposal": 73,
+      "source_F": 424,
+      "source_pts": 108544,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5a0425d74665caa93bffeba1f744e1149c3af66b1c228bc1453f2c44aec7bf3e",
+      "source_camera_segment": "S02-C02",
+      "source_visible_roles": [
+        "SISTER03",
+        "CAT03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "SISTER03": {
+          "genuine_Misc_ID": 47,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+            "sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "bytes": 4314
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": false,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 213,
+      "scene_local_n": 73,
+      "blender_frame_proposal": 74,
+      "source_F": 426,
+      "source_pts": 109056,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "30c74d6da67db82339ea8523e3014bf382a17b41aeae68fb5bb299acf72a40f1",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 214,
+      "scene_local_n": 74,
+      "blender_frame_proposal": 75,
+      "source_F": 428,
+      "source_pts": 109568,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b0a5d1386763ec19d786f954bc61633c7c271b90dbb23a3e27a0aab892c1878c",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 215,
+      "scene_local_n": 75,
+      "blender_frame_proposal": 76,
+      "source_F": 430,
+      "source_pts": 110080,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "3394824219dba36387d783453f0da92cb46b1f609ba661b1c15b56a8687d2048",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 216,
+      "scene_local_n": 76,
+      "blender_frame_proposal": 77,
+      "source_F": 432,
+      "source_pts": 110592,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5d25d2e8d03217143e446aca156f16fd7719714fa6e187c1aadbffa216408c92",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 217,
+      "scene_local_n": 77,
+      "blender_frame_proposal": 78,
+      "source_F": 434,
+      "source_pts": 111104,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "9256b332e0d44ea330edb7a67620970da3f735df6c8aca12757e166e9c5c3dfb",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 218,
+      "scene_local_n": 78,
+      "blender_frame_proposal": 79,
+      "source_F": 436,
+      "source_pts": 111616,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b316fefd392440519b638cd3219d6d80fa368157666926f66685cd01240e12c0",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "G",
+      "localized_caption_draft": "D",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 219,
+      "scene_local_n": 79,
+      "blender_frame_proposal": 80,
+      "source_F": 438,
+      "source_pts": 112128,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ed26313762f3e66d6f8890143f3e2d327233850743eb386381c6efd958d94d4b",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 220,
+      "scene_local_n": 80,
+      "blender_frame_proposal": 81,
+      "source_F": 440,
+      "source_pts": 112640,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "55c70ef1ab33ae11d53913528828e27133dfaba6e24cf11f5405d7e38c03ae19",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 221,
+      "scene_local_n": 81,
+      "blender_frame_proposal": 82,
+      "source_F": 442,
+      "source_pts": 113152,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b528c2a6db1a5991b8f5d1315fecc3364c9ea02f8ea99f39945f0c68dfbe3665",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 222,
+      "scene_local_n": 82,
+      "blender_frame_proposal": 83,
+      "source_F": 444,
+      "source_pts": 113664,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "21fc23f874b842dd2a1576846b4c446faf17e76cced9d45937b13174c00891b5",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 223,
+      "scene_local_n": 83,
+      "blender_frame_proposal": 84,
+      "source_F": 446,
+      "source_pts": 114176,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "1049063e99d7c38f1ff05b6de9bd764fffd390de8cfe4a86f4ae7e44a15deb9e",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 224,
+      "scene_local_n": 84,
+      "blender_frame_proposal": 85,
+      "source_F": 448,
+      "source_pts": 114688,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "bb9327a1c90b8cb28f0221b253d4c3f11a1187c466b154b2478effab580d6703",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 225,
+      "scene_local_n": 85,
+      "blender_frame_proposal": 86,
+      "source_F": 450,
+      "source_pts": 115200,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "8675f682850707543a42e6132cf00e6679517a71f8af5ac62a24ada8d495cb68",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 226,
+      "scene_local_n": 86,
+      "blender_frame_proposal": 87,
+      "source_F": 452,
+      "source_pts": 115712,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6f5988d06704b9c57d650538475d8a2ffcfe2155af11d623aa07f3b4bb9218e2",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 227,
+      "scene_local_n": 87,
+      "blender_frame_proposal": 88,
+      "source_F": 454,
+      "source_pts": 116224,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "dd87da8d24688cf7c124564d9f65533bbb917c282ace3dae565dc94d8bc7575c",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MOM",
+      "localized_caption_draft": "MAMA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 228,
+      "scene_local_n": 88,
+      "blender_frame_proposal": 89,
+      "source_F": 456,
+      "source_pts": 116736,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "7a04fad13b8418a8d9a52a1e6e0f3be5e889227b6fa7538c4c8e810631ecf32f",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "not_visible"
+    },
+    {
+      "global_output_n": 229,
+      "scene_local_n": 89,
+      "blender_frame_proposal": 90,
+      "source_F": 458,
+      "source_pts": 117248,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5e79cca35260f9ef25e3d151ecb1f8bfaa5af305f68ecb40741d29bfaf56a684",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "tiny_first_drop"
+    },
+    {
+      "global_output_n": 230,
+      "scene_local_n": 90,
+      "blender_frame_proposal": 91,
+      "source_F": 460,
+      "source_pts": 117760,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a47c42c42625f4910a972a649aa4eaab81f216c7040c2ece580089a90bcdb969",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "tiny_first_drop"
+    },
+    {
+      "global_output_n": 231,
+      "scene_local_n": 91,
+      "blender_frame_proposal": 92,
+      "source_F": 462,
+      "source_pts": 118272,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "94c1cd15624140bdd8ebe0322bbb2aff122eabf1fda8122c82a4c7f0bf0aee34",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "growing_blobs_seat"
+    },
+    {
+      "global_output_n": 232,
+      "scene_local_n": 92,
+      "blender_frame_proposal": 93,
+      "source_F": 464,
+      "source_pts": 118784,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "548eb8024d539bd70b7ed1bd4532ba1f6b23e90de88e0c0fe996ec90e9764e25",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "growing_blobs_seat"
+    },
+    {
+      "global_output_n": 233,
+      "scene_local_n": 93,
+      "blender_frame_proposal": 94,
+      "source_F": 466,
+      "source_pts": 119296,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "9d0a5bb55ad5042e77efb90bf27f9d8e8698146dacc93ab0898bc88b3ee46bc1",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "growing_blobs_seat"
+    },
+    {
+      "global_output_n": 234,
+      "scene_local_n": 94,
+      "blender_frame_proposal": 95,
+      "source_F": 468,
+      "source_pts": 119808,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "36da5ecde4779377eb61b1f78b4b97d37addc5e7164a4f76448d7c7d0617d719",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "growing_blobs_seat"
+    },
+    {
+      "global_output_n": 235,
+      "scene_local_n": 95,
+      "blender_frame_proposal": 96,
+      "source_F": 470,
+      "source_pts": 120320,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "891caa5e1d949914d28e6fa64a401921e53ca310d9922a0f7e54490cf12a60ad",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "growing_blobs_seat"
+    },
+    {
+      "global_output_n": 236,
+      "scene_local_n": 96,
+      "blender_frame_proposal": 97,
+      "source_F": 472,
+      "source_pts": 120832,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5a5746ded5d1fc0dcbbe432a2f7494bf93080d7df7ed6757f83f4bb3ff168759",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "growing_blobs_seat"
+    },
+    {
+      "global_output_n": 237,
+      "scene_local_n": 97,
+      "blender_frame_proposal": 98,
+      "source_F": 474,
+      "source_pts": 121344,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "f04476b209a0d84abc476712443c71093b501ebc426ed051e0411f1c1d232822",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "drip_lobes_front"
+    },
+    {
+      "global_output_n": 238,
+      "scene_local_n": 98,
+      "blender_frame_proposal": 99,
+      "source_F": 476,
+      "source_pts": 121856,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "d625f337c8597601b51fb01f6c52410b2d5dbcbf8c57358e9f62aa915675323c",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "MELTED",
+      "localized_caption_draft": "SCHMOLZ",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "drip_lobes_front"
+    },
+    {
+      "global_output_n": 239,
+      "scene_local_n": 99,
+      "blender_frame_proposal": 100,
+      "source_F": 478,
+      "source_pts": 122368,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b1a549ac4b19e720d205613bb1126fe8d21fa734c9eea12bde2429a1aee25f88",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "INTO",
+      "localized_caption_draft": "INS",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "drip_lobes_front"
+    },
+    {
+      "global_output_n": 240,
+      "scene_local_n": 100,
+      "blender_frame_proposal": 101,
+      "source_F": 480,
+      "source_pts": 122880,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "47b857c9b96c04b359a3aaf911a6b9d60a2584f5cd3799e51bc9d2b7c5e0da4c",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "INTO",
+      "localized_caption_draft": "INS",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "drip_lobes_front"
+    },
+    {
+      "global_output_n": 241,
+      "scene_local_n": 101,
+      "blender_frame_proposal": 102,
+      "source_F": 482,
+      "source_pts": 123392,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a8c606669d896f36538d1939e5fa7136f867c4c0d7723a7d8756585af40b2815",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "INTO",
+      "localized_caption_draft": "INS",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "drip_lobes_front"
+    },
+    {
+      "global_output_n": 242,
+      "scene_local_n": 102,
+      "blender_frame_proposal": 103,
+      "source_F": 484,
+      "source_pts": 123904,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a9d08b1e64abcdf78f0bc900e80e37664f6d056b5c853ce23e4a5b93f1fcef8c",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "INTO",
+      "localized_caption_draft": "INS",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "drip_lobes_front"
+    },
+    {
+      "global_output_n": 243,
+      "scene_local_n": 103,
+      "blender_frame_proposal": 104,
+      "source_F": 486,
+      "source_pts": 124416,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5db8e0fc3e00e78283ae142aee060899d8241ebda5d8c1391fb41e423c675ae2",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "THE",
+      "localized_caption_draft": "INS",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "larger_drips"
+    },
+    {
+      "global_output_n": 244,
+      "scene_local_n": 104,
+      "blender_frame_proposal": 105,
+      "source_F": 488,
+      "source_pts": 124928,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "86a53d833870762112f598838c5ca8e73aa0a0171487fe4b6bc731a715a0cfc0",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "THE",
+      "localized_caption_draft": "INS",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "larger_drips"
+    },
+    {
+      "global_output_n": 245,
+      "scene_local_n": 105,
+      "blender_frame_proposal": 106,
+      "source_F": 490,
+      "source_pts": 125440,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4dd49f40b8044b4b264a575fda8f53e6c49330cf11e77a82223bc92c70384a04",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "THE",
+      "localized_caption_draft": "INS",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "larger_drips"
+    },
+    {
+      "global_output_n": 246,
+      "scene_local_n": 106,
+      "blender_frame_proposal": 107,
+      "source_F": 492,
+      "source_pts": 125952,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "055dcf45954ed8033d00b323a18c013113b2e6927e9aca646578c6d520ba5f20",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "COUCH",
+      "localized_caption_draft": "SOFA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "larger_drips"
+    },
+    {
+      "global_output_n": 247,
+      "scene_local_n": 107,
+      "blender_frame_proposal": 108,
+      "source_F": 494,
+      "source_pts": 126464,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "7ddeebb17225a2b991c5caedfc4ab9da8f767d14e49c21feef7c60200caeb5cc",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "COUCH",
+      "localized_caption_draft": "SOFA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "larger_drips"
+    },
+    {
+      "global_output_n": 248,
+      "scene_local_n": 108,
+      "blender_frame_proposal": 109,
+      "source_F": 496,
+      "source_pts": 126976,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c88cbd25eaeffe26cbc3a093d7af0a3937ee7c69ee87a86f74725f75784b1226",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "COUCH",
+      "localized_caption_draft": "SOFA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "larger_drips"
+    },
+    {
+      "global_output_n": 249,
+      "scene_local_n": 109,
+      "blender_frame_proposal": 110,
+      "source_F": 498,
+      "source_pts": 127488,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "e18fd36ce544c2a8ad0762b16589c28de629a189643a915b5dd3cbf38f9a7582",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "COUCH",
+      "localized_caption_draft": "SOFA",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "larger_drips"
+    },
+    {
+      "global_output_n": 250,
+      "scene_local_n": 110,
+      "blender_frame_proposal": 111,
+      "source_F": 500,
+      "source_pts": 128000,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "e9d6e2d7b48b1edf413a7687094e2065631cb2e4708656d9864369927434d660",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "OUCH",
+      "localized_caption_draft": "AU!",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "final_thick_melt_hold"
+    },
+    {
+      "global_output_n": 251,
+      "scene_local_n": 111,
+      "blender_frame_proposal": 112,
+      "source_F": 502,
+      "source_pts": 128512,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c23341f226326c2aa7457fff00a1dafd27e0eb05d021e315ffa2105cefec3fdb",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "OUCH",
+      "localized_caption_draft": "AU!",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "final_thick_melt_hold"
+    },
+    {
+      "global_output_n": 252,
+      "scene_local_n": 112,
+      "blender_frame_proposal": 113,
+      "source_F": 504,
+      "source_pts": 129024,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a6978afdb7f2b060c9cf902e1a585fa05b23ba1d650b73cc242eda7fc14a8b15",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "OUCH",
+      "localized_caption_draft": "AU!",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "final_thick_melt_hold"
+    },
+    {
+      "global_output_n": 253,
+      "scene_local_n": 113,
+      "blender_frame_proposal": 114,
+      "source_F": 506,
+      "source_pts": 129536,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "130d1cada119584d241e6174df111e093e1f7512c504345c64208d1ad5b4b0c9",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "OUCH",
+      "localized_caption_draft": "AU!",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "final_thick_melt_hold"
+    },
+    {
+      "global_output_n": 254,
+      "scene_local_n": 114,
+      "blender_frame_proposal": 115,
+      "source_F": 508,
+      "source_pts": 130048,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b8a8af22e7ac661eeec8dc45702e2e4946e6bcac2f06ff35d1482fb96f52ee92",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "OUCH",
+      "localized_caption_draft": "AU!",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "final_thick_melt_hold"
+    },
+    {
+      "global_output_n": 255,
+      "scene_local_n": 115,
+      "blender_frame_proposal": 116,
+      "source_F": 510,
+      "source_pts": 130560,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ffcb5b9636d80f28ab981cdc30d7a757aff34ab9551b4ccf752a081cda087579",
+      "source_camera_segment": "S02-C03",
+      "source_visible_roles": [
+        "MOM_REAL"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "MOM_REAL": {
+          "genuine_Misc_ID": 126,
+          "exact_source_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0126.png",
+            "sha256": "0b39a2bb7f58f8d8700b4a664bb55612095a7231960dcbdd83ed2a1195be19a8",
+            "bytes": 15926
+          }
+        }
+      },
+      "source_caption": "OUCH",
+      "localized_caption_draft": "AU!",
+      "source_heart_fx": true,
+      "source_mint_melt_phase": "final_thick_melt_hold"
+    }
+  ],
+  "source_visual_only": "All 116 mapped source frames visually reviewed in sequence and exact top source caption clock, adjacent boundary n256 checked. Private source pixels never public. Source file ID of original visual face cannot be known; exact authorized genuine Misc candidates match observed source graphics. Actual audio separate unresolved. No native render or production acceptance."
+}

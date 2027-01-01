@@ -1,0 +1,775 @@
+{
+  "native_sha256": "0e19c1dbadf197934cf3f4b3243a380b31779d8850da5d4a3846699d5f7a742d",
+  "neutral_donor_sha256": "bdbe1455898fa1a8960d07de4dbcc882839cb38de8b73532ef0c2806eee5d549",
+  "source_room_exact_native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+  "source_timeline_sha256": "9a030cb6a5f2af9b66357bceb797a23a0faab75b1811415d3807e9e82f481d9e",
+  "global_source_output_ordinals": [
+    140,
+    255
+  ],
+  "blender_first_frame": 1,
+  "native_frames": [
+    1,
+    116
+  ],
+  "source_F": [
+    280,
+    511
+  ],
+  "scene_actor_roots": {
+    "MOM_REAL": "Mom",
+    "SISTER03": "SISTER03 · jüngere Schwester",
+    "CAT03": "CAT03"
+  },
+  "approved_actor_subtree_count": 87,
+  "reused_room_object_count": 241,
+  "reused_letter_native_parts_count": 20,
+  "actual_source_camera": [
+    {
+      "name": "S02 01 · Mama zeigt Katze",
+      "n": [
+        140,
+        171
+      ]
+    },
+    {
+      "name": "S02 02 · BUND falsch",
+      "n": [
+        172,
+        212
+      ]
+    },
+    {
+      "name": "S02 03 · Mama schmilzt",
+      "n": [
+        213,
+        255
+      ]
+    }
+  ],
+  "source_block_events": [
+    {
+      "letter": "B",
+      "start": 172,
+      "settle": 177,
+      "root": "S02 BUND B",
+      "x": -8.3,
+      "y": -2.72,
+      "rest_z": 0.46000000834465027,
+      "mesh_parts": [
+        "S02 BUND B body",
+        "S02 BUND B inner pale face",
+        "S02 BUND B inset rim",
+        "S02 BUND B letter | actual glyph mesh"
+      ]
+    },
+    {
+      "letter": "U",
+      "start": 184,
+      "settle": 191,
+      "root": "S02 BUND U",
+      "x": -7.2,
+      "y": -2.72,
+      "rest_z": 0.46000000834465027,
+      "mesh_parts": [
+        "S02 BUND U body",
+        "S02 BUND U inner pale face",
+        "S02 BUND U inset rim",
+        "S02 BUND U letter | actual glyph mesh"
+      ]
+    },
+    {
+      "letter": "N",
+      "start": 197,
+      "settle": 203,
+      "root": "S02 BUND N",
+      "x": -6.1,
+      "y": -2.72,
+      "rest_z": 0.46000000834465027,
+      "mesh_parts": [
+        "S02 BUND N body",
+        "S02 BUND N inner pale face",
+        "S02 BUND N inset rim",
+        "S02 BUND N letter | actual glyph mesh"
+      ]
+    },
+    {
+      "letter": "D",
+      "start": 201,
+      "settle": 208,
+      "root": "S02 BUND D",
+      "x": -5.0,
+      "y": -2.72,
+      "rest_z": 0.46000000834465027,
+      "mesh_parts": [
+        "S02 BUND D body",
+        "S02 BUND D inner pale face",
+        "S02 BUND D inset rim",
+        "S02 BUND D letter | actual glyph mesh"
+      ]
+    }
+  ],
+  "actual_authored_seat_support_calculation": [
+    {
+      "n": 213,
+      "native_frame": 74,
+      "calculated_leg_min_at_root0": -2.8499999046325684,
+      "seat_surface_z": 1.615,
+      "root_z": 4.464999904632569,
+      "leg_flexion_radians": -0.0
+    },
+    {
+      "n": 214,
+      "native_frame": 75,
+      "calculated_leg_min_at_root0": -2.8499999046325684,
+      "seat_surface_z": 1.615,
+      "root_z": 4.464999904632569,
+      "leg_flexion_radians": -0.0
+    },
+    {
+      "n": 215,
+      "native_frame": 76,
+      "calculated_leg_min_at_root0": -2.8499999046325684,
+      "seat_surface_z": 1.615,
+      "root_z": 4.464999904632569,
+      "leg_flexion_radians": -0.0
+    },
+    {
+      "n": 216,
+      "native_frame": 77,
+      "calculated_leg_min_at_root0": -2.8919131755828857,
+      "seat_surface_z": 1.615,
+      "root_z": 4.506913175582886,
+      "leg_flexion_radians": -0.16336281798666927
+    },
+    {
+      "n": 217,
+      "native_frame": 78,
+      "calculated_leg_min_at_root0": -2.7839179039001465,
+      "seat_surface_z": 1.615,
+      "root_z": 4.398917903900147,
+      "leg_flexion_radians": -0.5529203070318037
+    },
+    {
+      "n": 218,
+      "native_frame": 79,
+      "calculated_leg_min_at_root0": -2.319624662399292,
+      "seat_surface_z": 1.615,
+      "root_z": 3.934624662399292,
+      "leg_flexion_radians": -1.017876019763093
+    },
+    {
+      "n": 219,
+      "native_frame": 80,
+      "calculated_leg_min_at_root0": -1.7176436185836792,
+      "seat_surface_z": 1.615,
+      "root_z": 3.3326436185836794,
+      "leg_flexion_radians": -1.4074335088082275
+    },
+    {
+      "n": 220,
+      "native_frame": 81,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 221,
+      "native_frame": 82,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 222,
+      "native_frame": 83,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 223,
+      "native_frame": 84,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 224,
+      "native_frame": 85,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 225,
+      "native_frame": 86,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 226,
+      "native_frame": 87,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 227,
+      "native_frame": 88,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 228,
+      "native_frame": 89,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 229,
+      "native_frame": 90,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 230,
+      "native_frame": 91,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 231,
+      "native_frame": 92,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 232,
+      "native_frame": 93,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 233,
+      "native_frame": 94,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 234,
+      "native_frame": 95,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 235,
+      "native_frame": 96,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 236,
+      "native_frame": 97,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 237,
+      "native_frame": 98,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 238,
+      "native_frame": 99,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 239,
+      "native_frame": 100,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 240,
+      "native_frame": 101,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 241,
+      "native_frame": 102,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 242,
+      "native_frame": 103,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 243,
+      "native_frame": 104,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 244,
+      "native_frame": 105,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 245,
+      "native_frame": 106,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 246,
+      "native_frame": 107,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 247,
+      "native_frame": 108,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 248,
+      "native_frame": 109,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 249,
+      "native_frame": 110,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 250,
+      "native_frame": 111,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 251,
+      "native_frame": 112,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 252,
+      "native_frame": 113,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 253,
+      "native_frame": 114,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 254,
+      "native_frame": 115,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    },
+    {
+      "n": 255,
+      "native_frame": 116,
+      "calculated_leg_min_at_root0": -1.4249999523162842,
+      "seat_surface_z": 1.615,
+      "root_z": 3.0399999523162844,
+      "leg_flexion_radians": -1.5707963267948966
+    }
+  ],
+  "source_melt_native_effects": [
+    {
+      "object": "S02 source melt seat lobe 00",
+      "visible_from": 232,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 01",
+      "visible_from": 231,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 02",
+      "visible_from": 230,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 03",
+      "visible_from": 230,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 04",
+      "visible_from": 229,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 05",
+      "visible_from": 229,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 06",
+      "visible_from": 229,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 07",
+      "visible_from": 230,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 08",
+      "visible_from": 230,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 09",
+      "visible_from": 231,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source melt seat lobe 10",
+      "visible_from": 232,
+      "purpose": "source bead then growing seat mint lobe"
+    },
+    {
+      "object": "S02 source mint front drip 00",
+      "visible_from": 236,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 01",
+      "visible_from": 237,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 02",
+      "visible_from": 238,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 03",
+      "visible_from": 240,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 04",
+      "visible_from": 236,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 05",
+      "visible_from": 237,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 06",
+      "visible_from": 238,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 07",
+      "visible_from": 240,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 08",
+      "visible_from": 236,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 09",
+      "visible_from": 237,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 10",
+      "visible_from": 238,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    },
+    {
+      "object": "S02 source mint front drip 11",
+      "visible_from": 240,
+      "purpose": "source visible front dripping mint goo; intentional couch contact"
+    }
+  ],
+  "source_heart_window": [
+    213,
+    255
+  ],
+  "caption_groups": [
+    {
+      "n": [
+        140,
+        140
+      ],
+      "text": "IHR",
+      "camera": "S02 01 · Mama zeigt Katze",
+      "meshes": [
+        "S02 DE-CH Caption 140 IHR outline",
+        "S02 DE-CH Caption 140 IHR white"
+      ]
+    },
+    {
+      "n": [
+        141,
+        146
+      ],
+      "text": "MAMA",
+      "camera": "S02 01 · Mama zeigt Katze",
+      "meshes": [
+        "S02 DE-CH Caption 141 MAMA outline",
+        "S02 DE-CH Caption 141 MAMA white"
+      ]
+    },
+    {
+      "n": [
+        147,
+        158
+      ],
+      "text": "ZEIGTE AUF",
+      "camera": "S02 01 · Mama zeigt Katze",
+      "meshes": [
+        "S02 DE-CH Caption 147 ZEIGTE AUF outline",
+        "S02 DE-CH Caption 147 ZEIGTE AUF white"
+      ]
+    },
+    {
+      "n": [
+        159,
+        163
+      ],
+      "text": "UNSERE",
+      "camera": "S02 01 · Mama zeigt Katze",
+      "meshes": [
+        "S02 DE-CH Caption 159 UNSERE outline",
+        "S02 DE-CH Caption 159 UNSERE white"
+      ]
+    },
+    {
+      "n": [
+        164,
+        171
+      ],
+      "text": "KATZE",
+      "camera": "S02 01 · Mama zeigt Katze",
+      "meshes": [
+        "S02 DE-CH Caption 164 KATZE outline",
+        "S02 DE-CH Caption 164 KATZE white"
+      ]
+    },
+    {
+      "n": [
+        172,
+        175
+      ],
+      "text": "KATZE",
+      "camera": "S02 02 · BUND falsch",
+      "meshes": [
+        "S02 DE-CH Caption 172 KATZE outline",
+        "S02 DE-CH Caption 172 KATZE white"
+      ]
+    },
+    {
+      "n": [
+        176,
+        190
+      ],
+      "text": "B",
+      "camera": "S02 02 · BUND falsch",
+      "meshes": [
+        "S02 DE-CH Caption 176 B outline",
+        "S02 DE-CH Caption 176 B white"
+      ]
+    },
+    {
+      "n": [
+        191,
+        203
+      ],
+      "text": "U",
+      "camera": "S02 02 · BUND falsch",
+      "meshes": [
+        "S02 DE-CH Caption 191 U outline",
+        "S02 DE-CH Caption 191 U white"
+      ]
+    },
+    {
+      "n": [
+        204,
+        208
+      ],
+      "text": "N",
+      "camera": "S02 02 · BUND falsch",
+      "meshes": [
+        "S02 DE-CH Caption 204 N outline",
+        "S02 DE-CH Caption 204 N white"
+      ]
+    },
+    {
+      "n": [
+        209,
+        212
+      ],
+      "text": "D",
+      "camera": "S02 02 · BUND falsch",
+      "meshes": [
+        "S02 DE-CH Caption 209 D outline",
+        "S02 DE-CH Caption 209 D white"
+      ]
+    },
+    {
+      "n": [
+        213,
+        218
+      ],
+      "text": "D",
+      "camera": "S02 03 · Mama schmilzt",
+      "meshes": [
+        "S02 DE-CH Caption 213 D outline",
+        "S02 DE-CH Caption 213 D white"
+      ]
+    },
+    {
+      "n": [
+        219,
+        227
+      ],
+      "text": "MAMA",
+      "camera": "S02 03 · Mama schmilzt",
+      "meshes": [
+        "S02 DE-CH Caption 219 MAMA outline",
+        "S02 DE-CH Caption 219 MAMA white"
+      ]
+    },
+    {
+      "n": [
+        228,
+        238
+      ],
+      "text": "SCHMOLZ",
+      "camera": "S02 03 · Mama schmilzt",
+      "meshes": [
+        "S02 DE-CH Caption 228 SCHMOLZ outline",
+        "S02 DE-CH Caption 228 SCHMOLZ white"
+      ]
+    },
+    {
+      "n": [
+        239,
+        245
+      ],
+      "text": "INS",
+      "camera": "S02 03 · Mama schmilzt",
+      "meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ]
+    },
+    {
+      "n": [
+        246,
+        249
+      ],
+      "text": "SOFA",
+      "camera": "S02 03 · Mama schmilzt",
+      "meshes": [
+        "S02 DE-CH Caption 246 SOFA outline",
+        "S02 DE-CH Caption 246 SOFA white"
+      ]
+    },
+    {
+      "n": [
+        250,
+        255
+      ],
+      "text": "AU!",
+      "camera": "S02 03 · Mama schmilzt",
+      "meshes": [
+        "S02 DE-CH Caption 250 AU! outline",
+        "S02 DE-CH Caption 250 AU! white"
+      ]
+    }
+  ],
+  "font_source_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+  "scope": "Actual native first S02 data candidate, original approved full7 actor subscope exact, source story camera/acting/prop timing, reused actual room assets, source effects last. Actual data checks and genuine representative review needed before any scene lock. No local render."
+}

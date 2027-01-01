@@ -1,0 +1,67 @@
+[
+  {
+    "scene": "S02",
+    "role": "mom",
+    "output_ordinal": 140,
+    "part_id": "Mom",
+    "expected_world_xyz": [
+      -5.199999809265137,
+      0.800000011920929,
+      2.8499999046325684
+    ],
+    "tolerance": 0.015,
+    "why": "Source Mom right points toward actual cat to left"
+  },
+  {
+    "scene": "S02",
+    "role": "cat",
+    "output_ordinal": 140,
+    "part_id": "CAT03",
+    "expected_world_xyz": [
+      -8.0,
+      0.4000000059604645,
+      0.0
+    ],
+    "tolerance": 0.015,
+    "why": "Actual family cat at source left while Mom points"
+  },
+  {
+    "scene": "S02",
+    "role": "sister",
+    "output_ordinal": 207,
+    "part_id": "SISTER03 · jüngere Schwester",
+    "expected_world_xyz": [
+      -4.800000190734863,
+      1.149999976158142,
+      0.0
+    ],
+    "tolerance": 0.015,
+    "why": "Source sister at rear-right of wrong four-letter localized word"
+  },
+  {
+    "scene": "S02",
+    "role": "cat",
+    "output_ordinal": 207,
+    "part_id": "CAT03",
+    "expected_world_xyz": [
+      -7.21999979019165,
+      1.0499999523162842,
+      0.0
+    ],
+    "tolerance": 0.015,
+    "why": "Actual cat behind localized wrong-letter row"
+  },
+  {
+    "scene": "S02",
+    "role": "mom",
+    "output_ordinal": 244,
+    "part_id": "Mom",
+    "expected_world_xyz": [
+      7.25,
+      2.619999885559082,
+      3.0399999618530273
+    ],
+    "tolerance": 0.015,
+    "why": "Source Mom sits on actual sofa and mint-melt FX unfolds"
+  }
+]
