@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "purpose": "source_clock_540p_scene_review_only_no_v11_stage_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep04-r15-production-s01",
+  "native_sha256": "087cfc59bb28513b86f574e01b9d74e152781abe101b82fb89630bb6acf2ec34",
+  "source_sha256": "a9513999bad24335b1f974724e890994ce5ae5c1c7d3d234d8b86d756f27cef2",
+  "shards": {
+    "00": [
+      0,
+      37
+    ],
+    "01": [
+      38,
+      74
+    ],
+    "02": [
+      75,
+      111
+    ],
+    "03": [
+      112,
+      148
+    ]
+  },
+  "preview_resolution": [
+    540,
+    960
+  ],
+  "preview_fps": "30/1",
+  "temporary_resolution_percentage": 50,
+  "common_anchor_ordinal": 148,
+  "review_only_anchor_rgb_policy": {
+    "prefer_exact": true,
+    "bounded_diagnostic_max_channel": 1,
+    "bounded_diagnostic_max_changed_fraction": 0.001,
+    "not_stock_production": true
+  },
+  "authorization": {
+    "free_standard_only": true,
+    "project_max_parallel": 20,
+    "allocated_preview_shards": 4,
+    "root_approved_after_full_stock": true,
+    "scope": "Exact full current R15 physical/identity/cinematic gate; 540p silent source review only, no V1.1/raw production lock. Source chronological native camera, common n148 exact preferred and bounded only for review."
+  },
+  "current_full_stock_snapshot_sha256": "3b7fb9cb6329868756d7858a2d932a20ccda54fb8a203416924834bcca7495d2",
+  "stock_fixed_sha256": "93fae1b64899409cdd28e3aeb633dc4000eb43c56907bda48b780daec2100e32",
+  "stock_art_sha256": "1aeed37e6c52ce4ccac6cca89fc0e27fdee83971a96afdd90dfd92fa6b20cded",
+  "actual_current_stock_return": {
+    "provider_run": 53166160659,
+    "provider_attempt": 1,
+    "workflow_commit": "4ed23275020034beca00813509ba29fcee93898f",
+    "return_commit": "944a7a09f8eaca6da777e58a6ee9d13dd349a837",
+    "aggregate_job_id": 164640174710,
+    "return_folder": "returned-evidence/53166160659-1",
+    "manifest_sha256": "c8580bc7819f93a567acbc0bec622af84be97d98296a7fbf73eeb74c894099f0",
+    "prepare_result_sha256": "b146e3cdc5d7d83331571ff301eaf858235a02d460d64f66776687d5d9504ad4"
+  },
+  "review_tools": {
+    "review_540_lane.py": "8ad2fd622c60e6e747aa4f61d24a178056df9d8349ce7bb0f2187cb30674d8a0",
+    "review_540_blender.py": "986b65cc58283c9c0da5a45e54697e9cb67be4369344a39bb94785986d3e7715"
+  },
+  "spec_sha256": "3836f7798ac7e25c9e2b9b38db716e027edaaa37c098ed8832ab291d92af3a65",
+  "inventory_sha256": "0d148fff0ab8dd016615a58f527e8b05919335ed180691e7a9f39e47ea930793",
+  "contract_sha256": "2f7c178d0ee89b4560209801c811c8ade95507db85c996344e68fa6a97a79582",
+  "physical_sha256": "6de9fe7b341c5e477b4ea2ec76da446c0c36eda7cb44d0bcff5318b78ae3985b",
+  "source_clock_sha256": "33778eb0eca48dfbd897d9c7a8e7ce6c84688e4c63ba9dac073d184731be35a3",
+  "donor_sha256": "dac42975022ab76ff8edb503ccb5c6825c3c8eac8551ea767d97ea3bbe88f327",
+  "expression_ledger_sha256": "4a178ad955896f8e23cb281857c7c879f90ac562da8c832a2cfa1e7d7638f34c",
+  "native_face_proof_sha256": "1de1ba2110e12dfdc28cff28ca2c92e09b294c195733d2aad5cdcb50d219a7ac",
+  "exact_camera_proof_sha256": "7631b9da94ea4da8cade34b512610232b3cd9effe4ed56a0c967c1689d1cb7da",
+  "current_physics_proof_sha256": "679de33c3eaf266f86b44a098c5f7133ff3439ffbadb6455165936f174c1451c"
+}
