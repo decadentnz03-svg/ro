@@ -1,0 +1,4516 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "ff268065dd00a6262cc4900ccc30e94b67172ba2c3e476036c20740b872c3c6e",
+  "plan_sha256": "dcc8d6a0fe8eb535956189b0dc528d0c5398443b2f135f62e7ecc2fc37608cee",
+  "shard": "03",
+  "source_range": [
+    135,
+    179
+  ],
+  "common_anchor_ordinal": 38,
+  "rendered_ordinals": [
+    38,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+  ],
+  "run_id": 53166482841,
+  "job_id": 164638578480,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "//_runner_only"
+  },
+  "temporary_resolution_percentage": 50,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 38,
+      "source_F": 76,
+      "source_pts": 19456,
+      "time_base": "1/15360",
+      "blender_frame": 39,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3499999940395355,
+        5.199999809265137,
+        3.4000000953674316
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -7.987076600102228e-08
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.05322424512633e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.479198932647705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000038.png",
+      "bytes": 570689,
+      "png_sha256": "08b5aa1952d750adbb91f9804d69a05e7695f5b55267cbd2460a64c7622e25c6"
+    },
+    {
+      "n": 135,
+      "source_F": 270,
+      "source_pts": 69120,
+      "time_base": "1/15360",
+      "blender_frame": 136,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.40700364112854,
+        25.614809036254883,
+        4.395204544067383
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.35048365592956543
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.87656593322754
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000135.png",
+      "bytes": 522673,
+      "png_sha256": "47649bc89fc0161c3cd15a64c4cab90754858b8328ff687feec60a2fad7f7e0e"
+    },
+    {
+      "n": 136,
+      "source_F": 272,
+      "source_pts": 69632,
+      "time_base": "1/15360",
+      "blender_frame": 137,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.405883312225342,
+        25.617326736450195,
+        4.394245147705078
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.28110814094543457
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.88275146484375
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000136.png",
+      "bytes": 520419,
+      "png_sha256": "d038d40cb55fb30dbc014b8de8c8abe018439b8f53434d9eb2fa2ead04dfe5de"
+    },
+    {
+      "n": 137,
+      "source_F": 274,
+      "source_pts": 70144,
+      "time_base": "1/15360",
+      "blender_frame": 138,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.4047629833221436,
+        25.619842529296875,
+        4.393286228179932
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.21128129959106445
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.9006290435791
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000137.png",
+      "bytes": 521482,
+      "png_sha256": "dc1a6ed8c28fae1204aeaba417b1eef0d69d69739c2d93a9492cd05826b9cee7"
+    },
+    {
+      "n": 138,
+      "source_F": 276,
+      "source_pts": 70656,
+      "time_base": "1/15360",
+      "blender_frame": 139,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.4036426544189453,
+        25.622358322143555,
+        4.392326831817627
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.14109349250793457
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.928232192993164
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000138.png",
+      "bytes": 522336,
+      "png_sha256": "f439685e7da5039fc0308a4f63662da3724e8496e6cd1d3b4b10cb3e7608c580"
+    },
+    {
+      "n": 139,
+      "source_F": 278,
+      "source_pts": 71168,
+      "time_base": "1/15360",
+      "blender_frame": 140,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.402522325515747,
+        25.624874114990234,
+        4.3913679122924805
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.07063603401184082
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.962568283081055
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000139.png",
+      "bytes": 524592,
+      "png_sha256": "346b6c35c6d9e46e5248255dda34b206539a24a58e3e7424a4ffff2f54adce99"
+    },
+    {
+      "n": 140,
+      "source_F": 280,
+      "source_pts": 71680,
+      "time_base": "1/15360",
+      "blender_frame": 141,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.401401996612549,
+        25.627391815185547,
+        4.390408515930176
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.999998092651367
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000140.png",
+      "bytes": 527935,
+      "png_sha256": "b2cce27b04187d3589329114a4efe32291e957f7a7b045f810701ae53b3dd7a5"
+    },
+    {
+      "n": 141,
+      "source_F": 282,
+      "source_pts": 72192,
+      "time_base": "1/15360",
+      "blender_frame": 142,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.4002816677093506,
+        25.629907608032227,
+        4.389449596405029
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000141.png",
+      "bytes": 535519,
+      "png_sha256": "a160f08e5a13b021bdde6084274f4c0cec113a81ed18a27f871c22644294e87f"
+    },
+    {
+      "n": 142,
+      "source_F": 284,
+      "source_pts": 72704,
+      "time_base": "1/15360",
+      "blender_frame": 143,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3991613388061523,
+        25.632423400878906,
+        4.388490200042725
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000142.png",
+      "bytes": 535011,
+      "png_sha256": "28ae093a57eb01dc978910a30b68e2fdf920ac8a4d2a7d739cfe367bad276f45"
+    },
+    {
+      "n": 143,
+      "source_F": 286,
+      "source_pts": 73216,
+      "time_base": "1/15360",
+      "blender_frame": 144,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.398041009902954,
+        25.63494110107422,
+        4.387531280517578
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000143.png",
+      "bytes": 533841,
+      "png_sha256": "3b61447ce689b68ff5b774dc1ac85022d263d68bdf7d6b37f77d0cf90ac0ec19"
+    },
+    {
+      "n": 144,
+      "source_F": 288,
+      "source_pts": 73728,
+      "time_base": "1/15360",
+      "blender_frame": 145,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.396920680999756,
+        25.6374568939209,
+        4.386571884155273
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000144.png",
+      "bytes": 531670,
+      "png_sha256": "e2f2f4254ebe88e380060b5d300d46b44016b7a9fe59c7aba86fa3a0b5037d00"
+    },
+    {
+      "n": 145,
+      "source_F": 290,
+      "source_pts": 74240,
+      "time_base": "1/15360",
+      "blender_frame": 146,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3958003520965576,
+        25.639972686767578,
+        4.385612964630127
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000145.png",
+      "bytes": 530834,
+      "png_sha256": "6647348f1dca076d72020226b6faa3f80cb862019ca29f62e71cf5a07531b732"
+    },
+    {
+      "n": 146,
+      "source_F": 292,
+      "source_pts": 74752,
+      "time_base": "1/15360",
+      "blender_frame": 147,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3946800231933594,
+        25.642488479614258,
+        4.384653568267822
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000146.png",
+      "bytes": 536597,
+      "png_sha256": "f3947aac6d36e2be9440795868f7dc5f64af843c5739852a764e08850b034384"
+    },
+    {
+      "n": 147,
+      "source_F": 294,
+      "source_pts": 75264,
+      "time_base": "1/15360",
+      "blender_frame": 148,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.393559694290161,
+        25.64500617980957,
+        4.383694648742676
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000147.png",
+      "bytes": 536384,
+      "png_sha256": "fb3378290d46d18d795d969d6c6ef4bf0209de472470a3d500a902cd37cef7b7"
+    },
+    {
+      "n": 148,
+      "source_F": 296,
+      "source_pts": 75776,
+      "time_base": "1/15360",
+      "blender_frame": 149,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.392439365386963,
+        25.64752197265625,
+        4.382735252380371
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000148.png",
+      "bytes": 536018,
+      "png_sha256": "e4b89c48daa3baaa852f234bd810fcfe0a6a855aff26a3a4de879f58feecf677"
+    },
+    {
+      "n": 149,
+      "source_F": 298,
+      "source_pts": 76288,
+      "time_base": "1/15360",
+      "blender_frame": 150,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3913187980651855,
+        25.65003776550293,
+        4.381776332855225
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000149.png",
+      "bytes": 535799,
+      "png_sha256": "db049d39b6a4696f33b6009bfef4b6fc120f8540b9a94be60d107b9f7b4a9e75"
+    },
+    {
+      "n": 150,
+      "source_F": 300,
+      "source_pts": 76800,
+      "time_base": "1/15360",
+      "blender_frame": 151,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3901984691619873,
+        25.652555465698242,
+        4.380817413330078
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3499999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000150.png",
+      "bytes": 536385,
+      "png_sha256": "7d66d16e48c06c21d5b39ebd45ea3e0832f45ece7e02df6e1028a2255425fd09"
+    },
+    {
+      "n": 151,
+      "source_F": 302,
+      "source_pts": 77312,
+      "time_base": "1/15360",
+      "blender_frame": 152,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.389078140258789,
+        25.655071258544922,
+        4.379858016967773
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.321645498275757
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000151.png",
+      "bytes": 532814,
+      "png_sha256": "dae41ef2c2fb03d3f2ec9af3df31da2dbc7167d058834cedbe7c1a79e0cbe56d"
+    },
+    {
+      "n": 152,
+      "source_F": 304,
+      "source_pts": 77824,
+      "time_base": "1/15360",
+      "blender_frame": 153,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.387957811355591,
+        25.6575870513916,
+        4.378899097442627
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000152.png",
+      "bytes": 533105,
+      "png_sha256": "832891c615fa3f61c558cba39912114586da12f3b35862b436ffcd117a15bd88"
+    },
+    {
+      "n": 153,
+      "source_F": 306,
+      "source_pts": 78336,
+      "time_base": "1/15360",
+      "blender_frame": 154,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3868374824523926,
+        25.66010284423828,
+        4.377939701080322
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000153.png",
+      "bytes": 533119,
+      "png_sha256": "af578c0f1531e1a9b1961067d25337234194917311d73462425de33bbe423bdb"
+    },
+    {
+      "n": 154,
+      "source_F": 308,
+      "source_pts": 78848,
+      "time_base": "1/15360",
+      "blender_frame": 155,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3857171535491943,
+        25.662620544433594,
+        4.376980781555176
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000154.png",
+      "bytes": 533890,
+      "png_sha256": "5db641332531025245092dc67873bc3f93b0af3d4f677200c212ab17b4f6fa61"
+    },
+    {
+      "n": 155,
+      "source_F": 310,
+      "source_pts": 79360,
+      "time_base": "1/15360",
+      "blender_frame": 156,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.384596824645996,
+        25.665136337280273,
+        4.376021385192871
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000155.png",
+      "bytes": 533297,
+      "png_sha256": "1c0f99ae6511c488dff5d4c8083d844c5d46f9aa44f00f8026e5b744650f362a"
+    },
+    {
+      "n": 156,
+      "source_F": 312,
+      "source_pts": 79872,
+      "time_base": "1/15360",
+      "blender_frame": 157,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.383476495742798,
+        25.667652130126953,
+        4.375062465667725
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000156.png",
+      "bytes": 533536,
+      "png_sha256": "3f5d0283e4a8fdad30e943cf8633ffc765c67cb65fd060479850402b9fd36cb9"
+    },
+    {
+      "n": 157,
+      "source_F": 314,
+      "source_pts": 80384,
+      "time_base": "1/15360",
+      "blender_frame": 158,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3823561668395996,
+        25.670169830322266,
+        4.37410306930542
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000157.png",
+      "bytes": 535359,
+      "png_sha256": "5a96ee0e256390ac529146b8342114c4a1cabbbad60e47d3db3ba6634ac2854e"
+    },
+    {
+      "n": 158,
+      "source_F": 316,
+      "source_pts": 80896,
+      "time_base": "1/15360",
+      "blender_frame": 159,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3812358379364014,
+        25.672685623168945,
+        4.373144149780273
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000158.png",
+      "bytes": 536085,
+      "png_sha256": "e41c3807a0e16ad94cb9d02536a8052bf11014a3cf7ae440146cb75a2f72bc8f"
+    },
+    {
+      "n": 159,
+      "source_F": 318,
+      "source_pts": 81408,
+      "time_base": "1/15360",
+      "blender_frame": 160,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.380115509033203,
+        25.675201416015625,
+        4.372184753417969
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000159.png",
+      "bytes": 535560,
+      "png_sha256": "47aafc524ab9df593dca8b83f95c0947c3638e0fce729febb70a167844b9d55d"
+    },
+    {
+      "n": 160,
+      "source_F": 320,
+      "source_pts": 81920,
+      "time_base": "1/15360",
+      "blender_frame": 161,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.378995180130005,
+        25.677717208862305,
+        4.371225833892822
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000160.png",
+      "bytes": 535777,
+      "png_sha256": "f493372d3eaaec365d763e0cc478c161b636d0c240cfa64d19ed92e5ba2b7860"
+    },
+    {
+      "n": 161,
+      "source_F": 322,
+      "source_pts": 82432,
+      "time_base": "1/15360",
+      "blender_frame": 162,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3778748512268066,
+        25.680234909057617,
+        4.370266437530518
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000161.png",
+      "bytes": 535259,
+      "png_sha256": "44a4510736796ec1fb15e12e3f5a5354f3f76d1d148fbb2f645e9ba079cbb65b"
+    },
+    {
+      "n": 162,
+      "source_F": 324,
+      "source_pts": 82944,
+      "time_base": "1/15360",
+      "blender_frame": 163,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3767545223236084,
+        25.682750701904297,
+        4.369307518005371
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000162.png",
+      "bytes": 533969,
+      "png_sha256": "7bdb52d6248de6c3a18110feaa3104046453b23a7386b5f07070e28d4c79aa30"
+    },
+    {
+      "n": 163,
+      "source_F": 326,
+      "source_pts": 83456,
+      "time_base": "1/15360",
+      "blender_frame": 164,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.37563419342041,
+        25.685266494750977,
+        4.368348121643066
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000163.png",
+      "bytes": 533150,
+      "png_sha256": "92f52678bb7bd43e9cb308773979b779c885c1492687971218319ce1b566be32"
+    },
+    {
+      "n": 164,
+      "source_F": 328,
+      "source_pts": 83968,
+      "time_base": "1/15360",
+      "blender_frame": 165,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.374513864517212,
+        25.687782287597656,
+        4.36738920211792
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000164.png",
+      "bytes": 533717,
+      "png_sha256": "27170b970dd4604dbb769bbf789f074fa04b6a5d725223b6bfac0a54c0cf33e5"
+    },
+    {
+      "n": 165,
+      "source_F": 330,
+      "source_pts": 84480,
+      "time_base": "1/15360",
+      "blender_frame": 166,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3733935356140137,
+        25.69029998779297,
+        4.366429805755615
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000165.png",
+      "bytes": 533620,
+      "png_sha256": "0bda567a2552fdfffec62b782f5a1580d87747a45962e261331dc75f0e4c15a9"
+    },
+    {
+      "n": 166,
+      "source_F": 332,
+      "source_pts": 84992,
+      "time_base": "1/15360",
+      "blender_frame": 167,
+      "camera": "S01 / Der Heimweg",
+      "position": [
+        2.3722732067108154,
+        25.69281578063965,
+        4.365470886230469
+      ],
+      "forward": [
+        -0.3841153681278229,
+        0.8627367615699768,
+        -0.32884740829467773
+      ],
+      "up": [
+        -0.13375431299209595,
+        0.3004170358181,
+        0.9443830847740173
+      ],
+      "lens": 36.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "TCH-PRINCIPAL"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "TCH-PRINCIPAL": 24
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.299999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 1.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000166.png",
+      "bytes": 533665,
+      "png_sha256": "8526bfd751528e62726a2050fd99b901eebb4814710501bbb4edd5c3ae47dce9"
+    },
+    {
+      "n": 167,
+      "source_F": 334,
+      "source_pts": 85504,
+      "time_base": "1/15360",
+      "blender_frame": 168,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.54697585105896,
+        25.68857192993164,
+        4.400000095367432
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.04142951965332031
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3633809089660645
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000167.png",
+      "bytes": 546228,
+      "png_sha256": "d94f115ed1482b9f0a5da6466b0fad869ed17317a90f7eb35db262ae8d817ec1"
+    },
+    {
+      "n": 168,
+      "source_F": 336,
+      "source_pts": 86016,
+      "time_base": "1/15360",
+      "blender_frame": 169,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.5446481704711914,
+        25.692949295043945,
+        4.398273468017578
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.10323596000671387
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.032752990722656
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.375746488571167
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000168.png",
+      "bytes": 546948,
+      "png_sha256": "8863b1026048ad83811e7f886e69aacde85ffe355b9f2cc9b41014312ef7fa84"
+    },
+    {
+      "n": 169,
+      "source_F": 338,
+      "source_pts": 86528,
+      "time_base": "1/15360",
+      "blender_frame": 170,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.542320489883423,
+        25.69732666015625,
+        4.396547317504883
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.1648862361907959
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.062795639038086
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3832690715789795
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000169.png",
+      "bytes": 547701,
+      "png_sha256": "3104be991334a3825735f5b10dfcfcc70b60c8b1d1a380feb0467cf76998a689"
+    },
+    {
+      "n": 170,
+      "source_F": 340,
+      "source_pts": 87040,
+      "time_base": "1/15360",
+      "blender_frame": 171,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.5399928092956543,
+        25.701704025268555,
+        4.394820690155029
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.22630047798156738
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.08694839477539
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.385148763656616
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000170.png",
+      "bytes": 549307,
+      "png_sha256": "50e831ab03a5d3504a0a1e2c4918e1e4f4b3549fcfe4e9cd0295021dec9b7f27"
+    },
+    {
+      "n": 171,
+      "source_F": 342,
+      "source_pts": 87552,
+      "time_base": "1/15360",
+      "blender_frame": 172,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.537665367126465,
+        25.706083297729492,
+        4.393094062805176
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.28739893436431885
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.102590560913086
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3810532093048096
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000171.png",
+      "bytes": 548936,
+      "png_sha256": "adfc3419a4f3e9af15bff06804bf4f5dcf8db024e784f19a6edf55ab870398a1"
+    },
+    {
+      "n": 172,
+      "source_F": 344,
+      "source_pts": 88064,
+      "time_base": "1/15360",
+      "blender_frame": 173,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.5353376865386963,
+        25.710460662841797,
+        4.3913679122924805
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.3481026887893677
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.108003616333008
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.370915412902832
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000172.png",
+      "bytes": 549148,
+      "png_sha256": "4ae452c44b576494eb33b72143e314f3bd0944dfe9ee0057a3023f0fe0f89b81"
+    },
+    {
+      "n": 173,
+      "source_F": 346,
+      "source_pts": 88576,
+      "time_base": "1/15360",
+      "blender_frame": 174,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.5330100059509277,
+        25.7148380279541,
+        4.389641284942627
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.40880632400512695
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.102590560913086
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3810532093048096
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000173.png",
+      "bytes": 549743,
+      "png_sha256": "9f71f35680497970ea27ff6d78d8c36ac464576299c6e7ee2a99693d3b82e52a"
+    },
+    {
+      "n": 174,
+      "source_F": 348,
+      "source_pts": 89088,
+      "time_base": "1/15360",
+      "blender_frame": 175,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.530682325363159,
+        25.719215393066406,
+        4.387914657592773
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.46990489959716797
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.08694839477539
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.385148763656616
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000174.png",
+      "bytes": 550094,
+      "png_sha256": "3c6d840b31c7c88469397af86a1cacd48bd33c4f0338a87c5744992e3da5a1b6"
+    },
+    {
+      "n": 175,
+      "source_F": 350,
+      "source_pts": 89600,
+      "time_base": "1/15360",
+      "blender_frame": 176,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.5283546447753906,
+        25.72359275817871,
+        4.386188507080078
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.5313191413879395
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.062795639038086
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3832690715789795
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000175.png",
+      "bytes": 550363,
+      "png_sha256": "f9ced650c41d83355a4dc5e19f865311c09d6ec094089cff7f6fdabc0993a7c2"
+    },
+    {
+      "n": 176,
+      "source_F": 352,
+      "source_pts": 90112,
+      "time_base": "1/15360",
+      "blender_frame": 177,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.526026964187622,
+        25.727970123291016,
+        4.384461879730225
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.5929694175720215
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.032752990722656
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.375746488571167
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000176.png",
+      "bytes": 550078,
+      "png_sha256": "9d975be0da9f93c7d684211a185d906146d6009c428f36008f17d0ba385bae1f"
+    },
+    {
+      "n": 177,
+      "source_F": 354,
+      "source_pts": 90624,
+      "time_base": "1/15360",
+      "blender_frame": 178,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.5236992835998535,
+        25.732349395751953,
+        4.382735252380371
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.654775857925415
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3633809089660645
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000177.png",
+      "bytes": 550773,
+      "png_sha256": "57f3bc009f24d0dddb5e23dd047c5ae1d21210059a78919d294a516ffe468c65"
+    },
+    {
+      "n": 178,
+      "source_F": 356,
+      "source_pts": 91136,
+      "time_base": "1/15360",
+      "blender_frame": 179,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.521371841430664,
+        25.736726760864258,
+        4.381009101867676
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.7165824174880981
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.967247009277344
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.375746488571167
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000178.png",
+      "bytes": 552132,
+      "png_sha256": "eea45421dd038fb0adba9a10845e280b2a6c7dbfa188519805735cd8ba071b63"
+    },
+    {
+      "n": 179,
+      "source_F": 358,
+      "source_pts": 91648,
+      "time_base": "1/15360",
+      "blender_frame": 180,
+      "camera": "S01 / Zurück bei Oma",
+      "position": [
+        -2.5190441608428955,
+        25.741104125976562,
+        4.379282474517822
+      ],
+      "forward": [
+        0.4433608949184418,
+        0.8338407278060913,
+        -0.3288475573062897
+      ],
+      "up": [
+        0.1543845534324646,
+        0.2903551161289215,
+        0.9443830251693726
+      ],
+      "lens": 44.0,
+      "visible_roles": [
+        "FR01.Grandma"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.7782326936721802
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          29.937204360961914
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3832690715789795
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000179.png",
+      "bytes": 552600,
+      "png_sha256": "d6620913bd6d2e6bf64570c9a97eb4d51e9aac76a64c0f145bac9f9fb7e3f603"
+    }
+  ]
+}
