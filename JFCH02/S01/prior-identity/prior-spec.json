@@ -1,0 +1,59 @@
+{
+  "episode": "JFCH02",
+  "scene": "sky01",
+  "workflow": "stylized_stages",
+  "stage": "V1.1",
+  "audience_locale": "de-CH",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "engine": "CYCLES",
+  "source_clock": "source-clock.json",
+  "native_blend": "native.blend",
+  "inventory": "inventory.json",
+  "output_ordinals": [
+    0,
+    169
+  ],
+  "blender_first_frame": 1,
+  "scene_cue_sheet": {
+    "path": "sky01-cues.de-CH.json",
+    "sha256": "32afa9d7e8e246a45caef75f9233971f251b12adeb9e7fa2a01de3b35588bcae"
+  },
+  "style_contract": "episode-contract.json",
+  "story_lock": "locked-story-draft.json",
+  "cinematic_plan": "sky01-cinematic-draft.json",
+  "asset_ledger": "scene-assets.json",
+  "dependencies": [
+    "C07M-source-character-authoring.json",
+    "C07M2-genuine-Misc-donor-evidence.json",
+    "EP02_STORY_AND_QA.md",
+    "actual-active-vs-full13-donor.json",
+    "actual-six-focus-data-proof.json",
+    "canonical-donor-evidence.json",
+    "character-review-plan.json",
+    "episode-contract.json",
+    "future-four-body-proof.json",
+    "inventory.json",
+    "locked-story-draft.json",
+    "physical.pending.json",
+    "prior-active-R6-body-proof.json",
+    "redhead-outfit-witness.json",
+    "scene-assets.json",
+    "sky01-cinematic-draft.json",
+    "sky01-cues.de-CH.json",
+    "source-camera-evidence.json",
+    "source-roles-evidence.json",
+    "sprechertext.de-CH.txt",
+    "upstream-13-donors.json"
+  ],
+  "schema": 1,
+  "attempt": "C07M2-six-authored-character-only",
+  "backend": "github-actions-ubuntu-cpu-cycles",
+  "execution_policy": "github_actions_only",
+  "native_cast_policy": "source_locked_scene_roster_v1",
+  "native_evidence": "native-actual.json",
+  "donor_snapshot": "upstream-13-donors.json",
+  "physical_review": "physical.pending.json"
+}
