@@ -1,0 +1,146 @@
+{
+  "input_native_sha256": "60d682724d5606180d092f8d4f50983c202785dbe57957476b849bf7e7cb2818",
+  "output_native_sha256": "3642ee71adcc27f6c804594eb8b3a3186ab4f03439a92b8dd45eb4086cd41888",
+  "source_scope": "Actual n100 visual shows Mom hands too high and Sister arm away from cheek. Lower Mom clasp, asymmetric Sister cheek-reaching pose and upper-body source tilt; only n82-114 same source shot and existing native joints/animation. Approved root/legs, body mesh, rest, face, hair, clothes untouched. Exact whole-shot support/contacts retest before stock.",
+  "sister_torso_rotation": [
+    0.035,
+    -0.145,
+    -0.075
+  ],
+  "mom": {
+    "role": "Mom",
+    "targets_local": [
+      [
+        -0.4300000071525574,
+        -1.3799999952316284,
+        0.15000000596046448
+      ],
+      [
+        0.4300000071525574,
+        -1.3799999952316284,
+        0.15000000596046448
+      ]
+    ],
+    "best": [
+      0.15815152132518803,
+      {
+        "score": 0.06835419728901991,
+        "quat": [
+          0.716155469417572,
+          -0.5837175846099854,
+          -0.15991057455539703,
+          0.3475971817970276
+        ],
+        "tip": [
+          -0.40134668350219727,
+          -1.429620385169983,
+          0.1872706413269043
+        ],
+        "shoulder_overlap": 25,
+        "prox_depth": 0,
+        "min_joint_z": null,
+        "head_overlap": 0,
+        "head_depth": 0
+      },
+      {
+        "score": 0.08780526802960242,
+        "quat": [
+          0.6873735189437866,
+          -0.5337405204772949,
+          0.4755481481552124,
+          0.12842360138893127
+        ],
+        "tip": [
+          0.4823582172393799,
+          -1.4493966102600098,
+          0.1376512050628662
+        ],
+        "shoulder_overlap": 26,
+        "prox_depth": 0,
+        "min_joint_z": null,
+        "head_overlap": 0,
+        "head_depth": 0
+      },
+      0.0009054800029844046
+    ],
+    "valid_pairs": 175,
+    "names": [
+      [
+        "Mom Left Arm",
+        "Mom | Left Arm"
+      ],
+      [
+        "Mom Right Arm",
+        "Mom | Right Arm"
+      ]
+    ]
+  },
+  "sister": {
+    "role": "Sister",
+    "targets_local": [
+      [
+        -0.3199999928474426,
+        -0.8199999928474426,
+        2.0799999237060547
+      ],
+      [
+        0.4099999964237213,
+        -0.7200000286102295,
+        2.3399999141693115
+      ]
+    ],
+    "best": [
+      0.7629763272984338,
+      {
+        "score": 0.40541949253432547,
+        "quat": [
+          0.5948177576065063,
+          -0.6286227107048035,
+          -0.4429507851600647,
+          -0.23413608968257904
+        ],
+        "tip": [
+          -0.5715844631195068,
+          -0.8109828233718872,
+          1.7622123956680298
+        ],
+        "shoulder_overlap": 22,
+        "prox_depth": 0.09235484153032303,
+        "min_joint_z": 0.000999990850687027,
+        "head_overlap": 0,
+        "head_depth": 0
+      },
+      {
+        "score": 0.35755683476410827,
+        "quat": [
+          0.5325552821159363,
+          -0.7389050126075745,
+          0.35561248660087585,
+          0.2096279263496399
+        ],
+        "tip": [
+          0.3366515636444092,
+          -0.8675934076309204,
+          2.0368261337280273
+        ],
+        "shoulder_overlap": 18,
+        "prox_depth": 0.14495965838432312,
+        "min_joint_z": 0.000999949872493744,
+        "head_overlap": 0,
+        "head_depth": 0
+      },
+      0.3314012289047241
+    ],
+    "valid_pairs": 575,
+    "names": [
+      [
+        "Sister shoulder -1",
+        "Sister · black sleeve"
+      ],
+      [
+        "Sister shoulder 1",
+        "Sister · black sleeve.001"
+      ]
+    ]
+  }
+}

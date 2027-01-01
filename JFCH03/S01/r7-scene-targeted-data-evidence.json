@@ -1,0 +1,52 @@
+{
+  "current_native_sha256": "c1c5b0f783e20da9a0472ed48ede4496692a8f66ea5ecb23f4bf602ea5db3cc3",
+  "previous_r6_native_sha256": "60d682724d5606180d092f8d4f50983c202785dbe57957476b849bf7e7cb2818",
+  "previous_r6_actual_provider_snapshot_sha256": "5394fabdaddd668403c58d748c8ceca50336f1e7d871aa276fa68ad1b435e92c",
+  "previous_actual_review_frame": 100,
+  "previous_actual_source_frame": 200,
+  "previous_actual_run": 53143952766,
+  "previous_actual_png_sha256": "de8ff71cb5e3a6588251441aff98662fccaabbe49ce2a2d26380d27069d20e39",
+  "actual_current_active_stock_one_frame_sha256": "309d8f5b442efa74a8991211e8e6e2deee2c227dd7d48f668c77d0a31960d433",
+  "neutral_donor_snapshot_sha256": "04f0770e0ce726874a238a430490495b069bc14c288fdcc2c45140c5308326dd",
+  "active_all5_by6_identity_digests_exact_previous_approved": true,
+  "actual_fix_scope": "Original same S01 targeted only. Source n82–114 Sister body action tilt at torso joint, actual shoulder pose asymmetrical using exact source n100 screen silhouette, Mom lower near-touch clasp (no head intersection) and source position x3.17 instead of 2.62 within same hard cut; current source angled camera fit actual door/curtain/rug plus role bounds (same source cuts and unaffected camera/actor/prop). Scene environment: native original material warm wood grain/door saturation, warm stylized lighting/display and curtain/rail art. Exact approved R5/R6 body/rig/skin/hair/face/wardrobe and source clock/art role identity unchanged; no additional character look or FX, no source raw pixels or later scene. Current actual previous PNG rejected producer scene graphic, not changing accepted character appearance.",
+  "proofs": [
+    {
+      "path": "pose-source-proof.json",
+      "sha256": "a59b468680978b464b3b75cff1b636fa53cba6659e1198d471023c82297409b2"
+    },
+    {
+      "path": "scene-source-r7-proof.json",
+      "sha256": "fdd7aa24629059f91ed5eab8329d8d713747e7c968f9364e5d5c1047b7521ff3"
+    },
+    {
+      "path": "mom-source-placement-proof.json",
+      "sha256": "b9dd9fa3dea508b989dabc6cd16bbe2c2158343948aa6c77268d2e29007b4808"
+    },
+    {
+      "path": "sister-arm-projected-proof.json",
+      "sha256": "611450871ad71d11a95eeff2e5dab03f518f35289445e30ee91af488b1cfc234"
+    },
+    {
+      "path": "physical-preflight-r7-final.json",
+      "sha256": "fcb4eff3b58262d434bb72b0f3f7523d198e5e4ab87aa2bdd123201d41aabac4"
+    },
+    {
+      "path": "r7-actual-scene-delta-proof.json",
+      "sha256": "aa9de17a110831d14af7a1cbf71c665cf9ed70d90321c45f1bcf168eae3ac589"
+    },
+    {
+      "path": "r6-actual-n100-self-review.json",
+      "sha256": "f2c8b29348e29ebb1f65166a1d02eda518b9c4ca2beb57c638011358cc3953ef"
+    }
+  ],
+  "authoring_code_sha256": {
+    "pose-source-n100.py": "b13cb35f70f3e2f8e5feac010467d38d5c933cbf2ab2d2d08eeefb9b10847e18",
+    "scene-source-camera-light-r7.py": "fdce258fbdb0c7a28f1854834762f8f87cbfcbf67fbf0292cafc17ec3306e988",
+    "source-mom-placement-r7.py": "738205bef0eb464eee90c146c0951b94a9533f2d212e154f4ac132a1c09a1199",
+    "sister-arm-projected-r7.py": "7dd809794afebddf1c387da5151482924f792578ca3a4db4892c0a1d422bf834",
+    "physical-preflight-r7-final.py": "fb9d0d4b61af1f34d80a21aaa76f3399e5c166d4a520249c307f32cb3d8f4b0b",
+    "targeted-scope-proof.py": "2643941d5b25d1ac40eee1490d2497a18051360434778db8891a85307b4988cf"
+  },
+  "status": "Producer data checks current; actual fresh GHA full140 nonrender stock required, then source-same-time ONE actual scene representative n100 only if independent QA and Root admission. No full scene render or stage lock."
+}

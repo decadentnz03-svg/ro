@@ -479,6 +479,19 @@
       ],
       "tolerance": 0.015,
       "why": "Source lead right foreground with worried face/palm gesture."
+    },
+    {
+      "scene": "S01",
+      "role": "mom",
+      "output_ordinal": 100,
+      "part_id": "Mom",
+      "expected_world_xyz": [
+        3.1700000762939453,
+        2.450000047683716,
+        2.8499999046325684
+      ],
+      "tolerance": 0.015,
+      "why": "Actual source F200 Mom screen right and behind Sister, exact same native declared source role; current angled camera and fixed ground/revised x give source layout."
     }
   ],
   "project": {

@@ -1,0 +1,77 @@
+{
+  "previous_r7_native_sha256": "4cd248a8a36863a7b68ed09085b272204b7ae7d6ae5ab756111b48ed62efa934",
+  "native_sha256": "c1c5b0f783e20da9a0472ed48ede4496692a8f66ea5ecb23f4bf602ea5db3cc3",
+  "source_scope": "Exact original source F200 same scene under new angled camera: manual black sleeve projected silhouettes, actual native geometry with no head/cross-arm intrusion, only existing shoulder rotation keys n82..114. Upper torso tilt and approval design unchanged.",
+  "manual_source_bbox_targets_topdown": [
+    [
+      0.105,
+      0.531,
+      0.365,
+      0.713
+    ],
+    [
+      0.365,
+      0.584,
+      0.616,
+      0.735
+    ]
+  ],
+  "previous_actual_bboxes": [
+    [
+      0.1349436342716217,
+      0.6304799914360046,
+      0.39322587847709656,
+      0.732203483581543
+    ],
+    [
+      0.4410078227519989,
+      0.5717161595821381,
+      0.6653047800064087,
+      0.6842884421348572
+    ]
+  ],
+  "chosen_actual_pair": [
+    0.02949703190742482,
+    {
+      "score": 0.016613497351393423,
+      "quat": [
+        0.281942754983902,
+        -0.9410871863365173,
+        -0.10554111003875732,
+        -0.1540260761976242
+      ],
+      "actual_bbox_topdown": [
+        0.06460212171077728,
+        0.5561996400356293,
+        0.30122968554496765,
+        0.7222103178501129
+      ],
+      "seam_depth": 0.1563490778207779,
+      "min_joint_z": 0.0010000169277191162,
+      "torso_pair_count": 18,
+      "head_pair_count": 0,
+      "head_depth": 0
+    },
+    {
+      "score": 0.012883534556031397,
+      "quat": [
+        0.648737907409668,
+        -0.6300780773162842,
+        0.39332008361816406,
+        0.16564999520778656
+      ],
+      "actual_bbox_topdown": [
+        0.43632474541664124,
+        0.5880975425243378,
+        0.627280592918396,
+        0.7156953513622284
+      ],
+      "seam_depth": 0.14831630885601044,
+      "min_joint_z": 0.0010000355541706085,
+      "torso_pair_count": 20,
+      "head_pair_count": 0,
+      "head_depth": 0
+    }
+  ],
+  "valid_pairs": 1296
+}

@@ -14,7 +14,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
+        "sha256": "bc034fafca7dde23c745fe6a6b1e6215f38fceb37e6f84ce0a79a8828e04432b"
       },
       "camera_intent": "Opening source roles and supported sister; meaningful character-relative frame",
       "location_id": "family-livingroom",
@@ -45,7 +45,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
+        "sha256": "bc034fafca7dde23c745fe6a6b1e6215f38fceb37e6f84ce0a79a8828e04432b"
       },
       "camera_intent": "Dog and source wrong KUH label, continuous pan starts n56",
       "location_id": "family-livingroom",
@@ -76,7 +76,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
+        "sha256": "bc034fafca7dde23c745fe6a6b1e6215f38fceb37e6f84ce0a79a8828e04432b"
       },
       "camera_intent": "Continuous pan, overlap dog→Dad, MAMA visible sequentially; actual Dad gesture",
       "location_id": "family-livingroom",
@@ -107,18 +107,18 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
+        "sha256": "bc034fafca7dde23c745fe6a6b1e6215f38fceb37e6f84ce0a79a8828e04432b"
       },
-      "camera_intent": "Sister foreground left and Mom behind right, matching expressive acting",
+      "camera_intent": "Sister foreground tilted toward left cheek and Mom rear right with hands lower, source angled room depth/visual layout.",
       "location_id": "family-livingroom",
       "reason": "reaction",
       "reason_detail": "Sister foreground left and Mom behind right, matching expressive acting; verified exact source visual sequence.",
-      "depth_reason": "Same actual closed source-motivated interior, layered original letter toys/actors/room architecture, source rug and native floor; actual midshot stock first-hit depth >=1 required.",
+      "depth_reason": "Native source original warm wood floor, saturated door/mint window and source curtain rails/blue right rug under actual angled camera. Preserve distinct first-hit physical art context minimum1, no source plate.",
       "transition": "cut",
       "continuous_path_limits": {
-        "max_step_world": 0.0489,
-        "max_turn_degrees": 0.1497,
-        "basis": "Exact source-based R6 actual continuous path, per-segment native step 0.038906 BU/turn 0.119710 degrees; source mild pushes/track and actual continuous dog–Dad rightward pan n56..66. No cut or lowered art depth gate."
+        "max_step_world": 0.1,
+        "max_turn_degrees": 0.78,
+        "basis": "Current source angled camera 82–114 with actual source 3 role/door/curtain/rug anchors after R6 real representative visual mismatch. Actual native source step0.0895141 BU and turn 0.7187293deg; smooth same camera with actual minor source zoom/pan, no unplanned cut, min depth1 unchanged."
       },
       "motion_expected": true,
       "depth_context": "interior",
@@ -138,7 +138,7 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
+        "sha256": "bc034fafca7dde23c745fe6a6b1e6215f38fceb37e6f84ce0a79a8828e04432b"
       },
       "camera_intent": "Mom left/Dad centre rear/Jax right, source no-say-no reaction",
       "location_id": "family-livingroom",
