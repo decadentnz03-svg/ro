@@ -1,19 +1,19 @@
-name: JFCH02 NEUTRAL_DONORS four existing neutral donor character reviews only
+name: JFCH02 NEUTRAL_DONORS same-hash supplemental actor angles only
 on:
   push:
-    branches: ["jax-family/de-ch-20270101/ep02-neutral-donors"]
-    paths: [".github/workflows/ep02-neutral-donors-review.yml", "JFCH02/NEUTRAL_DONORS/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+    branches: ["jax-family/de-ch-20270101/ep02-angles-family"]
+    paths: [".github/workflows/ep02-angles-family.yml", "JFCH02/NEUTRAL_DONORS/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
 permissions:
   contents: write
   actions: read
 jobs:
   character-review-only:
-    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-neutral-donors'
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-angles-family'
     runs-on: ubuntu-22.04
     timeout-minutes: 45
     env:
       JOB_DIR: "JFCH02/NEUTRAL_DONORS"
-      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep02-neutral-donors"
+      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep02-angles-family"
       EXPECTED_REPO: "decadentnz03-svg/ro"
       BLENDER_VERSION: "4.3.2"
       PYTHONUNBUFFERED: "1"
@@ -43,7 +43,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg xvfb mesa-utils libgl1-mesa-dri
           python -m pip install --disable-pip-version-check Pillow==11.0.0
-      - name: Actual provider runtime and exact source-native identity review admission
+      - name: Actual provider runtime and verified prior exact immutable identity reuse admission
         shell: bash
         env:
           GH_REVIEW_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -75,16 +75,8 @@ jobs:
           runtime={'scope':'Actual current GH standard public character review-only; no inference of completed job or stock scene/V1.1 approval.','provider':'github_actions','repository':repo['full_name'],'branch':plan['branch'],'commit':os.environ['GITHUB_SHA'],'run_id':j[0]['run_id'],'attempt':j[0]['run_attempt'],'job_id':j[0]['id'],'job_key':os.environ['GITHUB_JOB'],'runner':j[0]['runner_name'],'runner_environment':os.environ['RUNNER_ENVIRONMENT'],'runner_labels':j[0]['labels'],'character_manifest_sha256':sha(P/'CHARACTER_REVIEW_SHA256SUMS'),'blender_binary_sha256':sha(pathlib.Path(shutil.which('blender'))),'blender_version':subprocess.check_output(['blender','--version'],text=True).splitlines()[0],'os':platform.platform(),'glx':subprocess.check_output(['xvfb-run','-a','glxinfo','-B'],text=True)}
           assert runtime['blender_version'].startswith('Blender 4.3.2')
           (out/'actual-runtime.json').write_text(json.dumps(runtime,indent=2)+'\n')
-          work=pathlib.Path(os.environ['RUNNER_TEMP'])/'jfch-character-identity';work.mkdir()
-          for f in (spec['native_blend'],spec['source_clock'],spec['inventory'],*plan['review_live_external_dependencies']):
-              if f in plan['review_live_external_dependencies']:assert f in spec['dependencies']
-              q=pathlib.Path(f);assert not q.is_absolute() and '..' not in q.parts
-              (work/q).parent.mkdir(parents=True,exist_ok=True);shutil.copy2(P/q,work/q)
-          one=spec.copy();one['attempt']='character-review-identity';one['output_ordinals']=[spec['output_ordinals'][0],spec['output_ordinals'][0]]
-          (work/'spec.json').write_text(json.dumps(one,indent=2)+'\n')
           PY
-          python production-v1-system/v1.py style-collect "$RUNNER_TEMP/jfch-character-identity" "$out/actual-one-frame-stock.json" --threads 2 > "$out/actual-one-frame-stock-receipt.json"
-          python production-v1-system/character_review_admission.py "$JOB_DIR" "$out/actual-one-frame-stock.json" "$out/character-review-admission.json"
+          python production-v1-system/character_review_admission.py "$JOB_DIR" "$out/character-review-admission.json"
       - name: Actual individual native character review PNGs only
         shell: bash
         run: |
@@ -129,7 +121,7 @@ jobs:
           python - "$out" "$JOB_DIR" <<'PY'
           import pathlib,json,sys
           out=pathlib.Path(sys.argv[1]);plan=json.loads(pathlib.Path(sys.argv[2],'character-review-plan.json').read_text())
-          fixed={'provider-repository-readback.json','provider-current-job-readback.json','actual-runtime.json','actual-one-frame-stock.json','actual-one-frame-stock-receipt.json','character-review-admission.json','actual-blender-character.log','actual-character-review-render-receipt.json'}
+          fixed={'provider-repository-readback.json','provider-current-job-readback.json','actual-runtime.json','prior-identity-reuse-receipt.json','character-review-admission.json','actual-blender-character.log','actual-character-review-render-receipt.json'}
           fixed|={'png/'+r['id']+'.png' for r in plan['portraits']+plan['positions']}
           actual={p.relative_to(out).as_posix() for p in out.rglob('*') if p.is_file()}
           assert actual==fixed and all(not p.is_symlink() for p in out.rglob('*'))
@@ -139,7 +131,7 @@ jobs:
           while IFS= read -r file; do
             case "$file" in "$out/"*) ;; *) exit 2;; esac
           done < <(git diff --cached --name-only)
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH02 NEUTRAL_DONORS review-only character and role-position PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH02 NEUTRAL_DONORS supplemental angle-only PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
           export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
           cat > "$GIT_ASKPASS" <<'ASKPASS'
           #!/bin/sh
