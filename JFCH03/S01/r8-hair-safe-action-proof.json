@@ -1,0 +1,71 @@
+{
+  "previous_native_sha256": "c400fdaec7d4d161fd3198a3167595eabb933e51a0403631b5e1d1cef37a60f5",
+  "native_sha256": "46a31c10918dcc29438e1d39835065f54baa16dbb8ab487d6baa98b2e47bc14a",
+  "scope": "Owner requested exact standard R6, black #09 hair, newest monochrome outfit. Source n100 data check found sleeve vs exact bob geometry triangle crossings before render. Current same source affection shot n82–114 only shoulder pose retargeted, preserve exact unchanged hair/body/head/wardrobe/rig/scale/camera and other roles. Actual candidate source projected cheek target, current zero head or hair/cross-arm triangles; shoulder seam attached. No current render.",
+  "target_face_bbox": [
+    0.30322787165641785,
+    0.5087149441242218,
+    0.4706057012081146,
+    0.6091518402099609
+  ],
+  "manual_source_relative_arm_target_bboxes": [
+    [
+      0.21451762199401855,
+      0.519763002693653,
+      0.40030701279640196,
+      0.759151840209961
+    ],
+    [
+      0.3835692298412323,
+      0.5388460129499435,
+      0.5743799555301666,
+      0.769151840209961
+    ]
+  ],
+  "actual_final_hair_safe_pair": [
+    0.05910831045923573,
+    {
+      "score": 0.03735841360234626,
+      "q": [
+        0.4144093096256256,
+        -0.8547243475914001,
+        -0.28630852699279785,
+        0.12545427680015564
+      ],
+      "bbox": [
+        0.08969477564096451,
+        0.5501763820648193,
+        0.41504716873168945,
+        0.7232484221458435
+      ],
+      "torso_pairs": 19,
+      "nearest_gap": 0.07586788386106491,
+      "prox_depth": 0,
+      "min_local_joint_z": 0,
+      "head_pairs": 0,
+      "exact_catblack_hair_pairs": 0
+    },
+    {
+      "score": 0.021749896856889463,
+      "q": [
+        0.5142468810081482,
+        -0.4682924747467041,
+        0.7172918915748596,
+        0.041771285235881805
+      ],
+      "bbox": [
+        0.36302730441093445,
+        0.5810402631759644,
+        0.6408641338348389,
+        0.7135626971721649
+      ],
+      "torso_pairs": 28,
+      "nearest_gap": 0.01112019270658493,
+      "prox_depth": 0,
+      "min_local_joint_z": 0,
+      "head_pairs": 0,
+      "exact_catblack_hair_pairs": 0
+    }
+  ],
+  "actual_valid_pair_count": 88
+}
