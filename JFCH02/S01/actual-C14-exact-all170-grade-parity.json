@@ -1,0 +1,2671 @@
+{
+  "scope": "Actual saved C13 delivered review native vs C14. All170 exact actor/rig, art/props/FX, camera, raw mesh/material world/light/packed image SHA; only approved native AA ID compositor grade, no local render. Original delivered review video unchanged. Actual new image required.",
+  "prior": {
+    "static_mesh_bindings_sha256": "c0a2d5a8be3276240523335c692fc9a60b5829be2f981f5729c9102b11d6f3ee",
+    "material_graphs_sha256": "64273f1a792993e575507153595446356e78de0b26bead1ae1729b0d433f0f73",
+    "world_sha256": "0ddae2396021f3c56e0fb76283ef2142f93b12cc598c0c954c3076189b37066c",
+    "images_packed_sha256": "e772572ff27cd0d3da159c4bb4be8b7954ae78a970bd01a41c0dabe15361edce",
+    "render_settings": [
+      "CYCLES",
+      1080,
+      1920,
+      100,
+      "Standard",
+      "None",
+      -0.11999999731779099,
+      1.0
+    ],
+    "actual_grade_members": {
+      "11": [],
+      "12": [],
+      "13": []
+    },
+    "frames": [
+      {
+        "n": 0,
+        "source_f": 0,
+        "source_pts": 0,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "c559f4fb130642b2a3c97c295de87771852c6ffa273ad36c4b699fe10f1e1208"
+      },
+      {
+        "n": 1,
+        "source_f": 2,
+        "source_pts": 512,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "d2007808df87f1d54bb21f77ad522de25278a448f3eab4b897096975e91520d5"
+      },
+      {
+        "n": 2,
+        "source_f": 4,
+        "source_pts": 1024,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "31f829e3a139fcf1245dafa877288c26742b527d3a4b98bab29d3f858d80ceb4"
+      },
+      {
+        "n": 3,
+        "source_f": 6,
+        "source_pts": 1536,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "dce7d63917410a7922096058a1269de62b72f80202443c76987a102abd608b92"
+      },
+      {
+        "n": 4,
+        "source_f": 8,
+        "source_pts": 2048,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "066ab3fa20b97e1502db815e377ca57815bca7b6ddb72f9172dd458611d6f63c"
+      },
+      {
+        "n": 5,
+        "source_f": 10,
+        "source_pts": 2560,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "37f30c4659fd4bf71bd805f9f05d6cf0d074e5eb12e16d1b614ad6872718d5f5"
+      },
+      {
+        "n": 6,
+        "source_f": 12,
+        "source_pts": 3072,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "e626a123e44a4d0e8cba4b2fc4d5c96106877c774331db3baa06f8e948bcf40a"
+      },
+      {
+        "n": 7,
+        "source_f": 14,
+        "source_pts": 3584,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "1848d448ab8d601a4b231df7a97f720af7b251edb78fc9b16a67b45c63e59b12"
+      },
+      {
+        "n": 8,
+        "source_f": 16,
+        "source_pts": 4096,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "f7c2c06432cf92a4daa1a9b847d295ec8ecae5c917895fd2932f9a0c5f875927"
+      },
+      {
+        "n": 9,
+        "source_f": 18,
+        "source_pts": 4608,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "65fecf5df90c716b370bef5f57addbda8562a1d57c286789348d1c2c889df2b4"
+      },
+      {
+        "n": 10,
+        "source_f": 20,
+        "source_pts": 5120,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "cdd84b428095408d36f58e303861cf92b62e7791746887566869c40a5aa47c1f"
+      },
+      {
+        "n": 11,
+        "source_f": 22,
+        "source_pts": 5632,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "3dda942196bc9b881b46f35c9f9a935f081148cae9d7acc56e133ae618e81f79"
+      },
+      {
+        "n": 12,
+        "source_f": 24,
+        "source_pts": 6144,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "f07b44b32578aa9d49deaad46e1273e3f5e4c94aec2c14c2a19b98bffeb705bd"
+      },
+      {
+        "n": 13,
+        "source_f": 26,
+        "source_pts": 6656,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "ca7a4465f310bf5e20a2e2dbfc3f492fc58ac4ab00c241de19b90777a29d117a"
+      },
+      {
+        "n": 14,
+        "source_f": 28,
+        "source_pts": 7168,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "e0b3906baf2f9638b87d2f2d04a9998ce939203b638d38c8162b557677ebbc06"
+      },
+      {
+        "n": 15,
+        "source_f": 30,
+        "source_pts": 7680,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "a5e4eb99c7762ad5f858970e6780dda80797ba73e8ea067127a9ab03db5b6511"
+      },
+      {
+        "n": 16,
+        "source_f": 32,
+        "source_pts": 8192,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "6129aac671d27315d70dfb9ad3c11aa77a92ab7aa061d4a1480da51f932ce77b"
+      },
+      {
+        "n": 17,
+        "source_f": 34,
+        "source_pts": 8704,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "070e9c60e5b8a34646656ef6da87e07c4212e907101c7f6bec2c01b92506165e"
+      },
+      {
+        "n": 18,
+        "source_f": 36,
+        "source_pts": 9216,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "5fb52c4cfcb376766eef2fcb24de7260cd02fa91f97699b29e4c69390b9a4c26"
+      },
+      {
+        "n": 19,
+        "source_f": 38,
+        "source_pts": 9728,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "7223086bdf81a26e2f573e60c2956759d7ed2364fdf964fae7829e66fce62a78"
+      },
+      {
+        "n": 20,
+        "source_f": 40,
+        "source_pts": 10240,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "680b61d04fb7c8e7fe2c1162b43885e929c7119b0747ea909079c8a81d375062"
+      },
+      {
+        "n": 21,
+        "source_f": 42,
+        "source_pts": 10752,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "e788555dbb931b7812c8f5899bc9c3485cd6def8be2fc87d53cb211a388c8522"
+      },
+      {
+        "n": 22,
+        "source_f": 44,
+        "source_pts": 11264,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "811d80815b3a86a616bd6c4cb9344449553f6f4c62af13fe478d4b67f7c5448b"
+      },
+      {
+        "n": 23,
+        "source_f": 46,
+        "source_pts": 11776,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "035288fa5eb510c9120ca820652cdf455922dd2a9b695d428806afed4334aa1b"
+      },
+      {
+        "n": 24,
+        "source_f": 48,
+        "source_pts": 12288,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "222637113615f63dbb362d81e45406a6e2a4d434737ed92ad00da9eabe7587c0"
+      },
+      {
+        "n": 25,
+        "source_f": 50,
+        "source_pts": 12800,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "fb2c10ca9c7a140bd414a30ebc3e84498a9b1f4ceb38ab1061b154556c9ec637"
+      },
+      {
+        "n": 26,
+        "source_f": 52,
+        "source_pts": 13312,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "305cce1e519a64c31902e4e9abc180bb71c91048ef2317dd5383baa4a8bdb318"
+      },
+      {
+        "n": 27,
+        "source_f": 54,
+        "source_pts": 13824,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "e5b372c0c7fbf92e5a5da78777fa95c7603b789e3a80c642f5c3241ff12d063c"
+      },
+      {
+        "n": 28,
+        "source_f": 56,
+        "source_pts": 14336,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "7c2e41bd076e86faebe656175c8d7b922b8d1d42f57e6acfea523d508a4d443c"
+      },
+      {
+        "n": 29,
+        "source_f": 58,
+        "source_pts": 14848,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "a98efcbc919411bb8b101f6228fe67603c2ea25eba6950e36e57a54736a87f86"
+      },
+      {
+        "n": 30,
+        "source_f": 60,
+        "source_pts": 15360,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "9287edb83887584d10675146cdda261dbb692acaad4171efb9aa76c32e89fd03"
+      },
+      {
+        "n": 31,
+        "source_f": 62,
+        "source_pts": 15872,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "e88794b4bfa07f1804f56c8bfb9ee73a5572ee72799a6ceda5e3659f13207100"
+      },
+      {
+        "n": 32,
+        "source_f": 64,
+        "source_pts": 16384,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "53176fc15ebeb7769c740196eeaeebb577b52ead3021eca86cd426a45abf4fd3"
+      },
+      {
+        "n": 33,
+        "source_f": 66,
+        "source_pts": 16896,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "6b2fd6454906ff11a104cf33d63b36bc91fac1f638db47de109a1f3276e783fe"
+      },
+      {
+        "n": 34,
+        "source_f": 68,
+        "source_pts": 17408,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "59596a0a061f2d3f079e9624696f4e8a0a6be12e1c7af59d1caecde6e1a48b3d"
+      },
+      {
+        "n": 35,
+        "source_f": 70,
+        "source_pts": 17920,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "d5df6ed83cbceb9126509cd351497869ca0849b1f0c4e572ab043190c668884c"
+      },
+      {
+        "n": 36,
+        "source_f": 72,
+        "source_pts": 18432,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "e70d247c84063806a6f831ad26db4177aa719a5da7ed1bc6fe0d01c8f3572d69"
+      },
+      {
+        "n": 37,
+        "source_f": 74,
+        "source_pts": 18944,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "61484da7ea41029226075be9155a2e42f2c0513c9a329a9aa21367379053ac2a"
+      },
+      {
+        "n": 38,
+        "source_f": 76,
+        "source_pts": 19456,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "9f119c2e3c8739c4abb52010ae86566b3f4797d6cbc1b3782adb7afb48c2b0d5"
+      },
+      {
+        "n": 39,
+        "source_f": 78,
+        "source_pts": 19968,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "12a1b3b76c583132b972f1a1cf112710fd4fe39ff1d64f678e3efcef31a5b543"
+      },
+      {
+        "n": 40,
+        "source_f": 80,
+        "source_pts": 20480,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "a5bf69153844939688ba2dccf2e180ef29fc6c26220b3e3c9d1dedc6bc7d8d78"
+      },
+      {
+        "n": 41,
+        "source_f": 82,
+        "source_pts": 20992,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "a32daadcd63635b9f489781abefeb054e743fc1a120cf90b14a122b6ddb08dc2"
+      },
+      {
+        "n": 42,
+        "source_f": 84,
+        "source_pts": 21504,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "05288932e24fc317a0ea1aa206ff11a3f5d952766ce25d4147ec32fe8e3a1cd7"
+      },
+      {
+        "n": 43,
+        "source_f": 86,
+        "source_pts": 22016,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "483a932c9911bc7377bc8a414b4f9e5765ebaf646802c152f63f46404f8f739d"
+      },
+      {
+        "n": 44,
+        "source_f": 88,
+        "source_pts": 22528,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "357b8f3074e694e343a5d8486775a7c501a449acf5bcc95ba5c0f17d214cc75c"
+      },
+      {
+        "n": 45,
+        "source_f": 90,
+        "source_pts": 23040,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "f1cd96160f53ff68f3ca63511477dd01e13545bc63615304b37491b6f49e91cc"
+      },
+      {
+        "n": 46,
+        "source_f": 92,
+        "source_pts": 23552,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "a1b85b6adc9640f97be572a7b3131ff79dfef48500364d91eb09b33e7f02867e"
+      },
+      {
+        "n": 47,
+        "source_f": 94,
+        "source_pts": 24064,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "74a082f009f14c0ea6d210ac79be37a6b316ec17ef1a3da02621d157f8503b51"
+      },
+      {
+        "n": 48,
+        "source_f": 96,
+        "source_pts": 24576,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "ec7802e90b52f2274a14d4f4968e0e1599e429c300864a44faf51b32d8c0501a"
+      },
+      {
+        "n": 49,
+        "source_f": 98,
+        "source_pts": 25088,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "06b0d45889870d43a47bcc82abec5b85bc485d67e45699c929a6d9fe0a8a328e"
+      },
+      {
+        "n": 50,
+        "source_f": 100,
+        "source_pts": 25600,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "3d23ac6dffbcbb9472ca098cd53e012b5a04d33c4efb0467939c005d7a6e79f3"
+      },
+      {
+        "n": 51,
+        "source_f": 102,
+        "source_pts": 26112,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "dc501af50e88f058f9b40cd7e134c93c34d3957e0be537681fed0f68abe679a8"
+      },
+      {
+        "n": 52,
+        "source_f": 104,
+        "source_pts": 26624,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "083a70d546d3724137062cb41c50b482dab617371d2779f9d6cff485fb33c0cb"
+      },
+      {
+        "n": 53,
+        "source_f": 106,
+        "source_pts": 27136,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "6b283b84823e89bcfa6f655ed1432b1b992d3d93e8d1c2bd7051056701623894"
+      },
+      {
+        "n": 54,
+        "source_f": 108,
+        "source_pts": 27648,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "7517e502909c0bca06dc242a1e60d70e602f8cd5cfeae584edcb1f1a5bb010a6"
+      },
+      {
+        "n": 55,
+        "source_f": 110,
+        "source_pts": 28160,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "594b96f95bd8c94c43cf7c16e85ba52a23a9fee142b23e049c523f57febd0d54"
+      },
+      {
+        "n": 56,
+        "source_f": 112,
+        "source_pts": 28672,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "f846f9ff4c3ca6c2ab3a972e7fe65fdc89a00013697b02b1185d3f0676e55071"
+      },
+      {
+        "n": 57,
+        "source_f": 114,
+        "source_pts": 29184,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "eac679a55f812ee50acfb6a528657f50091efa1f15e6463e9c477fc768d06822"
+      },
+      {
+        "n": 58,
+        "source_f": 116,
+        "source_pts": 29696,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "0c065f3e282122884e4f3f21900944d39c1b96bf3ed3a74201fe40b934ed6e58"
+      },
+      {
+        "n": 59,
+        "source_f": 118,
+        "source_pts": 30208,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "2ed67fa949e32e6d3cbb91df1401dfd05c64272e28d587c2d823cab57b993625"
+      },
+      {
+        "n": 60,
+        "source_f": 120,
+        "source_pts": 30720,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "7b07a6af37059597ad24e9dd4e4335e9687a1a42f0e979358820367a144dcbfb"
+      },
+      {
+        "n": 61,
+        "source_f": 122,
+        "source_pts": 31232,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "bbfc2e60082436c8acd326ab0ac8f3ffc015e898cb09e013093cd2291066da63"
+      },
+      {
+        "n": 62,
+        "source_f": 124,
+        "source_pts": 31744,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "59371bbad9a3a4feba6b0ee31e1faedc513de20e0f427d22cb4e4c095b411ad4"
+      },
+      {
+        "n": 63,
+        "source_f": 126,
+        "source_pts": 32256,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "11660c1997451d68f54278babd2ab1059c0da05041bd51f93740a2d2fcad6b96"
+      },
+      {
+        "n": 64,
+        "source_f": 128,
+        "source_pts": 32768,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "9093df1dd262245780b291c7540d0efa649fd6f8b5a8c7bc78bf35ff64849fee"
+      },
+      {
+        "n": 65,
+        "source_f": 130,
+        "source_pts": 33280,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "f854f5a4b905f7e20c4fdfdc79ad6c452c0d99d3d99ab8a8c86ee208e4c29d25"
+      },
+      {
+        "n": 66,
+        "source_f": 132,
+        "source_pts": 33792,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "03635a4f8477b78b0d047b17d8455931a952fdf516aac52273675e8c89cf9042"
+      },
+      {
+        "n": 67,
+        "source_f": 134,
+        "source_pts": 34304,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "3de688ebe4213f2a8b86c89b946cfb8df34da4b182f793c44ecd99e6c6b97852"
+      },
+      {
+        "n": 68,
+        "source_f": 136,
+        "source_pts": 34816,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "3f18b92ce311214f68fe5f40b249cedd26f232c2146a190fa6c1fb44d598b1b2"
+      },
+      {
+        "n": 69,
+        "source_f": 138,
+        "source_pts": 35328,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "ea0b960a35dd26ef9402f3861eff974cfb0d486d9e2a0f2d771b3b640aeaa901"
+      },
+      {
+        "n": 70,
+        "source_f": 140,
+        "source_pts": 35840,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "8cda6e65bce2616952fcef96553f40098579f88226063b0bed5ecda94e7dd080"
+      },
+      {
+        "n": 71,
+        "source_f": 142,
+        "source_pts": 36352,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "b583774282e0f4face5bb84610c5a633bfe0c7c3d41702df1dd80218065b5d69"
+      },
+      {
+        "n": 72,
+        "source_f": 144,
+        "source_pts": 36864,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "bc1e3dfb0d45cf6c52be72aee4b8b65b89336b5e3f7deb084302925ef52cffa8"
+      },
+      {
+        "n": 73,
+        "source_f": 146,
+        "source_pts": 37376,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "fdef6f04956ad69d400601f03b804f870a6ac8fb5c560acc62a2db6be6ffceee"
+      },
+      {
+        "n": 74,
+        "source_f": 148,
+        "source_pts": 37888,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "e6c028dc33b2020dedd93717ec6a5812ac0b5828967b7adda526a0f64c950e20"
+      },
+      {
+        "n": 75,
+        "source_f": 150,
+        "source_pts": 38400,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "a293e1d50753e5cd2e6a0cc03d863ef874d1de0a4af47bc9cee87c1a1a0fccc4"
+      },
+      {
+        "n": 76,
+        "source_f": 152,
+        "source_pts": 38912,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "c296dab904718d7658982805e7bb0b926de14d1d58742d0d2b3518f5ea68338b"
+      },
+      {
+        "n": 77,
+        "source_f": 154,
+        "source_pts": 39424,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "135af4328dd323857e0ef3e4b3f179d42d9f24dab4c895ce82026cd0bb294856"
+      },
+      {
+        "n": 78,
+        "source_f": 156,
+        "source_pts": 39936,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "245daa6ec415d7be3419fde018ec3fe6d109fd0ee2cd6bc356b923cf5ad29be4"
+      },
+      {
+        "n": 79,
+        "source_f": 158,
+        "source_pts": 40448,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "d371eef0894539c66f587d4edb34ec9864726e075712ae64d770782b2867d177"
+      },
+      {
+        "n": 80,
+        "source_f": 160,
+        "source_pts": 40960,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "3cb6afe6e9cf2b1578d8c1a136b9bccd95c390b5b58f54ba888bd7691c983fe0"
+      },
+      {
+        "n": 81,
+        "source_f": 162,
+        "source_pts": 41472,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "6dfcbf878988812a08c99ca529a44d8ab9a7946b546be7ce0b5f40ad02b01afd"
+      },
+      {
+        "n": 82,
+        "source_f": 164,
+        "source_pts": 41984,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "e405b9065c5bc77778cdb5335228dfa0d601d91dba95f5c73d114f53ac7a4c59"
+      },
+      {
+        "n": 83,
+        "source_f": 166,
+        "source_pts": 42496,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "883f2c931a75697dba50935f08427dd9bae4ba51ec84594f1797f46a78d1b074"
+      },
+      {
+        "n": 84,
+        "source_f": 168,
+        "source_pts": 43008,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "072b1e879dcc04b599e5e01caa7f10cf9d4e059d781910656289e142ab3f3d5e"
+      },
+      {
+        "n": 85,
+        "source_f": 170,
+        "source_pts": 43520,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "cf05ef43df8a5cd67de3e66ee147dab6f403647e3edbb778f559ab99f25b4554"
+      },
+      {
+        "n": 86,
+        "source_f": 172,
+        "source_pts": 44032,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "f9adad5e054dc58b47f5f1159641f92c2a0b4b331b4275a6c108b07a3ca8788a"
+      },
+      {
+        "n": 87,
+        "source_f": 174,
+        "source_pts": 44544,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "c91e6d0de93e68213497277fb2a7ddeab7a97326dbee090568294b1116752589"
+      },
+      {
+        "n": 88,
+        "source_f": 176,
+        "source_pts": 45056,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "3abed4571b78368ec9785720270eff6f45510f80d002cb9e746308dc42c459ce"
+      },
+      {
+        "n": 89,
+        "source_f": 178,
+        "source_pts": 45568,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "d2270040e71945b85eeccf5bcab915600d829593680b714421ee6065589f2956"
+      },
+      {
+        "n": 90,
+        "source_f": 180,
+        "source_pts": 46080,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "d8d6d3dfb1254edae4e5ce5390060e96d075e1c961d2e9bca521a479506a3724"
+      },
+      {
+        "n": 91,
+        "source_f": 182,
+        "source_pts": 46592,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "4817dcce9842c8d299c2fea3cb2130ae67fde75e88b2237ece9fca96355139e5"
+      },
+      {
+        "n": 92,
+        "source_f": 184,
+        "source_pts": 47104,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "ea0cbb650d2e4d381c32db42e72b530c15cdf33a585ab305576f430570d51479"
+      },
+      {
+        "n": 93,
+        "source_f": 186,
+        "source_pts": 47616,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "566d540986163bfc1d463255bbe971597e022400375d759104bcab1611f8e1c2"
+      },
+      {
+        "n": 94,
+        "source_f": 188,
+        "source_pts": 48128,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "7dbadaacb7b81e2d49ec839d1c0d9dad3f0a76ec69edc43f625302316ce0978b"
+      },
+      {
+        "n": 95,
+        "source_f": 190,
+        "source_pts": 48640,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "66062fcc959031ef5e08c766ec81cd64a0233aa8bf0689a9a735f1ec66baa281"
+      },
+      {
+        "n": 96,
+        "source_f": 192,
+        "source_pts": 49152,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "a008879d4dec2c257e0d2b39e1e1e499b4bb78e4a2ba76b570136a51db33afec"
+      },
+      {
+        "n": 97,
+        "source_f": 194,
+        "source_pts": 49664,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "a2d52060c7bc735bd43458486b5ed64548fd8cf01ed2e8dcf6e8aefaec3f0490"
+      },
+      {
+        "n": 98,
+        "source_f": 196,
+        "source_pts": 50176,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "d720146daa7209a9d1b191ba85e536a15047372d2d3389ac402889faa53b5471"
+      },
+      {
+        "n": 99,
+        "source_f": 198,
+        "source_pts": 50688,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "9e3a405c0f4629d7341e7ed232a64a9a4841d29c4ff7152e228fcd3be144d0c3"
+      },
+      {
+        "n": 100,
+        "source_f": 200,
+        "source_pts": 51200,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "a53f67120996e0ff2e24484c0d8585eeabf4a3a6ae2299944e94d6e91e646969"
+      },
+      {
+        "n": 101,
+        "source_f": 202,
+        "source_pts": 51712,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "91f271435b1d493cb2feefd51c35d6e4d2939366bea34123afc15d067ad3363b"
+      },
+      {
+        "n": 102,
+        "source_f": 204,
+        "source_pts": 52224,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "78dd812adbb05812091f5b3d168cabed940456327a440913add563a704479d41"
+      },
+      {
+        "n": 103,
+        "source_f": 206,
+        "source_pts": 52736,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "93e4e6c6fa2aa9a487b2c7bcd21876cf4b06c8fac1ef1c9f99eb0c4221b37d11"
+      },
+      {
+        "n": 104,
+        "source_f": 208,
+        "source_pts": 53248,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "747befdb939ed70a4a4237474093b953697401797cf718d3a0eeb359c87a1a5c"
+      },
+      {
+        "n": 105,
+        "source_f": 210,
+        "source_pts": 53760,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "74239b5907c55042af8974e0ebade628902d29223ef51b092e61ac7339124e7c"
+      },
+      {
+        "n": 106,
+        "source_f": 212,
+        "source_pts": 54272,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "8ca9be3bd493bf6a4156f02472e9aaa24196dc3c5444c78fe6f9dfe4a66b548f"
+      },
+      {
+        "n": 107,
+        "source_f": 214,
+        "source_pts": 54784,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f6fcc83a2130b8e6ab279df23757a84171c7a61f9181f9a8b4169da0cc551f03"
+      },
+      {
+        "n": 108,
+        "source_f": 216,
+        "source_pts": 55296,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f0b04f42b4b4b9dbe58cbd89855e2fe3046089912c4e4a68231822d09478c0ae"
+      },
+      {
+        "n": 109,
+        "source_f": 218,
+        "source_pts": 55808,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "de32f41975d8f180711a9162324a660a5db3afb19c7127651bcf937d713d4b0f"
+      },
+      {
+        "n": 110,
+        "source_f": 220,
+        "source_pts": 56320,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f9fe5f8eb3c74e78cbf04d9b871a2965f9dbbcbaf130e92b9d739589ddbbcd02"
+      },
+      {
+        "n": 111,
+        "source_f": 222,
+        "source_pts": 56832,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "fd15598ddd507d08b77e27e8fbffa3eca63550c30456604e0c81214f6af67ca6"
+      },
+      {
+        "n": 112,
+        "source_f": 224,
+        "source_pts": 57344,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "58bfe9ee0da58f7c01509b3d319d67f2f171235e111bc209159cf3e78405cfa1"
+      },
+      {
+        "n": 113,
+        "source_f": 226,
+        "source_pts": 57856,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "e66f8d649be27a278af0fbc08b0852f12211cdfca16d3abc92eaf6090f8376b6"
+      },
+      {
+        "n": 114,
+        "source_f": 228,
+        "source_pts": 58368,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "2184749888b6b06d08b68b079574c4d6f72069e2d43aa2048cfd4f37f6c7e0ea"
+      },
+      {
+        "n": 115,
+        "source_f": 230,
+        "source_pts": 58880,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "9a700c19eb2c88d8ec487a9b88a551c66bd4439f6c42273159fac37eaf3cb192"
+      },
+      {
+        "n": 116,
+        "source_f": 232,
+        "source_pts": 59392,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "c8e8c34fff14620e0a550a7471e7227fab9bf361fc17c5f2fc22ca000f899daa"
+      },
+      {
+        "n": 117,
+        "source_f": 234,
+        "source_pts": 59904,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "c0a4747375753b603c8ed3bdd24d14b60570582137557bb518bf5f25386a0ea6"
+      },
+      {
+        "n": 118,
+        "source_f": 236,
+        "source_pts": 60416,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f482f8c26b4497ab53f33b340c75895200247b19f3e3f9b68c4be8bd925bb852"
+      },
+      {
+        "n": 119,
+        "source_f": 238,
+        "source_pts": 60928,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "d2ae2dec88745c27a4b915c37334adf85de5ae1bddc67438edd9fa77cdf53621"
+      },
+      {
+        "n": 120,
+        "source_f": 240,
+        "source_pts": 61440,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "902019040bcb312c083e5e620b9d2244159b064ddcca3279a7ace41909121a63"
+      },
+      {
+        "n": 121,
+        "source_f": 242,
+        "source_pts": 61952,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "30f9e8986431ad8bdc8b72fbafd1018fae77216d31d74198dc5db68724e815c2"
+      },
+      {
+        "n": 122,
+        "source_f": 244,
+        "source_pts": 62464,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "53ee7d21615715292b338166b2bdcf8d63dc25dafcaec597a6eec4ca5929e0f2"
+      },
+      {
+        "n": 123,
+        "source_f": 246,
+        "source_pts": 62976,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "c628eed57cb9aa010984fb9fdd6d3d3cffb607d952062984bd49810f12ef3f9c"
+      },
+      {
+        "n": 124,
+        "source_f": 248,
+        "source_pts": 63488,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f0ad0d1b3d459a55119c986b7b8cb4848d71db2fb292ffc5072458b702566b8d"
+      },
+      {
+        "n": 125,
+        "source_f": 250,
+        "source_pts": 64000,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "1abd2df07850a48db6066463fa2118aa666ff8870340deb93fe6689c759ff4f3"
+      },
+      {
+        "n": 126,
+        "source_f": 252,
+        "source_pts": 64512,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "50bf9067148d4172deae31813e686892b64faf6f123030be151ca20840201424"
+      },
+      {
+        "n": 127,
+        "source_f": 254,
+        "source_pts": 65024,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "d3fdaa62677fa248f405125d0b61245bff0e8129b60975a9dee265b81d61de53"
+      },
+      {
+        "n": 128,
+        "source_f": 256,
+        "source_pts": 65536,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "45457b57e9b2ea40ead70532c0b9719d02424180a8a2c75d2f8bafde4cb94c19"
+      },
+      {
+        "n": 129,
+        "source_f": 258,
+        "source_pts": 66048,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "6acaf3dd657c6fc1743d56492494407222f39f896e878703ed87a27b46e267c3"
+      },
+      {
+        "n": 130,
+        "source_f": 260,
+        "source_pts": 66560,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "1283b9f7ba37f509cb8471ef1375bbc6ef03c4f6553f54fb09f6feba337844a0"
+      },
+      {
+        "n": 131,
+        "source_f": 262,
+        "source_pts": 67072,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "6d621d02194115fae60e48188b6b7c58db8f508bea762401520f78c0d33eada7"
+      },
+      {
+        "n": 132,
+        "source_f": 264,
+        "source_pts": 67584,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "d35c89bc2db22b0560e18035f9b0500997bda8a1fe0f0dc69ab1f743fdcbfb0d"
+      },
+      {
+        "n": 133,
+        "source_f": 266,
+        "source_pts": 68096,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "1ffaa427cff30e1edec727dc6985ff979a07d589b2598a5d69afedb9d2a32030"
+      },
+      {
+        "n": 134,
+        "source_f": 268,
+        "source_pts": 68608,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "c76ec08aa76a1800c27fd8dc0f2bb8791ffed9d92b6a25f63b219dfc529cbb8d"
+      },
+      {
+        "n": 135,
+        "source_f": 270,
+        "source_pts": 69120,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "3f55684c81701a530911613962dae39170afa4eebe468d0a900817bc56132a94"
+      },
+      {
+        "n": 136,
+        "source_f": 272,
+        "source_pts": 69632,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "38a531542f73f142fd74ff4122fb7c4851229fc47e198e0b5b916880ecbb54fe"
+      },
+      {
+        "n": 137,
+        "source_f": 274,
+        "source_pts": 70144,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "c2cc26690247e92787604a339d463079aacd152498485b0d44bdf939a601e143"
+      },
+      {
+        "n": 138,
+        "source_f": 276,
+        "source_pts": 70656,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "17bfac72aa0b1f3648f15ab319b8fb85840ce2d803cdec23e6c1a4a656a8f99a"
+      },
+      {
+        "n": 139,
+        "source_f": 278,
+        "source_pts": 71168,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "e3c881679b6b892d680fca33e1423fd9c1d9ac274dde44c058ce98c59b42d87a"
+      },
+      {
+        "n": 140,
+        "source_f": 280,
+        "source_pts": 71680,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "e00abc259db0db41ca4dd008741ac306984e588749aa48c0084e2f67439de842"
+      },
+      {
+        "n": 141,
+        "source_f": 282,
+        "source_pts": 72192,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "b8b352fc3f5adc84f43e65a5e1a7932c5ea07b34bad1abc7e60695404bbbe1a9"
+      },
+      {
+        "n": 142,
+        "source_f": 284,
+        "source_pts": 72704,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "675e3c8e5252cc1daef1c208087983f9d631fae4a3fcf7ff7273e1dfeee18a24"
+      },
+      {
+        "n": 143,
+        "source_f": 286,
+        "source_pts": 73216,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "140ea31e0ac45ae7c7d3ddbc0e0809d204ba9b9ef3e7bef0c56e589d87bc5fd3"
+      },
+      {
+        "n": 144,
+        "source_f": 288,
+        "source_pts": 73728,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "465c387abc6fd8485ad37c6d9577e38db8b08f4993407bf3230b5718cc85534b"
+      },
+      {
+        "n": 145,
+        "source_f": 290,
+        "source_pts": 74240,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "74b6d80dd61bc181a8eeee38651ef3c314bf57c2a8e1e5720ab27f7b426c009f"
+      },
+      {
+        "n": 146,
+        "source_f": 292,
+        "source_pts": 74752,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "1ddde2ae318395b2014e0b5f20b3d9553cd36c0938f4ea6c5caec452cad679c2"
+      },
+      {
+        "n": 147,
+        "source_f": 294,
+        "source_pts": 75264,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "5ed0422afd384b02136c23d0a9a8e06e5c29b25c6e01937390c28682fe7b39c1"
+      },
+      {
+        "n": 148,
+        "source_f": 296,
+        "source_pts": 75776,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "1f92bd5280885bddadf5e14da046357e2fe2503b4f053b79450f16ca76085153"
+      },
+      {
+        "n": 149,
+        "source_f": 298,
+        "source_pts": 76288,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "b3fd60022a4d34b74a29de9b1374f850800c7ae53eb1195209132a591a0258a1"
+      },
+      {
+        "n": 150,
+        "source_f": 300,
+        "source_pts": 76800,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "613029f85e641faf63cc5123ee4d024014fc11d942948ac724e4bf2f131af708"
+      },
+      {
+        "n": 151,
+        "source_f": 302,
+        "source_pts": 77312,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "8e28e3ea9ebc995bd2a038f670f285156e3531d2e7ffe8f802411fca280911ec"
+      },
+      {
+        "n": 152,
+        "source_f": 304,
+        "source_pts": 77824,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "480e952eeea1be002f59d22dc3c64aeb21c9c84362721fd20e0a107a507777d7"
+      },
+      {
+        "n": 153,
+        "source_f": 306,
+        "source_pts": 78336,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "95d4be362d55b93eca684116ab5c07e5e1ab8e4fbb919d0a62d297fdfa557cae"
+      },
+      {
+        "n": 154,
+        "source_f": 308,
+        "source_pts": 78848,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "2705fb7075dbcd9a899e41b3c64252a3070c7ad793619ab4806c190719c83853"
+      },
+      {
+        "n": 155,
+        "source_f": 310,
+        "source_pts": 79360,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "865973e55881eda57c336f2b308aca362f9fde076caf96a9a18ca7c84e5da3d4"
+      },
+      {
+        "n": 156,
+        "source_f": 312,
+        "source_pts": 79872,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "f3f30846779178b3806846ffa8f75f27ef1b85dfe4b941e0f26d671afec52022"
+      },
+      {
+        "n": 157,
+        "source_f": 314,
+        "source_pts": 80384,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "a6078661a1a81695bb5c12e8f34a8310ac23f649e6cd1c339217ab5fbce5d521"
+      },
+      {
+        "n": 158,
+        "source_f": 316,
+        "source_pts": 80896,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "cd4ead4c47d7d229a37a0c709bbd7d7fe24e937b326be19e133f65f24d8979f9"
+      },
+      {
+        "n": 159,
+        "source_f": 318,
+        "source_pts": 81408,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "843be77cc3eda92bf701c72ec823ff83444d157ef1c788d230d07f7bbb7ab792"
+      },
+      {
+        "n": 160,
+        "source_f": 320,
+        "source_pts": 81920,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "4a2e0ab20e91d2a32c8a372558419e589dd7d55c638140116d0708fe7098b173"
+      },
+      {
+        "n": 161,
+        "source_f": 322,
+        "source_pts": 82432,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "00151b901eef48a0e0aa9250da2f42e4cfa183e7e7f644139eb02aa9240be6d9"
+      },
+      {
+        "n": 162,
+        "source_f": 324,
+        "source_pts": 82944,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "f7afa3dbbbd0a03ff86287691cf36d9dddf835856f03ad5f94cdf28fe1a72cdb"
+      },
+      {
+        "n": 163,
+        "source_f": 326,
+        "source_pts": 83456,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "6fe42ff71d038b006776f5363a23e0d3b4ede2f16eb443d6806418abe056ad7d"
+      },
+      {
+        "n": 164,
+        "source_f": 328,
+        "source_pts": 83968,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "9aeb000e0283350815dca20363ea855f7f274447ed8db67498635a947454a903"
+      },
+      {
+        "n": 165,
+        "source_f": 330,
+        "source_pts": 84480,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "0fb8a769a24a04d807dde7f4f8038cc4ac0d94fe9d62af09a92977291f80085d"
+      },
+      {
+        "n": 166,
+        "source_f": 332,
+        "source_pts": 84992,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "5e5c0e87dc36d56b101fb27a30d4f5216162edba30d9ad65437b550000d79ee1"
+      },
+      {
+        "n": 167,
+        "source_f": 334,
+        "source_pts": 85504,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "02bfc83b978f309369018af3f18c07af0f15ea4104a293f196d4f5922201417d"
+      },
+      {
+        "n": 168,
+        "source_f": 336,
+        "source_pts": 86016,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "139d6d1bece6f8f66287d109b207d0f3446f07f1890dc23c8c843abd2c4ca5b6"
+      },
+      {
+        "n": 169,
+        "source_f": 338,
+        "source_pts": 86528,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "c51c90eb755deccb3a189543b592de5ad41f6fce14d8df096b46e973b1f80766"
+      }
+    ],
+    "native_sha256": "1d7a9f7e27979b960b299a7184adffe44deb3d876203658c9654e4f023f89ec2"
+  },
+  "current": {
+    "static_mesh_bindings_sha256": "c0a2d5a8be3276240523335c692fc9a60b5829be2f981f5729c9102b11d6f3ee",
+    "material_graphs_sha256": "64273f1a792993e575507153595446356e78de0b26bead1ae1729b0d433f0f73",
+    "world_sha256": "0ddae2396021f3c56e0fb76283ef2142f93b12cc598c0c954c3076189b37066c",
+    "images_packed_sha256": "e772572ff27cd0d3da159c4bb4be8b7954ae78a970bd01a41c0dabe15361edce",
+    "render_settings": [
+      "CYCLES",
+      1080,
+      1920,
+      100,
+      "Standard",
+      "None",
+      -0.11999999731779099,
+      1.0
+    ],
+    "actual_grade_members": {
+      "11": [
+        "Brain freeze",
+        "Brain freeze.001",
+        "Brain freeze.002",
+        "Brain freeze.003",
+        "Brain freeze.004",
+        "Brain freeze.005",
+        "Brain freeze.006",
+        "Brain freeze.007",
+        "Brain freeze.008",
+        "Brain freeze.009",
+        "Brain freeze.010",
+        "Brain freeze.011",
+        "Brain freeze.012",
+        "Brain freeze.013",
+        "Fine",
+        "Fine.001",
+        "Fine.002",
+        "Fine.003",
+        "Fine.004",
+        "Fine.005",
+        "Fine.006",
+        "Fine.007",
+        "Fine.008",
+        "Fine.009",
+        "Fine.010",
+        "Fine.011",
+        "Fine.012",
+        "Fine.013",
+        "Fine.014",
+        "Fine.015",
+        "Fine.016",
+        "Fine.017",
+        "Fine.018",
+        "Fine.019",
+        "Fine.020",
+        "Fine.021",
+        "Fine.022",
+        "Fine.023",
+        "Fine.024",
+        "Fine.025",
+        "Fine.026",
+        "Fine.027",
+        "Fine.028",
+        "Fine.029",
+        "Fine.030",
+        "Fine.031",
+        "Fine.032",
+        "Fine.033",
+        "Fine.034",
+        "Fine.035",
+        "Fine.036",
+        "Fine.037",
+        "Fine.038",
+        "Fine.039",
+        "Fine.040",
+        "Fine.041",
+        "Fine.042",
+        "Fine.043",
+        "Fine.044",
+        "Fine.045",
+        "Fine.046",
+        "Fine.047",
+        "Fine.048",
+        "Fine.049",
+        "Fine.050",
+        "Fine.051",
+        "Fine.052",
+        "Fine.053",
+        "Fine.054",
+        "Fine.055",
+        "Fine.056",
+        "Fine.057",
+        "Fine.058",
+        "Fine.059",
+        "Fine.060",
+        "Fine.061",
+        "Fine.062",
+        "Fine.063",
+        "Fine.064",
+        "Fine.065",
+        "Fine.066",
+        "Fine.067",
+        "Fine.068",
+        "Fine.069",
+        "Fine.070",
+        "Fine.071",
+        "Fine.072",
+        "Fine.073",
+        "Fine.074",
+        "Fine.075",
+        "Fine.076",
+        "Left Arm | sculpt",
+        "Left Hand | sculpt",
+        "Nope",
+        "Nope.001",
+        "Nope.002",
+        "Nope.003",
+        "Nope.004",
+        "Nope.005",
+        "Nope.006",
+        "R6 | Head",
+        "R6 | Left Arm",
+        "R6 | Right Arm",
+        "Right Arm | sculpt",
+        "Right Hand | sculpt",
+        "Showoff",
+        "Showoff.001",
+        "Showoff.002",
+        "Showoff.003",
+        "Showoff.004",
+        "Showoff.005",
+        "Showoff.006",
+        "Showoff.007",
+        "Showoff.008",
+        "Showoff.009",
+        "Showoff.010",
+        "Showoff.011",
+        "Showoff.012",
+        "Showoff.013",
+        "Showoff.014",
+        "Showoff.015",
+        "Showoff.016",
+        "Showoff.017",
+        "Showoff.018",
+        "Showoff.019",
+        "Showoff.020",
+        "Showoff.021",
+        "Showoff.022",
+        "Showoff.023",
+        "Showoff.024",
+        "Showoff.025",
+        "Showoff.026",
+        "Showoff.027",
+        "Showoff.028",
+        "Showoff.029",
+        "Showoff.030",
+        "Showoff.031",
+        "Showoff.032",
+        "Showoff.033",
+        "Showoff.034",
+        "Showoff.035",
+        "Showoff.036",
+        "Showoff.037",
+        "Showoff.038",
+        "Showoff.039",
+        "Showoff.040",
+        "Showoff.041",
+        "Showoff.042",
+        "Showoff.043",
+        "Showoff.044",
+        "Showoff.045",
+        "Showoff.046",
+        "Showoff.047",
+        "Showoff.048",
+        "Showoff.049",
+        "Showoff.050",
+        "Showoff.051",
+        "Showoff.052",
+        "Showoff.053",
+        "Showoff.054",
+        "Showoff.055",
+        "Showoff.056",
+        "Showoff.057",
+        "Showoff.058",
+        "Showoff.059",
+        "Showoff.060",
+        "Showoff.061",
+        "Showoff.062",
+        "Showoff.063",
+        "Showoff.064",
+        "Showoff.065",
+        "Showoff.066",
+        "Showoff.067",
+        "Showoff.068",
+        "Showoff.069",
+        "Showoff.070",
+        "Showoff.071",
+        "Showoff.072",
+        "Showoff.073",
+        "Showoff.074",
+        "Showoff.075",
+        "Showoff.076",
+        "Showoff.077",
+        "Showoff.078",
+        "Showoff.079",
+        "Showoff.080",
+        "Showoff.081",
+        "Showoff.082",
+        "Showoff.083",
+        "Showoff.084",
+        "Showoff.085",
+        "Showoff.086",
+        "Showoff.087",
+        "Showoff.088",
+        "System crash",
+        "System crash.001",
+        "System crash.002",
+        "System crash.003",
+        "System crash.004",
+        "System crash.005",
+        "System crash.006",
+        "Who me",
+        "Who me.001",
+        "Who me.002",
+        "Who me.003",
+        "Who me.004",
+        "Who me.005",
+        "Who me.006",
+        "Who me.007",
+        "Who me.008",
+        "Who me.009",
+        "Who me.010",
+        "Who me.011",
+        "Who me.012",
+        "Who me.013",
+        "Who me.014",
+        "Who me.015",
+        "Who me.016",
+        "Who me.017",
+        "Who me.018",
+        "Who me.019",
+        "Who me.020",
+        "Who me.021",
+        "Who me.022"
+      ],
+      "12": [
+        "Torso | sculpt"
+      ],
+      "13": [
+        "BlondDark | Head",
+        "CatBlack | Head",
+        "Grandma | Head",
+        "Lead | Head",
+        "Redhead | Head",
+        "Sky02 blue.blond BlondWhite | Head",
+        "Sky02 blue.long-dark Brunette | Head",
+        "Sky02 red.blond-long Orange | Head",
+        "Sky02 red.rust-hair AuburnPlaid | Head",
+        "Sky02 yellow.dark-short SkyBlue | Head",
+        "Sky02 yellow.rust-hair AuburnPlaid | Head"
+      ]
+    },
+    "frames": [
+      {
+        "n": 0,
+        "source_f": 0,
+        "source_pts": 0,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "c559f4fb130642b2a3c97c295de87771852c6ffa273ad36c4b699fe10f1e1208"
+      },
+      {
+        "n": 1,
+        "source_f": 2,
+        "source_pts": 512,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "d2007808df87f1d54bb21f77ad522de25278a448f3eab4b897096975e91520d5"
+      },
+      {
+        "n": 2,
+        "source_f": 4,
+        "source_pts": 1024,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "31f829e3a139fcf1245dafa877288c26742b527d3a4b98bab29d3f858d80ceb4"
+      },
+      {
+        "n": 3,
+        "source_f": 6,
+        "source_pts": 1536,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "dce7d63917410a7922096058a1269de62b72f80202443c76987a102abd608b92"
+      },
+      {
+        "n": 4,
+        "source_f": 8,
+        "source_pts": 2048,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "066ab3fa20b97e1502db815e377ca57815bca7b6ddb72f9172dd458611d6f63c"
+      },
+      {
+        "n": 5,
+        "source_f": 10,
+        "source_pts": 2560,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "37f30c4659fd4bf71bd805f9f05d6cf0d074e5eb12e16d1b614ad6872718d5f5"
+      },
+      {
+        "n": 6,
+        "source_f": 12,
+        "source_pts": 3072,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "e626a123e44a4d0e8cba4b2fc4d5c96106877c774331db3baa06f8e948bcf40a"
+      },
+      {
+        "n": 7,
+        "source_f": 14,
+        "source_pts": 3584,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "1848d448ab8d601a4b231df7a97f720af7b251edb78fc9b16a67b45c63e59b12"
+      },
+      {
+        "n": 8,
+        "source_f": 16,
+        "source_pts": 4096,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "f7c2c06432cf92a4daa1a9b847d295ec8ecae5c917895fd2932f9a0c5f875927"
+      },
+      {
+        "n": 9,
+        "source_f": 18,
+        "source_pts": 4608,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "65fecf5df90c716b370bef5f57addbda8562a1d57c286789348d1c2c889df2b4"
+      },
+      {
+        "n": 10,
+        "source_f": 20,
+        "source_pts": 5120,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "cdd84b428095408d36f58e303861cf92b62e7791746887566869c40a5aa47c1f"
+      },
+      {
+        "n": 11,
+        "source_f": 22,
+        "source_pts": 5632,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "3dda942196bc9b881b46f35c9f9a935f081148cae9d7acc56e133ae618e81f79"
+      },
+      {
+        "n": 12,
+        "source_f": 24,
+        "source_pts": 6144,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "f07b44b32578aa9d49deaad46e1273e3f5e4c94aec2c14c2a19b98bffeb705bd"
+      },
+      {
+        "n": 13,
+        "source_f": 26,
+        "source_pts": 6656,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "ca7a4465f310bf5e20a2e2dbfc3f492fc58ac4ab00c241de19b90777a29d117a"
+      },
+      {
+        "n": 14,
+        "source_f": 28,
+        "source_pts": 7168,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "e0b3906baf2f9638b87d2f2d04a9998ce939203b638d38c8162b557677ebbc06"
+      },
+      {
+        "n": 15,
+        "source_f": 30,
+        "source_pts": 7680,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "a5e4eb99c7762ad5f858970e6780dda80797ba73e8ea067127a9ab03db5b6511"
+      },
+      {
+        "n": 16,
+        "source_f": 32,
+        "source_pts": 8192,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "6129aac671d27315d70dfb9ad3c11aa77a92ab7aa061d4a1480da51f932ce77b"
+      },
+      {
+        "n": 17,
+        "source_f": 34,
+        "source_pts": 8704,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "070e9c60e5b8a34646656ef6da87e07c4212e907101c7f6bec2c01b92506165e"
+      },
+      {
+        "n": 18,
+        "source_f": 36,
+        "source_pts": 9216,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "5fb52c4cfcb376766eef2fcb24de7260cd02fa91f97699b29e4c69390b9a4c26"
+      },
+      {
+        "n": 19,
+        "source_f": 38,
+        "source_pts": 9728,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "7223086bdf81a26e2f573e60c2956759d7ed2364fdf964fae7829e66fce62a78"
+      },
+      {
+        "n": 20,
+        "source_f": 40,
+        "source_pts": 10240,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "680b61d04fb7c8e7fe2c1162b43885e929c7119b0747ea909079c8a81d375062"
+      },
+      {
+        "n": 21,
+        "source_f": 42,
+        "source_pts": 10752,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "e788555dbb931b7812c8f5899bc9c3485cd6def8be2fc87d53cb211a388c8522"
+      },
+      {
+        "n": 22,
+        "source_f": 44,
+        "source_pts": 11264,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "811d80815b3a86a616bd6c4cb9344449553f6f4c62af13fe478d4b67f7c5448b"
+      },
+      {
+        "n": 23,
+        "source_f": 46,
+        "source_pts": 11776,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "035288fa5eb510c9120ca820652cdf455922dd2a9b695d428806afed4334aa1b"
+      },
+      {
+        "n": 24,
+        "source_f": 48,
+        "source_pts": 12288,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "222637113615f63dbb362d81e45406a6e2a4d434737ed92ad00da9eabe7587c0"
+      },
+      {
+        "n": 25,
+        "source_f": 50,
+        "source_pts": 12800,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "fb2c10ca9c7a140bd414a30ebc3e84498a9b1f4ceb38ab1061b154556c9ec637"
+      },
+      {
+        "n": 26,
+        "source_f": 52,
+        "source_pts": 13312,
+        "active_camera": "CAM01_narrator",
+        "all_native_pose_camera_art_prop_sha256": "305cce1e519a64c31902e4e9abc180bb71c91048ef2317dd5383baa4a8bdb318"
+      },
+      {
+        "n": 27,
+        "source_f": 54,
+        "source_pts": 13824,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "e5b372c0c7fbf92e5a5da78777fa95c7603b789e3a80c642f5c3241ff12d063c"
+      },
+      {
+        "n": 28,
+        "source_f": 56,
+        "source_pts": 14336,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "7c2e41bd076e86faebe656175c8d7b922b8d1d42f57e6acfea523d508a4d443c"
+      },
+      {
+        "n": 29,
+        "source_f": 58,
+        "source_pts": 14848,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "a98efcbc919411bb8b101f6228fe67603c2ea25eba6950e36e57a54736a87f86"
+      },
+      {
+        "n": 30,
+        "source_f": 60,
+        "source_pts": 15360,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "9287edb83887584d10675146cdda261dbb692acaad4171efb9aa76c32e89fd03"
+      },
+      {
+        "n": 31,
+        "source_f": 62,
+        "source_pts": 15872,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "e88794b4bfa07f1804f56c8bfb9ee73a5572ee72799a6ceda5e3659f13207100"
+      },
+      {
+        "n": 32,
+        "source_f": 64,
+        "source_pts": 16384,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "53176fc15ebeb7769c740196eeaeebb577b52ead3021eca86cd426a45abf4fd3"
+      },
+      {
+        "n": 33,
+        "source_f": 66,
+        "source_pts": 16896,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "6b2fd6454906ff11a104cf33d63b36bc91fac1f638db47de109a1f3276e783fe"
+      },
+      {
+        "n": 34,
+        "source_f": 68,
+        "source_pts": 17408,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "59596a0a061f2d3f079e9624696f4e8a0a6be12e1c7af59d1caecde6e1a48b3d"
+      },
+      {
+        "n": 35,
+        "source_f": 70,
+        "source_pts": 17920,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "d5df6ed83cbceb9126509cd351497869ca0849b1f0c4e572ab043190c668884c"
+      },
+      {
+        "n": 36,
+        "source_f": 72,
+        "source_pts": 18432,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "e70d247c84063806a6f831ad26db4177aa719a5da7ed1bc6fe0d01c8f3572d69"
+      },
+      {
+        "n": 37,
+        "source_f": 74,
+        "source_pts": 18944,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "61484da7ea41029226075be9155a2e42f2c0513c9a329a9aa21367379053ac2a"
+      },
+      {
+        "n": 38,
+        "source_f": 76,
+        "source_pts": 19456,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "9f119c2e3c8739c4abb52010ae86566b3f4797d6cbc1b3782adb7afb48c2b0d5"
+      },
+      {
+        "n": 39,
+        "source_f": 78,
+        "source_pts": 19968,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "12a1b3b76c583132b972f1a1cf112710fd4fe39ff1d64f678e3efcef31a5b543"
+      },
+      {
+        "n": 40,
+        "source_f": 80,
+        "source_pts": 20480,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "a5bf69153844939688ba2dccf2e180ef29fc6c26220b3e3c9d1dedc6bc7d8d78"
+      },
+      {
+        "n": 41,
+        "source_f": 82,
+        "source_pts": 20992,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "a32daadcd63635b9f489781abefeb054e743fc1a120cf90b14a122b6ddb08dc2"
+      },
+      {
+        "n": 42,
+        "source_f": 84,
+        "source_pts": 21504,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "05288932e24fc317a0ea1aa206ff11a3f5d952766ce25d4147ec32fe8e3a1cd7"
+      },
+      {
+        "n": 43,
+        "source_f": 86,
+        "source_pts": 22016,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "483a932c9911bc7377bc8a414b4f9e5765ebaf646802c152f63f46404f8f739d"
+      },
+      {
+        "n": 44,
+        "source_f": 88,
+        "source_pts": 22528,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "357b8f3074e694e343a5d8486775a7c501a449acf5bcc95ba5c0f17d214cc75c"
+      },
+      {
+        "n": 45,
+        "source_f": 90,
+        "source_pts": 23040,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "f1cd96160f53ff68f3ca63511477dd01e13545bc63615304b37491b6f49e91cc"
+      },
+      {
+        "n": 46,
+        "source_f": 92,
+        "source_pts": 23552,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "a1b85b6adc9640f97be572a7b3131ff79dfef48500364d91eb09b33e7f02867e"
+      },
+      {
+        "n": 47,
+        "source_f": 94,
+        "source_pts": 24064,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "74a082f009f14c0ea6d210ac79be37a6b316ec17ef1a3da02621d157f8503b51"
+      },
+      {
+        "n": 48,
+        "source_f": 96,
+        "source_pts": 24576,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "ec7802e90b52f2274a14d4f4968e0e1599e429c300864a44faf51b32d8c0501a"
+      },
+      {
+        "n": 49,
+        "source_f": 98,
+        "source_pts": 25088,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "06b0d45889870d43a47bcc82abec5b85bc485d67e45699c929a6d9fe0a8a328e"
+      },
+      {
+        "n": 50,
+        "source_f": 100,
+        "source_pts": 25600,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "3d23ac6dffbcbb9472ca098cd53e012b5a04d33c4efb0467939c005d7a6e79f3"
+      },
+      {
+        "n": 51,
+        "source_f": 102,
+        "source_pts": 26112,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "dc501af50e88f058f9b40cd7e134c93c34d3957e0be537681fed0f68abe679a8"
+      },
+      {
+        "n": 52,
+        "source_f": 104,
+        "source_pts": 26624,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "083a70d546d3724137062cb41c50b482dab617371d2779f9d6cff485fb33c0cb"
+      },
+      {
+        "n": 53,
+        "source_f": 106,
+        "source_pts": 27136,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "6b283b84823e89bcfa6f655ed1432b1b992d3d93e8d1c2bd7051056701623894"
+      },
+      {
+        "n": 54,
+        "source_f": 108,
+        "source_pts": 27648,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "7517e502909c0bca06dc242a1e60d70e602f8cd5cfeae584edcb1f1a5bb010a6"
+      },
+      {
+        "n": 55,
+        "source_f": 110,
+        "source_pts": 28160,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "594b96f95bd8c94c43cf7c16e85ba52a23a9fee142b23e049c523f57febd0d54"
+      },
+      {
+        "n": 56,
+        "source_f": 112,
+        "source_pts": 28672,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "f846f9ff4c3ca6c2ab3a972e7fe65fdc89a00013697b02b1185d3f0676e55071"
+      },
+      {
+        "n": 57,
+        "source_f": 114,
+        "source_pts": 29184,
+        "active_camera": "CAM02_blue-bed",
+        "all_native_pose_camera_art_prop_sha256": "eac679a55f812ee50acfb6a528657f50091efa1f15e6463e9c477fc768d06822"
+      },
+      {
+        "n": 58,
+        "source_f": 116,
+        "source_pts": 29696,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "0c065f3e282122884e4f3f21900944d39c1b96bf3ed3a74201fe40b934ed6e58"
+      },
+      {
+        "n": 59,
+        "source_f": 118,
+        "source_pts": 30208,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "2ed67fa949e32e6d3cbb91df1401dfd05c64272e28d587c2d823cab57b993625"
+      },
+      {
+        "n": 60,
+        "source_f": 120,
+        "source_pts": 30720,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "7b07a6af37059597ad24e9dd4e4335e9687a1a42f0e979358820367a144dcbfb"
+      },
+      {
+        "n": 61,
+        "source_f": 122,
+        "source_pts": 31232,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "bbfc2e60082436c8acd326ab0ac8f3ffc015e898cb09e013093cd2291066da63"
+      },
+      {
+        "n": 62,
+        "source_f": 124,
+        "source_pts": 31744,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "59371bbad9a3a4feba6b0ee31e1faedc513de20e0f427d22cb4e4c095b411ad4"
+      },
+      {
+        "n": 63,
+        "source_f": 126,
+        "source_pts": 32256,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "11660c1997451d68f54278babd2ab1059c0da05041bd51f93740a2d2fcad6b96"
+      },
+      {
+        "n": 64,
+        "source_f": 128,
+        "source_pts": 32768,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "9093df1dd262245780b291c7540d0efa649fd6f8b5a8c7bc78bf35ff64849fee"
+      },
+      {
+        "n": 65,
+        "source_f": 130,
+        "source_pts": 33280,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "f854f5a4b905f7e20c4fdfdc79ad6c452c0d99d3d99ab8a8c86ee208e4c29d25"
+      },
+      {
+        "n": 66,
+        "source_f": 132,
+        "source_pts": 33792,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "03635a4f8477b78b0d047b17d8455931a952fdf516aac52273675e8c89cf9042"
+      },
+      {
+        "n": 67,
+        "source_f": 134,
+        "source_pts": 34304,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "3de688ebe4213f2a8b86c89b946cfb8df34da4b182f793c44ecd99e6c6b97852"
+      },
+      {
+        "n": 68,
+        "source_f": 136,
+        "source_pts": 34816,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "3f18b92ce311214f68fe5f40b249cedd26f232c2146a190fa6c1fb44d598b1b2"
+      },
+      {
+        "n": 69,
+        "source_f": 138,
+        "source_pts": 35328,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "ea0b960a35dd26ef9402f3861eff974cfb0d486d9e2a0f2d771b3b640aeaa901"
+      },
+      {
+        "n": 70,
+        "source_f": 140,
+        "source_pts": 35840,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "8cda6e65bce2616952fcef96553f40098579f88226063b0bed5ecda94e7dd080"
+      },
+      {
+        "n": 71,
+        "source_f": 142,
+        "source_pts": 36352,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "b583774282e0f4face5bb84610c5a633bfe0c7c3d41702df1dd80218065b5d69"
+      },
+      {
+        "n": 72,
+        "source_f": 144,
+        "source_pts": 36864,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "bc1e3dfb0d45cf6c52be72aee4b8b65b89336b5e3f7deb084302925ef52cffa8"
+      },
+      {
+        "n": 73,
+        "source_f": 146,
+        "source_pts": 37376,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "fdef6f04956ad69d400601f03b804f870a6ac8fb5c560acc62a2db6be6ffceee"
+      },
+      {
+        "n": 74,
+        "source_f": 148,
+        "source_pts": 37888,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "e6c028dc33b2020dedd93717ec6a5812ac0b5828967b7adda526a0f64c950e20"
+      },
+      {
+        "n": 75,
+        "source_f": 150,
+        "source_pts": 38400,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "a293e1d50753e5cd2e6a0cc03d863ef874d1de0a4af47bc9cee87c1a1a0fccc4"
+      },
+      {
+        "n": 76,
+        "source_f": 152,
+        "source_pts": 38912,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "c296dab904718d7658982805e7bb0b926de14d1d58742d0d2b3518f5ea68338b"
+      },
+      {
+        "n": 77,
+        "source_f": 154,
+        "source_pts": 39424,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "135af4328dd323857e0ef3e4b3f179d42d9f24dab4c895ce82026cd0bb294856"
+      },
+      {
+        "n": 78,
+        "source_f": 156,
+        "source_pts": 39936,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "245daa6ec415d7be3419fde018ec3fe6d109fd0ee2cd6bc356b923cf5ad29be4"
+      },
+      {
+        "n": 79,
+        "source_f": 158,
+        "source_pts": 40448,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "d371eef0894539c66f587d4edb34ec9864726e075712ae64d770782b2867d177"
+      },
+      {
+        "n": 80,
+        "source_f": 160,
+        "source_pts": 40960,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "3cb6afe6e9cf2b1578d8c1a136b9bccd95c390b5b58f54ba888bd7691c983fe0"
+      },
+      {
+        "n": 81,
+        "source_f": 162,
+        "source_pts": 41472,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "6dfcbf878988812a08c99ca529a44d8ab9a7946b546be7ce0b5f40ad02b01afd"
+      },
+      {
+        "n": 82,
+        "source_f": 164,
+        "source_pts": 41984,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "e405b9065c5bc77778cdb5335228dfa0d601d91dba95f5c73d114f53ac7a4c59"
+      },
+      {
+        "n": 83,
+        "source_f": 166,
+        "source_pts": 42496,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "883f2c931a75697dba50935f08427dd9bae4ba51ec84594f1797f46a78d1b074"
+      },
+      {
+        "n": 84,
+        "source_f": 168,
+        "source_pts": 43008,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "072b1e879dcc04b599e5e01caa7f10cf9d4e059d781910656289e142ab3f3d5e"
+      },
+      {
+        "n": 85,
+        "source_f": 170,
+        "source_pts": 43520,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "cf05ef43df8a5cd67de3e66ee147dab6f403647e3edbb778f559ab99f25b4554"
+      },
+      {
+        "n": 86,
+        "source_f": 172,
+        "source_pts": 44032,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "f9adad5e054dc58b47f5f1159641f92c2a0b4b331b4275a6c108b07a3ca8788a"
+      },
+      {
+        "n": 87,
+        "source_f": 174,
+        "source_pts": 44544,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "c91e6d0de93e68213497277fb2a7ddeab7a97326dbee090568294b1116752589"
+      },
+      {
+        "n": 88,
+        "source_f": 176,
+        "source_pts": 45056,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "3abed4571b78368ec9785720270eff6f45510f80d002cb9e746308dc42c459ce"
+      },
+      {
+        "n": 89,
+        "source_f": 178,
+        "source_pts": 45568,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "d2270040e71945b85eeccf5bcab915600d829593680b714421ee6065589f2956"
+      },
+      {
+        "n": 90,
+        "source_f": 180,
+        "source_pts": 46080,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "d8d6d3dfb1254edae4e5ce5390060e96d075e1c961d2e9bca521a479506a3724"
+      },
+      {
+        "n": 91,
+        "source_f": 182,
+        "source_pts": 46592,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "4817dcce9842c8d299c2fea3cb2130ae67fde75e88b2237ece9fca96355139e5"
+      },
+      {
+        "n": 92,
+        "source_f": 184,
+        "source_pts": 47104,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "ea0cbb650d2e4d381c32db42e72b530c15cdf33a585ab305576f430570d51479"
+      },
+      {
+        "n": 93,
+        "source_f": 186,
+        "source_pts": 47616,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "566d540986163bfc1d463255bbe971597e022400375d759104bcab1611f8e1c2"
+      },
+      {
+        "n": 94,
+        "source_f": 188,
+        "source_pts": 48128,
+        "active_camera": "CAM03_yellow-bed",
+        "all_native_pose_camera_art_prop_sha256": "7dbadaacb7b81e2d49ec839d1c0d9dad3f0a76ec69edc43f625302316ce0978b"
+      },
+      {
+        "n": 95,
+        "source_f": 190,
+        "source_pts": 48640,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "66062fcc959031ef5e08c766ec81cd64a0233aa8bf0689a9a735f1ec66baa281"
+      },
+      {
+        "n": 96,
+        "source_f": 192,
+        "source_pts": 49152,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "a008879d4dec2c257e0d2b39e1e1e499b4bb78e4a2ba76b570136a51db33afec"
+      },
+      {
+        "n": 97,
+        "source_f": 194,
+        "source_pts": 49664,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "a2d52060c7bc735bd43458486b5ed64548fd8cf01ed2e8dcf6e8aefaec3f0490"
+      },
+      {
+        "n": 98,
+        "source_f": 196,
+        "source_pts": 50176,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "d720146daa7209a9d1b191ba85e536a15047372d2d3389ac402889faa53b5471"
+      },
+      {
+        "n": 99,
+        "source_f": 198,
+        "source_pts": 50688,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "9e3a405c0f4629d7341e7ed232a64a9a4841d29c4ff7152e228fcd3be144d0c3"
+      },
+      {
+        "n": 100,
+        "source_f": 200,
+        "source_pts": 51200,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "a53f67120996e0ff2e24484c0d8585eeabf4a3a6ae2299944e94d6e91e646969"
+      },
+      {
+        "n": 101,
+        "source_f": 202,
+        "source_pts": 51712,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "91f271435b1d493cb2feefd51c35d6e4d2939366bea34123afc15d067ad3363b"
+      },
+      {
+        "n": 102,
+        "source_f": 204,
+        "source_pts": 52224,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "78dd812adbb05812091f5b3d168cabed940456327a440913add563a704479d41"
+      },
+      {
+        "n": 103,
+        "source_f": 206,
+        "source_pts": 52736,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "93e4e6c6fa2aa9a487b2c7bcd21876cf4b06c8fac1ef1c9f99eb0c4221b37d11"
+      },
+      {
+        "n": 104,
+        "source_f": 208,
+        "source_pts": 53248,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "747befdb939ed70a4a4237474093b953697401797cf718d3a0eeb359c87a1a5c"
+      },
+      {
+        "n": 105,
+        "source_f": 210,
+        "source_pts": 53760,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "74239b5907c55042af8974e0ebade628902d29223ef51b092e61ac7339124e7c"
+      },
+      {
+        "n": 106,
+        "source_f": 212,
+        "source_pts": 54272,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "8ca9be3bd493bf6a4156f02472e9aaa24196dc3c5444c78fe6f9dfe4a66b548f"
+      },
+      {
+        "n": 107,
+        "source_f": 214,
+        "source_pts": 54784,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f6fcc83a2130b8e6ab279df23757a84171c7a61f9181f9a8b4169da0cc551f03"
+      },
+      {
+        "n": 108,
+        "source_f": 216,
+        "source_pts": 55296,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f0b04f42b4b4b9dbe58cbd89855e2fe3046089912c4e4a68231822d09478c0ae"
+      },
+      {
+        "n": 109,
+        "source_f": 218,
+        "source_pts": 55808,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "de32f41975d8f180711a9162324a660a5db3afb19c7127651bcf937d713d4b0f"
+      },
+      {
+        "n": 110,
+        "source_f": 220,
+        "source_pts": 56320,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f9fe5f8eb3c74e78cbf04d9b871a2965f9dbbcbaf130e92b9d739589ddbbcd02"
+      },
+      {
+        "n": 111,
+        "source_f": 222,
+        "source_pts": 56832,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "fd15598ddd507d08b77e27e8fbffa3eca63550c30456604e0c81214f6af67ca6"
+      },
+      {
+        "n": 112,
+        "source_f": 224,
+        "source_pts": 57344,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "58bfe9ee0da58f7c01509b3d319d67f2f171235e111bc209159cf3e78405cfa1"
+      },
+      {
+        "n": 113,
+        "source_f": 226,
+        "source_pts": 57856,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "e66f8d649be27a278af0fbc08b0852f12211cdfca16d3abc92eaf6090f8376b6"
+      },
+      {
+        "n": 114,
+        "source_f": 228,
+        "source_pts": 58368,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "2184749888b6b06d08b68b079574c4d6f72069e2d43aa2048cfd4f37f6c7e0ea"
+      },
+      {
+        "n": 115,
+        "source_f": 230,
+        "source_pts": 58880,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "9a700c19eb2c88d8ec487a9b88a551c66bd4439f6c42273159fac37eaf3cb192"
+      },
+      {
+        "n": 116,
+        "source_f": 232,
+        "source_pts": 59392,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "c8e8c34fff14620e0a550a7471e7227fab9bf361fc17c5f2fc22ca000f899daa"
+      },
+      {
+        "n": 117,
+        "source_f": 234,
+        "source_pts": 59904,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "c0a4747375753b603c8ed3bdd24d14b60570582137557bb518bf5f25386a0ea6"
+      },
+      {
+        "n": 118,
+        "source_f": 236,
+        "source_pts": 60416,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f482f8c26b4497ab53f33b340c75895200247b19f3e3f9b68c4be8bd925bb852"
+      },
+      {
+        "n": 119,
+        "source_f": 238,
+        "source_pts": 60928,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "d2ae2dec88745c27a4b915c37334adf85de5ae1bddc67438edd9fa77cdf53621"
+      },
+      {
+        "n": 120,
+        "source_f": 240,
+        "source_pts": 61440,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "902019040bcb312c083e5e620b9d2244159b064ddcca3279a7ace41909121a63"
+      },
+      {
+        "n": 121,
+        "source_f": 242,
+        "source_pts": 61952,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "30f9e8986431ad8bdc8b72fbafd1018fae77216d31d74198dc5db68724e815c2"
+      },
+      {
+        "n": 122,
+        "source_f": 244,
+        "source_pts": 62464,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "53ee7d21615715292b338166b2bdcf8d63dc25dafcaec597a6eec4ca5929e0f2"
+      },
+      {
+        "n": 123,
+        "source_f": 246,
+        "source_pts": 62976,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "c628eed57cb9aa010984fb9fdd6d3d3cffb607d952062984bd49810f12ef3f9c"
+      },
+      {
+        "n": 124,
+        "source_f": 248,
+        "source_pts": 63488,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "f0ad0d1b3d459a55119c986b7b8cb4848d71db2fb292ffc5072458b702566b8d"
+      },
+      {
+        "n": 125,
+        "source_f": 250,
+        "source_pts": 64000,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "1abd2df07850a48db6066463fa2118aa666ff8870340deb93fe6689c759ff4f3"
+      },
+      {
+        "n": 126,
+        "source_f": 252,
+        "source_pts": 64512,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "50bf9067148d4172deae31813e686892b64faf6f123030be151ca20840201424"
+      },
+      {
+        "n": 127,
+        "source_f": 254,
+        "source_pts": 65024,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "d3fdaa62677fa248f405125d0b61245bff0e8129b60975a9dee265b81d61de53"
+      },
+      {
+        "n": 128,
+        "source_f": 256,
+        "source_pts": 65536,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "45457b57e9b2ea40ead70532c0b9719d02424180a8a2c75d2f8bafde4cb94c19"
+      },
+      {
+        "n": 129,
+        "source_f": 258,
+        "source_pts": 66048,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "6acaf3dd657c6fc1743d56492494407222f39f896e878703ed87a27b46e267c3"
+      },
+      {
+        "n": 130,
+        "source_f": 260,
+        "source_pts": 66560,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "1283b9f7ba37f509cb8471ef1375bbc6ef03c4f6553f54fb09f6feba337844a0"
+      },
+      {
+        "n": 131,
+        "source_f": 262,
+        "source_pts": 67072,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "6d621d02194115fae60e48188b6b7c58db8f508bea762401520f78c0d33eada7"
+      },
+      {
+        "n": 132,
+        "source_f": 264,
+        "source_pts": 67584,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "d35c89bc2db22b0560e18035f9b0500997bda8a1fe0f0dc69ab1f743fdcbfb0d"
+      },
+      {
+        "n": 133,
+        "source_f": 266,
+        "source_pts": 68096,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "1ffaa427cff30e1edec727dc6985ff979a07d589b2598a5d69afedb9d2a32030"
+      },
+      {
+        "n": 134,
+        "source_f": 268,
+        "source_pts": 68608,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "c76ec08aa76a1800c27fd8dc0f2bb8791ffed9d92b6a25f63b219dfc529cbb8d"
+      },
+      {
+        "n": 135,
+        "source_f": 270,
+        "source_pts": 69120,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "3f55684c81701a530911613962dae39170afa4eebe468d0a900817bc56132a94"
+      },
+      {
+        "n": 136,
+        "source_f": 272,
+        "source_pts": 69632,
+        "active_camera": "CAM04_rule-example",
+        "all_native_pose_camera_art_prop_sha256": "38a531542f73f142fd74ff4122fb7c4851229fc47e198e0b5b916880ecbb54fe"
+      },
+      {
+        "n": 137,
+        "source_f": 274,
+        "source_pts": 70144,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "c2cc26690247e92787604a339d463079aacd152498485b0d44bdf939a601e143"
+      },
+      {
+        "n": 138,
+        "source_f": 276,
+        "source_pts": 70656,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "17bfac72aa0b1f3648f15ab319b8fb85840ce2d803cdec23e6c1a4a656a8f99a"
+      },
+      {
+        "n": 139,
+        "source_f": 278,
+        "source_pts": 71168,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "e3c881679b6b892d680fca33e1423fd9c1d9ac274dde44c058ce98c59b42d87a"
+      },
+      {
+        "n": 140,
+        "source_f": 280,
+        "source_pts": 71680,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "e00abc259db0db41ca4dd008741ac306984e588749aa48c0084e2f67439de842"
+      },
+      {
+        "n": 141,
+        "source_f": 282,
+        "source_pts": 72192,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "b8b352fc3f5adc84f43e65a5e1a7932c5ea07b34bad1abc7e60695404bbbe1a9"
+      },
+      {
+        "n": 142,
+        "source_f": 284,
+        "source_pts": 72704,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "675e3c8e5252cc1daef1c208087983f9d631fae4a3fcf7ff7273e1dfeee18a24"
+      },
+      {
+        "n": 143,
+        "source_f": 286,
+        "source_pts": 73216,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "140ea31e0ac45ae7c7d3ddbc0e0809d204ba9b9ef3e7bef0c56e589d87bc5fd3"
+      },
+      {
+        "n": 144,
+        "source_f": 288,
+        "source_pts": 73728,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "465c387abc6fd8485ad37c6d9577e38db8b08f4993407bf3230b5718cc85534b"
+      },
+      {
+        "n": 145,
+        "source_f": 290,
+        "source_pts": 74240,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "74b6d80dd61bc181a8eeee38651ef3c314bf57c2a8e1e5720ab27f7b426c009f"
+      },
+      {
+        "n": 146,
+        "source_f": 292,
+        "source_pts": 74752,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "1ddde2ae318395b2014e0b5f20b3d9553cd36c0938f4ea6c5caec452cad679c2"
+      },
+      {
+        "n": 147,
+        "source_f": 294,
+        "source_pts": 75264,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "5ed0422afd384b02136c23d0a9a8e06e5c29b25c6e01937390c28682fe7b39c1"
+      },
+      {
+        "n": 148,
+        "source_f": 296,
+        "source_pts": 75776,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "1f92bd5280885bddadf5e14da046357e2fe2503b4f053b79450f16ca76085153"
+      },
+      {
+        "n": 149,
+        "source_f": 298,
+        "source_pts": 76288,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "b3fd60022a4d34b74a29de9b1374f850800c7ae53eb1195209132a591a0258a1"
+      },
+      {
+        "n": 150,
+        "source_f": 300,
+        "source_pts": 76800,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "613029f85e641faf63cc5123ee4d024014fc11d942948ac724e4bf2f131af708"
+      },
+      {
+        "n": 151,
+        "source_f": 302,
+        "source_pts": 77312,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "8e28e3ea9ebc995bd2a038f670f285156e3531d2e7ffe8f802411fca280911ec"
+      },
+      {
+        "n": 152,
+        "source_f": 304,
+        "source_pts": 77824,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "480e952eeea1be002f59d22dc3c64aeb21c9c84362721fd20e0a107a507777d7"
+      },
+      {
+        "n": 153,
+        "source_f": 306,
+        "source_pts": 78336,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "95d4be362d55b93eca684116ab5c07e5e1ab8e4fbb919d0a62d297fdfa557cae"
+      },
+      {
+        "n": 154,
+        "source_f": 308,
+        "source_pts": 78848,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "2705fb7075dbcd9a899e41b3c64252a3070c7ad793619ab4806c190719c83853"
+      },
+      {
+        "n": 155,
+        "source_f": 310,
+        "source_pts": 79360,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "865973e55881eda57c336f2b308aca362f9fde076caf96a9a18ca7c84e5da3d4"
+      },
+      {
+        "n": 156,
+        "source_f": 312,
+        "source_pts": 79872,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "f3f30846779178b3806846ffa8f75f27ef1b85dfe4b941e0f26d671afec52022"
+      },
+      {
+        "n": 157,
+        "source_f": 314,
+        "source_pts": 80384,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "a6078661a1a81695bb5c12e8f34a8310ac23f649e6cd1c339217ab5fbce5d521"
+      },
+      {
+        "n": 158,
+        "source_f": 316,
+        "source_pts": 80896,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "cd4ead4c47d7d229a37a0c709bbd7d7fe24e937b326be19e133f65f24d8979f9"
+      },
+      {
+        "n": 159,
+        "source_f": 318,
+        "source_pts": 81408,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "843be77cc3eda92bf701c72ec823ff83444d157ef1c788d230d07f7bbb7ab792"
+      },
+      {
+        "n": 160,
+        "source_f": 320,
+        "source_pts": 81920,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "4a2e0ab20e91d2a32c8a372558419e589dd7d55c638140116d0708fe7098b173"
+      },
+      {
+        "n": 161,
+        "source_f": 322,
+        "source_pts": 82432,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "00151b901eef48a0e0aa9250da2f42e4cfa183e7e7f644139eb02aa9240be6d9"
+      },
+      {
+        "n": 162,
+        "source_f": 324,
+        "source_pts": 82944,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "f7afa3dbbbd0a03ff86287691cf36d9dddf835856f03ad5f94cdf28fe1a72cdb"
+      },
+      {
+        "n": 163,
+        "source_f": 326,
+        "source_pts": 83456,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "6fe42ff71d038b006776f5363a23e0d3b4ede2f16eb443d6806418abe056ad7d"
+      },
+      {
+        "n": 164,
+        "source_f": 328,
+        "source_pts": 83968,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "9aeb000e0283350815dca20363ea855f7f274447ed8db67498635a947454a903"
+      },
+      {
+        "n": 165,
+        "source_f": 330,
+        "source_pts": 84480,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "0fb8a769a24a04d807dde7f4f8038cc4ac0d94fe9d62af09a92977291f80085d"
+      },
+      {
+        "n": 166,
+        "source_f": 332,
+        "source_pts": 84992,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "5e5c0e87dc36d56b101fb27a30d4f5216162edba30d9ad65437b550000d79ee1"
+      },
+      {
+        "n": 167,
+        "source_f": 334,
+        "source_pts": 85504,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "02bfc83b978f309369018af3f18c07af0f15ea4104a293f196d4f5922201417d"
+      },
+      {
+        "n": 168,
+        "source_f": 336,
+        "source_pts": 86016,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "139d6d1bece6f8f66287d109b207d0f3446f07f1890dc23c8c843abd2c4ca5b6"
+      },
+      {
+        "n": 169,
+        "source_f": 338,
+        "source_pts": 86528,
+        "active_camera": "CAM05_win-example",
+        "all_native_pose_camera_art_prop_sha256": "c51c90eb755deccb3a189543b592de5ad41f6fce14d8df096b46e973b1f80766"
+      }
+    ],
+    "native_sha256": "f6dd9c59bd75f0d2499ca4df685ccaac8436909ef072d3edce54727450248f40"
+  },
+  "all170_native_states_exact": true
+}
