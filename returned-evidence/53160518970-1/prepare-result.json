@@ -1,0 +1,361 @@
+{
+  "checks": {
+    "active_roles": [
+      "DAD | R6",
+      "DOG03",
+      "MOM_REAL",
+      "Redhead",
+      "SISTER03"
+    ],
+    "actual_role_anchors": [
+      {
+        "actor": "Redhead",
+        "error": 3.8786665010007887e-10,
+        "output_ordinal": 0,
+        "role": "lead",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "SISTER03",
+        "error": 3.260184137374451e-10,
+        "output_ordinal": 0,
+        "role": "sister",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "DOG03",
+        "error": 6.472944658398766e-10,
+        "output_ordinal": 52,
+        "role": "dog",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "SISTER03",
+        "error": 5.062346664300431e-10,
+        "output_ordinal": 100,
+        "role": "sister",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "MOM_REAL",
+        "error": 4.852137579028182e-10,
+        "output_ordinal": 127,
+        "role": "mom",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "DAD | R6",
+        "error": 5.786329573492436e-10,
+        "output_ordinal": 127,
+        "role": "dad",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "Redhead",
+        "error": 3.304818200809864e-10,
+        "output_ordinal": 127,
+        "role": "lead",
+        "tolerance": 0.015
+      },
+      {
+        "actor": "MOM_REAL",
+        "error": 5.669616149783991e-10,
+        "output_ordinal": 100,
+        "role": "mom",
+        "tolerance": 0.015
+      }
+    ],
+    "cinematic": {
+      "scene": "S01",
+      "segments": [
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "family-livingroom",
+          "mid_camera": {
+            "active": "01 · Lernspiel",
+            "forward": [
+              -0.051430717,
+              0.997546911,
+              -0.047489077
+            ],
+            "lens": 29.276887894,
+            "ortho_scale": 6.0,
+            "position": [
+              1.100000024,
+              -14.36415863,
+              4.617592335
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.002455698,
+              0.047425535,
+              0.998871803
+            ]
+          },
+          "range": [
+            0,
+            41
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Same actual room, no name relabeling.",
+          "set_structure": "eb92c201cbdbdb5488766ce191744711355c24cc79bea5ae00b91b69bb669c29",
+          "transition": "start",
+          "view_reuse_reason": ""
+        },
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "family-livingroom",
+          "mid_camera": {
+            "active": "02 · Hund ist KUH",
+            "forward": [
+              -0.008692819,
+              0.992831469,
+              -0.11920619
+            ],
+            "lens": 30.563404083,
+            "ortho_scale": 6.0,
+            "position": [
+              -2.014349937,
+              -11.899999619,
+              3.099999905
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.00104368,
+              0.119201668,
+              0.992869556
+            ]
+          },
+          "range": [
+            42,
+            57
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Same actual room, no name relabeling.",
+          "set_structure": "eb92c201cbdbdb5488766ce191744711355c24cc79bea5ae00b91b69bb669c29",
+          "transition": "cut",
+          "view_reuse_reason": "Same source living room frontal geography deliberately retained; changed storyline role grouping and source camera crop/prop reveal, not duplicate unexplained shot."
+        },
+        {
+          "actual_distinct_art_hits": 5,
+          "location_id": "family-livingroom",
+          "mid_camera": {
+            "active": "02 · Hund ist KUH",
+            "forward": [
+              -0.032325841,
+              0.982477486,
+              -0.183557153
+            ],
+            "lens": 37.623180389,
+            "ortho_scale": 6.0,
+            "position": [
+              4.370185852,
+              -12.449999809,
+              4.150000095
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.006036207,
+              0.183457866,
+              0.98300916
+            ]
+          },
+          "range": [
+            58,
+            81
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Same actual room, no name relabeling.",
+          "set_structure": "eb92c201cbdbdb5488766ce191744711355c24cc79bea5ae00b91b69bb669c29",
+          "transition": "continue",
+          "view_reuse_reason": ""
+        },
+        {
+          "actual_distinct_art_hits": 4,
+          "location_id": "family-livingroom",
+          "mid_camera": {
+            "active": "04 · So süss",
+            "forward": [
+              0.397835642,
+              0.911606252,
+              -0.1034455
+            ],
+            "lens": 35.409122467,
+            "ortho_scale": 6.0,
+            "position": [
+              -2.388713121,
+              -8.128770828,
+              3.464810371
+            ],
+            "type": "PERSP",
+            "up": [
+              0.041361332,
+              0.094816662,
+              0.994635165
+            ]
+          },
+          "range": [
+            82,
+            114
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Same actual room, no name relabeling.",
+          "set_structure": "eb92c201cbdbdb5488766ce191744711355c24cc79bea5ae00b91b69bb669c29",
+          "transition": "cut",
+          "view_reuse_reason": "Same source living room frontal geography deliberately retained; changed storyline role grouping and source camera crop/prop reveal, not duplicate unexplained shot."
+        },
+        {
+          "actual_distinct_art_hits": 3,
+          "location_id": "family-livingroom",
+          "mid_camera": {
+            "active": "05 · Familie sagt nicht Nein",
+            "forward": [
+              0.089489847,
+              0.995886922,
+              -0.014178425
+            ],
+            "lens": 40.660923004,
+            "ortho_scale": 6.0,
+            "position": [
+              -1.399999976,
+              -16.193098068,
+              3.74059701
+            ],
+            "type": "PERSP",
+            "up": [
+              0.001270536,
+              0.014121424,
+              0.999899626
+            ]
+          },
+          "range": [
+            115,
+            139
+          ],
+          "scene": "S01",
+          "set_reuse_reason": "Same actual room, no name relabeling.",
+          "set_structure": "eb92c201cbdbdb5488766ce191744711355c24cc79bea5ae00b91b69bb669c29",
+          "transition": "cut",
+          "view_reuse_reason": "Same source living room frontal geography deliberately retained; changed storyline role grouping and source camera crop/prop reveal, not duplicate unexplained shot."
+        }
+      ]
+    },
+    "status": "FULL actual merged stock numerical cinematic and role/identity/asset scopes; physical candidate adjudication and stock init still pending."
+  },
+  "frames": 140,
+  "global_numerical_gate_ok": true,
+  "native_evidence_sha256": "f1ad2a83b6bb8fd737e4b6d36ef71b9ae4dd594a8445a1841ededfb55d391661",
+  "native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+  "rendered_frames": 0,
+  "scope": "actual stock native evidence four shards, exact whole-source scene numerical role/cinematic preflight; independent physical candidate decisions and full stock init not yet complete.",
+  "shards": [
+    {
+      "blender_first_frame": 1,
+      "collection_spec_sha256": "1c635304c33f8fe14546a3c26739309a8c1d5d247fc516a3b83f9c480ef7807e",
+      "frames": 35,
+      "full_spec_sha256": "e5f0ddb3b61a95edad41fe428eac315114ec1dcc9db3ee4a5197df885a9223a1",
+      "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+      "job_id": 164619808821,
+      "manifest_sha256": "0f7fbf073ba6f1fbc041213bc38affe4d7a7aa922b5e75c70935c8627f1e2f67",
+      "native_evidence_sha256": "723ffdde29a65e13866803cdf3e7ad03dcd38311853b8cae4027f0c9ef35bec9",
+      "native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+      "range": [
+        0,
+        34
+      ],
+      "rendered_frames": 0,
+      "return_commit": "460a646505a8a159746ec7953470aea44369e87d",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-r11-stock-return-53160518970-1-00",
+      "runner_name": "GitHub Actions 1000000801",
+      "schema": 1,
+      "shard": "00",
+      "static_sha256": "0b40f9e357cdeccbe34d4d45c69d6e8dd6627e1394609f17128a8ccacd28deac",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164619808821,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 36,
+      "collection_spec_sha256": "e2a6200acebacc56767b2f49c2d781ff3e21b1baeb3fcd1d0825e42d0d07750d",
+      "frames": 35,
+      "full_spec_sha256": "e5f0ddb3b61a95edad41fe428eac315114ec1dcc9db3ee4a5197df885a9223a1",
+      "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+      "job_id": 164619808793,
+      "manifest_sha256": "cc2f0641ca2fd3da4d7cff3c3f8b44342ef7bcf541c8a8cac65bb4b1db29c26e",
+      "native_evidence_sha256": "501b1e950c07e88b769fc7a2a364727b842558b49b58b38ab0ef4530892a66a6",
+      "native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+      "range": [
+        35,
+        69
+      ],
+      "rendered_frames": 0,
+      "return_commit": "bc8ce5a1c1bc6fba5334ecea2b1fe773c326f316",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-r11-stock-return-53160518970-1-01",
+      "runner_name": "GitHub Actions 1000000799",
+      "schema": 1,
+      "shard": "01",
+      "static_sha256": "0b40f9e357cdeccbe34d4d45c69d6e8dd6627e1394609f17128a8ccacd28deac",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164619808793,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 71,
+      "collection_spec_sha256": "7d702ef0ecc2528bd5d8d6560be0a42833a861064cf09562f7e3b9d0f2b441f1",
+      "frames": 35,
+      "full_spec_sha256": "e5f0ddb3b61a95edad41fe428eac315114ec1dcc9db3ee4a5197df885a9223a1",
+      "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+      "job_id": 164619808839,
+      "manifest_sha256": "9669a8c08ed00039b7d4b269c62d4240cd0f61dc5c338f4742538910707c39fd",
+      "native_evidence_sha256": "89f8cc90ec356ecfb4cd0a5ffea82e9b93bcb62207f194a3eb05cef20c1896ec",
+      "native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+      "range": [
+        70,
+        104
+      ],
+      "rendered_frames": 0,
+      "return_commit": "26515dc988de959a4eadb1d0d6201b0d4ede9b24",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-r11-stock-return-53160518970-1-02",
+      "runner_name": "GitHub Actions 1000000800",
+      "schema": 1,
+      "shard": "02",
+      "static_sha256": "0b40f9e357cdeccbe34d4d45c69d6e8dd6627e1394609f17128a8ccacd28deac",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164619808839,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 106,
+      "collection_spec_sha256": "3218dd9ae171fb78f2755ca149a045d9b5673f0991129d72a85a0accde8d9932",
+      "frames": 35,
+      "full_spec_sha256": "e5f0ddb3b61a95edad41fe428eac315114ec1dcc9db3ee4a5197df885a9223a1",
+      "inventory_sha256": "5e158ad09d286da9a967aa6830de6e81c0f1f94f3338141f1716ad44473325db",
+      "job_id": 164619808544,
+      "manifest_sha256": "651c0c91940ea55458d1c9ce74af5593f8de416831600a16f81492719c6b63a6",
+      "native_evidence_sha256": "7ceaf3fb6b2a590a0f93fdd06c8292ad7f39caa1a1d550e671e8689dd7a36dec",
+      "native_sha256": "0866972239018b2b4337e20c8c92da05061b41328b9c23787c84a0521dfed127",
+      "range": [
+        105,
+        139
+      ],
+      "rendered_frames": 0,
+      "return_commit": "69b8a6b50dfad4d69f6d2cb3b4c5a6c90aacbfdc",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep03-r11-stock-return-53160518970-1-03",
+      "runner_name": "GitHub Actions 1000000798",
+      "schema": 1,
+      "shard": "03",
+      "static_sha256": "0b40f9e357cdeccbe34d4d45c69d6e8dd6627e1394609f17128a8ccacd28deac",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164619808544,
+      "terminal_status": "completed"
+    }
+  ]
+}
