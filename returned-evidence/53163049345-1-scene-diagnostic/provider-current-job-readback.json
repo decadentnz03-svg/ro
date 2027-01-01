@@ -1,0 +1,89 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 164627749167,
+      "run_id": 53163049345,
+      "workflow_name": "JFCH01 R18 single scene representative diagnostic only",
+      "head_branch": "jax-family/de-ch-20270101/ep01-r20-diagnostic",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53163049345",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmVJQZLw",
+      "head_sha": "fee0fdefd265edcf67137f68bc076c37c4a92719",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164627749167",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53163049345/job/164627749167",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T16:04:06Z",
+      "started_at": "2027-01-01T16:04:11Z",
+      "completed_at": null,
+      "name": "scene-diagnostic-only",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T16:04:11Z",
+          "completed_at": "2027-01-01T16:04:12Z"
+        },
+        {
+          "name": "Check out exact immutable one-scene diagnostic inputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T16:04:12Z",
+          "completed_at": "2027-01-01T16:04:13Z"
+        },
+        {
+          "name": "Install exact official Blender, native graphics and verification tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T16:04:13Z",
+          "completed_at": "2027-01-01T16:04:53Z"
+        },
+        {
+          "name": "Actual GitHub standard provider and exact one-frame stock admission",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T16:04:53Z",
+          "completed_at": null
+        },
+        {
+          "name": "Actual one original camera scene PNG (diagnostic only)",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Return only generated diagnostic evidence (no paid artifact)",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Check out exact immutable one-scene diagnostic inputs",
+          "status": "pending",
+          "conclusion": null,
+          "number": 12,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164627749167",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000821,
+      "runner_name": "GitHub Actions 1000000821",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
