@@ -45,6 +45,7 @@ jobs:
           sudo apt-get install -y -qq ffmpeg xvfb mesa-utils libgl1-mesa-dri
           python -m pip install --disable-pip-version-check Pillow==11.0.0
       - name: Actual GitHub standard provider and exact one-frame stock admission
+        id: admission
         shell: bash
         env:
           GH_REVIEW_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -84,8 +85,16 @@ jobs:
           (work/'spec.json').write_text(json.dumps(one,indent=2)+'\n')
           PY
           python -B production-v1-system/v1.py style-collect "$RUNNER_TEMP/jfch-scene-diagnostic-identity" "$out/actual-one-frame-stock.json" --threads 2 > "$out/actual-one-frame-stock-receipt.json"
-          python -B production-v1-system/scene_diagnostic_admission.py "$JOB_DIR" "$out"
+          if python -B production-v1-system/scene_diagnostic_admission.py "$JOB_DIR" "$out"; then
+            test -f "$out/scene-diagnostic-admission.json"
+            printf 'admitted=true\n' >> "$GITHUB_OUTPUT"
+          else
+            test -f "$out/admission-failure.json"
+            test ! -e "$out/scene-diagnostic-admission.json"
+            printf 'admitted=false\n' >> "$GITHUB_OUTPUT"
+          fi
       - name: Actual one original camera scene PNG (diagnostic only)
+        if: steps.admission.outputs.admitted == 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -119,13 +128,18 @@ jobs:
           out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-scene-diagnostic"
           python -B - "$out" <<'PY'
           import pathlib,sys
-          p=pathlib.Path(sys.argv[1]);fixed={'provider-repository-readback.json','provider-current-job-readback.json','actual-runtime.json','actual-one-frame-stock.json','actual-one-frame-stock-receipt.json','scene-diagnostic-admission.json','actual-blender-diagnostic.log','actual-scene-diagnostic-receipt.json','n346.png'}
+          p=pathlib.Path(sys.argv[1]);base={'provider-repository-readback.json','provider-current-job-readback.json','actual-runtime.json','actual-one-frame-stock.json','actual-one-frame-stock-receipt.json'}
+          fixed=base|({'admission-failure.json'}if (p/'admission-failure.json').is_file()else {'scene-diagnostic-admission.json','actual-blender-diagnostic.log','actual-scene-diagnostic-receipt.json','n346.png'})
+          if 'admission-failure.json' in fixed:
+              import json
+              r=json.loads((p/'admission-failure.json').read_text())
+              assert r['rendered_frames']==0 and r['status']=='FAILED_EXACT_ADMISSION_NO_RENDER' and not (p/'n346.png').exists()
           assert {f.relative_to(p).as_posix()for f in p.rglob('*')if f.is_file()}==fixed and all(not f.is_symlink()for f in p.rglob('*'))
           PY
           (cd "$out"; find . -type f ! -name SHA256SUMS -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS)
           git add -- "$out/"
           while IFS= read -r file; do case "$file" in "$out/"*) ;; *) exit 2;; esac; done < <(git diff --cached --name-only)
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S03 R3 actual one-scene representative n346 diagnostic PNG $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S03 R3 actual one-scene representative n346 outcome (exact pass or admission failure evidence) $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
           export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
           cat > "$GIT_ASKPASS" <<'ASKPASS'
           #!/bin/sh
@@ -139,3 +153,9 @@ jobs:
           test "$remote_head" = "$GITHUB_SHA"
           git push origin "HEAD:$EXPECTED_BRANCH"
           unset GH_RETURN_TOKEN GIT_ASKPASS
+      - name: Fail closed after returning exact actual admission discrepancy
+        if: steps.admission.outputs.admitted == 'false'
+        shell: bash
+        run: |
+          echo 'Exact admission failed; actual immutable snapshot and field differences returned. Zero rendered; no approval.'
+          exit 1

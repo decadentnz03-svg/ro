@@ -37,7 +37,11 @@ def data_gate(root,actual,plan):
  assert src['source_F']==SOURCE and src['source_pts']==PTS and set(src['source_visible_roles'])==set(view['role_vis'])=={'Redhead','DOG03'} and src['source_visual_genuine_Misc_candidates']['Redhead']['genuine_Misc_ID']==22 and view['actual_Redhead_source_color']==[0,0,0,0] and src['source_sleep_fx']=='dog blue Z visible'
  assert sum(x['object'].startswith('S03 source DOG03 sleep Z ')for x in view['visible_fx'])==3
  fr=actual['frames'][str(ORD)];prior=local['frames'][str(ORD)]
- assert set(fr['fixed']['cast'])==active and set(fr['art'])==set(inv['art']) and set(fr['fixed']['prop_motion'])==set(inv['prop_anchors']) and fr['fixed']==prior['fixed'] and fr['art']==prior['art']
+ assert set(fr['fixed']['cast'])==active, 'actual complete fixed cast registry differs'
+ assert set(fr['art'])==set(inv['art']), 'actual full art registry differs'
+ assert set(fr['fixed']['prop_motion'])==set(inv['prop_anchors']), 'actual physical prop registry differs'
+ assert fr['fixed']==prior['fixed'], 'actual fixed data digest differs from exact current local data'
+ assert fr['art']==prior['art'], 'actual art data digest differs from exact current local data'
  cam=actual['cinematic'][str(ORD)];ref=local['cinematic'][str(ORD)]
  assert fr['fixed']['active_camera']==cam['camera']['active']==ref['camera']['active']==view['camera']['name']==CAM and not cam['camera_inside_closed_solid'] and not cam['near_clip_geometry']
  assert cam['camera']['type']==ref['camera']['type']=='PERSP' and math.dist(cam['camera']['position'],ref['camera']['position'])<1e-5 and math.dist(cam['camera']['forward'],ref['camera']['forward'])<1e-5 and math.dist(cam['camera']['up'],ref['camera']['up'])<1e-5 and abs(cam['camera']['lens']-ref['camera']['lens'])<1e-5
@@ -53,5 +57,24 @@ def main():
  j=[q for q in jobs if q['name']==env['GITHUB_JOB'] and q['head_sha']==env['GITHUB_SHA'] and q['runner_name']==env['RUNNER_NAME'] and q['run_id']==int(env['GITHUB_RUN_ID']) and q['run_attempt']==int(env['GITHUB_RUN_ATTEMPT'])]
  assert len(j)==1 and j[0]['id']==rt['job_id'] and j[0]['status']=='in_progress' and 'ubuntu-22.04'in j[0]['labels'] and rt['manifest_sha256']==H(root/'SCENE_DIAGNOSTIC_SHA256SUMS')
  assert receipt['native_sha256']==N and receipt['snapshot_sha256']==H(out/'actual-one-frame-stock.json') and receipt['frames']==1
- result=data_gate(root,actual,plan);result.update({'status':'REVIEW_ONLY_ADMITTED_NO_V11_LOCK','schema':1,'plan_sha256':H(root/'scene-diagnostic-plan.json'),'native_sha256':N,'actual_snapshot_sha256':H(out/'actual-one-frame-stock.json'),'actual_runtime_sha256':H(out/'actual-runtime.json'),'actual_collector_receipt_sha256':H(out/'actual-one-frame-stock-receipt.json'),'run_id':rt['run_id'],'job_id':rt['job_id'],'one_png_only':True});(out/'scene-diagnostic-admission.json').write_text(json.dumps(result,indent=2)+'\n');print('Actual source S03 one n346 original-camera review only; no V1.1')
+ try:
+  result=data_gate(root,actual,plan)
+ except Exception as exc:
+  import traceback
+  local=rd(root/'S03-current-local-n346-stock.json')
+  fr=actual.get('frames',{}).get(str(ORD),{});prior=local.get('frames',{}).get(str(ORD),{})
+  differences=[]
+  def diff(a,z,px):
+   if a==z:return
+   if isinstance(a,dict) and isinstance(z,dict):
+    for k in sorted(a.keys()|z.keys()):diff(a.get(k),z.get(k),px+[k])
+   elif isinstance(a,list) and isinstance(z,list) and len(a)==len(z):
+    for i,(v,w) in enumerate(zip(a,z)):diff(v,w,px+[i])
+   else:differences.append({'field':px,'expected_local':a,'actual_provider':z,'numeric_abs_delta':abs(float(a)-float(z)) if type(a)in (int,float) and type(z)in (int,float) else None})
+  diff(prior.get('fixed'),fr.get('fixed'),['frames',str(ORD),'fixed']);diff(prior.get('art'),fr.get('art'),['frames',str(ORD),'art'])
+  fail={'schema':1,'status':'FAILED_EXACT_ADMISSION_NO_RENDER','native_sha256':N,'actual_snapshot_sha256':H(out/'actual-one-frame-stock.json'),'local_snapshot_sha256':H(root/'S03-current-local-n346-stock.json'),'actual_runtime_sha256':H(out/'actual-runtime.json'),'actual_collector_receipt_sha256':H(out/'actual-one-frame-stock-receipt.json'),'plan_sha256':H(root/'scene-diagnostic-plan.json'),'run_id':rt['run_id'],'job_id':rt['job_id'],'failure':repr(exc),'traceback':traceback.format_exc().splitlines(),'fixed_art_difference_count':len(differences),'actual_exact_fixed_art_differences':differences,'rendered_frames':0}
+  (out/'admission-failure.json').write_text(json.dumps(fail,indent=2)+'\n');print('EXACT ADMISSION FAILED:',repr(exc),'fixed/art differing leaves:',len(differences),flush=True)
+  for q in differences[:12]:print(q,flush=True)
+  raise
+ result.update({'status':'REVIEW_ONLY_ADMITTED_NO_V11_LOCK','schema':1,'plan_sha256':H(root/'scene-diagnostic-plan.json'),'native_sha256':N,'actual_snapshot_sha256':H(out/'actual-one-frame-stock.json'),'actual_runtime_sha256':H(out/'actual-runtime.json'),'actual_collector_receipt_sha256':H(out/'actual-one-frame-stock-receipt.json'),'run_id':rt['run_id'],'job_id':rt['job_id'],'one_png_only':True});(out/'scene-diagnostic-admission.json').write_text(json.dumps(result,indent=2)+'\n');print('Actual source S03 one n346 original-camera review only; no V1.1')
 if __name__=='__main__':main()
