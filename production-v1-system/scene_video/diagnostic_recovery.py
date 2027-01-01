@@ -9,6 +9,7 @@ from PIL import Image,ImageChops
 REPO='decadentnz03-svg/ro'
 BRANCH='refs/heads/jax-family/de-ch-20270101/ep02-c13-diagnostic-aggregate-recovery'
 OLD_COMMIT='a835c1acde61594c3e70b46f963e7f341e539294'
+FAILED_TOOL_ONLY_PARENT='39b9f7eb6f0c41431db204771da7c4d52240e29f'
 OLD_RUN=53160615813
 OLD_AGG_JOB=164623584740
 INITIAL_COMMIT='2a37525039d7e33af5ad2d970878a885e09bb722'
@@ -70,7 +71,12 @@ def main(a):
  e=os.environ;root=Path.cwd();out=a.out.resolve();need(not out.exists(),'output exists')
  need(e.get('GITHUB_ACTIONS')=='true' and e.get('RUNNER_ENVIRONMENT')=='github-hosted' and e.get('GITHUB_REPOSITORY')==REPO and e.get('GITHUB_REF')==BRANCH and git('rev-parse','HEAD')==e.get('GITHUB_SHA'),'actual dedicated GH hosted recovery only')
  need(H(Path(old.__file__))==LEGACY_SHA and H(Path(runners.__file__))==RUNNER_POLICY_SHA and pillow=='11.0.0','original strict tools changed')
- need([x.split()[1]for x in git('cat-file','-p',e['GITHUB_SHA']).splitlines()if x.startswith('parent ')]==[OLD_COMMIT],'recovery is not exact original-source child')
+ need([x.split()[1]for x in git('cat-file','-p',e['GITHUB_SHA']).splitlines()if x.startswith('parent ')]==[FAILED_TOOL_ONLY_PARENT],'retry not exact tool-failed recovery child')
+ subprocess.run(['git','fetch','--no-tags','--depth=1','origin',FAILED_TOOL_ONLY_PARENT],check=True)
+ need([x.split()[1]for x in git('cat-file','-p',FAILED_TOOL_ONLY_PARENT).splitlines()if x.startswith('parent ')]==[OLD_COMMIT],'failed recovery parent not exact original-source child')
+ subprocess.run(['git','fetch','--no-tags','--depth=1','origin',OLD_COMMIT],check=True)
+ expected_paths={'.github/workflows/ep02-c13-diagnostic-aggregate-recovery.yml','EP02_DIAGNOSTIC_RECOVERY_SHA256SUMS','production-v1-system/scene_video/diagnostic_recovery.py'}
+ need(set(git('diff','--name-only',OLD_COMMIT,FAILED_TOOL_ONLY_PARENT).splitlines())==expected_paths and set(git('diff','--name-only',FAILED_TOOL_ONLY_PARENT,e['GITHUB_SHA']).splitlines())==expected_paths,'recovery retry includes unauthorized non-tool changes')
  repo=rd(a.repo);r0=rd(a.old_run);need(repo['full_name']==REPO and repo['private']is False and repo['visibility']=='public','wrong actual repo')
  need(r0['id']==OLD_RUN and r0['run_attempt']==1 and r0['head_sha']==OLD_COMMIT and r0['status']=='completed' and r0['conclusion']=='failure','original run did not terminally fail exact aggregate')
  oldenv={'GITHUB_SHA':OLD_COMMIT,'GITHUB_RUN_ID':str(OLD_RUN),'GITHUB_RUN_ATTEMPT':'1'}
@@ -80,7 +86,6 @@ def main(a):
  out.mkdir(parents=True)
  for src,n in [(a.repo,'provider-repository.json'),(a.old_run,'provider-original-run.json'),(a.old_jobs,'provider-original-terminal-jobs.json'),(a.current_jobs,'provider-current-jobs.json')]:shutil.copy2(src,out/n)
  wr(out/'actual-recovery-runtime.json',{'repository':REPO,'branch':BRANCH,'workflow_commit':e['GITHUB_SHA'],'run_id':int(e['GITHUB_RUN_ID']),'run_attempt':int(e['GITHUB_RUN_ATTEMPT']),'job_id':current['id'],'runner_name':current['runner_name'],'runner_environment':'github-hosted','labels':current['labels'],'pillow':pillow,'scope':'actual aggregate-only review recovery; zero Blender renders'})
- subprocess.run(['git','fetch','--no-tags','--depth=1','origin',OLD_COMMIT],check=True)
  with tempfile.TemporaryDirectory(dir=e['RUNNER_TEMP'],prefix='ep02-original-actual-recovery-')as td:
   tmp=Path(td);init=tmp/'initial'
   init_commit,init_transport=old.fetch_generated({},oldenv,'refs/heads/'+PREFIX+'initial-53160615813-1','returned-render-initial/53160615813-1',init,INITIAL_COMMIT)
