@@ -41,19 +41,25 @@ for a in active:
  elif target['wardrobe']=='new_design':
   assert all(new[k]!=old[k] for k in ('wardrobe_design','wardrobe_appearance')),f'new wardrobe design and appearance must both actually differ: {a}'
  else:raise ValueError('invalid stock wardrobe policy')
-# Exact owner 2027-01-01 11:17 UTC authored-support-role individual diagnostics only.
-# Full active seven actual native identities + full episode ten donor coverage above remain unchanged.
+# Exact new owner 11:40 UTC authored character 360 scope for EP01/S01 only.
+# Stock all seven active identities + genuine full10 donor still compulsory, no group/canonical preview.
 authored={'FR01.Grandma','FR01.Uncle','FR01.Neighbor'}
-assert s['episode']=='JFCH01' and s['scene']=='S01' and plan['selection_scope']=='producer_authored_individual_roles_owner_20270101_1117'
+assert s['episode']=='JFCH01' and s['scene']=='S01' and plan['selection_scope']=='producer_authored_360_roles_owner_20270101_1140'
 assert not plan['positions'] and authored<=active and {x['actor'] for x in plan['portraits']}==authored
-assert len(plan['portraits'])==6 and all(sum(x['actor']==actor for x in plan['portraits'])==2 for actor in authored)
-assert len({x['id'] for x in plan['portraits']})==6
+# Authentic front, rear, directional third view. Neighbor rear source truly not visible: explicit no invented source evidence.
+views={
+ 'grandma_front':('FR01.Grandma',24,0,'front',True),'grandma_side':('FR01.Grandma',38,55,'side',True),'grandma_rear':('FR01.Grandma',178,180,'rear',True),
+ 'uncle_front':('FR01.Uncle',96,0,'front',True),'uncle_rear':('FR01.Uncle',114,180,'rear',True),'uncle_rear_three_quarter':('FR01.Uncle',119,145,'rear_oblique',True),
+ 'neighbor_front':('FR01.Neighbor',119,0,'front',True),'neighbor_side':('FR01.Neighbor',119,-35,'side_diagnostic',False),'neighbor_rear':('FR01.Neighbor',119,180,'rear',False)}
+assert len(plan['portraits'])==9 and set(views)=={x['id'] for x in plan['portraits']}
+assert all((x['actor'],x['output_ordinal'],x['yaw_deg'],x['review_view'],x['source_direction_visible'])==views[x['id']] for x in plan['portraits'])
+assert all(x.get('source_view_limitation')=='SOURCE REAR NOT VISIBLE; original f238 wardrobe motif only, do not claim source rear match' for x in plan['portraits'] if x['id']=='neighbor_rear')
 assert set(plan['exact_authored_role_face_states'])==authored
-proof=read('scene-support-look-r10.json')
-assert proof['new_native_sha256']==plan['native_sha256'] and proof['owner_exact_archive_sha256']=='4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f'
+proof=read('R11B-genuine-face-exact-proof.json')
+assert proof['native_sha256']==plan['native_sha256'] and proof['owner_exact_archive_sha256']=='4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f'
+assert proof['states']==plan['exact_authored_role_face_states']
 for actor in authored:
-    q=proof['role_source_frame_choices'][actor.split('.')[-1]]
-    assert q['custom_face_removed'] and plan['exact_authored_role_face_states'][actor]=={'head_object':q['head_object'],'head_mat':q['head_mat'],'member':q['member'],'raw_owner_png_sha256':q['raw_owner_png_sha256'],'packed_composite_sha256':q['packed_composite_sha256']}
+    q=proof['states'][actor];assert q['member'].startswith('RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.') and q['member'].endswith('.png')
 for row in plan['portraits']+plan['positions']:
  n=row['output_ordinal'];i=clock['output_to_source_ordinal'][n]
  assert s['output_ordinals'][0]<=n<=s['output_ordinals'][1] and row['source_ordinal']==i and row['source_pts']==clock['source_pts'][i] and row['time_base']==clock['time_base']

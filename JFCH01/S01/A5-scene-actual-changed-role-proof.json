@@ -1,0 +1,324 @@
+{
+  "scope": "Exact 18 R6 core mesh/UV/pivots unchanged relative R10 actual proof; actual mixed sleeve skin mask+shader compare except image; exact Misc PNG decoded and actual linked packed bytes; actual native rear accessory geometry and fully assigned material faces. Technical no appearance approval.",
+  "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+  "roles": {
+    "Grandma": {
+      "r6": {
+        "Head": {
+          "geom_uv": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "assigned_material_faces": 846,
+          "native_materials": [
+            "FR01 Grandma / existing face surface"
+          ]
+        },
+        "Torso": {
+          "geom_uv": "0071083a90f85128eabdb33adda81c1c3e6bdbca9fe4a6c9d9814c0908e25031",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Grandma / front",
+            "FR01 Grandma / back"
+          ]
+        },
+        "Left Arm": {
+          "geom_uv": "315822234d9033383711911c29a6f00e09ef34428a56f559b7ff2ea333083d07",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Grandma / arm"
+          ]
+        },
+        "Right Arm": {
+          "geom_uv": "2d9302d8b9919f4517676102ca065dbec760fbbf05f7d424cd060a9870cfb4e8",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Grandma / arm"
+          ]
+        },
+        "Left Leg": {
+          "geom_uv": "9cd8036ef174ab9b657919cb0f7fc054b7821fa8a182839e3e5d1351f41adecb",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Grandma / leg"
+          ]
+        },
+        "Right Leg": {
+          "geom_uv": "9be3dd10f9d2ae0eabfbe477c4a81abaa7810df55e43038a2d9b6ec8d1bb6c87",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Grandma / leg"
+          ]
+        }
+      },
+      "mixed_arm": {
+        "mask_and_skin_shader_sha256": "5ee10bc28c4c1b880ad7c56a8a767090fb2736f01f5fb815d5518497a20fddb8",
+        "arm_skin_constant": [
+          0.9046611785888672,
+          0.6795424818992615,
+          0.4564110338687897,
+          1.0
+        ],
+        "arm_material_viewport_skin": [
+          0.9046611785888672,
+          0.6795424818992615,
+          0.4564110338687897,
+          1.0
+        ],
+        "arm_wardrobe_image_sha256": "f9095808a02fbbb64c944bfa5e820b88b4b4c7c8209c80a75b10f212d09600ca"
+      },
+      "actual_face": {
+        "member_sha": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+        "packed": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+        "decoded_rgba_max_delta": 5.960464477539063e-08
+      },
+      "new_owned_rear_native_components": [
+        "Grandma / additional coherent rear silver curl R11B 0",
+        "Grandma / additional coherent rear silver curl R11B 1",
+        "Grandma / additional coherent rear silver curl R11B 2",
+        "Grandma / additional coherent rear silver curl R11B 3",
+        "Grandma / additional coherent rear silver curl R11B 4",
+        "Grandma / additional coherent rear silver curl R11B 5",
+        "Grandma / additional coherent rear silver curl R11B 6"
+      ]
+    },
+    "Uncle": {
+      "r6": {
+        "Head": {
+          "geom_uv": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "assigned_material_faces": 846,
+          "native_materials": [
+            "FR01 Uncle / existing face surface"
+          ]
+        },
+        "Torso": {
+          "geom_uv": "0071083a90f85128eabdb33adda81c1c3e6bdbca9fe4a6c9d9814c0908e25031",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Uncle / front",
+            "FR01 Uncle / back"
+          ]
+        },
+        "Left Arm": {
+          "geom_uv": "315822234d9033383711911c29a6f00e09ef34428a56f559b7ff2ea333083d07",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Uncle / arm"
+          ]
+        },
+        "Right Arm": {
+          "geom_uv": "2d9302d8b9919f4517676102ca065dbec760fbbf05f7d424cd060a9870cfb4e8",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Uncle / arm"
+          ]
+        },
+        "Left Leg": {
+          "geom_uv": "9cd8036ef174ab9b657919cb0f7fc054b7821fa8a182839e3e5d1351f41adecb",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Uncle / leg"
+          ]
+        },
+        "Right Leg": {
+          "geom_uv": "9be3dd10f9d2ae0eabfbe477c4a81abaa7810df55e43038a2d9b6ec8d1bb6c87",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Uncle / leg"
+          ]
+        }
+      },
+      "mixed_arm": {
+        "mask_and_skin_shader_sha256": "bcf95f55aa0163a79eeb35d8615bb38c1717bd3577f88a03df1bbde08252603e",
+        "arm_skin_constant": [
+          0.8879231214523315,
+          0.6038273572921753,
+          0.35153260827064514,
+          1.0
+        ],
+        "arm_material_viewport_skin": [
+          0.8879231214523315,
+          0.6038273572921753,
+          0.35153260827064514,
+          1.0
+        ],
+        "arm_wardrobe_image_sha256": "58c26364c9f3ac3dd6049b6812407ab8927183051c65badfd128a115e2a2a694"
+      },
+      "actual_face": {
+        "member_sha": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+        "packed": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+        "decoded_rgba_max_delta": 5.960464477539063e-08
+      },
+      "new_owned_rear_native_components": [
+        "Uncle / source-informed rear pack dark rim R11B",
+        "Uncle / source-informed pale padded rear pack panel R11B",
+        "Uncle / rear pack gray webbing strip R11B 0",
+        "Uncle / rear pack gray webbing strip R11B 1",
+        "Uncle / rear pack gray webbing strip R11B 2",
+        "Uncle / rear pack gray webbing strip R11B 3",
+        "Uncle / rear pack gray webbing strip R11B 4",
+        "Uncle / vertical dark rear pack seam R11B -0.43",
+        "Uncle / vertical dark rear pack seam R11B +0.43",
+        "Uncle / pale lower tied sleeping roll R11B",
+        "Uncle / pale flask lower holder R11B",
+        "Uncle / rolled green mat visible spiral end R11B -1",
+        "Uncle / rolled green mat visible spiral end R11B +1"
+      ]
+    },
+    "Neighbor": {
+      "r6": {
+        "Head": {
+          "geom_uv": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "assigned_material_faces": 846,
+          "native_materials": [
+            "FR01 Neighbor / existing face surface"
+          ]
+        },
+        "Torso": {
+          "geom_uv": "0071083a90f85128eabdb33adda81c1c3e6bdbca9fe4a6c9d9814c0908e25031",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Neighbor / front",
+            "FR01 Neighbor / back"
+          ]
+        },
+        "Left Arm": {
+          "geom_uv": "315822234d9033383711911c29a6f00e09ef34428a56f559b7ff2ea333083d07",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Neighbor / arm"
+          ]
+        },
+        "Right Arm": {
+          "geom_uv": "2d9302d8b9919f4517676102ca065dbec760fbbf05f7d424cd060a9870cfb4e8",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Neighbor / arm"
+          ]
+        },
+        "Left Leg": {
+          "geom_uv": "9cd8036ef174ab9b657919cb0f7fc054b7821fa8a182839e3e5d1351f41adecb",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Neighbor / leg"
+          ]
+        },
+        "Right Leg": {
+          "geom_uv": "9be3dd10f9d2ae0eabfbe477c4a81abaa7810df55e43038a2d9b6ec8d1bb6c87",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "assigned_material_faces": 44,
+          "native_materials": [
+            "FR01 Neighbor / leg"
+          ]
+        }
+      },
+      "mixed_arm": {
+        "mask_and_skin_shader_sha256": "c94cc32d025e27cb647896df6b93f8c030d22910e5a17e7fe0c053cf19cc0911",
+        "arm_skin_constant": [
+          0.7605245113372803,
+          0.5088813304901123,
+          0.2746773064136505,
+          1.0
+        ],
+        "arm_material_viewport_skin": [
+          0.7605245113372803,
+          0.5088813304901123,
+          0.2746773064136505,
+          1.0
+        ],
+        "arm_wardrobe_image_sha256": "82e9d8e0ec72b662b53a4733cb235dfcc11a22c7057d2c537bcdcfefde1c5af1"
+      },
+      "actual_face": {
+        "member_sha": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+        "packed": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+        "decoded_rgba_max_delta": 5.960464477539063e-08
+      }
+    }
+  }
+}

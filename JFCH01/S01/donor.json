@@ -18,11 +18,11 @@
     },
     "FR01.Grandma": {
       "face": "055387748012746a8157d366be5fd0da7d9762f925a165353af1c504ebd5bb86",
-      "hair": "a47dd21e3e48cd1d5ed5f7768dc009cafec0b4429033224a03322ae8c5bd9765",
+      "hair": "f653a0085bb72d2f81b9ae2be4c70571a4cd131dc5d34bd5177458f140aa6ca7",
       "rig": "0ce87a481c8bdcce46b5a5ae733d02573ba32a0e86c0d7423a2738e68904ca26",
-      "skin": "c74046afda65d9f132de61424fd0586dbe066bde585288be3f90c6de5428e66f",
-      "wardrobe_appearance": "ff6aeb90897b29bc017acf32193bdce762eda338203431d0469998d8ed9b912a",
-      "wardrobe_design": "efa4e0c44442784e635989af49acb0e9a780f0603d95d1d8517904b807102126"
+      "skin": "0ba265f960016ba6ed5c7b2b1d1a305db8a40753f618703a2cd04239bb3c8a1e",
+      "wardrobe_appearance": "33efb4b195a2b5743734e64e1f7b43fd5c82868ff7c8b0bd64994b2ea075d5fc",
+      "wardrobe_design": "2d3a714568fa640008f80f4af5dd7a68405d2030c701ebfeb2f0def3a05b6b4e"
     },
     "FR01.Grandpa": {
       "face": "c5af97a5827cb3b0c3fef3c1957e9e024808f20e2dce6b2911f211fdf46b80ba",
@@ -33,12 +33,12 @@
       "wardrobe_design": "0cd3a11881886b53cf3f2e52f73fe9e4843bc410ddb474c2fc82f416d977c6a2"
     },
     "FR01.Neighbor": {
-      "face": "bdd66635df2c561297fd9c7654c8576aedcbc1fa93b0add25e98657ec47bc702",
+      "face": "883b64611df77038908716d686823e0e5c013cef2702a61469b3b763b7019a74",
       "hair": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "rig": "bff416a098bf48922f7d9bf21db2581ac62da12d33177acc175b4b3ad70fc97f",
-      "skin": "dc7e872ad3b3e4d6023de37f9490aeea0e57dca56ae74cd018c75f4513beaa8d",
-      "wardrobe_appearance": "f0eeb60d8b6879d0f3ebae9c9949227284737ed4fb9eb9c13dc0e042ab47c975",
-      "wardrobe_design": "0d8491db91c1b603af20b2ba00eda9657b7ffe3354f69e0d327d578390f91864"
+      "skin": "4b34f7a8db5ce329097f8c86da4e89cdb74e1a784e70c2c57001c8e8e6b34901",
+      "wardrobe_appearance": "17917297e628da7495115c2b7f1f7ac45f7d682ab24a7d57113f9b7dbbf67798",
+      "wardrobe_design": "783139b969de6e3b48f17ad9cac5087753f4ee2d38d0f700b114c3010cae4913"
     },
     "FR01.Santa": {
       "face": "7f032717d4e2dc783e7dbcc2b0c7af61d642e08c8df7eeba70ce9e3747ed9953",
@@ -50,11 +50,11 @@
     },
     "FR01.Uncle": {
       "face": "c9ecb81def30b0c139cbb81c317b74c2949223ac4a7703d8520f87bee0d06641",
-      "hair": "bb597db38b4ed653bb962995a198cc4969e78e7655750e020db7d5514c56d755",
+      "hair": "8be6cff19ca45ae88f66abfb562e72cbad3eb5c0468e2eb6317a04c041f54f50",
       "rig": "b8d0da4592f4e6f044f0dfd5ffe4a0fa8d7f1b71a51b9d9def93c5c01dff1f09",
       "skin": "840bc523cf6e7de7cdc19515155984369e35b24e02f9ff795cec4634404a852b",
-      "wardrobe_appearance": "b4e92ed054d1d2959ec8894ebd768aacf3e5fe1c8a54db64af13d38d0d7e9066",
-      "wardrobe_design": "f9fd7f2cf575f33eef0b26b6d364669eb4ee5c76443d27b35c8d2e107012e2ad"
+      "wardrobe_appearance": "f69e916d927ec895fa18a12ec23bd076e0bc437ca4f81a75b1d4570e80540b3a",
+      "wardrobe_design": "20e986939937fa0952182f6a66ba46f6a43e572e14e3bebeda854fb841ac8ef1"
     },
     "Mom": {
       "face": "06c4e82cfff2a15c56cb6e469a22e1e57b49ff27f5183ed39564283f6b580635",
@@ -1540,186 +1540,277 @@
             0.0
           ]
         },
+        "Grandma / additional coherent rear silver curl R11B 0": {
+          "center_ndc": [
+            0.215555549,
+            0.486050904,
+            41.649147034
+          ],
+          "first_hit": "Grandma / coiled silver curl 5",
+          "origin_world": [
+            26.0,
+            0.430000007,
+            1.780200005
+          ]
+        },
+        "Grandma / additional coherent rear silver curl R11B 1": {
+          "center_ndc": [
+            0.211274669,
+            0.484240621,
+            41.694683075
+          ],
+          "first_hit": "Grandma / coiled silver curl 2",
+          "origin_world": [
+            25.638799667,
+            0.421400011,
+            1.504999995
+          ]
+        },
+        "Grandma / additional coherent rear silver curl R11B 2": {
+          "center_ndc": [
+            0.215555549,
+            0.484521717,
+            41.773952484
+          ],
+          "first_hit": "Grandma / coiled silver curl 2",
+          "origin_world": [
+            26.0,
+            0.507399976,
+            1.530799985
+          ]
+        },
+        "Grandma / additional coherent rear silver curl R11B 3": {
+          "center_ndc": [
+            0.219836444,
+            0.484240621,
+            41.694683075
+          ],
+          "first_hit": "Grandma / coiled silver curl 11",
+          "origin_world": [
+            26.361200333,
+            0.421400011,
+            1.504999995
+          ]
+        },
+        "Grandma / additional coherent rear silver curl R11B 4": {
+          "center_ndc": [
+            0.211988136,
+            0.482801378,
+            41.711551666
+          ],
+          "first_hit": "Grandma | Head",
+          "origin_world": [
+            25.698999405,
+            0.395600021,
+            1.289999962
+          ]
+        },
+        "Grandma / additional coherent rear silver curl R11B 5": {
+          "center_ndc": [
+            0.215555549,
+            0.483065635,
+            41.800094604
+          ],
+          "first_hit": "Grandma / coiled silver curl 7",
+          "origin_world": [
+            26.0,
+            0.490200013,
+            1.311499953
+          ]
+        },
+        "Grandma / additional coherent rear silver curl R11B 6": {
+          "center_ndc": [
+            0.219122976,
+            0.482801378,
+            41.711551666
+          ],
+          "first_hit": "Grandma / coiled silver curl 7",
+          "origin_world": [
+            26.301000595,
+            0.395600021,
+            1.289999962
+          ]
+        },
         "Grandma / coiled silver curl 0": {
           "center_ndc": [
-            0.207931489,
-            0.482756406,
-            41.239303589
+            0.21117273,
+            0.48461166,
+            40.876682281
           ],
           "first_hit": "Grandma / coiled silver curl 0",
           "origin_world": [
-            25.356719971,
-            -0.068800002,
-            1.375999928
+            25.630199432,
+            -0.369800001,
+            1.720000029
           ]
         },
         "Grandma / coiled silver curl 1": {
           "center_ndc": [
-            0.208537966,
-            0.484544218,
-            41.089195251
+            0.215555549,
+            0.48461166,
+            40.876682281
           ],
-          "first_hit": "Grandma / coiled silver curl 3",
+          "first_hit": "Grandma / coiled silver curl 1",
           "origin_world": [
-            25.40789032,
-            -0.163399994,
-            1.66839993
+            26.0,
+            -0.369800001,
+            1.720000029
           ]
         },
         "Grandma / coiled silver curl 10": {
           "center_ndc": [
-            0.221446872,
-            0.484679133,
-            41.4973526
+            0.21015349,
+            0.484521717,
+            41.554695129
           ],
-          "first_hit": "Grandma / coiled silver curl 7",
+          "first_hit": "Grandma / coiled silver curl 1",
           "origin_world": [
-            26.497079849,
-            0.240800008,
-            1.608199954
+            25.544200897,
+            0.292400002,
+            1.573799968
           ]
         },
         "Grandma / coiled silver curl 11": {
           "center_ndc": [
-            0.211656883,
-            0.485747308,
-            41.640712738
+            0.220957622,
+            0.484521717,
+            41.554695129
           ],
-          "first_hit": "Grandma / coiled silver curl 5",
+          "first_hit": "Grandma / coiled silver curl 11",
           "origin_world": [
-            25.671049118,
-            0.412799984,
-            1.737200022
+            26.455799103,
+            0.292400002,
+            1.573799968
           ]
         },
         "Grandma / coiled silver curl 12": {
           "center_ndc": [
-            0.215555549,
-            0.485826015,
-            41.699745178
+            0.21117273,
+            0.485713571,
+            41.615413666
           ],
-          "first_hit": "Grandma / coiled silver curl 6",
+          "first_hit": "Grandma / coiled silver curl 4",
           "origin_world": [
-            26.0,
-            0.47300002,
+            25.630199432,
+            0.386999995,
             1.737200022
           ]
         },
         "Grandma / coiled silver curl 13": {
           "center_ndc": [
-            0.219107673,
-            0.485657364,
-            41.660953522
+            0.219938383,
+            0.485713571,
+            41.615413666
           ],
-          "first_hit": "Grandma / short silver crown",
+          "first_hit": "Grandma / coiled silver curl 5",
           "origin_world": [
-            26.29970932,
-            0.430000007,
-            1.720000029
+            26.369800568,
+            0.386999995,
+            1.737200022
           ]
         },
         "Grandma / coiled silver curl 2": {
           "center_ndc": [
-            0.20949097,
-            0.485511184,
-            40.893550873
+            0.219938383,
+            0.48461166,
+            40.876682281
           ],
-          "first_hit": "Grandma / coiled silver curl 3",
+          "first_hit": "Grandma / coiled silver curl 2",
           "origin_world": [
-            25.488300323,
-            -0.326799989,
-            1.848999977
+            26.369800568,
+            -0.369800001,
+            1.720000029
           ]
         },
         "Grandma / coiled silver curl 3": {
           "center_ndc": [
-            0.211830169,
-            0.485859752,
-            40.804161072
+            0.21117273,
+            0.485803545,
+            41.156658173
           ],
-          "first_hit": "Grandma / coiled silver curl 4",
+          "first_hit": "Grandma / coiled silver curl 3",
           "origin_world": [
-            25.685670853,
-            -0.404200017,
-            1.91779995
+            25.630199432,
+            -0.060200002,
+            1.840399981
           ]
         },
         "Grandma / coiled silver curl 4": {
           "center_ndc": [
-            0.214602545,
-            0.486005932,
-            40.782234192
+            0.215555549,
+            0.485803545,
+            41.156658173
           ],
           "first_hit": "Grandma / coiled silver curl 4",
           "origin_world": [
-            25.919589996,
-            -0.421400011,
-            1.943599939
+            26.0,
+            -0.060200002,
+            1.840399981
           ]
         },
         "Grandma / coiled silver curl 5": {
           "center_ndc": [
-            0.217548221,
-            0.485848516,
-            40.795726776
+            0.219938383,
+            0.485803545,
+            41.156658173
           ],
           "first_hit": "Grandma / coiled silver curl 5",
           "origin_world": [
-            26.168130875,
-            -0.412799984,
-            1.91779995
+            26.369800568,
+            -0.060200002,
+            1.840399981
           ]
         },
         "Grandma / coiled silver curl 6": {
           "center_ndc": [
-            0.220233947,
-            0.485646129,
-            40.863189697
+            0.209949628,
+            0.483329862,
+            41.055461884
           ],
           "first_hit": "Grandma / coiled silver curl 6",
           "origin_world": [
-            26.394739151,
-            -0.352600008,
-            1.874799967
+            25.527000427,
+            -0.232200012,
+            1.496399999
           ]
         },
         "Grandma / coiled silver curl 7": {
           "center_ndc": [
-            0.222139955,
-            0.484679133,
-            41.014984131
+            0.22116147,
+            0.483329862,
+            41.055461884
           ],
           "first_hit": "Grandma / coiled silver curl 7",
           "origin_world": [
-            26.555559158,
+            26.472999573,
             -0.232200012,
-            1.702799916
+            1.496399999
           ]
         },
         "Grandma / coiled silver curl 8": {
           "center_ndc": [
-            0.223006338,
-            0.483296126,
-            41.249420166
+            0.209847704,
+            0.48272267,
+            41.367485046
           ],
-          "first_hit": "Grandma / coiled silver curl 8",
+          "first_hit": "Grandma | Head",
           "origin_world": [
-            26.628660202,
-            -0.043000001,
-            1.453399897
+            25.518400192,
+            0.0559,
+            1.34589994
           ]
         },
         "Grandma / coiled silver curl 9": {
           "center_ndc": [
-            0.20957759,
-            0.484510481,
-            41.458560944
+            0.221263409,
+            0.48272267,
+            41.367485046
           ],
-          "first_hit": "Grandma | Head",
+          "first_hit": "Grandma / coiled silver curl 9",
           "origin_world": [
-            25.495609283,
-            0.19780001,
-            1.590999961
+            26.481599808,
+            0.0559,
+            1.34589994
           ]
         },
         "Grandma / purse catch plate": {
@@ -1803,14 +1894,14 @@
         "Grandma / short silver crown": {
           "center_ndc": [
             0.215555549,
-            0.484308094,
-            41.30676651
+            0.484122545,
+            41.299175262
           ],
-          "first_hit": "Grandma / coiled silver curl 6",
+          "first_hit": "Grandma / coiled silver curl 2",
           "origin_world": [
             26.0,
-            0.043000001,
-            1.590999961
+            0.030100001,
+            1.565199971
           ]
         },
         "Grandma | Head": {
@@ -4595,6 +4686,123 @@
             -0.037599999
           ]
         },
+        "Uncle / pale flask lower holder R11B": {
+          "center_ndc": [
+            0.838536322,
+            0.472732782,
+            42.415409088
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.564002991,
+            0.789599955,
+            -0.328999996
+          ]
+        },
+        "Uncle / pale lower tied sleeping roll R11B": {
+          "center_ndc": [
+            0.83185184,
+            0.46919328,
+            42.636631012
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.902399957,
+            -0.893000007
+          ]
+        },
+        "Uncle / rear pack gray webbing strip R11B 0": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / rear pack gray webbing strip R11B 1": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / rear pack gray webbing strip R11B 2": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / rear pack gray webbing strip R11B 3": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / rear pack gray webbing strip R11B 4": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / rolled green mat visible spiral end R11B +1": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / rolled green mat visible spiral end R11B -1": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
         "Uncle / side flask": {
           "center_ndc": [
             0.838536322,
@@ -4606,6 +4814,58 @@
             78.564002991,
             0.789599955,
             -0.131600007
+          ]
+        },
+        "Uncle / source-informed pale padded rear pack panel R11B": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / source-informed rear pack dark rim R11B": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / vertical dark rear pack seam R11B +0.43": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Uncle / vertical dark rear pack seam R11B -0.43": {
+          "center_ndc": [
+            0.83185184,
+            0.473851174,
+            41.576622009
+          ],
+          "first_hit": "Uncle | Torso",
+          "origin_world": [
+            78.0,
+            0.0,
+            0.0
           ]
         },
         "Uncle | Head": {
@@ -4686,17 +4946,30 @@
             0.0
           ]
         },
-        "Uncle | source-specific split on original Remy geometry": {
+        "Uncle | original raised coat collar R11": {
           "center_ndc": [
             0.83185184,
-            0.484125555,
-            41.268390656
+            0.473851174,
+            41.576622009
           ],
-          "first_hit": "Uncle | source-specific split on original Remy geometry",
+          "first_hit": "Uncle | Torso",
           "origin_world": [
             78.0,
             0.0,
-            1.57167995
+            0.0
+          ]
+        },
+        "Uncle | source-specific authored grouped split hair R11": {
+          "center_ndc": [
+            0.83185184,
+            0.483068645,
+            41.300098419
+          ],
+          "first_hit": "Uncle | Head",
+          "origin_world": [
+            78.0,
+            0.0,
+            1.409999967
           ]
         },
         "Who me": {
@@ -6466,75 +6739,110 @@
             ]
           },
           "FR01.Grandma": {
+            "Grandma / additional coherent rear silver curl R11B 0": [
+              26.0,
+              0.430000007,
+              1.780200005
+            ],
+            "Grandma / additional coherent rear silver curl R11B 1": [
+              25.638799667,
+              0.421400011,
+              1.504999995
+            ],
+            "Grandma / additional coherent rear silver curl R11B 2": [
+              26.0,
+              0.507399976,
+              1.530799985
+            ],
+            "Grandma / additional coherent rear silver curl R11B 3": [
+              26.361200333,
+              0.421400011,
+              1.504999995
+            ],
+            "Grandma / additional coherent rear silver curl R11B 4": [
+              25.698999405,
+              0.395600021,
+              1.289999962
+            ],
+            "Grandma / additional coherent rear silver curl R11B 5": [
+              26.0,
+              0.490200013,
+              1.311499953
+            ],
+            "Grandma / additional coherent rear silver curl R11B 6": [
+              26.301000595,
+              0.395600021,
+              1.289999962
+            ],
             "Grandma / coiled silver curl 0": [
-              25.356719971,
-              -0.068800002,
-              1.375999928
+              25.630199432,
+              -0.369800001,
+              1.720000029
             ],
             "Grandma / coiled silver curl 1": [
-              25.40789032,
-              -0.163399994,
-              1.66839993
+              26.0,
+              -0.369800001,
+              1.720000029
             ],
             "Grandma / coiled silver curl 10": [
-              26.497079849,
-              0.240800008,
-              1.608199954
+              25.544200897,
+              0.292400002,
+              1.573799968
             ],
             "Grandma / coiled silver curl 11": [
-              25.671049118,
-              0.412799984,
-              1.737200022
+              26.455799103,
+              0.292400002,
+              1.573799968
             ],
             "Grandma / coiled silver curl 12": [
-              26.0,
-              0.47300002,
+              25.630199432,
+              0.386999995,
               1.737200022
             ],
             "Grandma / coiled silver curl 13": [
-              26.29970932,
-              0.430000007,
-              1.720000029
+              26.369800568,
+              0.386999995,
+              1.737200022
             ],
             "Grandma / coiled silver curl 2": [
-              25.488300323,
-              -0.326799989,
-              1.848999977
+              26.369800568,
+              -0.369800001,
+              1.720000029
             ],
             "Grandma / coiled silver curl 3": [
-              25.685670853,
-              -0.404200017,
-              1.91779995
+              25.630199432,
+              -0.060200002,
+              1.840399981
             ],
             "Grandma / coiled silver curl 4": [
-              25.919589996,
-              -0.421400011,
-              1.943599939
+              26.0,
+              -0.060200002,
+              1.840399981
             ],
             "Grandma / coiled silver curl 5": [
-              26.168130875,
-              -0.412799984,
-              1.91779995
+              26.369800568,
+              -0.060200002,
+              1.840399981
             ],
             "Grandma / coiled silver curl 6": [
-              26.394739151,
-              -0.352600008,
-              1.874799967
+              25.527000427,
+              -0.232200012,
+              1.496399999
             ],
             "Grandma / coiled silver curl 7": [
-              26.555559158,
+              26.472999573,
               -0.232200012,
-              1.702799916
+              1.496399999
             ],
             "Grandma / coiled silver curl 8": [
-              26.628660202,
-              -0.043000001,
-              1.453399897
+              25.518400192,
+              0.0559,
+              1.34589994
             ],
             "Grandma / coiled silver curl 9": [
-              25.495609283,
-              0.19780001,
-              1.590999961
+              26.481599808,
+              0.0559,
+              1.34589994
             ],
             "Grandma / crossbody strap": [
               26.0,
@@ -6578,8 +6886,8 @@
             ],
             "Grandma / short silver crown": [
               26.0,
-              0.043000001,
-              1.590999961
+              0.030100001,
+              1.565199971
             ],
             "Grandma Head": [
               26.0,
@@ -7059,10 +7367,75 @@
               0.817799985,
               -0.037599999
             ],
+            "Uncle / pale flask lower holder R11B": [
+              78.564002991,
+              0.789599955,
+              -0.328999996
+            ],
+            "Uncle / pale lower tied sleeping roll R11B": [
+              78.0,
+              0.902399957,
+              -0.893000007
+            ],
+            "Uncle / rear pack gray webbing strip R11B 0": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / rear pack gray webbing strip R11B 1": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / rear pack gray webbing strip R11B 2": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / rear pack gray webbing strip R11B 3": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / rear pack gray webbing strip R11B 4": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / rolled green mat visible spiral end R11B +1": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / rolled green mat visible spiral end R11B -1": [
+              78.0,
+              0.0,
+              0.0
+            ],
             "Uncle / side flask": [
               78.564002991,
               0.789599955,
               -0.131600007
+            ],
+            "Uncle / source-informed pale padded rear pack panel R11B": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / source-informed rear pack dark rim R11B": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / vertical dark rear pack seam R11B +0.43": [
+              78.0,
+              0.0,
+              0.0
+            ],
+            "Uncle / vertical dark rear pack seam R11B -0.43": [
+              78.0,
+              0.0,
+              0.0
             ],
             "Uncle Head": [
               78.0,
@@ -7129,10 +7502,15 @@
               0.0,
               0.0
             ],
-            "Uncle | source-specific split on original Remy geometry": [
+            "Uncle | original raised coat collar R11": [
               78.0,
               0.0,
-              1.57167995
+              0.0
+            ],
+            "Uncle | source-specific authored grouped split hair R11": [
+              78.0,
+              0.0,
+              1.409999967
             ],
             "root": [
               78.0,
@@ -7446,11 +7824,11 @@
         "cast": {
           "Brother": "f30842daa810231e6ad861c89ca6331f92019880c18f2a02fcbc84ec98a4851a",
           "DAD | R6": "67f30251f69867288c9ef029c512b88ae5e937c33fc49f71b8df552780a91482",
-          "FR01.Grandma": "cd177023e6bc1adaab589b9a46520fe67c5d5cb8e0e7242d5cfaf1951c17f5a4",
+          "FR01.Grandma": "dbb1120d8569d2382c22955d5f851678a6120276563e398cbfaeed8d527e4415",
           "FR01.Grandpa": "bb8741aacd198402742a4c05dd6b6e891630d7bfe2e38689f0f50eacd7ecc102",
-          "FR01.Neighbor": "e91c12bddc016576c0fc4d7704939d43ae3ff5a32bb23c474af5076d9d945b23",
+          "FR01.Neighbor": "54f704620b28425e040319a2997e6efe898e8bc8c5454e1be506a0c9ac9fdd63",
           "FR01.Santa": "d586e55fe59b9c61110b84fe7d24d23b2098f5518b4d359c598fe23a576cb417",
-          "FR01.Uncle": "9d3549e40efaedffb5dc0278083c29e0474ef5a348a6bb61dfb02cc9aae3edf6",
+          "FR01.Uncle": "e1b381c65ddb086e64919b512fd5043469f802e9e45ee54c0e1c8ce672d42ecd",
           "Mom": "e5aa64442de89121a4bbee5fe62da086067a116f712028e4be0273100839d30d",
           "Redhead": "243a02a9d10ce0ebd461597361a5379866796c699a7bd0bc30f360d17a041500",
           "animal-golden-retriever": "5261d0e5a116388e5b5f0300ef481ef0571a6aaa9d4c5e844dd8f122b651463f"
@@ -7459,10 +7837,10 @@
       }
     }
   },
-  "inventory_sha256": "7db86d56f487dc50d5afc3b59d73108b53dd6ee98051f06b2592db775801f98d",
+  "inventory_sha256": "a3761bed7b276ea2d11e8d1f33646d68c7bee9c23fbbc1a1e19f56cd890617b8",
   "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
   "method": "actual-loaded-blender-style-v1",
-  "native_sha256": "daf1e1f9f4e2ed16f81f6b1dcac2ee1e574bd6a1c8b13f199a27eba57ed68b5b",
+  "native_sha256": "16acc0dbf1372043890201e8211127b901db61a6be8e4bc41d290ad6f66b5543",
   "prop_anchors": {},
   "resolution": [
     1080,
@@ -9266,6 +9644,55 @@
         "material_roles": {
           "0": "hair"
         },
+        "object": "Grandma / additional coherent rear silver curl R11B 0",
+        "part_id": "Grandma / additional coherent rear silver curl R11B 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Grandma / additional coherent rear silver curl R11B 1",
+        "part_id": "Grandma / additional coherent rear silver curl R11B 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Grandma / additional coherent rear silver curl R11B 2",
+        "part_id": "Grandma / additional coherent rear silver curl R11B 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Grandma / additional coherent rear silver curl R11B 3",
+        "part_id": "Grandma / additional coherent rear silver curl R11B 3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Grandma / additional coherent rear silver curl R11B 4",
+        "part_id": "Grandma / additional coherent rear silver curl R11B 4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Grandma / additional coherent rear silver curl R11B 5",
+        "part_id": "Grandma / additional coherent rear silver curl R11B 5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Grandma / additional coherent rear silver curl R11B 6",
+        "part_id": "Grandma / additional coherent rear silver curl R11B 6"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
         "object": "Grandma / coiled silver curl 0",
         "part_id": "Grandma / coiled silver curl 0"
       },
@@ -10042,8 +10469,99 @@
         "material_roles": {
           "0": "accessory"
         },
+        "object": "Uncle / pale flask lower holder R11B",
+        "part_id": "Uncle / pale flask lower holder R11B"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / pale lower tied sleeping roll R11B",
+        "part_id": "Uncle / pale lower tied sleeping roll R11B"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / rear pack gray webbing strip R11B 0",
+        "part_id": "Uncle / rear pack gray webbing strip R11B 0"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / rear pack gray webbing strip R11B 1",
+        "part_id": "Uncle / rear pack gray webbing strip R11B 1"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / rear pack gray webbing strip R11B 2",
+        "part_id": "Uncle / rear pack gray webbing strip R11B 2"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / rear pack gray webbing strip R11B 3",
+        "part_id": "Uncle / rear pack gray webbing strip R11B 3"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / rear pack gray webbing strip R11B 4",
+        "part_id": "Uncle / rear pack gray webbing strip R11B 4"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / rolled green mat visible spiral end R11B +1",
+        "part_id": "Uncle / rolled green mat visible spiral end R11B +1"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / rolled green mat visible spiral end R11B -1",
+        "part_id": "Uncle / rolled green mat visible spiral end R11B -1"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
         "object": "Uncle / side flask",
         "part_id": "Uncle / side flask"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / source-informed pale padded rear pack panel R11B",
+        "part_id": "Uncle / source-informed pale padded rear pack panel R11B"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / source-informed rear pack dark rim R11B",
+        "part_id": "Uncle / source-informed rear pack dark rim R11B"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / vertical dark rear pack seam R11B +0.43",
+        "part_id": "Uncle / vertical dark rear pack seam R11B +0.43"
+      },
+      {
+        "material_roles": {
+          "0": "accessory"
+        },
+        "object": "Uncle / vertical dark rear pack seam R11B -0.43",
+        "part_id": "Uncle / vertical dark rear pack seam R11B -0.43"
       },
       {
         "native_joint": true,
@@ -10130,10 +10648,18 @@
       },
       {
         "material_roles": {
-          "0": "hair"
+          "0": "wardrobe"
         },
-        "object": "Uncle | source-specific split on original Remy geometry",
-        "part_id": "Uncle | source-specific split on original Remy geometry"
+        "object": "Uncle | original raised coat collar R11",
+        "part_id": "Uncle | original raised coat collar R11"
+      },
+      {
+        "material_roles": {
+          "0": "hair",
+          "1": "hair"
+        },
+        "object": "Uncle | source-specific authored grouped split hair R11",
+        "part_id": "Uncle | source-specific authored grouped split hair R11"
       }
     ],
     "Mom": [

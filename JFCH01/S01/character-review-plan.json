@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "purpose": "character_review_only_no_scene_lock",
-  "selection_scope": "producer_authored_individual_roles_owner_20270101_1117",
+  "selection_scope": "producer_authored_360_roles_owner_20270101_1140",
   "repository": "decadentnz03-svg/ro",
   "branch": "refs/heads/jax-family/de-ch-20270101/ep01",
   "episode": "JFCH01",
   "scene": "S01",
-  "native_sha256": "7c71b3406d5a197ecf006f18d7a914003d472c3d888132c879b543be4796b107",
+  "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
   "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
   "source_clock_sha256": "dec159e250745d85e8564a914dd0fcbdd94d688767558ba9245dba7302ddfbd6",
-  "donor_snapshot_sha256": "35de72b56ca44f91d576363774b399254dfe7bd198d75d41d2df4d9af0cf9c32",
+  "donor_snapshot_sha256": "6ff85e83d5ef110d2e81d854a6ad31ac22a2f11a626f3375ab87c56defe0703c",
   "review_live_external_dependencies": [],
   "exact_authored_role_face_states": {
     "FR01.Grandma": {
@@ -29,20 +29,20 @@
     "FR01.Neighbor": {
       "head_object": "Neighbor | Head",
       "head_mat": "FR01 Neighbor / existing face surface",
-      "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0015.png",
-      "raw_owner_png_sha256": "68f37b10d17a455117a0c20128a2a1cd513d74c825ff89a2b32133c9197be9a7",
-      "packed_composite_sha256": "49f3039b47233d716d7f9c36f7d0a5f40d37346894c678a31a0bbd0c7bf259f4"
+      "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+      "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+      "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287"
     }
   },
   "tool_sha256": {
     "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
-    "character_review_admission.py": "e112e1353f22fce8568049c10f09e71253ebc3d21053a056dc276ca4ce497647",
+    "character_review_admission.py": "934c00fcf36ee21593af0e45f9d053df4e450d6d84517ebaf8ef17cf964ed60f",
     "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
     "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8",
     "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
     "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
     "character_review_blender.py": "dc5cfa04f699b933042ba3f798aee0cfc61000fce456a5c2e967347d97ea1d02",
-    "style_guard.py": "f997cde8c51988e551e8d60bc2071ee9b6ec114413c51ab9fbbd3a8ca6690440",
+    "style_guard.py": "8767b2aee2b6c9eff81c100c2196cc2649e6660004fc5f0a95ebd876fcbe06c7",
     "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
   },
   "portraits": [
@@ -56,10 +56,13 @@
       "source_pts": 12288,
       "time_base": "1/15360",
       "yaw_deg": 0,
-      "source_role_framing_note": "Original f48 source Grandma front/near frontal smile, curls and floral outfit; actual isolated full role strong silhouette."
+      "review_view": "front",
+      "source_direction_visible": true,
+      "source_view_limitation": "Source f48 true front/near frontal cheerful elder.",
+      "source_role_framing_note": "Source f48 true front/near frontal cheerful elder."
     },
     {
-      "id": "grandma_three_quarter",
+      "id": "grandma_side",
       "role": "grandmother",
       "source_role_id": "grandmother",
       "actor": "FR01.Grandma",
@@ -68,7 +71,25 @@
       "source_pts": 19456,
       "time_base": "1/15360",
       "yaw_deg": 55,
-      "source_role_framing_note": "Original f76 source Grandma smile in profile; actual isolated approximate three-quarter view."
+      "review_view": "side",
+      "source_direction_visible": true,
+      "source_view_limitation": "Source f76 true side cheerful elder hair cap and flower print.",
+      "source_role_framing_note": "Source f76 true side cheerful elder hair cap and flower print."
+    },
+    {
+      "id": "grandma_rear",
+      "role": "grandmother",
+      "source_role_id": "grandmother",
+      "actor": "FR01.Grandma",
+      "output_ordinal": 178,
+      "source_ordinal": 356,
+      "source_pts": 91136,
+      "time_base": "1/15360",
+      "yaw_deg": 180,
+      "review_view": "rear",
+      "source_direction_visible": true,
+      "source_view_limitation": "Source f356 actual rear (walk toward door), dense stacked rolls and dark leafy rear print. Isolated role, no source scenery.",
+      "source_role_framing_note": "Source f356 actual rear (walk toward door), dense stacked rolls and dark leafy rear print. Isolated role, no source scenery."
     },
     {
       "id": "uncle_front",
@@ -80,19 +101,40 @@
       "source_pts": 49152,
       "time_base": "1/15360",
       "yaw_deg": 0,
-      "source_role_framing_note": "Original f192 source Uncle visible worried face and split hair; source lower body partly occluded by Mom. Actual isolated front view, not actual staging camera."
+      "review_view": "front",
+      "source_direction_visible": true,
+      "source_view_limitation": "Source f192 true front worried two-tone hair, collar.",
+      "source_role_framing_note": "Source f192 true front worried two-tone hair, collar."
     },
     {
-      "id": "uncle_three_quarter",
+      "id": "uncle_rear",
       "role": "uncle",
       "source_role_id": "uncle",
       "actor": "FR01.Uncle",
-      "output_ordinal": 96,
-      "source_ordinal": 192,
-      "source_pts": 49152,
+      "output_ordinal": 114,
+      "source_ordinal": 228,
+      "source_pts": 58368,
       "time_base": "1/15360",
-      "yaw_deg": 35,
-      "source_role_framing_note": "Same exact f192 source expression and body state; actual 3/4 role-only camera, inspect hair split & travel detail."
+      "yaw_deg": 180,
+      "review_view": "rear",
+      "source_direction_visible": true,
+      "source_view_limitation": "Source f228 actual reverse backpack, green roll and visible light lower roll; not headband.",
+      "source_role_framing_note": "Source f228 actual reverse backpack, green roll and visible light lower roll; not headband."
+    },
+    {
+      "id": "uncle_rear_three_quarter",
+      "role": "uncle",
+      "source_role_id": "uncle",
+      "actor": "FR01.Uncle",
+      "output_ordinal": 119,
+      "source_ordinal": 238,
+      "source_pts": 60928,
+      "time_base": "1/15360",
+      "yaw_deg": 145,
+      "review_view": "rear_oblique",
+      "source_direction_visible": true,
+      "source_view_limitation": "Source f238 actual reverse oblique pack straps, light bag, rolled mat ends, side dark bottle and pale holder.",
+      "source_role_framing_note": "Source f238 actual reverse oblique pack straps, light bag, rolled mat ends, side dark bottle and pale holder."
     },
     {
       "id": "neighbor_front",
@@ -104,10 +146,13 @@
       "source_pts": 60928,
       "time_base": "1/15360",
       "yaw_deg": 0,
-      "source_role_framing_note": "Original f238 source Neighbor front, uneven eyes and downturned mouth, dark plaid shirt & checked trousers."
+      "review_view": "front",
+      "source_direction_visible": true,
+      "source_view_limitation": "Source f238 actual stern expression, eyes.",
+      "source_role_framing_note": "Source f238 actual stern expression, eyes."
     },
     {
-      "id": "neighbor_three_quarter",
+      "id": "neighbor_side",
       "role": "neighbor",
       "source_role_id": "neighbour",
       "actor": "FR01.Neighbor",
@@ -116,9 +161,27 @@
       "source_pts": 60928,
       "time_base": "1/15360",
       "yaw_deg": -35,
-      "source_role_framing_note": "Same exact f238 source expression and body state; approximate 3/4 isolated role camera, no invented actor."
+      "review_view": "side_diagnostic",
+      "source_direction_visible": false,
+      "source_view_limitation": "Same source f238 expression time; isolated side angle completeness only. Source f294 reveals side wardrobe context but different expression; do not pretend f294 face matched.",
+      "source_role_framing_note": "Same source f238 expression time; isolated side angle completeness only. Source f294 reveals side wardrobe context but different expression; do not pretend f294 face matched."
+    },
+    {
+      "id": "neighbor_rear",
+      "role": "neighbor",
+      "source_role_id": "neighbour",
+      "actor": "FR01.Neighbor",
+      "output_ordinal": 119,
+      "source_ordinal": 238,
+      "source_pts": 60928,
+      "time_base": "1/15360",
+      "yaw_deg": 180,
+      "review_view": "rear",
+      "source_direction_visible": false,
+      "source_view_limitation": "SOURCE REAR NOT VISIBLE; original f238 wardrobe motif only, do not claim source rear match",
+      "source_role_framing_note": "SOURCE REAR NOT VISIBLE; original f238 wardrobe motif only, do not claim source rear match"
     }
   ],
   "positions": [],
-  "expected_review": "Six actual GHA role-only diagnostic PNGs (two angles each) for 3 original support role designs on verified R6 base and exact Misc source. Producer composes actual source-left/actual render-right and self-evaluates face, silhouette, hair and wardrobe prior to A5 and owner. No appearance or scene lock."
+  "expected_review": "Nine actual GHA 360 isolated role PNG (three views each) only; producer compare source actual left/candidate right, actual 360 coverage and A5/Kay look approval. No V1.1 production or scene acting gate."
 }

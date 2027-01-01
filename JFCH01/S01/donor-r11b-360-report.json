@@ -1,0 +1,898 @@
+{
+  "scope": "Actual native supportive character 360 only, no scene approval, no render. Owner exact source review required before appearance lock. Original source camera actor role and story remain unchanged.",
+  "mode": "donor",
+  "prior_native_sha256": "635148f57fdd79f26df6165d08db6a19bf580d7a810db5db999244f0d019f93e",
+  "native_sha256": "16acc0dbf1372043890201e8211127b901db61a6be8e4bc41d290ad6f66b5543",
+  "R6_18_body_joint_mesh_UV_exact": {
+    "Grandma/Head": {
+      "joint": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": "56c513aa9251251b011c074013ff582203ff4ddc60310c3426084b06556b1006",
+      "parent": "Grandma Head",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Grandma/Torso": {
+      "joint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": "ed9d676c4604b03372575899c08eda9c7b2e04c26efd3648ff8107b02bfa363d",
+      "parent": "Grandma Torso",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Grandma/Left Arm": {
+      "joint": [
+        -1.0,
+        0.0,
+        0.5
+      ],
+      "mesh": "80befdf92a4a0d39bf6d734a5ac83a479c8dfc70b80643383003d3094f09bda1",
+      "parent": "Grandma Left Arm",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Grandma/Right Arm": {
+      "joint": [
+        1.0,
+        0.0,
+        0.5
+      ],
+      "mesh": "bf8c5ab5639a86ddeb001bc9ec642826c7a924a26bf8e56aa66c42314b27a129",
+      "parent": "Grandma Right Arm",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Grandma/Left Leg": {
+      "joint": [
+        -0.5,
+        0.0,
+        -1.0
+      ],
+      "mesh": "fdfb6bdba1e2ff2646073ed5871dd032903cd6f0130ae9861be376b4a034c7b6",
+      "parent": "Grandma Left Leg",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Grandma/Right Leg": {
+      "joint": [
+        0.5,
+        0.0,
+        -1.0
+      ],
+      "mesh": "c84de11a5ef7d800adce8f71da191c46740f35e470ef30ef01f635d0fc4aa572",
+      "parent": "Grandma Right Leg",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Uncle/Head": {
+      "joint": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": "56c513aa9251251b011c074013ff582203ff4ddc60310c3426084b06556b1006",
+      "parent": "Uncle Head",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Uncle/Torso": {
+      "joint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": "ed9d676c4604b03372575899c08eda9c7b2e04c26efd3648ff8107b02bfa363d",
+      "parent": "Uncle Torso",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Uncle/Left Arm": {
+      "joint": [
+        -1.0,
+        0.0,
+        0.5
+      ],
+      "mesh": "80befdf92a4a0d39bf6d734a5ac83a479c8dfc70b80643383003d3094f09bda1",
+      "parent": "Uncle Left Arm",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Uncle/Right Arm": {
+      "joint": [
+        1.0,
+        0.0,
+        0.5
+      ],
+      "mesh": "bf8c5ab5639a86ddeb001bc9ec642826c7a924a26bf8e56aa66c42314b27a129",
+      "parent": "Uncle Right Arm",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Uncle/Left Leg": {
+      "joint": [
+        -0.5,
+        0.0,
+        -1.0
+      ],
+      "mesh": "fdfb6bdba1e2ff2646073ed5871dd032903cd6f0130ae9861be376b4a034c7b6",
+      "parent": "Uncle Left Leg",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Uncle/Right Leg": {
+      "joint": [
+        0.5,
+        0.0,
+        -1.0
+      ],
+      "mesh": "c84de11a5ef7d800adce8f71da191c46740f35e470ef30ef01f635d0fc4aa572",
+      "parent": "Uncle Right Leg",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Neighbor/Head": {
+      "joint": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": "56c513aa9251251b011c074013ff582203ff4ddc60310c3426084b06556b1006",
+      "parent": "Neighbor Head",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Neighbor/Torso": {
+      "joint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": "ed9d676c4604b03372575899c08eda9c7b2e04c26efd3648ff8107b02bfa363d",
+      "parent": "Neighbor Torso",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Neighbor/Left Arm": {
+      "joint": [
+        -1.0,
+        0.0,
+        0.5
+      ],
+      "mesh": "80befdf92a4a0d39bf6d734a5ac83a479c8dfc70b80643383003d3094f09bda1",
+      "parent": "Neighbor Left Arm",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Neighbor/Right Arm": {
+      "joint": [
+        1.0,
+        0.0,
+        0.5
+      ],
+      "mesh": "bf8c5ab5639a86ddeb001bc9ec642826c7a924a26bf8e56aa66c42314b27a129",
+      "parent": "Neighbor Right Arm",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Neighbor/Left Leg": {
+      "joint": [
+        -0.5,
+        0.0,
+        -1.0
+      ],
+      "mesh": "fdfb6bdba1e2ff2646073ed5871dd032903cd6f0130ae9861be376b4a034c7b6",
+      "parent": "Neighbor Left Leg",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Neighbor/Right Leg": {
+      "joint": [
+        0.5,
+        0.0,
+        -1.0
+      ],
+      "mesh": "c84de11a5ef7d800adce8f71da191c46740f35e470ef30ef01f635d0fc4aa572",
+      "parent": "Neighbor Right Leg",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "rear_source_roles": {
+    "Grandma": {
+      "front_source": [
+        48,
+        76
+      ],
+      "rear_source": [
+        292,
+        294,
+        338,
+        356,
+        370
+      ],
+      "basis": "Actual f356 rear: stacked gray hair rolls, darker leafy rose rear blouse, cream sleeves and detailed light shoes. Same source grandmother, not a second actor."
+    },
+    "Uncle": {
+      "front_source": [
+        166,
+        192
+      ],
+      "rear_source": [
+        200,
+        228,
+        238,
+        248
+      ],
+      "basis": "Actual f238 rear: two dark cinches on a green roll atop gray/cream backpack, horizontal gray webbing, white lower roll, dark bottle in pale holder. Not headband. Same original hair/torso role."
+    },
+    "Neighbor": {
+      "front_source": [
+        200,
+        228,
+        238,
+        248
+      ],
+      "side_source": [
+        264,
+        292,
+        294,
+        322
+      ],
+      "rear_source": [],
+      "basis": "SOURCE REAR NOT VISIBLE in actual source role beats. Complete coherent dark plaid back/sides and checked trousers/sole on same actual native, transparent authored extrapolation not claimed source rear match."
+    }
+  },
+  "new_layered_rear_hair": [
+    {
+      "name": "Grandma / coiled silver curl 12",
+      "parent": "Grandma face attachment",
+      "location": [
+        -0.43,
+        0.45,
+        0.52
+      ],
+      "scale": [
+        0.39,
+        0.39,
+        0.48
+      ],
+      "material": "R11 Grandma original curl gray base"
+    },
+    {
+      "name": "Grandma / coiled silver curl 13",
+      "parent": "Grandma face attachment",
+      "location": [
+        0.43,
+        0.45,
+        0.52
+      ],
+      "scale": [
+        0.39,
+        0.39,
+        0.48
+      ],
+      "material": "R11 Grandma original curl gray edge"
+    },
+    {
+      "name": "Grandma / additional coherent rear silver curl R11B 0",
+      "parent": "Grandma face attachment",
+      "location": [
+        0,
+        0.5,
+        0.57
+      ],
+      "scale": [
+        0.39,
+        0.37,
+        0.46
+      ],
+      "material": "R11 Grandma original curl gray edge"
+    },
+    {
+      "name": "Grandma / additional coherent rear silver curl R11B 1",
+      "parent": "Grandma face attachment",
+      "location": [
+        -0.42,
+        0.49,
+        0.25
+      ],
+      "scale": [
+        0.39,
+        0.37,
+        0.46
+      ],
+      "material": "R11 Grandma original curl gray base"
+    },
+    {
+      "name": "Grandma / additional coherent rear silver curl R11B 2",
+      "parent": "Grandma face attachment",
+      "location": [
+        0,
+        0.59,
+        0.28
+      ],
+      "scale": [
+        0.39,
+        0.37,
+        0.46
+      ],
+      "material": "R11 Grandma original curl gray base"
+    },
+    {
+      "name": "Grandma / additional coherent rear silver curl R11B 3",
+      "parent": "Grandma face attachment",
+      "location": [
+        0.42,
+        0.49,
+        0.25
+      ],
+      "scale": [
+        0.39,
+        0.37,
+        0.46
+      ],
+      "material": "R11 Grandma original curl gray edge"
+    },
+    {
+      "name": "Grandma / additional coherent rear silver curl R11B 4",
+      "parent": "Grandma face attachment",
+      "location": [
+        -0.35,
+        0.46,
+        0.0
+      ],
+      "scale": [
+        0.39,
+        0.37,
+        0.39
+      ],
+      "material": "R11 Grandma original curl shadow"
+    },
+    {
+      "name": "Grandma / additional coherent rear silver curl R11B 5",
+      "parent": "Grandma face attachment",
+      "location": [
+        0,
+        0.57,
+        0.025
+      ],
+      "scale": [
+        0.39,
+        0.37,
+        0.39
+      ],
+      "material": "R11 Grandma original curl shadow"
+    },
+    {
+      "name": "Grandma / additional coherent rear silver curl R11B 6",
+      "parent": "Grandma face attachment",
+      "location": [
+        0.35,
+        0.46,
+        0.0
+      ],
+      "scale": [
+        0.39,
+        0.37,
+        0.39
+      ],
+      "material": "R11 Grandma original curl shadow"
+    }
+  ],
+  "rear_floral_original_art_sha256": "4d71cc58fa1e7287b6ec28a73318c5af27b4d472b799eb67443c157d9ff31533",
+  "Uncle_actual_rear_components": [
+    {
+      "object": "Uncle / source-informed rear pack dark rim R11B",
+      "parent": "Uncle Torso",
+      "mesh": "547a84f36984a7377e98b5e606fa6bdd9606ac4d01e17e73fc5845fee651a57e"
+    },
+    {
+      "object": "Uncle / source-informed pale padded rear pack panel R11B",
+      "parent": "Uncle Torso",
+      "mesh": "4e69ff1118d17a4d99b33a2e20e322ca0b2abdb36d094ff2624312d49cdb61de"
+    },
+    {
+      "object": "Uncle / rear pack gray webbing strip R11B 0",
+      "parent": "Uncle Torso",
+      "mesh": "127b1cea31b430890bad1311dae35587a8ebde971f807d82427678cd275da52a"
+    },
+    {
+      "object": "Uncle / rear pack gray webbing strip R11B 1",
+      "parent": "Uncle Torso",
+      "mesh": "7169b6069d02010fc15512b345ddc0f57fc9be25bf34083c145e826b0d4a30a0"
+    },
+    {
+      "object": "Uncle / rear pack gray webbing strip R11B 2",
+      "parent": "Uncle Torso",
+      "mesh": "edbfac8c75610d0282f951c252df58fecb1e158775c8875021dc1de935bca766"
+    },
+    {
+      "object": "Uncle / rear pack gray webbing strip R11B 3",
+      "parent": "Uncle Torso",
+      "mesh": "ce249b75faf009f24c3a8e395941bb722881f0c2fb30209b4224756ed5d47184"
+    },
+    {
+      "object": "Uncle / rear pack gray webbing strip R11B 4",
+      "parent": "Uncle Torso",
+      "mesh": "f21f030ff4e0a1518c073d39db6dd7f8506f1d447cab203ac59bf0a6b332cfa2"
+    },
+    {
+      "object": "Uncle / vertical dark rear pack seam R11B -0.43",
+      "parent": "Uncle Torso",
+      "mesh": "40db296a31916c72be91359eb3536221a333dc54e00b096cf29a12d813736682"
+    },
+    {
+      "object": "Uncle / vertical dark rear pack seam R11B +0.43",
+      "parent": "Uncle Torso",
+      "mesh": "12d5e8ec21a3514251636818beebdebfc7e16f46adf34552ee2bb04ec1d55e19"
+    },
+    {
+      "object": "Uncle / pale lower tied sleeping roll R11B",
+      "parent": "Uncle Torso",
+      "mesh": "463b78ec5cfe09d8a9f602d1733ec8dd5ca401c2227d5c1b722e4c6336ca1907"
+    },
+    {
+      "object": "Uncle / pale flask lower holder R11B",
+      "parent": "Uncle Torso",
+      "mesh": "463b78ec5cfe09d8a9f602d1733ec8dd5ca401c2227d5c1b722e4c6336ca1907"
+    },
+    {
+      "object": "Uncle / rolled green mat visible spiral end R11B -1",
+      "parent": "Uncle Torso",
+      "mesh": "88d4beb2202695b4d4b8b542c463a4151f4fe00e757f47f3de932be3ecaeb890"
+    },
+    {
+      "object": "Uncle / rolled green mat visible spiral end R11B +1",
+      "parent": "Uncle Torso",
+      "mesh": "4e157badf0668570be4567e347f561c13d67159a9bb7823fd049c1ea662a2aad"
+    }
+  ],
+  "source_roll_identity": "Existing real torso green sleep roll and two native cinch objects retained, new original dark seam endcaps, same character role, no guessed head band.",
+  "complete_genuine_face_members": {
+    "Grandma": "texture.0047.png",
+    "Uncle": "texture.0020.png",
+    "Neighbor": "texture.0016.png"
+  },
+  "SOURCE_REAR_NOT_VISIBLE": [
+    "Neighbor"
+  ],
+  "no_local_render": true
+}

@@ -2,7 +2,7 @@ name: JFCH01 S01 character look and relative placement review only
 on:
   push:
     branches: ["jax-family/de-ch-20270101/ep01"]
-    paths: [".github/workflows/ep01-character-review-only.yml", "JFCH01/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+    paths: [".github/workflows/ep01-character-360-review-only.yml", "JFCH01/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
 permissions:
   contents: write
   actions: read
