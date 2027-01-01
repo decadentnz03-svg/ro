@@ -173,17 +173,17 @@
       "donor_id": "FR01.Grandma@R11B-exact-selected-no-purse-original45-actor",
       "donor_source_actor_id": "grandmother",
       "wardrobe": "preserve",
-      "outfit_intent": "Same six authentic R6 parts/rig; complete dense gray layered native rollers front/rear, original floral cream sleeves and dark leafy rose rear, native shorts-shoe band/seams, exact owner Misc47. Source true back f356. Owner visual approval pending. Original neutral face bytes and face geometry intact; source-driven reversible genuine Misc expression states incorporated in authentic neutral donor; no custom face. Appearance approval separate.",
+      "outfit_intent": "Same six authentic R6 parts/rig; complete dense gray layered native rollers front/rear, original floral cream sleeves and dark leafy rose rear, native shorts-shoe band/seams, exact owner Misc47. Source true back f356. Owner visual approval pending. Original neutral face bytes and face geometry intact; source-driven reversible genuine Misc expression states incorporated in authentic neutral donor; no custom face. Appearance approval separate. Owner character reuse and global character approval, not scene approval.",
       "identity_overrides": {},
       "canonical_actor_id": "FR01.Grandma",
       "family_role": "other",
       "story_assignment": "supporting_family"
     },
     "FR01.Uncle": {
-      "donor_id": "FR01.Uncle@R12-only-hair-collar-family-candidate",
+      "donor_id": "FR01.Uncle@R16-owner-approved-R10hair-R14-outfit-pack",
       "donor_source_actor_id": "uncle",
       "wardrobe": "preserve",
-      "outfit_intent": "R12 targeted genuine family Uncle role candidate: exact R11B successful backpack, original R6/Misc20/native pose; only larger drooping hair blocks/raised collar corrected after R11B actual error. Actual visual approval pending. Original neutral face bytes and face geometry intact; source-driven reversible genuine Misc expression states incorporated in authentic neutral donor; no custom face. Appearance approval separate.",
+      "outfit_intent": "Kay exact R10 original Remy hair and material + R14 collar/pack/wardrobe/native base20/M115 dynamic preserved, owner 20:09 selected hair, 20:11 approved characters. Source role and identity maintain; no new character work. Actual scene appearance/story/physical/stock gates separate.",
       "identity_overrides": {},
       "canonical_actor_id": "FR01.Uncle",
       "family_role": "other",
@@ -955,9 +955,20 @@
   },
   "script_language_review": "Swiss Standard German source semantic text reviewed against actual full chronological source 921 frames and offline ASR of user-supplied mixed English narration; visual captions resolved ASR obvious brick/opening word errors. Actual audible playback not supported, so independent perceptual full-source audition, German spoken takes/timing/voice level and separable licensed original M&E remain pending. No audible equivalence or unchanged-source sound claim.",
   "scene_focus_choice": "Source context restored: younger Brother back foreground in f79–100, exact Dad contextual background historical f235–271. Source o215–233 partial floral Grandma shoulder is deliberately excluded from tight older-lead same-fruitcake recognition; source non-agent shoulder not a transfer role. Actual role positions matched source screen order at reversed shots, native camera and physical grounded support. Canonical Redhead hair/wardrobe/face identity unchanged intentionally, source disgust/concern per-beat acting and exact protected-expression limitation still subject to actual role image review.",
-  "donor_snapshot_sha256": "92ef0c75899b62646cfa2efa68a9f911ced66a9a1ec10afb64148185ee8d6673",
+  "donor_snapshot_sha256": "6100a86bebc23e965599b33d32359ee0fe6ab8b9a6041a885ce66d55e306bd69",
   "genuine_expression_evidence": {
     "path": "R14-actual-evaluated-source-expression-allframes.json",
     "sha256": "fcb8c25e27ea51387b2bae5a2b5708bc47fea1ec723aea4206b08d87ede60e3c"
+  },
+  "owner_character_selection": {
+    "scope": "Kay 20:09 exact R10 Uncle hair selection; 20:11 all characters approved and A2 permitted Uncle reuse. No new appearance work; actual stock/scene gates remain.",
+    "uncle_exact_source_actual_run": 53131624073,
+    "uncle_exact_source_actual_job": 164529219075,
+    "hair_source_native_sha256": "7c71b3406d5a197ecf006f18d7a914003d472c3d888132c879b543be4796b107",
+    "selected_stock_hair_sha256": "bb597db38b4ed653bb962995a198cc4969e78e7655750e020db7d5514c56d755",
+    "role_native_evidence": {
+      "path": "R16-scene-selected-hair-proof.json",
+      "sha256": "b315b822493e60bbbc79ddd01bdacdfa5db963c5f2f8f1f5e075ab4b75d94047"
+    }
   }
 }

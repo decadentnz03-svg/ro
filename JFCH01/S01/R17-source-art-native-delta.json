@@ -1,0 +1,44 @@
+{
+  "scope": "Source scene base art after exact owner character approval, R16 actor/pose/camera preserved; real front room wall/crown/base trim with camera cutaway visibility only original reverse room cuts, real warm fill. Source grey snow path, persistent gift brown paper alternating red/green dots and red ribbon using original procedural layout (same exact rigid mesh and physical contacts). Source existing sky unchanged; no new cloud, no FX changes or render.",
+  "prior_native_sha256": "6631b6dd342a0290d8a77447f9c8198c2efea35e0c1c5e3c369b5e8ee0f4d171",
+  "new_native_sha256": "76bbe6513ba6724b1e64738f84ecd3f92aa2299f5189f1cc842c2a2addde5373",
+  "new_art_objects": [
+    {
+      "name": "R17 room front reverse closure",
+      "type": "MESH"
+    },
+    {
+      "name": "R17 room front reverse crown",
+      "type": "MESH"
+    },
+    {
+      "name": "R17 room front reverse base trim",
+      "type": "MESH"
+    },
+    {
+      "name": "R17 real reverse room soft fill",
+      "type": "LIGHT"
+    }
+  ],
+  "reverse_room_visible_native_ranges": [
+    [
+      26,
+      51
+    ],
+    [
+      189,
+      214
+    ]
+  ],
+  "source_role_geometry_and_pose_unchanged": true,
+  "art_material_only_change_objects": [
+    "slate garden path",
+    "Früchtekuchen / Karton",
+    "goldenes Band längs",
+    "goldenes Band quer",
+    "Schleife",
+    "Schleife.001"
+  ],
+  "source_gift_ownership_unchanged": true,
+  "no_render": true
+}

@@ -1,0 +1,132 @@
+name: JFCH01 S01 R17C exact full source stock native collection (no render)
+on:
+  push:
+    branches: ["jax-family/de-ch-20270101/ep01"]
+    paths: [".github/workflows/ep01-s01-r17c-stock-prepare.yml", "JFCH01/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  actual-stock-collect:
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep01'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    env:
+      BLENDER_VERSION: "4.3.2"
+      PYTHONUNBUFFERED: "1"
+      LIBGL_ALWAYS_SOFTWARE: "1"
+    steps:
+      - name: Check out exact committed preparation scope
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Install exact official Blender and verification tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          file=blender-${BLENDER_VERSION}-linux-x64.tar.xz
+          base=https://download.blender.org/release/Blender4.3
+          cd "$RUNNER_TEMP"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/$file"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/blender-${BLENDER_VERSION}.sha256"
+          grep -E "^[0-9a-fA-F]{64} +\*?${file//./\\.}$" "blender-${BLENDER_VERSION}.sha256" > exact-blender.sha256
+          test "$(wc -l < exact-blender.sha256)" -eq 1
+          sha256sum --check exact-blender.sha256
+          tar -xJf "$file"
+          printf '%s\n' "$RUNNER_TEMP/blender-${BLENDER_VERSION}-linux-x64" >> "$GITHUB_PATH"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg xvfb mesa-utils libgl1-mesa-dri
+          python -m pip install --disable-pip-version-check Pillow==11.0.0
+      - name: Collect stock native evidence only
+        shell: bash
+        env:
+          GH_COLLECT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd JFCH01/S01
+          sha256sum --check PREPARE_SHA256SUMS
+          cd ../..
+          set +x
+          test "$GITHUB_REPOSITORY" = "decadentnz03-svg/ro"
+          test "$GITHUB_REF" = "refs/heads/jax-family/de-ch-20270101/ep01"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > JFCH01/S01/provider-repository-readback.json
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > JFCH01/S01/provider-current-job-readback.json
+          unset GH_COLLECT_TOKEN
+          python - <<'PY'
+          import json, os, hashlib, subprocess, shutil, pathlib, platform
+          p=pathlib.Path('JFCH01/S01')
+          repo=json.loads((p/'provider-repository-readback.json').read_text())
+          jobs=json.loads((p/'provider-current-job-readback.json').read_text())['jobs']
+          assert repo['full_name']==os.environ['GITHUB_REPOSITORY'] and not repo['private'] and repo['visibility']=='public'
+          j=[x for x in jobs if x['name']==os.environ['GITHUB_JOB'] and x['runner_name']==os.environ['RUNNER_NAME'] and x['head_sha']==os.environ['GITHUB_SHA']]
+          assert len(j)==1 and j[0]['status']=='in_progress' and j[0]['id']>0 and 'ubuntu-22.04' in j[0]['labels']
+          assert j[0]['run_id']==int(os.environ['GITHUB_RUN_ID']) and j[0]['run_attempt']==int(os.environ['GITHUB_RUN_ATTEMPT'])
+          runtime={
+              'repository':os.environ['GITHUB_REPOSITORY'],'ref':os.environ['GITHUB_REF'],'commit':os.environ['GITHUB_SHA'],
+              'run':os.environ['GITHUB_RUN_ID'],'attempt':os.environ['GITHUB_RUN_ATTEMPT'],'job':os.environ['GITHUB_JOB'],
+              'runner_name':os.environ['RUNNER_NAME'],'runner_environment':os.environ['RUNNER_ENVIRONMENT'],
+              'os':platform.platform(),'blender':subprocess.check_output(['blender','--version'],text=True).splitlines()[0],
+              'blender_binary_sha256':hashlib.sha256(pathlib.Path(shutil.which('blender')).read_bytes()).hexdigest(),
+              'graphics_probe':subprocess.check_output(['xvfb-run','-a','glxinfo','-B'],text=True),
+              'stage':'stock native collection only; no image or V1.1 lock','actual_job_id':j[0]['id'],'runner_labels':j[0]['labels'],'repo_visibility':repo['visibility']
+          }
+          if not runtime['blender'].startswith('Blender 4.3.2'):raise SystemExit('unexpected Blender')
+          (p/'actual-runner-runtime.json').write_text(json.dumps(runtime,indent=2)+'\n')
+          PY
+          python production-v1-system/v1.py style-collect JFCH01/S01 JFCH01/S01/native.json --threads 2
+          python - <<'PY'
+          import hashlib,json,pathlib
+          p=pathlib.Path('JFCH01/S01');a=json.loads((p/'native.json').read_text())
+          assert a['native_sha256']=='4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393'
+          assert a['frame_range']==[0,270] and len(a['diagnostics'])==271
+          report={'native_sha256':a['native_sha256'],'native_evidence_sha256':hashlib.sha256((p/'native.json').read_bytes()).hexdigest(),'frames':271,'rendered_frames':0,'status':'NONRENDER_NATIVE_EVIDENCE_COLLECTED; actual independent intersection/physical/cinematic review, final contract and stock init still required.'}
+          (p/'prepare-result.json').write_text(json.dumps(report,indent=2)+'\n')
+          print('Actual stock evidence collected across 271 frames. Render not dispatched.')
+          PY
+      - name: Return generated evidence to the exact dedicated branch (no artifact storage)
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          expected_repo=decadentnz03-svg/ro
+          expected_branch=refs/heads/jax-family/de-ch-20270101/ep01
+          test "$GITHUB_REPOSITORY" = "$expected_repo"
+          test "$GITHUB_REF" = "$expected_branch"
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          remote_url="$(git remote get-url origin)"
+          case "$remote_url" in "https://github.com/$expected_repo"|"https://github.com/$expected_repo.git") ;; *) exit 2;; esac
+          out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$out"
+          cp JFCH01/S01/actual-runner-runtime.json JFCH01/S01/prepare-result.json JFCH01/S01/provider-repository-readback.json JFCH01/S01/provider-current-job-readback.json "$out/"
+          gzip -n -9 < JFCH01/S01/native.json > "$RUNNER_TEMP/native-evidence.json.gz"
+          gzip -t "$RUNNER_TEMP/native-evidence.json.gz"
+          split -b 40M -d -a 3 "$RUNNER_TEMP/native-evidence.json.gz" "$out/native.json.gz.part-"
+          (cd "$out"; sha256sum native.json.gz.part-* actual-runner-runtime.json prepare-result.json provider-repository-readback.json provider-current-job-readback.json > SHA256SUMS)
+          # Only this exact generated return folder is committed. Original raw inputs,
+          # runner caches, credentials and source video/audio are not part of the return.
+          git add -- "$out/"
+          while IFS= read -r file; do
+            case "$file" in "$out/"*) ;; *) echo "Unexpected staged return path" >&2; exit 2;; esac
+          done < <(git diff --cached --name-only)
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH01 S01 native evidence run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          # No credential-bearing URL, no force push, no broad persistent checkout credential.
+          export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *) printf '%s\n' "$GH_RETURN_TOKEN" ;;
+          esac
+          ASKPASS
+          chmod 0700 "$GIT_ASKPASS"
+          remote_head="$(git ls-remote origin "$expected_branch" | cut -f1)"
+          test "$remote_head" = "$GITHUB_SHA"
+          git push origin "HEAD:$expected_branch"
+          unset GH_RETURN_TOKEN GIT_ASKPASS

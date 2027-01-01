@@ -42,7 +42,7 @@
     },
     "FR01.Uncle": {
       "face": "1af254561a788be247912f07b502eda24e897a4b6bf4134e8d5361a474b2d829",
-      "hair": "a12e1b3a771d2376895a8cbf57b7124a72316f46b5e785efbbd38d528afa1c3c",
+      "hair": "bb597db38b4ed653bb962995a198cc4969e78e7655750e020db7d5514c56d755",
       "rig": "b8d0da4592f4e6f044f0dfd5ffe4a0fa8d7f1b71a51b9d9def93c5c01dff1f09",
       "skin": "840bc523cf6e7de7cdc19515155984369e35b24e02f9ff795cec4634404a852b",
       "wardrobe_appearance": "7a70393807c4e07c91cb4ec78e976ad44efc7a60b06ff3c9f7ae17002a5410d2",
@@ -5589,7 +5589,7 @@
             0.483068645,
             41.300098419
           ],
-          "first_hit": "Uncle | source-specific authored grouped split hair R11",
+          "first_hit": "Uncle | Head",
           "origin_world": [
             78.0,
             0.0,
@@ -5674,17 +5674,17 @@
             0.0
           ]
         },
-        "Uncle | source-specific authored grouped split hair R11": {
+        "Uncle | source-specific split on original Remy geometry": {
           "center_ndc": [
             0.83185184,
-            0.483068645,
-            41.300098419
+            0.484125555,
+            41.268390656
           ],
-          "first_hit": "Uncle | source-specific authored grouped split hair R11",
+          "first_hit": "Uncle | source-specific split on original Remy geometry",
           "origin_world": [
             78.0,
             0.0,
-            1.409999967
+            1.57167995
           ]
         },
         "Who me": {
@@ -8150,10 +8150,10 @@
               0.0,
               0.0
             ],
-            "Uncle | source-specific authored grouped split hair R11": [
+            "Uncle | source-specific split on original Remy geometry": [
               78.0,
               0.0,
-              1.409999967
+              1.57167995
             ],
             "root": [
               78.0,
@@ -8817,7 +8817,7 @@
           "FR01.Grandma": "cc08527f463f7292742d49111ad8bb79338a6823326028c141ad525d35dae0c3",
           "FR01.Grandpa": "bb8741aacd198402742a4c05dd6b6e891630d7bfe2e38689f0f50eacd7ecc102",
           "FR01.Santa": "d586e55fe59b9c61110b84fe7d24d23b2098f5518b4d359c598fe23a576cb417",
-          "FR01.Uncle": "a318b0e8af210e57d8ef11415873390a66ca304f523d8f66df993b8a6cf28ec1",
+          "FR01.Uncle": "b2f544b3fed8e44d4ee6f22dded2ae16343a4702d48c614854ac892a7676b06c",
           "Mom": "88ef99426f8fa2b64947d02c85d4ed6962297050aada0b5530da22a001c45c93",
           "Redhead": "035f995fa4140c2e808fc03e243cda525b898f2476248ff3cf609453ef8381d9",
           "TCH-PRINCIPAL": "45d521e2d81427ba688e5b06e3991e617aeb42c3b75453d9515a600237a2824c",
@@ -8827,10 +8827,10 @@
       }
     }
   },
-  "inventory_sha256": "f02b7e83f1b513237f34a0e5edacbab2c1184e1db8f83b33beeb35fda45946db",
+  "inventory_sha256": "2de3c16a47ae00d24d9822f05ac3acffee062eeea753a33293f7154011303ae8",
   "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
   "method": "actual-loaded-blender-style-v1",
-  "native_sha256": "44c12c76a7e497ede3b3215ffc2e78ea3f603348d0c796fe6a628d0b039e7308",
+  "native_sha256": "ea1d776c1a58f5df630b77af1c4d1d6cdefc67409af0b0afda4104a50451dd48",
   "prop_anchors": {},
   "resolution": [
     1080,
@@ -11554,11 +11554,10 @@
       },
       {
         "material_roles": {
-          "0": "hair",
-          "1": "hair"
+          "0": "hair"
         },
-        "object": "Uncle | source-specific authored grouped split hair R11",
-        "part_id": "Uncle | source-specific authored grouped split hair R11"
+        "object": "Uncle | source-specific split on original Remy geometry",
+        "part_id": "Uncle | source-specific split on original Remy geometry"
       }
     ],
     "Mom": [

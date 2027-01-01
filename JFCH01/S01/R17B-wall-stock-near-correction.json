@@ -1,0 +1,47 @@
+{
+  "scope": "Actual raw stock VIEWPORT ray near .1 hit hidden R17 cutaway wall at 67 ray occurrences in f253\u2013271 history (not visible render). Correct only real new front wall/crown/base layout setback .36 inward; no camera, existing actor/prop/art/material/FX changes or stock bypass.",
+  "prior_native_sha256": "76bbe6513ba6724b1e64738f84ecd3f92aa2299f5189f1cc842c2a2addde5373",
+  "new_native_sha256": "e0a7314e19e45aa6ae870e3f1a58b2251c63f26f4181123536a3773cd06fc670",
+  "exact_wall_positions": {
+    "R17 room front reverse closure": {
+      "before": [
+        0.0,
+        -6.239999771118164,
+        3.6500000953674316
+      ],
+      "after": [
+        0.0,
+        -5.87999963760376,
+        3.6500000953674316
+      ],
+      "same_geometry": true
+    },
+    "R17 room front reverse crown": {
+      "before": [
+        0.0,
+        -6.079999923706055,
+        7.099999904632568
+      ],
+      "after": [
+        0.0,
+        -5.71999979019165,
+        7.099999904632568
+      ],
+      "same_geometry": true
+    },
+    "R17 room front reverse base trim": {
+      "before": [
+        0.0,
+        -6.09499979019165,
+        0.125
+      ],
+      "after": [
+        0.0,
+        -5.734999656677246,
+        0.125
+      ],
+      "same_geometry": true
+    }
+  },
+  "no_render": true
+}
