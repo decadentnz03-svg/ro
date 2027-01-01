@@ -1,0 +1,51 @@
+{
+  "episode": "PRINCIPAL",
+  "scene_id": "SCENE01",
+  "provider": "actual cloud Blender4.3.2; exact restored one native lineage",
+  "actual_cloud_scene_frames": 130,
+  "source_fps": 60,
+  "duration_seconds": "13/6",
+  "dimensions": [
+    360,
+    640
+  ],
+  "source_sha256": "aecc03f6061811819399625638e9268feda546d54be36248199711124be41dfc",
+  "same_exact_native_sha256": "23106cb17b838d091e49f837f1cfcf48fd83d3622a5ab2300384923ae40fff42",
+  "actual_full_native_final_batch": {
+    "ordinals": [
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "acquired_utc": "2026-12-31T00:06:26Z",
+    "released_utc": "2026-12-31T00:07:20Z",
+    "actual_wall_seconds": 53.25691046599968,
+    "actual_child_peak_RSS_kib": 2298916,
+    "private_actual_checkpoint_sha256": "e47cbf2c8e95c60b3577ca55919fe78d7e09beebd684310532c6c5c0498ab1b4"
+  },
+  "actual_complete_silent_compact_video": {
+    "sha256": "2bfda913e22ad6f109e0e7aa8706fe9141e6e356d5087982357bcdbb8d66cc41",
+    "bytes": 352593,
+    "frames": 130,
+    "fps": 60,
+    "duration_seconds": "13/6",
+    "silent": true,
+    "actual_all_raw_file_RGB_timing_verified": true,
+    "actual_per_frame_compact_RGB_sanity_verified": true,
+    "actual_raw_frame_receipt_sha256": "9d57e148bd84de71074825887e959000204edeeb1661217c599f0966f052c5e6",
+    "private_media_not_in_public_docs": true,
+    "owner_delivery_status": "Actual complete scene draft delivered by coordinator, explicitly independent source QA pending."
+  },
+  "source_QA_pending": "All actual source/scene chronology and current camera/acting/native contacts, actual issue before/current retests and independent QA5/root required before formal scene pass. Residual camera push/sleeve/head tilt source differences explicitly documented.",
+  "separate_actual_GH_full130": {
+    "run_id": 52857862850,
+    "job_id": 163631651070,
+    "status": "in_progress at last check, steps1\u20134 complete, actual step5 in progress; no artifact/remote frame count claimed",
+    "fresh_provider_do_not_mix_with_cloud": true,
+    "original_source_native_raw_not_public": true
+  },
+  "not_formal_scene_PASS": true,
+  "not_Scene02_authorized": true
+}
