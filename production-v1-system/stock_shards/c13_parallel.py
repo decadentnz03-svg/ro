@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Exact C12 nonrender evidence collection and aggregate; no production stage approval."""
+"""Exact C13 nonrender evidence collection and aggregate; no production stage approval."""
 import argparse, hashlib, json, math, os, pathlib, re, shutil, subprocess, sys, tempfile, gzip
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 import v1, style_guard as style, family_policy as family, cinematic_guard as cinema
-NATIVE="f40e9336461c7875380bb229fbb64dbee948394086f496af35a882e0d17a0a05"
-SPEC="a8a653f238147aa847a6b2de60c3ce5cbd45e4428e4373b43219cb773f5f8a33"
+NATIVE="1d7a9f7e27979b960b299a7184adffe44deb3d876203658c9654e4f023f89ec2"
+SPEC="45c729b4513bdfe5f0fe094af28e76c33d02064b7c2ea19b3a043f3520e1ec46"
 INVENTORY="f93612ff0d6406e6025f24d4eccf8c33a1f36b479eb8904bb6acf7d13e62bb62"
 COLLECTOR="0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9"
 V1="684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
@@ -15,7 +15,7 @@ SHARDS={"00":(0,42),"01":(43,84),"02":(85,126),"03":(127,169)}
 DYNAMIC=("frames","diagnostics","cinematic")
 RANGE=("frame_range","blender_first_frame")
 REPO="decadentnz03-svg/ro"
-BRANCH="refs/heads/jax-family/de-ch-20270101/ep02-c12-production-s01"
+BRANCH="refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01"
 STATIC={"schema","method","native_sha256","inventory_sha256","actor_identities","roles","prop_anchors","cameras","fps","resolution","engine","camera_render_mapping","limits"}
 
 def need(x,msg):
@@ -101,7 +101,7 @@ def unpack(dir):
     need(raw==data(result),"noncanonical stock serialization")
     return result,hashlib.sha256(raw).hexdigest()
 def return_ref(shard,e):
-    return f"refs/heads/jax-family/de-ch-20270101/ep02-c12-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
+    return f"refs/heads/jax-family/de-ch-20270101/ep02-c13-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
 def collect(args):
     e=env();root=args.root.resolve();s,_=cfg(root)
     shard=args.shard
@@ -153,7 +153,7 @@ def global_assess(root,s,clock,snap):
     family.language(root,c,s,deps);family.family_roles(root,c,s,deps)
     active=style.native_cast_required(root,s,c,clock,deps,inv,snap,donor)
     style.donor_coverage(root,s,c,deps,donor,set(c["targets"]))
-    need(snap["actor_identities"]==read(root/"C12-targeted-oneframe-stock.json")["actor_identities"],"active scene identities changed from exact C12 saved oneframe")
+    need(snap["actor_identities"]==read(root/"C13-targeted-oneframe-stock.json")["actor_identities"],"active scene identities changed from exact C12 saved oneframe")
     unchanged={"Redhead","DAD_TANK","fam.grandmother","purple.short-dark","purple.long-brown","purple.blond-leader"}
     expected_six={"blue.blond","blue.long-dark","yellow.dark-short","yellow.rust-hair","red.blond-long","red.rust-hair"}
     need(active==unchanged|expected_six and set(donor["actor_identities"])-active=={"MOM_REAL"},"source active12/full13 scope changed")
@@ -171,9 +171,14 @@ def global_assess(root,s,clock,snap):
             pos=snap["frames"][str(n)]["fixed"]["actor_anchors"][a][x["part_id"]]
             err=math.dist(pos,x["expected_world_xyz"]);need(err<=x["tolerance"],"actual role anchor differs")
             anchors.append({"actor":a,"role":x["role"],"output_ordinal":n,"error":err,"tolerance":x["tolerance"]})
-    ep=read(root/"C12-expression-source-ledger-plan.json");actual_ep=read(root/"C12-actual-expression-fx-retest.json")
+    ep=read(root/"C12-expression-source-ledger-plan.json");actual_ep=read(root/"C13-actual-expression-fx-retest.json")
     need(actual_ep["native_sha256"]==NATIVE and actual_ep["source_plan_sha256"]==hash_file(root/"C12-expression-source-ledger-plan.json") and not actual_ep["failures"] and len(actual_ep["actual_rows"])==170,"actual current expression/FX prerequisite")
     need(all(x["ordinal"]==n and x["source_ordinal"]==clock["output_to_source_ordinal"][n] for n,x in enumerate(actual_ep["actual_rows"])),"actual expression source-clock coverage")
+    localcam=read(root/"C13-actual-source-camera-retest.json")
+    need(localcam["native_sha256"]==NATIVE and not localcam["failures"] and len(localcam["all170_actual_cinematic"])==170,"current actual source camera preflight absent")
+    for n in range(170):
+        actual=snap["cinematic"][str(n)]["camera"];refcam=localcam["all170_actual_cinematic"][n]["cinematic"]["camera"]
+        need(actual["active"]==refcam["active"] and actual["type"]==refcam["type"] and math.dist(actual["position"],refcam["position"])<1e-5 and math.dist(actual["forward"],refcam["forward"])<1e-5 and math.dist(actual["up"],refcam["up"])<1e-5 and abs(actual["lens"]-refcam["lens"])<1e-5,"actual current provider camera differs from verified source fit")
     style.asset_checks(root,inv,read(root/s["asset_ledger"]))
     report=cinema.assess(root,s,clock,read(root/s["cinematic_plan"]),snap,deps)
     return {"cinematic":report,"active_roles":sorted(active),"actual_role_anchors":anchors,"status":"FULL actual merged stock numerical cinematic and role/identity/asset scopes; physical candidate adjudication and stock init still pending."}

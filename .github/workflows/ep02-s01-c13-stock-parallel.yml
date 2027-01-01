@@ -1,15 +1,15 @@
-name: JFCH02 S01 C12 four exact stock native collections (no render)
+name: JFCH02 S01 C13 four exact stock native collections (no render)
 on:
   push:
-    branches: ["jax-family/de-ch-20270101/ep02-c12-production-s01"]
-    paths: [".github/workflows/ep02-s01-c12-stock-parallel.yml"]
+    branches: ["jax-family/de-ch-20270101/ep02-c13-production-s01"]
+    paths: [".github/workflows/ep02-s01-c13-stock-parallel.yml"]
 permissions:
   contents: write
   actions: read
 jobs:
   stock-shards:
     name: stock-shard-${{ matrix.shard }}
-    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c12-production-s01'
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01'
     strategy:
       fail-fast: false
       max-parallel: 4
@@ -58,12 +58,12 @@ jobs:
           test "$GITHUB_ACTIONS" = true
           test "$RUNNER_ENVIRONMENT" = github-hosted
           test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
-          test "$GITHUB_REF" = refs/heads/jax-family/de-ch-20270101/ep02-c12-production-s01
+          test "$GITHUB_REF" = refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/provider-repository-readback.json"
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/provider-jobs-readback.json"
           unset GH_COLLECT_TOKEN
-          python -B production-v1-system/stock_shards/c12_parallel.py collect --root JFCH02/S01 --shard "$STOCK_SHARD" --out "returned-stock-shards/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/$STOCK_SHARD" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
+          python -B production-v1-system/stock_shards/c13_parallel.py collect --root JFCH02/S01 --shard "$STOCK_SHARD" --out "returned-stock-shards/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/$STOCK_SHARD" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
       - name: Return only this shard to its unique immutable generated branch
         shell: bash
         env:
@@ -72,7 +72,7 @@ jobs:
   stock-aggregate:
     name: stock-aggregate
     needs: stock-shards
-    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c12-production-s01'
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01'
     runs-on: ubuntu-22.04
     timeout-minutes: 15
     env:
@@ -94,12 +94,12 @@ jobs:
           test "$GITHUB_ACTIONS" = true
           test "$RUNNER_ENVIRONMENT" = github-hosted
           test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
-          test "$GITHUB_REF" = refs/heads/jax-family/de-ch-20270101/ep02-c12-production-s01
+          test "$GITHUB_REF" = refs/heads/jax-family/de-ch-20270101/ep02-c13-production-s01
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/provider-repository-readback.json"
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_COLLECT_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/provider-jobs-readback.json"
           unset GH_COLLECT_TOKEN
-          python -B production-v1-system/stock_shards/c12_parallel.py merge --root JFCH02/S01 --out "returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
+          python -B production-v1-system/stock_shards/c13_parallel.py merge --root JFCH02/S01 --out "returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --repo "$RUNNER_TEMP/provider-repository-readback.json" --jobs "$RUNNER_TEMP/provider-jobs-readback.json"
       - name: Return exact merged native evidence only to dedicated EP02 branch
         shell: bash
         env:
