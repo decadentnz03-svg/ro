@@ -1,0 +1,379 @@
+{
+  "schema": 1,
+  "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+  "scene": "sky02",
+  "segments": [
+    {
+      "range": [
+        170,
+        197
+      ],
+      "source_ordinals": [
+        340,
+        394
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Green family front: Dad left, Grandma center in front of green bed, Jax right. Purple and yellow distant source context. Camera slight push.",
+      "location_id": "green-family",
+      "reason": "scene_start",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Green family front: Dad left, Grandma center in front of green bed, Jax right. Purple and yellow distant source context. Camera slight push.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "start",
+      "continuous_path_limits": {
+        "max_step_world": 0.10526725268759941,
+        "max_turn_degrees": 0.1792723930116612,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        198,
+        227
+      ],
+      "source_ordinals": [
+        396,
+        454
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Close standing Grandma knitting red rectangle and two yellow needles; green yarn ball on bed. Cropped Dad/Jax early, push toward Grandma, no leaving yet.",
+      "location_id": "green-family",
+      "reason": "reveal",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Close standing Grandma knitting red rectangle and two yellow needles; green yarn ball on bed. Cropped Dad/Jax early, push toward Grandma, no leaving yet.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.12945092457196547,
+        "max_turn_degrees": 0.18707431990818277,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        228,
+        260
+      ],
+      "source_ordinals": [
+        456,
+        520
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Three-quarter Grandma standing before own bed holding knitting, camera approach.",
+      "location_id": "green-family",
+      "reason": "spatial_reorientation",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Three-quarter Grandma standing before own bed holding knitting, camera approach.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.0781560498596512,
+        "max_turn_degrees": 0.3346202837001455,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        261,
+        279
+      ],
+      "source_ordinals": [
+        522,
+        558
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Blue blond left worried eyes/mouth, arms mostly down; dark-haired right screams with both arms up. Camera pulls to reveal blue island lip.",
+      "location_id": "blue-island",
+      "reason": "reaction",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Blue blond left worried eyes/mouth, arms mostly down; dark-haired right screams with both arms up. Camera pulls to reveal blue island lip.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.41277004323131317,
+        "max_turn_degrees": 0.30018847008116234,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        280,
+        322
+      ],
+      "source_ordinals": [
+        560,
+        644
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Dad walks toward green lip, Jax crouches, facing void.",
+      "location_id": "green-bridge",
+      "reason": "action_follow",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Dad walks toward green lip, Jax crouches, facing void.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.015,
+        "max_turn_degrees": 0.348423938972584,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        323,
+        331
+      ],
+      "source_ordinals": [
+        646,
+        662
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "New side tracking setup, Dad planted at takeoff. Jax remains.",
+      "location_id": "cloud-route-to-blue",
+      "reason": "action_follow",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: New side tracking setup, Dad planted at takeoff. Jax remains.",
+      "depth_reason": "Sky island void during actual jump",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 3.4036250983408975,
+        "max_turn_degrees": 0.15001870524340222,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "intentional_empty",
+      "minimum_distinct_art_hits": 0,
+      "depth_layers": "Source midair gap with clouds and intentional sky void; no artificial scenery.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        332,
+        359
+      ],
+      "source_ordinals": [
+        664,
+        718
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Cut ahead to intact blue bed between blue pair. Dad remains airborne, outside top/left early.",
+      "location_id": "blue-island",
+      "reason": "spatial_reorientation",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Cut ahead to intact blue bed between blue pair. Dad remains airborne, outside top/left early.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.015,
+        "max_turn_degrees": 0.15000120741826972,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": false,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        360,
+        397
+      ],
+      "source_ordinals": [
+        720,
+        794
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Close partial Dad foreground, turns to front. Blue fear, bed remains intact.",
+      "location_id": "blue-island",
+      "reason": "action_follow",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Close partial Dad foreground, turns to front. Blue fear, bed remains intact.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.015,
+        "max_turn_degrees": 0.15000120741826972,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": false,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        398,
+        401
+      ],
+      "source_ordinals": [
+        796,
+        802
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Wide frontal Dad seated on broken bed, blue pair either side.",
+      "location_id": "blue-island",
+      "reason": "punchline",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Wide frontal Dad seated on broken bed, blue pair either side.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.042689839197558616,
+        "max_turn_degrees": 0.3165365318321206,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        402,
+        419
+      ],
+      "source_ordinals": [
+        804,
+        838
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Abrupt side setup Dad stands on damaged blue bed; prepares departure.",
+      "location_id": "cloud-route-to-yellow",
+      "reason": "location_change",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Abrupt side setup Dad stands on damaged blue bed; prepares departure.",
+      "depth_reason": "Sky island void during actual jump",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 5.571652432145803,
+        "max_turn_degrees": 2.643181059791894,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "intentional_empty",
+      "minimum_distinct_art_hits": 0,
+      "depth_layers": "Source midair gap with clouds and intentional sky void; no artificial scenery.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        420,
+        434
+      ],
+      "source_ordinals": [
+        840,
+        868
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Close side view Dad immediately sits on yellow bed, legs angled forward; yellow pair behind/foreground-left fear.",
+      "location_id": "yellow-island",
+      "reason": "punchline",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Close side view Dad immediately sits on yellow bed, legs angled forward; yellow pair behind/foreground-left fear.",
+      "depth_reason": "Actual green grass island and existing bed or relevant bridge provide source depth. Keep original low-poly game geometry, never add unrelated scenery.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.015,
+        "max_turn_degrees": 0.15000085377364625,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": false,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Original floating island physical grass/bed/platform/sky depth.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    },
+    {
+      "range": [
+        435,
+        483
+      ],
+      "source_ordinals": [
+        870,
+        966
+      ],
+      "source_evidence": {
+        "path": "source-role-action-ledger.json",
+        "sha256": "eec6fc815b9f7bc32bb68662503a59e7b59984ea454f96520bc405f647bfb20a"
+      },
+      "camera_intent": "Wide frontal Dad seated on damaged yellow bed, elimination cloud persists behind, source pulls back.",
+      "location_id": "purple-approach",
+      "reason": "location_change",
+      "reason_detail": "Exact distinct source cut and actual chronological native camera for this action: Wide frontal Dad seated on damaged yellow bed, elimination cloud persists behind, source pulls back.",
+      "depth_reason": "Sky island void during actual jump",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 11.537317323115241,
+        "max_turn_degrees": 14.414810590801968,
+        "basis": "Current fresh saved native camera path measured each exact source-mapped ordinal; source motivated path and cut boundaries, no reverse/mirror. Actual provider must match."
+      },
+      "motion_expected": true,
+      "depth_context": "intentional_empty",
+      "minimum_distinct_art_hits": 0,
+      "depth_layers": "Source midair gap with clouds and intentional sky void; no artificial scenery.",
+      "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above.",
+      "set_reuse_reason": "Existing approved island set reused for geographical continuity."
+    }
+  ]
+}
