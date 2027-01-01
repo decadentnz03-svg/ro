@@ -1,0 +1,1723 @@
+{
+  "schema": 1,
+  "producer": "A3-producer",
+  "qa": "A5-independent-QA",
+  "root": "Root-coordinator",
+  "native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
+  "snapshot_sha256": "fbdbe61df33c1a771c0eb67174647113a255bb133215347a1a51791f73dc23bb",
+  "method": "actual_loaded_native_review",
+  "status": "PASS",
+  "evidence": [
+    {
+      "path": "S02-r7-current-actual-provider-review.json.gz",
+      "sha256": "a33651c96414139d3cc1b1e933a6099922dd80907836313025491704a868befb"
+    },
+    {
+      "path": "S02-r7-producer-physical-proof-compressed.json",
+      "sha256": "a48b32d4e612af28b91cf0b386fcf904e5893f8f1179b1d81bc7afd1ae08ce86"
+    },
+    {
+      "path": "S02-r7-independent-A5-root-attestation.json",
+      "sha256": "c954e17a9e78cf81c9282157c18218944b660fa9a260fee40126bea83970e8f6"
+    },
+    {
+      "path": "S02-r7-actual-provider-delta-proof.json",
+      "sha256": "8ed2f8275f4ebf9a6a726ab59e33cbe0a7fffc9fdbb3ef5520406db2c30de39e"
+    },
+    {
+      "path": "S02-r7-current-exact-scope.json",
+      "sha256": "db9278f757aef28ab6648ec1952c8594b78f22e4626cb34b22a5afde719eff88"
+    },
+    {
+      "path": "S02-r7-actual-tail-all116-proof.json",
+      "sha256": "5c504f7b062f90cd0a565eb96657537b4571a1979de64dd32971acd110ef3b57"
+    },
+    {
+      "path": "S02-r7-exact-delta-9fbe1e8e.json",
+      "sha256": "7576be7361e205dc7f803c1118aa2d33ec54f646e336cf63f6f3b42fcf00e161"
+    },
+    {
+      "path": "S02-r6-actual-floor-caption-proof.json",
+      "sha256": "3d9fee8a68c461c7411d4898ddd8287716d70afc365f3ff6b7120f52e56f9cda"
+    },
+    {
+      "path": "S02-r6-reopened-seat-contact-proof.json",
+      "sha256": "e7f74b55abef8449201e40cb444af2ceab5d86bc5a812e09e5ca81d7e1ecfa23"
+    },
+    {
+      "path": "S02-source-timeline.json",
+      "sha256": "9a030cb6a5f2af9b66357bceb797a23a0faab75b1811415d3807e9e82f481d9e"
+    }
+  ],
+  "ranges": [
+    {
+      "range": [
+        140,
+        171
+      ],
+      "checks": {
+        "ground_support": {
+          "status": "PASS",
+          "basis": "Actual 192 visible floor rows, at least 3 of 5 direct ray support; exact unchanged approved R6 floor meshes and supporting limbs in actual R7; source seated mother uses real triangle support 86 contacts in final shot."
+        },
+        "prop_contact_collision": {
+          "status": "PASS",
+          "basis": "All exact current provider candidates independently dispositioned. R6 82 visible Cat tail cabinet penetrations removed by exact R7 existing pivot retarget; same letter assembly only; current fresh actual zero unresolved."
+        },
+        "environment_collision": {
+          "status": "PASS",
+          "basis": "Current exact actual evaluated visible BVH candidates, zero unresolved, only actual floor/seat tangencies, inactive source objects render-hidden."
+        },
+        "frustum": {
+          "status": "PASS",
+          "basis": "Exact all116 source role visibility and current provider camera compare to actual native; camera/anchors/art/prop unchanged vs prior genuine R6 representative, source-intent crop; actual full cinematic gate passed."
+        },
+        "occlusion": {
+          "status": "PASS",
+          "basis": "Technical source visible role matches and actual current contact pass, real Mom source melting representative adequate; scene actual paired full visual QA still pending."
+        },
+        "continuity": {
+          "status": "PASS",
+          "basis": "Source chronological n140–255/F280–511 exact clock, actual three camera cuts and source point/BUND/melt timing, current unchanged all camera, art and prop state. No reverse or mirror. Actual preview motion QA still pending."
+        }
+      },
+      "reviewed_intersections": [
+        {
+          "actor": "CAT03 fore shin -1",
+          "art": "Eiche · Parkett.045",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 fore shin 1",
+          "art": "Eiche · Parkett.045",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 fore shin 1",
+          "art": "Eiche · Parkett.050",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 24. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 rear shin -1",
+          "art": "Eiche · Parkett.045",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 rear shin -1",
+          "art": "Eiche · Parkett.050",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 rear shin 1",
+          "art": "Eiche · Parkett.050",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 rear shin 1",
+          "art": "Eiche · Parkett.055",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.050",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.051",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.055",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.056",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "Eiche · Parkett.051",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "Eiche · Parkett.056",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B body",
+          "art": "S02 BUND B inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B inner pale face",
+          "art": "S02 BUND B inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND U letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND U letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg",
+          "art": "Eiche · Parkett.051",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg",
+          "art": "Eiche · Parkett.056",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg.001",
+          "art": "Eiche · Parkett.051",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg.001",
+          "art": "Eiche · Parkett.056",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 32. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        }
+      ]
+    },
+    {
+      "range": [
+        172,
+        212
+      ],
+      "checks": {
+        "ground_support": {
+          "status": "PASS",
+          "basis": "Actual 246 visible floor rows, at least 3 of 5 direct ray support; exact unchanged approved R6 floor meshes and supporting limbs in actual R7; source seated mother uses real triangle support 86 contacts in final shot."
+        },
+        "prop_contact_collision": {
+          "status": "PASS",
+          "basis": "All exact current provider candidates independently dispositioned. R6 82 visible Cat tail cabinet penetrations removed by exact R7 existing pivot retarget; same letter assembly only; current fresh actual zero unresolved."
+        },
+        "environment_collision": {
+          "status": "PASS",
+          "basis": "Current exact actual evaluated visible BVH candidates, zero unresolved, only actual floor/seat tangencies, inactive source objects render-hidden."
+        },
+        "frustum": {
+          "status": "PASS",
+          "basis": "Exact all116 source role visibility and current provider camera compare to actual native; camera/anchors/art/prop unchanged vs prior genuine R6 representative, source-intent crop; actual full cinematic gate passed."
+        },
+        "occlusion": {
+          "status": "PASS",
+          "basis": "Technical source visible role matches and actual current contact pass, real Mom source melting representative adequate; scene actual paired full visual QA still pending."
+        },
+        "continuity": {
+          "status": "PASS",
+          "basis": "Source chronological n140–255/F280–511 exact clock, actual three camera cuts and source point/BUND/melt timing, current unchanged all camera, art and prop state. No reverse or mirror. Actual preview motion QA still pending."
+        }
+      },
+      "reviewed_intersections": [
+        {
+          "actor": "CAT03 fore shin -1",
+          "art": "Eiche · Parkett.050",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 fore shin 1",
+          "art": "Eiche · Parkett.050",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 rear shin -1",
+          "art": "Eiche · Parkett.055",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 rear shin 1",
+          "art": "Eiche · Parkett.055",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / crown",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / crown",
+          "art": "Eiche · Parkett.042",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / crown",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / crown",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / crown",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:0",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:0",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:0",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:1",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:1",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:1",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:2",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:2",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock -1:2",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:0",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:0",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:0",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:1",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:1",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:1",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:2",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:2",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / face lock 1:2",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / straight curtain",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / straight curtain",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / straight curtain",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom hair / straight curtain",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Head",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Head",
+          "art": "Eiche · Parkett.042",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Head",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Head",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Head",
+          "art": "S02 BUND D body",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 3. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Arm",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Arm",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Arm",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.050",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 26. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.051",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 26. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.055",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 26. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Eiche · Parkett.056",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 26. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Arm",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Arm",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Arm",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "Eiche · Parkett.051",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 26. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "Eiche · Parkett.056",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 26. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Torso",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Torso",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Torso",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 15. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B body",
+          "art": "Eiche · Parkett.025",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 36. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B body",
+          "art": "Eiche · Parkett.030",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 36. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B body",
+          "art": "S02 BUND B inset rim",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: same_letter_assembly 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B inner pale face",
+          "art": "S02 BUND B inset rim",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: same_letter_assembly 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.026",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 5. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.031",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 5. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "S02 BUND D inset rim",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: same_letter_assembly 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "S02 BUND D inset rim",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: same_letter_assembly 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.025",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 10. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.026",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 10. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.030",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 10. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.031",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 10. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "S02 BUND N inset rim",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: same_letter_assembly 16. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "S02 BUND N inset rim",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: same_letter_assembly 16. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 25. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.025",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 22. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.030",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 22. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "S02 BUND U inset rim",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: same_letter_assembly 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND U inset rim",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: same_letter_assembly 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND U letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND U letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 12. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg",
+          "art": "Eiche · Parkett.051",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg",
+          "art": "Eiche · Parkett.056",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg.001",
+          "art": "Eiche · Parkett.051",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg.001",
+          "art": "Eiche · Parkett.056",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_floor_tangent 41. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        }
+      ]
+    },
+    {
+      "range": [
+        213,
+        255
+      ],
+      "checks": {
+        "ground_support": {
+          "status": "PASS",
+          "basis": "Actual 0 visible floor rows, at least 3 of 5 direct ray support; exact unchanged approved R6 floor meshes and supporting limbs in actual R7; source seated mother uses real triangle support 86 contacts in final shot."
+        },
+        "prop_contact_collision": {
+          "status": "PASS",
+          "basis": "All exact current provider candidates independently dispositioned. R6 82 visible Cat tail cabinet penetrations removed by exact R7 existing pivot retarget; same letter assembly only; current fresh actual zero unresolved."
+        },
+        "environment_collision": {
+          "status": "PASS",
+          "basis": "Current exact actual evaluated visible BVH candidates, zero unresolved, only actual floor/seat tangencies, inactive source objects render-hidden."
+        },
+        "frustum": {
+          "status": "PASS",
+          "basis": "Exact all116 source role visibility and current provider camera compare to actual native; camera/anchors/art/prop unchanged vs prior genuine R6 representative, source-intent crop; actual full cinematic gate passed."
+        },
+        "occlusion": {
+          "status": "PASS",
+          "basis": "Technical source visible role matches and actual current contact pass, real Mom source melting representative adequate; scene actual paired full visual QA still pending."
+        },
+        "continuity": {
+          "status": "PASS",
+          "basis": "Source chronological n140–255/F280–511 exact clock, actual three camera cuts and source point/BUND/melt timing, current unchanged all camera, art and prop state. No reverse or mirror. Actual preview motion QA still pending."
+        }
+      },
+      "reviewed_intersections": [
+        {
+          "actor": "CAT03 fore shin -1",
+          "art": "Eiche · Parkett.050",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 fore shin 1",
+          "art": "Eiche · Parkett.050",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 rear shin -1",
+          "art": "Eiche · Parkett.055",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "CAT03 rear shin 1",
+          "art": "Eiche · Parkett.055",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "Sofa Sitzbank",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_source_seat_contact 40. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "Sofa Sitzbank",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual current provider/visible native exact range pair: actual_source_seat_contact 40. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B body",
+          "art": "Eiche · Parkett.025",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B body",
+          "art": "Eiche · Parkett.030",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B body",
+          "art": "S02 BUND B inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND B inner pale face",
+          "art": "S02 BUND B inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.026",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.031",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D body",
+          "art": "S02 BUND D inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "S02 BUND D inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND D letter | actual glyph mesh",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.025",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.026",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.030",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.031",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N body",
+          "art": "S02 BUND N inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "S02 BUND N inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND N letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.025",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.030",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "Eiche · Parkett.052",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U body",
+          "art": "S02 BUND U inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND U inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 14. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inner pale face",
+          "art": "S02 BUND U letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "Echtholz-Unterboden",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U inset rim",
+          "art": "S02 BUND U letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "Eiche · Parkett.047",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND D letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N inner pale face",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N inset rim",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "S02 BUND U letter | actual glyph mesh",
+          "art": "S02 BUND N letter | actual glyph mesh",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 29. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg",
+          "art": "Eiche · Parkett.051",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg",
+          "art": "Eiche · Parkett.056",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg.001",
+          "art": "Eiche · Parkett.051",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        },
+        {
+          "actor": "Sister · snow leg.001",
+          "art": "Eiche · Parkett.056",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual current provider/visible native exact range pair: source_hidden 43. Actual source hidden, same physical letter assembly, or verified real floor/seat tangency only; zero unresolved."
+        }
+      ]
+    }
+  ],
+  "scope": "Exact current full116 numerical stock physical after genuine GitHub provider and independent A5, Root admission only. Actual source visual movement review pending, not V1.1 approval."
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "purpose": "source_clock_540p_scene_review_only_no_v11_stage_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep03-r7-production-s02",
+  "native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "shards": {
+    "00": [
+      140,
+      155
+    ],
+    "01": [
+      156,
+      171
+    ],
+    "02": [
+      172,
+      185
+    ],
+    "03": [
+      186,
+      199
+    ],
+    "04": [
+      200,
+      212
+    ],
+    "05": [
+      213,
+      226
+    ],
+    "06": [
+      227,
+      240
+    ],
+    "07": [
+      241,
+      255
+    ]
+  },
+  "preview_resolution": [
+    540,
+    960
+  ],
+  "preview_fps": "30/1",
+  "temporary_resolution_percentage": 50,
+  "common_anchor_ordinal": 244,
+  "review_only_anchor_rgb_policy": {
+    "prefer_exact": true,
+    "bounded_diagnostic_max_channel": 1,
+    "bounded_diagnostic_max_changed_fraction": 0.001,
+    "not_stock_production": true
+  },
+  "authorization": {
+    "free_standard_only": true,
+    "project_max_parallel": 20,
+    "allocated_preview_shards": 8,
+    "root_approved_after_full_stock": true,
+    "scope": "Root exact current numerical stock gate and separate 8 worker review-only GN; bounded anchor explicitly diagnostic only. Actual source 116 forward frames, no scene/raw approval."
+  },
+  "current_full_stock_snapshot_sha256": "fbdbe61df33c1a771c0eb67174647113a255bb133215347a1a51791f73dc23bb",
+  "stock_fixed_sha256": "ef4f6bb8373982917449bb310b4388a2dea07b2b8a63abc29367fc632881d627",
+  "stock_art_sha256": "82c3478e6405cfc97a2cf50d98a1d5bf09d8c53669c698db6f953981edf3f0f0",
+  "actual_current_stock_return": {
+    "provider_run": 53172325300,
+    "provider_attempt": 1,
+    "workflow_commit": "f2cf495c54c2eee412d689ddf0511acffcd54383",
+    "return_commit": "e5ac12632186c29f6e96c07f73921c7e34c1fd73",
+    "aggregate_job_id": 164657939276,
+    "return_folder": "returned-evidence/53172325300-1",
+    "manifest_sha256": "39c92bf011dcbe71e91e071bc5a543bf41648a3d762b955708cb9d920f78ae7a",
+    "prepare_result_sha256": "582fe29ece329ee55f25077447837c5d94d029b26bc6b9b40308234c52abdccb"
+  },
+  "review_tools": {
+    "review_540_lane.py": "8866ae394d8dea272e954d944dd116d280c7ac004ee95e34613ea4c982336707",
+    "review_540_blender.py": "e58d3d213a1e5ffa6ac7c6e585e89468b6babf4eae78be796d75761f6c365f54"
+  },
+  "spec_sha256": "84ffd7b4cb83663ab51d9a42f415428ac99539d45878e05c4892d40003759881",
+  "inventory_sha256": "be94628ec438ecf44ee1ee720c1d2259dd56817c4cec08ffd37799694c04cec2",
+  "contract_sha256": "35affa9851cf4a0602aa9e13da4928d409a3d5b856d606b38892165108ab1d6f",
+  "physical_sha256": "ea15b9361b00ebaf094baffe07340921cef2240be26a22d99b359233335715af",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "donor_sha256": "3f0ff472986495df633a65656420a28f27025d9e6e6631b2d7fa8dfc350084fb",
+  "source_timeline_sha256": "9a030cb6a5f2af9b66357bceb797a23a0faab75b1811415d3807e9e82f481d9e",
+  "native_fx_proof_sha256": "e53db781cd206c70cf192d30753145ae573cce7b6b28211f3ced20a02d711278",
+  "exact_visible_pose_delta_sha256": "db9278f757aef28ab6648ec1952c8594b78f22e4626cb34b22a5afde719eff88",
+  "temporary_eevee_render_samples": 16,
+  "immutable_native_eevee_render_samples": 64,
+  "actual_review_only_benchmark": {
+    "provider_run": 53173047318,
+    "provider_job": 164659327718,
+    "provider_return_commit": "2883a210ffba4ff05c889cc726e98d6e2b1918bb",
+    "actual_png_sha256": "954e869a0d4b8ce9396622d64602aa3373dd0be9fbb1058b913511426bd1b561",
+    "actual_receipt_sha256": "07df832981035555218655de022e4b5e12e1f41e565c4e93e8af3a6cdfb9b999",
+    "actual_elapsed_s": 44.425,
+    "output_ordinal": 244,
+    "source_F": 488,
+    "source_pts": 124928,
+    "native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
+    "prior_actual_approved_R6_1080_png_sha256": "a612e5ba247767553c3ca4bb3189f848bb75ff97b23aca99cfe2c3fd7e95346a",
+    "comparison": "Producer and independent A5 visually adequate for review-only, slight noise/edges only. Actual 1080 TAA64 image downscaled to540, not a 64/540 timing test. Root approves temporary16/540 this native only."
+  }
+}
