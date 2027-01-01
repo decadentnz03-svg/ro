@@ -1,0 +1,985 @@
+{
+  "status": "PASS",
+  "method": "actual_loaded_native_review",
+  "producer": "/root/a1_fruitcake",
+  "qa": "/root/a5_qa",
+  "root": "/root",
+  "native_sha256": "041248cb71d062de9baa9d39cc8e5bb0f9a9f4ac93154f207a1b39a1c68e8b82",
+  "snapshot_sha256": "05b414bb0a32a0cabb0c928d0991f5944b820f4fe55d422eda215dd835784f79",
+  "evidence": [
+    {
+      "path": "native-preflight.json",
+      "sha256": "ce3d2b17232658ef73b0fd2a9da765c8d9d529f31aa4ab0be2ca5bfadf9a7046"
+    },
+    {
+      "path": "supplemental-actual-physics.json",
+      "sha256": "bebd569c47fb735056a46d5ed53295999cc117637e08f897f43a6f3089363145"
+    },
+    {
+      "path": "sofa-r4-delta.json",
+      "sha256": "ca3c5cb7ada3a269c8ec657b0648de7a64ce5bd56034ac88988c32c65314010e"
+    },
+    {
+      "path": "sofa-r4-independent-scope.json",
+      "sha256": "e19efd3518cb11066324ebd1408552c6c008357acc1df229ce24a18246611ffb"
+    },
+    {
+      "path": "fixed-evaluated.json",
+      "sha256": "342003e46c275532e8765a898fdfa238e01b6e69f79d99d53b845c06c483b384"
+    },
+    {
+      "path": "camera-midpoint-precheck.json",
+      "sha256": "6088488025b792dfd29e632e7d4c12253e6769d47b8bbad57f84a90404ab061a"
+    },
+    {
+      "path": "qa-a5/dispositions-a5.json",
+      "sha256": "79c3dce6ead5afb5c1effd7dbe75262066a89e8d7d6064ff9065c1614114eba1"
+    },
+    {
+      "path": "qa-a5/exact-provider-pair-dispositions-a5.json",
+      "sha256": "9e1492c6102a3778824e19dde49f8e2bd38ffed56efc67e4fe43d83325d949e4"
+    },
+    {
+      "path": "qa-a5/static-assemblies-a5.json",
+      "sha256": "2014390a27a4037875a026d263513e4e60d653ac5920ddec0a8eee83c5c9d20b"
+    },
+    {
+      "path": "qa-a5/provider-cinematic-candidate-pass.json",
+      "sha256": "fcf17983ead6d159a4e5bb58d37b5e63929dfda5adf03745e716076f27294eeb"
+    },
+    {
+      "path": "qa-a5/041248cb.json",
+      "sha256": "f65aafa2dcf7e6ad44b88e6100702fb82ae2a3c6ce62f98825eea9a08a5db7b2"
+    },
+    {
+      "path": "actual-runner-runtime.json",
+      "sha256": "a7be610ab40f494698a9175baa4c482392beb96ab0395e82dc2ea94692eb018b"
+    },
+    {
+      "path": "prepare-result.json",
+      "sha256": "cdb5f95d61e88f5db2e970e84a0934fc919e6e9cbbed38eb61061e269fe2de85"
+    },
+    {
+      "path": "qa-a5/R3-independent-QA.json",
+      "sha256": "ec9ccf191e20cba1d0bca9a7448dac9bdc546b24cf6c74613c5f3005e8c6a5d1"
+    },
+    {
+      "path": "qa-a5/face-parcel-r4.json",
+      "sha256": "a4997693fae1ec2e2b4eea1dd2139e820d6d1edbf8a1897febaf6839a94dbcc9"
+    },
+    {
+      "path": "qa-a5/foot-support-a5.json",
+      "sha256": "0e98f2a31293910033d004697daace2a837094331d766e33c23f5fc93892b5b3"
+    }
+  ],
+  "ranges": [
+    {
+      "range": [
+        0,
+        270
+      ],
+      "checks": {
+        "ground_support": {
+          "status": "PASS",
+          "basis": "All 271 native frames actual evaluated support heights; 57 authored moving support samples, source rounded rigid sole planted contact point drift under 0.000002 BU all axes and middle swing clearance >=.06166 BU. Active household/path supports and genuine tangent pair dispositions; hidden offstage roles handled explicitly. Independent A5 full 528 visible actor×frame rows against real floor/rug/path surfaces: each at least one support contact <=0.015 BU; zero missing or excess sampled penetration."
+        },
+        "prop_contact_collision": {
+          "status": "PASS",
+          "basis": "A5 independent R3 full motion scope showed prior .05892 BU crossover intrusion→zero visible sampled penetration, verified exact R4 actor/gift motion invariance. Every actual GH intersection pair and ordinal matched targeted real per-range QA (61 types, 10,555 rows); intentional physical grip/ribbon tangent, hidden offstage role false positives. No inferred perceptual approval."
+        },
+        "environment_collision": {
+          "status": "PASS",
+          "basis": "A5 independent R4 actual 89,730 actor/sofa comparisons across 271 frames: 177 R3 triangle-intersection frames→zero, isolated +.45 BU sofa art move; independently verified all other actor/camera/prop states unchanged. Static art fitted joints/floor/tree/ribbon/backside wall occlusion independently actual scoped; 61 exact provider pair dispositions included."
+        },
+        "frustum": {
+          "status": "PASS",
+          "basis": "Actual reopened native 271 frame required head/gift projected bounds never clipped. Actual GHA stock 10 shot ranges camera containment/near plane, camera transitions/continuous bounds and source-backed depth all passed; actual generated pixels still required for V1.1 perceptual judgment."
+        },
+        "occlusion": {
+          "status": "PASS",
+          "basis": "A5 source-driven exact R3 Brother reaction f52–78 from previously occluded to 9/9 interior head rays every frame; all required actor face/hair group hits no severe <=2/9 criterion. R4 exact fixed state unchanged and only sofa moves farther back; actual A5 static wall tree/bauble intersections behind hidden backdrop per actual camera rays. Native preflight not visual acceptance. Exact R4 independently rerun actual actor/gift ray samples: minimum face/hair [Grandma5,Jax4,Uncle7,Neighbor5,Brother9,Mom9] of 9, gift 9/9 all 271; Brother 9/9 all 27 reaction frames, maximum nearest actual arm→parcel gap .0145 BU. No visual acceptance."
+        },
+        "continuity": {
+          "status": "PASS",
+          "basis": "Actual source display and output clock exact 1841→921, first narrative scene 271 frames/10 cuts, 6 distinct active source roles from full source 10-role registry, explicit repeated same parcel recipient transitions and before-birth no Jax. Native 271 actor/camera/gift clocks fixed; full actual V1.1 witness, later visual scene and episode joins still required."
+        }
+      },
+      "reviewed_intersections": [
+        {
+          "actor": "Brother | Left Leg",
+          "art": "woven rug / pile",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              51,
+              77
+            ]
+          ],
+          "actual_stock_row_count": 27
+        },
+        {
+          "actor": "Brother | Right Leg",
+          "art": "woven rug / pile",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              51,
+              77
+            ]
+          ],
+          "actual_stock_row_count": 27
+        },
+        {
+          "actor": "Früchtekuchen / Karton",
+          "art": "Schleife",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "Früchtekuchen / Karton",
+          "art": "Schleife.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "Früchtekuchen / Karton",
+          "art": "goldenes Band längs",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "Früchtekuchen / Karton",
+          "art": "goldenes Band quer",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "Grandma | Left Arm",
+          "art": "Früchtekuchen / Karton",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              38
+            ],
+            [
+              188,
+              201
+            ],
+            [
+              234,
+              254
+            ]
+          ],
+          "actual_stock_row_count": 74
+        },
+        {
+          "actor": "Grandma | Left Arm",
+          "art": "goldenes Band quer",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              38
+            ],
+            [
+              188,
+              201
+            ],
+            [
+              234,
+              253
+            ]
+          ],
+          "actual_stock_row_count": 73
+        },
+        {
+          "actor": "Grandma | Left Leg",
+          "art": "slate garden path",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              170,
+              174
+            ]
+          ],
+          "actual_stock_row_count": 5
+        },
+        {
+          "actor": "Grandma | Left Leg",
+          "art": "woven rug / pile",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "actual_stock_row_count": 4
+        },
+        {
+          "actor": "Grandma | Right Leg",
+          "art": "slate garden path",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              180,
+              184
+            ]
+          ],
+          "actual_stock_row_count": 5
+        },
+        {
+          "actor": "Grandma | Right Leg",
+          "art": "woven rug / pile",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              13,
+              13
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "actual_stock_row_count": 4
+        },
+        {
+          "actor": "Mom | Left Leg",
+          "art": "woven rug / pile",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              51,
+              99
+            ],
+            [
+              234,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 86
+        },
+        {
+          "actor": "Mom | Right Leg",
+          "art": "woven rug / pile",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              51,
+              99
+            ],
+            [
+              234,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 86
+        },
+        {
+          "actor": "Neighbor | Left Arm",
+          "art": "Früchtekuchen / Karton",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged. Separate candidate ordinals are render-disabled offstage actor poses, not visible collisions; source scene expressly no longer features that actor.",
+          "actual_output_ordinals_inclusive": [
+            [
+              130,
+              152
+            ],
+            [
+              182,
+              187
+            ]
+          ],
+          "actual_stock_row_count": 29
+        },
+        {
+          "actor": "Neighbor | Left Arm",
+          "art": "goldenes Band quer",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged. Separate candidate ordinals are render-disabled offstage actor poses, not visible collisions; source scene expressly no longer features that actor.",
+          "actual_output_ordinals_inclusive": [
+            [
+              130,
+              152
+            ],
+            [
+              182,
+              187
+            ]
+          ],
+          "actual_stock_row_count": 29
+        },
+        {
+          "actor": "Neighbor | Left Leg",
+          "art": "slate garden path",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence. Separate candidate ordinals are render-disabled offstage actor poses, not visible collisions; source scene expressly no longer features that actor.",
+          "actual_output_ordinals_inclusive": [
+            [
+              130,
+              130
+            ],
+            [
+              134,
+              134
+            ],
+            [
+              136,
+              136
+            ],
+            [
+              140,
+              187
+            ]
+          ],
+          "actual_stock_row_count": 51
+        },
+        {
+          "actor": "Neighbor | Right Arm",
+          "art": "Früchtekuchen / Karton",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              113,
+              129
+            ]
+          ],
+          "actual_stock_row_count": 17
+        },
+        {
+          "actor": "Neighbor | Right Arm",
+          "art": "goldenes Band quer",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              113,
+              129
+            ]
+          ],
+          "actual_stock_row_count": 17
+        },
+        {
+          "actor": "Neighbor | Right Leg",
+          "art": "slate garden path",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence. Separate candidate ordinals are render-disabled offstage actor poses, not visible collisions; source scene expressly no longer features that actor.",
+          "actual_output_ordinals_inclusive": [
+            [
+              130,
+              130
+            ],
+            [
+              140,
+              187
+            ]
+          ],
+          "actual_stock_row_count": 49
+        },
+        {
+          "actor": "Neighbor | Torso",
+          "art": "Früchtekuchen / Karton",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual source role inactive and all its descendants render-disabled across candidate ordinals; no contact present in evaluated rendered visibility. Same actor is genuine earlier source role, not dummy. Separate candidate ordinals are render-disabled offstage actor poses, not visible collisions; source scene expressly no longer features that actor.",
+          "actual_output_ordinals_inclusive": [
+            [
+              184,
+              187
+            ]
+          ],
+          "actual_stock_row_count": 4
+        },
+        {
+          "actor": "Redhead | Right Arm",
+          "art": "Früchtekuchen / Karton",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              39,
+              50
+            ],
+            [
+              202,
+              213
+            ]
+          ],
+          "actual_stock_row_count": 24
+        },
+        {
+          "actor": "Redhead | Right Arm",
+          "art": "goldenes Band quer",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              39,
+              50
+            ],
+            [
+              202,
+              213
+            ]
+          ],
+          "actual_stock_row_count": 24
+        },
+        {
+          "actor": "Schleife",
+          "art": "Schleife.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "Uncle | Left Arm",
+          "art": "Früchtekuchen / Karton",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              100,
+              117
+            ]
+          ],
+          "actual_stock_row_count": 18
+        },
+        {
+          "actor": "Uncle | Left Arm",
+          "art": "goldenes Band quer",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              100,
+              117
+            ]
+          ],
+          "actual_stock_row_count": 18
+        },
+        {
+          "actor": "Uncle | Left Leg",
+          "art": "woven rug / pile",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              78,
+              129
+            ]
+          ],
+          "actual_stock_row_count": 52
+        },
+        {
+          "actor": "Uncle | Right Arm",
+          "art": "Früchtekuchen / Karton",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              88,
+              99
+            ]
+          ],
+          "actual_stock_row_count": 12
+        },
+        {
+          "actor": "Uncle | Right Arm",
+          "art": "goldenes Band quer",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual clasp/carry/transfer contact tangent on same gift carton/ribbon surface. All visible candidate samples have zero positive penetration. A5 R3 independently tested grip crossovers across 271 frames; R4 fixed actor/parcel evaluated motion unchanged.",
+          "actual_output_ordinals_inclusive": [
+            [
+              88,
+              99
+            ]
+          ],
+          "actual_stock_row_count": 12
+        },
+        {
+          "actor": "Uncle | Right Leg",
+          "art": "woven rug / pile",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Evaluated native real sole tangent to actual rug/path support top; zero positive sampled visible penetration. Verified stance anchoring/gait by per-frame native evidence.",
+          "actual_output_ordinals_inclusive": [
+            [
+              78,
+              129
+            ]
+          ],
+          "actual_stock_row_count": 52
+        },
+        {
+          "actor": "canvas / backing",
+          "art": "winter landscape",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently reopened exact R4; static backing and landscape are the two fitted layers of the same wall-mounted decorative picture (stock pair at every ordinal, constant actual art hashes). Deliberate construction, no actor contact.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "glass bauble",
+          "art": "back wall",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual static wall-adjacent decoration backside intersects wall mesh, no performer contact. A5 exact R4 geometry: sampled inner-wall tree/bauble points and raycast all 271 actual cameras. All on-frame samples intercepted by foreground tree/actors at least 1.74888 BU before reaching the direct overlap points, maximum sampled ray delta -1.74888. No sampled intersection surface visible. Scoped noncontact visual diagnostic reserved for final actual witness, not an assertion of no raw triangle crossing.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "goldenes Band längs",
+          "art": "Schleife",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "goldenes Band längs",
+          "art": "Schleife.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "goldenes Band längs",
+          "art": "goldenes Band quer",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "goldenes Band quer",
+          "art": "Schleife",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "goldenes Band quer",
+          "art": "Schleife.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "Actual child geometry of same rigid parcel anchor; decorative gold ribbon/bow physically intersects its carton and other band by intentional wrap construction, not actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree",
+          "art": "back wall",
+          "status": "FALSE_POSITIVE",
+          "basis": "Actual static wall-adjacent decoration backside intersects wall mesh, no performer contact. A5 exact R4 geometry: sampled inner-wall tree/bauble points and raycast all 271 actual cameras. All on-frame samples intercepted by foreground tree/actors at least 1.74888 BU before reaching the direct overlap points, maximum sampled ray delta -1.74888. No sampled intersection surface visible. Scoped noncontact visual diagnostic reserved for final actual witness, not an assertion of no raw triangle crossing.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree",
+          "art": "seasonal tree.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently confirmed actual static tree assembly; nested evergreen cone foliage and attached baubles meet their own support foliage geometry, deliberate decorative placement, 271 constant art hashes. No actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree",
+          "art": "seasonal tree.002",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently confirmed actual static tree assembly; nested evergreen cone foliage and attached baubles meet their own support foliage geometry, deliberate decorative placement, 271 constant art hashes. No actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree.001",
+          "art": "glass bauble.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently confirmed actual static tree assembly; nested evergreen cone foliage and attached baubles meet their own support foliage geometry, deliberate decorative placement, 271 constant art hashes. No actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree.001",
+          "art": "glass bauble.007",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently confirmed actual static tree assembly; nested evergreen cone foliage and attached baubles meet their own support foliage geometry, deliberate decorative placement, 271 constant art hashes. No actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree.001",
+          "art": "glass bauble.013",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently confirmed actual static tree assembly; nested evergreen cone foliage and attached baubles meet their own support foliage geometry, deliberate decorative placement, 271 constant art hashes. No actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree.001",
+          "art": "seasonal tree.002",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently confirmed actual static tree assembly; nested evergreen cone foliage and attached baubles meet their own support foliage geometry, deliberate decorative placement, 271 constant art hashes. No actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree.002",
+          "art": "glass bauble.003",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently confirmed actual static tree assembly; nested evergreen cone foliage and attached baubles meet their own support foliage geometry, deliberate decorative placement, 271 constant art hashes. No actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "seasonal tree.002",
+          "art": "glass bauble.009",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently confirmed actual static tree assembly; nested evergreen cone foliage and attached baubles meet their own support foliage geometry, deliberate decorative placement, 271 constant art hashes. No actor collision.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa back",
+          "art": "sofa arm",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa back",
+          "art": "sofa arm.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa back",
+          "art": "sofa cushion",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa back",
+          "art": "sofa cushion.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa base",
+          "art": "sofa arm",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa base",
+          "art": "sofa arm.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa base",
+          "art": "sofa back",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa base",
+          "art": "sofa leg",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa base",
+          "art": "sofa leg.001",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa base",
+          "art": "sofa leg.002",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa base",
+          "art": "sofa leg.003",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 independently verified actual saved R4 static sofa components; deliberate joined furniture assembly (base, arm, back, cushion or supporting leg); intersection is between fitted constituent components. 271 constant art hashes. All 89,730 active actor/sofa candidates separately retested; zero actual actor/sofa crossings.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa leg",
+          "art": "oak floor 09",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 actual static sofa-leg to oak-floor support contact; stationary legitimate supporting furniture meeting actual floor, stock pair every ordinal and constant art hashes. No actor collision or float inferred.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa leg.001",
+          "art": "oak floor 09",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 actual static sofa-leg to oak-floor support contact; stationary legitimate supporting furniture meeting actual floor, stock pair every ordinal and constant art hashes. No actor collision or float inferred.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa leg.002",
+          "art": "oak floor 12",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 actual static sofa-leg to oak-floor support contact; stationary legitimate supporting furniture meeting actual floor, stock pair every ordinal and constant art hashes. No actor collision or float inferred.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        },
+        {
+          "actor": "sofa leg.003",
+          "art": "oak floor 12",
+          "status": "INTENTIONAL_CONTACT",
+          "basis": "A5 actual static sofa-leg to oak-floor support contact; stationary legitimate supporting furniture meeting actual floor, stock pair every ordinal and constant art hashes. No actor collision or float inferred.",
+          "actual_output_ordinals_inclusive": [
+            [
+              0,
+              270
+            ]
+          ],
+          "actual_stock_row_count": 271
+        }
+      ]
+    }
+  ],
+  "notes": "Root /root explicitly approved this exact numerical preflight scope at 2027-01-01 09:57 UTC, following A5 independent actual 10,555-row/61-pair reconciliation, six scoped checks, source, asset, role/donor and cinematic evidence. Additional A5 actual independent plantar and face/parcel rays appended. This is pre-render numerical admission only; actual provider witness visual review and lock still required."
+}
