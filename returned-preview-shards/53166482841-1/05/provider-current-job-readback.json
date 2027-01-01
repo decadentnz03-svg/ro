@@ -1,0 +1,461 @@
+{
+  "total_count": 6,
+  "jobs": [
+    {
+      "id": 164638578071,
+      "run_id": 53166482841,
+      "workflow_name": "JFCH01 S01 R20 exact 540p scene review only (full current stock gate)",
+      "head_branch": "jax-family/de-ch-20270101/ep01-r20-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53166482841",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmVTlVlw",
+      "head_sha": "10937880f2351849a01928f9a5f66ace7636c0ee",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164638578071",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53166482841/job/164638578071",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T16:32:14Z",
+      "started_at": "2027-01-01T16:32:20Z",
+      "completed_at": null,
+      "name": "preview-shard-02",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T16:32:21Z",
+          "completed_at": "2027-01-01T16:32:22Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T16:32:22Z",
+          "completed_at": "2027-01-01T16:32:24Z"
+        },
+        {
+          "name": "Install pinned actual official Blender and standard graphics",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T16:32:24Z",
+          "completed_at": "2027-01-01T16:33:12Z"
+        },
+        {
+          "name": "Authenticate actual current provider job and prior full stock; exact 540p current-source review only",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T16:33:12Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only actual generated preview PNGs and receipt to unique branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164638578071",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000855,
+      "runner_name": "GitHub Actions 1000000855",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164638578429,
+      "run_id": 53166482841,
+      "workflow_name": "JFCH01 S01 R20 exact 540p scene review only (full current stock gate)",
+      "head_branch": "jax-family/de-ch-20270101/ep01-r20-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53166482841",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmVTlW_Q",
+      "head_sha": "10937880f2351849a01928f9a5f66ace7636c0ee",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164638578429",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53166482841/job/164638578429",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T16:32:14Z",
+      "started_at": "2027-01-01T16:32:19Z",
+      "completed_at": null,
+      "name": "preview-shard-05",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T16:32:20Z",
+          "completed_at": "2027-01-01T16:32:20Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T16:32:20Z",
+          "completed_at": "2027-01-01T16:32:22Z"
+        },
+        {
+          "name": "Install pinned actual official Blender and standard graphics",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T16:32:22Z",
+          "completed_at": "2027-01-01T16:33:13Z"
+        },
+        {
+          "name": "Authenticate actual current provider job and prior full stock; exact 540p current-source review only",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T16:33:13Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only actual generated preview PNGs and receipt to unique branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164638578429",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000858,
+      "runner_name": "GitHub Actions 1000000858",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164638578442,
+      "run_id": 53166482841,
+      "workflow_name": "JFCH01 S01 R20 exact 540p scene review only (full current stock gate)",
+      "head_branch": "jax-family/de-ch-20270101/ep01-r20-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53166482841",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmVTlXCg",
+      "head_sha": "10937880f2351849a01928f9a5f66ace7636c0ee",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164638578442",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53166482841/job/164638578442",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T16:32:14Z",
+      "started_at": "2027-01-01T16:32:20Z",
+      "completed_at": null,
+      "name": "preview-shard-01",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T16:32:21Z",
+          "completed_at": "2027-01-01T16:32:22Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T16:32:22Z",
+          "completed_at": "2027-01-01T16:32:24Z"
+        },
+        {
+          "name": "Install pinned actual official Blender and standard graphics",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T16:32:24Z",
+          "completed_at": "2027-01-01T16:33:10Z"
+        },
+        {
+          "name": "Authenticate actual current provider job and prior full stock; exact 540p current-source review only",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T16:33:10Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only actual generated preview PNGs and receipt to unique branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164638578442",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000860,
+      "runner_name": "GitHub Actions 1000000860",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164638578460,
+      "run_id": 53166482841,
+      "workflow_name": "JFCH01 S01 R20 exact 540p scene review only (full current stock gate)",
+      "head_branch": "jax-family/de-ch-20270101/ep01-r20-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53166482841",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmVTlXHA",
+      "head_sha": "10937880f2351849a01928f9a5f66ace7636c0ee",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164638578460",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53166482841/job/164638578460",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T16:32:14Z",
+      "started_at": "2027-01-01T16:32:19Z",
+      "completed_at": null,
+      "name": "preview-shard-00",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T16:32:19Z",
+          "completed_at": "2027-01-01T16:32:20Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T16:32:20Z",
+          "completed_at": "2027-01-01T16:32:22Z"
+        },
+        {
+          "name": "Install pinned actual official Blender and standard graphics",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T16:32:22Z",
+          "completed_at": "2027-01-01T16:33:03Z"
+        },
+        {
+          "name": "Authenticate actual current provider job and prior full stock; exact 540p current-source review only",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T16:33:03Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only actual generated preview PNGs and receipt to unique branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164638578460",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000857,
+      "runner_name": "GitHub Actions 1000000857",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164638578479,
+      "run_id": 53166482841,
+      "workflow_name": "JFCH01 S01 R20 exact 540p scene review only (full current stock gate)",
+      "head_branch": "jax-family/de-ch-20270101/ep01-r20-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53166482841",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmVTlXLw",
+      "head_sha": "10937880f2351849a01928f9a5f66ace7636c0ee",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164638578479",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53166482841/job/164638578479",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T16:32:14Z",
+      "started_at": "2027-01-01T16:32:21Z",
+      "completed_at": null,
+      "name": "preview-shard-04",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T16:32:21Z",
+          "completed_at": "2027-01-01T16:32:22Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T16:32:22Z",
+          "completed_at": "2027-01-01T16:32:23Z"
+        },
+        {
+          "name": "Install pinned actual official Blender and standard graphics",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T16:32:23Z",
+          "completed_at": "2027-01-01T16:33:10Z"
+        },
+        {
+          "name": "Authenticate actual current provider job and prior full stock; exact 540p current-source review only",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T16:33:10Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only actual generated preview PNGs and receipt to unique branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164638578479",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000856,
+      "runner_name": "GitHub Actions 1000000856",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164638578480,
+      "run_id": 53166482841,
+      "workflow_name": "JFCH01 S01 R20 exact 540p scene review only (full current stock gate)",
+      "head_branch": "jax-family/de-ch-20270101/ep01-r20-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53166482841",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmVTlXMA",
+      "head_sha": "10937880f2351849a01928f9a5f66ace7636c0ee",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164638578480",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53166482841/job/164638578480",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T16:32:14Z",
+      "started_at": "2027-01-01T16:32:20Z",
+      "completed_at": null,
+      "name": "preview-shard-03",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T16:32:21Z",
+          "completed_at": "2027-01-01T16:32:21Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T16:32:21Z",
+          "completed_at": "2027-01-01T16:32:23Z"
+        },
+        {
+          "name": "Install pinned actual official Blender and standard graphics",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T16:32:23Z",
+          "completed_at": "2027-01-01T16:33:13Z"
+        },
+        {
+          "name": "Authenticate actual current provider job and prior full stock; exact 540p current-source review only",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T16:33:13Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only actual generated preview PNGs and receipt to unique branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164638578480",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000859,
+      "runner_name": "GitHub Actions 1000000859",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
