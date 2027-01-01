@@ -1,0 +1,812 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
+  "plan_sha256": "857a98bb4e32671ba922a3fc0255ae2aeecb3af8c6abd8297275f44ce42e16aa",
+  "shard": "04",
+  "source_range": [
+    200,
+    212
+  ],
+  "common_anchor_ordinal": 244,
+  "rendered_ordinals": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    244
+  ],
+  "run_id": 53174705389,
+  "job_id": 164664557316,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "/tmp/",
+    "eevee_render_samples": 64
+  },
+  "temporary_resolution_percentage": 50,
+  "temporary_eevee_render_samples": 16,
+  "restored_native_eevee_render_samples": 64,
+  "restored_native_resolution_percentage": 100,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 200,
+      "source_F": 400,
+      "source_pts": 102400,
+      "time_base": "1/15360",
+      "blender_frame": 61,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.392857074737549,
+        -10.507143020629883,
+        4.578571319580078
+      ],
+      "forward": [
+        0.07306881248950958,
+        0.9679319262504578,
+        -0.24035131931304932
+      ],
+      "up": [
+        0.018092557787895203,
+        0.23966941237449646,
+        0.9706860184669495
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 191 U outline",
+        "S02 DE-CH Caption 191 U white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000200.png",
+      "bytes": 639761,
+      "png_sha256": "850a0187266d0c35541536c81a524538892ad8b839b47a8e78efd4f18819c8d0"
+    },
+    {
+      "n": 201,
+      "source_F": 402,
+      "source_pts": 102912,
+      "time_base": "1/15360",
+      "blender_frame": 62,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.38095235824585,
+        -10.502381324768066,
+        4.57619047164917
+      ],
+      "forward": [
+        0.07238690555095673,
+        0.9680225253105164,
+        -0.24019324779510498
+      ],
+      "up": [
+        0.017911188304424286,
+        0.2395244985818863,
+        0.9707252383232117
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 191 U outline",
+        "S02 DE-CH Caption 191 U white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000201.png",
+      "bytes": 643682,
+      "png_sha256": "d82299d225eb653840c0074fe172c180eef42dfe41e60d4462ac6034a6f1247b"
+    },
+    {
+      "n": 202,
+      "source_F": 404,
+      "source_pts": 103424,
+      "time_base": "1/15360",
+      "blender_frame": 63,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.36904764175415,
+        -10.497618675231934,
+        4.573809623718262
+      ],
+      "forward": [
+        0.07170487940311432,
+        0.9681122899055481,
+        -0.24003547430038452
+      ],
+      "up": [
+        0.017730066552758217,
+        0.23937971889972687,
+        0.9707641005516052
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 191 U outline",
+        "S02 DE-CH Caption 191 U white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000202.png",
+      "bytes": 631610,
+      "png_sha256": "22ae4f7dd5e483af9ab5dca575b5c87b8c26945a63e38770d80781ee9ebab903"
+    },
+    {
+      "n": 203,
+      "source_F": 406,
+      "source_pts": 103936,
+      "time_base": "1/15360",
+      "blender_frame": 64,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.357142925262451,
+        -10.492856979370117,
+        4.5714287757873535
+      ],
+      "forward": [
+        0.07102279365062714,
+        0.9682018160820007,
+        -0.2398773431777954
+      ],
+      "up": [
+        0.017549138516187668,
+        0.23923447728157043,
+        0.9708032608032227
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 191 U outline",
+        "S02 DE-CH Caption 191 U white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000203.png",
+      "bytes": 621847,
+      "png_sha256": "50c379168c82dc2117a86166d9e696d86aa14ebb4ac47ae7bfd826cabeec7aa2"
+    },
+    {
+      "n": 204,
+      "source_F": 408,
+      "source_pts": 104448,
+      "time_base": "1/15360",
+      "blender_frame": 65,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.345238208770752,
+        -10.4880952835083,
+        4.569047927856445
+      ],
+      "forward": [
+        0.0703406035900116,
+        0.9682907462120056,
+        -0.2397192418575287
+      ],
+      "up": [
+        0.017368420958518982,
+        0.2390892207622528,
+        0.9708423018455505
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 204 N outline",
+        "S02 DE-CH Caption 204 N white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000204.png",
+      "bytes": 624829,
+      "png_sha256": "335db9c916d81df21cdbba21007b20fdfdeed506225e3717b37889cf67278122"
+    },
+    {
+      "n": 205,
+      "source_F": 410,
+      "source_pts": 104960,
+      "time_base": "1/15360",
+      "blender_frame": 66,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.333333492279053,
+        -10.483333587646484,
+        4.566666603088379
+      ],
+      "forward": [
+        0.06965833157300949,
+        0.9683793187141418,
+        -0.2395610809326172
+      ],
+      "up": [
+        0.01718791574239731,
+        0.2389436960220337,
+        0.9708814024925232
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 204 N outline",
+        "S02 DE-CH Caption 204 N white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000205.png",
+      "bytes": 627645,
+      "png_sha256": "7bf1ea649bb71502a2b2cba702cd8ebcad3d46cf6e0ef5c2f66a19db01f4143e"
+    },
+    {
+      "n": 206,
+      "source_F": 412,
+      "source_pts": 105472,
+      "time_base": "1/15360",
+      "blender_frame": 67,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.3214287757873535,
+        -10.478570938110352,
+        4.564285755157471
+      ],
+      "forward": [
+        0.06897594779729843,
+        0.9684671759605408,
+        -0.23940297961235046
+      ],
+      "up": [
+        0.01700761914253235,
+        0.23879800736904144,
+        0.9709203243255615
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 204 N outline",
+        "S02 DE-CH Caption 204 N white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000206.png",
+      "bytes": 627468,
+      "png_sha256": "58b231c45d9cdd0f6c27581b15fa520feda437089ad8f4e77f8fd010f4c22887"
+    },
+    {
+      "n": 207,
+      "source_F": 414,
+      "source_pts": 105984,
+      "time_base": "1/15360",
+      "blender_frame": 68,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.309523582458496,
+        -10.473809242248535,
+        4.5619049072265625
+      ],
+      "forward": [
+        0.0682934895157814,
+        0.9685546159744263,
+        -0.23924484848976135
+      ],
+      "up": [
+        0.016827553510665894,
+        0.23865237832069397,
+        0.9709593057632446
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 204 N outline",
+        "S02 DE-CH Caption 204 N white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000207.png",
+      "bytes": 626194,
+      "png_sha256": "d4174678778fe92bb0d03fe2ac2999044985db41c3588f22d0360658f13e96a1"
+    },
+    {
+      "n": 208,
+      "source_F": 416,
+      "source_pts": 106496,
+      "time_base": "1/15360",
+      "blender_frame": 69,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.297618865966797,
+        -10.469047546386719,
+        4.559524059295654
+      ],
+      "forward": [
+        0.06761093437671661,
+        0.968641459941864,
+        -0.2390868365764618
+      ],
+      "up": [
+        0.016647696495056152,
+        0.2385065257549286,
+        0.970998227596283
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 204 N outline",
+        "S02 DE-CH Caption 204 N white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000208.png",
+      "bytes": 618805,
+      "png_sha256": "97c7fed0238844d96162dd2b1743050c03d91ebda05619f005c03624073317f5"
+    },
+    {
+      "n": 209,
+      "source_F": 418,
+      "source_pts": 107008,
+      "time_base": "1/15360",
+      "blender_frame": 70,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.285714149475098,
+        -10.464285850524902,
+        4.557143211364746
+      ],
+      "forward": [
+        0.06692828238010406,
+        0.9687278270721436,
+        -0.23892873525619507
+      ],
+      "up": [
+        0.016468048095703125,
+        0.2383604794740677,
+        0.9710370302200317
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 209 D outline",
+        "S02 DE-CH Caption 209 D white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000209.png",
+      "bytes": 618805,
+      "png_sha256": "71b12987eaba285864442067cfd6f79a9bb6a9848ad187286c27b44a17bd2ef9"
+    },
+    {
+      "n": 210,
+      "source_F": 420,
+      "source_pts": 107520,
+      "time_base": "1/15360",
+      "blender_frame": 71,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.273809432983398,
+        -10.45952320098877,
+        4.55476188659668
+      ],
+      "forward": [
+        0.06624555587768555,
+        0.9688138961791992,
+        -0.23877039551734924
+      ],
+      "up": [
+        0.01628860831260681,
+        0.2382141500711441,
+        0.9710761308670044
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 209 D outline",
+        "S02 DE-CH Caption 209 D white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000210.png",
+      "bytes": 618324,
+      "png_sha256": "b78c1a596c6ffd93a1579f8f053334fe5bcc45eb834a3d33bff968f31f36b53c"
+    },
+    {
+      "n": 211,
+      "source_F": 422,
+      "source_pts": 108032,
+      "time_base": "1/15360",
+      "blender_frame": 72,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.261904716491699,
+        -10.454761505126953,
+        4.5523810386657715
+      ],
+      "forward": [
+        0.06556273996829987,
+        0.9688994288444519,
+        -0.2386123538017273
+      ],
+      "up": [
+        0.016109392046928406,
+        0.23806791007518768,
+        0.9711151123046875
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 209 D outline",
+        "S02 DE-CH Caption 209 D white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000211.png",
+      "bytes": 618186,
+      "png_sha256": "169f62ff829ed00424cd994d793861393d0f9d661d68fe241d8011aff74ec0e8"
+    },
+    {
+      "n": 212,
+      "source_F": 424,
+      "source_pts": 108544,
+      "time_base": "1/15360",
+      "blender_frame": 73,
+      "camera": "S02 02 · BUND falsch",
+      "position": [
+        -7.25,
+        -10.449999809265137,
+        4.550000190734863
+      ],
+      "forward": [
+        0.06487981230020523,
+        0.9689841270446777,
+        -0.23845428228378296
+      ],
+      "up": [
+        0.01593039184808731,
+        0.2379215508699417,
+        0.971153736114502
+      ],
+      "lens": 30.0,
+      "visible_roles": [
+        "CAT03",
+        "SISTER03"
+      ],
+      "actual_visible_Misc": {
+        "SISTER03": 47
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 209 D outline",
+        "S02 DE-CH Caption 209 D white"
+      ],
+      "heart_meshes": [],
+      "melt_meshes": [],
+      "actual_cat_tail_yaw": 0.2617993950843811,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000212.png",
+      "bytes": 618346,
+      "png_sha256": "a7cb17ba4326af31de1131a08175199b305a6af55819273ee70feb118490c976"
+    },
+    {
+      "n": 244,
+      "source_F": 488,
+      "source_pts": 124928,
+      "time_base": "1/15360",
+      "blender_frame": 105,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.385293960571289,
+        -7.210294246673584,
+        3.59852933883667
+      ],
+      "forward": [
+        0.0,
+        0.9982439875602722,
+        -0.059235334396362305
+      ],
+      "up": [
+        0.0,
+        0.059235334396362305,
+        0.9982439875602722
+      ],
+      "lens": 39.67647171020508,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000244.png",
+      "bytes": 594172,
+      "png_sha256": "2381d5169d85dfff2879fc6cca7a7973d27b958b3314207123617d6544964670"
+    }
+  ]
+}
