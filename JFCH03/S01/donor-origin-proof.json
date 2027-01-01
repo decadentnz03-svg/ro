@@ -1,5 +1,5 @@
 {
-  "donor_native_sha256": "59efb961b06b5ed89fdca60e941c2b84f9fde0efdae3897da3d5a55c47d98d85",
+  "donor_native_sha256": "92f886c069c7fc1f549ca0e07a7dbe39883e44d8ef3f26472b4723ebdbe1a981",
   "role_source_sha256": {
     "Redhead": "4a38fab770a6f7e6a7e0402f221c1cdabdc6b7f78d9de7b164945c0c6fa844da",
     "DAD | R6": "62d363bd11a9ce364422d9e2ad0037ac485710b99201294994c72134c6aba557",
@@ -632,5 +632,29 @@
       "GRANDPA03"
     ],
     "identity_policy": "Actual R5 Sister face and skin digests unchanged; original genuine MISC47 with shoe art correctly wardrobe; exact six original R6 core meshes/hierarchy, rest/pivot and sleeve mounting corrected. Dog and Cat source-specific original nonhuman body/fur/face. No visual approval."
+  },
+  "previous_genuine_r5_donor_native_sha256": "59efb961b06b5ed89fdca60e941c2b84f9fde0efdae3897da3d5a55c47d98d85",
+  "R6_owner_approved_scope": {
+    "owner_appearance_and_wardrobe_scope": {
+      "path": "r5-owner-appearance-approval-and-texture-scope.json",
+      "sha256": "84ffb24678b8d1af39a77bcf78192784bf962cae1682630592bf9535bbecf1c4"
+    },
+    "actual_donor_wardrobe": {
+      "path": "donor-wardrobe-native-proof.json",
+      "sha256": "f3905307ecc923d51a0237dcf046380a39369e52ebdd7c39a12c6f0187c4eaba"
+    },
+    "actual_donor_tail_mount": {
+      "path": "donor-acting-proof.json",
+      "sha256": "ca09633d00dfd89be9a2ac56e400da378954c7daffb57e19642b18cb03abfd68"
+    },
+    "actual_tail_mount_choice": {
+      "path": "tail-mount-choice.json",
+      "sha256": "06a269386f510bdc7c7ce602eccbafa069d33c9baa8dec7b5b29822aeb8361b7"
+    },
+    "actual_native_and_stock_delta": {
+      "path": "r6-base-data-evidence.json",
+      "sha256": "7626a9690e629e2848557730f8bf43d4e76316d6e2e3ad49801e2c56a97c6e6f"
+    },
+    "change": "SISTER03 localized shirt print and original cloth texture only; DOG03 fixed native tail mounting −.04BU only (existing approved geometry/fur unchanged). Other five complete actor identities exact; no offstage scene."
   }
 }

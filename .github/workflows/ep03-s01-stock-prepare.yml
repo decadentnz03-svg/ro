@@ -1,0 +1,116 @@
+name: JFCH03 S01 pinned stock native collection (no render)
+on:
+  push:
+    branches: ["jax-family/de-ch-20270101/ep03"]
+    paths: [".github/workflows/ep03-s01-stock-prepare.yml", "JFCH03/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+permissions:
+  contents: write
+jobs:
+  actual-stock-collect:
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep03'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    env:
+      BLENDER_VERSION: "4.3.2"
+      PYTHONUNBUFFERED: "1"
+      LIBGL_ALWAYS_SOFTWARE: "1"
+    steps:
+      - name: Check out exact committed preparation scope
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Install exact official Blender and verification tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          file=blender-${BLENDER_VERSION}-linux-x64.tar.xz
+          base=https://download.blender.org/release/Blender4.3
+          cd "$RUNNER_TEMP"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/$file"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/blender-${BLENDER_VERSION}.sha256"
+          grep -E "^[0-9a-fA-F]{64} +\*?${file//./\\.}$" "blender-${BLENDER_VERSION}.sha256" > exact-blender.sha256
+          test "$(wc -l < exact-blender.sha256)" -eq 1
+          sha256sum --check exact-blender.sha256
+          tar -xJf "$file"
+          printf '%s\n' "$RUNNER_TEMP/blender-${BLENDER_VERSION}-linux-x64" >> "$GITHUB_PATH"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg xvfb mesa-utils libgl1-mesa-dri
+          python -m pip install --disable-pip-version-check Pillow==11.0.0
+      - name: Collect stock native evidence only
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd JFCH03/S01
+          sha256sum --check PREPARE_SHA256SUMS
+          cd ../..
+          python - <<'PY'
+          import json, os, hashlib, subprocess, shutil, pathlib, platform
+          p=pathlib.Path('JFCH03/S01')
+          runtime={
+              'repository':os.environ['GITHUB_REPOSITORY'],'ref':os.environ['GITHUB_REF'],'commit':os.environ['GITHUB_SHA'],
+              'run':os.environ['GITHUB_RUN_ID'],'attempt':os.environ['GITHUB_RUN_ATTEMPT'],'job':os.environ['GITHUB_JOB'],
+              'runner_name':os.environ['RUNNER_NAME'],'runner_environment':os.environ['RUNNER_ENVIRONMENT'],
+              'os':platform.platform(),'blender':subprocess.check_output(['blender','--version'],text=True).splitlines()[0],
+              'blender_binary_sha256':hashlib.sha256(pathlib.Path(shutil.which('blender')).read_bytes()).hexdigest(),
+              'graphics_probe':subprocess.check_output(['xvfb-run','-a','glxinfo','-B'],text=True),
+              'stage':'stock native collection only; no image or V1.1 lock'
+          }
+          if not runtime['blender'].startswith('Blender 4.3.2'):raise SystemExit('unexpected Blender')
+          (p/'actual-runner-runtime.json').write_text(json.dumps(runtime,indent=2)+'\n')
+          PY
+          python production-v1-system/v1.py style-collect JFCH03/S01 JFCH03/S01/native.json --threads 2
+          python - <<'PY'
+          import hashlib,json,pathlib
+          p=pathlib.Path('JFCH03/S01');a=json.loads((p/'native.json').read_text())
+          assert a['native_sha256']=='60d682724d5606180d092f8d4f50983c202785dbe57957476b849bf7e7cb2818'
+          assert a['frame_range']==[0,139] and len(a['diagnostics'])==140
+          report={'native_sha256':a['native_sha256'],'native_evidence_sha256':hashlib.sha256((p/'native.json').read_bytes()).hexdigest(),'frames':140,'rendered_frames':0,'status':'R6_BASE_NONRENDER_NATIVE_EVIDENCE_COLLECTED; independent full stock physical/cinematic review, actual visual base witness and VFX last still pending.'}
+          (p/'prepare-result.json').write_text(json.dumps(report,indent=2)+'\n')
+          print('Actual stock evidence collected across 140 frames. Render not dispatched.')
+          PY
+      - name: Return generated evidence to the exact dedicated branch (no artifact storage)
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          expected_repo=decadentnz03-svg/ro
+          expected_branch=refs/heads/jax-family/de-ch-20270101/ep03
+          test "$GITHUB_REPOSITORY" = "$expected_repo"
+          test "$GITHUB_REF" = "$expected_branch"
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          remote_url="$(git remote get-url origin)"
+          case "$remote_url" in "https://github.com/$expected_repo"|"https://github.com/$expected_repo.git") ;; *) exit 2;; esac
+          out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$out"
+          cp JFCH03/S01/actual-runner-runtime.json JFCH03/S01/prepare-result.json "$out/"
+          gzip -n -9 < JFCH03/S01/native.json > "$RUNNER_TEMP/native-evidence.json.gz"
+          gzip -t "$RUNNER_TEMP/native-evidence.json.gz"
+          split -b 40M -d -a 3 "$RUNNER_TEMP/native-evidence.json.gz" "$out/native.json.gz.part-"
+          (cd "$out"; sha256sum native.json.gz.part-* actual-runner-runtime.json prepare-result.json > SHA256SUMS)
+          # Only this exact generated return folder is committed. Original raw inputs,
+          # runner caches, credentials and source video/audio are not part of the return.
+          git add -- "$out/"
+          while IFS= read -r file; do
+            case "$file" in "$out/"*) ;; *) echo "Unexpected staged return path" >&2; exit 2;; esac
+          done < <(git diff --cached --name-only)
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S01 native evidence run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          # No credential-bearing URL, no force push, no broad persistent checkout credential.
+          export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *) printf '%s\n' "$GH_RETURN_TOKEN" ;;
+          esac
+          ASKPASS
+          chmod 0700 "$GIT_ASKPASS"
+          remote_head="$(git ls-remote origin "$expected_branch" | cut -f1)"
+          test "$remote_head" = "$GITHUB_SHA"
+          git push origin "HEAD:$expected_branch"
+          unset GH_RETURN_TOKEN GIT_ASKPASS

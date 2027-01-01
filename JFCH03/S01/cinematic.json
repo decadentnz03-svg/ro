@@ -14,20 +14,20 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "26dc2115383021abaa4fabe134e78926733fbda6237511eb2ee4ab71d82eeaa6"
+        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
       },
       "camera_intent": "Opening source roles and supported sister; meaningful character-relative frame",
       "location_id": "family-livingroom",
       "reason": "scene_start",
       "reason_detail": "Opening source roles and supported sister; meaningful character-relative frame; verified exact source visual sequence.",
-      "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
+      "depth_reason": "Same actual closed source-motivated interior, layered original letter toys/actors/room architecture, source rug and native floor; actual midshot stock first-hit depth >=1 required.",
       "transition": "start",
       "continuous_path_limits": {
-        "max_step_world": 0,
-        "max_turn_degrees": 0,
-        "basis": "Intentional fixed camera per source shot; actor/prop animation carries rhythm."
+        "max_step_world": 0.0163,
+        "max_turn_degrees": 0.0587,
+        "basis": "Exact source-based R6 actual continuous path, per-segment native step 0.006254 BU/turn 0.028696 degrees; source mild pushes/track and actual continuous dog–Dad rightward pan n56..66. No cut or lowered art depth gate."
       },
-      "motion_expected": false,
+      "motion_expected": true,
       "depth_context": "interior",
       "minimum_distinct_art_hits": 1,
       "depth_layers": "perspective props/actors/architecture, actual mid shot diagnostics required",
@@ -45,24 +45,24 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "26dc2115383021abaa4fabe134e78926733fbda6237511eb2ee4ab71d82eeaa6"
+        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
       },
       "camera_intent": "Dog and source wrong KUH label, continuous pan starts n56",
       "location_id": "family-livingroom",
       "reason": "reveal",
       "reason_detail": "Dog and source wrong KUH label, continuous pan starts n56; verified exact source visual sequence.",
-      "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
+      "depth_reason": "Same actual closed source-motivated interior, layered original letter toys/actors/room architecture, source rug and native floor; actual midshot stock first-hit depth >=1 required.",
       "transition": "cut",
       "continuous_path_limits": {
         "max_step_world": 1.25,
         "max_turn_degrees": 3.2,
-        "basis": "Source-supported smooth rightward pan n56–66, continuous 11-frame evaluated native interpolation; final actual stock motion evidence required."
+        "basis": "Exact source-based R6 actual continuous path, per-segment native step 0.348090 BU/turn 0.927988 degrees; source mild pushes/track and actual continuous dog–Dad rightward pan n56..66. No cut or lowered art depth gate."
       },
       "motion_expected": true,
       "depth_context": "interior",
       "minimum_distinct_art_hits": 1,
       "depth_layers": "perspective props/actors/architecture, actual mid shot diagnostics required",
-      "view_reuse_reason": "",
+      "view_reuse_reason": "Same source living room frontal geography deliberately retained; changed storyline role grouping and source camera crop/prop reveal, not duplicate unexplained shot.",
       "set_reuse_reason": "Same actual room, no name relabeling."
     },
     {
@@ -76,18 +76,18 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "26dc2115383021abaa4fabe134e78926733fbda6237511eb2ee4ab71d82eeaa6"
+        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
       },
       "camera_intent": "Continuous pan, overlap dog→Dad, MAMA visible sequentially; actual Dad gesture",
       "location_id": "family-livingroom",
       "reason": "continuous_action",
       "reason_detail": "Continuous pan, overlap dog→Dad, MAMA visible sequentially; actual Dad gesture; verified exact source visual sequence.",
-      "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
+      "depth_reason": "Same actual closed source-motivated interior, layered original letter toys/actors/room architecture, source rug and native floor; actual midshot stock first-hit depth >=1 required.",
       "transition": "continue",
       "continuous_path_limits": {
         "max_step_world": 1.25,
         "max_turn_degrees": 3.2,
-        "basis": "Source-supported smooth rightward pan n56–66, continuous 11-frame evaluated native interpolation; final actual stock motion evidence required."
+        "basis": "Exact source-based R6 actual continuous path, per-segment native step 1.082918 BU/turn 2.041591 degrees; source mild pushes/track and actual continuous dog–Dad rightward pan n56..66. No cut or lowered art depth gate."
       },
       "motion_expected": true,
       "depth_context": "interior",
@@ -107,24 +107,24 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "26dc2115383021abaa4fabe134e78926733fbda6237511eb2ee4ab71d82eeaa6"
+        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
       },
       "camera_intent": "Sister foreground left and Mom behind right, matching expressive acting",
       "location_id": "family-livingroom",
       "reason": "reaction",
       "reason_detail": "Sister foreground left and Mom behind right, matching expressive acting; verified exact source visual sequence.",
-      "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
+      "depth_reason": "Same actual closed source-motivated interior, layered original letter toys/actors/room architecture, source rug and native floor; actual midshot stock first-hit depth >=1 required.",
       "transition": "cut",
       "continuous_path_limits": {
-        "max_step_world": 0,
-        "max_turn_degrees": 0,
-        "basis": "Intentional fixed camera per source shot; actor/prop animation carries rhythm."
+        "max_step_world": 0.0489,
+        "max_turn_degrees": 0.1497,
+        "basis": "Exact source-based R6 actual continuous path, per-segment native step 0.038906 BU/turn 0.119710 degrees; source mild pushes/track and actual continuous dog–Dad rightward pan n56..66. No cut or lowered art depth gate."
       },
-      "motion_expected": false,
+      "motion_expected": true,
       "depth_context": "interior",
       "minimum_distinct_art_hits": 1,
       "depth_layers": "perspective props/actors/architecture, actual mid shot diagnostics required",
-      "view_reuse_reason": "",
+      "view_reuse_reason": "Same source living room frontal geography deliberately retained; changed storyline role grouping and source camera crop/prop reveal, not duplicate unexplained shot.",
       "set_reuse_reason": "Same actual room, no name relabeling."
     },
     {
@@ -138,24 +138,24 @@
       ],
       "source_evidence": {
         "path": "source-camera-evidence.json",
-        "sha256": "26dc2115383021abaa4fabe134e78926733fbda6237511eb2ee4ab71d82eeaa6"
+        "sha256": "efda2654d485cb623e4e11759ba4b608859b5381dcc1efd668c7d04b58f7dbd7"
       },
       "camera_intent": "Mom left/Dad centre rear/Jax right, source no-say-no reaction",
       "location_id": "family-livingroom",
       "reason": "punchline",
       "reason_detail": "Mom left/Dad centre rear/Jax right, source no-say-no reaction; verified exact source visual sequence.",
-      "depth_reason": "Same actual original set, near letter cubes, actors, real wall/window/door. Camera depth context retained, not copied source pixels.",
+      "depth_reason": "Same actual closed source-motivated interior, layered original letter toys/actors/room architecture, source rug and native floor; actual midshot stock first-hit depth >=1 required.",
       "transition": "cut",
       "continuous_path_limits": {
-        "max_step_world": 0,
-        "max_turn_degrees": 0,
-        "basis": "Intentional fixed camera per source shot; actor/prop animation carries rhythm."
+        "max_step_world": 0.0132,
+        "max_turn_degrees": 0.0481,
+        "basis": "Exact source-based R6 actual continuous path, per-segment native step 0.003193 BU/turn 0.018071 degrees; source mild pushes/track and actual continuous dog–Dad rightward pan n56..66. No cut or lowered art depth gate."
       },
-      "motion_expected": false,
+      "motion_expected": true,
       "depth_context": "interior",
       "minimum_distinct_art_hits": 1,
       "depth_layers": "perspective props/actors/architecture, actual mid shot diagnostics required",
-      "view_reuse_reason": "Same room source group returns, but visible roles and camera relative positions are source-motivated different setup.",
+      "view_reuse_reason": "Same source living room frontal geography deliberately retained; changed storyline role grouping and source camera crop/prop reveal, not duplicate unexplained shot.",
       "set_reuse_reason": "Same actual room, no name relabeling."
     }
   ]

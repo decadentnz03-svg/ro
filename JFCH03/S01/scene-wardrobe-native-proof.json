@@ -1,0 +1,29 @@
+{
+  "mode": "scene",
+  "input_owner_approved_r5_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+  "output_native_sha256": "83fbec7a199b7b240cc74473f752594ad866e798c41505cb8f052288d8af0d76",
+  "texture_code_sha256": "1e38132f1533409f1ae530182ea6d32b3ed73379c292c358da44e5a42cc69110",
+  "actual_packed_images": {
+    "R6_Sister_deCH_front_print.png": "e21ca9e9bfa60bf5ec2970a11ee764dde1b89dffc0a8f4fd5fb15b7fc6b494cf",
+    "R6_Sister_trouser-cotton.png": "ce2138b98777879d5af066b8907d67ada0f7cfa225dbb6e96f8593060e8198d7",
+    "R6_Sister_shirt-jersey.png": "f9f8f3ad5860cc30ef13fb047c4fc2075e21f441ea6278d352d9b9136c9f9d04"
+  },
+  "localization": [
+    "MEIN PAPI IST",
+    "EIN GORILLA"
+  ],
+  "actual_material_assignments": {
+    "Sister · charcoal torso": "SISTER03 R6 black jersey with exact de-CH front print",
+    "Sister · black sleeve": "SISTER03 R6 original all-sides black jersey",
+    "Sister · black sleeve.001": "SISTER03 R6 original all-sides black jersey",
+    "Sister · snow leg": "SISTER03 R6 original white cloth texture",
+    "Sister · snow leg.001": "SISTER03 R6 original white cloth texture"
+  },
+  "retained_hidden_old_text_geometry": [
+    "Sister shirt label A | actual glyph mesh",
+    "Sister shirt label B | actual glyph mesh"
+  ],
+  "original_butterfly_and_panda_geometry_preserved": true,
+  "geometry_rig_uv_pose_hair_face_unchanged": true,
+  "cloth_all_sides": "Actual packed original jersey/pale cotton diffuse image via generated box projection. Swiss text alpha projected native local x/z on negative-Y front only; no mirrored back text. Source original plain black back remains black with subtle fabric. No source pixel use, no local render."
+}

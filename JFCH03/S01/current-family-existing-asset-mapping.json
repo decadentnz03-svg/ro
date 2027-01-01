@@ -1,0 +1,146 @@
+{
+  "scope": "Kay 12:13:32 UTC used preexisting supports across agents; 12:14:17 clarified household baby/grandparents/uncles/aunts/main family may build where necessary; Root 12:~ current allows central household pets if no compatible source asset, no outside support or later scene. Current source full7 contains only family + two central pets, no external role.",
+  "owner_direction_utc": "2027-01-01T12:14:17.324497Z",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "pinned_repo": "18032010thanh-stack/jaxstory",
+  "source_commit": "b4cb036572b96b840bb7bb04b553ddd0688717d7",
+  "tree_sha256": "26c3aa42de92527c2c0c9c62ca4b8b4b04a64c6292ea14ec19cc55bc6dadf6d6",
+  "tree_entries": 2568,
+  "approved_cast_index_sha256": "5e6293eb9d694415e66bd38047d5371d6a374e56e6fa2f935d38e668f47c237d",
+  "repo_readme_sha256": "e62f2d49b6bc4870b34a520f7167a5c1c4de7641ce80440f001312f1e2b9ca81",
+  "actual_current_full7_donor_sha256": "59efb961b06b5ed89fdca60e941c2b84f9fde0efdae3897da3d5a55c47d98d85",
+  "actual_current_full7_snapshot_sha256": "2c49861093600e0a16e3f9995decd8b5532190e8ca8c5122adb7cb79dd15d1b7",
+  "roles": {
+    "lead": {
+      "source_actor_id": "older_black_hair_narrator_son",
+      "family_role": "older_black_hair_son",
+      "current_target_actor": "Redhead",
+      "actual_current_six_identity": {
+        "face": "ff7bb5352b35cb42e8cf5975ad11ab287428a4a03fabe5e28362654588b417eb",
+        "hair": "034d2e4a234de5355e7d1608a9033f4d9c150c13a583b340757a8dff3689539c",
+        "rig": "4caf7ec1c36b9c377e5bf1f02013e5913af209251d127448f48a634ebf51012d",
+        "skin": "b7d07f0e44407c36fb5e993b9b3b27fd114a3471c932144f4cf032c2e270b546",
+        "wardrobe_appearance": "71a28d01d1f9e9d4978f09e307fad82b3bb706619b7e12e1bb7f4a536780cd4f",
+        "wardrobe_design": "fc498b8e3a641250edc59d6fddf2620a2089865f6edab24797616144d8f938af"
+      },
+      "decision": "KEEP exact current Redhead canonical",
+      "verified_actual_native_sha256": "4a38fab770a6f7e6a7e0402f221c1cdabdc6b7f78d9de7b164945c0c6fa844da",
+      "source_scope": "Jax Family canonical Redhead from prior exact source fabric index11, original native rig/skin/hair/wardrobe. Genuine current source expression only unchanged."
+    },
+    "sister": {
+      "source_actor_id": "baby_white_hair_girl",
+      "family_role": "other",
+      "current_target_actor": "SISTER03",
+      "actual_current_six_identity": {
+        "face": "122f21f1b252d05b978dc319bbcaeffd9266d97b4b7c6a8f2ec01fa476fbb7ce",
+        "hair": "63867972421227023ee3bd4720cd8a1f79b033e5ecf313dee7e1bed226b98385",
+        "rig": "8eb36c39b30d4c69a5dcb3b1e48353dc20c4653a51c0d8d5aadfd4d3c0799b18",
+        "skin": "4567ab1d982e3a1ef11302a508cf3c5973b1a5a6e8b6365e2e910569afb29a47",
+        "wardrobe_appearance": "274d3e89dec3ae99f00f3880d3a3d529c5c1dc3cd5e379fdfb575b7455bd02c2",
+        "wardrobe_design": "6f428a9ecc2c54c1550cb6e51495b93fb32356974544f2cef22e9711ba38bda1"
+      },
+      "decision": "PERMITTED MAIN HOUSEHOLD BABY, current actual original native only targeted correction, no new actor. Existing candidate not compatible source appearance/face without redesign.",
+      "candidate_repo_path": "scenes/cast0.blend",
+      "candidate_git_blob_sha1": "92be61f1107fd4db06b65c2e5073f67999b7cece",
+      "candidate_actor": "Baby",
+      "candidate_ctor": "scripts/stage.py",
+      "candidate_ctor_sha256": "e78470329cce8b2b99aa213b6205066245a7495e7c1ccbb93bbd8c3bcc2e999c",
+      "candidate_appearance_ref": "previews/cast0.png",
+      "candidate_ref_sha256": "4cc943f8e66173167a3b6a5ea9311acc8715831e412b4a06cec3799a46acc84a",
+      "candidate_hair_avatar_sha256": "14ac844c11eae37da4b152c7eedda75242100cf97c4169bbc5b84e96ae138474",
+      "candidate_source_fit": "True tiny child role scale .424 from original stage, pink top/cream hair donor Rosa, warm skin/custom geometric normal face. Source F200 white hair/white head/black slogan & white panda shoes, genuine Misc47. Existing static cast not current approved matching source and requires changing look. No downloaded full cast native or false verified rig claim."
+    },
+    "dad": {
+      "source_actor_id": "muscular_dad",
+      "family_role": "muscular_dad",
+      "current_target_actor": "DAD | R6",
+      "actual_current_six_identity": {
+        "face": "4e557ac3ff962a23f43cf3ca950d3e9fcc85f1a58c910aca2c9009520a504137",
+        "hair": "06e56e45cc5a6e68065eea2e6c9fdad02d5d67d4be1e5d6cd8654f5baf32bcda",
+        "rig": "5dab13cffacbb4a62d0f210ccb6c742c8eddd30c9571dcfc51c338b48d46c5bf",
+        "skin": "7d8dde4d7d158943bf15bd808d2883500a89e291d56f66082f65ecc2d974f5f1",
+        "wardrobe_appearance": "bf336b63b1815f9e78135ae51d52401ad67ccb9b0c405871c34ab8c9247e84f8",
+        "wardrobe_design": "679b7d89ebca01932a4779614b55e799eb3010813ab61d6a236bbe7d5ab45414"
+      },
+      "decision": "KEEP exact canonical Dad-V4",
+      "source_path": "assets/cast/Dad-V4.blend",
+      "git_blob_sha1": "3737b1435f9933fdea3172b2408c0df7d756aca0",
+      "verified_native_sha256": "62d363bd11a9ce364422d9e2ad0037ac485710b99201294994c72134c6aba557",
+      "note": "Genuine original family Dad approved asset; separate third-party Pal Hair rights unverified for commercial release."
+    },
+    "mom": {
+      "source_actor_id": "pale_longhair_mint_mom",
+      "family_role": "other",
+      "current_target_actor": "MOM_REAL",
+      "actual_current_six_identity": {
+        "face": "a97946ff40bb599cee57e724cf3c4de6cd05f1060e1b882547b496ae343468e5",
+        "hair": "ce0aa611e5331f680a1aaaf87b6fc702e39fc8ca3c4473762d64a1711edbbb89",
+        "rig": "c1b6c29906674e1e2a61532fb07ccc60cfe4d23cb9adbb39914ef8b8a753b949",
+        "skin": "dc021eace137fef8a2493ccaf20a3a5877516051ba605a40bab68fdc5caf9ed4",
+        "wardrobe_appearance": "1b42e204d807993e959cde760453448971e4e01fd900929ea7990e27a1bf4add",
+        "wardrobe_design": "a877eedc137bc2b7597c5fd80974e3811c8d02ca112058c7275b90fe7d8e87ff"
+      },
+      "decision": "KEEP exact canonical MOM_REAL",
+      "verified_actor_only_native_sha256": "37207253587f72417419da44ea1e97d3477a972172ef352f747fb5c4cde13a4a",
+      "source_path": "production-assets/source/slipper/shared_cast.py + opening_v1k.py; exact actor-only constructor + verified mint atlas/neutral Misc59",
+      "provenance": "A2 independently source actor-only canonical, no old full episode."
+    },
+    "dog": {
+      "source_actor_id": "family_dog",
+      "family_role": "other",
+      "current_target_actor": "DOG03",
+      "actual_current_six_identity": {
+        "face": "460542e7a21c708535617353e9e1420e1edcce5ef4b360d0885f730a90743796",
+        "hair": "256a062ac383a24abac880d9d15f8cbf1ea5a6f7ca245be09caf9603b2f5182a",
+        "rig": "44d0712ba660f3cca613456d2568633c2285d5832ea8d2e6b60b2f20b4fc71c2",
+        "skin": "9945192198a65b6d8fce8e692216045aa19294e55a6fa159c69c46e58a24855e",
+        "wardrobe_appearance": "6a9e60f5491af1b902b18cf5b747b84a7aa3fca015bc55257e07af9ad43513db",
+        "wardrobe_design": "64587a2b2a036de3ddc3da198c1cb64da962bbb17bb482b9b126bfcaf984f4a2"
+      },
+      "decision": "CENTRAL HOUSEHOLD PET: preserve and targeted correction current actual original role, no compatible existing rig verified",
+      "candidate_repo_path": "en04/assets/kenney.zip",
+      "candidate_git_blob_sha1": "f887069b4844df9c6e04dfec03ed1d76fde8888e",
+      "candidate_doc": "en04/README.md",
+      "candidate_doc_sha256": "c0effa1ffd1968b2c8498066c602c259e090ef42b44f3e3a3f9a30f667b58a3c",
+      "candidate_source_fit": "Kenney CC0 static dog model in house, explicitly static; project README waits for pet repo for motion. No actual suitable animated golden retriever donor in pinned catalogue, source dog head/tail/pose identity story requires more than static prop."
+    },
+    "cat": {
+      "source_actor_id": "brown_white_cat",
+      "family_role": "other",
+      "current_target_actor": "CAT03",
+      "actual_current_six_identity": {
+        "face": "c1713b0145e2c6f00cc6b01be88ea7b436cc055d2b5c5c25fe08444540d46331",
+        "hair": "3f663c615bde52628e4d497c89ac98fd99c11507ec7de991961c55f37262b60f",
+        "rig": "df6093f476358ecff06e34167ff7019d2ada24e5ee504ddea0fe63c3a7470220",
+        "skin": "640d2a6d357db06c67a2864744a9597fd3a893e9b8c83dba1e838d1e5e7ead30",
+        "wardrobe_appearance": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "wardrobe_design": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "decision": "CENTRAL HOUSEHOLD PET: current existing original donor only, targeted correction, no compatible repo cat animal",
+      "candidate_rejected": "TCH-CAT alias CatBlack (human pupil, cat accessory/hair), cannot stand in for actual animal. No true cat quadruped asset/rig proven in pinned catalogue or tree.",
+      "source_fit": "Source orange tabby white chest/front legs n162/F324, actual Cat role central BOG→DOG story. Donor-only f1, no S02."
+    },
+    "grandpa": {
+      "source_actor_id": "yellow_hat_grandpa",
+      "family_role": "other",
+      "current_target_actor": "GRANDPA03",
+      "actual_current_six_identity": {
+        "face": "c5af97a5827cb3b0c3fef3c1957e9e024808f20e2dce6b2911f211fdf46b80ba",
+        "hair": "6301b6a986496c4a20d6ff411136244f3afe3cd706e3caf5aab447aa3957ed5e",
+        "rig": "fddb240d6c96e55b01c13ab2c8f9dddb43397db3e6e7dde1f309dfb2c2f09a1d",
+        "skin": "d20ff6ade248279a6746577f15b1aea4c81bcd6928c809e60a7972abb56c677f",
+        "wardrobe_appearance": "e2b6a0bd3d028e0f82700bb366ba3c6f811dba4e3279bbca5011c77d137ff844",
+        "wardrobe_design": "dfc7fa9df4b91920716438d833867f5a3f1fcc74857987f2415762469158baf7"
+      },
+      "decision": "KEEP current authentic reused actor-only matching family grandfather, offstage, no new creation",
+      "actual_actor_only_parent_sha256": "e4fee0f57820ed91bebabb7d54ccd882f6b161902f6905d7c9da8e161615128f",
+      "actual_provenance": "FR01.Grandpa A1 prior exact matching actor-only, original A3 spectacles. Current exact genuine Misc face, no new scene.",
+      "candidate_repo_path": "scenes/cast0.blend",
+      "candidate_git_blob_sha1": "92be61f1107fd4db06b65c2e5073f67999b7cece",
+      "candidate_actor": "Grandpa",
+      "candidate_ctor_sha256": "e78470329cce8b2b99aa213b6205066245a7495e7c1ccbb93bbd8c3bcc2e999c",
+      "candidate_note": "Pinned stage contains hat yellow role, but legacy normal face/eye geometry is not compliant genuine Misc and visual source mismatch. Not downloaded or claimed exact actor-only native. No need replace current compatible family donor."
+    }
+  },
+  "status": "No substitution with unrelated candidate. R5 actual appearance rejected, retain current native and targeted improve only permitted household roles as root instructed. No GitHub writes, no local render, no S02."
+}
