@@ -1,0 +1,136 @@
+{
+  "episode": "ep11v4",
+  "renderer": "render11v4",
+  "mix": "mix11v4",
+  "checker": "check_ep11v4",
+  "routes": "check_routes11v4",
+  "contacts": [
+    0,
+    8,
+    17,
+    19,
+    20,
+    26,
+    31,
+    38,
+    39,
+    40,
+    43,
+    46,
+    49,
+    51,
+    52,
+    53,
+    54,
+    57,
+    64,
+    75,
+    90,
+    91,
+    92,
+    101,
+    110,
+    121,
+    132,
+    141,
+    142,
+    150,
+    161,
+    171,
+    181,
+    182,
+    191,
+    199,
+    200,
+    208,
+    216,
+    217,
+    227,
+    235,
+    245,
+    246,
+    258,
+    271,
+    284,
+    296
+  ],
+  "sets": {
+    "stage": [
+      "studio/library/jax20/AI1/cast/",
+      "studio/library/characters/"
+    ]
+  },
+  "scenes": {
+    "grin": {
+      "frames": [
+        0,
+        20
+      ],
+      "set": "stage"
+    },
+    "stare": {
+      "frames": [
+        20,
+        40
+      ],
+      "set": "stage"
+    },
+    "pivot": {
+      "frames": [
+        40,
+        54
+      ],
+      "set": "stage"
+    },
+    "portal": {
+      "frames": [
+        54,
+        92
+      ],
+      "set": "stage"
+    },
+    "salute": {
+      "frames": [
+        92,
+        142
+      ],
+      "set": "stage"
+    },
+    "smirk": {
+      "frames": [
+        142,
+        182
+      ],
+      "set": "stage"
+    },
+    "regalia": {
+      "frames": [
+        182,
+        200
+      ],
+      "set": "stage"
+    },
+    "guard": {
+      "frames": [
+        200,
+        217
+      ],
+      "set": "stage"
+    },
+    "aisle": {
+      "frames": [
+        217,
+        246
+      ],
+      "set": "stage"
+    },
+    "stars": {
+      "frames": [
+        246,
+        297
+      ],
+      "set": "stage"
+    }
+  },
+  "cast_profile": "jax20_ai1"
+}
