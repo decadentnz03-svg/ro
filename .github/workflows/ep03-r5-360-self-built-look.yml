@@ -1,8 +1,8 @@
-name: JFCH03 S01 three self-built character isolated design reviews only
+name: JFCH03 S01 three self-built character four-angle design reviews only
 on:
   push:
     branches: ["jax-family/de-ch-20270101/ep03"]
-    paths: [".github/workflows/ep03-r4-self-built-look.yml", "JFCH03/S01/**", "JFCH03/CAT03-donor-look/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+    paths: [".github/workflows/ep03-r5-360-self-built-look.yml", "JFCH03/S01/**", "JFCH03/CAT03-donor-look/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
 permissions:
   contents: write
   actions: read
@@ -112,7 +112,7 @@ jobs:
                   assert all(r['camera']==x['native_original_scene_camera'] for r in events)
           print(f"Actual verified {len(rows)} review PNGs. No scene/V1.1 lock.")
           PY
-      - name: Actual separate existing CAT03 donor-only admission and isolated design PNG
+      - name: Actual separate existing CAT03 donor-only admission and four-angle PNGs
         shell: bash
         run: |
           set -euo pipefail
@@ -127,14 +127,16 @@ jobs:
           import pathlib,os,json,hashlib
           from PIL import Image
           p=pathlib.Path(f"returned-evidence/{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}-character-review")
-          r=json.loads((p/'cat-donor-render-receipt.json').read_text());plan=json.loads(pathlib.Path(os.environ['CAT_DIR'],'cat-donor-look-plan.json').read_text());f=p/r['file']
-          assert r['status']=='ACTUAL_CAT03_DONOR_DESIGN_PNG_ONLY' and r['native_sha256']==plan['native_sha256'] and r['source_reference_output_ordinal']==162 and r['source_reference_source_ordinal']==324 and r['source_reference_pts']==82944 and r['actual_donor_native_frame1']==1 and r['run_id']==int(os.environ['GITHUB_RUN_ID'])
-          assert f.stat().st_size==r['bytes'] and hashlib.sha256(f.read_bytes()).hexdigest()==r['real_render_sha256']
-          with Image.open(f) as im: assert list(im.size)==r['size']==[540,960];im.verify()
-          ev=r['render_lifecycle_evidence'];cm=r['camera_evidence'];assert {x['phase'] for x in ev}=={'render_pre','render_post'}
-          assert all(x['same_expected_scene_camera_objects'] and x['selected_owner_objects_present'] and x['camera_count']==1 and x['marker_count']==0 and x['actual_native_frame1']==1 and x['scene']==cm['focus_scene'] and x['camera']==cm['camera_object'] and x['exact_appearance_state_equal_source'] and x['actual_appearance_state_sha256']==r['actual_appearance_state_sha256'] for x in ev)
-          assert cm['foreign_source_actor_objects']==0 and cm['actual_focus_pose_sha256_equal_source'] and cm['effective_source_owner_visibility_equal']
-          print('CAT03 actual isolated neutral donor PNG verified; explicitly not active S01 or S02.')
+          r=json.loads((p/'cat-donor-render-receipt.json').read_text());plan=json.loads(pathlib.Path(os.environ['CAT_DIR'],'cat-donor-look-plan.json').read_text())
+          assert r['status']=='ACTUAL_CAT03_DONOR_DESIGN_360_PNG_ONLY' and r['native_sha256']==plan['native_sha256'] and r['source_reference_output_ordinal']==162 and r['source_reference_source_ordinal']==324 and r['source_reference_pts']==82944 and r['actual_donor_native_frame1']==1 and r['run_id']==int(os.environ['GITHUB_RUN_ID'])
+          assert len(r['rows'])==4 and [x['row'] for x in r['rows']]==plan['angles']
+          for x in r['rows']:
+              f=p/x['file'];assert f.stat().st_size==x['bytes'] and hashlib.sha256(f.read_bytes()).hexdigest()==x['real_render_sha256']
+              with Image.open(f) as im: assert list(im.size)==x['size']==[540,960];im.verify()
+              ev=x['render_lifecycle_evidence'];cm=x['camera_evidence'];assert {z['phase'] for z in ev}=={'render_pre','render_post'}
+              assert all(z['same_expected_scene_camera_objects'] and z['selected_owner_objects_present'] and z['camera_count']==1 and z['marker_count']==0 and z['actual_native_frame1']==1 and z['scene']==cm['focus_scene'] and z['camera']==cm['camera_object'] and z['exact_appearance_state_equal_source'] and z['actual_appearance_state_sha256']==x['actual_appearance_state_sha256'] for z in ev)
+              assert cm['foreign_source_actor_objects']==0 and cm['actual_focus_pose_sha256_equal_source'] and cm['effective_source_owner_visibility_equal']
+          print('CAT03 four actual isolated neutral donor design PNGs; no S02, no source-pose claim.')
           PY
       - name: Return generated review proof only to exact dedicated branch (no artifacts)
         shell: bash
@@ -150,12 +152,13 @@ jobs:
           remote="$(git remote get-url origin)"
           case "$remote" in "https://github.com/$EXPECTED_REPO"|"https://github.com/$EXPECTED_REPO.git") ;; *) exit 2;; esac
           out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-character-review"
-          python - "$out" "$JOB_DIR" <<'PY'
+          python - "$out" "$JOB_DIR" "$CAT_DIR" <<'PY'
           import pathlib,json,sys
           out=pathlib.Path(sys.argv[1]);plan=json.loads(pathlib.Path(sys.argv[2],'character-review-plan.json').read_text())
           fixed={'provider-repository-readback.json','provider-current-job-readback.json','actual-runtime.json','actual-one-frame-stock.json','actual-one-frame-stock-receipt.json','character-review-admission.json','actual-blender-character.log','actual-character-review-render-receipt.json'}
           fixed|={'png/'+r['id']+'.png' for r in plan['portraits']+plan['positions']}
-          fixed|={'cat-actual-one-frame-stock.json','cat-actual-one-frame-stock-receipt.json','cat-donor-admission.json','cat-donor-render.log','cat-donor-render-receipt.json','png/CAT03-self-built-design.png'}
+          fixed|={'cat-actual-one-frame-stock.json','cat-actual-one-frame-stock-receipt.json','cat-donor-admission.json','cat-donor-render.log','cat-donor-render-receipt.json'}
+          cat=json.loads(pathlib.Path(sys.argv[3],'cat-donor-look-plan.json').read_text());fixed|={'png/'+r['id']+'.png' for r in cat['angles']}
           actual={p.relative_to(out).as_posix() for p in out.rglob('*') if p.is_file()}
           assert actual==fixed and all(not p.is_symlink() for p in out.rglob('*'))
           PY
@@ -164,7 +167,7 @@ jobs:
           while IFS= read -r file; do
             case "$file" in "$out/"*) ;; *) exit 2;; esac
           done < <(git diff --cached --name-only)
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S01 review-only three self-built character PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S01 review-only three self-built character 360 PNGs $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
           export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
           cat > "$GIT_ASKPASS" <<'ASKPASS'
           #!/bin/sh

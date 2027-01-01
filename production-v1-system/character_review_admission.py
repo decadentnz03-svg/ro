@@ -42,8 +42,14 @@ for a in active:
   assert all(new[k]!=old[k] for k in ('wardrobe_design','wardrobe_appearance')),f'new wardrobe design and appearance must both actually differ: {a}'
  else:raise ValueError('invalid stock wardrobe policy')
 # Kay explicitly requests only A3 self-built actor looks first; production active role and full7 donor checks above are unchanged. Exact two selected current source rows, no position/scene render.
-assert plan['review_scope']=='ep03_self_built_active_SISTER03_DOG03_only' and plan['positions']==[]
-assert {(x['actor'],x['output_ordinal'])for x in plan['portraits']}=={('SISTER03',100),('DOG03',52)} and len(plan['portraits'])==2 and len(set(x['id']for x in plan['portraits']))==2
+assert plan['review_scope']=='ep03_self_built_active_SISTER03_DOG03_four_angles' and plan['positions']==[]
+expected_angles={'front':0,'left':-90,'back':180,'right':90};assert {(x['actor'],x['output_ordinal'],x['angle'],x['yaw_deg'])for x in plan['portraits']}=={(actor,n,k,v)for actor,n in [('SISTER03',100),('DOG03',52)]for k,v in expected_angles.items()} and len(plan['portraits'])==8 and len(set(x['id']for x in plan['portraits']))==8
+ref_expected={('SISTER03','front'):100,('SISTER03','left'):973,('SISTER03','back'):958,('SISTER03','right'):660,('DOG03','front'):52,('DOG03','left'):340,('DOG03','back'):310,('DOG03','right'):322}
+for row in plan['portraits']:
+ assert row['id']==row['actor']+'-R5-'+row['angle'] and row['comparison_ref_n']==ref_expected[(row['actor'],row['angle'])]
+ ri=clock['output_to_source_ordinal'][row['comparison_ref_n']];assert row['comparison_ref_F']==ri and row['comparison_ref_pts']==clock['source_pts'][ri] and row['comparison_ref_time_base']==clock['time_base']
+ rb=next(x for x in c['beats'] if x['source_ordinals'][0]<=ri<=x['source_ordinals'][1]);assert row['role'] in rb['roles']
+ assert row['comparison_scope']==('same_source_ordinal_character_focus' if row['angle']=='front' else 'later_original_design_reference_not_same_pose') and (row['angle']!='back' or row['source_rear_status']==('visible_later_source' if row['actor']=='SISTER03' else 'oblique_partial_only_no_direct_source_rear'))
 lineage=read('self-built-role-provenance.json');assert 'self-built-role-provenance.json' in deps and plan['self_built_role_provenance_sha256']==sha(P/'self-built-role-provenance.json')
 assert {(x['actor'],x['source_role'],x['actual_source_n'])for x in lineage['self_built_active']}=={('SISTER03','sister',100),('DOG03','dog',52)} and len(lineage['self_built_active'])==2
 for row in plan['portraits']+plan['positions']:

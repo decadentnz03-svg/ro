@@ -28,12 +28,20 @@ def appearance_state(names,d):
     for node in sorted(m.node_tree.nodes,key=lambda x:x.name):
      if node.type=='TEX_IMAGE' and node.image:
       im=node.image;assert im.packed_file is not None,'Unpacked face/material image in isolated review';tt.append(['image',node.name,im.name,hashlib.sha256(im.packed_file.data).hexdigest()])
+     if node.type=='VERTEX_COLOR':
+      name=node.layer_name;assert name and e.data.color_attributes.get(name) is not None,'Actual color node points at missing evaluated mesh attribute';tt.append(['vertex_color_layer',node.name,name])
+     if node.type=='ATTRIBUTE':
+      name=node.attribute_name;assert name;tt.append(['shader_attribute_name',node.name,name, bool(e.data.attributes.get(name))])
      if 'selector' in node.name.lower() and len(node.inputs) and hasattr(node.inputs[0],'default_value'):
       v=node.inputs[0].default_value;tt.append(['selector',node.name,round(float(v),8) if isinstance(v,(int,float)) else tuple(round(float(z),8)for z in v),bool(node.inputs[0].is_linked)])
     links=[(l.from_node.name,l.from_socket.name,l.to_node.name,l.to_socket.name)for l in m.node_tree.links]
    else:links=[]
    mats.append([m.name,list(m.diffuse_color),tt,links])
-  rows.append([n,bool(e.hide_render),[round(float(x),8)for x in e.color],mats])
+  attrs=[]
+  for attr in sorted(e.data.color_attributes,key=lambda a:a.name):
+   vals=[tuple(round(float(c),8)for c in item.color)for item in attr.data]
+   attrs.append([attr.name,attr.domain,attr.data_type,len(vals),hashlib.sha256(json.dumps(vals,separators=(',',':')).encode()).hexdigest()])
+  rows.append([n,bool(e.hide_render),[round(float(x),8)for x in e.color],mats,attrs])
  return hashlib.sha256(json.dumps(rows,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
 def activate(scene,f):
  bpy.context.window.scene=scene

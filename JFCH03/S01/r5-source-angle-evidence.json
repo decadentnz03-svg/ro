@@ -1,0 +1,143 @@
+{
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "current_native_sha256": "c565147de5216e2dc7b07ad929458e7befc6480cbb73e4b85b9bad0d2b219e70",
+  "current_donor_snapshot_sha256": "2c49861093600e0a16e3f9995decd8b5532190e8ca8c5122adb7cb79dd15d1b7",
+  "actual_prior_visual_reject_run": 53132568586,
+  "actual_prior_boards_hashes": {
+    "SISTER03": "ca389fbfa6e183813ce701fa18890337fe458a811db61483803c2a16d66ca091",
+    "DOG03": "9505cef322fa0e4bb07818dccaef58c84809d71e3eaa9363c157f581b4ed2295",
+    "CAT03": "860ec0ea2b5b0a99b9ff2143991f8db41c790cc2def5196e49c074b0bf05703c"
+  },
+  "appearance_changes": {
+    "SISTER03": "R4 crown aft is rounded cap; all swept fringe ends y<=.206 in actor-local world, crown base radius .49 upper head only. Rear source F1900/1916 shows layered full white shag to neck, exact source back plain black, rear white trousers; front source F200 shows two butterfly shirt marks and distinct panda slipper ears/eyes/nose, not generic dots.",
+    "DOG03": "R4 native Dog red collar bbox x=[-.285,.285], y=[-.555,-.405], z=[1.475,1.645] actor-local; one front block not a complete collar. Source F620/644 actual broad red ring around neck, yellow bone tag, angular golden shoulder/neck fur; F680/710 top/side. R4 native tag ellipse, tail one straight bent bar, body smooth. Full tail rear direct not clearly visible.",
+    "CAT03": "R4 49-part genuine CAT03 existing donor, orange side/top stripes geometry and white chest/front legs. Source F324 actual tail curves low to side (R4 native 7-segment tail rises to z2.085); source tabby uneven dense organic stripes, long limbs, whisker/nose & almond yellow-green eyes. Direct straight rear/soles not shown in viewed source; F324/364/526 side/front and F620/640 elevated view."
+  },
+  "source_frame_evidence": {
+    "SISTER03": [
+      {
+        "n": 100,
+        "F": 200,
+        "pts": 51200,
+        "time_base": "1/15360",
+        "sha256": "13d6170d0a950e01669a340a7be587beec24c607b4c01d7fb4a7bad79094530c"
+      },
+      {
+        "n": 660,
+        "F": 1320,
+        "pts": 337920,
+        "time_base": "1/15360",
+        "sha256": "98e9209e2c96ce9813f5ae2b013ec71f1d1e652a0b9a842dc494bc871556e79e"
+      },
+      {
+        "n": 950,
+        "F": 1900,
+        "pts": 486400,
+        "time_base": "1/15360",
+        "sha256": "091994b5c603036c4f86b89388f59033a4f7f93cf0185b826453b5e660a6c221"
+      },
+      {
+        "n": 958,
+        "F": 1916,
+        "pts": 490496,
+        "time_base": "1/15360",
+        "sha256": "aeaa6188fceb9eef011c676b5058838f5a8436af68a9a672d15dfe7dd5001539"
+      },
+      {
+        "n": 973,
+        "F": 1946,
+        "pts": 498176,
+        "time_base": "1/15360",
+        "sha256": "875a53b83b7efd4e761069242421f413725753d426b9e332d2b4e43c6d386c53"
+      },
+      {
+        "n": 1030,
+        "F": 2060,
+        "pts": 527360,
+        "time_base": "1/15360",
+        "sha256": "ecb6d8d2df80eb1035ef40f7f68c167387da4426fbfad75b54df8e3df5dc9fe7"
+      }
+    ],
+    "DOG03": [
+      {
+        "n": 52,
+        "F": 104,
+        "pts": 26624,
+        "time_base": "1/15360",
+        "sha256": "a10a471b1014c21aa2de89127a722ce16bfcaacfc4efb5bb6a86a23600e0c395"
+      },
+      {
+        "n": 310,
+        "F": 620,
+        "pts": 158720,
+        "time_base": "1/15360",
+        "sha256": "8068d934cdc56ea6b9b5d86e9c394bad68e8a5d26226329ddb66e69659a02d22"
+      },
+      {
+        "n": 322,
+        "F": 644,
+        "pts": 164864,
+        "time_base": "1/15360",
+        "sha256": "63b1d48857f1909b81114455ec6451db7c960f7b4444250b9ad452dec6ec0851"
+      },
+      {
+        "n": 340,
+        "F": 680,
+        "pts": 174080,
+        "time_base": "1/15360",
+        "sha256": "bb9c5268f1f57d45d09e7bc6d8e7bb58a06e337bd5b961e5a9860f8fd4738ebc"
+      },
+      {
+        "n": 355,
+        "F": 710,
+        "pts": 181760,
+        "time_base": "1/15360",
+        "sha256": "4bfeb9edc92a61e9e5817580cc85418eeccdc7c115d2d83124df05c9c69e1e1e"
+      }
+    ],
+    "CAT03": [
+      {
+        "n": 162,
+        "F": 324,
+        "pts": 82944,
+        "time_base": "1/15360",
+        "sha256": "f2261d7cb5ab8ed300cff74d71e9923fe178d0719eae4b2dec3b1c2376b2d48b"
+      },
+      {
+        "n": 182,
+        "F": 364,
+        "pts": 93184,
+        "time_base": "1/15360",
+        "sha256": "9dc26a6ce088b421c978acbbc008b5f14a94116817ef598abb1fabc16778f004"
+      },
+      {
+        "n": 263,
+        "F": 526,
+        "pts": 134656,
+        "time_base": "1/15360",
+        "sha256": "09772344ba4f8f6950742abb3fdd65009fa0b011b77cbdc5db68b675621236ed"
+      },
+      {
+        "n": 310,
+        "F": 620,
+        "pts": 158720,
+        "time_base": "1/15360",
+        "sha256": "8068d934cdc56ea6b9b5d86e9c394bad68e8a5d26226329ddb66e69659a02d22"
+      },
+      {
+        "n": 320,
+        "F": 640,
+        "pts": 163840,
+        "time_base": "1/15360",
+        "sha256": "2e7bf23ae533daaf94e9463c0fc03aa13bf82ed2c7b97cf76bb9356dd1d1f08d"
+      }
+    ]
+  },
+  "source_rear_limits": {
+    "SISTER03": "Actual F1900/1916 rear hug: full platinum hair, plain black shirt rear and white trousers. Source pose differs from n100 actual focus. Source sole unseen.",
+    "DOG03": "Actual F620/644 oblique rear/side shows full neck band and shaggy head/neck; F680/710 elevated side. Direct straight rear & sole not visible. Coherent original 360 design, not source rear proof.",
+    "CAT03": "F324/364/526 front+3/4, F620/640 elevated; straight rear/opposite flank/sole not shown. Actual donor neutral f1, no S02 source motion claim."
+  },
+  "current_source_native_pose_scope": "No story/camera/root timing/prop/environment/effects changed; source sister n82..114 arm pose updated with exact noncanonical fixed shoulder+mesh sleeve attachment only, other source poses remain with seam closed; existing Dog acting transforms unchanged; Cat solely donor."
+}
