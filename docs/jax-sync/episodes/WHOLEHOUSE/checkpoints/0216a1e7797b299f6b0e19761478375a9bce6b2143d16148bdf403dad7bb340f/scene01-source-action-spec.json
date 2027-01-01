@@ -1,0 +1,635 @@
+{
+  "episode": "WHOLEHOUSE",
+  "scene_id": "WHOLEHOUSE-SCENE01",
+  "source_range": [
+    0,
+    368
+  ],
+  "source_context": [
+    0,
+    373
+  ],
+  "source_scene_intent": "Family moving; Mom loves house; Dad lifts entire house, inside kids and cooking Mom, highway payoff.",
+  "internal_angles": [
+    {
+      "id": "WHOLEHOUSE-S001",
+      "first": 0,
+      "last": 65
+    },
+    {
+      "id": "WHOLEHOUSE-S002",
+      "first": 66,
+      "last": 134
+    },
+    {
+      "id": "WHOLEHOUSE-S003",
+      "first": 135,
+      "last": 185
+    },
+    {
+      "id": "WHOLEHOUSE-S004",
+      "first": 186,
+      "last": 231
+    },
+    {
+      "id": "WHOLEHOUSE-S005",
+      "first": 232,
+      "last": 279
+    },
+    {
+      "id": "WHOLEHOUSE-S006",
+      "first": 280,
+      "last": 332
+    },
+    {
+      "id": "WHOLEHOUSE-S007",
+      "first": 333,
+      "last": 368
+    }
+  ],
+  "action_phases": [
+    {
+      "id": "W-SC01-MOVE-APPROACH",
+      "first": 0,
+      "last": 19,
+      "key_ordinals": [
+        0,
+        5,
+        10,
+        16,
+        19
+      ],
+      "actor_ids": [
+        "W-DAD",
+        "W-JAX",
+        "W-EDGE_MOVER"
+      ],
+      "cause_and_effect": "Moving family, Dad oversized cartons and child box. Source Dad one grounded support as other shoe advances.",
+      "actor_and_prop": "Dad stack/Jax carton/edge crop.",
+      "hand_owner_before_contact_transfer_release_after": "Dad BOTH original native hands support lowest real carton; 3 upper source-intentional floating gaps. Child Jax both native arms support own carton. No source-visible transfer/release, crop-only edge actor.",
+      "hand_prop_relative_motion_and_deformation": "Actual palm/carton relation retained, upper carton positive gaps deliberate source gag; no deform. Child own carton chest-relative.",
+      "native_attachment_and_distal_endpoint": "Use actual existing Dad Left/Right Hand and R6 native arm geometry distal endpoints; no additional controls, no fake face.",
+      "root_vs_ground_background_camera": "Source actual static ground-landmark camera homography separates camera motion from world actor travel; source true stride with evaluated mesh sole actual ground raycasts, stable plantar world XY not bbox min Z; preserve physically smooth root. Child no image clamp or body-only slide.",
+      "left_foot_plant_lift_land_gap_slip": "Native left source-facing swing/advance or support from actual visible sole phase, ground tested; child source early separated feet then some obscured.",
+      "right_foot_plant_lift_land_gap_slip": "Native right complementary plant/lift; true stable sole world support, no forced root movement.",
+      "visibility_or_source_exception": "Native anatomical sides determined from actual source-facing native pose; observed SOURCE SCREEN sides not guessed anatomical identities. Source child early two soles, mid merged/cropped, late separable; no invented hidden limb details. Edge only source cropped actor/prop."
+    },
+    {
+      "id": "W-SC01-MOVE-LAND",
+      "first": 20,
+      "last": 32,
+      "key_ordinals": [
+        20,
+        25,
+        30,
+        32
+      ],
+      "actor_ids": [
+        "W-DAD",
+        "W-JAX",
+        "W-EDGE_MOVER"
+      ],
+      "cause_and_effect": "Source foot closes/lands around f20–25; body advances with actual support. Avoid old R4G slide/ground penetration.",
+      "actor_and_prop": "Same boxes and native cast.",
+      "hand_owner_before_contact_transfer_release_after": "Dad BOTH original native hands support lowest real carton; 3 upper source-intentional floating gaps. Child Jax both native arms support own carton. No source-visible transfer/release, crop-only edge actor.",
+      "hand_prop_relative_motion_and_deformation": "Actual palm/carton relation retained, upper carton positive gaps deliberate source gag; no deform. Child own carton chest-relative.",
+      "native_attachment_and_distal_endpoint": "Use actual existing Dad Left/Right Hand and R6 native arm geometry distal endpoints; no additional controls, no fake face.",
+      "root_vs_ground_background_camera": "Source actual static ground-landmark camera homography separates camera motion from world actor travel; source true stride with evaluated mesh sole actual ground raycasts, stable plantar world XY not bbox min Z; preserve physically smooth root. Child no image clamp or body-only slide.",
+      "left_foot_plant_lift_land_gap_slip": "Visible source first step lands; native actual sole persistent world anchor transitioning, not bbox.",
+      "right_foot_plant_lift_land_gap_slip": "Complementary source stance→swing as visible, child actual path support.",
+      "visibility_or_source_exception": "Native anatomical sides determined from actual source-facing native pose; observed SOURCE SCREEN sides not guessed anatomical identities. Source child early two soles, mid merged/cropped, late separable; no invented hidden limb details. Edge only source cropped actor/prop."
+    },
+    {
+      "id": "W-SC01-MOVE-WEIGHT",
+      "first": 33,
+      "last": 50,
+      "key_ordinals": [
+        33,
+        37,
+        40,
+        45,
+        46,
+        48,
+        50
+      ],
+      "actor_ids": [
+        "W-DAD",
+        "W-JAX",
+        "W-EDGE_MOVER"
+      ],
+      "cause_and_effect": "Source weight transfer; Dad visibly lifted rear shoe strongest around f46. Other foot physically planted.",
+      "actor_and_prop": "Same held cartons and child stride.",
+      "hand_owner_before_contact_transfer_release_after": "Dad BOTH original native hands support lowest real carton; 3 upper source-intentional floating gaps. Child Jax both native arms support own carton. No source-visible transfer/release, crop-only edge actor.",
+      "hand_prop_relative_motion_and_deformation": "Actual palm/carton relation retained, upper carton positive gaps deliberate source gag; no deform. Child own carton chest-relative.",
+      "native_attachment_and_distal_endpoint": "Use actual existing Dad Left/Right Hand and R6 native arm geometry distal endpoints; no additional controls, no fake face.",
+      "root_vs_ground_background_camera": "Source actual static ground-landmark camera homography separates camera motion from world actor travel; source true stride with evaluated mesh sole actual ground raycasts, stable plantar world XY not bbox min Z; preserve physically smooth root. Child no image clamp or body-only slide.",
+      "left_foot_plant_lift_land_gap_slip": "Support actual planted sole fixed source-supported world XY; source visible shoe geometry.",
+      "right_foot_plant_lift_land_gap_slip": "Complementary lifted source shoe around f46, then native real swing landing; no both feet floating.",
+      "visibility_or_source_exception": "Native anatomical sides determined from actual source-facing native pose; observed SOURCE SCREEN sides not guessed anatomical identities. Source child early two soles, mid merged/cropped, late separable; no invented hidden limb details. Edge only source cropped actor/prop."
+    },
+    {
+      "id": "W-SC01-MOVE-SETTLE",
+      "first": 51,
+      "last": 65,
+      "key_ordinals": [
+        51,
+        55,
+        60,
+        65
+      ],
+      "actor_ids": [
+        "W-DAD",
+        "W-JAX",
+        "W-EDGE_MOVER"
+      ],
+      "cause_and_effect": "Source late advancing/settling by f65; no repetitive continuous walking sine. Jax advances physically along path then source crop.",
+      "actor_and_prop": "Same moving day props.",
+      "hand_owner_before_contact_transfer_release_after": "Dad BOTH original native hands support lowest real carton; 3 upper source-intentional floating gaps. Child Jax both native arms support own carton. No source-visible transfer/release, crop-only edge actor.",
+      "hand_prop_relative_motion_and_deformation": "Actual palm/carton relation retained, upper carton positive gaps deliberate source gag; no deform. Child own carton chest-relative.",
+      "native_attachment_and_distal_endpoint": "Use actual existing Dad Left/Right Hand and R6 native arm geometry distal endpoints; no additional controls, no fake face.",
+      "root_vs_ground_background_camera": "Source actual static ground-landmark camera homography separates camera motion from world actor travel; source true stride with evaluated mesh sole actual ground raycasts, stable plantar world XY not bbox min Z; preserve physically smooth root. Child no image clamp or body-only slide.",
+      "left_foot_plant_lift_land_gap_slip": "Native visible support through settle; true evaluated ground contact, not image fit.",
+      "right_foot_plant_lift_land_gap_slip": "Source late swing/land, native limb only; source child cropped shoe explicitly unavailable if hidden.",
+      "visibility_or_source_exception": "Native anatomical sides determined from actual source-facing native pose; observed SOURCE SCREEN sides not guessed anatomical identities. Source child early two soles, mid merged/cropped, late separable; no invented hidden limb details. Edge only source cropped actor/prop."
+    },
+    {
+      "id": "W-SC01-LOVE-REVEAL",
+      "first": 66,
+      "last": 78,
+      "key_ordinals": [
+        66,
+        70,
+        71,
+        78
+      ],
+      "actor_ids": [
+        "W-MOM"
+      ],
+      "cause_and_effect": "Mom loves home reveal provides cause for Dad carrying entire house; TOWN→BUT.",
+      "actor_and_prop": "Mom and same house round warm window, navy door, post, hearts.",
+      "hand_owner_before_contact_transfer_release_after": "Native Mom empty hands asymmetrically spread fixed pose; independent pink hearts source above head. No hand prop transfer.",
+      "hand_prop_relative_motion_and_deformation": "Fixed source arms; separate pink hearts move independently.",
+      "native_attachment_and_distal_endpoint": "Original approved Mom six native R6 pivots; exact existing Misc59. Hearts separate actual source VFX positions, no facial overlay.",
+      "root_vs_ground_background_camera": "Mom stationary relative same door/post/house/path, source camera slow modest push and actual static porch landmarks.",
+      "left_foot_plant_lift_land_gap_slip": "Native left sole actual planted physical ground if source visible; source crop explicit when hidden.",
+      "right_foot_plant_lift_land_gap_slip": "Native right actual same standing support, no source walk or body slide.",
+      "visibility_or_source_exception": "Source fixed Mom smile and actual source VFX; no waving/new expression."
+    },
+    {
+      "id": "W-SC01-LOVE-HOLD",
+      "first": 79,
+      "last": 110,
+      "key_ordinals": [
+        79,
+        84,
+        94,
+        100,
+        109,
+        110
+      ],
+      "actor_ids": [
+        "W-MOM"
+      ],
+      "cause_and_effect": "Closed-eye smile, source hearts circulate left/up/right; MOM LOVES OUR.",
+      "actor_and_prop": "Same home and native Mom.",
+      "hand_owner_before_contact_transfer_release_after": "Native Mom empty hands asymmetrically spread fixed pose; independent pink hearts source above head. No hand prop transfer.",
+      "hand_prop_relative_motion_and_deformation": "Hearts independent source movement; body fixed.",
+      "native_attachment_and_distal_endpoint": "Original approved Mom six native R6 pivots; exact existing Misc59. Hearts separate actual source VFX positions, no facial overlay.",
+      "root_vs_ground_background_camera": "Mom stationary relative same door/post/house/path, source camera slow modest push and actual static porch landmarks.",
+      "left_foot_plant_lift_land_gap_slip": "Native left sole actual planted physical ground if source visible; source crop explicit when hidden.",
+      "right_foot_plant_lift_land_gap_slip": "Native right actual same standing support, no source walk or body slide.",
+      "visibility_or_source_exception": "Source original exact Misc59, no invented face geometry."
+    },
+    {
+      "id": "W-SC01-LOVE-MOTIVE",
+      "first": 111,
+      "last": 134,
+      "key_ordinals": [
+        111,
+        118,
+        119,
+        126,
+        134
+      ],
+      "actor_ids": [
+        "W-MOM"
+      ],
+      "cause_and_effect": "HOUSE caption; source same planted body/heart love motive; cut to Dad.",
+      "actor_and_prop": "Same home and Mom.",
+      "hand_owner_before_contact_transfer_release_after": "Native Mom empty hands asymmetrically spread fixed pose; independent pink hearts source above head. No hand prop transfer.",
+      "hand_prop_relative_motion_and_deformation": "Source hearts return across head; no body slide.",
+      "native_attachment_and_distal_endpoint": "Original approved Mom six native R6 pivots; exact existing Misc59. Hearts separate actual source VFX positions, no facial overlay.",
+      "root_vs_ground_background_camera": "Mom stationary relative same door/post/house/path, source camera slow modest push and actual static porch landmarks.",
+      "left_foot_plant_lift_land_gap_slip": "Native left sole actual planted physical ground if source visible; source crop explicit when hidden.",
+      "right_foot_plant_lift_land_gap_slip": "Native right actual same standing support, no source walk or body slide.",
+      "visibility_or_source_exception": "Unseen transition to Dad source cut, no invented action."
+    },
+    {
+      "id": "W-SC01-HOUSE-BRACE",
+      "first": 135,
+      "last": 153,
+      "key_ordinals": [
+        135,
+        141,
+        148,
+        152,
+        153
+      ],
+      "actor_ids": [
+        "W-DAD"
+      ],
+      "cause_and_effect": "Source house initially grounded; Dad raises/spreads arms and braces. Moving cartons already on grass right (unseen set-down).",
+      "actor_and_prop": "Same physical W-HERO rigid house root and native original gray Dad; source cartons on ground right from unseen cut.",
+      "hand_owner_before_contact_transfer_release_after": "Before no carried house; both hands brace toward known source façade/underside, no invented carton set-down.",
+      "hand_prop_relative_motion_and_deformation": "House grounded until source real lift, no premature float.",
+      "native_attachment_and_distal_endpoint": "Original native Dad nine named bones and palms, physical foundation support after source lift; home interior and contents parent to same rigid root, not duplicate carried façade.",
+      "root_vs_ground_background_camera": "World root source-compatible true stance/walk, separate camera/road landmark, actual evaluated sole contact and directional shadows.",
+      "left_foot_plant_lift_land_gap_slip": "Actual native left physical sole support, source visibility exceptions.",
+      "right_foot_plant_lift_land_gap_slip": "Actual right physical support, no premature artificial step.",
+      "visibility_or_source_exception": "Source hand faces/ground exact hidden source detail explicit. Original gray Dad exception and existing Misc116 closest source effort."
+    },
+    {
+      "id": "W-SC01-HOUSE-LIFT",
+      "first": 154,
+      "last": 165,
+      "key_ordinals": [
+        154,
+        155,
+        156,
+        157,
+        160,
+        163,
+        165
+      ],
+      "actor_ids": [
+        "W-DAD"
+      ],
+      "cause_and_effect": "Source initial lift f154–155, f156 clear underside/source small dust, rise rigid until f165.",
+      "actor_and_prop": "Same physical W-HERO rigid house root and native original gray Dad; source cartons on ground right from unseen cut.",
+      "hand_owner_before_contact_transfer_release_after": "Dad BOTH native palm endpoints source brace→actual underside contact; no transfer/release.",
+      "hand_prop_relative_motion_and_deformation": "Rigid house rises with source timing, source palms support fully raised state; no architecture penetration or actual detached house carry.",
+      "native_attachment_and_distal_endpoint": "Original native Dad nine named bones and palms, physical foundation support after source lift; home interior and contents parent to same rigid root, not duplicate carried façade.",
+      "root_vs_ground_background_camera": "World root source-compatible true stance/walk, separate camera/road landmark, actual evaluated sole contact and directional shadows.",
+      "left_foot_plant_lift_land_gap_slip": "Native actual grounded support during lift, not both feet hovering.",
+      "right_foot_plant_lift_land_gap_slip": "Native complementary weight support/step only source-visible.",
+      "visibility_or_source_exception": "Source exact initial contact occluded partly; no invented coordinates, actual rigid source supports verify native."
+    },
+    {
+      "id": "W-SC01-HOUSE-HOLD",
+      "first": 166,
+      "last": 185,
+      "key_ordinals": [
+        166,
+        172,
+        180,
+        184,
+        185
+      ],
+      "actor_ids": [
+        "W-DAD"
+      ],
+      "cause_and_effect": "House fully raised and source Dad begins actual carry steps late.",
+      "actor_and_prop": "Same physical W-HERO rigid house root and native original gray Dad; source cartons on ground right from unseen cut.",
+      "hand_owner_before_contact_transfer_release_after": "Both palms actual underside support.",
+      "hand_prop_relative_motion_and_deformation": "Same rigid house native world pose follows hands, no release.",
+      "native_attachment_and_distal_endpoint": "Original native Dad nine named bones and palms, physical foundation support after source lift; home interior and contents parent to same rigid root, not duplicate carried façade.",
+      "root_vs_ground_background_camera": "World root source-compatible true stance/walk, separate camera/road landmark, actual evaluated sole contact and directional shadows.",
+      "left_foot_plant_lift_land_gap_slip": "Real source-visible stance/lift native left actual evaluated sole.",
+      "right_foot_plant_lift_land_gap_slip": "Real source complementary foot and ground support.",
+      "visibility_or_source_exception": "Source underside/feet some occlusion; exact hidden location N/A but real native support required."
+    },
+    {
+      "id": "W-SC01-CARRY-YARD",
+      "first": 186,
+      "last": 209,
+      "key_ordinals": [
+        186,
+        191,
+        199,
+        205,
+        208,
+        209
+      ],
+      "actor_ids": [
+        "W-DAD"
+      ],
+      "cause_and_effect": "Source corner camera cut same overhead house carry toward road; source walking not new lift.",
+      "actor_and_prop": "Same physical W-HERO rigid house root and native original gray Dad; source cartons on ground right from unseen cut.",
+      "hand_owner_before_contact_transfer_release_after": "Both native palms continue same house support.",
+      "hand_prop_relative_motion_and_deformation": "Rigid house follows supported native body stride; no independent drift.",
+      "native_attachment_and_distal_endpoint": "Original native Dad nine named bones and palms, physical foundation support after source lift; home interior and contents parent to same rigid root, not duplicate carried façade.",
+      "root_vs_ground_background_camera": "World root source-compatible true stance/walk, separate camera/road landmark, actual evaluated sole contact and directional shadows.",
+      "left_foot_plant_lift_land_gap_slip": "Source visible stride/stance actual left, ground support and persistent anchor.",
+      "right_foot_plant_lift_land_gap_slip": "Complementary real right native sole, occluded if source not visible.",
+      "visibility_or_source_exception": "Palms partly hidden under foundation, exact source details unavailable."
+    },
+    {
+      "id": "W-SC01-CARRY-ROAD",
+      "first": 210,
+      "last": 231,
+      "key_ordinals": [
+        210,
+        213,
+        219,
+        225,
+        228,
+        231
+      ],
+      "actor_ids": [
+        "W-DAD"
+      ],
+      "cause_and_effect": "Carry across lawn/curb to road, WITH US caption before source interior cut.",
+      "actor_and_prop": "Same physical W-HERO rigid house root and native original gray Dad; source cartons on ground right from unseen cut.",
+      "hand_owner_before_contact_transfer_release_after": "Same palms carry, no release on cut.",
+      "hand_prop_relative_motion_and_deformation": "Rigid house and interior contents continue together.",
+      "native_attachment_and_distal_endpoint": "Original native Dad nine named bones and palms, physical foundation support after source lift; home interior and contents parent to same rigid root, not duplicate carried façade.",
+      "root_vs_ground_background_camera": "World root source-compatible true stance/walk, separate camera/road landmark, actual evaluated sole contact and directional shadows.",
+      "left_foot_plant_lift_land_gap_slip": "Source actual native visible step; real curb/road contact, not body slide.",
+      "right_foot_plant_lift_land_gap_slip": "Complementary foot source native true stance/step.",
+      "visibility_or_source_exception": "Source partly obscured hands and feet, no hidden action guesses."
+    },
+    {
+      "id": "W-SC01-INSIDE-SEATED",
+      "first": 232,
+      "last": 252,
+      "key_ordinals": [
+        232,
+        240,
+        248,
+        252
+      ],
+      "actor_ids": [
+        "W-JAX",
+        "W-BROTHER"
+      ],
+      "cause_and_effect": "Interior reveal children still sitting in same carried house; ordinary deadpan source gag.",
+      "actor_and_prop": "Same house interior blue couch, wood floor/table, rug.",
+      "hand_owner_before_contact_transfer_release_after": "Hands relaxed source-visible, no prop transfer.",
+      "hand_prop_relative_motion_and_deformation": "Actual torso/hip-to-seat support, no body slide.",
+      "native_attachment_and_distal_endpoint": "Native Jax and Brother exactly approved original six-pivot R6, source existing Misc32. Stationary roots physically supported by same home sofa/floor and room local transform.",
+      "root_vs_ground_background_camera": "Physical source seated actors remain still in house-local space; source camera local slight movement produces background parallax not root drift.",
+      "left_foot_plant_lift_land_gap_slip": "Native seated left foot source pose, actual seated support; source lower limbs partly hidden.",
+      "right_foot_plant_lift_land_gap_slip": "Native seated right foot source pose and visibility; no fake standing/walking.",
+      "visibility_or_source_exception": "Source face existing Misc32, source hidden feet explicitly N/A."
+    },
+    {
+      "id": "W-SC01-INSIDE-GLANCE",
+      "first": 253,
+      "last": 279,
+      "key_ordinals": [
+        253,
+        256,
+        263,
+        272,
+        279
+      ],
+      "actor_ids": [
+        "W-JAX",
+        "W-BROTHER"
+      ],
+      "cause_and_effect": "Native Jax source head turns toward front around f253 and holds, Brother partly looks toward Jax, same room.",
+      "actor_and_prop": "Same sofa/furniture and actual source cast.",
+      "hand_owner_before_contact_transfer_release_after": "Hands remain source seated relaxed no transfer.",
+      "hand_prop_relative_motion_and_deformation": "Existing native Head pivot source gaze change; no torso/root slide.",
+      "native_attachment_and_distal_endpoint": "Native Jax and Brother exactly approved original six-pivot R6, source existing Misc32. Stationary roots physically supported by same home sofa/floor and room local transform.",
+      "root_vs_ground_background_camera": "Physical source seated actors remain still in house-local space; source camera local slight movement produces background parallax not root drift.",
+      "left_foot_plant_lift_land_gap_slip": "Seated support and visible source left foot only.",
+      "right_foot_plant_lift_land_gap_slip": "Seated complementary fixed source foot/occlusion.",
+      "visibility_or_source_exception": "Source foot/hand details crop or couch, do not extrapolate."
+    },
+    {
+      "id": "W-SC01-COOK-REVEAL",
+      "first": 280,
+      "last": 285,
+      "key_ordinals": [
+        280,
+        284,
+        285
+      ],
+      "actor_ids": [
+        "W-MOM"
+      ],
+      "cause_and_effect": "Source Mom still cooking in mobile home, inside caption crosses cut.",
+      "actor_and_prop": "Same portable native house kitchen, Mom originally approved native R6, exact Misc115; licensed actual CC0 pan and actual white/yellow fried egg source shapes; red stove heat zone separate.",
+      "hand_owner_before_contact_transfer_release_after": "Native source-visible holding arm/actual pan handle, no transfer.",
+      "hand_prop_relative_motion_and_deformation": "Source pan/cooktop red heating zone separate; own physical support, not arbitrary moving prop.",
+      "native_attachment_and_distal_endpoint": "Existing native arm distal to actual pan handle, same source root, no extra controls.",
+      "root_vs_ground_background_camera": "Mom rooted physically relative kitchen floor/actual counter, source local camera small approach/angle change, same house motion outside.",
+      "left_foot_plant_lift_land_gap_slip": "Native Mom left floor support remains; source feet under island hidden explicit N/A.",
+      "right_foot_plant_lift_land_gap_slip": "Native Mom right same actual floor support; source occluded, no invented step.",
+      "visibility_or_source_exception": "Source lower limbs behind island; actual source closed eyes effort Misc115."
+    },
+    {
+      "id": "W-SC01-COOK-TILT",
+      "first": 286,
+      "last": 301,
+      "key_ordinals": [
+        286,
+        290,
+        298,
+        300,
+        301
+      ],
+      "actor_ids": [
+        "W-MOM"
+      ],
+      "cause_and_effect": "Source tiny pan tilt/shift and visible actual fried eggs, ordinary cooking continues.",
+      "actor_and_prop": "Same portable native house kitchen, Mom originally approved native R6, exact Misc115; licensed actual CC0 pan and actual white/yellow fried egg source shapes; red stove heat zone separate.",
+      "hand_owner_before_contact_transfer_release_after": "Source actual hand retains pan handle, no toss/release.",
+      "hand_prop_relative_motion_and_deformation": "Small source pan move and real food remains in pan; red heat zone not red food.",
+      "native_attachment_and_distal_endpoint": "Actual native pan handle grip, genuine source licensed imported pan/egg and same room.",
+      "root_vs_ground_background_camera": "Mom rooted physically relative kitchen floor/actual counter, source local camera small approach/angle change, same house motion outside.",
+      "left_foot_plant_lift_land_gap_slip": "Native Mom left floor support remains; source feet under island hidden explicit N/A.",
+      "right_foot_plant_lift_land_gap_slip": "Native Mom right same actual floor support; source occluded, no invented step.",
+      "visibility_or_source_exception": "Some hand exact detail source crop; lower limbs actual source occluded."
+    },
+    {
+      "id": "W-SC01-COOK-PAYOFF",
+      "first": 302,
+      "last": 332,
+      "key_ordinals": [
+        302,
+        304,
+        315,
+        317,
+        326,
+        330,
+        332
+      ],
+      "actor_ids": [
+        "W-MOM"
+      ],
+      "cause_and_effect": "Still cooking ordinary source gag, caption COOKING into exterior payoff.",
+      "actor_and_prop": "Same portable native house kitchen, Mom originally approved native R6, exact Misc115; licensed actual CC0 pan and actual white/yellow fried egg source shapes; red stove heat zone separate.",
+      "hand_owner_before_contact_transfer_release_after": "Same visible pan grip before cut, no hand transfer.",
+      "hand_prop_relative_motion_and_deformation": "Small tilt/source visual, no invented food toss or new anatomy.",
+      "native_attachment_and_distal_endpoint": "Same source local kitchen physical placement, native actual handle/pan/food support.",
+      "root_vs_ground_background_camera": "Mom rooted physically relative kitchen floor/actual counter, source local camera small approach/angle change, same house motion outside.",
+      "left_foot_plant_lift_land_gap_slip": "Native Mom left floor support remains; source feet under island hidden explicit N/A.",
+      "right_foot_plant_lift_land_gap_slip": "Native Mom right same actual floor support; source occluded, no invented step.",
+      "visibility_or_source_exception": "Source pan food visible f330/332, lower body behind island explicit."
+    },
+    {
+      "id": "W-SC01-HIGHWAY-PAYOFF",
+      "first": 333,
+      "last": 368,
+      "key_ordinals": [
+        333,
+        335,
+        344,
+        350,
+        358,
+        364,
+        368
+      ],
+      "actor_ids": [
+        "W-DAD"
+      ],
+      "cause_and_effect": "Road exterior source confirms Dad still carries actual whole house while family remains inside; new truck driver conflict at f369 not this scene.",
+      "actor_and_prop": "Same physical W-HERO rigid house root and native original gray Dad; source cartons on ground right from unseen cut.",
+      "hand_owner_before_contact_transfer_release_after": "Both native palms carry same source house, no release at end.",
+      "hand_prop_relative_motion_and_deformation": "Rigid same home visible; source native ongoing walk before next camera cut, no forced final landing.",
+      "native_attachment_and_distal_endpoint": "Original native Dad nine named bones and palms, physical foundation support after source lift; home interior and contents parent to same rigid root, not duplicate carried façade.",
+      "root_vs_ground_background_camera": "World root source-compatible true stance/walk, separate camera/road landmark, actual evaluated sole contact and directional shadows.",
+      "left_foot_plant_lift_land_gap_slip": "Native true left road stance/swing as visible, source tiny shadow details explicit unavailable.",
+      "right_foot_plant_lift_land_gap_slip": "Native complementary right gait/support, no both feet slide/hover.",
+      "visibility_or_source_exception": "Source Dad small partly shaded source, exact tiny toes/palms unavailable; actual native physical support required. f369–373 payoff context new driver only."
+    }
+  ],
+  "caption_boundary_ordinals": [
+    {
+      "first": 0,
+      "last": 11
+    },
+    {
+      "first": 12,
+      "last": 19
+    },
+    {
+      "first": 20,
+      "last": 33
+    },
+    {
+      "first": 34,
+      "last": 40
+    },
+    {
+      "first": 41,
+      "last": 45
+    },
+    {
+      "first": 46,
+      "last": 52
+    },
+    {
+      "first": 53,
+      "last": 70
+    },
+    {
+      "first": 71,
+      "last": 78
+    },
+    {
+      "first": 79,
+      "last": 94
+    },
+    {
+      "first": 95,
+      "last": 109
+    },
+    {
+      "first": 110,
+      "last": 118
+    },
+    {
+      "first": 119,
+      "last": 140
+    },
+    {
+      "first": 141,
+      "last": 155
+    },
+    {
+      "first": 156,
+      "last": 172
+    },
+    {
+      "first": 173,
+      "last": 179
+    },
+    {
+      "first": 180,
+      "last": 183
+    },
+    {
+      "first": 184,
+      "last": 191
+    },
+    {
+      "first": 192,
+      "last": 198
+    },
+    {
+      "first": 199,
+      "last": 205
+    },
+    {
+      "first": 206,
+      "last": 212
+    },
+    {
+      "first": 213,
+      "last": 219
+    },
+    {
+      "first": 220,
+      "last": 233
+    },
+    {
+      "first": 234,
+      "last": 241
+    },
+    {
+      "first": 242,
+      "last": 248
+    },
+    {
+      "first": 249,
+      "last": 262
+    },
+    {
+      "first": 263,
+      "last": 284
+    },
+    {
+      "first": 285,
+      "last": 298
+    },
+    {
+      "first": 299,
+      "last": 303
+    },
+    {
+      "first": 304,
+      "last": 315
+    },
+    {
+      "first": 316,
+      "last": 334
+    },
+    {
+      "first": 335,
+      "last": 344
+    },
+    {
+      "first": 345,
+      "last": 349
+    },
+    {
+      "first": 350,
+      "last": 368
+    }
+  ],
+  "method": "Prior actual independently verified identical authorized source; newly recovered actual source context 374 exact RGB and normal60/slow15 silent proof regenerated. Public package contains textual specification only.",
+  "source_actual_proof_status": "Recreated actual source context (private evidence); source native scene authoring not yet authorized under fresh recovery lineage."
+}

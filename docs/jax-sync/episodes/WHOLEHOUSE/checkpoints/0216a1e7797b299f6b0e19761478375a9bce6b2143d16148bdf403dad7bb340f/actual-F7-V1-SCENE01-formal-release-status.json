@@ -1,0 +1,69 @@
+{
+  "status": "ACTUAL_FORMAL_SCENE01_V1_PASS_CANONICAL_EXIT0",
+  "utc": "2026-12-31T23:50:01.521904Z",
+  "episode": "WHOLEHOUSE",
+  "scene": "WHOLEHOUSE-SCENE01",
+  "version": "V1",
+  "range": [
+    0,
+    368
+  ],
+  "original_fps": 60,
+  "frame_count": 369,
+  "duration_seconds": 6.15,
+  "angle_count": 7,
+  "scene_basis_sha256": "2dadceb733c5df0ec872fd2036c0724c9754ce5abcf28fab64cde5d3d0ad4191",
+  "lineage": {
+    "provider": "cloud-local only",
+    "fresh_current_native_frames": 66,
+    "approved_historical_decoded_RGB": 303,
+    "retained_original_png_atomic_pairs_recovered": 46,
+    "historical_raw_bytes_unavailable": 257,
+    "derived_png_not_original": true,
+    "github_pixels_mixed": false
+  },
+  "review_limit": "Official whole Scene01 V1 only. Episode and Creative V2 not approved. Native/master/hash frozen; no V1 cosmetic rerender.",
+  "official_checker": {
+    "canonical_pin": "66d440884e842543d8e362ef60dd3f961ea8eebc",
+    "actual_exit_code": 0,
+    "actual_log_sha256": "e6728b68a84c3266c5994ea3772026374c0d3bd8d309a87b89b395f84a4b2997",
+    "public_exact_bytes_verified": [
+      {
+        "filename": "check_scene_ledger.py",
+        "sha256": "d290256f8af4bba40b9e9636098268fbf86f7367b3e444c4d3703d8264c1930c"
+      },
+      {
+        "filename": "check_ledger.py",
+        "sha256": "568d651f8cd240fa42d3aa792fd563378db7a7af8efaf4f34b8f056285ce5500"
+      },
+      {
+        "filename": "scene_ledger.schema.json",
+        "sha256": "274aef8dcfefbd111ecc4ed76294050a8be6accfed96b34fd31b488f050b474a"
+      }
+    ]
+  },
+  "final_release_receipt_sha256": "6006b12b983b96b8fa39e8b7b1e175d1ace480aec8452793012021cf721952de",
+  "actual_signed_ledger_sha256": "b704b75c0b2f86db45c1b62382268846778aa6717127385abb7457102052ca26",
+  "approved_scene_record_sha256": "3ea344460fe0c40c60fc99f450aa2557308ce802161ba86bbe3825c35315115d",
+  "approved_prerequisite_snapshot_sha256": "41dbf062e5a9579fdacd27ad9adbe6317f2487edcee7c68001179041fe1c8e73",
+  "actual_independent_QA5_final_receipt_sha256": "dcc052a330613841c1aafae578d3246b0f11cae9a83e07745b745756e1f71a68",
+  "actual_independent_root_final_receipt_sha256": "8cc38cb6ee2501ed2a36256faafdb7cbb068a26eeb7b53693ceac3197a0b9399",
+  "actual_independent_issue_receipt_sha256": [
+    "072402fe5a1e2b4342ac291a2dff1a432c208dec31d553ca5094e9d35dda3fa3",
+    "7ef36eba5948b89f9a746dd517b2682a24226411b9a7f4c5f23c05ec98ee08ec"
+  ],
+  "actual_independent_retention_receipt_sha256": [
+    "28cce6dc3751263b15a983d467d638d0c1a094334776222cd09757ecbbf7cb9b",
+    "d32076720382d87cb932f7dd4b0600d51892cbe331ec6c418d1774e69c13e638"
+  ],
+  "actual_native_sha256": "de2f2fad82ecc08d1bfe479f34b72e6f9fe6ddffa82f4c42ad2a546f4f328f2a",
+  "actual_lossless_master_sha256": "85730a413bebd5df02df677de77cbe9eab041e042f461b8108dd6673e096a032",
+  "actual_compact_video_sha256": "67d86d0181cd3e49a267c6ffc3e4347952c3d5c670f10dc4cbc3b82726190459",
+  "actual_media_evidence_sha256": "953057bf83d7f374c9e179ad0699c4f32e9fcba440f1cd63e904f0f68b8a46c8",
+  "private_evidence_archive_sha256": "25d4f65b52eac5bf09f0ff2b6a1be694249a2a2168b03cb8ac1a3ccf2d31a137",
+  "hosted_full_run_separate": {
+    "run_id": 53053778032,
+    "status_at_release": "separate running lane, not part of formal cloud approval"
+  },
+  "next": "Creative V2 planning separately with source-aware and cold-viewer QA. V1 next scene source-only until fresh authorization. No final episode PASS."
+}

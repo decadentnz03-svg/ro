@@ -1,0 +1,331 @@
+{
+  "title": "JAX Creative V2 local actual evidence packet \u2013 draft structural companion",
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256",
+        "bytes"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  },
+  "type": "object",
+  "required": [
+    "schema",
+    "protocol_sha256",
+    "provider",
+    "episode",
+    "scene_id",
+    "authority",
+    "source",
+    "baseline",
+    "candidate",
+    "intent_graph",
+    "creative_plan",
+    "episode_plan",
+    "original_cast_registry",
+    "authorization"
+  ],
+  "properties": {
+    "schema": {
+      "const": "jax-creative-v2-local/1"
+    },
+    "protocol_sha256": {
+      "const": "4aea1f41f7aceda5f8d05358d63cb32d4270cb605dd793f49e304b05e265bfc7"
+    },
+    "provider": {
+      "const": "ACTUAL_LOCAL_CREATIVE_V2"
+    },
+    "episode": {
+      "enum": [
+        "PRINCIPAL",
+        "SUPERHERO"
+      ]
+    },
+    "scene_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "producer",
+        "qa5",
+        "root"
+      ],
+      "properties": {
+        "producer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "qa5": {
+          "type": "string",
+          "minLength": 1
+        },
+        "root": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "video",
+        "fps",
+        "time_base",
+        "frame_count",
+        "scene_range",
+        "context_range",
+        "context_normal_silent",
+        "context_slow_silent",
+        "slow_factor"
+      ],
+      "properties": {
+        "video": {
+          "$ref": "#/$defs/evidence"
+        },
+        "fps": {
+          "type": "string",
+          "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+        },
+        "time_base": {
+          "type": "string",
+          "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+        },
+        "frame_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "scene_range": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "context_range": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "context_normal_silent": {
+          "$ref": "#/$defs/evidence"
+        },
+        "context_slow_silent": {
+          "$ref": "#/$defs/evidence"
+        },
+        "slow_factor": {
+          "type": "string",
+          "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+        }
+      }
+    },
+    "baseline": {
+      "type": "object",
+      "required": [
+        "profile",
+        "provider",
+        "native_sha256",
+        "evidence_basis_sha256",
+        "release"
+      ],
+      "properties": {
+        "profile": {
+          "enum": [
+            "PRINCIPAL_R5D_REMOTE_SCENE01",
+            "SUPERHERO_R5D_CLOUD_SCENE001"
+          ]
+        },
+        "provider": {
+          "enum": [
+            "LOCAL_V1",
+            "REMOTE_V1"
+          ]
+        },
+        "native_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "evidence_basis_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "release": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "required": [
+        "native_scene",
+        "normal_silent_master",
+        "slow_silent_master",
+        "native_world_track",
+        "actual_frame_manifest",
+        "actual_event_witness",
+        "actual_internal_cut_evidence",
+        "native_sha256",
+        "slow_factor",
+        "actual_render_runtime_sha256",
+        "actual_render_runtime_manifest"
+      ],
+      "properties": {
+        "native_scene": {
+          "$ref": "#/$defs/evidence"
+        },
+        "normal_silent_master": {
+          "$ref": "#/$defs/evidence"
+        },
+        "slow_silent_master": {
+          "$ref": "#/$defs/evidence"
+        },
+        "native_world_track": {
+          "$ref": "#/$defs/evidence"
+        },
+        "actual_frame_manifest": {
+          "$ref": "#/$defs/evidence"
+        },
+        "actual_event_witness": {
+          "$ref": "#/$defs/evidence"
+        },
+        "actual_internal_cut_evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "native_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "slow_factor": {
+          "type": "string",
+          "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+        },
+        "actual_render_runtime_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "actual_final_render_completed_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "actual_render_runtime_manifest": {
+          "$ref": "#/$defs/evidence"
+        },
+        "actual_final_render_latest_completion_bound_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "actual_historical_completion_bound_not_exact": {
+          "const": true
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "actual_final_render_completed_utc"
+          ]
+        },
+        {
+          "required": [
+            "actual_final_render_latest_completion_bound_utc",
+            "actual_historical_completion_bound_not_exact"
+          ]
+        }
+      ]
+    },
+    "intent_graph": {
+      "$ref": "#/$defs/evidence"
+    },
+    "creative_plan": {
+      "$ref": "#/$defs/evidence"
+    },
+    "episode_plan": {
+      "$ref": "#/$defs/evidence"
+    },
+    "original_cast_registry": {
+      "$ref": "#/$defs/evidence"
+    },
+    "authorization": {
+      "$ref": "#/$defs/evidence"
+    },
+    "issues": {
+      "$ref": "#/$defs/evidence"
+    },
+    "cold_review": {
+      "$ref": "#/$defs/evidence"
+    },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "reviewer_id",
+          "decision",
+          "evidence_basis_sha256",
+          "reviewed_utc",
+          "notes",
+          "actual_independent_review_receipt"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "qa5",
+              "root"
+            ]
+          },
+          "reviewer_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "enum": [
+              "PASS"
+            ]
+          },
+          "evidence_basis_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "reviewed_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actual_independent_review_receipt": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "description": "Only actual reviewer-authored private receipts after independent observation; no synthetic or hypothetical approvals."
+      },
+      "minItems": 2,
+      "maxItems": 2
+    }
+  },
+  "$comment": "Draft 2020-12 local field guide; do not resolve or download remote schemas."
+}
