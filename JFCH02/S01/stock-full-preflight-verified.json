@@ -1,0 +1,183 @@
+{
+  "status": "PASS stock full actual physical/cinematic/identity validation (no actual GHA init or render here)",
+  "actual_native_sha256": "7365076cd65f7e9979998a5b1df15fc7496d82e46892497210fe6bd72e2b8db9",
+  "actual_provider_native_evidence_sha256": "a78c0e76ca14b5a5850da394dc1f8ebde0bc457430093ae6ac1b809e3c4ca7fc",
+  "fixed_sha256": "60798a09b041b59de9a9130980aa4568b4535aa37ec25100fa1f2fbbd406169d",
+  "art_sha256": "7d9d055cfbbb9ebe1880a2e92e5b1959dc72d2c74a591524219581c6f6d92670",
+  "contract_sha256": "45ea82db08fc5d6c31fdfee4ad28297ffa29087431ee9ddf93b5fbcf42b3a615",
+  "cinematic_report": {
+    "scene": "sky01",
+    "segments": [
+      {
+        "scene": "sky01",
+        "range": [
+          0,
+          26
+        ],
+        "transition": "start",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/green/home",
+        "mid_camera": {
+          "active": "CAM01_narrator",
+          "forward": [
+            0.461130381,
+            0.886789322,
+            -0.031037658
+          ],
+          "lens": 33.0,
+          "ortho_scale": 6.0,
+          "position": [
+            5.087585926,
+            -10.78292942,
+            2.57801199
+          ],
+          "type": "PERSP",
+          "up": [
+            0.014319286,
+            0.027537156,
+            0.999518156
+          ]
+        },
+        "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+        "actual_distinct_art_hits": 1,
+        "view_reuse_reason": "Introduce figure above void; tilt from feet/edge up toward face or ease back to reveal sky islands.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      },
+      {
+        "scene": "sky01",
+        "range": [
+          27,
+          57
+        ],
+        "transition": "cut",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/blue",
+        "mid_camera": {
+          "active": "CAM02_blue-bed",
+          "forward": [
+            0.0,
+            0.985664427,
+            -0.168717384
+          ],
+          "lens": 20.416601181,
+          "ortho_scale": 6.0,
+          "position": [
+            28.630495071,
+            -8.521874428,
+            4.204208851
+          ],
+          "type": "PERSP",
+          "up": [
+            0.0,
+            0.168717384,
+            0.985664427
+          ]
+        },
+        "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+        "actual_distinct_art_hits": 2,
+        "view_reuse_reason": "Blue pair brackets blue bed; pan/dolly to learn platform spacing.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      },
+      {
+        "scene": "sky01",
+        "range": [
+          58,
+          94
+        ],
+        "transition": "cut",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/yellow",
+        "mid_camera": {
+          "active": "CAM03_yellow-bed",
+          "forward": [
+            -0.053976119,
+            0.96534133,
+            -0.255348235
+          ],
+          "lens": 17.803501129,
+          "ortho_scale": 6.0,
+          "position": [
+            49.276313782,
+            3.656784534,
+            2.984338045
+          ],
+          "type": "PERSP",
+          "up": [
+            -0.014255285,
+            0.254950047,
+            0.966849148
+          ]
+        },
+        "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+        "actual_distinct_art_hits": 2,
+        "view_reuse_reason": "Color-coded yellow bed and yellow team; no new rule.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      },
+      {
+        "scene": "sky01",
+        "range": [
+          95,
+          136
+        ],
+        "transition": "cut",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/red",
+        "mid_camera": {
+          "active": "CAM04_rule-example",
+          "forward": [
+            -0.491108984,
+            0.840054989,
+            -0.230476618
+          ],
+          "lens": 20.58685112,
+          "ortho_scale": 6.0,
+          "position": [
+            -21.807514191,
+            12.860974312,
+            3.544608593
+          ],
+          "type": "PERSP",
+          "up": [
+            -0.116320819,
+            0.198969707,
+            0.973077774
+          ]
+        },
+        "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+        "actual_distinct_art_hits": 2,
+        "view_reuse_reason": "Blond blue opponent screen-right extends one arm; red pair sees splinters and is removed; red female blond near left and brown/orange-haired player at back, not three blues.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      },
+      {
+        "scene": "sky01",
+        "range": [
+          137,
+          169
+        ],
+        "transition": "cut",
+        "location_id": "Sky-Beds/one-continuous-floating-arena/yellow",
+        "mid_camera": {
+          "active": "CAM05_win-example",
+          "forward": [
+            -0.048524652,
+            0.995284557,
+            -0.083989024
+          ],
+          "lens": 35.0,
+          "ortho_scale": 6.0,
+          "position": [
+            49.237495422,
+            -0.670882821,
+            3.220000029
+          ],
+          "type": "PERSP",
+          "up": [
+            -0.004089992,
+            0.083889365,
+            0.996466696
+          ]
+        },
+        "set_structure": "376badd3106e6409d11405f04a5e525a019d598572cb63e2b9dd6c7f9b9a2903",
+        "actual_distinct_art_hits": 1,
+        "view_reuse_reason": "Dark-haired yellow-clad player front center; separate cheer/confetti beat on intact bed.",
+        "set_reuse_reason": "These are different angles on islands within one connected game map; beds and marks are stable and never relabeled as new architecture."
+      }
+    ]
+  }
+}

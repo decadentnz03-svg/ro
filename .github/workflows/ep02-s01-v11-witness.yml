@@ -1,0 +1,142 @@
+name: JFCH02 S01 exact stock V1.1 witnesses
+on:
+  push:
+    branches: ["jax-family/de-ch-20270101/ep02"]
+    paths: [".github/workflows/ep02-s01-v11-witness.yml"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  witness-native-v11:
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep02'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    env:
+      BLENDER_VERSION: "4.3.2"
+      PYTHONUNBUFFERED: "1"
+      LIBGL_ALWAYS_SOFTWARE: "1"
+    steps:
+      - name: Check out exact admitted witness job
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Install exact official Blender and verification tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          file=blender-${BLENDER_VERSION}-linux-x64.tar.xz
+          base=https://download.blender.org/release/Blender4.3
+          cd "$RUNNER_TEMP"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/$file"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 2 --silent --show-error -O "$base/blender-${BLENDER_VERSION}.sha256"
+          grep -E "^[0-9a-fA-F]{64} +\*?${file//./\\.}$" "blender-${BLENDER_VERSION}.sha256" > exact-blender.sha256
+          test "$(wc -l < exact-blender.sha256)" -eq 1
+          sha256sum --check exact-blender.sha256
+          tar -xJf "$file"
+          printf '%s\n' "$RUNNER_TEMP/blender-${BLENDER_VERSION}-linux-x64" >> "$GITHUB_PATH"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg xvfb mesa-utils libgl1-mesa-dri
+          python -m pip install --disable-pip-version-check Pillow==11.0.0
+      - name: Verify exact actual source-native evidence and stock lock
+        shell: bash
+        run: |
+          set -euo pipefail
+          previous=returned-evidence/53123036318-1
+          (cd "$previous"; sha256sum -c SHA256SUMS)
+          cat "$previous"/native-actual.json.gz.part-* | gzip -dc > JFCH02/S01/native-actual.json
+          echo 'a78c0e76ca14b5a5850da394dc1f8ebde0bc457430093ae6ac1b809e3c4ca7fc  JFCH02/S01/native-actual.json' | sha256sum -c -
+          (cd JFCH02/S01; sha256sum -c WITNESS_INPUTS_SHA256SUMS)
+          sha256sum -c WITNESS_TOOL_SHA256SUMS
+          python - <<'PY'
+          import hashlib,json,shutil,pathlib,subprocess
+          p=pathlib.Path('JFCH02/S01');old=json.loads(pathlib.Path('returned-evidence/53123036318-1/actual-runner-runtime.json').read_text())
+          assert hashlib.sha256(pathlib.Path(shutil.which('blender')).read_bytes()).hexdigest()==old['blender_binary_sha256']
+          assert 'llvmpipe' in subprocess.check_output(['xvfb-run','-a','glxinfo','-B'],text=True)
+          spec=json.loads((p/'spec.json').read_text());assert spec['backend']=='github-actions-ubuntu-cpu-cycles'
+          assert spec['output_ordinals']==[0,169] and spec['stage']=='V1.1'
+          assert hashlib.sha256((p/spec['native_blend']).read_bytes()).hexdigest()=='7365076cd65f7e9979998a5b1df15fc7496d82e46892497210fe6bd72e2b8db9'
+          PY
+          python production-v1-system/v1.py init JFCH02/S01
+      - name: Verify external initial checkpoint and render exact allocated stock witnesses
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          expected_repo=decadentnz03-svg/ro
+          expected_branch=refs/heads/jax-family/de-ch-20270101/ep02
+          branch_name=jax-family/de-ch-20270101/ep02
+          test "$GITHUB_REPOSITORY" = "$expected_repo"
+          test "$GITHUB_REF" = "$expected_branch"
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          remote_url="$(git remote get-url origin)"
+          case "$remote_url" in "https://github.com/$expected_repo"|"https://github.com/$expected_repo.git") ;; *) exit 2;; esac
+          root="$PWD/JFCH02/S01"
+          out="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$out"
+          outabs="$PWD/$out"
+          store="$outabs/checkpoint"
+          proof="$outabs/provider"
+          mkdir -p "$proof"
+          cp "$root/free-authorization.json" "$proof/"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_RETURN_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$expected_repo" > "$proof/repo-provider-readback.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_RETURN_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$expected_repo/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$proof/job-provider-readback.json"
+          python production-v1-system/stock_witness_provider.py capacity "$proof"
+          python production-v1-system/v1.py checkpoint "$root" "$store" initial > "$outabs/initial-checkpoint-receipt.json"
+          export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/gh-return-askpass.sh"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *) printf '%s\n' "$GH_RETURN_TOKEN" ;;
+          esac
+          ASKPASS
+          chmod 0700 "$GIT_ASKPASS"
+          safe_return_commit() {
+            local expected="$1" message="$2"
+            # Exclude stock lockfiles (local runtime flock state) while keeping all actual checkpoint manifest+objects.
+            git add -- "$out/"
+            git reset -q -- "$out/checkpoint/.run.lock" 2>/dev/null || true
+            while IFS= read -r file; do
+              case "$file" in "$out/"*) ;; *) echo "Unexpected staged output" >&2; exit 2;; esac
+            done < <(git diff --cached --name-only)
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "$message" >/dev/null
+            local remote_head
+            remote_head="$(git ls-remote origin "$expected_branch" | cut -f1)"
+            test "$remote_head" = "$expected"
+            git push origin "HEAD:$expected_branch"
+          }
+          safe_return_commit "$GITHUB_SHA" "JFCH02 S01 verified stock initial checkpoint $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          checkpoint_commit="$(git rev-parse HEAD)"
+          test "$(git ls-remote origin "$expected_branch" | cut -f1)" = "$checkpoint_commit"
+          # Independent remote transport, not local git-object evidence; restore new worker dir from remote bytes.
+          git clone --depth 1 --branch "$branch_name" "https://github.com/$expected_repo.git" "$RUNNER_TEMP/verified-checkpoint-clone" >/dev/null
+          test "$(git -C "$RUNNER_TEMP/verified-checkpoint-clone" rev-parse HEAD)" = "$checkpoint_commit"
+          remote_store="$RUNNER_TEMP/verified-checkpoint-clone/$out/checkpoint"
+          expected_manifest="$(sha256sum "$store/snapshots/initial.json" | cut -d' ' -f1)"
+          test "$(sha256sum "$remote_store/snapshots/initial.json" | cut -d' ' -f1)" = "$expected_manifest"
+          worker="$RUNNER_TEMP/JFCH02-S01-v11-worker"
+          python production-v1-system/v1.py restore "$remote_store" "$worker" initial "$expected_manifest" > "$outabs/initial-remote-restore-receipt.json"
+          python - "$outabs" "$checkpoint_commit" "$expected_manifest" <<'PY'
+          import hashlib,json,pathlib,sys
+          p=pathlib.Path(sys.argv[1])
+          (p/'checkpoint-transport-readback.json').write_text(json.dumps({'provider':'github_repository','initial_remote_commit':sys.argv[2],'manifest_sha256':sys.argv[3],'actual_remote_clone_and_clean_restore':True,'scope':'real remotely restored immutable scene job, before render'},indent=2)+'\n')
+          PY
+          python production-v1-system/v1.py runner-partition "$worker" "$proof/capacity.json" "$proof/runner-plan.json" --workers 1 --only 8:8 --only 42:42 --only 77:77 --only 105:105 --only 132:132 --only 151:151 > "$outabs/partition-receipt.json"
+          python production-v1-system/stock_witness_provider.py proof "$proof"
+          env -u GH_RETURN_TOKEN -u GIT_ASKPASS xvfb-run -a python production-v1-system/v1.py render "$worker" --threads 2 --runner-plan "$proof/runner-plan.json" --shard shard-01 --runner-proof "$proof/runner-proof.json" > "$outabs/worker-render-receipt.json"
+          python production-v1-system/v1.py checkpoint "$worker" "$store" actual-v11-witnesses > "$outabs/worker-checkpoint-receipt.json"
+          python - "$worker" "$outabs" <<'PY'
+          import json,pathlib,sys,hashlib
+          w,p=map(pathlib.Path,sys.argv[1:]);r=json.loads((w/'runner-receipt.json').read_text())
+          assert set(map(int,r['frames']))=={8,42,77,105,132,151}
+          (p/'witness-result.json').write_text(json.dumps({'actual_stock_native_witness_ordinals':[8,42,77,105,132,151],'runner_receipt_sha256':hashlib.sha256((w/'runner-receipt.json').read_bytes()).hexdigest(),'job_sha256':hashlib.sha256((w/'job.json').read_bytes()).hexdigest(),'status':'actual worker output awaiting independent provider success/transport readback + V1.1 source/native visual review, not an approved stage lock'},indent=2)+'\n')
+          PY
+          # No output claim until root verifies completed job & returned bytes, then stock runner-aggregate.
+          safe_return_commit "$checkpoint_commit" "JFCH02 S01 actual V1.1 witness frames and stock receipts $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          unset GH_RETURN_TOKEN GIT_ASKPASS
