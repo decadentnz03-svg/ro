@@ -1096,102 +1096,6 @@
     }
    ]
   },
-  "FR01.Neighbor": {
-   "parts": [
-    {
-     "object": "FR01.Neighbor",
-     "part_id": "root",
-     "native_joint": true,
-     "rest_id": "R6-root:FR01.Neighbor"
-    },
-    {
-     "object": "Neighbor Head",
-     "part_id": "Neighbor Head",
-     "native_joint": true,
-     "rest_id": "97113a7fef05b8264bd538a8b7bba146502975e486a7084aa9918bf077e6ea17"
-    },
-    {
-     "object": "Neighbor Left Arm",
-     "part_id": "Neighbor Left Arm",
-     "native_joint": true,
-     "rest_id": "56906afdf19481c1c368fe1022a758775eec20c325e692a67171d8d2fd3b1608"
-    },
-    {
-     "object": "Neighbor Left Leg",
-     "part_id": "Neighbor Left Leg",
-     "native_joint": true,
-     "rest_id": "95f21b15282f2d637ae044f4f9936ea4074d5a202337f161de85b57d2778e7b1"
-    },
-    {
-     "object": "Neighbor Right Arm",
-     "part_id": "Neighbor Right Arm",
-     "native_joint": true,
-     "rest_id": "7dd74f88d39aad06cfb59fee4b061455af6b0db61bff0c9e1013564514bf0311"
-    },
-    {
-     "object": "Neighbor Right Leg",
-     "part_id": "Neighbor Right Leg",
-     "native_joint": true,
-     "rest_id": "2d6ccea73e35f73f130e8c55be33cabfbfd0d435e50e3d86ed7e512ebb6a09e8"
-    },
-    {
-     "object": "Neighbor Torso",
-     "part_id": "Neighbor Torso",
-     "native_joint": true,
-     "rest_id": "7c74ba31572fe45cec0861196c7b3f50456b62cb753a561891942c0fadfec38c"
-    },
-    {
-     "object": "Neighbor face attachment",
-     "part_id": "Neighbor face attachment"
-    },
-    {
-     "object": "Neighbor | Head",
-     "part_id": "Neighbor | Head",
-     "material_roles": {
-      "0": "face"
-     }
-    },
-    {
-     "object": "Neighbor | Left Arm",
-     "part_id": "Neighbor | Left Arm",
-     "material_roles": {
-      "0": "skin"
-     }
-    },
-    {
-     "object": "Neighbor | Left Leg",
-     "part_id": "Neighbor | Left Leg",
-     "material_roles": {
-      "0": "wardrobe"
-     }
-    },
-    {
-     "object": "Neighbor | Right Arm",
-     "part_id": "Neighbor | Right Arm",
-     "material_roles": {
-      "0": "skin"
-     }
-    },
-    {
-     "object": "Neighbor | Right Leg",
-     "part_id": "Neighbor | Right Leg",
-     "material_roles": {
-      "0": "wardrobe"
-     }
-    },
-    {
-     "object": "Neighbor | Torso",
-     "part_id": "Neighbor | Torso",
-     "material_roles": {
-      "0": "wardrobe",
-      "1": "wardrobe"
-     }
-    }
-   ],
-   "absent_regions": {
-    "hair": "Source bald adult; actual donor intentionally bald, no hair part."
-   }
-  },
   "DAD | R6": {
    "parts": [
     {
@@ -2816,6 +2720,483 @@
      }
     }
    ]
+  },
+  "TCH-PRINCIPAL": {
+   "parts": [
+    {
+     "object": "TCH-PRINCIPAL / Face.002",
+     "part_id": "Face.002"
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber",
+     "part_id": "Fixed mustache fiber",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.001",
+     "part_id": "Fixed mustache fiber.001",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.002",
+     "part_id": "Fixed mustache fiber.002",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.003",
+     "part_id": "Fixed mustache fiber.003",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.004",
+     "part_id": "Fixed mustache fiber.004",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.005",
+     "part_id": "Fixed mustache fiber.005",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.006",
+     "part_id": "Fixed mustache fiber.006",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.007",
+     "part_id": "Fixed mustache fiber.007",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.008",
+     "part_id": "Fixed mustache fiber.008",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.009",
+     "part_id": "Fixed mustache fiber.009",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.010",
+     "part_id": "Fixed mustache fiber.010",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.011",
+     "part_id": "Fixed mustache fiber.011",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.012",
+     "part_id": "Fixed mustache fiber.012",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.013",
+     "part_id": "Fixed mustache fiber.013",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.014",
+     "part_id": "Fixed mustache fiber.014",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.015",
+     "part_id": "Fixed mustache fiber.015",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.016",
+     "part_id": "Fixed mustache fiber.016",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.017",
+     "part_id": "Fixed mustache fiber.017",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.018",
+     "part_id": "Fixed mustache fiber.018",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.019",
+     "part_id": "Fixed mustache fiber.019",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.020",
+     "part_id": "Fixed mustache fiber.020",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.021",
+     "part_id": "Fixed mustache fiber.021",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.022",
+     "part_id": "Fixed mustache fiber.022",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.023",
+     "part_id": "Fixed mustache fiber.023",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Fixed mustache fiber.024",
+     "part_id": "Fixed mustache fiber.024",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Glasses bridge",
+     "part_id": "Glasses bridge",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Glasses temple",
+     "part_id": "Glasses temple",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Glasses temple.001",
+     "part_id": "Glasses temple.001",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "Principal",
+     "part_id": "root",
+     "native_joint": true,
+     "rest_id": "R6-root:TCH-PRINCIPAL"
+    },
+    {
+     "object": "Principal Head",
+     "part_id": "Principal Head",
+     "native_joint": true,
+     "rest_id": "77145379057b8b9bf50e81513069a06c1a6f3ff810052ae3f36a92d0de0c1358"
+    },
+    {
+     "object": "Principal Left Arm",
+     "part_id": "Principal Left Arm",
+     "native_joint": true,
+     "rest_id": "debe72c1712c9dfe2a29faf67b71c6372a0b1feee9a0c49183f88a2887f6d447"
+    },
+    {
+     "object": "Principal Left Leg",
+     "part_id": "Principal Left Leg",
+     "native_joint": true,
+     "rest_id": "e2edd75106d45896ff96ce7fceb2be340093d47fb490318e2d8c04076c27c168"
+    },
+    {
+     "object": "Principal Right Arm",
+     "part_id": "Principal Right Arm",
+     "native_joint": true,
+     "rest_id": "2f38d761f35f271e81e59992537bb5a4e94ad062f4099d2ea05b463d3f892e10"
+    },
+    {
+     "object": "Principal Right Leg",
+     "part_id": "Principal Right Leg",
+     "native_joint": true,
+     "rest_id": "969d26c8e390ee09236c1fdfc89c7d75a969034c5fcc92bc01b5db92fbbd3b50"
+    },
+    {
+     "object": "Principal Torso",
+     "part_id": "Principal Torso",
+     "native_joint": true,
+     "rest_id": "734ab131bd1ed856ea753fada2ed89696f31f2003acf266074ca745844dafc2a"
+    },
+    {
+     "object": "Principal coarse gray mustache geometry",
+     "part_id": "Principal coarse gray mustache geometry",
+     "material_roles": {
+      "0": "hair"
+     }
+    },
+    {
+     "object": "Principal | Head",
+     "part_id": "Principal | Head",
+     "material_roles": {
+      "0": "face"
+     }
+    },
+    {
+     "object": "Principal | Left Arm",
+     "part_id": "Principal | Left Arm",
+     "material_roles": {
+      "0": "skin"
+     }
+    },
+    {
+     "object": "Principal | Left Leg",
+     "part_id": "Principal | Left Leg",
+     "material_roles": {
+      "0": "wardrobe"
+     }
+    },
+    {
+     "object": "Principal | Right Arm",
+     "part_id": "Principal | Right Arm",
+     "material_roles": {
+      "0": "skin"
+     }
+    },
+    {
+     "object": "Principal | Right Leg",
+     "part_id": "Principal | Right Leg",
+     "material_roles": {
+      "0": "wardrobe"
+     }
+    },
+    {
+     "object": "Principal | Torso",
+     "part_id": "Principal | Torso",
+     "material_roles": {
+      "0": "wardrobe"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle",
+     "part_id": "Spectacle open rounded rectangle",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.001",
+     "part_id": "Spectacle open rounded rectangle.001",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.002",
+     "part_id": "Spectacle open rounded rectangle.002",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.003",
+     "part_id": "Spectacle open rounded rectangle.003",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.004",
+     "part_id": "Spectacle open rounded rectangle.004",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.005",
+     "part_id": "Spectacle open rounded rectangle.005",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.006",
+     "part_id": "Spectacle open rounded rectangle.006",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.007",
+     "part_id": "Spectacle open rounded rectangle.007",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.008",
+     "part_id": "Spectacle open rounded rectangle.008",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.009",
+     "part_id": "Spectacle open rounded rectangle.009",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.010",
+     "part_id": "Spectacle open rounded rectangle.010",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.011",
+     "part_id": "Spectacle open rounded rectangle.011",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.012",
+     "part_id": "Spectacle open rounded rectangle.012",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.013",
+     "part_id": "Spectacle open rounded rectangle.013",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.014",
+     "part_id": "Spectacle open rounded rectangle.014",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.015",
+     "part_id": "Spectacle open rounded rectangle.015",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.016",
+     "part_id": "Spectacle open rounded rectangle.016",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.017",
+     "part_id": "Spectacle open rounded rectangle.017",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.018",
+     "part_id": "Spectacle open rounded rectangle.018",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.019",
+     "part_id": "Spectacle open rounded rectangle.019",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.020",
+     "part_id": "Spectacle open rounded rectangle.020",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.021",
+     "part_id": "Spectacle open rounded rectangle.021",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.022",
+     "part_id": "Spectacle open rounded rectangle.022",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.023",
+     "part_id": "Spectacle open rounded rectangle.023",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.024",
+     "part_id": "Spectacle open rounded rectangle.024",
+     "material_roles": {
+      "0": "accessory"
+     }
+    },
+    {
+     "object": "TCH-PRINCIPAL / Spectacle open rounded rectangle.025",
+     "part_id": "Spectacle open rounded rectangle.025",
+     "material_roles": {
+      "0": "accessory"
+     }
+    }
+   ]
   }
  },
  "art": {
@@ -3717,8 +4098,8 @@
    "distance": 8
   },
   {
-   "id": "FR01.Neighbor/Neighbor | Left Leg/sole-middle",
-   "object": "Neighbor | Left Leg",
+   "id": "TCH-PRINCIPAL/Principal | Left Leg/sole-middle",
+   "object": "Principal | Left Leg",
    "local_point": [
     0,
     0,
@@ -3727,8 +4108,8 @@
    "distance": 8
   },
   {
-   "id": "FR01.Neighbor/Neighbor | Right Leg/sole-middle",
-   "object": "Neighbor | Right Leg",
+   "id": "TCH-PRINCIPAL/Principal | Right Leg/sole-middle",
+   "object": "Principal | Right Leg",
    "local_point": [
     0,
     0,

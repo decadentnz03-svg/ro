@@ -2,7 +2,7 @@ name: JFCH01 S01 character look and relative placement review only
 on:
   push:
     branches: ["jax-family/de-ch-20270101/ep01"]
-    paths: [".github/workflows/ep01-character-360-review-only.yml", "JFCH01/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
+    paths: [".github/workflows/ep01-r14-uncle-360-review-only.yml", "JFCH01/S01/**", "production-v1-system/**", "production-assets/tools/frame-receipt/**"]
 permissions:
   contents: write
   actions: read
@@ -108,7 +108,7 @@ jobs:
                   cam=x['camera_evidence'];assert cam['foreign_source_actor_objects']==0 and cam['marker_count']==0 and cam['effective_source_owner_visibility_equal'] and cam['actual_focus_pose_sha256_equal_source'] and cam['confirmed_actual_after_render_pose_sha256']==x['source_native_pose_sha256'] and cam['original_source_scene_unchanged_after_focus']
                   assert all(r['camera_count']==1 and r['marker_count']==0 and r['camera']==cam['camera_object'] and r['scene']==cam['focus_scene'] for r in events)
                   exact=plan['exact_authored_role_face_states'][x['row']['actor']];face=cam['source_focus_after_restored_actual_face_state']
-                  assert all(e['actual_face_state']==face for e in events) and face['packed_composite_sha256']==exact['packed_composite_sha256'] and face['raw_owner_png_sha256']==exact['raw_owner_png_sha256'] and face['source_member']==exact['member'] and face['direct_color_link']
+                  assert all(e['actual_face_state']==face for e in events) and face['packed_composite_sha256']==exact['packed_composite_sha256'] and face['raw_owner_png_sha256']==exact['raw_owner_png_sha256'] and face['source_member']==exact['member'] and face['source_active_selector_match'] and face['actual_selector_factor']==exact['selector']['expected_factor'] and face['inactive_variant_sha256']==exact['selector']['packed_sha256'] and face['inactive_variant_raw_sha256']==exact['selector']['raw_sha256']
               else:
                   assert all(r['camera']==x['native_original_scene_camera'] for r in events)
           print(f"Actual verified {len(rows)} review PNGs. No scene/V1.1 lock.")

@@ -1,96 +1,49 @@
 {
   "schema": 1,
   "purpose": "character_review_only_no_scene_lock",
-  "selection_scope": "producer_authored_360_roles_owner_20270101_1140",
+  "selection_scope": "uncle_only_corrective_360_after_R11B",
   "repository": "decadentnz03-svg/ro",
   "branch": "refs/heads/jax-family/de-ch-20270101/ep01",
   "episode": "JFCH01",
   "scene": "S01",
-  "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+  "native_sha256": "ad96950327310f3042743bfa0534c7aa1cb412f1ce4dd2b98c279f1a72cb9998",
   "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
   "source_clock_sha256": "dec159e250745d85e8564a914dd0fcbdd94d688767558ba9245dba7302ddfbd6",
-  "donor_snapshot_sha256": "6ff85e83d5ef110d2e81d854a6ad31ac22a2f11a626f3375ab87c56defe0703c",
+  "donor_snapshot_sha256": "92ef0c75899b62646cfa2efa68a9f911ced66a9a1ec10afb64148185ee8d6673",
   "review_live_external_dependencies": [],
   "exact_authored_role_face_states": {
-    "FR01.Grandma": {
-      "head_object": "Grandma | Head",
-      "head_mat": "FR01 Grandma / existing face surface",
-      "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
-      "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
-      "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4"
-    },
     "FR01.Uncle": {
       "head_object": "Uncle | Head",
       "head_mat": "FR01 Uncle / existing face surface",
       "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png",
       "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
-      "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf"
-    },
-    "FR01.Neighbor": {
-      "head_object": "Neighbor | Head",
-      "head_mat": "FR01 Neighbor / existing face surface",
-      "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
-      "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
-      "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287"
+      "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+      "selector": {
+        "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0115.png",
+        "raw_sha256": "192ed9790e1664f49988763814e57b3bb697fbcf725c37a740f53d557066f8d4",
+        "packed_sha256": "acdd5748b6b2fce824760050774c0facf427c3ab3d7f0156b7fd1d8061d9635e",
+        "selector": "Uncle reversible source MISC0115 selector",
+        "native_matte": [
+          0.8879231214523315,
+          0.6038273572921753,
+          0.35153260827064514
+        ],
+        "expected_factor": 0.0
+      }
     }
   },
   "tool_sha256": {
     "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
-    "character_review_admission.py": "934c00fcf36ee21593af0e45f9d053df4e450d6d84517ebaf8ef17cf964ed60f",
+    "character_review_admission.py": "b72a423322c3c4fee68dde0e0dbe5a837a02f014a7d9326a8f764e1eec61420b",
     "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
     "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8",
     "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
     "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
-    "character_review_blender.py": "dc5cfa04f699b933042ba3f798aee0cfc61000fce456a5c2e967347d97ea1d02",
-    "style_guard.py": "8767b2aee2b6c9eff81c100c2196cc2649e6660004fc5f0a95ebd876fcbe06c7",
+    "character_review_blender.py": "7c26224cb63cbb7b69d6152df08e11b09e21c9307d0bc710b50985b7a8b17698",
+    "style_guard.py": "c8c8a520090ebd4c18862e9ffc8d681514ff828299bff2d8004fbea11e866ae0",
     "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
   },
   "portraits": [
-    {
-      "id": "grandma_front",
-      "role": "grandmother",
-      "source_role_id": "grandmother",
-      "actor": "FR01.Grandma",
-      "output_ordinal": 24,
-      "source_ordinal": 48,
-      "source_pts": 12288,
-      "time_base": "1/15360",
-      "yaw_deg": 0,
-      "review_view": "front",
-      "source_direction_visible": true,
-      "source_view_limitation": "Source f48 true front/near frontal cheerful elder.",
-      "source_role_framing_note": "Source f48 true front/near frontal cheerful elder."
-    },
-    {
-      "id": "grandma_side",
-      "role": "grandmother",
-      "source_role_id": "grandmother",
-      "actor": "FR01.Grandma",
-      "output_ordinal": 38,
-      "source_ordinal": 76,
-      "source_pts": 19456,
-      "time_base": "1/15360",
-      "yaw_deg": 55,
-      "review_view": "side",
-      "source_direction_visible": true,
-      "source_view_limitation": "Source f76 true side cheerful elder hair cap and flower print.",
-      "source_role_framing_note": "Source f76 true side cheerful elder hair cap and flower print."
-    },
-    {
-      "id": "grandma_rear",
-      "role": "grandmother",
-      "source_role_id": "grandmother",
-      "actor": "FR01.Grandma",
-      "output_ordinal": 178,
-      "source_ordinal": 356,
-      "source_pts": 91136,
-      "time_base": "1/15360",
-      "yaw_deg": 180,
-      "review_view": "rear",
-      "source_direction_visible": true,
-      "source_view_limitation": "Source f356 actual rear (walk toward door), dense stacked rolls and dark leafy rear print. Isolated role, no source scenery.",
-      "source_role_framing_note": "Source f356 actual rear (walk toward door), dense stacked rolls and dark leafy rear print. Isolated role, no source scenery."
-    },
     {
       "id": "uncle_front",
       "role": "uncle",
@@ -135,53 +88,8 @@
       "source_direction_visible": true,
       "source_view_limitation": "Source f238 actual reverse oblique pack straps, light bag, rolled mat ends, side dark bottle and pale holder.",
       "source_role_framing_note": "Source f238 actual reverse oblique pack straps, light bag, rolled mat ends, side dark bottle and pale holder."
-    },
-    {
-      "id": "neighbor_front",
-      "role": "neighbor",
-      "source_role_id": "neighbour",
-      "actor": "FR01.Neighbor",
-      "output_ordinal": 119,
-      "source_ordinal": 238,
-      "source_pts": 60928,
-      "time_base": "1/15360",
-      "yaw_deg": 0,
-      "review_view": "front",
-      "source_direction_visible": true,
-      "source_view_limitation": "Source f238 actual stern expression, eyes.",
-      "source_role_framing_note": "Source f238 actual stern expression, eyes."
-    },
-    {
-      "id": "neighbor_side",
-      "role": "neighbor",
-      "source_role_id": "neighbour",
-      "actor": "FR01.Neighbor",
-      "output_ordinal": 119,
-      "source_ordinal": 238,
-      "source_pts": 60928,
-      "time_base": "1/15360",
-      "yaw_deg": -35,
-      "review_view": "side_diagnostic",
-      "source_direction_visible": false,
-      "source_view_limitation": "Same source f238 expression time; isolated side angle completeness only. Source f294 reveals side wardrobe context but different expression; do not pretend f294 face matched.",
-      "source_role_framing_note": "Same source f238 expression time; isolated side angle completeness only. Source f294 reveals side wardrobe context but different expression; do not pretend f294 face matched."
-    },
-    {
-      "id": "neighbor_rear",
-      "role": "neighbor",
-      "source_role_id": "neighbour",
-      "actor": "FR01.Neighbor",
-      "output_ordinal": 119,
-      "source_ordinal": 238,
-      "source_pts": 60928,
-      "time_base": "1/15360",
-      "yaw_deg": 180,
-      "review_view": "rear",
-      "source_direction_visible": false,
-      "source_view_limitation": "SOURCE REAR NOT VISIBLE; original f238 wardrobe motif only, do not claim source rear match",
-      "source_role_framing_note": "SOURCE REAR NOT VISIBLE; original f238 wardrobe motif only, do not claim source rear match"
     }
   ],
   "positions": [],
-  "expected_review": "Nine actual GHA 360 isolated role PNG (three views each) only; producer compare source actual left/candidate right, actual 360 coverage and A5/Kay look approval. No V1.1 production or scene acting gate."
+  "expected_review": "Three exact Uncle focused 360 correction only, source-left actual-right producer self-review, A5 and user after actual PNG. Grandma owner selected, existing Principal not custom; no other role re-render and no scene/product approval."
 }

@@ -133,15 +133,17 @@ def drop_focus(source,focus,cam,lights,w,f):
  if w.users==0:bpy.data.worlds.remove(w)
  return activate(source,f)
 def face_state(actual):
- # Proven exact static member for this authored-role batch; node direct material link and actual packed bytes.
- obj=bpy.data.objects[actual['head_object']];m=obj.active_material
- assert m.name==actual['head_mat'];nt=m.node_tree;n=nt.nodes.get('Image Texture')
- assert n and n.type=='TEX_IMAGE' and n.image and n.image.packed_file
- col=nt.nodes.get('Principled BSDF').inputs['Base Color']
- assert len(col.links)==1 and col.links[0].from_node==n and col.links[0].from_socket.name=='Color'
- sha_im=hashlib.sha256(n.image.packed_file.data).hexdigest()
- assert sha_im==actual['packed_composite_sha256']
- return {'head_object':obj.name,'head_mat':m.name,'image':n.image.name,'packed_composite_sha256':sha_im,'direct_color_link':True,'colorspace':n.image.colorspace_settings.name,'dimensions':list(n.image.size),'raw_owner_png_sha256':actual['raw_owner_png_sha256'],'source_member':actual['member']}
+ # Exact R14 native expression layer: base20 original genuine packed unchanged, genuine115 node inactive at requested n96/114/119; verify full actual linked chain + selector across source, isolated focus, lifecycle then restored.
+ obj=bpy.data.objects[actual['head_object']];m=obj.active_material;assert m.name==actual['head_mat'];nt=m.node_tree
+ base=nt.nodes.get('Image Texture');assert base and base.type=='TEX_IMAGE' and base.image and base.image.packed_file
+ s=actual['selector'];mix=nt.nodes[s['selector']];assert mix.type=='MIX_RGB' and mix.blend_type=='MIX'
+ assert mix.inputs[0].default_value==s['expected_factor']==0.0
+ assert len(mix.inputs[1].links)==1 and mix.inputs[1].links[0].from_node==base and mix.inputs[1].links[0].from_socket.name=='Color'
+ assert len(mix.inputs[2].links)==1;variant=mix.inputs[2].links[0].from_node;assert variant.type=='TEX_IMAGE' and variant.image.packed_file
+ assert hashlib.sha256(variant.image.packed_file.data).hexdigest()==s['packed_sha256'] and variant.image.get('owner_exact_png_sha256')==s['raw_sha256'] and variant.image.get('owner_exact_member')==s['member']
+ col=nt.nodes.get('Principled BSDF').inputs['Base Color'];assert len(col.links)==1 and col.links[0].from_node==mix and col.links[0].from_socket.name=='Color'
+ sha_im=hashlib.sha256(base.image.packed_file.data).hexdigest();assert sha_im==actual['packed_composite_sha256']
+ return {'head_object':obj.name,'head_mat':m.name,'image':base.image.name,'packed_composite_sha256':sha_im,'source_active_selector_match':True,'selector_node':mix.name,'actual_selector_factor':float(mix.inputs[0].default_value),'inactive_variant_sha256':s['packed_sha256'],'inactive_variant_raw_sha256':s['raw_sha256'],'colorspace':base.image.colorspace_settings.name,'dimensions':list(base.image.size),'raw_owner_png_sha256':actual['raw_owner_png_sha256'],'source_member':actual['member']}
 def render_actual(scene,cam,names,file,kind,actual_native_frame,exact_face=None):
  """Observe actual render lifecycle instead of a pre-call camera assertion."""
  expected_scene=scene.name;expected_camera=cam.name;expected_objects={o.name for o in scene.objects};events=[]
