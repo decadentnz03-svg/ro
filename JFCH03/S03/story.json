@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "full_source_roles": {
+    "lead": {
+      "source_actor_id": "older_black_hair_narrator_son",
+      "role": "source older brother narrates sister first, later asks to spell his own name",
+      "family_role": "older_black_hair_son",
+      "story_lead": true,
+      "location": "family living room, later street/bus",
+      "target": "Redhead"
+    },
+    "sister": {
+      "source_actor_id": "baby_white_hair_girl",
+      "role": "very young sister, spells words wrongly but is adored; drives the repeated gag",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "playroom blocks and family farewell",
+      "target": "SISTER03"
+    },
+    "dad": {
+      "source_actor_id": "muscular_dad",
+      "role": "muscular father receives the wrong MAMA label, bakes/carries wrong cake/rake product and joins family gag",
+      "family_role": "muscular_dad",
+      "story_lead": false,
+      "location": "living room + school sendoff",
+      "target": "DAD | R6"
+    },
+    "mom": {
+      "source_actor_id": "pale_longhair_mint_mom",
+      "role": "mother dotes on sister, points at cat, melts into couch at misspelling and later sews the child name onto backpack",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room and later table, outside",
+      "target": "MOM_REAL"
+    },
+    "dog": {
+      "source_actor_id": "family_dog",
+      "role": "existing yellow family pet; wrongly labelled cow; real dog later shares renamed cat payoff",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room, later doghouse",
+      "target": "DOG03"
+    },
+    "cat": {
+      "source_actor_id": "brown_white_cat",
+      "role": "mom points at cat; receives incorrect dog-name; later cat sleeps in doghouse",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room, outside",
+      "target": "CAT03"
+    },
+    "grandpa": {
+      "source_actor_id": "yellow_hat_grandpa",
+      "role": "grandpa is family spelling enforcer, grades wrong birthday card; finally praises misspelled resulting potato-name gag",
+      "family_role": "other",
+      "story_lead": false,
+      "location": "living room",
+      "target": "GRANDPA03"
+    }
+  },
+  "beats": [
+    {
+      "source_ordinals": [
+        0,
+        83
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom"
+      ],
+      "event": "Tiny sister stands on the actual two-level C/V alphabet stack, thrilled; older brother at image left raises both arms with huge worried eyes/open mouth, mother at right grins with hands forward while separate toy cubes fly. Actual original source lead expression MISC102; sister MISC47, Mom MISC59.",
+      "intent": "Introduce sister agency and comic contrast before wrong words. Dad/dog not visible in this shot.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        84,
+        115
+      ],
+      "roles": [
+        "sister",
+        "dog",
+        "dad"
+      ],
+      "event": "Dog left of tiny sister has red collar and happy pant; wrong COW (localized KUH) blocks arrive sequentially and settle by n48. Dad muscular arm/torso partly at right edge; camera begins tracking right, not a cut.",
+      "intent": "Dog remains dog; wrong word/referent only, no transformation. Preserve overlap into Mom/Papa gag.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        116,
+        163
+      ],
+      "roles": [
+        "sister",
+        "dad",
+        "dog"
+      ],
+      "event": "Source same camera pans right, first orange M block enters around n58/59 while COW and dog still visible, at n60 both dog and Dad visible; MOM blocks settled n66. Dad raises real screen-left hand toward face n72–81. Localized MAMA four letters preserve wrong parent.",
+      "intent": "Actual continuous C1/C2 pan with overlapping previous word; source wrong MOM not PAPA. Camera/props no fake cut or disappearance. Dad source smirking eyes/curved grin, genuine MISC4 candidate; exact native panel only, visual review pending.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        164,
+        229
+      ],
+      "roles": [
+        "sister",
+        "mom"
+      ],
+      "event": "Hard reaction cut n82; tiny sister near foreground left, raises black block arms to cheek and smiles; mother rear-right hands meet toward chest with genuine closed-eye toothy grin. Hearts signify affection (effects last).",
+      "intent": "Affection not criticism, daughter and mother roles clear. Keep real expression and relative positioning.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        230,
+        279
+      ],
+      "roles": [
+        "lead",
+        "mom",
+        "dad"
+      ],
+      "event": "Hard cut n115: Mom image LEFT foreground, muscular Dad CENTER REAR; older brother image RIGHT distressed hand to forehead. Sister/dog not visible. Mom worry eyes/open mouth through n127, both Mom and Dad change to exact source closed-eye grin at n128/F256; Dad raises one hand then lowers/smiles; Jax worried. Original lead source MISC20 throughout group, Dad source smile MISC4 candidate until n127 and exact MISC59 n128.",
+      "intent": "Family cannot tell her no; preserve relative role arrangement and emotional contrast; do not force all-cast tableau.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        280,
+        511
+      ],
+      "roles": [
+        "sister",
+        "mom",
+        "cat"
+      ],
+      "event": "Mom points at actual orange tabby cat n140–171; hard cut172 sister cat wrong BOG blocks (de-CH intentionally wrong BUND vs HUND), B lands n177, O n191, G n203, word holds through212. Hard cut213 to Mom on purple couch, affectionate exact source blush smile, sits n216–220, literal mint melt blobs appear n229–230, expand as drips through n255. Hearts n213–255; sign actual HOME SWEAT HOME visible, localized typo persists. Next hard cut256/F512.",
+      "intent": "Keep actual cat, wrong initial-letter spelling and source sequential block timing, mother affectionate seat→melt transformation, same persistent later spelling sign, no early payoff. Owner-approved BUND vs HUND and same de-CH sign spelling.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        512,
+        729
+      ],
+      "roles": [
+        "lead",
+        "dog",
+        "cat"
+      ],
+      "event": "Source n256–297 older brother image-left actually worried, cat centre and dog right; physical bowl DOG slides from cropped left (n277–280), settled center foreground, localized HUND. Hard cut298 to actual orange cat asleep inside blue/red doghouse, real dog looks from outside right, blue sleep Z. Hard cut328 to original purple couch, real dog sleeps on supine distressed teary lead torso (head right), blue Z drifts source-left through n354; source next hard cut365/F730.",
+      "intent": "Two distinct animal identities, sign and actual sleeping arrangement follow the misspelling.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        730,
+        997
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dad"
+      ],
+      "event": "Sister wants cake, letter blocks spell R-A-K-E; Dad walks in carrying rake and lights birthday candles on it; she is delighted.",
+      "intent": "Preserve exact word-similarity error/cause and literal rake payoff; German semantic word pair requires future approval/review.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        998,
+        1309
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "dad",
+        "grandpa"
+      ],
+      "event": "Narrator decides someone must teach her and calls strict Grandpa; he arrives through purple doors, marks misspelled HOME SWEAT HOME with red X, then grades birthday card D; lead horrified.",
+      "intent": "Establish strict correction, written evidence, role relationship and dramatic irony.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        1310,
+        1941
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "grandpa",
+        "mom",
+        "dad"
+      ],
+      "event": "Sister looks at Grandpa, takes deep breath; P-O-T-A-T-O blocks roll in; family watches, cane shakes. Grandpa praises perfect spelling, sister hugs him, lead compares his D card.",
+      "intent": "Grandpa hypocrisy and affectionate POTATO name gag, no premature reveal.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        1942,
+        2373
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "dad",
+        "grandpa"
+      ],
+      "event": "Lead points at himself and invites spelling his name; she hugs his leg, blocks P-O-O-P land. Family cheers while he protests; mother already sewing POOP onto blue backpack.",
+      "intent": "Keep intentionally embarrassing error and persistent matching localized physical label, not accidental corrected Jax.",
+      "prop_ids": []
+    },
+    {
+      "source_ordinals": [
+        2374,
+        2795
+      ],
+      "roles": [
+        "lead",
+        "sister",
+        "mom",
+        "dad",
+        "grandpa",
+        "dog"
+      ],
+      "event": "Next morning yellow bus arrives; family gathers outside, holds giant HAVE A GREAT DAY, POOP! banner matching backpack; lead embarrassed. Final caption asks viewer about name spelt wrong, last n1392–1397 abrupt bright source tail (retain total source runtime; exact tail treatment future scene decision).",
+      "intent": "Reveal banner only at intended beat, visible matching label and family reaction; preserve full duration 46.6 s, no later scene authored.",
+      "prop_ids": []
+    }
+  ],
+  "scene_scope": {
+    "scene": "S03",
+    "source_ordinals": [
+      512,
+      729
+    ],
+    "output_ordinals": [
+      256,
+      364
+    ],
+    "active_roles": [
+      "lead",
+      "dog",
+      "cat"
+    ]
+  }
+}

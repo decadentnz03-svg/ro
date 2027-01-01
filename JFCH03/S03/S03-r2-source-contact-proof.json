@@ -1,0 +1,65 @@
+{
+  "previous_native_sha256": "ae225b060b1987d2fcba66bd0056e93a44386d46c61a8a76273598b65da193e4",
+  "native_sha256": "a66ba07497ee8d4a5b2515f1c48f4b3f3eb5f930d718a3a56e4b755f660982bb",
+  "source_range": [
+    256,
+    364
+  ],
+  "source_C01_actor_fit": "Jax x-1.86 y2.44, Dog x2.52, camera aim fitted exact source first shot; Cat unchanged",
+  "source_C02_dog_placement": "x33.84 y-.34 source intentional right crop",
+  "source_C03_head_pitch": 0.55,
+  "real_dog_host_chest_support_z_adjustment": 0.04499983787536621,
+  "actual_support_basis": [
+    "Redhead | Torso",
+    "Dog · connected shoulder flesh"
+  ],
+  "source_supa_pose_arm_candidates": [
+    {
+      "score": 0.030945273769408744,
+      "quaternion": [
+        0.9596507549285889,
+        -0.09317449480295181,
+        -0.03795879706740379,
+        0.2625795602798462
+      ],
+      "projected_bbox": [
+        0.31714576482772827,
+        0.26592403650283813,
+        0.7387709617614746,
+        0.414529025554657
+      ],
+      "shoulder_gap": 0.0007452665013261139,
+      "shoulder_depth": 0,
+      "proximal": 0,
+      "direction": [
+        -0.15617375075817108,
+        -0.31234750151634216,
+        -0.9370425343513489
+      ]
+    },
+    {
+      "score": 0.0004476523825008627,
+      "quaternion": [
+        0.9999721646308899,
+        0.0,
+        -0.007462050765752792,
+        0.0
+      ],
+      "projected_bbox": [
+        0.22277876734733582,
+        0.5428518950939178,
+        0.7084481120109558,
+        0.7248699963092804
+      ],
+      "shoulder_gap": 0.003285179380327463,
+      "shoulder_depth": 0.003285179380327463,
+      "proximal": 0.434999942779541,
+      "direction": [
+        0.330350399017334,
+        0.0,
+        -0.9438583254814148
+      ]
+    }
+  ],
+  "scope": "Only actual source composition, existing sofa set dimensions/cushion positions, canonical existing Redhead neck/shoulder poses and real Dog root contact to chest, no actor/model redesign. Fresh actual geometry support retest required; no FX/render."
+}

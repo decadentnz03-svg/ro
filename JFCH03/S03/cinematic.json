@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "scene": "S03",
+  "segments": [
+    {
+      "range": [
+        256,
+        297
+      ],
+      "source_ordinals": [
+        512,
+        594
+      ],
+      "source_evidence": {
+        "path": "source-camera-evidence.json",
+        "sha256": "e47b4f418eca37cb6d5213d597ab2d6bfef3f1aabd661dd951c3be5864e4d45f"
+      },
+      "camera_intent": "Source older brother image left with arm extended, actual orange/white cat center foreground, real golden yellow dog red collar image-right; worried face and source head tilts down to actual cat bowl n275+. Dark bowl with red interior and white label DOG (de-CH HUND) is initially cropped at extreme left n256–276, slides into visible center n277–280, holds n280–297. Real cat stands behind bowl, real dog remains distinct right, no animal substitution/transformation. Source background purple doors mint wall/wood boards and source blue rug edge.",
+      "location_id": "family-livingroom",
+      "reason": "scene_start",
+      "reason_detail": "Source native perspective mild continuous push/track right around n270–297, original actual source crop partially cuts left protagonist and initial bowl; no arbitrary center shift, important geography cat center vs dog right. Source lens unknown, infer fit from photographed landmarks in frames 256/276/280/297.",
+      "depth_reason": "Actual distinct source physical room or native doghouse/lawn location; actual original source camera depth ray required.",
+      "transition": "start",
+      "continuous_path_limits": {
+        "max_step_world": 0.4,
+        "max_turn_degrees": 5.0,
+        "basis": "Actual source-motivated continuous slow camera drift/push, source hard cuts fixed; exact current provider camera path and numeric midpoint depth later."
+      },
+      "motion_expected": true,
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Native physical environment layered source props/actors/architecture, not a flat billboard.",
+      "view_reuse_reason": "Source purposeful view change and gag/character reaction; distinct native camera required.",
+      "set_reuse_reason": "Same actual native timeline contains separate physically modeled indoor source room and outside world doghouse, no relabeling one flat set."
+    },
+    {
+      "range": [
+        298,
+        327
+      ],
+      "source_ordinals": [
+        596,
+        654
+      ],
+      "source_evidence": {
+        "path": "source-camera-evidence.json",
+        "sha256": "e47b4f418eca37cb6d5213d597ab2d6bfef3f1aabd661dd951c3be5864e4d45f"
+      },
+      "camera_intent": "Orange tabby genuinely in blue wooden doghouse front opening with head down, front shins on blue floor, source blue floating Z above; actual golden dog red collar stands near rail outside foreground right looking left into house, rear/back cropped right and bottom deliberately. Source doghouse red gabled roof/trim, blue slatted panels, opening arch and right red rail, two red bowls on blue front platform. Yellow family exterior siding, white window frame, turquoise shutters, green lawn and tree/pole. Cat sleeps in doghouse, dog is not inside. No new actor.",
+      "location_id": "family-lawn-doghouse",
+      "reason": "location_change",
+      "reason_detail": "Source outside oblique down angle, blue/red house fills left/center, near real dog lower-right foreground partially cropped, yellow house façade behind. Slow continuous minor right tracking/scale over n298–327; original source direction no mirror.",
+      "depth_reason": "Actual distinct source physical room or native doghouse/lawn location; actual original source camera depth ray required.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.4,
+        "max_turn_degrees": 5.0,
+        "basis": "Actual source-motivated continuous slow camera drift/push, source hard cuts fixed; exact current provider camera path and numeric midpoint depth later."
+      },
+      "motion_expected": true,
+      "depth_context": "exterior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Native physical environment layered source props/actors/architecture, not a flat billboard.",
+      "view_reuse_reason": "Source purposeful view change and gag/character reaction; distinct native camera required.",
+      "set_reuse_reason": "Same actual native timeline contains separate physically modeled indoor source room and outside world doghouse, no relabeling one flat set."
+    },
+    {
+      "range": [
+        328,
+        364
+      ],
+      "source_ordinals": [
+        656,
+        728
+      ],
+      "source_evidence": {
+        "path": "source-camera-evidence.json",
+        "sha256": "e47b4f418eca37cb6d5213d597ab2d6bfef3f1aabd661dd951c3be5864e4d45f"
+      },
+      "camera_intent": "Original older brother lies supine along actual purple sofa, head image-right, torso/legs extend image-left (lower body cropped), one arm down toward near seat edge, source face genuinely teary Misc22. Actual real gold dog lies transversely across his chest/torso, head directed toward his chin, red collar intact. Dog cannot hover or sink through body; pose support chest and source contact. Yellow cushions behind actors. Blue Z source floats on left above dog n328–347, progressively clips at left n348–354, gone by n355. Source asleep dog remains while narrator distressed. No cat here.",
+      "location_id": "family-livingroom",
+      "reason": "reaction",
+      "reason_detail": "Source top-down diagonal couch camera, slow source right/down drift brings head and chest contact closer, purple seat/yellow cushions and lower rug edge. Preserve head-right/dog-left source orientation and actual support contact, no flipped video.",
+      "depth_reason": "Actual distinct source physical room or native doghouse/lawn location; actual original source camera depth ray required.",
+      "transition": "cut",
+      "continuous_path_limits": {
+        "max_step_world": 0.4,
+        "max_turn_degrees": 5.0,
+        "basis": "Actual source-motivated continuous slow camera drift/push, source hard cuts fixed; exact current provider camera path and numeric midpoint depth later."
+      },
+      "motion_expected": true,
+      "depth_context": "interior",
+      "minimum_distinct_art_hits": 1,
+      "depth_layers": "Native physical environment layered source props/actors/architecture, not a flat billboard.",
+      "view_reuse_reason": "Source purposeful view change and gag/character reaction; distinct native camera required.",
+      "set_reuse_reason": "Same actual native timeline contains separate physically modeled indoor source room and outside world doghouse, no relabeling one flat set."
+    }
+  ]
+}

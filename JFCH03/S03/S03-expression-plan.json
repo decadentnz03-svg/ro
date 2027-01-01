@@ -1,0 +1,34 @@
+{
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "archive_sha256": "4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f",
+  "source_visual_caveat": "Source apparent brow/eye/flat frown matches genuine Misc16 visually at n256–297; actual source teary round eyes/sad mouth matches genuine Misc22 at n328–364; original source asset filename not known. Genuine pack only, existing canonical MISC18 baseline and existing 102/20 preserved. Preload both new allowed reversible selector states once in current exact neutral donor; no custom face.",
+  "states": [
+    {
+      "role": "Redhead",
+      "range": [
+        256,
+        297
+      ],
+      "Misc_ID": 16,
+      "member": {
+        "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+        "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+        "bytes": 15987
+      }
+    },
+    {
+      "role": "Redhead",
+      "range": [
+        328,
+        364
+      ],
+      "Misc_ID": 22,
+      "member": {
+        "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+        "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+        "bytes": 15214
+      }
+    }
+  ],
+  "nonhuman": "Existing approved CAT03/DOG03 models, source sleep read via actual rig posture/head placement, no new species/model or invented humanoid face. Source collar/coat unchanged; eyes only existing actual rig safe if needed."
+}

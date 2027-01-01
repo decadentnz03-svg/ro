@@ -1,0 +1,2909 @@
+{
+  "schema": 1,
+  "episode": "JFCH03",
+  "scene": "S03",
+  "source_sha256": "05acb9d2396d2bfea2790c73658cde6716e25ed40852de3a5a9be644bdb1d7fb",
+  "source_clock_sha256": "05eb5d17c59cbf111262fa3165a84f786df0b568f06722f512819bf6327e108d",
+  "previous_source_scene_end": [
+    255,
+    511
+  ],
+  "global_output_range": [
+    256,
+    364
+  ],
+  "source_inclusive_range": [
+    512,
+    729
+  ],
+  "next_source_hard_cut": [
+    365,
+    730
+  ],
+  "duration_output": "109/30",
+  "source_timebase": "1/15360",
+  "source_shots": [
+    {
+      "id": "S03-C01",
+      "n": [
+        256,
+        297
+      ],
+      "F": [
+        512,
+        595
+      ],
+      "camera_cut": "hard cut n256 from prior Mom melting to trio",
+      "roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "action": "Source older brother image left with arm extended, actual orange/white cat center foreground, real golden yellow dog red collar image-right; worried face and source head tilts down to actual cat bowl n275+. Dark bowl with red interior and white label DOG (de-CH HUND) is initially cropped at extreme left n256–276, slides into visible center n277–280, holds n280–297. Real cat stands behind bowl, real dog remains distinct right, no animal substitution/transformation. Source background purple doors mint wall/wood boards and source blue rug edge.",
+      "camera": "Source native perspective mild continuous push/track right around n270–297, original actual source crop partially cuts left protagonist and initial bowl; no arbitrary center shift, important geography cat center vs dog right. Source lens unknown, infer fit from photographed landmarks in frames 256/276/280/297."
+    },
+    {
+      "id": "S03-C02",
+      "n": [
+        298,
+        327
+      ],
+      "F": [
+        596,
+        655
+      ],
+      "camera_cut": "hard cut source interior to exterior n298",
+      "roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "action": "Orange tabby genuinely in blue wooden doghouse front opening with head down, front shins on blue floor, source blue floating Z above; actual golden dog red collar stands near rail outside foreground right looking left into house, rear/back cropped right and bottom deliberately. Source doghouse red gabled roof/trim, blue slatted panels, opening arch and right red rail, two red bowls on blue front platform. Yellow family exterior siding, white window frame, turquoise shutters, green lawn and tree/pole. Cat sleeps in doghouse, dog is not inside. No new actor.",
+      "camera": "Source outside oblique down angle, blue/red house fills left/center, near real dog lower-right foreground partially cropped, yellow house façade behind. Slow continuous minor right tracking/scale over n298–327; original source direction no mirror."
+    },
+    {
+      "id": "S03-C03",
+      "n": [
+        328,
+        364
+      ],
+      "F": [
+        656,
+        729
+      ],
+      "camera_cut": "hard cut to indoor sofa n328; last source frame 364; next actual n365/F730",
+      "roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "action": "Original older brother lies supine along actual purple sofa, head image-right, torso/legs extend image-left (lower body cropped), one arm down toward near seat edge, source face genuinely teary Misc22. Actual real gold dog lies transversely across his chest/torso, head directed toward his chin, red collar intact. Dog cannot hover or sink through body; pose support chest and source contact. Yellow cushions behind actors. Blue Z source floats on left above dog n328–347, progressively clips at left n348–354, gone by n355. Source asleep dog remains while narrator distressed. No cat here.",
+      "camera": "Source top-down diagonal couch camera, slow source right/down drift brings head and chest contact closer, purple seat/yellow cushions and lower rug edge. Preserve head-right/dog-left source orientation and actual support contact, no flipped video."
+    }
+  ],
+  "frames": [
+    {
+      "global_output_n": 256,
+      "scene_local_n": 0,
+      "blender_frame_proposal": 1,
+      "source_F": 512,
+      "source_pts": 131072,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "36f0b647d77e0911d603126984692f7fdba781a69bf0398eb66db4857bf53a47",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "SO",
+      "localized_caption_draft": "ALSO",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 257,
+      "scene_local_n": 1,
+      "blender_frame_proposal": 2,
+      "source_F": 514,
+      "source_pts": 131584,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "82b67f259f70a6723de698f014469fce63b479eb9692eba990208184499827c6",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "SO",
+      "localized_caption_draft": "ALSO",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 258,
+      "scene_local_n": 2,
+      "blender_frame_proposal": 3,
+      "source_F": 516,
+      "source_pts": 132096,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "3c9924422059cc494dbb67d6593a6cb2a04bfc6b6f80b779055108b0408408e3",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "SO",
+      "localized_caption_draft": "ALSO",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 259,
+      "scene_local_n": 3,
+      "blender_frame_proposal": 4,
+      "source_F": 518,
+      "source_pts": 132608,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "eac795ad5c71096952e9923e199399e7d091ba6df5ef6e5eb633cb6b082774f5",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "SO",
+      "localized_caption_draft": "ALSO",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 260,
+      "scene_local_n": 4,
+      "blender_frame_proposal": 5,
+      "source_F": 520,
+      "source_pts": 133120,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "470adf6aacc71f7cc4fed0df5fff703cfd7fc9088c1d970f1d8058fd31d0d4ad",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NOW",
+      "localized_caption_draft": "HEISST",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 261,
+      "scene_local_n": 5,
+      "blender_frame_proposal": 6,
+      "source_F": 522,
+      "source_pts": 133632,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "2963818bed62d694492242a3665f58aa80ef651daee3fd2ba2290a7edc39d160",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NOW",
+      "localized_caption_draft": "HEISST",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 262,
+      "scene_local_n": 6,
+      "blender_frame_proposal": 7,
+      "source_F": 524,
+      "source_pts": 134144,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a52e159443b68abd085dbd9ff15b82a66c5deb9b3c7a41d86e49a56600be6d82",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NOW",
+      "localized_caption_draft": "HEISST",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 263,
+      "scene_local_n": 7,
+      "blender_frame_proposal": 8,
+      "source_F": 526,
+      "source_pts": 134656,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b92ff7a260dc3b722ab98d8911c61e180e6e19d415b8f17f53abe745ed910b5f",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NOW",
+      "localized_caption_draft": "HEISST",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 264,
+      "scene_local_n": 8,
+      "blender_frame_proposal": 9,
+      "source_F": 528,
+      "source_pts": 135168,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b9fbbdbc91483a527a0ccce703f74651a18b57ffc9f1db51c43ffcfb3fdafd40",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NOW",
+      "localized_caption_draft": "HEISST",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 265,
+      "scene_local_n": 9,
+      "blender_frame_proposal": 10,
+      "source_F": 530,
+      "source_pts": 135680,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4c2572ebf17b8067f14f9b0e939deb2dca53db02f081fd21678850b29bdfe6c4",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NOW",
+      "localized_caption_draft": "HEISST",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 266,
+      "scene_local_n": 10,
+      "blender_frame_proposal": 11,
+      "source_F": 532,
+      "source_pts": 136192,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "20cc2ad066bbdab92b3f01fcc81eaa6f684307df16041b3341ad4cc1f7fb463d",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NOW",
+      "localized_caption_draft": "HEISST",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 267,
+      "scene_local_n": 11,
+      "blender_frame_proposal": 12,
+      "source_F": 534,
+      "source_pts": 136704,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "e7ae993457abcdd1bd51658c2e22a0b73148af2870593d76e0da41d667875f65",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 268,
+      "scene_local_n": 12,
+      "blender_frame_proposal": 13,
+      "source_F": 536,
+      "source_pts": 137216,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "65b87f4386bca6cd8c90f0ff21260030cbbb202efd4caffe17ba5452e8ec5ff5",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 269,
+      "scene_local_n": 13,
+      "blender_frame_proposal": 14,
+      "source_F": 538,
+      "source_pts": 137728,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a6302532cffd40fcf309a818e3b9e5403ec0f87485b9309e32fbffc2fb56386a",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 270,
+      "scene_local_n": 14,
+      "blender_frame_proposal": 15,
+      "source_F": 540,
+      "source_pts": 138240,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "7becb94dd9974c2539fddaa057abd1cdd66c3701717bea02ff79f4e95e74978d",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "OUR",
+      "localized_caption_draft": "UNSER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 271,
+      "scene_local_n": 15,
+      "blender_frame_proposal": 16,
+      "source_F": 542,
+      "source_pts": 138752,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5d0e263416bc0576a569bb7946ed56985a2d0b33f18257a7fa8039b319eb39ab",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 272,
+      "scene_local_n": 16,
+      "blender_frame_proposal": 17,
+      "source_F": 544,
+      "source_pts": 139264,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "b0f96b5485075b1c964231d8d45e31c43cd2b8681245501556f354158e0f56a6",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 273,
+      "scene_local_n": 17,
+      "blender_frame_proposal": 18,
+      "source_F": 546,
+      "source_pts": 139776,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "0760266e940e7a059ea6c054a9f416fa757aab9f0702616338f1dff2a576639a",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 274,
+      "scene_local_n": 18,
+      "blender_frame_proposal": 19,
+      "source_F": 548,
+      "source_pts": 140288,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "fc3ffb6deec4a5b9c9990d2dfcdcf7151712411d5c192cab3e8d17fd754b0c1a",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 275,
+      "scene_local_n": 19,
+      "blender_frame_proposal": 20,
+      "source_F": 550,
+      "source_pts": 140800,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "2921630184879944d08af0203e644cfdeb3ab3542cb120bfd7a94311e34fa3e1",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 276,
+      "scene_local_n": 20,
+      "blender_frame_proposal": 21,
+      "source_F": 552,
+      "source_pts": 141312,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "cd97c8b74efce594e070d377254e2054e1ec8fecb454713048754a2d016d7119",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "CAT",
+      "localized_caption_draft": "KATER",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "left edge partially cropped on floor"
+    },
+    {
+      "global_output_n": 277,
+      "scene_local_n": 21,
+      "blender_frame_proposal": 22,
+      "source_F": 554,
+      "source_pts": 141824,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4c14a100ae46689159d41ebf1c3b4dc5859a4f048838d935b9c040ab7d3f9778",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "IS",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "slides center foreground"
+    },
+    {
+      "global_output_n": 278,
+      "scene_local_n": 22,
+      "blender_frame_proposal": 23,
+      "source_F": 556,
+      "source_pts": 142336,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "2b122e1ba3ecd888ddf98d80a0874f0c9d4e6baaefbde0e4e0c1b447e2e55de8",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "IS",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "slides center foreground"
+    },
+    {
+      "global_output_n": 279,
+      "scene_local_n": 23,
+      "blender_frame_proposal": 24,
+      "source_F": 558,
+      "source_pts": 142848,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "fe66d3707030165fe2acdb609f4583030bc5f791c7460efd7858782eeaa77efa",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "IS",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "slides center foreground"
+    },
+    {
+      "global_output_n": 280,
+      "scene_local_n": 24,
+      "blender_frame_proposal": 25,
+      "source_F": 560,
+      "source_pts": 143360,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "51135001752305d7e60f9cbd0ea33ad3e609690c58881cf0932b0281057c4a0a",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NAMED",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 281,
+      "scene_local_n": 25,
+      "blender_frame_proposal": 26,
+      "source_F": 562,
+      "source_pts": 143872,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "cfe25af831093e3b37e61be246e3e7ec27a11c004ffa4e21287a12f2921c79b6",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NAMED",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 282,
+      "scene_local_n": 26,
+      "blender_frame_proposal": 27,
+      "source_F": 564,
+      "source_pts": 144384,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ea5bd09d0509ab58a7f446b63d78764664be8fa44eb65175d681cd54c6a96866",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NAMED",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 283,
+      "scene_local_n": 27,
+      "blender_frame_proposal": 28,
+      "source_F": 566,
+      "source_pts": 144896,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "146960283fc50690340ec4e416caed7a130bd2209066f10d918e318993eeef0e",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NAMED",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 284,
+      "scene_local_n": 28,
+      "blender_frame_proposal": 29,
+      "source_F": 568,
+      "source_pts": 145408,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a36ef4e8466eb2bdb2b68ada93f34c40d511a4f5d3f3ce3046b7e91a6159d53f",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NAMED",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 285,
+      "scene_local_n": 29,
+      "blender_frame_proposal": 30,
+      "source_F": 570,
+      "source_pts": 145920,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ba2804f95dd7949c9267c81544ef414e61022d27ad68d36b282ccfa499808e00",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NAMED",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 286,
+      "scene_local_n": 30,
+      "blender_frame_proposal": 31,
+      "source_F": 572,
+      "source_pts": 146432,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c8abbba09938a87f6b735172f4d0317ca4a308fc8f99fec8aea60efc419d5527",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NAMED",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 287,
+      "scene_local_n": 31,
+      "blender_frame_proposal": 32,
+      "source_F": 574,
+      "source_pts": 146944,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "331c19f0cd68d999ea37aad16172cc6b9481d8c066842c54caa7bb86e0d9223e",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "NAMED",
+      "localized_caption_draft": "JETZT",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 288,
+      "scene_local_n": 32,
+      "blender_frame_proposal": 33,
+      "source_F": 576,
+      "source_pts": 147456,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6992c6e778f7100b00e979817125fe1e0e76612e4e1a044dee3f82e43db34e6c",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 289,
+      "scene_local_n": 33,
+      "blender_frame_proposal": 34,
+      "source_F": 578,
+      "source_pts": 147968,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "d2b0877679179247cfa03dac2cac21f4fe0a69d56f654b6a6d30aaf365b26630",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 290,
+      "scene_local_n": 34,
+      "blender_frame_proposal": 35,
+      "source_F": 580,
+      "source_pts": 148480,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4ecaeeb14e86300519f74fbaebd47be7f886f3e3f8cb4c048e6c25fabfa72d18",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 291,
+      "scene_local_n": 35,
+      "blender_frame_proposal": 36,
+      "source_F": 582,
+      "source_pts": 148992,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "9fac73ab4905b72723e729abf4b88342dc2ba7bc1f3147a69a6bcbd61b0487b1",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 292,
+      "scene_local_n": 36,
+      "blender_frame_proposal": 37,
+      "source_F": 584,
+      "source_pts": 149504,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ebe433eef3b8355c0ced60ff0e8d3593b93b7e792b627de5368b8af7b5d07916",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 293,
+      "scene_local_n": 37,
+      "blender_frame_proposal": 38,
+      "source_F": 586,
+      "source_pts": 150016,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "d93ed0d0d8e3b4f9058727265a77b56de5f87b254b92cf97fa05b45471c9d690",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 294,
+      "scene_local_n": 38,
+      "blender_frame_proposal": 39,
+      "source_F": 588,
+      "source_pts": 150528,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a91152a03e12d76577dd00c81b562a8a60166a9f25e0890a3cd2e0fab8155fe6",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 295,
+      "scene_local_n": 39,
+      "blender_frame_proposal": 40,
+      "source_F": 590,
+      "source_pts": 151040,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "343aa5926441432676a29d3e765abf49b134c49564520d16bdf99d86d87b6cb6",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 296,
+      "scene_local_n": 40,
+      "blender_frame_proposal": 41,
+      "source_F": 592,
+      "source_pts": 151552,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "912c3b3884eb92095c728c91feefb2faaced56e4bf24cceb5bcf9aefa0e2e4d4",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 297,
+      "scene_local_n": 41,
+      "blender_frame_proposal": 42,
+      "source_F": 594,
+      "source_pts": 152064,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "fb38b55825dce8ba062143f3975be2349082b32e8076f5348cedd0746034fd66",
+      "source_camera_segment": "S03-C01",
+      "source_visible_roles": [
+        "Redhead",
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 16,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png",
+            "sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "bytes": 15987
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": "HUND frontal label settled at cat feet"
+    },
+    {
+      "global_output_n": 298,
+      "scene_local_n": 42,
+      "blender_frame_proposal": 43,
+      "source_F": 596,
+      "source_pts": 152576,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "7924adbb982b0a5ae803fa235a9fe8645a978599839ed668e4fadd586beb830f",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 299,
+      "scene_local_n": 43,
+      "blender_frame_proposal": 44,
+      "source_F": 598,
+      "source_pts": 153088,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "05670ec5655d6664caa7c0d58205239c386ee2e356ea8f3424424585798f8e96",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 300,
+      "scene_local_n": 44,
+      "blender_frame_proposal": 45,
+      "source_F": 600,
+      "source_pts": 153600,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "aa219b63ad0122b5807acc1fabc085362206a7c734fccf7fa52f0131640f9546",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HE",
+      "localized_caption_draft": "ER",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 301,
+      "scene_local_n": 45,
+      "blender_frame_proposal": 46,
+      "source_F": 602,
+      "source_pts": 154112,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "189d6d24d0a71ba4cc38a88be144accb6bb8102736690b97bac162739a8f4678",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HE",
+      "localized_caption_draft": "ER",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 302,
+      "scene_local_n": 46,
+      "blender_frame_proposal": 47,
+      "source_F": 604,
+      "source_pts": 154624,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "fb13df9043001fd8f54a7b37f6453b190df259a5cee52074c93310223ceb6c99",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 303,
+      "scene_local_n": 47,
+      "blender_frame_proposal": 48,
+      "source_F": 606,
+      "source_pts": 155136,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "7d450d816dd11904026d867f8b7dc01005ad5da986bc2c9b0a7c70a6268902e1",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 304,
+      "scene_local_n": 48,
+      "blender_frame_proposal": 49,
+      "source_F": 608,
+      "source_pts": 155648,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "e34ae5b05f8050c147a2e9f8e491a0549fefa8b1612e0c4cc1479b19412e8778",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 305,
+      "scene_local_n": 49,
+      "blender_frame_proposal": 50,
+      "source_F": 610,
+      "source_pts": 156160,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "29659dd0cf90b65e5815eb2f4dfda26af7ae88dcb135f71bdb816105c3a07047",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 306,
+      "scene_local_n": 50,
+      "blender_frame_proposal": 51,
+      "source_F": 612,
+      "source_pts": 156672,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "370df13ea230ac01aad01ceb660418604f0a159e925eba9c9ae7432918bd44da",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 307,
+      "scene_local_n": 51,
+      "blender_frame_proposal": 52,
+      "source_F": 614,
+      "source_pts": 157184,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "7cfce371828128f5f9e33a51cb2f2f21aece9d5c3aed2763d62a82fea93471e8",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 308,
+      "scene_local_n": 52,
+      "blender_frame_proposal": 53,
+      "source_F": 616,
+      "source_pts": 157696,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "cb0eec9b411671e6a9e8adb71f029ed6699468bf74dfd7eae3d2ad73aa565686",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 309,
+      "scene_local_n": 53,
+      "blender_frame_proposal": 54,
+      "source_F": 618,
+      "source_pts": 158208,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "5bf48efb26d014fd281887f4d8275b9de530dbecbc569249c7b310e348b13a21",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 310,
+      "scene_local_n": 54,
+      "blender_frame_proposal": 55,
+      "source_F": 620,
+      "source_pts": 158720,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "00b9dce82a179328f38897c8f67445a06b8ef6d336b4e8798142a833326202c6",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "IN",
+      "localized_caption_draft": "IN",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 311,
+      "scene_local_n": 55,
+      "blender_frame_proposal": 56,
+      "source_F": 622,
+      "source_pts": 159232,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "f2a1a97e502318b0af1da833d923bb9b786f697dd6267dff28998e71b35b6610",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "IN",
+      "localized_caption_draft": "IN",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 312,
+      "scene_local_n": 56,
+      "blender_frame_proposal": 57,
+      "source_F": 624,
+      "source_pts": 159744,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "17e686a6bdac5c790322fffef1130c81c94c4788c55e7af2403870da7abc1d7c",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "THE",
+      "localized_caption_draft": "DER",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 313,
+      "scene_local_n": 57,
+      "blender_frame_proposal": 58,
+      "source_F": 626,
+      "source_pts": 160256,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "fc09ca9815e2dd14ec811eb16f2b60cc0b5578a5e19ce4adaf2d61e46a478e0a",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "THE",
+      "localized_caption_draft": "DER",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 314,
+      "scene_local_n": 58,
+      "blender_frame_proposal": 59,
+      "source_F": 628,
+      "source_pts": 160768,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a6b857cc3dc70631de7ad5cf22738a972a404ea84c847fd9022d0d2e830660a0",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 315,
+      "scene_local_n": 59,
+      "blender_frame_proposal": 60,
+      "source_F": 630,
+      "source_pts": 161280,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6d8c5bfd566e763ae1890bd0745753dac2877374a2996c9f576ec334a7696c5c",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 316,
+      "scene_local_n": 60,
+      "blender_frame_proposal": 61,
+      "source_F": 632,
+      "source_pts": 161792,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "8420c45ffa2d34217bc387f12cfcf5b7b3d7db4ac85fa36115d91bef597342f6",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 317,
+      "scene_local_n": 61,
+      "blender_frame_proposal": 62,
+      "source_F": 634,
+      "source_pts": 162304,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "1734fe121394ce22a914ada0b65a4d35cb62af39347f30b2049027439df32341",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 318,
+      "scene_local_n": 62,
+      "blender_frame_proposal": 63,
+      "source_F": 636,
+      "source_pts": 162816,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "4736cef9a0e02afd5284598b4f596537e21b5d0a316774ac067e701f2001a366",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 319,
+      "scene_local_n": 63,
+      "blender_frame_proposal": 64,
+      "source_F": 638,
+      "source_pts": 163328,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "cadaafadd2c036a9969ef9d77e37f020a58673c8ff0176462db702bf4f4736d5",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 320,
+      "scene_local_n": 64,
+      "blender_frame_proposal": 65,
+      "source_F": 640,
+      "source_pts": 163840,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "aafde6bc14271e8f2e72b7a8e43233af28b6b8f23df8016415bf63d27b6b5b0f",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HOUSE",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 321,
+      "scene_local_n": 65,
+      "blender_frame_proposal": 66,
+      "source_F": 642,
+      "source_pts": 164352,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "2de81157c871ea09c9835117c1619012ca0e744322cd664de3a8323f18e13a72",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HOUSE",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 322,
+      "scene_local_n": 66,
+      "blender_frame_proposal": 67,
+      "source_F": 644,
+      "source_pts": 164864,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "f1906d5f14c098bf6ab43230ae4836d6c28587632ede0a69e197e8d6411326a2",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HOUSE",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 323,
+      "scene_local_n": 67,
+      "blender_frame_proposal": 68,
+      "source_F": 646,
+      "source_pts": 165376,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "38efe1d29440b2c676b1ea14fe79014c2d98d8fa25d5fc417e9069ccc85d226c",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HOUSE",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 324,
+      "scene_local_n": 68,
+      "blender_frame_proposal": 69,
+      "source_F": 648,
+      "source_pts": 165888,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c0616d3e279a71804bec5375e105cac47e8be619323bdb682c296920183a3223",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HOUSE",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 325,
+      "scene_local_n": 69,
+      "blender_frame_proposal": 70,
+      "source_F": 650,
+      "source_pts": 166400,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c0c4f44225a053c2621d0b8f58c61176dbe92231abc08a6ac560ca893ef99446",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HOUSE",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 326,
+      "scene_local_n": 70,
+      "blender_frame_proposal": 71,
+      "source_F": 652,
+      "source_pts": 166912,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "43dc6acc1efca019166864d064d8bc47fc90367010e2c1b7e54b8c021da43b6d",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HOUSE",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 327,
+      "scene_local_n": 71,
+      "blender_frame_proposal": 72,
+      "source_F": 654,
+      "source_pts": 167424,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c406340d68660e20bb0a58d3136acb59c7eb4f057907ce7c41c956ebedb3dbbb",
+      "source_camera_segment": "S03-C02",
+      "source_visible_roles": [
+        "CAT03",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {},
+      "source_caption": "HOUSE",
+      "localized_caption_draft": "HUNDEHÜTTE",
+      "source_sleep_fx": "cat interior blue Z",
+      "source_actual_bowl_state": "two separate red bowls on doghouse deck"
+    },
+    {
+      "global_output_n": 328,
+      "scene_local_n": 72,
+      "blender_frame_proposal": 73,
+      "source_F": 656,
+      "source_pts": 167936,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "d2dc8bff0b833e48b5d9809bda01ae5fa1927bdc83f65113df4f95ccd5ea89a8",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "THE",
+      "localized_caption_draft": "DER",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 329,
+      "scene_local_n": 73,
+      "blender_frame_proposal": 74,
+      "source_F": 658,
+      "source_pts": 168448,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "2de45e038366017419b74c75cb13872084047432f270c3108b4cc17fa0b4ce81",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "THE",
+      "localized_caption_draft": "DER",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 330,
+      "scene_local_n": 74,
+      "blender_frame_proposal": 75,
+      "source_F": 660,
+      "source_pts": 168960,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "16cd93f09c14bfa8645280761fac4d82e2577ed091061ab5082855ecc7199cfe",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "THE",
+      "localized_caption_draft": "DER",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 331,
+      "scene_local_n": 75,
+      "blender_frame_proposal": 76,
+      "source_F": 662,
+      "source_pts": 169472,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "63fdb3fd02da888b95ebbb8cf86b8d62f2557dcb82308788b88be2ca588df06e",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "THE",
+      "localized_caption_draft": "DER",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 332,
+      "scene_local_n": 76,
+      "blender_frame_proposal": 77,
+      "source_F": 664,
+      "source_pts": 169984,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a70e17379feb539bba2ae6fdb2492e96144ab56dd1e993ccdf9e91a35a369239",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "REAL",
+      "localized_caption_draft": "ECHTE",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 333,
+      "scene_local_n": 77,
+      "blender_frame_proposal": 78,
+      "source_F": 666,
+      "source_pts": 170496,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "9c98c2cb902fbff2925071f1476e92c0ac2794e847161cefedb7096015403742",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "REAL",
+      "localized_caption_draft": "ECHTE",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 334,
+      "scene_local_n": 78,
+      "blender_frame_proposal": 79,
+      "source_F": 668,
+      "source_pts": 171008,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "8a3c594c26ce71533ade64ad557dcce18ef807b0ccd3c1a17ce2da237404eb5f",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "REAL",
+      "localized_caption_draft": "ECHTE",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 335,
+      "scene_local_n": 79,
+      "blender_frame_proposal": 80,
+      "source_F": 670,
+      "source_pts": 171520,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6c83bc093424957866c8cabb3c7a081e56b497a9cc9b23995d45cc35b276effe",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "REAL",
+      "localized_caption_draft": "ECHTE",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 336,
+      "scene_local_n": 80,
+      "blender_frame_proposal": 81,
+      "source_F": 672,
+      "source_pts": 172032,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "01f2788a66e6d90f0518a0c27926bdf8888018b87d7935106da5db7d81d1be63",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "REAL",
+      "localized_caption_draft": "ECHTE",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 337,
+      "scene_local_n": 81,
+      "blender_frame_proposal": 82,
+      "source_F": 674,
+      "source_pts": 172544,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "be744d89951956897e6a2898800d1dac0b411cb1f0258f7029f6e60852e9d2b4",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "REAL",
+      "localized_caption_draft": "ECHTE",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 338,
+      "scene_local_n": 82,
+      "blender_frame_proposal": 83,
+      "source_F": 676,
+      "source_pts": 173056,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "fd2ff5ca7b1af8f3b074887301cdec5de6d837769b952d08ccff6a94ffeb1af6",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "REAL",
+      "localized_caption_draft": "ECHTE",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 339,
+      "scene_local_n": 83,
+      "blender_frame_proposal": 84,
+      "source_F": 678,
+      "source_pts": 173568,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "742c2dc8bc12c10618f046b84dc6b3a94ef45c45fb51449a8f471faf70353fa6",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 340,
+      "scene_local_n": 84,
+      "blender_frame_proposal": 85,
+      "source_F": 680,
+      "source_pts": 174080,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "505319776cdeda2145a4e2cb9514143364a92e02e55dd0507d3143a9889a1c51",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 341,
+      "scene_local_n": 85,
+      "blender_frame_proposal": 86,
+      "source_F": 682,
+      "source_pts": 174592,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "9f4dd75be983a1eff0ba1cab29eaeb164fe32991d6bb8d4866c78248c2e07091",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 342,
+      "scene_local_n": 86,
+      "blender_frame_proposal": 87,
+      "source_F": 684,
+      "source_pts": 175104,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "ac7d7cdf5e12a5986473b7999875022cb1c3ee78547d4a0f86f8c6c6385c94bc",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 343,
+      "scene_local_n": 87,
+      "blender_frame_proposal": 88,
+      "source_F": 686,
+      "source_pts": 175616,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "1339b291c6ab1642f11c30356396ea5bbe9d1dd5bb7422f0a0377fc055233ab6",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 344,
+      "scene_local_n": 88,
+      "blender_frame_proposal": 89,
+      "source_F": 688,
+      "source_pts": 176128,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "6f263bc485ad2cfd87800c3e3a6161bc216f14c09b9a8702a50bc63b6c6a6c7b",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 345,
+      "scene_local_n": 89,
+      "blender_frame_proposal": 90,
+      "source_F": 690,
+      "source_pts": 176640,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "2e11e1f218013040f320df3321bd90f6281ba1c6344be3a809ce0fa0aff8f457",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 346,
+      "scene_local_n": 90,
+      "blender_frame_proposal": 91,
+      "source_F": 692,
+      "source_pts": 177152,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "cf60e3a9a7c8fdd6e3c545157736ea093fcc59a64b001a13966a568188f13d91",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 347,
+      "scene_local_n": 91,
+      "blender_frame_proposal": 92,
+      "source_F": 694,
+      "source_pts": 177664,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "d5df8a348de7761a38f343dc83ac2ba1936b8cf13f749492ab968d559b7105b9",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "DOG",
+      "localized_caption_draft": "HUND",
+      "source_sleep_fx": "dog blue Z visible",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 348,
+      "scene_local_n": 92,
+      "blender_frame_proposal": 93,
+      "source_F": 696,
+      "source_pts": 178176,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "836995f16af0799fbea5963a5949e77d4742deb4f06d2da107dcc241b098f70e",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "dog blue Z partially source-cropped",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 349,
+      "scene_local_n": 93,
+      "blender_frame_proposal": 94,
+      "source_F": 698,
+      "source_pts": 178688,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "3470d1af1d09975414c5f21c09bf96a6de8310ccb303ea9fcc366c66547b1261",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "dog blue Z partially source-cropped",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 350,
+      "scene_local_n": 94,
+      "blender_frame_proposal": 95,
+      "source_F": 700,
+      "source_pts": 179200,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "948498f5cffce3b6c6209c3f1344a1dceb9d67b1840516f939650f0b2c29bb0a",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "dog blue Z partially source-cropped",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 351,
+      "scene_local_n": 95,
+      "blender_frame_proposal": 96,
+      "source_F": 702,
+      "source_pts": 179712,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "3ffa0ef17b15ad958f0c7cb0b078e3b90afc23ebca64e3e41c4eec83f2f8176a",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "dog blue Z partially source-cropped",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 352,
+      "scene_local_n": 96,
+      "blender_frame_proposal": 97,
+      "source_F": 704,
+      "source_pts": 180224,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "e29e6a99024b94d0d8920be2d6a73f2a65e3036321ca179e59ebb0c00762871e",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "dog blue Z partially source-cropped",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 353,
+      "scene_local_n": 97,
+      "blender_frame_proposal": 98,
+      "source_F": 706,
+      "source_pts": 180736,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "8d9f3457ea8e6df4ff93e52f621267837b97481d319dd5278b58233ddd8d26a2",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "dog blue Z partially source-cropped",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 354,
+      "scene_local_n": 98,
+      "blender_frame_proposal": 99,
+      "source_F": 708,
+      "source_pts": 181248,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "af474c693896baad088b3c759a7d1fd8c12f0527e8b3e04719f1029be9782f75",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "SLEEPS",
+      "localized_caption_draft": "SCHLÄFT",
+      "source_sleep_fx": "dog blue Z partially source-cropped",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 355,
+      "scene_local_n": 99,
+      "blender_frame_proposal": 100,
+      "source_F": 710,
+      "source_pts": 181760,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "11284be180b6af1ed4ce75389b1958c93a1cc9b093483f8e8f52905b96934843",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ON",
+      "localized_caption_draft": "AUF",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 356,
+      "scene_local_n": 100,
+      "blender_frame_proposal": 101,
+      "source_F": 712,
+      "source_pts": 182272,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "23a449bf6eeb6be03f1b48d37417b05932b4f5b2786d433b28787b3dd36d15b7",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ON",
+      "localized_caption_draft": "AUF",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 357,
+      "scene_local_n": 101,
+      "blender_frame_proposal": 102,
+      "source_F": 714,
+      "source_pts": 182784,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "064371aa1bad4f66d54a8cb64ac0b99980839156d09a26efb5b94c2cc52e0f27",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ON",
+      "localized_caption_draft": "AUF",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 358,
+      "scene_local_n": 102,
+      "blender_frame_proposal": 103,
+      "source_F": 716,
+      "source_pts": 183296,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "fa2dd890bbd825765c1a1754048557f0c274e9ca5b13373a381365e33546bbd1",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ON",
+      "localized_caption_draft": "AUF",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 359,
+      "scene_local_n": 103,
+      "blender_frame_proposal": 104,
+      "source_F": 718,
+      "source_pts": 183808,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "c49b7505dacdc89d4df9b0b42346424e16949ed70b71aca7f2b55f6214d31f6e",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ON",
+      "localized_caption_draft": "AUF",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 360,
+      "scene_local_n": 104,
+      "blender_frame_proposal": 105,
+      "source_F": 720,
+      "source_pts": 184320,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "dd83f65b164bc409c66c8546a0e7369df662b115ff323e669a4478a2d754bd03",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ME",
+      "localized_caption_draft": "MIR",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 361,
+      "scene_local_n": 105,
+      "blender_frame_proposal": 106,
+      "source_F": 722,
+      "source_pts": 184832,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "a6c0f3eb005ba41be0e3de6a998f95f905f9d1c6975849d1a3dea808bcfa0731",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ME",
+      "localized_caption_draft": "MIR",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 362,
+      "scene_local_n": 106,
+      "blender_frame_proposal": 107,
+      "source_F": 724,
+      "source_pts": 185344,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "2b4e3e4a4031ac41261d4e43485781229048ad685d36efaa6e96fd565be9718a",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ME",
+      "localized_caption_draft": "MIR",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 363,
+      "scene_local_n": 107,
+      "blender_frame_proposal": 108,
+      "source_F": 726,
+      "source_pts": 185856,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "06b1c73f82e3104d10941ad85a557e212c2d64e10920459dcd2690038f112b08",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ME",
+      "localized_caption_draft": "MIR",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    },
+    {
+      "global_output_n": 364,
+      "scene_local_n": 108,
+      "blender_frame_proposal": 109,
+      "source_F": 728,
+      "source_pts": 186368,
+      "source_time_base": "1/15360",
+      "source_proxy_png_sha256": "e0ce219744a1c12e6ff004e5925c50d448600d915a598b7e1ca99997d62e6aac",
+      "source_camera_segment": "S03-C03",
+      "source_visible_roles": [
+        "Redhead",
+        "DOG03"
+      ],
+      "source_visual_genuine_Misc_candidates": {
+        "Redhead": {
+          "genuine_Misc_ID": 22,
+          "exact_archive_member": {
+            "path": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0022.png",
+            "sha256": "2e3eb354a99fdb779442990e3e1deab27ebbc15593051616807501c87f12d7bc",
+            "bytes": 15214
+          }
+        }
+      },
+      "source_caption": "ME",
+      "localized_caption_draft": "MIR",
+      "source_sleep_fx": "none",
+      "source_actual_bowl_state": null
+    }
+  ],
+  "source_visual_only": "Exact supplied source decoded chronological frames. Source original English caption read directly; final English source audio not yet separately listened/isolated. No generated/fetched music, original M&E/dub remains separate pending."
+}

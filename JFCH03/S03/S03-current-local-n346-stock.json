@@ -1,0 +1,4703 @@
+{
+  "actor_identities": {
+    "CAT03": {
+      "face": "c1713b0145e2c6f00cc6b01be88ea7b436cc055d2b5c5c25fe08444540d46331",
+      "hair": "3f663c615bde52628e4d497c89ac98fd99c11507ec7de991961c55f37262b60f",
+      "rig": "df6093f476358ecff06e34167ff7019d2ada24e5ee504ddea0fe63c3a7470220",
+      "skin": "640d2a6d357db06c67a2864744a9597fd3a893e9b8c83dba1e838d1e5e7ead30",
+      "wardrobe_appearance": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "wardrobe_design": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "DOG03": {
+      "face": "460542e7a21c708535617353e9e1420e1edcce5ef4b360d0885f730a90743796",
+      "hair": "256a062ac383a24abac880d9d15f8cbf1ea5a6f7ca245be09caf9603b2f5182a",
+      "rig": "b8fed1ec73df84e4d1d07c721fcf448d05e736fa13a1fbca99b00c16c6dba48b",
+      "skin": "9945192198a65b6d8fce8e692216045aa19294e55a6fa159c69c46e58a24855e",
+      "wardrobe_appearance": "6a9e60f5491af1b902b18cf5b747b84a7aa3fca015bc55257e07af9ad43513db",
+      "wardrobe_design": "64587a2b2a036de3ddc3da198c1cb64da962bbb17bb482b9b126bfcaf984f4a2"
+    },
+    "Redhead": {
+      "face": "cc71fa34a4f7ffbebd4c59b315d6778856ca403042e380758616e7893384fee6",
+      "hair": "034d2e4a234de5355e7d1608a9033f4d9c150c13a583b340757a8dff3689539c",
+      "rig": "4caf7ec1c36b9c377e5bf1f02013e5913af209251d127448f48a634ebf51012d",
+      "skin": "b7d07f0e44407c36fb5e993b9b3b27fd114a3471c932144f4cf032c2e270b546",
+      "wardrobe_appearance": "71a28d01d1f9e9d4978f09e307fad82b3bb706619b7e12e1bb7f4a536780cd4f",
+      "wardrobe_design": "fc498b8e3a641250edc59d6fddf2620a2089865f6edab24797616144d8f938af"
+    }
+  },
+  "blender_first_frame": 91,
+  "camera_render_mapping": [
+    1.0,
+    1.0,
+    100,
+    100
+  ],
+  "cameras": [
+    "S03 01 · Kater heisst Hund",
+    "S03 02 · Kater in Hundehütte",
+    "S03 03 · echter Hund schläft auf Jax"
+  ],
+  "cinematic": {
+    "346": {
+      "camera": {
+        "active": "S03 03 · echter Hund schläft auf Jax",
+        "forward": [
+          -0.053254373,
+          0.609040558,
+          -0.791349232
+        ],
+        "lens": 38.0,
+        "ortho_scale": 6.0,
+        "position": [
+          7.800000191,
+          -2.75,
+          9.024999619
+        ],
+        "type": "PERSP",
+        "up": [
+          -0.068932362,
+          0.788341224,
+          0.611364424
+        ]
+      },
+      "camera_inside_closed_solid": [],
+      "near_clip_geometry": [],
+      "rays": [
+        {
+          "category": "actor_or_none",
+          "depth": 8.264368,
+          "object": "Redhead | Torso"
+        },
+        {
+          "category": "art",
+          "depth": 9.687388,
+          "object": "Sofa Rücken"
+        },
+        {
+          "category": "art",
+          "depth": 9.663177,
+          "object": "Gelbes Kissen"
+        },
+        {
+          "category": "art",
+          "depth": 9.934962,
+          "object": "Eiche · Parkett.059"
+        },
+        {
+          "category": "art",
+          "depth": 9.926156,
+          "object": "S01 source blue-edge cream rug"
+        }
+      ],
+      "set_structure": "773cc1707d8062b70a5c73a312afe94e12690a3b11d372984c68633899d0b6bb"
+    }
+  },
+  "diagnostics": {
+    "346": {
+      "camera_points": {
+        "CAT03 chest/body": {
+          "center_ndc": [
+            6.86449194,
+            0.100053087,
+            7.836511612
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            2.0,
+            1.210000038
+          ]
+        },
+        "CAT03 connected throat bib": {
+          "center_ndc": [
+            6.86449194,
+            0.100053087,
+            7.836511612
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            2.0,
+            1.210000038
+          ]
+        },
+        "CAT03 dark eye socket -1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 dark eye socket 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 ear pink inset -1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 ear pink inset 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 eye -1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 eye 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 eye glint -1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 eye glint 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 fore shin -1": {
+          "center_ndc": [
+            6.963494301,
+            0.047566004,
+            7.629771709
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            30.864999771,
+            1.639999986,
+            1.210000038
+          ]
+        },
+        "CAT03 fore shin 1": {
+          "center_ndc": [
+            7.114746094,
+            0.041017864,
+            7.60474205
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.335000992,
+            1.639999986,
+            1.210000038
+          ]
+        },
+        "CAT03 head form": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 nose": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 pointed ear -1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 pointed ear 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 rear shin -1": {
+          "center_ndc": [
+            6.512232304,
+            0.193275884,
+            8.232722282
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            30.864999771,
+            2.630000114,
+            1.210000038
+          ]
+        },
+        "CAT03 rear shin 1": {
+          "center_ndc": [
+            6.650997639,
+            0.18765308,
+            8.207692146
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.335000992,
+            2.630000114,
+            1.210000038
+          ]
+        },
+        "CAT03 subtle pet lip -1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 subtle pet lip 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 tail rounded segment 0": {
+          "center_ndc": [
+            6.54297781,
+            0.222287536,
+            8.278707504
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            2.829999924,
+            1.290000081
+          ]
+        },
+        "CAT03 vertical pupil -1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 vertical pupil 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 whisker -1 0": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 whisker -1 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 whisker -1 2": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 whisker 1 0": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 whisker 1 1": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "CAT03 whisker 1 2": {
+          "center_ndc": [
+            7.302147388,
+            0.026426239,
+            7.317705631
+          ],
+          "first_hit": "Mintwand rechts",
+          "origin_world": [
+            31.100000381,
+            1.460000038,
+            1.450000048
+          ]
+        },
+        "Dog black nose": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog body": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog droopy ear": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog droopy ear.001": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog eye": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog eye black pupil -1": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog eye black pupil 1": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog eye subtle white glint -1": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog eye subtle white glint 1": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog eye.001": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog foot": {
+          "center_ndc": [
+            0.576892197,
+            0.542672575,
+            8.227406502
+          ],
+          "first_hit": "Dog foot",
+          "origin_world": [
+            7.639999866,
+            2.519999981,
+            2.694999695
+          ]
+        },
+        "Dog foot.001": {
+          "center_ndc": [
+            0.001562222,
+            0.568987727,
+            8.308727264
+          ],
+          "first_hit": "Dog foot.001",
+          "origin_world": [
+            5.369999886,
+            2.519999981,
+            2.744999886
+          ]
+        },
+        "Dog foot.002": {
+          "center_ndc": [
+            0.584924519,
+            0.5960114,
+            8.531927109
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.639999866,
+            3.019999981,
+            2.694999695
+          ]
+        },
+        "Dog foot.003": {
+          "center_ndc": [
+            0.029859424,
+            0.620892644,
+            8.613246918
+          ],
+          "first_hit": "Dog fur tail feather -1-0",
+          "origin_world": [
+            5.369999886,
+            3.019999981,
+            2.744999886
+          ]
+        },
+        "Dog fur forehead tuft 0": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog fur forehead tuft 1": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog fur forehead tuft 2": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog fur forehead tuft 3": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog fur forehead tuft 4": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog fur forehead tuft 5": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog fur forehead tuft 6": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog fur neck feather 0-0": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-1": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-14": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-2": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-3": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-4": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-5": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-6": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-7": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 0-8": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-0": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-1": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-12": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-13": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-14": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-2": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-3": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-4": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-5": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-6": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-7": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-8": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur neck feather 1-9": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-0-0": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-0-1": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-0-2": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-0-3": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-0-4": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-0-5": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-1-0": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-1-1": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-1-2": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-1-3": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-1-4": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather -1-1-5": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-0-0": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-0-1": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-0-2": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-0-3": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-0-4": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-0-5": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-1-0": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-1-1": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-1-2": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-1-3": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-1-4": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur side feather 1-1-5": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog fur tail feather -1-0": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather -1-1": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather -1-2": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather -1-3": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather -1-4": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather 1-0": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather 1-1": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather 1-2": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather 1-3": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog fur tail feather 1-4": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog head": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog muzzle": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog red collar": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog tag": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog tag loop": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog tail": {
+          "center_ndc": [
+            0.09662734,
+            0.625184834,
+            8.171691895
+          ],
+          "first_hit": "Dog tail",
+          "origin_world": [
+            5.75,
+            2.769999981,
+            3.0849998
+          ]
+        },
+        "Dog · connected rear haunch": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog · connected shoulder flesh": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog · happy open mouth": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Dog · real neck for 360 collar": {
+          "center_ndc": [
+            0.332778603,
+            0.583697975,
+            8.392821312
+          ],
+          "first_hit": "Dog fur side feather -1-0-1",
+          "origin_world": [
+            6.650000095,
+            2.769999981,
+            2.744999886
+          ]
+        },
+        "Dog · red panting tongue": {
+          "center_ndc": [
+            0.466559231,
+            0.622997284,
+            8.007956505
+          ],
+          "first_hit": "Dog head",
+          "origin_world": [
+            7.190000057,
+            2.769999981,
+            3.194999933
+          ]
+        },
+        "Redhead hair": {
+          "center_ndc": [
+            0.816551268,
+            0.526271522,
+            8.631168365
+          ],
+          "first_hit": "Redhead | Head",
+          "origin_world": [
+            8.616475105,
+            2.769999981,
+            2.311474085
+          ]
+        },
+        "Redhead | Head": {
+          "center_ndc": [
+            0.801949441,
+            0.52384764,
+            8.661119461
+          ],
+          "first_hit": "Redhead | Head",
+          "origin_world": [
+            8.560848236,
+            2.769999981,
+            2.277368784
+          ]
+        },
+        "Redhead | Left Arm": {
+          "center_ndc": [
+            0.52352953,
+            0.656300724,
+            9.401832581
+          ],
+          "first_hit": "Dog fur forehead tuft 0",
+          "origin_world": [
+            7.318399906,
+            3.960784674,
+            2.341423273
+          ]
+        },
+        "Redhead | Left Leg": {
+          "center_ndc": [
+            0.114260808,
+            0.574768543,
+            9.264723778
+          ],
+          "first_hit": "Dog fur side feather -1-0-5",
+          "origin_world": [
+            5.580000401,
+            3.204999924,
+            2.049999952
+          ]
+        },
+        "Redhead | Right Arm": {
+          "center_ndc": [
+            0.47264412,
+            0.366157979,
+            8.108057976
+          ],
+          "first_hit": "Redhead | Right Arm",
+          "origin_world": [
+            7.326539993,
+            1.458556652,
+            2.049999952
+          ]
+        },
+        "Redhead | Right Leg": {
+          "center_ndc": [
+            0.072545536,
+            0.486062169,
+            8.734858513
+          ],
+          "first_hit": "Redhead | Right Leg",
+          "origin_world": [
+            5.580000401,
+            2.335000038,
+            2.049999952
+          ]
+        },
+        "Redhead | Torso": {
+          "center_ndc": [
+            0.500629783,
+            0.516060293,
+            8.907128334
+          ],
+          "first_hit": "Redhead | Torso",
+          "origin_world": [
+            7.320000172,
+            2.769999981,
+            2.049999952
+          ]
+        }
+      },
+      "intersection_candidates": [
+        [
+          "Redhead | Left Leg",
+          "Sofa Sitzbank",
+          14
+        ],
+        [
+          "Redhead | Right Leg",
+          "Sofa Sitzbank",
+          14
+        ],
+        [
+          "Redhead | Torso",
+          "Sofa Sitzbank",
+          14
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 doghouse front left post",
+          4
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 doghouse front right post",
+          4
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 doghouse red doorway vertical trim -1",
+          4
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 doghouse red doorway vertical trim 1",
+          4
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 doghouse red front-side fence upright -2.13",
+          4
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 doghouse red front-side fence upright -1.38",
+          4
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 doghouse red front-side fence upright -0.65",
+          4
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 exterior source green lawn ground",
+          4
+        ],
+        [
+          "S03 doghouse whole raised blue deck",
+          "S03 lawn subtle large hue patch 12",
+          3
+        ],
+        [
+          "S03 doghouse deck slat seam 5",
+          "S03 doghouse front left post",
+          8
+        ],
+        [
+          "S03 doghouse deck slat seam 5",
+          "S03 doghouse front right post",
+          8
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse back solid wall",
+          8
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse front left post",
+          6
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse red gable roof panel -1",
+          4
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse roof red slat -1 4",
+          4
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse blue side plank line -1 0",
+          4
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse blue side plank line -1 1",
+          4
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse blue side plank line -1 2",
+          4
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse blue side plank line -1 3",
+          4
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse blue side plank line -1 4",
+          4
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse blue side plank line -1 5",
+          4
+        ],
+        [
+          "S03 doghouse left solid wall",
+          "S03 doghouse blue side plank line -1 6",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse back solid wall",
+          8
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse front right post",
+          6
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse red gable roof panel 1",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse roof red slat 1 4",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse blue side plank line 1 0",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse blue side plank line 1 1",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse blue side plank line 1 2",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse blue side plank line 1 3",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse blue side plank line 1 4",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse blue side plank line 1 5",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse blue side plank line 1 6",
+          4
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse red front-side fence upright -0.65",
+          6
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse red front-side fence horizontal 0.54",
+          6
+        ],
+        [
+          "S03 doghouse right solid wall",
+          "S03 doghouse red front-side fence horizontal 0.98",
+          6
+        ],
+        [
+          "S03 doghouse back solid wall",
+          "S03 doghouse red gable roof panel -1",
+          4
+        ],
+        [
+          "S03 doghouse back solid wall",
+          "S03 doghouse roof red slat -1 4",
+          4
+        ],
+        [
+          "S03 doghouse back solid wall",
+          "S03 doghouse red gable roof panel 1",
+          4
+        ],
+        [
+          "S03 doghouse back solid wall",
+          "S03 doghouse roof red slat 1 4",
+          4
+        ],
+        [
+          "S03 doghouse front left post",
+          "S03 doghouse curved arch header",
+          6
+        ],
+        [
+          "S03 doghouse front left post",
+          "S03 doghouse red doorway vertical trim -1",
+          6
+        ],
+        [
+          "S03 doghouse front right post",
+          "S03 doghouse curved arch header",
+          6
+        ],
+        [
+          "S03 doghouse front right post",
+          "S03 doghouse red doorway vertical trim 1",
+          6
+        ],
+        [
+          "S03 doghouse front right post",
+          "S03 doghouse red front-side fence upright -0.65",
+          6
+        ],
+        [
+          "S03 doghouse front right post",
+          "S03 doghouse red front-side fence horizontal 0.54",
+          6
+        ],
+        [
+          "S03 doghouse front right post",
+          "S03 doghouse red front-side fence horizontal 0.98",
+          6
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red doorway vertical trim -1",
+          5
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red doorway vertical trim 1",
+          5
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 0",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 1",
+          11
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 2",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 3",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 4",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 5",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 6",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 7",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 8",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 9",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 10",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 11",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 12",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 13",
+          10
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 14",
+          11
+        ],
+        [
+          "S03 doghouse curved arch header",
+          "S03 doghouse red rounded doorway trim 15",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 0",
+          "S03 doghouse red rounded doorway trim 1",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 1",
+          "S03 doghouse red rounded doorway trim 2",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 2",
+          "S03 doghouse red rounded doorway trim 3",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 3",
+          "S03 doghouse red rounded doorway trim 4",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 4",
+          "S03 doghouse red rounded doorway trim 5",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 5",
+          "S03 doghouse red rounded doorway trim 6",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 6",
+          "S03 doghouse red rounded doorway trim 7",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 8",
+          "S03 doghouse red rounded doorway trim 9",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 9",
+          "S03 doghouse red rounded doorway trim 10",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 10",
+          "S03 doghouse red rounded doorway trim 11",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 11",
+          "S03 doghouse red rounded doorway trim 12",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 12",
+          "S03 doghouse red rounded doorway trim 13",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 13",
+          "S03 doghouse red rounded doorway trim 14",
+          10
+        ],
+        [
+          "S03 doghouse red rounded doorway trim 14",
+          "S03 doghouse red rounded doorway trim 15",
+          10
+        ],
+        [
+          "S03 doghouse red gable roof panel -1",
+          "S03 doghouse roof red slat -1 0",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel -1",
+          "S03 doghouse roof red slat -1 1",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel -1",
+          "S03 doghouse roof red slat -1 2",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel -1",
+          "S03 doghouse roof red slat -1 3",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel -1",
+          "S03 doghouse roof red slat -1 4",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel -1",
+          "S03 doghouse red gable roof panel 1",
+          10
+        ],
+        [
+          "S03 doghouse red gable roof panel -1",
+          "S03 doghouse roof red ridge",
+          6
+        ],
+        [
+          "S03 doghouse roof red slat -1 0",
+          "S03 doghouse roof red ridge",
+          6
+        ],
+        [
+          "S03 doghouse red gable roof panel 1",
+          "S03 doghouse roof red slat 1 0",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel 1",
+          "S03 doghouse roof red slat 1 1",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel 1",
+          "S03 doghouse roof red slat 1 2",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel 1",
+          "S03 doghouse roof red slat 1 3",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel 1",
+          "S03 doghouse roof red slat 1 4",
+          8
+        ],
+        [
+          "S03 doghouse red gable roof panel 1",
+          "S03 doghouse roof red ridge",
+          6
+        ],
+        [
+          "S03 doghouse roof red slat 1 0",
+          "S03 doghouse roof red ridge",
+          6
+        ],
+        [
+          "S03 doghouse blue side plank line 1 0",
+          "S03 doghouse red front-side fence upright -0.65",
+          4
+        ],
+        [
+          "S03 doghouse blue side plank line 1 1",
+          "S03 doghouse red front-side fence upright -0.65",
+          4
+        ],
+        [
+          "S03 doghouse blue side plank line 1 2",
+          "S03 doghouse red front-side fence upright -0.65",
+          4
+        ],
+        [
+          "S03 doghouse blue side plank line 1 2",
+          "S03 doghouse red front-side fence horizontal 0.98",
+          6
+        ],
+        [
+          "S03 doghouse red front-side fence upright -2.13",
+          "S03 doghouse red front-side fence horizontal 0.54",
+          8
+        ],
+        [
+          "S03 doghouse red front-side fence upright -2.13",
+          "S03 doghouse red front-side fence horizontal 0.98",
+          8
+        ],
+        [
+          "S03 doghouse red front-side fence upright -1.38",
+          "S03 doghouse red front-side fence horizontal 0.54",
+          8
+        ],
+        [
+          "S03 doghouse red front-side fence upright -1.38",
+          "S03 doghouse red front-side fence horizontal 0.98",
+          8
+        ],
+        [
+          "S03 doghouse red front-side fence upright -0.65",
+          "S03 doghouse red front-side fence horizontal 0.54",
+          4
+        ],
+        [
+          "S03 doghouse red front-side fence upright -0.65",
+          "S03 doghouse red front-side fence horizontal 0.98",
+          4
+        ],
+        [
+          "S03 doghouse red feeding bowl 0",
+          "S03 doghouse red feeding bowl 1",
+          120
+        ],
+        [
+          "S03 dark open bowl actual shell",
+          "Eiche · Parkett.042",
+          18
+        ],
+        [
+          "S03 dark open bowl actual shell",
+          "Eiche · Parkett.047",
+          26
+        ],
+        [
+          "S03 dark open bowl actual shell",
+          "Eiche · Parkett.052",
+          25
+        ],
+        [
+          "S03 dark open bowl actual shell",
+          "S03 HUND label plate",
+          68
+        ],
+        [
+          "S03 dark open bowl actual shell",
+          "S03 actual HUND label glyph mesh",
+          360
+        ],
+        [
+          "S03 HUND label plate",
+          "Echtholz-Unterboden",
+          4
+        ],
+        [
+          "S03 HUND label plate",
+          "Eiche · Parkett.047",
+          8
+        ],
+        [
+          "S03 HUND label plate",
+          "S03 actual HUND label glyph mesh",
+          60
+        ],
+        [
+          "S03 actual HUND label glyph mesh",
+          "Eiche · Parkett.047",
+          274
+        ]
+      ],
+      "support_rays": [
+        {
+          "gap": 0.378450394,
+          "object": "Redhead | Left Leg",
+          "point": [
+            4.710000515,
+            3.204999924,
+            2.049999952
+          ],
+          "probe": "Redhead | Left Leg"
+        },
+        {
+          "gap": 0.378450394,
+          "object": "Redhead | Right Leg",
+          "point": [
+            4.710000515,
+            2.335000038,
+            2.049999952
+          ],
+          "probe": "Redhead | Right Leg"
+        },
+        {
+          "gap": 0.095001698,
+          "object": "Dog foot",
+          "point": [
+            8.119999886,
+            2.519999981,
+            2.74399972
+          ],
+          "probe": "Dog foot"
+        },
+        {
+          "gap": 0.210999966,
+          "object": "Redhead | Right Leg",
+          "point": [
+            4.889999866,
+            2.519999981,
+            2.695999861
+          ],
+          "probe": "Dog foot.001"
+        },
+        {
+          "gap": 0.095001698,
+          "object": "Dog foot.002",
+          "point": [
+            8.119999886,
+            3.019999981,
+            2.74399972
+          ],
+          "probe": "Dog foot.002"
+        },
+        {
+          "gap": 0.210999966,
+          "object": "Redhead | Left Leg",
+          "point": [
+            4.889999866,
+            3.019999981,
+            2.695999861
+          ],
+          "probe": "Dog foot.003"
+        },
+        {
+          "gap": 6e-08,
+          "object": "S03 doghouse whole raised blue deck",
+          "point": [
+            30.864999771,
+            1.562000036,
+            0.180000067
+          ],
+          "probe": "CAT03 fore shin -1"
+        },
+        {
+          "gap": 6e-08,
+          "object": "S03 doghouse whole raised blue deck",
+          "point": [
+            31.335000992,
+            1.562000036,
+            0.180000067
+          ],
+          "probe": "CAT03 fore shin 1"
+        },
+        {
+          "gap": 6e-08,
+          "object": "S03 doghouse whole raised blue deck",
+          "point": [
+            30.864999771,
+            2.552000046,
+            0.180000067
+          ],
+          "probe": "CAT03 rear shin -1"
+        },
+        {
+          "gap": 6e-08,
+          "object": "S03 doghouse whole raised blue deck",
+          "point": [
+            31.335000992,
+            2.552000046,
+            0.180000067
+          ],
+          "probe": "CAT03 rear shin 1"
+        }
+      ]
+    }
+  },
+  "engine": "BLENDER_EEVEE_NEXT",
+  "fps": "30/1",
+  "frame_range": [
+    346,
+    346
+  ],
+  "frames": {
+    "346": {
+      "art": {
+        "Deckenleiste hinten": "c51272e2db7e0cb90aa6d7e7782eda11af8f7977ee1c6ac5d3a9cf81fb6125f9",
+        "Deckenleiste links": "6deceb99d54d49d1be3d71e191c9ee8a799e9fd05d60ee03fb6f88f07fc86404",
+        "Deckenleiste rechts": "6bbe9afd6c22e4124a70c793762a74a3af4840b20c6913f8c1746f16893480a6",
+        "Diffuse Front": "e6ecd34968374349c4d0c8b7bfe69c5dbdce154e71c994d3dff31f61d9c5181a",
+        "Echtholz-Unterboden": "c7b7dbc4641b0426b72058da4d6c4c593c6795200d7c8c6dcd7111c3a7bd26ad",
+        "Eiche · Parkett": "5af3a66459b0a567f8080b92d1e6ae696412882c9814b347746cd337d8232059",
+        "Eiche · Parkett.001": "63443295d0955a8667541128a2e43d7e6f45a342de74b62064e2cb3c856c277e",
+        "Eiche · Parkett.002": "32bee61ce3a8d209666f3b23cc0d61d295f9ec880196d9a949841548a77f099d",
+        "Eiche · Parkett.003": "c07e39053cdb34cd52db80bc56fd7b53294d2e5663c876bb59ba7184cfcb02e5",
+        "Eiche · Parkett.004": "5ccf1b4d8911556123ebe2a13d69f2e867789f8824b6240b6e0254710ae5a7a2",
+        "Eiche · Parkett.005": "5bf2cc65b89c39c874226bdf69a596d61dc67d9348d8d7faac044b6961f97cd6",
+        "Eiche · Parkett.006": "ae1da31a6db63381d63076c9e92a51d8bacbf47fefdc714494bd279e9c079cd7",
+        "Eiche · Parkett.007": "8f49c67b3977a7a83413c363d7177db55a21e1ea5674bb9a040346f576422be1",
+        "Eiche · Parkett.008": "0b80704229998416b1b6cd0b0ed070228336babace102635dbd67fd92c72ae7a",
+        "Eiche · Parkett.009": "cb369268408320376653bca0313d8a6325ef6df7e0113583c929b6d789d0403a",
+        "Eiche · Parkett.010": "bfe60a10f3b7412e6ffef4dd182bb465aae92a0defff1ba31cfe35cc394ed0d4",
+        "Eiche · Parkett.011": "051e05f321bcda2a6ab2fc49b62c5fb8447dfdd4611fd1596e499f059e443f1c",
+        "Eiche · Parkett.012": "a817863c29a623355d932149cdb92f90e15411ad7443058f57ba104da7893c48",
+        "Eiche · Parkett.013": "e3b55c038b515ee99f51d8e41f70d13d8aca20aca925c46afc4cd306581e398d",
+        "Eiche · Parkett.014": "79f6a885d8b4ab1053f14e1883bc91de14e5728cc6eea7ff1752b3a8eaa80998",
+        "Eiche · Parkett.015": "28c1185939247628cdec2c7ee8d2bb5229e4f17ff6cbe7010bdf3afa624c589e",
+        "Eiche · Parkett.016": "f681024ad972b83d0ef54fcb5596f2f0eed4de1eb275165b77cf21785f2bbd28",
+        "Eiche · Parkett.017": "c713d72d08c88fa3cd0d0981c85f678af2ee722950e9930e0f382b3f11ee6431",
+        "Eiche · Parkett.018": "a3a27e0b69e15bcf93c2de7a0216bbfaae1d36d4df9cb9fa6b6e9f36db442823",
+        "Eiche · Parkett.019": "a03e3c1072d6ddb06300eda0dbe144afb4119ea154c03badadc408eaa9ecfc45",
+        "Eiche · Parkett.020": "2ab68e1b25dbf081095d1d01a054c556befce9732d8475526f5e08b2fb327483",
+        "Eiche · Parkett.021": "5f79f8d77e81a84feef865ad3e52986e86f13abb0cd0acf8ae3c8934657220fe",
+        "Eiche · Parkett.022": "499f58c7ccb829196f9a117fa50eb240d982c57f5ca6c15725f871c03a9823a5",
+        "Eiche · Parkett.023": "8300a6a19934e44fe2407eee6e4affee43f6cc8085c259c25afc42610b330c16",
+        "Eiche · Parkett.024": "bf9c9b7fce954dbfa26be8da7d1a853b846f09e645b7c466db142e690e9c99bb",
+        "Eiche · Parkett.025": "5b22af2a95469faca17d7e5315cd69460faf2f30eef622b4d8a719b2d65c8638",
+        "Eiche · Parkett.026": "f8c91fb4f4775f72a1fabf4b28d368e1228b789240dc8f843b0ae148984f74e1",
+        "Eiche · Parkett.027": "e44b419580a6008ce01d3ff706a1cf09c637843c3ed7e9d7bd649c382ae44c39",
+        "Eiche · Parkett.028": "d9edb0f70b737047b6dba4b3d591571402dadb2cb412fa01004591bc3e19238d",
+        "Eiche · Parkett.029": "46e804b6ff6b34dec93d1c36be5587fd6eef8ff0fc417c3c347dc5a31a831998",
+        "Eiche · Parkett.030": "14bd864cd5708a9be8ca84d57ebddbc7ca2ef36bc7e5dff388026d7a1c9b40ab",
+        "Eiche · Parkett.031": "508fe52cd75aa3896995f338370f98611286b73bc214f9651ac867c4ef91cc02",
+        "Eiche · Parkett.032": "e06b389029d574324cae56a810f14e0f275b9a4feb7c2d0a33d3ec5b4bbeb264",
+        "Eiche · Parkett.033": "19514ae43659833ba37d8e8875a0ea1e92f85c67652a2dde95c75ce11e4882e8",
+        "Eiche · Parkett.034": "a6b853ecb0f11df2485ec07fa326a38e84f169c54bef241d798f3cd763d4015c",
+        "Eiche · Parkett.035": "a6ea09e9abdee0b52e69941363de45d8f8784bf59c0f312f46dbe80c1d9c6806",
+        "Eiche · Parkett.036": "1109c3fe9d5517c732b4277faa38b51078a009b9ce6c0e6abc0af71dc9d4c290",
+        "Eiche · Parkett.037": "54fe95f58ecb450f88023e66c809ffa345c2e1c08eab56ab2e01e6834b529cbd",
+        "Eiche · Parkett.038": "73c0eef38c094e9ed2a221872870615d466132ddf948d02ab2252e3320be6985",
+        "Eiche · Parkett.039": "bf08258a9ce23273bce34a905d53f26dbbd24bdf35235e8abf43df2addae1a60",
+        "Eiche · Parkett.040": "b6e17c56e10012dea28a362d44e9ba0d31836cce456f60f74487da6282a0eaed",
+        "Eiche · Parkett.041": "c687d3cc764fd29329d6c5753bda5ecd97fc76fae86cea7228ae052d366ca4d7",
+        "Eiche · Parkett.042": "951f545d68e7eb6ae310d2e3f16dc790df437f03d1f013156ed98dc850a50bb8",
+        "Eiche · Parkett.043": "927da8e19247c421d104cd5938ed11d117d7f7dff2b9c9cb1152ca36cc650d98",
+        "Eiche · Parkett.044": "65c0fabe7b1b851dc2d75784dde55e9c838eba59cb97a3b2e56100d632381d24",
+        "Eiche · Parkett.045": "822db1dbe93159d0848f394388c6ea566a50852f56533a9b00e3ade216ab0312",
+        "Eiche · Parkett.046": "2f5bddce1a726d8722581fdf7220d83f23cf414f95c8c1164dd483101931a9f8",
+        "Eiche · Parkett.047": "ac7d70ea4a7cc732cdb92a86d9ac789cdea6f5bd641a74566e03400e57a9e1ae",
+        "Eiche · Parkett.048": "9cf6df00bf7e8b1c2694562c4064aa1d8f9cf9bf84b6bb1f015e9062d502a043",
+        "Eiche · Parkett.049": "6092bddfe2eae3fad4b18a0be970fc4762103408341fc8a37475d4585ce387de",
+        "Eiche · Parkett.050": "bd57422a945b3f14c366d86509a3d771a36a40bd425236a9610fdd0f8e551709",
+        "Eiche · Parkett.051": "263d51626ee3029ba27e0eb5e41614af22d8e4710abd1abb4cd5976ee3aef592",
+        "Eiche · Parkett.052": "c85d27b589bea9ee47107453c971e740e3292fde596a059e1d80725ee5a31f98",
+        "Eiche · Parkett.053": "2dd8cd378beec76e82e511f40c353caa11279c4be4444467291643fff073518d",
+        "Eiche · Parkett.054": "3e6292a3649a01d9ffe0865f21c07a6af4f5223c6f627466ca7d4d10389f8222",
+        "Eiche · Parkett.055": "5c5c65fc7fd83b7dcd65a30275b6f09b1c763325637deacaad7d0c2d375ac4e5",
+        "Eiche · Parkett.056": "c37f64ecd01d8548bad23f1424816355ed7e8ba0626020416bb57fd460e8c67e",
+        "Eiche · Parkett.057": "bcaae7d6db1d85b12fdf8a3f1495fb8d30b06ad38683373c9baf2f553b3231a7",
+        "Eiche · Parkett.058": "38693da2fa6ee8da4c12e56e48f4f98a4036d7365793fb595d240eea98fa661f",
+        "Eiche · Parkett.059": "bc6071167bc550d9eae8dff449f578b23dbec54903fcd1fd83b0b3ece1934633",
+        "Eiche · Parkett.060": "ea3bec68143d0d0554d4188d9258b7cc6f47c1b7335acb36e2e0c59c9ea506a7",
+        "Eiche · Parkett.061": "cba14e6aa0191b8dc551f69c27dc2b4dda6bb657ee59df433ca186437926ff09",
+        "Eiche · Parkett.062": "b94d02c97ad5dbed442ea33dcef99cd2be38133a5267519bc3334ea8947dc51d",
+        "Eiche · Parkett.063": "0525565959dac4146a3e5d39b0781144b68454e02b0eb661627e686979598c1f",
+        "Eiche · Parkett.064": "4490864dc4c671684519f92f2a6918bad6d382cbbd8acdce9b5e9474f6180e11",
+        "Eiche · Parkett.065": "b146b25b5b2be3ecd89089ab9ae85f299653b3395483d681e318a7cbfd6afefd",
+        "Eiche · Parkett.066": "d47471eba3420cfdaabb4410a1a9c511dd5c1229e1c565819661b7f5eecf1b88",
+        "Eiche · Parkett.067": "f2579d3f8de9ba25f9586d0cc6df1db4ecdd3573a3e38ea1ab77d565dcfed3ff",
+        "Eiche · Parkett.068": "ff8f3b5a3eaf63d3f21500978b8de11ff32c9994fe6a7a906ba92744da7ce5e2",
+        "Eiche · Parkett.069": "a437d2d9960d20f5d9e3b0d170eb03bae41ad65f03bcfea866b6a1349b1ebf7f",
+        "Eiche · Parkett.070": "67e64d07a4d97392455c5a9b3425c646a5875252856aabfe30ac1c205b5f574c",
+        "Eiche · Parkett.071": "e538163ef59afed03df962b8094a43e9447451dfb7ae24c3e7a4bb84b8b5b896",
+        "Eiche · Parkett.072": "574dffc4ca099e838da737bc40e8155a288d28b1723877441a2e16ba3ce0b611",
+        "Eiche · Parkett.073": "5d9afb7e0c4cbda234bc6798e7d219d44e81b89ddee636309636c7f185321485",
+        "Eiche · Parkett.074": "7ac75d76ef4b028d2dcfff9ec591008db4a12f380ddddcda944322394884117d",
+        "Eiche · Parkett.075": "e42b8b40ef32d4512eed50a18ef32b8a91b44029f91a6829e070aa3245ea9f8c",
+        "Eiche · Parkett.076": "f69538f94a33e423e8c39f19d781a245ab6ed5254cfd8838e82650340f86f134",
+        "Eiche · Parkett.077": "f2710afc13058a3f9932ec983ec88f43e1a52fbf58bed2265a9d4c5023844ae6",
+        "Eiche · Parkett.078": "6a227ac8eb4828234b9e30b8ba6068934e783bdfea187e32ccbb62176857dd77",
+        "Eiche · Parkett.079": "7befd9f8b8798203c01fdd7e217c96a3277232230ec0b0f52cd3dabe87ee5e7a",
+        "Eiche · Parkett.080": "e9b45afaaee6114a693305638a8fb1a85d4ab76f103c6ade29df9f7c06ad8658",
+        "Eiche · Parkett.081": "40ebf5473e72ca349b58b0885a913e7bac9eabe55886bba36ffaf94c67b5a2d7",
+        "Eiche · Parkett.082": "0c32b94600c9b8611525a176b9d48b1b2843c9fa5f97eb5110bec524bd6674f6",
+        "Eiche · Parkett.083": "2df469bab379bc9775edc528728cbc6e57e1e0b35cc21bfd45faaa5f0be6f83d",
+        "Eiche · Parkett.084": "babf96f3f86822ebc6ec568039b9334f7a6328e82c56d42a3f7e363fa6cc057d",
+        "Eiche · Parkett.085": "a7572b1f745d8464a5d171ac248594a27ff0cd16c59a37d03320d575dafcfdd7",
+        "Eiche · Parkett.086": "8030f7fdef20971488c92fc9cccdb573f938aed0969040123c44ac9eb6bf0109",
+        "Eiche · Parkett.087": "0f85daf29c12844ef98e7e11fb97a14e0127340556034c525a7fbfad7a70e9f7",
+        "Eiche · Parkett.088": "8fb2394d72181e2654a2b5513cabb3707e6e4b8f9a72a22bf0754d1408342c9f",
+        "Eiche · Parkett.089": "5d58ed1f8040a92531068c038c7be280b456a746455662492314c9b45e37a6a1",
+        "Eiche · Parkett.090": "9d32b4a04fdaa009b341ffbe506ae1aa7e6f4522ed0de5c0a1e1fef54369a34c",
+        "Eiche · Parkett.091": "196fa5df63484d43d8767abc91565c8b9759aeb85ef42b3afc0db0272a909fc8",
+        "Eiche · Parkett.092": "c72f11b4551fb2cb8d7267fab5a4284a8f912ce5f6a4a5b6fbc3fbe3c75538d1",
+        "Eiche · Parkett.093": "989a344a35f71b701f61d3a08ea58632d1cc0f3f51f71ee41e90ae11da1ef940",
+        "Eiche · Parkett.094": "c9f75d0aad971c561be2f6183922c3fb74ebd953d6bda87dbca5e28966296a9c",
+        "Eiche · Vorderparkett 01-0": "1307d953104e89251dd94835895635cfdc0a4413f775c61a1cba8fca73eed514",
+        "Eiche · Vorderparkett 01-1": "6fc1f58423523ed543e5a9eaddf3db4b8b38a47e9e180b62518385be58a2ec88",
+        "Eiche · Vorderparkett 01-2": "7622a2a9606e12e398d29331f64e7b7094eecf7016c7c6b09a0f28371f1e8ede",
+        "Eiche · Vorderparkett 01-3": "401670172b7f4aa01a6be16407fc832a896b95bd75782e5a3d4c3e589720d64b",
+        "Eiche · Vorderparkett 01-4": "8c05b7ebb022834036f4ad419861fe5345eac7957159a2fe47bfeb8365e685f0",
+        "Eiche · Vorderparkett 02-0": "0a84b20ca16f5830f5c644bd94b9958b69770e6751dedeff516ab58704864c4d",
+        "Eiche · Vorderparkett 02-1": "0d9687de6b81ddc8c4950589c0e7d6192ddfd8b804ef97e6b231cd785fa0bd56",
+        "Eiche · Vorderparkett 02-2": "e7bad55e3d2fbdfe8773fb7fd052aafcd5cfc2093dab709866e9b00eb6be88c5",
+        "Eiche · Vorderparkett 02-3": "088dcdf94058f2a5008e77248bda78cd8d1e8a8f44468c02512086f853930504",
+        "Eiche · Vorderparkett 02-4": "11c3f70b558b670817141b497b3b4eb815c771ae3f99b53d43cbbb83f8fb6463",
+        "Eiche · Vorderparkett 03-0": "ae4fffa1b0f2b00726b59629e6ee3630ba55e9bc0bc69991fa13522cef5dd6bd",
+        "Eiche · Vorderparkett 03-1": "a3400c44c9aeba7ef7573d5389c9ca19da075a29372d6de608375a30b10ce728",
+        "Eiche · Vorderparkett 03-2": "0c55eb7c7b319a98b3e0a677d3b03e1d3917f53706573eb6f82d4bfe6dcada21",
+        "Eiche · Vorderparkett 03-3": "b6991a1d28ecb4d3a06e643201b2baecd00bf2158d3619f2e72b24aae615402d",
+        "Eiche · Vorderparkett 03-4": "bd4460ba786c26f355df2bf42634bb5f1a52562da2dba0789d4c6719808b89ab",
+        "Eiche · Vorderparkett 04-0": "daa35343eddf3b70bcb4f2f72afd6a59d747179170b65936fd7ea2a589cec068",
+        "Eiche · Vorderparkett 04-1": "6c36cf1c6d4cbaa28dac36824c58116b5b502f359ea820bcebe96b9f67102772",
+        "Eiche · Vorderparkett 04-2": "e176d4b73eee9a30ab2e17c803fc5d6adc43a3a25b01263a1c900b53a694f7f8",
+        "Eiche · Vorderparkett 04-3": "07c3271b7b564f40f4466667187ceb2b532512b941656a8c80dd195912c75961",
+        "Eiche · Vorderparkett 04-4": "cedda5cca4608461a0d38b0570fc550979281c672932993ef7552f719c6bcb6d",
+        "Eiche · Vorderparkett 05-0": "664cde6ba81235f98a647f8d55dc9e23c99711c22b6eb0e8046cded5a1d17539",
+        "Eiche · Vorderparkett 05-1": "32e26099d028304185e816071d0ed048c70dfe6300a5c672773f13ac607e5e49",
+        "Eiche · Vorderparkett 05-2": "8e4bdd98d7df42c8c449b8bc8421562ac6f3142668fc3eded60a30670374eb24",
+        "Eiche · Vorderparkett 05-3": "87fffd22495c370ebdb8008e0858a3366d62776009600223f05561ad7a54a0e5",
+        "Eiche · Vorderparkett 05-4": "883c4a16b8b9e504546b26242ce07673fc04727bf9a146df82f8ad9526e0a038",
+        "Eiche · Vorderparkett 06-0": "a64be0878dbdbfde87c90f9e6dcb62e4a51083b33c1de8b99001132193793908",
+        "Eiche · Vorderparkett 06-1": "323dc2c4448d943956df1313265cc617b43ed77e0f89358ac530350867ab0d42",
+        "Eiche · Vorderparkett 06-2": "96e35e5b2b2de41c373afd76b9d5c635e01c5460aa2465699b27e9383816706d",
+        "Eiche · Vorderparkett 06-3": "d4666198ddcfa799bbfef51dad408873abf5fe78300d7cfddaec9897aae1af6f",
+        "Eiche · Vorderparkett 06-4": "b5097f8614ccc3157259c597a18f12012d3e6ab35db46d687980e440bd38598e",
+        "Eiche · Vorderparkett 07-0": "0aaddcbde352e299c38106c882efb018fe8d82d34e6729c54e998bd4b8457c7c",
+        "Eiche · Vorderparkett 07-1": "90f27ddc1fbdeb04e1715ccb53ffb8a4bd4903afca61dd611ac74f6b1e25802a",
+        "Eiche · Vorderparkett 07-2": "b5b79e11150f09513c24144da5e98d2cc4ff4c3b9b7bf32cf0ff671def553164",
+        "Eiche · Vorderparkett 07-3": "2abab30ff3542632920742ad6c9cee6d470389a72b29c9d582b9c4cc778fbc39",
+        "Eiche · Vorderparkett 07-4": "33bbb7c9b2dacc159a2159c45b66d8401e9796c3acd828fcf4248a18c4c96758",
+        "Eiche · Vorderparkett 08-0": "94e6366cc2428057bc37f2d4b7642163a5c8d4eacca31e96294f502a83233f12",
+        "Eiche · Vorderparkett 08-1": "94deacdf2ec78ace7e9d55487bddda27b0bca432227eeb57d5c3d210b2a9f0fc",
+        "Eiche · Vorderparkett 08-2": "e5d79a0bf7fe346464816d31c567ffe2f0c07ab74e5d5422a29d971bf37eccbf",
+        "Eiche · Vorderparkett 08-3": "f66a6affd5ad24af332aa00db6bb28da1f6105e062c58be08c63142ff616f3fb",
+        "Eiche · Vorderparkett 08-4": "5d6819e84bd56ddcf15527aa3829670b19a980f873cf48e9a96b9fe2b7dd0e91",
+        "Eiche · Vorderparkett 09-0": "0d8bc2e30cc95c8f5fbcb2f2a9cf359b3da9cc193da80d4526ccd22e3443b6a4",
+        "Eiche · Vorderparkett 09-1": "664e0572c717d9ca0d01a85954ab72bbea76c373b4a4dd17863313e88ef4f5dd",
+        "Eiche · Vorderparkett 09-2": "22d5eea78f63e1238f9f8a4cea7d8e2183d15e0085db95afa4a57f2f07d1e637",
+        "Eiche · Vorderparkett 09-3": "9df7b4cbcf86d1c82a1fbf7e63d668c7b6acdf350ada6a49cbe46379806a8ae2",
+        "Eiche · Vorderparkett 09-4": "1dd4a325927afdcfc340c3b3348fb503067b5cbd9542b5d2fb574c79a032bced",
+        "Eiche · Vorderparkett 10-0": "74c77cd61bde73e28f57597bad67bd5e15e61a869b4aa9bfeb5511c27757ffa4",
+        "Eiche · Vorderparkett 10-1": "caafb703ea5ab70a4a3b07ea2a17186effcbe02cb96b0872705ffd1f0595914a",
+        "Eiche · Vorderparkett 10-2": "58c1cac434cd9bf0a93e13fe8856981846b5611cbc8346647fadf2db90ea5c43",
+        "Eiche · Vorderparkett 10-3": "21768a479b58b0d3d04f45fd8b5576c9d4e25db5e29b713933971e1d34298a36",
+        "Eiche · Vorderparkett 10-4": "c79d7d8c6ecf979ff9e23b5f982c3e875c39e46c65aebcd5264eac807e5560f8",
+        "Eiche · Vorderparkett 11-0": "6dd9bcbe96b2656844c20c2005ade75daa087553d1cdd0100f2821672f0789d0",
+        "Eiche · Vorderparkett 11-1": "cdc9e5530b1f0528588bcd4121feef9b9802ce9a04dab4916013ec1374878362",
+        "Eiche · Vorderparkett 11-2": "b3eb1acfd1a806b29258ba6a9de9ad97d22c90d66c26ce13732b469e7ff412a4",
+        "Eiche · Vorderparkett 11-3": "65ad8b9e437ac5dfcec4136b49a259ef6b727371dae00d2c703cbbb0d8d77444",
+        "Eiche · Vorderparkett 11-4": "2bb917afa8e9c3a81966a1f2e7c0cf30742bfc5d32ce81c0c99d3b030b43fd8e",
+        "Eiche · Vorderparkett 12-0": "9b04aa7dc41b2bef9dee6924d55a82aa86d065d474256d68da40662fefdc7ca3",
+        "Eiche · Vorderparkett 12-1": "67b0813157ff4e86a3b5d1ddc036c2a3bc8d70cfbc837c0556153829c9442aec",
+        "Eiche · Vorderparkett 12-2": "30ecbec3854b440cca71553a91a870c01d80bfefa26239d762812846851ee6ac",
+        "Eiche · Vorderparkett 12-3": "64b3278c418e6fb20d67aeb1f45041954235f087786643744bad64b3b2199c3b",
+        "Eiche · Vorderparkett 12-4": "2e7431df5bb904be27b303d9a3d473094021f62a950f8f4bf5439e2788520cc4",
+        "Eiche · Vorderparkett 13-0": "abd2930f6fa25eb5fb6cf4dc0d1c794195408bbe9dfbc09bcaf76044fcbee724",
+        "Eiche · Vorderparkett 13-1": "4cf7f0a10c6c16e1f9ff51cc4b024a6a6f71bf434b46d77fa1796b48fe1fbafc",
+        "Eiche · Vorderparkett 13-2": "b6de3a9a431482b5ea99dd43f2c7d4c7b9055db29fb70783a8a1a7702e69a5dc",
+        "Eiche · Vorderparkett 13-3": "b014c8b2163ee1302a5a341d888d3b1ce72a8be1336bcf44e0967733f0f16944",
+        "Eiche · Vorderparkett 13-4": "7ac835e5749b359ef6c5800d4e0053021affe254b1ee93105db6293c83a5ca76",
+        "Eiche · Vorderparkett 14-0": "eea69806d187e51326767a8ccb1769fedf168b0f4ea08e797f5bd33ac3356f91",
+        "Eiche · Vorderparkett 14-1": "29485ad27a1dfab992d6dc9b35271e262acc43cd900921ce1fb54e1dc323692e",
+        "Eiche · Vorderparkett 14-2": "7cc206b29557a7a984461d2802e178eae6ec793f39df76f36233303d1ac32f78",
+        "Eiche · Vorderparkett 14-3": "01fc40dd602b904df6023b486193ec0592be022ac041c1936ff716b1ba8ef5df",
+        "Eiche · Vorderparkett 14-4": "7c2ef0ad98100a97af8a9175cd93c0cf17c577e86a656b0836edaa3807c4193a",
+        "Eiche · Vorderparkett 15-0": "2b3cd1dae6bb03686465b054164e2dc1d53a1fa2bce0353f7b83bd8caa53713d",
+        "Eiche · Vorderparkett 15-1": "c4e1056254559f9152e0f8af67964e43d6c2f638b80deaaa27d850b6cfcaf12b",
+        "Eiche · Vorderparkett 15-2": "4a5954e715ffc23fec755096b78df0603dc1773e26ab53b1a00d3e540c91f513",
+        "Eiche · Vorderparkett 15-3": "324c0985baa45d81ae49501cbce51792d39dd41b8881dbb108ddb2ab83008580",
+        "Eiche · Vorderparkett 15-4": "83367bf626ad3c6509ff2f1350366c3078c91f781b91ddc94269a175688f6986",
+        "Eiche · Vorderparkett 16-0": "b1b52b2b0785c17e4198554b03683e98f2710ba8430061b26f81c1aed6368a4e",
+        "Eiche · Vorderparkett 16-1": "cacf08b572d4d206ad8e6f1647d4b189ff62f617766610f1ff63f3e9e3f4eae6",
+        "Eiche · Vorderparkett 16-2": "b509ed13c0bac21ad55455ccbac3709bbad397e3ebbdfea6a5ee3e9199215e99",
+        "Eiche · Vorderparkett 16-3": "3093418de2fa658179963f879baf75377e4dc692465a1343e7c8e0eecf6daf46",
+        "Eiche · Vorderparkett 16-4": "f731d8fc1de330d2ecc0b086fdab6247fc9483e461618c752b737fd983abccac",
+        "Eiche · Vorderparkett 17-0": "53039139fd3f6b90e911a386ec372665ed23fd8226c35bd60c4574a9434f19d3",
+        "Eiche · Vorderparkett 17-1": "91910d2f9416e2ba82dd1dd2ef7e90956bc9505cd8df2ae7baa96d60833e7619",
+        "Eiche · Vorderparkett 17-2": "86fd57fc0b5080eaf95a3297e90cea4791c19b63127f0f3fb9d3a1641d6ea615",
+        "Eiche · Vorderparkett 17-3": "14097fab76c4d57739fd8a2bb4d4d07c4c09812c1f9df4e7a12e4e801d24bf30",
+        "Eiche · Vorderparkett 17-4": "6325a6babab3b082273658582dbdda099a698a21aeb001fbc346712b717102ca",
+        "Fenster Tageslicht": "4f5c849aebb000af5c466a4744642a72767a912ee0fe6bad65f98650fe455148",
+        "Fensterfassung": "7818c3a4b66dd518e0114e03855b9372295ceb88bf540ef5c3f6d582a7812235",
+        "Fensterfassung.001": "49cb1152c639d368764eb5b8a01eafac3fcb73dbc47b433429f15e0b3c9cc79d",
+        "Fensterlicht": "e09a898f8e7070f2af495247ad71b241ab6f51cff50ea201cd117a0946b7266f",
+        "Fensterlicht.001": "e621bbdf0a4006774d4518a8fb141773eee3f92e3587b341f14d1bb5de19598b",
+        "Fenstersprosse": "9a0058ad0de30e26a6a7f54df4331b55e6fe3ed79c45ac5457e8dee62b624f6c",
+        "Fenstersprosse waagrecht": "5593614137e57ce8775398d2fcb4c93e8f910527142e61a037116e9800141a1a",
+        "Fenstersprosse waagrecht.001": "a6a9574b0be29c433a99b0a1cc9460031a5577a4004d65791fedbfe0dff5d73a",
+        "Fenstersprosse.001": "9e3aa151c3af1296a8e1f7d4d7172488094e316ea9359fd1257c0cb1d9748f62",
+        "Fenstersprosse.002": "9cb60cfc30df49ab9f6270f9fbcce2f3d12ee8c94ae285522e953d673d9545b1",
+        "Fenstersprosse.003": "7f7df53dafa56d66d4125a3665ef281fa01c686b2fdb2f7ff15a6a705e3a1a3d",
+        "Gelbes Kissen": "6dacf389e1af969e8645855b271d2886e13412cc450cf78d054cdc14eac26ee9",
+        "Gelbes Kissen.001": "6972c677b06b854ba8f59c9b9d8fe8945d993ea72bf3fa8fc53efb540a129250",
+        "Gelbes Kissen.002": "57a97c862ffc5bb360a6736317551a15816ec25704fa2e788e56c55d2132de80",
+        "Kronleiste": "a3fe4a068f3b43121fbbb05933e273ce197b57838b61b7a73286843e1db39770",
+        "Mintwand hinten": "fee03b9b46f80ba90dbdcf9de9ae5083b8b770f9aec8214035927099024a5f01",
+        "Mintwand links": "cf1f8854f8e292e38beeffffd859da00fd78fbe894707e73e1d28d1ea7d7cb11",
+        "Mintwand obere Zone links": "747a42f07f48e3eee26e58cefbcf1db6fc650857c31c293f2155626a23b8ce6b",
+        "Mintwand obere Zone rechts": "dd5ae2dc6435ef2f590f4dbda70eefb53471de08cef4d93c81902b60ba543b6e",
+        "Mintwand oberhalb hinten": "256fae2e784c046f20d9fb8b52749821cddb8d37df2d5b864d047b291491a601",
+        "Mintwand rechts": "3a55c564497cf77d032f8ac4795cf87422103697ff28dc9e1b5b92961ff1fd6e",
+        "Mintwand vorn links": "b1ff8be244eda1d499a91cf3034ffc72083f2bbb44fcb9ad905c35b5891d92fb",
+        "Mintwand vorn rechts": "67cea1f9be6387cf54f73a90d06e2a5f35e5cae4f58c084fcc62ca1af5e318f3",
+        "Orange Tisch hinten": "23731926a97a5b96c71bdd7562ab563d284a06472290dd2b21f5c160dd69d831",
+        "Oranger Tisch Plattenkante": "f12334c2c574d977d8591483506b60569320b761a9fcf4c33fea6891f0aa4de0",
+        "Rim": "981f4c336cf446d0b3e986647602ae1fb6d3a86cd0e0aa66715798f3dc9bd1cd",
+        "S01 original curtain rail 1": "1e1085a331c4843eda6b5edf0292ed8f21564d1efb380c2deddad5bf6a31f9ab",
+        "S01 original curtain rail 2": "367d2685941d0929dfa59fad8ac512519da9a18ef587691e3841f87823229369",
+        "S01 source blue-edge cream rug": "41a85c953162a3d6fd563e20390334eb733a5d1d3235625e030545bb33d43d65",
+        "S02 art square 0": "20d30955902a879512821b3debc40361b7e7525083dbcfadebf9f2799bd5395e",
+        "S02 art square 1": "9b89227ebc586b84bda0aa047b7827669b66d2776cd29ba8a6369efb4d8e91ce",
+        "S02 clock center": "2e8effc2b557e73a7d955991f150f885a716ce3938bc5c8a2f586941f5220b18",
+        "S02 clock index 00": "83a3138ff0f60586cf1e322f31d5bbe9eed39cbe3360861726f5a6b501b0fc4e",
+        "S02 clock index 01": "b457f17e9fa148c9f39cd6a33123d338ebd9dfda9e7e8ec83e0ac950f62eea19",
+        "S02 clock index 02": "b088ef31e20ebe6e8811177d7a1b7851588897c492a414253b0471b23476c2bf",
+        "S02 clock index 03": "6d9df37da24d17f57e0716cb5092927f17602341c119dad9c1ccb9d124e25d70",
+        "S02 clock index 04": "d73dc84204eb620e03e8872d891c19d667a6fcf17a372d7b569244018bc556ee",
+        "S02 clock index 05": "4ad34f9f8ad8c07d54ccc6c114fb0faa4e35414a8b22e60dee81dfd14d9c0596",
+        "S02 clock index 06": "292f400ebd3ddbe0b3084be668e73ba2c063d4626e93f74639450ff7da20361e",
+        "S02 clock index 07": "92c5e5f788052122292683c02781df0ee69d0d128a07e9b6121ea532ff1d7837",
+        "S02 clock index 08": "590a656c9e0d0eb26268b2d7fc1b7afb8e6c987e5b91ad8cf5e5be2b83512966",
+        "S02 clock index 09": "94a54be123f535919fbc02f0b4ce8a1a5a3cff9895d43634e77cf7f813c5d98d",
+        "S02 clock index 10": "ee1c49e75929770de470dd9613710d0c113490d023c6bbff15e316de9d7e6f7c",
+        "S02 clock index 11": "12d6f53e0968c422203226a467db8acdabf5b345873cce49ac58a3e0056c68cc",
+        "S02 clock long hand": "aafa256eb7f3b41660295aa30dec4de46da4c6124b2d7f9ea336a4a5985278c0",
+        "S02 clock short hand": "74b35e9cdf8c21ecd0db8c399691c3c001d0feab57ff99660c695a089be7b29e",
+        "S02 clock source second hand": "339b24d0820e8c2678547723a8940af49784a40c562bd708b4a3153bf8cdb735",
+        "S02 persistent typo sign 0 HEIM": "0a526038ea94678263933adcda1c57ebf4ed0433081e8f7afb9c5c8c14412785",
+        "S02 persistent typo sign 1 SÜSSEZ": "46990d8bf1c04d145e6f4d238930a5d49e18fb0a56b2c32b53673db9c0b35cb2",
+        "S02 persistent typo sign 2 HEIM": "4f8b90a33df89d4757e68b9adf63efe4c8451852ad3f70febec6e5c05c9e85cf",
+        "S02 persistent typo sign background": "f7670a91d7864c894dfb2f2958119af4d5d75f07ecfe852bb49c49d523c5e55b",
+        "S02 persistent typo sign cream board": "cd4661b1a5a3b203fe1eb186b331e62c157a15274896135f3c114881e367e008",
+        "S02 simple authored book 0": "c3763f97a8e9f5dd904e61db93a6d52f5ecf7da03f87f0db1798a892e705dce9",
+        "S02 simple authored book 1": "89585c79a8c43d6ec3dc569abf24a9f518b56e285e555420b0c98ee306581639",
+        "S02 simple authored book 2": "a3ae0332015d66fe84d800297c4f9afcc60196e3a8307f4f65839576286eedfd",
+        "S02 simple original toaster cabinet source detail": "06641f0e9bbfd9ea114f91319af2407a3ae5651fcd6b4b29801033a18da1af01",
+        "S02 source cabinet blue edge rug reuse": "f0799a3b6650fa2a3aac58d72da1584e1a419deb7d097ab26914dc2e6c738a40",
+        "S02 source frame 0 block": "2f143c61a08c31b641d9eadcc07416c3d644f59396668b8f6d32065b60def9da",
+        "S02 source frame 0 border": "0d2ba6985faa3f436d8a4e95b136f869ccd2beee09763d9de5d966c48085f7bb",
+        "S02 source frame 0 paper": "517002ceeab27032c35b83aef2da2c90f0435573e300e5ca8d8f1897c37b9e36",
+        "S02 source frame 1 block": "f909a4f678bb59a96926d12f6bec2cf91296ea8a6428e5a02cdde9e3198db56f",
+        "S02 source frame 1 border": "82729c195eff88cc725c10821349592c9f14e887d4577882417bbfa174afa866",
+        "S02 source frame 1 paper": "1c07510efd66a7a1a1dbd98cbadab2aa7830e12e511d498b0fb8aecec1944df3",
+        "S02 source wall shelf": "b36f0c018cd3ca0ccd127afd237248abb04d73f3b77c8a3d45593d348f957d26",
+        "S02 toaster top slot -1": "8b269df26a010749087a04b89a7f450268d2c3317130d037826a611fb06e1c96",
+        "S02 toaster top slot 1": "820652e27780c691564ab6191486c75b8f029ea0883c1cfcfe9b66949ae3f023",
+        "S02 wall clock cream face": "39afc8424e21b0e7c1ca7902f28ca1593b4f3d857844eb0c7dab549909dd0057",
+        "S02 wall clock orange rim": "b9d339e8f3bae71c28779e2ca92819b9c68c654b58ea116ee6b7946885312f79",
+        "S03 DE-CH Caption 256 ALSO outline": "2a3d9076b25b3fef239bcde22261de150584993b0a6f435569479a80598d8b4d",
+        "S03 DE-CH Caption 256 ALSO white": "e704c302e263b70f75615a66640593df6cb4353e8642d70e6662b665ad1070d6",
+        "S03 DE-CH Caption 260 HEISST outline": "9c2e33c4f737cf011f0896f06154bbd98e7a1c5c530c505085b98cc275f50d54",
+        "S03 DE-CH Caption 260 HEISST white": "fbe6da56d3bd00f26500120ca409e16775387ff2c27426f950cd6892473eed6a",
+        "S03 DE-CH Caption 267 UNSER outline": "e9e0593360be029fc32b1266fc82e9d67b405ecd9b084abc625ce5023168fde7",
+        "S03 DE-CH Caption 267 UNSER white": "56866d6a0dacaf5cf30416d9e777155538795aabf584c393f5a236f9a7d3d2d7",
+        "S03 DE-CH Caption 271 KATER outline": "13dd028e6feba920f23c432951574fa53b81d4f6a6a28b5f1023d6d614a3c977",
+        "S03 DE-CH Caption 271 KATER white": "fe62dac890c82eb7e8cb19ead580581e547055cfcc7db39631a83b8028f3c036",
+        "S03 DE-CH Caption 277 JETZT outline": "12fe436430c8a2786367d9dd6670bad021e8a9d6f11733575a7a77ffa7bf7b3d",
+        "S03 DE-CH Caption 277 JETZT white": "011a0eed715b31b4f576eaef2f13bfb427f1fa836ca586209206312885c4e0f4",
+        "S03 DE-CH Caption 288 HUND outline": "70fc2d3244d9158f7c0476d2fa55bbf6b606c40ec0151adcc22a26ccedda6f96",
+        "S03 DE-CH Caption 288 HUND white": "5f6283ca469a9b8ebdb083d7df4785f4c7ff79f347fcd6627b579ffadcea8bfa",
+        "S03 DE-CH Caption 298 HUND outline": "9f0ca2902f381a8274905a45f7c9000a303fc16d4c45d51266adfd09eb773a2a",
+        "S03 DE-CH Caption 298 HUND white": "d7ad5ddbbbe7d07e635c560f3cc377d0e712b15e84d5b894f9be22bc440f98e8",
+        "S03 DE-CH Caption 300 ER outline": "e23db8c6bc4210b2928f385ae7546b68ed72c3ebfc5d9357eb95d320fc6a3587",
+        "S03 DE-CH Caption 300 ER white": "05e4a7eb9942bd978a73bf3a667e47ad88fe2b870983775552d4697d77bf7c3a",
+        "S03 DE-CH Caption 302 SCHLÄFT outline": "e2e9ef924f67d0622fde72763ed76df8686309a3c4bdc4ac25a88de33de9d0a3",
+        "S03 DE-CH Caption 302 SCHLÄFT white": "8d7954c2e6e927ff2a1e16c06f0787c783e64ce47a877b24bfddca7d23188790",
+        "S03 DE-CH Caption 310 IN outline": "7280e17b12925ba97f007e68090444e3c6c21a5aa8e7e525bc9bccf78795fcf6",
+        "S03 DE-CH Caption 310 IN white": "7297329083162e2bcf81e7eeac13400e030e3aee18dd90c63f21cf1bd8adf77a",
+        "S03 DE-CH Caption 312 DER outline": "13a0a091b6d640aa980982869a320b44aab456ce8e993791c6cdd5bc35714895",
+        "S03 DE-CH Caption 312 DER white": "33279430b98abfc7e72225c2fdec9b02ee801cf6b06d75aba8cff98cfff09989",
+        "S03 DE-CH Caption 314 HUNDEHÜTTE outline": "953d2e0dbd29a079d82e6b55b5720b84d21b9f8ed0ea72383983d423548cd0c1",
+        "S03 DE-CH Caption 314 HUNDEHÜTTE white": "ca410cc68071cd6ec8906e8571ddd70c37bed0a290fd7d100836a34eadaa6c47",
+        "S03 DE-CH Caption 328 DER outline": "ce862cd771b1d892677f16c761cbcd5924d2dd6cf2e4838698ce4831f1c0a4f0",
+        "S03 DE-CH Caption 328 DER white": "7a13bf426465d40f2c10419bd766bca9c18f7ddfb4a71db63095d445fc5e9518",
+        "S03 DE-CH Caption 332 ECHTE outline": "66620baf5d13a41da265af3934053e64dc9ae41d1838b0843e9380738bd5dd7b",
+        "S03 DE-CH Caption 332 ECHTE white": "e8458db2aaeb9221a3d17080466ffa910a1df209f6ad8f31f33ae96f1a15244a",
+        "S03 DE-CH Caption 339 HUND outline": "6e3c70cc528e1d2892482b52c6bdf5357146475009b97f1d627c31eff2ed1678",
+        "S03 DE-CH Caption 339 HUND white": "bae83fb52ea8d087e33142895e42030805536f63d5816a861cdcc3c7e0fc901f",
+        "S03 DE-CH Caption 348 SCHLÄFT outline": "cc5808050b687e2e51bdfa9325c62b78d454de1bb9db9a59637c57aa124bb708",
+        "S03 DE-CH Caption 348 SCHLÄFT white": "a8ca7b4119b38eba21dc3c2f63e1d6eee855c4792ade30ee29b1c3c1fd979fd4",
+        "S03 DE-CH Caption 355 AUF outline": "1e5673a9d94f7ced7df6f30ee4404c36f1125c30190cd07558a438f6fce59e62",
+        "S03 DE-CH Caption 355 AUF white": "8b36f0ca33ac7af8b44f1a36d9ee3bdf2abd8ea29d09b483983ac1a18e63fd5e",
+        "S03 DE-CH Caption 360 MIR outline": "cd7770665bc74c6f2018daae2951ecc827b43d8d8b3508514adf5195377a18b4",
+        "S03 DE-CH Caption 360 MIR white": "005f251b82852d6280b0c981e320a8cd04270a882676abb793509a9a94d07602",
+        "S03 HUND label plate": "776364d80269a78fa8e0c4ae7546013783f4d645bec7e7d644e933a6a2757442",
+        "S03 actual HUND label glyph mesh": "4da7c9604a226b098358ce2e2c5944024331a485342e30b080fae7c7ad116dec",
+        "S03 bright window frame": "5b97e5790a2c6174c1ca83078bc17d3d1394a1250e7efc9a9d3019bb3a5fdcb1",
+        "S03 dark open bowl actual shell": "63bee2eea0fa979d06ce5b5cab026e3fb3a78e5774fd620d32093e7f89c47510",
+        "S03 doghouse back solid wall": "59f3fba4bd8c398e56658ace4b95f8b9299d42395931ac4d2c74c7ff306d7699",
+        "S03 doghouse blue side plank line -1 0": "16b3b18bd26527825b793841dbe4bf34352e7c405eb19a163f08677bc94ba85c",
+        "S03 doghouse blue side plank line -1 1": "65919adfce3df89ae80d98563d4d22cb347376f2a0834b6220558704b5980e30",
+        "S03 doghouse blue side plank line -1 2": "2311f233cd455fe0231058f105c2568f22b942d5ba188c206b36442bebd02ede",
+        "S03 doghouse blue side plank line -1 3": "f7adcfd29abcf1b463a8e3cd2b8c07823e3e1c78e217081a55ee48a251e70d19",
+        "S03 doghouse blue side plank line -1 4": "56bdf0192534713dd3157eeaed303f115fd26e53cdf8b33e65d2259206a6327b",
+        "S03 doghouse blue side plank line -1 5": "10971cd52d98e5821921a73443439c3ce7d8cd65c49052cf2c1eb64575a5703f",
+        "S03 doghouse blue side plank line -1 6": "a39a92a031e568888396b3b393a9bbb11457f4c8a6de35e536efa0fddbd42443",
+        "S03 doghouse blue side plank line 1 0": "f78df75d360e74fe58e667f6c9fe6f6564da2a3ef30307df543e1bf5609f42f1",
+        "S03 doghouse blue side plank line 1 1": "bc5ee3772443482f7fc3eefcbbb2a9a2c3d034eae1d51e6c56b8504a240cbeec",
+        "S03 doghouse blue side plank line 1 2": "1189fee56170ced9661f210a022b51735556a6b5b788020fc9db573fc6df152f",
+        "S03 doghouse blue side plank line 1 3": "b0c1ee0e7ee0e86ff69a325f39cdca9a9d8df57c51d3f45ddf9d54d7b18c685c",
+        "S03 doghouse blue side plank line 1 4": "2d103b2b46f49a16d499158255b3404d13877cd45e8fa11549fe7455775a8d28",
+        "S03 doghouse blue side plank line 1 5": "721058cebbdc748a4f1ef28d313b399536b9b7876e9a718664ec177f7d081aa9",
+        "S03 doghouse blue side plank line 1 6": "71fd04b13bd23133595232404afde7be8e2580db852feaeb7cf7e6c87d61623f",
+        "S03 doghouse curved arch header": "f683842f866feebbc49a40f96ea9d5a9efe45ddaed5d0096c5d8aedbd13489e7",
+        "S03 doghouse deck slat seam 0": "a22b555b97bd3850664d89db0faf9fcaf18cc197ba972a39b939cd0820eecfb9",
+        "S03 doghouse deck slat seam 1": "1f4b17e5211055b1c20f402b7a9607d3c358de80274e7221c734304ecb7068bc",
+        "S03 doghouse deck slat seam 10": "5c1aac032d082dfa26bad892cea472a94bb60a972fdb4ed5065aadd253eb38af",
+        "S03 doghouse deck slat seam 2": "416485f6913b1830f8fb52bcffaeeae7fcf9ceb116bfbeb1d0a692d5d4ac64c1",
+        "S03 doghouse deck slat seam 3": "1e11ff2bbb4e9645ec8eac7d557472b006a9d105e84cc62d5fe05c013f8e0bd0",
+        "S03 doghouse deck slat seam 4": "563ff9b668ebb1490ff48ed4dcab50b71bdeefd48c901d43a2cabb35b1b68e17",
+        "S03 doghouse deck slat seam 5": "75718ab5a72a3c57234461de99da1979457b46a4ab915967c7fa61da4b344325",
+        "S03 doghouse deck slat seam 6": "233b62d116d6403803c9422c5c2213b449cea5409fc45e29e7c247744636a30d",
+        "S03 doghouse deck slat seam 7": "9a01402b4cf5443ec4a0df8ac99bc153f57a52ee015f3944412bfc0fcf6b406a",
+        "S03 doghouse deck slat seam 8": "94de1c8057aae98b5f0f7ae4abb439b3319674adc98b26149e14f5ab1850ac51",
+        "S03 doghouse deck slat seam 9": "8e1e2ae353ad24dfc12827b797af87d2b8ed9f2e7279050c3587d5cb422fa1a7",
+        "S03 doghouse front left post": "1fd3c1bc1288cdfeca8ea9c754461c944d687679499cdc4f8fd23cdba80ff3fd",
+        "S03 doghouse front right post": "77ec0d504072c1069c978b650b41530ca49a84b54519a6aa11601f07f66dcb2a",
+        "S03 doghouse left solid wall": "5c0a2c38590009806aab654c44f1ab5a710d1b9a6c78dc95546e292572a04525",
+        "S03 doghouse red doorway vertical trim -1": "7d67fc77f6700e511c5807c7142921562a87ccfb7e7f1c17889f64202c8d57fd",
+        "S03 doghouse red doorway vertical trim 1": "db1bdfbfc346669245c91da0b400d6d6d33c48d9c73ca716479f314d633e0259",
+        "S03 doghouse red feeding bowl 0": "bc27acbd08e4116f1d66fa0dab7e3444e7c309eb40f28e6006970389c2c81ac1",
+        "S03 doghouse red feeding bowl 1": "f5927cac8b634fbde9f114cff929af0f13b91b6837665998d8816685f92719d2",
+        "S03 doghouse red front-side fence horizontal 0.54": "e9f40162ed4b62e26cc75214e54be1bd2a5797a8260bc568507bff3ea2e64c02",
+        "S03 doghouse red front-side fence horizontal 0.98": "7c3bb91f13e333d85682041b8b2c10884eed5b87fbe37375380747f00e848dca",
+        "S03 doghouse red front-side fence upright -0.65": "cf9764d8cbdf3c8cc80f50e552b66b6989e04ff2a86d3bacf521cd63431d1939",
+        "S03 doghouse red front-side fence upright -1.38": "cee5390acf5014e8cd4562fa94cc0d0e43e0b05f7f25a67899d1dd2142a4c858",
+        "S03 doghouse red front-side fence upright -2.13": "aec3b16d7605d8c8d52fa46b77a04471eeaed7f4eae69fba8a2ae875220b17d5",
+        "S03 doghouse red gable roof panel -1": "cf6fae6429aa8c2b60aa029e2c7c42bcbff152d07be4b9ef20c6bbe27c9bf67c",
+        "S03 doghouse red gable roof panel 1": "a5a41ae2825daa81bb76bf42d1ce0585d3118af0a3ba21399c943f8d37436011",
+        "S03 doghouse red rounded doorway trim 0": "91ede227b670f93bf1e90c3d23dc3ad0375b971856d9301b0aac693fd17b4062",
+        "S03 doghouse red rounded doorway trim 1": "2d9963f96d81c0e6f6fb1ad78ebd1cafaad7682d17469dae48dfa7cb8e5f72c5",
+        "S03 doghouse red rounded doorway trim 10": "3d139e942d0b374cc8afe91469cc127bae4c50c177f88535672be13dab60caf8",
+        "S03 doghouse red rounded doorway trim 11": "5ffdc23a005c209424bbacdc29cb9c04a4d0cd622b7ebf9d0b06bec0e0eae08e",
+        "S03 doghouse red rounded doorway trim 12": "fb8e01fcd36ad317667c58f72c0f52948b1f4034249c654ff3d6a78dd60cf129",
+        "S03 doghouse red rounded doorway trim 13": "47ef9a97bb38bb8389042b8b29e9aa6b204d556d121905c3419b873a032c3957",
+        "S03 doghouse red rounded doorway trim 14": "f716a61523961868e6859fc8202ac1b035d07a9d2d2f074ddfe97d86e8c67555",
+        "S03 doghouse red rounded doorway trim 15": "fa7a099c329719ef3ada7d63a81a67eb58601dda5d443cdbbb4a9e82ed33faf6",
+        "S03 doghouse red rounded doorway trim 2": "09ecf337a9b51bec83811a418e5ce4bb79985b26c3255f78208e21db9ef9f415",
+        "S03 doghouse red rounded doorway trim 3": "73f06494d8da5ea46b4a681eab6b0088331610658aa3fb653588f4f819de5720",
+        "S03 doghouse red rounded doorway trim 4": "4740fd1a369a3083bf422e77eb6a6e6a2e0e56e6d5be5f67b76ceddc18997d73",
+        "S03 doghouse red rounded doorway trim 5": "2b4a93cb3c126c74baccdc9ad7b180edd563a6ab7cc7142a9262de10f6774619",
+        "S03 doghouse red rounded doorway trim 6": "99e2a2cb55218f73b33566e8fdc9fb38434d9a5cbd4417d12f56b195b93b431f",
+        "S03 doghouse red rounded doorway trim 7": "76577f03a155698538be03004bcf4ff54b2fe63d08b4b9a3fbbc86c92ac32625",
+        "S03 doghouse red rounded doorway trim 8": "87f2669609feda8c461a6d565a0be957a664d604165397695d82212658a3b2bc",
+        "S03 doghouse red rounded doorway trim 9": "c47bfc8fdfe10b5aea33a5bc07efd26fc13160c323a6ee3b63cd3889c38e1416",
+        "S03 doghouse right solid wall": "a5b08defb200ccaf72919660561a8e86666bed5928f879577b1be7c1341ac6b5",
+        "S03 doghouse roof red ridge": "6c0debd3f0d3b287bd603c4bd8aac8b4b734411c54b52a5884c69903e17f791a",
+        "S03 doghouse roof red slat -1 0": "0003ff897fd608346624cf866a0c153d37c3a417a338348e31ba31655c733110",
+        "S03 doghouse roof red slat -1 1": "7eb496727cd4b4412f886aa32dea38e509cf3aade25c831ed4f56d5c3234fba2",
+        "S03 doghouse roof red slat -1 2": "266a8491d5bf8fe72ff750f5222bb084e44faeba3524e030beb832bb0beebc96",
+        "S03 doghouse roof red slat -1 3": "5492d1a38ee99ec74f040459faeda9592a56f4ea875dfc5e49b5352c351438d5",
+        "S03 doghouse roof red slat -1 4": "1fd43c13d5bd562bc25ef19a137941f0b836d651f81f99d3cf2e97760b61371c",
+        "S03 doghouse roof red slat 1 0": "2f009ba9b31006c3a83c876b91408aa0fb16a2a7dadc4f0556358c022219ce2a",
+        "S03 doghouse roof red slat 1 1": "e3590d7bae2edb4c18d8aaf98044553b7c5822de31874df400b1aa97c64d8283",
+        "S03 doghouse roof red slat 1 2": "986e7a80915df2dd7d5452bb6e714bacc0172cecb30ac17319f22cb58a36710a",
+        "S03 doghouse roof red slat 1 3": "4f0daaa1022fd5d6449a76468ea64dff31d1051fbb9623bf01e57fe0a923e345",
+        "S03 doghouse roof red slat 1 4": "1a3c5920bb5507780faf70a71302ac1d7949fef574bf1d18703900589381f222",
+        "S03 doghouse whole raised blue deck": "cc113cc9678b5d0cfc6b64230ee6bd5fc9a103d9f9fce59b1c2172747e7fae5f",
+        "S03 exterior large soft daylight": "643f7756ed1efc69bd3ca7b694087ed8874fbadba0bbb999e8979282b87f2f6d",
+        "S03 exterior source green lawn ground": "1ab578b974091fb1948a1bfa803eef98b1572ed4f048f5adeee31703457a6e5e",
+        "S03 facade white trim column": "1e09da2703e83a177ffbdfeb412aba9276903cb8e33dd6b3cf54c40f912a0b0f",
+        "S03 lawn subtle large hue patch 0": "0b4f54427424e8a368c7795038417d1c997a45c46473e1828c59bea0a7d5fdc8",
+        "S03 lawn subtle large hue patch 1": "a7ad2dd4e5c48255d02afa32ea91d747e116cadef16b7518b3576e461e55f090",
+        "S03 lawn subtle large hue patch 10": "4774cbb6a64cb03641ad06228cbd30bfa8931e9c1d8f7f0c9691b951ecbdd5a0",
+        "S03 lawn subtle large hue patch 11": "f288cec29f0451968664f35b16067956fd6ddab5665747022b2263d57e31364d",
+        "S03 lawn subtle large hue patch 12": "1773e8c4243c2ae2a290a08be5a5b23f92a4ea7364cde69a97b5d0e0ff265987",
+        "S03 lawn subtle large hue patch 13": "59a03d5134ac8ad79dd0088beed3a6eb409b938a16b86505d662c5f76e0aa230",
+        "S03 lawn subtle large hue patch 14": "07969d4b8e6b0e1c4326b3280994f89e621d394c3940cddbdbc57a847fd6e151",
+        "S03 lawn subtle large hue patch 2": "8567afef004b7ef0eb9d9f57c8fa7fab70598b32f45da95e097ee5b6296e8414",
+        "S03 lawn subtle large hue patch 3": "622fc3eaab0f8b1be977aa702cd426ba13b32ce3905966004b051b178889f747",
+        "S03 lawn subtle large hue patch 4": "91e8c87dd72484e3d0e47af46d71c15b3fb87bc51f9523f6c76c9e04bddba557",
+        "S03 lawn subtle large hue patch 5": "f08206d8727589ad82fd52e7f7bb3a4cc83df8918091669f5476cdf9e8ab9e13",
+        "S03 lawn subtle large hue patch 6": "2a29f09e19581d9e92f29a7fe70d251041d0d69edd85d0073c93a47e1b573239",
+        "S03 lawn subtle large hue patch 7": "4ce0e0d1afc2077b8a99500a2db5e51bdad3edc4b6676f587e1ea0b3346adecf",
+        "S03 lawn subtle large hue patch 8": "4efa7a07143ebbb5a4fe8ee931d31fe8e78a0f9c97789415001737cee2a34130",
+        "S03 lawn subtle large hue patch 9": "77f5c8097cc3d5cbe8033a8ff94962e1522bb3b74ddaaa71b8ed6921ca7988fa",
+        "S03 pale source window pane": "2b363ba5423f40b151a0d4e12ca9cc5a9ebd618e44dcae1e749b38880d5c3593",
+        "S03 red inner bowl lining": "c7a958c3f9a0a4ef93461f152453ca5ad609e4ee81b993db479538b882fe23c2",
+        "S03 shutter slat -1 0": "61f48fefc797a9e8150353cf5ac934ce2c1a1c660bfc7764274bbe83737b7078",
+        "S03 shutter slat -1 1": "fa7d1e6d5ae11807602b2a6ba17066671fdaf5237ba152f1c07298daa98fe99d",
+        "S03 shutter slat -1 2": "5a95389888c790071c49b0badabc102c6ec1f5dfedf47a1c97c92bd933378637",
+        "S03 shutter slat -1 3": "529c9cf49565c9b818bfb170a82cf7c5f03b9deb952549fdae564f4a215583f8",
+        "S03 shutter slat -1 4": "2b02426d1c4db4c7d7b66b641b29700839ece8a022fbdc1f0fbe52153130971c",
+        "S03 shutter slat -1 5": "4c12ea91eb0c8e99e5bfc03600db70cf915bbe616d3f87539082230ff5dccb00",
+        "S03 shutter slat -1 6": "82319cf2e73f0e34a25cb12c329e85d18753da0b87b160b7e684992e4e31d8b0",
+        "S03 shutter slat -1 7": "07e4b556829e1ac37e8c3cee94c71d89072aee8fafd2099c944fb9b55efea0bb",
+        "S03 shutter slat -1 8": "ae62d794161c7c581ba6231f9b60eeddd71a8c9bd391d6ec3e501ced29f8da26",
+        "S03 shutter slat 1 0": "56f52a5dc6d8d0cc1e624188220fac26019cbd066a2e0814bb3d09c99e9a5533",
+        "S03 shutter slat 1 1": "b78b2ef8aca75a04274654699839b96935ae897c78c3befbe2cbc0442e2993ec",
+        "S03 shutter slat 1 2": "c0c7ee3ea8f7b0933ca0015f0e93a3c6b4f16abd0d92a8981b97948241174ce6",
+        "S03 shutter slat 1 3": "a10b7155497accad19d2cfab57fc767da3957f05d4c638cedf5774239eeb80ef",
+        "S03 shutter slat 1 4": "67d0ae43e6da3254466448897fe0805cd81408274fd1cf28aba936986b9b8c39",
+        "S03 shutter slat 1 5": "b07e74566b290b921b57bec640aa0593142ff7115e32aecfad6c795e70051009",
+        "S03 shutter slat 1 6": "8d1c2e614f29672b73fed6ecb98dcd283fb7d3cd7e1c99ba85800ca429d0ff13",
+        "S03 shutter slat 1 7": "6718842ae7db5f4e9e38eb2748723e719e7aca2ee12d88c23ddb81fbde7a1775",
+        "S03 shutter slat 1 8": "8c9079ef12879da39565ad5041bfeee7858a92a1687ea51ceba75e7acb133875",
+        "S03 source CAT03 sleep Z 0": "387c7ead76def42f18c7fe59f5160c5be68c087c929c8a0f6c87ac3e34ff5dd3",
+        "S03 source CAT03 sleep Z 1": "bab73f749fc65a41d1c097f8c6073825fc3e6552e178ce8335453ecae9cb6aa7",
+        "S03 source CAT03 sleep Z 2": "a76522dfa89821b1203b2b8f726cdf6dd450c794d8f9f8741a92a680660f6c86",
+        "S03 source DOG03 sleep Z 0": "d1d0de5f3dc810502ec8a62571b91c79bdd97aacb23caef31b97e503166f2ebb",
+        "S03 source DOG03 sleep Z 1": "f0de1ba88219f91edb3c7847160ef35f4ffdaa92b6eacae2d497c34a68450505",
+        "S03 source DOG03 sleep Z 2": "803a0fadc74d84c0385530835af795c15398339008fc352a3a07f894a30ab21c",
+        "S03 source visible flower planter foliage 0": "c254c76c8f47d7a8c855cf8964437580c4de69a624bd64a0ea353254362fa0f0",
+        "S03 source visible flower planter foliage 1": "ec451cd5d8153b5ee5e89d87cfec79cafdd90010aa97be7db5e67d5b84bf94f8",
+        "S03 source visible flower planter foliage 2": "a3c936dd4cc8158bf25a40f2eacf0925dc6936139ef5ee93e52cc8a8d8465855",
+        "S03 source visible flower planter foliage 3": "4b2e0f7b7f8a8f2c000ae780ae578cc62da20437dd665a26f35c7b38c080b842",
+        "S03 source visible flower planter foliage 4": "ed688e8c89f97a667a76a7a49b95a62ed829b7769ba9cb3aff35c985f9a4def6",
+        "S03 source visible flower planter foliage 5": "25ae5dbefb6092d2c18433b0c5ae60ea3faf61d7ede8e07812f38d3ae3cc4019",
+        "S03 source visible flower planter foliage 6": "b81744c5eb39f49afb35e180c93d85a6473cd929a60ab260ed5c3f78d00d6e25",
+        "S03 source visible flower planter foliage 7": "6fadfdfd85cc3e50a5264900ec570236bb0a59c2edd974278a4db2b03d191565",
+        "S03 source visible flower planter foliage 8": "2b0b4ea27211690ba62067cf3cf771a395b63edd77c37f5484bfa4078c579953",
+        "S03 teal shutter -1": "ead041c6efbb8e4b08c8f8921fdb2b09e75de8f98bdbd2abe9a790c5add7c4c5",
+        "S03 teal shutter 1": "80946441123d0c39eeb1346256c503428e1159d6ea17503e7550badea45624c5",
+        "S03 white horizontal window pane": "f594969b345cae0645d9475bb357376d05747d3537fbf827e773963d0fa85e07",
+        "S03 white window flower ledge": "b6a2545a54fd826404d429e6e0f8c869674430f9eb9e869537c31bf01de8741a",
+        "S03 white window vertical pane 32.56": "7cb0894fd01856a5628ea50b2e6db1320bf9657d284c6e9c0d18aa76169d93a8",
+        "S03 white window vertical pane 33.64": "3c25ddf62374a5d55d19f26d81b11f1d77d18c10b0520494f67589cb7f5511e9",
+        "S03 yellow facade main wall": "4ba8ce159d8ad1e254ad553019f0ad440c8ac098ccac7af6c9e87322bd9a413c",
+        "S03 yellow siding board line 1": "3c5137c80f3a500d5a8125e662bdcdb1b8c1c6de983304ad6becec8c0700beb5",
+        "S03 yellow siding board line 10": "cdd49c6e374c5fdd153dc419394bcdc470a1ddc6a82bf4311b02cdea8b8518b9",
+        "S03 yellow siding board line 11": "f0bda2a9b53e468956afce3a554b7f00dbb2d86a15a39bbf69fb0f51f482fb89",
+        "S03 yellow siding board line 12": "11967caefbe3995d3deff82b0c5150734bc9e0ec869b95e5411c50de8da37dfd",
+        "S03 yellow siding board line 13": "e2b7d115105b0abc31689b50bc15258a3599e2c36ed1c7acf0e3ccd95158748c",
+        "S03 yellow siding board line 14": "57890a5b931c45250b40d4187c457f2e6a70abb9de4bfaa9c2fbdedffa52564d",
+        "S03 yellow siding board line 2": "79bfc65c0a527f6203a6957c7e7e0e7971d5d584741b3367987d078aaee4c591",
+        "S03 yellow siding board line 3": "2a9e90a3fb429acf4558b852b29edda769c2902de4791385bba8f0df2ae19a79",
+        "S03 yellow siding board line 4": "63de1e1931022baead44cbace9c938b7a454f7928a47f9ffecb501e7b492950d",
+        "S03 yellow siding board line 5": "05abbc87b8e946f7b148cfe56ae5635cbfde7b2eba6088531f9687f0b3bfe5a6",
+        "S03 yellow siding board line 6": "5049023efd5bfc68c7e73c52d556f4f342dddb57efb55c4b6b86031023d3fbfe",
+        "S03 yellow siding board line 7": "afb870d1e7ba592bcebf44b3bada423a60f740255afc51559256f0499de0ac85",
+        "S03 yellow siding board line 8": "b5da08c946b12f0103d974e0c96b13779641d3ef5a9c58ef6933733ff5409535",
+        "S03 yellow siding board line 9": "c0f690ccab3c284cf83863c124d8704015837f8ba5c393c2ee59f5a6db44b6ba",
+        "Schubladen Naht": "a9c582a219f99ec1b25a5939dc50996dc36dfa418d25e468af98d612a5466b31",
+        "Schubladen Naht.001": "ec88f9d380cf28555cf31950d70e7685bff0feca7717b123e0bb731eab4f7141",
+        "Schubladen Naht.002": "6cb50a4d00a8d84bf93abd6380777128b3a31b517ed7d7cd7f10d60e777bcb18",
+        "Seitliche Fussleiste": "19bc4d13885b7409ce7a5686f392d423f1db6f46dab9c7e722bfe0fd2247e678",
+        "Seitliche Fussleiste.001": "24b0325d962b431894f78bba43ce11cf421a0ab737e3a487907a06d8867641c8",
+        "Sockel hinter": "38f902bf9c7dcf93508eee7ffe10b1001d8a217f2f51d5ac0b12ba688f9377d0",
+        "Sockelleiste vorn links": "b36e8927f298baeed23388ed2d27f146fd474f991fc6eb2fc9d6992bd73497b1",
+        "Sockelleiste vorn rechts": "1140726a06649b1614e07114e8b3aa6926d19b84d3530a90844c3a1939213510",
+        "Sofa Rücken": "a2d489cc598c37ffce052dc3b71f83b06d5bf4e88a6de2ff3114ba8af3fd5100",
+        "Sofa Sitzbank": "fb106f0a858128bff4f89f759b680882d87da074a6dcf388f39570ce79b6d56b",
+        "Sofa Untergestell": "bdb5e405cf8a1747b316a4cd540d4a3ee627301473e38f1da12e3a1bc3f345dc",
+        "Sofa seitlich": "057bb07efd9f4826aaba7dec29f8c5077a0d37e2ef5bffe1d3ba7fdaead48284",
+        "Sofa seitlich.001": "c71d5767d50217cf663f8215436b2eee408714304471dc805a6815cd94d99e54",
+        "Terrakotta Vorhang": "ba486b8d06896b76ebd8ffe4ea121982114c9bb2557f339c92b5f5d26af64432",
+        "Terrakotta Vorhang.001": "20a7f87c082140b4e4f098b29adfc3a93869182a872c7153e52733d5b05662bd",
+        "Terrakotta Vorhang.002": "2da5d2e049adfd3ebaf87c376b6ef74083ceac5c1526ebb28340743d15779a75",
+        "Terrakotta Vorhang.003": "e11b2dbf17ab677214f4598b423ceabbd29c0d27a53ad3374f78425a158a42a3",
+        "Tür Kassette": "9ca37ffe53f00906027300534c5db927252a60b164b91171feb2ebf22ef8d6d6",
+        "Tür Kassette.001": "c93607176c31acd5bfd2589560bb7956dfaa1b00eceb7cb2eb400cb60438e5b9",
+        "Tür Kassette.002": "c58e0c9912ee68ff9f688cd68a24086a273c4595f944c5864bcfa44248289194",
+        "Tür Kassette.003": "d8b79d2601909893dbdfd9e8f2db9ed27ea2c752b4bc5ab3e13c1d1d5d5f35ec",
+        "Türfassung": "31a3dc94a036998b74ba4e674165950d3517826c872c7257bdc427d205e888c5",
+        "Türknauf": "888474d130d06e07735f1a26a54b6d63e3d46100ffca211cb7bb0badc6624db7",
+        "Türknauf.001": "34afc297a10af4b2007db85e1d5a92b8a3dfded2df4c10d7acfb7a4fec5ee4c3",
+        "Violette Tür": "d2756fbea0b3563761efc7f93c2bb4f2ee022bd8fb80e54efe712a80c466892f",
+        "Violette Tür.001": "be141a8ef05a177b56cf86a6c0c8750bcae138b2edfcd6ca2190c5baa5d111ff",
+        "Wohnzimmer Deckenfläche": "12b6c71e05d30844b5f1c3bf65b93f17cd75d73b48790f0549ecf7b39e3bab16"
+      },
+      "fixed": {
+        "active_camera": "S03 03 · echter Hund schläft auf Jax",
+        "actor_anchors": {
+          "CAT03": {
+            "CAT03": [
+              31.100000381,
+              2.0,
+              0.180000007
+            ],
+            "CAT03 Head": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 Tail": [
+              31.100000381,
+              2.829999924,
+              1.290000081
+            ],
+            "CAT03 Torso": [
+              31.100000381,
+              2.0,
+              1.210000038
+            ],
+            "CAT03 chest/body": [
+              31.100000381,
+              2.0,
+              1.210000038
+            ],
+            "CAT03 connected throat bib": [
+              31.100000381,
+              2.0,
+              1.210000038
+            ],
+            "CAT03 dark eye socket -1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 dark eye socket 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 ear pink inset -1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 ear pink inset 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 eye -1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 eye 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 eye glint -1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 eye glint 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 fore limb -1": [
+              30.864999771,
+              1.639999986,
+              1.210000038
+            ],
+            "CAT03 fore limb 1": [
+              31.335000992,
+              1.639999986,
+              1.210000038
+            ],
+            "CAT03 fore shin -1": [
+              30.864999771,
+              1.639999986,
+              1.210000038
+            ],
+            "CAT03 fore shin 1": [
+              31.335000992,
+              1.639999986,
+              1.210000038
+            ],
+            "CAT03 head form": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 nose": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 pointed ear -1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 pointed ear 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 rear limb -1": [
+              30.864999771,
+              2.630000114,
+              1.210000038
+            ],
+            "CAT03 rear limb 1": [
+              31.335000992,
+              2.630000114,
+              1.210000038
+            ],
+            "CAT03 rear shin -1": [
+              30.864999771,
+              2.630000114,
+              1.210000038
+            ],
+            "CAT03 rear shin 1": [
+              31.335000992,
+              2.630000114,
+              1.210000038
+            ],
+            "CAT03 subtle pet lip -1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 subtle pet lip 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 tail rounded segment 0": [
+              31.100000381,
+              2.829999924,
+              1.290000081
+            ],
+            "CAT03 vertical pupil -1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 vertical pupil 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 whisker -1 0": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 whisker -1 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 whisker -1 2": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 whisker 1 0": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 whisker 1 1": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ],
+            "CAT03 whisker 1 2": [
+              31.100000381,
+              1.460000038,
+              1.450000048
+            ]
+          },
+          "DOG03": {
+            "DOG03 · Hund": [
+              6.650000095,
+              2.769999981,
+              1.664999843
+            ],
+            "Dog black nose": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog body": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog body pivot": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog droopy ear": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog droopy ear.001": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog eye": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog eye black pupil -1": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog eye black pupil 1": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog eye subtle white glint -1": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog eye subtle white glint 1": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog eye.001": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog foot": [
+              7.639999866,
+              2.519999981,
+              2.694999695
+            ],
+            "Dog foot.001": [
+              5.369999886,
+              2.519999981,
+              2.744999886
+            ],
+            "Dog foot.002": [
+              7.639999866,
+              3.019999981,
+              2.694999695
+            ],
+            "Dog foot.003": [
+              5.369999886,
+              3.019999981,
+              2.744999886
+            ],
+            "Dog fur forehead tuft 0": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog fur forehead tuft 1": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog fur forehead tuft 2": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog fur forehead tuft 3": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog fur forehead tuft 4": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog fur forehead tuft 5": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog fur forehead tuft 6": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog fur neck feather 0-0": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-1": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-14": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-2": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-3": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-4": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-5": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-6": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-7": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 0-8": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-0": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-1": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-12": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-13": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-14": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-2": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-3": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-4": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-5": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-6": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-7": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-8": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur neck feather 1-9": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-0-0": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-0-1": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-0-2": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-0-3": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-0-4": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-0-5": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-1-0": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-1-1": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-1-2": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-1-3": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-1-4": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather -1-1-5": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-0-0": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-0-1": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-0-2": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-0-3": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-0-4": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-0-5": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-1-0": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-1-1": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-1-2": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-1-3": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-1-4": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur side feather 1-1-5": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog fur tail feather -1-0": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather -1-1": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather -1-2": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather -1-3": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather -1-4": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather 1-0": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather 1-1": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather 1-2": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather 1-3": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog fur tail feather 1-4": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog head": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog head pivot": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog muzzle": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog red collar": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog tag": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog tag loop": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog tail": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog tail pivot": [
+              5.75,
+              2.769999981,
+              3.0849998
+            ],
+            "Dog · connected rear haunch": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog · connected shoulder flesh": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog · happy open mouth": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ],
+            "Dog · real neck for 360 collar": [
+              6.650000095,
+              2.769999981,
+              2.744999886
+            ],
+            "Dog · red panting tongue": [
+              7.190000057,
+              2.769999981,
+              3.194999933
+            ]
+          },
+          "Redhead": {
+            "Face.004": [
+              8.560848236,
+              2.769999981,
+              2.277368784
+            ],
+            "Redhead": [
+              7.320000172,
+              2.769999981,
+              2.049999952
+            ],
+            "Redhead Head": [
+              8.190000534,
+              2.769999981,
+              2.049999952
+            ],
+            "Redhead Left Arm": [
+              7.755000114,
+              3.639999866,
+              2.049999952
+            ],
+            "Redhead Left Leg": [
+              6.450000286,
+              3.204999924,
+              2.049999952
+            ],
+            "Redhead Right Arm": [
+              7.755000114,
+              1.899999976,
+              2.049999952
+            ],
+            "Redhead Right Leg": [
+              6.450000286,
+              2.335000038,
+              2.049999952
+            ],
+            "Redhead Torso": [
+              7.320000172,
+              2.769999981,
+              2.049999952
+            ],
+            "Redhead hair": [
+              8.616475105,
+              2.769999981,
+              2.311474085
+            ],
+            "Redhead | Head": [
+              8.560848236,
+              2.769999981,
+              2.277368784
+            ],
+            "Redhead | Left Arm": [
+              7.318399906,
+              3.960784674,
+              2.341423273
+            ],
+            "Redhead | Left Leg": [
+              5.580000401,
+              3.204999924,
+              2.049999952
+            ],
+            "Redhead | Right Arm": [
+              7.326539993,
+              1.458556652,
+              2.049999952
+            ],
+            "Redhead | Right Leg": [
+              5.580000401,
+              2.335000038,
+              2.049999952
+            ],
+            "Redhead | Torso": [
+              7.320000172,
+              2.769999981,
+              2.049999952
+            ]
+          }
+        },
+        "cameras": "8f0b52a7351e4a2d0decdac6843039916e88cb7dde69aae9144dd9f727e89850",
+        "cast": {
+          "CAT03": "cd4a9816b54ed28b2931abdd28b8a78a4d05a896ee2df9d0afde7e6ab938577f",
+          "DOG03": "b319a9546674b86c680ec9aef29a5f473033a2bea8dbd08a8c5c69cf35ace79a",
+          "Redhead": "05f106ec1dba301c769dabf0ac03339a6ead97e44724d98158706ef3d5dae6b7"
+        },
+        "prop_motion": {
+          "S03 doghouse source anchor": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              31.100000381
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              1.799999952
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "S03 named dog bowl · HUND": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "inventory_sha256": "c6846d1ee062e33f3b95ece607744eb5b27884e959c6c7f6d23fcabf25210bb3",
+  "limits": "Evidence only. Candidate BVH intersections and point probes do not establish artistic/physical/semantic PASS.",
+  "method": "actual-loaded-blender-style-v1",
+  "native_sha256": "4d56643021f583099d5e16d00dc02c8ce990d0362a6e9923b36608a34f479b8f",
+  "prop_anchors": {
+    "S03 doghouse source anchor": "S03 doghouse source anchor",
+    "S03 named dog bowl · HUND": "S03 named dog bowl · HUND"
+  },
+  "resolution": [
+    1080,
+    1920
+  ],
+  "roles": {
+    "CAT03": [
+      {
+        "native_joint": true,
+        "object": "CAT03",
+        "part_id": "CAT03",
+        "rest_id": "abbfd1210a70cd21379621febac04ae6d22216839ca091f842abba1529d3cf26"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Head",
+        "part_id": "CAT03 Head",
+        "rest_id": "21853dc65e11d860ac80e48aa7674f348b389ed640b04837f4721f5ce88bb49d"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Tail",
+        "part_id": "CAT03 Tail",
+        "rest_id": "e995688c1044dd379a3ac33af7d424080a71fbb70db49ef3be6565e1848cc0dc"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 Torso",
+        "part_id": "CAT03 Torso",
+        "rest_id": "903003b81ae3a652a199ccb4120d351de6612b7ea1388776be3b68d095bcabb2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 chest/body",
+        "part_id": "CAT03 chest/body"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 connected throat bib",
+        "part_id": "CAT03 connected throat bib"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 dark eye socket -1",
+        "part_id": "CAT03 dark eye socket -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 dark eye socket 1",
+        "part_id": "CAT03 dark eye socket 1"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "CAT03 ear pink inset -1",
+        "part_id": "CAT03 ear pink inset -1"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "CAT03 ear pink inset 1",
+        "part_id": "CAT03 ear pink inset 1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye -1",
+        "part_id": "CAT03 eye -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye 1",
+        "part_id": "CAT03 eye 1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye glint -1",
+        "part_id": "CAT03 eye glint -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 eye glint 1",
+        "part_id": "CAT03 eye glint 1"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 fore limb -1",
+        "part_id": "CAT03 fore limb -1",
+        "rest_id": "4cc508a16029c235786e2d093945a5ed0736515bfa680d9b99131460dab606f7"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 fore limb 1",
+        "part_id": "CAT03 fore limb 1",
+        "rest_id": "b500e4e1869a7d02c8e81be1151fdec4d138c6d4a708a05d1849ce6c310ee08d"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 fore shin -1",
+        "part_id": "CAT03 fore shin -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 fore shin 1",
+        "part_id": "CAT03 fore shin 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 head form",
+        "part_id": "CAT03 head form"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 nose",
+        "part_id": "CAT03 nose"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 pointed ear -1",
+        "part_id": "CAT03 pointed ear -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 pointed ear 1",
+        "part_id": "CAT03 pointed ear 1"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 rear limb -1",
+        "part_id": "CAT03 rear limb -1",
+        "rest_id": "263d9663928a2fb80b0e2f817cbb9cd0a554be89681d5759d8270b30139d48b0"
+      },
+      {
+        "native_joint": true,
+        "object": "CAT03 rear limb 1",
+        "part_id": "CAT03 rear limb 1",
+        "rest_id": "4834d1aee81516872493e059d10c83580bd1dff31bc720355c75f05472c1460b"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 rear shin -1",
+        "part_id": "CAT03 rear shin -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 rear shin 1",
+        "part_id": "CAT03 rear shin 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 subtle pet lip -1",
+        "part_id": "CAT03 subtle pet lip -1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 subtle pet lip 1",
+        "part_id": "CAT03 subtle pet lip 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 tail rounded segment 0",
+        "part_id": "CAT03 tail rounded segment 0"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 vertical pupil -1",
+        "part_id": "CAT03 vertical pupil -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "CAT03 vertical pupil 1",
+        "part_id": "CAT03 vertical pupil 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker -1 0",
+        "part_id": "CAT03 whisker -1 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker -1 1",
+        "part_id": "CAT03 whisker -1 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker -1 2",
+        "part_id": "CAT03 whisker -1 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker 1 0",
+        "part_id": "CAT03 whisker 1 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker 1 1",
+        "part_id": "CAT03 whisker 1 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "CAT03 whisker 1 2",
+        "part_id": "CAT03 whisker 1 2"
+      }
+    ],
+    "DOG03": [
+      {
+        "native_joint": true,
+        "object": "DOG03 · Hund",
+        "part_id": "DOG03 · Hund",
+        "rest_id": "3cdeb74abb7dde5a3d456d72ec8c59beef4ff2936d2f91b506037ed1cfea7687"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog black nose",
+        "part_id": "Dog black nose"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog body",
+        "part_id": "Dog body"
+      },
+      {
+        "native_joint": true,
+        "object": "Dog body pivot",
+        "part_id": "Dog body pivot",
+        "rest_id": "90c29501eef29af0354031f6b621571d911883f77fe2c02a05635a7efab10063"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog droopy ear",
+        "part_id": "Dog droopy ear"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog droopy ear.001",
+        "part_id": "Dog droopy ear.001"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog eye",
+        "part_id": "Dog eye"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog eye black pupil -1",
+        "part_id": "Dog eye black pupil -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog eye black pupil 1",
+        "part_id": "Dog eye black pupil 1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog eye subtle white glint -1",
+        "part_id": "Dog eye subtle white glint -1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog eye subtle white glint 1",
+        "part_id": "Dog eye subtle white glint 1"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog eye.001",
+        "part_id": "Dog eye.001"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog foot",
+        "part_id": "Dog foot"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog foot.001",
+        "part_id": "Dog foot.001"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog foot.002",
+        "part_id": "Dog foot.002"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog foot.003",
+        "part_id": "Dog foot.003"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur forehead tuft 0",
+        "part_id": "Dog fur forehead tuft 0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur forehead tuft 1",
+        "part_id": "Dog fur forehead tuft 1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur forehead tuft 2",
+        "part_id": "Dog fur forehead tuft 2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur forehead tuft 3",
+        "part_id": "Dog fur forehead tuft 3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur forehead tuft 4",
+        "part_id": "Dog fur forehead tuft 4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur forehead tuft 5",
+        "part_id": "Dog fur forehead tuft 5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur forehead tuft 6",
+        "part_id": "Dog fur forehead tuft 6"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-0",
+        "part_id": "Dog fur neck feather 0-0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-1",
+        "part_id": "Dog fur neck feather 0-1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-14",
+        "part_id": "Dog fur neck feather 0-14"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-2",
+        "part_id": "Dog fur neck feather 0-2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-3",
+        "part_id": "Dog fur neck feather 0-3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-4",
+        "part_id": "Dog fur neck feather 0-4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-5",
+        "part_id": "Dog fur neck feather 0-5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-6",
+        "part_id": "Dog fur neck feather 0-6"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-7",
+        "part_id": "Dog fur neck feather 0-7"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 0-8",
+        "part_id": "Dog fur neck feather 0-8"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-0",
+        "part_id": "Dog fur neck feather 1-0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-1",
+        "part_id": "Dog fur neck feather 1-1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-12",
+        "part_id": "Dog fur neck feather 1-12"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-13",
+        "part_id": "Dog fur neck feather 1-13"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-14",
+        "part_id": "Dog fur neck feather 1-14"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-2",
+        "part_id": "Dog fur neck feather 1-2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-3",
+        "part_id": "Dog fur neck feather 1-3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-4",
+        "part_id": "Dog fur neck feather 1-4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-5",
+        "part_id": "Dog fur neck feather 1-5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-6",
+        "part_id": "Dog fur neck feather 1-6"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-7",
+        "part_id": "Dog fur neck feather 1-7"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-8",
+        "part_id": "Dog fur neck feather 1-8"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur neck feather 1-9",
+        "part_id": "Dog fur neck feather 1-9"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-0-0",
+        "part_id": "Dog fur side feather -1-0-0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-0-1",
+        "part_id": "Dog fur side feather -1-0-1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-0-2",
+        "part_id": "Dog fur side feather -1-0-2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-0-3",
+        "part_id": "Dog fur side feather -1-0-3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-0-4",
+        "part_id": "Dog fur side feather -1-0-4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-0-5",
+        "part_id": "Dog fur side feather -1-0-5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-1-0",
+        "part_id": "Dog fur side feather -1-1-0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-1-1",
+        "part_id": "Dog fur side feather -1-1-1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-1-2",
+        "part_id": "Dog fur side feather -1-1-2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-1-3",
+        "part_id": "Dog fur side feather -1-1-3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-1-4",
+        "part_id": "Dog fur side feather -1-1-4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather -1-1-5",
+        "part_id": "Dog fur side feather -1-1-5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-0-0",
+        "part_id": "Dog fur side feather 1-0-0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-0-1",
+        "part_id": "Dog fur side feather 1-0-1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-0-2",
+        "part_id": "Dog fur side feather 1-0-2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-0-3",
+        "part_id": "Dog fur side feather 1-0-3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-0-4",
+        "part_id": "Dog fur side feather 1-0-4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-0-5",
+        "part_id": "Dog fur side feather 1-0-5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-1-0",
+        "part_id": "Dog fur side feather 1-1-0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-1-1",
+        "part_id": "Dog fur side feather 1-1-1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-1-2",
+        "part_id": "Dog fur side feather 1-1-2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-1-3",
+        "part_id": "Dog fur side feather 1-1-3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-1-4",
+        "part_id": "Dog fur side feather 1-1-4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur side feather 1-1-5",
+        "part_id": "Dog fur side feather 1-1-5"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather -1-0",
+        "part_id": "Dog fur tail feather -1-0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather -1-1",
+        "part_id": "Dog fur tail feather -1-1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather -1-2",
+        "part_id": "Dog fur tail feather -1-2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather -1-3",
+        "part_id": "Dog fur tail feather -1-3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather -1-4",
+        "part_id": "Dog fur tail feather -1-4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather 1-0",
+        "part_id": "Dog fur tail feather 1-0"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather 1-1",
+        "part_id": "Dog fur tail feather 1-1"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather 1-2",
+        "part_id": "Dog fur tail feather 1-2"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather 1-3",
+        "part_id": "Dog fur tail feather 1-3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog fur tail feather 1-4",
+        "part_id": "Dog fur tail feather 1-4"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog head",
+        "part_id": "Dog head"
+      },
+      {
+        "native_joint": true,
+        "object": "Dog head pivot",
+        "part_id": "Dog head pivot",
+        "rest_id": "a8248b97f3f9f820e5e3d455ccee8dc8ca62143bf128946d10d0b996f0a41a49"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "Dog muzzle",
+        "part_id": "Dog muzzle"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Dog red collar",
+        "part_id": "Dog red collar"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Dog tag",
+        "part_id": "Dog tag"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Dog tag loop",
+        "part_id": "Dog tag loop"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog tail",
+        "part_id": "Dog tail"
+      },
+      {
+        "native_joint": true,
+        "object": "Dog tail pivot",
+        "part_id": "Dog tail pivot",
+        "rest_id": "aaff8273eebdcf4d396e9ca70bbd488788c691acb450e72e2b93f9f40234cdc3"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog · connected rear haunch",
+        "part_id": "Dog · connected rear haunch"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Dog · connected shoulder flesh",
+        "part_id": "Dog · connected shoulder flesh"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog · happy open mouth",
+        "part_id": "Dog · happy open mouth"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Dog · real neck for 360 collar",
+        "part_id": "Dog · real neck for 360 collar"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Dog · red panting tongue",
+        "part_id": "Dog · red panting tongue"
+      }
+    ],
+    "Redhead": [
+      {
+        "native_joint": true,
+        "object": "Face.004",
+        "part_id": "Face.004",
+        "rest_id": "656276350a115a5a6ecc498005f9efa7ab1bfdfe3b0588585241e115d6f74420"
+      },
+      {
+        "native_joint": true,
+        "object": "Redhead",
+        "part_id": "Redhead",
+        "rest_id": "74b7fbc0da35a793c9edd5ac6a2b8c657b3ddb5f5f50051e891103de18b563d7"
+      },
+      {
+        "native_joint": true,
+        "object": "Redhead Head",
+        "part_id": "Redhead Head",
+        "rest_id": "3f7232190f58ff824c096898dfc0a004a3d6449129878a024abbc9066f396fda"
+      },
+      {
+        "native_joint": true,
+        "object": "Redhead Left Arm",
+        "part_id": "Redhead Left Arm",
+        "rest_id": "9855043719d0da4c05cdd117aa3298e78999624f566a3c82de2391bc84ad19d7"
+      },
+      {
+        "native_joint": true,
+        "object": "Redhead Left Leg",
+        "part_id": "Redhead Left Leg",
+        "rest_id": "0bd3e1987476bf134c70c8b9e035a9b2937f407f9bbc9b89b72f232bd3414bfe"
+      },
+      {
+        "native_joint": true,
+        "object": "Redhead Right Arm",
+        "part_id": "Redhead Right Arm",
+        "rest_id": "5026af7da0a3da66933b2b63a693b44fb85e440d65c82fdb812a523fb09efd2a"
+      },
+      {
+        "native_joint": true,
+        "object": "Redhead Right Leg",
+        "part_id": "Redhead Right Leg",
+        "rest_id": "94e338c29896055928a18782fb20bc5672f1873bce4516b09f39437aa8ef5d9a"
+      },
+      {
+        "native_joint": true,
+        "object": "Redhead Torso",
+        "part_id": "Redhead Torso",
+        "rest_id": "9809bdcf974a253f8ba8dd74f81217508245b0785b5ab901e7f06f6ea33154c8"
+      },
+      {
+        "material_roles": {
+          "0": "hair"
+        },
+        "object": "Redhead hair",
+        "part_id": "Redhead hair"
+      },
+      {
+        "material_roles": {
+          "0": "face"
+        },
+        "object": "Redhead | Head",
+        "part_id": "Redhead | Head"
+      },
+      {
+        "material_roles": {
+          "0": "skin"
+        },
+        "object": "Redhead | Left Arm",
+        "part_id": "Redhead | Left Arm"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Redhead | Left Leg",
+        "part_id": "Redhead | Left Leg"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Redhead | Right Arm",
+        "part_id": "Redhead | Right Arm"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Redhead | Right Leg",
+        "part_id": "Redhead | Right Leg"
+      },
+      {
+        "material_roles": {
+          "0": "wardrobe"
+        },
+        "object": "Redhead | Torso",
+        "part_id": "Redhead | Torso"
+      }
+    ]
+  },
+  "schema": 1
+}
