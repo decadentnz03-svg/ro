@@ -1,0 +1,123 @@
+name: Existing Teacher V2 wardrobe catalogue only
+on:
+  push:
+    branches: ['jax-family/catalogue-teacher-v2-20270101']
+    paths: ['.github/workflows/catalogue-teacher-v2.yml','catalogue/**']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  catalogue-portraits:
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/catalogue-teacher-v2-20270101' && github.event.repository.private == false
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    env:
+      EXPECTED_BRANCH: refs/heads/jax-family/catalogue-teacher-v2-20270101
+      EXPECTED_REPO: decadentnz03-svg/ro
+      BLENDER_VERSION: '4.3.2'
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Checkout exact catalogue scripts only
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install checksum-verified Blender and stock graphics dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          file=blender-$BLENDER_VERSION-linux-x64.tar.xz
+          cd "$RUNNER_TEMP"
+          base=https://download.blender.org/release/Blender4.3
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 3 --silent --show-error -O "$base/$file"
+          curl --proto '=https' --tlsv1.2 --fail --location --retry 3 --silent --show-error -O "$base/blender-$BLENDER_VERSION.sha256"
+          grep -E "^[0-9a-fA-F]{64} +\*?${file//./\\.}$" "blender-$BLENDER_VERSION.sha256" > exact-blender.sha256
+          test "$(wc -l < exact-blender.sha256)" -eq 1
+          sha256sum --check exact-blender.sha256
+          tar -xJf "$file"
+          printf '%s\n' "$RUNNER_TEMP/blender-$BLENDER_VERSION-linux-x64" >> "$GITHUB_PATH"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb mesa-utils libgl1-mesa-dri zstd fonts-dejavu-core python3-pil python3-numpy
+      - name: Fetch exact EXISTING public project source and verify native cast transport
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$GITHUB_REPOSITORY" = "$EXPECTED_REPO"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          work="$RUNNER_TEMP/catalogue-wardrobe"
+          python catalogue/fetch_inputs.py catalogue/source-inputs.json "$work"
+          python "$work/teacher/scripts/restore_transport.py" --group cast --output "$work/native"
+          mkdir -p "$work/camera/cloth"
+          ( cd "$work/camera/cloth"; /usr/bin/python3 ../fabric.py )
+          echo "CATALOGUE_WORK=$work" >> "$GITHUB_ENV"
+          echo "CATALOGUE_CAMERA_DIR=$work/camera" >> "$GITHUB_ENV"
+          echo "CATALOGUE_OUTPUT=$GITHUB_WORKSPACE/returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-teacher-catalogue" >> "$GITHUB_ENV"
+      - name: Actual GitHub provider evidence and native actor-only upgraded garment portraits
+        env:
+          GH_REVIEW_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          set +x
+          mkdir -p "$CATALOGUE_OUTPUT"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_REVIEW_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$EXPECTED_REPO" > "$RUNNER_TEMP/catalogue-repo.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_REVIEW_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$EXPECTED_REPO/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/catalogue-jobs.json"
+          unset GH_REVIEW_TOKEN
+          python - <<'PY'
+          import os,pathlib,json,subprocess,hashlib,shutil
+          tmp=pathlib.Path(os.environ['RUNNER_TEMP']);repo=json.loads((tmp/'catalogue-repo.json').read_text());jobs=json.loads((tmp/'catalogue-jobs.json').read_text())['jobs']
+          assert repo['full_name']==os.environ['EXPECTED_REPO'] and repo['visibility']=='public' and not repo['private']
+          j=[x for x in jobs if x['name']==os.environ['GITHUB_JOB'] and x['runner_name']==os.environ['RUNNER_NAME'] and x['head_sha']==os.environ['GITHUB_SHA']]
+          assert len(j)==1 and j[0]['status']=='in_progress' and 'ubuntu-22.04' in j[0]['labels'] and j[0]['run_id']==int(os.environ['GITHUB_RUN_ID']) and j[0]['run_attempt']==int(os.environ['GITHUB_RUN_ATTEMPT'])
+          sha=lambda p:hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+          rt={'repository':repo['full_name'],'branch':os.environ['GITHUB_REF'],'commit':os.environ['GITHUB_SHA'],'run_id':j[0]['run_id'],'job_id':j[0]['id'],'run_attempt':j[0]['run_attempt'],'runner_name':j[0]['runner_name'],'runner_environment':os.environ['RUNNER_ENVIRONMENT'],'runner_labels':j[0]['labels'],'blender_sha256':sha(shutil.which('blender')),'blender_version':subprocess.check_output(['blender','--version'],text=True).splitlines()[0],'input_manifest_sha256':sha('catalogue/source-inputs.json'),'portrait_script_sha256':sha('catalogue/portrait.py')}
+          assert rt['blender_version'].startswith('Blender 4.3.2')
+          pathlib.Path(os.environ['CATALOGUE_OUTPUT'],'provider.json').write_text(json.dumps(rt,indent=2)+'\n')
+          PY
+          xvfb-run -a blender --disable-autoexec -b -t 4 --python-exit-code 1 --python catalogue/portrait.py > "$RUNNER_TEMP/catalogue-native.log" 2>&1 || { tail -70 "$RUNNER_TEMP/catalogue-native.log"; exit 1; }
+          tail -10 "$RUNNER_TEMP/catalogue-native.log"
+          /usr/bin/python3 - <<'PY'
+          import pathlib,os,json,hashlib
+          from PIL import Image
+          out=pathlib.Path(os.environ['CATALOGUE_OUTPUT']);r=json.loads((out/'portrait-receipt.json').read_text());assert r['mode']=='ACTUAL_GITHUB_RENDER' and len(r['records'])==15
+          for row in r['records']:
+              p=out/(row['name']+'.png');assert hashlib.sha256(p.read_bytes()).hexdigest()==row['image_sha256']
+              assert row['checks']==['before_render','render_pre','render_post','after_render'] and row['source_unchanged']
+              with Image.open(p) as im:
+                  assert im.size==(960,1200) and im.mode=='RGBA'
+                  a=im.getchannel('A');bb=a.getbbox();assert bb and bb[0]>0 and bb[1]>0 and bb[2]<960 and bb[3]<1200 and bb[3]-bb[1]>500 and bb[2]-bb[0]>400,(row['name'],bb)
+              row['visible_alpha_bbox']=list(bb)
+          (out/'image-validation.json').write_text(json.dumps({'count':15,'rows':r['records']},indent=2)+'\n')
+          assert {p.name for p in out.iterdir()}=={'portrait-receipt.json','provider.json','image-validation.json'}|{row['name']+'.png' for row in r['records']}
+          PY
+      - name: Return generated images and exact receipt only (no model/audio/asset archives)
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REPOSITORY" = "$EXPECTED_REPO"
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          dest="returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-teacher-catalogue"
+          test "$(realpath "$dest")" = "$CATALOGUE_OUTPUT"
+          ( cd "$dest"; find . -type f ! -name SHA256SUMS -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS )
+          git add -- "$dest/"
+          while IFS= read -r f; do case "$f" in "$dest/"*) ;; *) exit 2;; esac; done < <(git diff --cached --name-only)
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Teacher wardrobe catalogue only $GITHUB_RUN_ID"
+          export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/catalogue-askpass.sh"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in *Username*) printf '%s\n' x-access-token ;; *) printf '%s\n' "$GH_RETURN_TOKEN" ;; esac
+          ASKPASS
+          chmod 0700 "$GIT_ASKPASS"
+          remote="$(git remote get-url origin)"
+          case "$remote" in "https://github.com/$EXPECTED_REPO"|"https://github.com/$EXPECTED_REPO.git") ;; *) exit 2;; esac
+          test "$(git ls-remote origin "$EXPECTED_BRANCH" | cut -f1)" = "$GITHUB_SHA"
+          git push origin "HEAD:$EXPECTED_BRANCH"
+          unset GH_RETURN_TOKEN GIT_ASKPASS

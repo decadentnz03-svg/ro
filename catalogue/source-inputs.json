@@ -1,0 +1,94 @@
+{
+  "repository": "18032010thanh-stack/jaxstory",
+  "inputs": [
+    {
+      "commit": "528cd2dfec61b8ef20bd9cd8731ceacacb4be310",
+      "path": "production-assets/source/teacher/TRANSPORT.json",
+      "dest": "teacher/TRANSPORT.json",
+      "bytes": 2237,
+      "sha256": "fd24f99562f0de1485e5367a94ed71514d7375d13ec0e456a07ceac91c5abe6d",
+      "git_blob_sha1": "47176d69e89c4dd2f85bd82a3cc809873b7f9621"
+    },
+    {
+      "commit": "528cd2dfec61b8ef20bd9cd8731ceacacb4be310",
+      "path": "production-assets/source/teacher/scripts/restore_transport.py",
+      "dest": "teacher/scripts/restore_transport.py",
+      "bytes": 3174,
+      "sha256": "7ba30f6a6304bcc4dfacf71f717373243b21898d276081f4bdaa298a9b0ccd2a",
+      "git_blob_sha1": "4c9d9462a2d88c73214b441efce2056f237d4db8"
+    },
+    {
+      "commit": "528cd2dfec61b8ef20bd9cd8731ceacacb4be310",
+      "path": "production-assets/source/teacher/scripts/relink_project_misc.py",
+      "dest": "teacher/scripts/relink_project_misc.py",
+      "bytes": 2155,
+      "sha256": "8608a51e7b2a04505cf138ea9d3c640853940130de1e4d5aaae8fc221e366b28",
+      "git_blob_sha1": "bb3ee9578b216e54d47f134758c52cbb6f20a903"
+    },
+    {
+      "commit": "528cd2dfec61b8ef20bd9cd8731ceacacb4be310",
+      "path": "production-assets/source/teacher/replay/teacher/cast_c1/Teacher_Cast_C6_look_audit.json",
+      "dest": "teacher/replay/teacher/cast_c1/Teacher_Cast_C6_look_audit.json",
+      "bytes": 21278,
+      "sha256": "828c4a425cb597bf14961cc0e3298e29821e7d3af45b7c67730cbd8ddf89c18c",
+      "git_blob_sha1": "b8be3ac264bae9a1d38f2280b6284603235ee748"
+    },
+    {
+      "commit": "528cd2dfec61b8ef20bd9cd8731ceacacb4be310",
+      "path": "production-assets/source/teacher/parts/cast/cast.tar.zst.part01",
+      "dest": "teacher/parts/cast/cast.tar.zst.part01",
+      "bytes": 4194304,
+      "sha256": "bf7051d0f1aacde0a60136169a159fde596fe409e924beea4a7d7377c7e19005",
+      "git_blob_sha1": "4832453a4885dde49a3425ad3e1ddf0f06deefd4"
+    },
+    {
+      "commit": "528cd2dfec61b8ef20bd9cd8731ceacacb4be310",
+      "path": "production-assets/source/teacher/parts/cast/cast.tar.zst.part02",
+      "dest": "teacher/parts/cast/cast.tar.zst.part02",
+      "bytes": 2000926,
+      "sha256": "c151a3d85eb75b229096e1b1d219fe12947d4872319a1679f6acf50e12e02467",
+      "git_blob_sha1": "12e5a96dd67b1fe8397327ac7adc128e680e5ad7"
+    },
+    {
+      "commit": "a6e3fdf7bc4f4c6dc36debee99873c23a06e09aa",
+      "path": "production-v2/source/teacher-v2/camera/fabric.py",
+      "dest": "camera/fabric.py",
+      "bytes": 8054,
+      "sha256": "debb5a05151b604d724f24e97902df4b86f9943493d6db866864952f634955be",
+      "git_blob_sha1": "9e03a267eedc1180a6644a6fcc377ccecc6011a5"
+    },
+    {
+      "commit": "a6e3fdf7bc4f4c6dc36debee99873c23a06e09aa",
+      "path": "production-v2/source/teacher-v2/camera/family.py",
+      "dest": "camera/family.py",
+      "bytes": 7812,
+      "sha256": "d3e14fc55acc56cc84f5641e78462b47dd6678f8fcb864154fe3aa513b2cfc49",
+      "git_blob_sha1": "4c4788a5bfc0c6068d4634a3fe6b6976c765ab7f"
+    },
+    {
+      "commit": "a6e3fdf7bc4f4c6dc36debee99873c23a06e09aa",
+      "path": "production-v2/source/teacher-v2/camera/vi_scene.py",
+      "dest": "camera/vi_scene.py",
+      "bytes": 8794,
+      "sha256": "7c842f568b1497ec3e35b964f1a68a9e8d9ff512fc217e7da34ee0a935aa137d",
+      "git_blob_sha1": "9055bb32bfbddad701ab8ed259ceb44673106e19"
+    },
+    {
+      "commit": "1b0bdc99198ca37fcc50e7986a9d9db05daf40a5",
+      "path": "production-v2/source/teacher-v2/camera/costume.py",
+      "dest": "camera/costume.py",
+      "bytes": 6660,
+      "sha256": "34b04529c7f678577a5a3247c9beaf904e5e9f2c266636831a7b4d058022e4a7",
+      "git_blob_sha1": "d49102876c9e5a34f5a0e7c57943efb4985fb853"
+    },
+    {
+      "commit": "80a4d152e7f34c38513b5b0d8279552b41dc468f",
+      "path": "handoff/face/RbxFacePanelRig_v0.1_MrXen0.zip",
+      "dest": "panel.zip",
+      "bytes": 5414767,
+      "sha256": "4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f",
+      "git_blob_sha1": "56b3a1e85ab8344bce2a63cc3ffa8ddb258703bc"
+    }
+  ],
+  "scope": "Teacher C6 cast only + approved owner Misc + source Family39 wardrobe + earlier TeacherV2 Davis blazer, no scene/audio/source videos"
+}
