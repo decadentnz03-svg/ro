@@ -1,0 +1,40 @@
+{
+  "actual_public_header": {
+    "episode": "JFCH02",
+    "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+    "mode": "jax_family_3_de_ch_20270101",
+    "delivery_language": "de-CH",
+    "dialogue_script_sha256": "1c70004d5da6f3a80061d4f982a24e09b130cd49a3d8c924888634de610a2c02",
+    "project_id": "jax_family",
+    "lifecycle": "new",
+    "synthetic_fixture": false
+  },
+  "actual_loaded_source_scoped_roles": [
+    "Redhead",
+    "blue.blond",
+    "blue.long-dark",
+    "red.blond-long",
+    "red.rust-hair",
+    "yellow.dark-short",
+    "yellow.rust-hair"
+  ],
+  "negative_cases": [
+    [
+      "en",
+      "script/voice/subtitle language must match locked policy"
+    ],
+    [
+      "wrong_locator",
+      "episode/source/owner binding mismatch"
+    ],
+    [
+      "wrong_source",
+      "episode/source/owner binding mismatch"
+    ],
+    [
+      "no_source",
+      "provide exactly one authorized source locator representation"
+    ]
+  ],
+  "not_stage_receipt": true
+}
