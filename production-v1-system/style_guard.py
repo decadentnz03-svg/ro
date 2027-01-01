@@ -85,12 +85,12 @@ def physical_checks(root,p,snapshot,snap_sha):
             require(diag["camera_points"] and isinstance(diag["support_rays"],list),"native camera/support diagnostic missing")
 
 # Scoped admission only for four exact current first scenes; never generic subset membership.
-_JFCH04_S01_STORY = "8b9ba2b19c94e81ad3aa7e220ddba1a77281e01c374e062e826d8b09437c7579"
+_JFCH04_S01_STORY = "55610c2fbf6f72b48c780261fe52bdf1f6aaf35d31164a6fa595e78343ff01a7"
 _JFCH04_REGISTRY = "94b5ae567c4aacb229568315f8bf45d2d0f41525edf1af7413110127584f8e23"
-_JFCH04_APPROVED_FULL_DONOR_SHA256 = "6b5a99d56aef0ff4447ef315bc3dc4ffa6fcda7ada7aeb2cfdc7aa84d4051b5e"
+_JFCH04_APPROVED_FULL_DONOR_SHA256 = "43cefbffe3ef394b578a36ce0d1968dce9ab48d1702a6228a6416e991e1326e2"
 _JFCH03_S01_STORY = "11d543f7d2b40377c0b66f7bb3ffd0f8e9f09bfb07573538479f5006a3794cf8"
 _JFCH03_REGISTRY = "b5c516746ac6041f3b83cc22eada0c30e16c693c80f0fb778097b0f47c1a6a10"
-_JFCH03_APPROVED_FULL_DONOR_SHA256 = "04f0770e0ce726874a238a430490495b069bc14c288fdcc2c45140c5308326dd"
+_JFCH03_APPROVED_FULL_DONOR_SHA256 = "df2cf3de7b2a44dc263d1d1db5f45df97b24c2754f3ed7461dc911e683b6ac88"
 _JFCH01_S01_STORY = "76dfd7024bd99e9e224d16a0731f8a265d9414ec2987b19650e453f061936115"
 _JFCH01_REGISTRY = "fa6cbd5a44000ce5eac859e7196e9f67980e23b088bc1bb56408f325197d0073"
 _JFCH01_APPROVED_FULL_DONOR_SHA256 = "6100a86bebc23e965599b33d32359ee0fe6ab8b9a6041a885ce66d55e306bd69"
@@ -193,8 +193,8 @@ def native_cast_required(root,s,c,clock,deps,inv,sn,donor):
         require([src_a,src_b]==[0,296],"Strength first scene source range differs")
         covered(src_a,src_b,[row["source_frames_inclusive"] for row in beats])
         roles=set().union(*(set(row["roles"]) for row in beats))
-        require(roles==set(ref["active_source_roles"])=={"father","lead"} and
-                {mp[r]["actor"] for r in roles}==set(ref["actual_active_target_actors"])=={"DAD | R6","Redhead"},
+        require(roles==set(ref["active_source_roles"])=={"father","lead","younger"} and
+                {mp[r]["actor"] for r in roles}==set(ref["actual_active_target_actors"])=={"DAD | R6","Redhead","Brother"},
                 "Strength active roles changed from source evidence")
     else:
         require(c["beats"]==story["beats"],"source-backed beats differ from contract")
