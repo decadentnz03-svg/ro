@@ -1,19 +1,19 @@
 name: JFCH01 R18 single scene representative diagnostic only
 on:
   push:
-    branches: ["jax-family/de-ch-20270101/ep01-r18b-diagnostic"]
-    paths: [".github/workflows/ep01-s01-r18b-scene-diagnostic.yml"]
+    branches: ["jax-family/de-ch-20270101/ep01-r19-diagnostic"]
+    paths: [".github/workflows/ep01-s01-r19-scene-diagnostic.yml"]
 permissions:
   contents: write
   actions: read
 jobs:
   scene-diagnostic-only:
-    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep01-r18b-diagnostic'
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep01-r19-diagnostic'
     runs-on: ubuntu-22.04
     timeout-minutes: 45
     env:
       JOB_DIR: "JFCH01/S01"
-      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep01-r18b-diagnostic"
+      EXPECTED_BRANCH: "refs/heads/jax-family/de-ch-20270101/ep01-r19-diagnostic"
       EXPECTED_REPO: "decadentnz03-svg/ro"
       BLENDER_VERSION: "4.3.2"
       PYTHONUNBUFFERED: "1"
@@ -80,7 +80,7 @@ jobs:
               q=pathlib.Path(f);assert not q.is_absolute() and '..' not in q.parts
               (work/q).parent.mkdir(parents=True,exist_ok=True);shutil.copy2(P/q,work/q)
           assert plan['output_ordinal']==38 and plan['blender_frame']==39 and spec['output_ordinals']==[0,270] and spec['blender_first_frame']==1
-          one={**spec,'attempt':'R18B-diagnostic-oneframe','output_ordinals':[38,38],'blender_first_frame':39}
+          one={**spec,'attempt':'R19-diagnostic-oneframe','output_ordinals':[38,38],'blender_first_frame':39}
           (work/'spec.json').write_text(json.dumps(one,indent=2)+'\n')
           PY
           python -B production-v1-system/v1.py style-collect "$RUNNER_TEMP/jfch-scene-diagnostic-identity" "$out/actual-one-frame-stock.json" --threads 2 > "$out/actual-one-frame-stock-receipt.json"

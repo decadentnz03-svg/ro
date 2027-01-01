@@ -2,10 +2,10 @@
   "schema": 1,
   "purpose": "scene_representative_diagnostic_only_no_v11_lock",
   "repository": "decadentnz03-svg/ro",
-  "branch": "refs/heads/jax-family/de-ch-20270101/ep01-r18b-diagnostic",
-  "native_sha256": "d07cef262b7e5ff31a810a113ab268496fcefbb96e2337af18e9370c92ac4c88",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep01-r19-diagnostic",
+  "native_sha256": "a3235fe1fd30ac6504c42450ed2f62a1f0daa4cb8f805babdeb62ad65b67e852",
   "inventory_sha256": "d5493d2958b07968cfb421ac57161c1d1fd8871a696d97fda0b50ec75a0899dc",
-  "spec_sha256": "351b8175e52a9b186e37695a98d0ca4a9d9b9f059b003f9df97a96e6a136d866",
+  "spec_sha256": "71bff171c9522c943f1e0aef3b292947d449ac6b0936e947a93c9bab03f59a6f",
   "contract_sha256": "8450ad458c401782022dcbdd174de42081b17181821fe8e9389115d49b8381df",
   "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
   "source_clock_sha256": "dec159e250745d85e8564a914dd0fcbdd94d688767558ba9245dba7302ddfbd6",
@@ -32,13 +32,13 @@
     "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
     "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
     "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
-    "scene_diagnostic_admission.py": "81679da8c624a53e0674330f3b29b76db522e0be12994e8eded890f8ea3f19fb",
-    "scene_diagnostic_blender.py": "7fd16097b52f283a891c506e1f15ced8442dfe07c5ec8e8b6aeeff6ab7242e79",
+    "scene_diagnostic_admission.py": "bb746b748015b5458d5c6d644e124a3a150d823dddde3fbaa3f3b684b7aa89de",
+    "scene_diagnostic_blender.py": "73edcd14e034c1be99983715cebd7c43b624eb30f8e567d91cc543dcbeb53b9c",
     "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
     "style_guard.py": "212d15beabe04e2adb767ec96140e8b3ba9ee1a400bc77e9add8eab22d36e2f6",
     "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
   },
-  "owner_scope": "Kay 22:17 camera follows exact actual source f76 near side two-shot composition, same time, actor positions & silhouettes preserved, original source main gift handoff closer. Root approved tree-only cutaway for two specific shots, source tree not visible, exact rest restored. Existing approved characters/props unchanged. Reverse fill reduced to eliminate prior blown highlights, targeted current actual data verified; prior R17C full stock remains ancestry, current R18B full production stock and physical QA pending separately. Exactly one actual GitHub original-camera n38 diagnostic only, no V1.1 lock or scene video yet. Kay and A5 review actual paired source-left/right.",
+  "owner_scope": "Kay 22:38 lighting wrong EP01, R18B current actual source camera and key parcel handoff retained; R19 only four existing indoor area lights warm diffuse, no actor/wardrobe/camera/prop change. Kay 22:42 no reverse video/no horizontal mirror/flip: exact forward source f76/n38 PTS. One actual GitHub review-only diagnostic no V1.1 lock/current full physical PASS. Current R18B baseline separate and R19 full scene stock after sufficient actual current light.",
   "prior_native_sha256": "4afdb3bd6ca8757d3cab89884d2cf65cf3aedd322b645811d20725118e641393",
   "current_preflight_sha256": {
     "R18B-current-local-n38-stock.json": "f897fc68868464b1e6769b0a91daa126527990138140e10680c868a3cb59cafe",
@@ -67,5 +67,20 @@
     "seasonal tree",
     "seasonal tree.001",
     "seasonal tree.002"
-  ]
+  ],
+  "lighting_prior_native_sha256": "d07cef262b7e5ff31a810a113ab268496fcefbb96e2337af18e9370c92ac4c88",
+  "current_light_preflight_sha256": {
+    "R19-current-local-n38-stock.json": "b9d182dc8954e3d9d641df042a359e456cbf63e72cfda9c18f33a43306f07198",
+    "R19-local-n38-receipt.json": "47b0b4898a44f76802dddce4bced14e1246098240a121f03c1b610e894c21098",
+    "R19-actual-light-only-proof.json": "0787387e885d9add3daec555d04e04a124ddf6575d5a3aebc1ca47926c6f66d4",
+    "R19-source-light-sample-observations.json": "81beafa2f01a2f9c7890310ac1db7f9e88a028026d153204e94ff08a8a7252af"
+  },
+  "actual_r18b_prior_receipts_sha256": {
+    "authenticated-r18b-gh-53158563695-SHA256SUMS": "5742e5d6f77d4ac68d38b67ffe3173056d7b12a3919f696a8c39c6bde0e48ab1",
+    "authenticated-r18b-gh-53158563695-actual-one-frame-stock-receipt.json": "d682e697627da61d6638630b828316af7a60738fd16d0db53a3c9986ff4ab72d",
+    "authenticated-r18b-gh-53158563695-actual-runtime.json": "d9cf9daa55173835c0523cd39b94b9e38a3e7b91543c8e9014be0231d8ada4db",
+    "authenticated-r18b-gh-53158563695-actual-scene-diagnostic-receipt.json": "13b32fe089c00f16e2ff31b94c950ad02e369aa0a2d195e20a1e572cfbfe1530",
+    "authenticated-r18b-gh-53158563695-root-actual-jobs.json": "d29e2ad54aba417761cfade5cc068c580453cd325fcdb8e270bfa72a34cf6176"
+  },
+  "source_timeline_direction": "forward_exact_chronological_pts_no_reverse_or_mirror"
 }
