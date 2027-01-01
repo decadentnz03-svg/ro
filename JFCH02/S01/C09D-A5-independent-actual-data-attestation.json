@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "qa": "/root/a5_qa",
+  "materialized_by": "/root/a2_bed",
+  "scope": "A5 independent actual full stock numeric data review, directly confirmed in agent message; producer records A5 actual stdout result because A5 workspace read-only. Not independent producer test and no image/visual approval.",
+  "actual_native_sha256": "efec239d2111122093d18da8e6316ae2246c88d4a44be0bd05949bab073e5695",
+  "actual_provider_native_evidence_sha256": "543361700d4146a10fdf6ee57578ba847a5e9d42189223893202b649e165d60f",
+  "actual_provider_run": 53144480825,
+  "actual_full_frame_range": [
+    0,
+    169
+  ],
+  "actual_stock_prefix": "A5 independent profile/roles/identity/wardrobe/full actor/prop/cam/art/cinema PASS",
+  "actual_blender_version": "4.3.2",
+  "actual_provider_occurrences": 13770,
+  "counts": {
+    "actor_sole": 3014,
+    "same_ordinary_assembly": 7356,
+    "same_island_bed_leg": 2720,
+    "same_half_bedrock_assembly": 680
+  },
+  "actual_support_rows": 5734,
+  "actual_support_max_abs_gap_BU": 3.5762786865234375e-07,
+  "actual_support_failures_above_0_001_BU": 0,
+  "actual_roles": 12,
+  "actual_art": 68,
+  "actual_props": 6,
+  "actual_n8_anchor_error_BU": 1.1755890693861856e-05,
+  "actual_cinematic_depth_hits": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "decision": "NUMERICAL_SCOPE_PASS_ONLY; owner visual still required, one representative n119."
+}
