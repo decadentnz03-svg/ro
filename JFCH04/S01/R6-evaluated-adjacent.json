@@ -1,0 +1,5080 @@
+{
+ "sha": "8c4e0c1f58645d53f0a32ac69c6231eb485586598ac686e7f207b14d711590ee",
+ "method": "actual evaluated meshes, candidate BVH overlaps + signed actual sampled world vertices; actor target nearest-surface interior only candidate if nonconvex. Floor contact separately.",
+ "rows": [
+  {
+   "n": 1,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 24,
+     "actor_vertex_inside_depth": 0.0012,
+     "actor_vertex_inside_count": 24,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 9.685754776000977e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 2,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 24,
+     "actor_vertex_inside_depth": 0.001457,
+     "actor_vertex_inside_count": 28,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 4.76837158203125e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 3,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 27,
+     "actor_vertex_inside_depth": 0.001728,
+     "actor_vertex_inside_count": 34,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 6.407499313354492e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 4,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 29,
+     "actor_vertex_inside_depth": 0.002049,
+     "actor_vertex_inside_count": 41,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 6.705522537231445e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 5,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 31,
+     "actor_vertex_inside_depth": 0.002364,
+     "actor_vertex_inside_count": 44,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.822754923836328e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 6,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 31,
+     "actor_vertex_inside_depth": 0.00267,
+     "actor_vertex_inside_count": 50,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 4.470348358154297e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 7,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 33,
+     "actor_vertex_inside_depth": 0.002967,
+     "actor_vertex_inside_count": 54,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 3.427267074584961e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 8,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 34,
+     "actor_vertex_inside_depth": 0.003293,
+     "actor_vertex_inside_count": 60,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 8.535387223673752e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 9,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 36,
+     "actor_vertex_inside_depth": 0.003616,
+     "actor_vertex_inside_count": 64,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 1.0554609843893559e-06,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 10,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 36,
+     "actor_vertex_inside_depth": 0.003919,
+     "actor_vertex_inside_count": 69,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 5.8703767535917e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 11,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 36,
+     "actor_vertex_inside_depth": 0.004206,
+     "actor_vertex_inside_count": 70,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 1.0554609843893559e-06,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 12,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 38,
+     "actor_vertex_inside_depth": 0.004483,
+     "actor_vertex_inside_count": 75,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.964806627569487e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 13,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 40,
+     "actor_vertex_inside_depth": 0.004731,
+     "actor_vertex_inside_count": 80,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 4.6193599700927734e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 14,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 41,
+     "actor_vertex_inside_depth": 0.004948,
+     "actor_vertex_inside_count": 84,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.822754923836328e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 15,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 41,
+     "actor_vertex_inside_depth": 0.005132,
+     "actor_vertex_inside_count": 86,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 3.3717478231665154e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 16,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 41,
+     "actor_vertex_inside_depth": 0.005281,
+     "actor_vertex_inside_count": 87,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.398242587441928e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 17,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 42,
+     "actor_vertex_inside_depth": 0.005394,
+     "actor_vertex_inside_count": 91,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.116767051229544e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 18,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 44,
+     "actor_vertex_inside_depth": 0.00547,
+     "actor_vertex_inside_count": 91,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 6.836694410594646e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 19,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 44,
+     "actor_vertex_inside_depth": 0.005508,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.822754923836328e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 20,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 44,
+     "actor_vertex_inside_depth": 0.005508,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.822754923836328e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 21,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 44,
+     "actor_vertex_inside_depth": 0.00547,
+     "actor_vertex_inside_count": 91,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 6.836694410594646e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 22,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 42,
+     "actor_vertex_inside_depth": 0.005394,
+     "actor_vertex_inside_count": 91,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.116767051229544e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 23,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 41,
+     "actor_vertex_inside_depth": 0.005281,
+     "actor_vertex_inside_count": 87,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.398242587441928e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 24,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 41,
+     "actor_vertex_inside_depth": 0.005132,
+     "actor_vertex_inside_count": 86,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 3.3717478231665154e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 25,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 41,
+     "actor_vertex_inside_depth": 0.004948,
+     "actor_vertex_inside_count": 84,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.822754923836328e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 26,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 40,
+     "actor_vertex_inside_depth": 0.004731,
+     "actor_vertex_inside_count": 80,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 4.6193599700927734e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 27,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 38,
+     "actor_vertex_inside_depth": 0.004483,
+     "actor_vertex_inside_count": 75,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.964806627569487e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 28,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 36,
+     "actor_vertex_inside_depth": 0.004206,
+     "actor_vertex_inside_count": 70,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 1.0554609843893559e-06,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 29,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 36,
+     "actor_vertex_inside_depth": 0.003919,
+     "actor_vertex_inside_count": 69,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 5.8703767535917e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 30,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 36,
+     "actor_vertex_inside_depth": 0.003616,
+     "actor_vertex_inside_count": 64,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 1.0554609843893559e-06,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 31,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 34,
+     "actor_vertex_inside_depth": 0.003293,
+     "actor_vertex_inside_count": 60,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 8.535387223673752e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 32,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 33,
+     "actor_vertex_inside_depth": 0.002967,
+     "actor_vertex_inside_count": 54,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 3.427267074584961e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 33,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 31,
+     "actor_vertex_inside_depth": 0.00267,
+     "actor_vertex_inside_count": 50,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 4.470348358154297e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 34,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 31,
+     "actor_vertex_inside_depth": 0.002364,
+     "actor_vertex_inside_count": 44,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 7.822754923836328e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 35,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 29,
+     "actor_vertex_inside_depth": 0.002049,
+     "actor_vertex_inside_count": 41,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 6.705522537231445e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 36,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 27,
+     "actor_vertex_inside_depth": 0.001728,
+     "actor_vertex_inside_count": 34,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 6.407499313354492e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 37,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Fridge grab handle",
+     "tri_pairs": 24,
+     "actor_vertex_inside_depth": 0.001457,
+     "actor_vertex_inside_count": 28,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "fridge handle",
+    "distance_actual_surface_BU": 4.76837158203125e-07,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 38,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 39,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 40,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 41,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 42,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 43,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 44,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 45,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 46,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 47,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 48,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 49,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 50,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 51,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 52,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 53,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 54,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 55,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 56,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 57,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 58,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 59,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 60,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 61,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 62,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 63,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 64,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 65,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 66,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 67,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 68,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 69,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 70,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 71,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 72,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 73,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 74,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 75,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 76,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 77,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 78,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 79,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 80,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 81,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 82,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 83,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 84,
+   "pairs": [
+    {
+     "actor": "Right Hand | sculpt",
+     "art": "Toothbrush / blue handle",
+     "tri_pairs": 45,
+     "actor_vertex_inside_depth": 0.005723,
+     "actor_vertex_inside_count": 93,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "toothbrush rests on ledge",
+    "distance_actual_surface_BU": 2.4575624024691933e-07,
+    "target": [
+     0.9539999961853027,
+     26.520000457763672,
+     2.625
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 85,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 86,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 87,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 88,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 89,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 90,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 91,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 92,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 93,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 94,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 95,
+   "pairs": [
+    {
+     "actor": "Left Hand | sculpt",
+     "art": "Sign / timber handle",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [],
+   "grip": {
+    "label": "sign timber handle",
+    "distance_actual_surface_BU": 2.980232238769531e-07,
+    "target": [
+     -0.7249999642372131,
+     48.845001220703125,
+     2.380000114440918
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 96,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 97,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 98,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 99,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 100,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 101,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 102,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 103,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 104,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 105,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 106,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 107,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 108,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 109,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 110,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 111,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 112,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 113,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 114,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 115,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 116,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 117,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 118,
+   "pairs": [],
+   "actor_self": []
+  },
+  {
+   "n": 119,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 18,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ],
+   "grip": {
+    "label": "Jax opening fridge",
+    "distance_actual_surface_BU": 2.9802322387695312e-08,
+    "target": [
+     2.190000057220459,
+     0.14749997854232788,
+     2.870000123977661
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 120,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 16,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ],
+   "grip": {
+    "label": "Jax opening fridge",
+    "distance_actual_surface_BU": 2.9802322387695312e-08,
+    "target": [
+     2.1920416355133057,
+     0.1350083202123642,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 121,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 18,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.001567,
+     "art_vertex_inside_actor_count_candidate": 2
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ],
+   "grip": {
+    "label": "Jax opening fridge",
+    "distance_actual_surface_BU": 2.462146255766129e-07,
+    "target": [
+     2.2179014682769775,
+     0.007060669362545013,
+     2.870000123977661
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 122,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 16,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ],
+   "grip": {
+    "label": "Jax opening fridge",
+    "distance_actual_surface_BU": 2.9802322387695312e-08,
+    "target": [
+     2.288928985595703,
+     -0.22503414750099182,
+     2.870000123977661
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 123,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 20,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.000795,
+     "art_vertex_inside_actor_count_candidate": 2
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ],
+   "grip": {
+    "label": "Jax opening fridge",
+    "distance_actual_surface_BU": 5.960464477539063e-08,
+    "target": [
+     2.4257144927978516,
+     -0.5127803683280945,
+     2.7300000190734863
+    ],
+    "analytic_unreachable": 0.0
+   }
+  },
+  {
+   "n": 124,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 9,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.023137,
+     "art_vertex_inside_actor_count_candidate": 7
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 9,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.012422,
+     "art_vertex_inside_actor_count_candidate": 7
+    },
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge hinged closed shell",
+     "tri_pairs": 16,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge handle strut.001",
+     "tri_pairs": 4,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.00013,
+     "art_vertex_inside_actor_count_candidate": 1
+    },
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge hinged closed shell",
+     "tri_pairs": 14,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge hinged closed shell",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 131,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 17,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.08467,
+     "art_vertex_inside_actor_count_candidate": 21
+    },
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge handle strut",
+     "tri_pairs": 17,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.044104,
+     "art_vertex_inside_actor_count_candidate": 21
+    },
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge handle strut.001",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.112991,
+     "art_vertex_inside_actor_count_candidate": 45
+    },
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge hinged closed shell",
+     "tri_pairs": 27,
+     "actor_vertex_inside_depth": 0.011307,
+     "actor_vertex_inside_count": 1,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.002036606427282095,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 132,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge grab handle",
+     "tri_pairs": 33,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.015561,
+     "art_vertex_inside_actor_count_candidate": 8
+    },
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge handle strut",
+     "tri_pairs": 24,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.088431,
+     "art_vertex_inside_actor_count_candidate": 33
+    },
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge handle strut.001",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.089351,
+     "art_vertex_inside_actor_count_candidate": 43
+    },
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge hinged closed shell",
+     "tri_pairs": 27,
+     "actor_vertex_inside_depth": 0.040342,
+     "actor_vertex_inside_count": 4,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.005295076407492161,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 133,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Arm",
+     "art": "Fridge hinged closed shell",
+     "tri_pairs": 28,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.008098600432276726,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 134,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.009192731231451035,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 135,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 9,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.008098536171019077,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.005295165814459324,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 137,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0020367992110550404,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 138,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 139,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 140,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 141,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0,
+      0.0020365642849355936
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 142,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 9,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 13,
+     "depths": [
+      0.0,
+      0.0052952333353459835
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 143,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 9,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0,
+      0.008098754100501537
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 144,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 13,
+     "depths": [
+      0.0,
+      0.00919253472238779
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 145,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0,
+      0.008098544552922249
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 146,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 9,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0,
+      0.005295330658555031
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 147,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 9,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.0,
+      0.0020368476398289204
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 148,
+   "pairs": [
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 149,
+   "pairs": [
+    {
+     "actor": "Redhead | Left Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    },
+    {
+     "actor": "Redhead | Right Leg",
+     "art": "House 01 \u2022 kitchen / floor",
+     "tri_pairs": 12,
+     "actor_vertex_inside_depth": 0.0,
+     "actor_vertex_inside_count": 0,
+     "art_vertex_inside_actor_depth_candidate": 0.0,
+     "art_vertex_inside_actor_count_candidate": 0
+    }
+   ],
+   "actor_self": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 1,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "gait": [
+  {
+   "n": 119,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "phase": "both",
+   "roll": 0.0,
+   "swing": null,
+   "swing_u": 0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.0528786182403564,
+      -1.2480765581130981,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 6,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "phase": "Left",
+   "roll": -0.10506577808748212,
+   "swing": "Right",
+   "swing_u": 0.1,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -2.384185791015625e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -2.384185791015625e-07
+     ],
+     "min_z": -2.4184291191886587e-07,
+     "max_sole_z": -2.3499426049511385e-07
+    },
+    "Right": {
+     "center_world": [
+      0.9916912913322449,
+      -1.283856749534607,
+      0.09552156925201416
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.0816117599606514,
+     "max_sole_z": 0.10943137854337692
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 131,
+   "phase": "Left",
+   "roll": -0.19984698577944088,
+   "swing": "Right",
+   "swing_u": 0.2,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.2643532443235017e-07,
+     "max_sole_z": -1.1198324756378497e-07
+    },
+    "Right": {
+     "center_world": [
+      0.949317216873169,
+      -1.3973287343978882,
+      0.18277812004089355
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.15633471310138702,
+     "max_sole_z": 0.20922152698040009
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.002036606427282095,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 132,
+   "phase": "Left",
+   "roll": -0.27506577808748217,
+   "swing": "Right",
+   "swing_u": 0.3,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.320000171661377,
+      0.0
+     ],
+     "center_drift_xyz": [
+      0.0,
+      -1.1920928955078125e-07,
+      0.0
+     ],
+     "min_z": 0.0,
+     "max_sole_z": 0.0
+    },
+    "Right": {
+     "center_world": [
+      0.9478029608726501,
+      -1.5719904899597168,
+      0.2522338032722473
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.21586237847805023,
+     "max_sole_z": 0.2886052131652832
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.005295076407492161,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 133,
+   "phase": "Left",
+   "roll": -0.32335921554035224,
+   "swing": "Right",
+   "swing_u": 0.4,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      0.0
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "min_z": 0.0,
+     "max_sole_z": 0.0
+    },
+    "Right": {
+     "center_world": [
+      1.005504846572876,
+      -1.7783414125442505,
+      0.2967333197593689
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.2539997100830078,
+     "max_sole_z": 0.33946692943573
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.008098600432276726,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 134,
+   "phase": "Left",
+   "roll": -0.34,
+   "swing": "Right",
+   "swing_u": 0.5,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.320000171661377,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      -1.1920928955078125e-07,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.2127577520004706e-07,
+     "max_sole_z": -1.1714280390151544e-07
+    },
+    "Right": {
+     "center_world": [
+      1.1265983581542969,
+      -1.9796090126037598,
+      0.3120275139808655
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.2671041786670685,
+     "max_sole_z": 0.3569508492946625
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.009192731231451035,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 135,
+   "phase": "Left",
+   "roll": -0.32335921554035224,
+   "swing": "Right",
+   "swing_u": 0.6,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      0.0
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "min_z": -7.820138314684755e-09,
+     "max_sole_z": 7.820138314684755e-09
+    },
+    "Right": {
+     "center_world": [
+      1.29658842086792,
+      -2.1417062282562256,
+      0.2967333197593689
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.2539997100830078,
+     "max_sole_z": 0.33946692943573
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.008098536171019077,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "phase": "Left",
+   "roll": -0.27506577808748217,
+   "swing": "Right",
+   "swing_u": 0.7,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500001668930054,
+      -1.320000171661377,
+      0.0
+     ],
+     "center_drift_xyz": [
+      1.1920928955078125e-07,
+      -1.1920928955078125e-07,
+      0.0
+     ],
+     "min_z": 0.0,
+     "max_sole_z": 0.0
+    },
+    "Right": {
+     "center_world": [
+      1.4853733777999878,
+      -2.243049383163452,
+      0.2522338032722473
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.21586239337921143,
+     "max_sole_z": 0.2886052131652832
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.005295165814459324,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 137,
+   "phase": "Left",
+   "roll": -0.1998469857794409,
+   "swing": "Right",
+   "swing_u": 0.8,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.2569130092288106e-07,
+     "max_sole_z": -1.127272852841088e-07
+    },
+    "Right": {
+     "center_world": [
+      1.656156301498413,
+      -2.2796881198883057,
+      0.18277812004089355
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.15633471310138702,
+     "max_sole_z": 0.20922152698040009
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0020367992110550404,
+      0.0
+     ],
+     "counts": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 138,
+   "phase": "Left",
+   "roll": -0.10506577808748216,
+   "swing": "Right",
+   "swing_u": 0.9,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3199999332427979,
+      -2.384185791015625e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      1.1920928955078125e-07,
+      -2.384185791015625e-07
+     ],
+     "min_z": -2.390337670021836e-07,
+     "max_sole_z": -2.378033769900867e-07
+    },
+    "Right": {
+     "center_world": [
+      1.7761406898498535,
+      -2.26309871673584,
+      0.09552156925201416
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.0816117599606514,
+     "max_sole_z": 0.10943137854337692
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 139,
+   "phase": "Left",
+   "roll": -4.163799117101001e-17,
+   "swing": "Right",
+   "swing_u": 1.0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9500000476837158,
+      -1.3200000524520874,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.8244109153747559,
+      -2.2111945152282715,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": null,
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 140,
+   "phase": "Right",
+   "roll": 0.10506577808748212,
+   "swing": "Left",
+   "swing_u": 0.1,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.9174193143844604,
+      -1.2567253112792969,
+      0.09552156925201416
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.0816117599606514,
+     "max_sole_z": 0.10943137854337692
+    },
+    "Right": {
+     "center_world": [
+      1.8244110345840454,
+      -2.2111945152282715,
+      -2.384185791015625e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -2.384185791015625e-07
+     ],
+     "min_z": -2.3909279889267054e-07,
+     "max_sole_z": -2.3774434509959974e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 141,
+   "phase": "Right",
+   "roll": 0.19984698577944088,
+   "swing": "Left",
+   "swing_u": 0.2,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.8051396608352661,
+      -1.20771324634552,
+      0.18277812004089355
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.15633471310138702,
+     "max_sole_z": 0.20922152698040009
+    },
+    "Right": {
+     "center_world": [
+      1.8244110345840454,
+      -2.2111945152282715,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1930229959489225e-07,
+     "max_sole_z": -1.1911628661209761e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0,
+      0.0020365642849355936
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 142,
+   "phase": "Right",
+   "roll": 0.27506577808748217,
+   "swing": "Left",
+   "swing_u": 0.3,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.6285842657089233,
+      -1.196527361869812,
+      0.2522338032722473
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.21586237847805023,
+     "max_sole_z": 0.2886052131652832
+    },
+    "Right": {
+     "center_world": [
+      1.8244110345840454,
+      -2.2111945152282715,
+      0.0
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "min_z": -7.997424944505838e-09,
+     "max_sole_z": 7.997424944505838e-09
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 13,
+     "depths": [
+      0.0,
+      0.0052952333353459835
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 143,
+   "phase": "Right",
+   "roll": 0.32335921554035224,
+   "swing": "Left",
+   "swing_u": 0.4,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.4167089462280273,
+      -1.243761420249939,
+      0.29673337936401367
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.253999799489975,
+     "max_sole_z": 0.33946695923805237
+    },
+    "Right": {
+     "center_world": [
+      1.8244109153747559,
+      -2.2111945152282715,
+      0.0
+     ],
+     "center_drift_xyz": [
+      -1.1920928955078125e-07,
+      0.0,
+      0.0
+     ],
+     "min_z": -8.337307511041558e-10,
+     "max_sole_z": 8.337307511041558e-10
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0,
+      0.008098754100501537
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 144,
+   "phase": "Right",
+   "roll": 0.34,
+   "swing": "Left",
+   "swing_u": 0.5,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.2067795991897583,
+      -1.3558552265167236,
+      0.3120275139808655
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.2671041786670685,
+     "max_sole_z": 0.3569508492946625
+    },
+    "Right": {
+     "center_world": [
+      1.8244110345840454,
+      -2.2111945152282715,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 13,
+     "depths": [
+      0.0,
+      0.00919253472238779
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 145,
+   "phase": "Right",
+   "roll": 0.32335921554035224,
+   "swing": "Left",
+   "swing_u": 0.6,
+   "feet": {
+    "Left": {
+     "center_world": [
+      1.034339189529419,
+      -1.5198663473129272,
+      0.2967333197593689
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.2539997100830078,
+     "max_sole_z": 0.33946692943573
+    },
+    "Right": {
+     "center_world": [
+      1.8244110345840454,
+      -2.2111942768096924,
+      0.0
+     ],
+     "center_drift_xyz": [
+      0.0,
+      2.384185791015625e-07,
+      0.0
+     ],
+     "min_z": 0.0,
+     "max_sole_z": 0.0
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0,
+      0.008098544552922249
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 146,
+   "phase": "Right",
+   "roll": 0.27506577808748217,
+   "swing": "Left",
+   "swing_u": 0.7,
+   "feet": {
+    "Left": {
+     "center_world": [
+      0.9228533506393433,
+      -1.706128478050232,
+      0.2522338032722473
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.21586237847805023,
+     "max_sole_z": 0.2886052131652832
+    },
+    "Right": {
+     "center_world": [
+      1.8244110345840454,
+      -2.2111942768096924,
+      0.0
+     ],
+     "center_drift_xyz": [
+      0.0,
+      2.384185791015625e-07,
+      0.0
+     ],
+     "min_z": -9.354505614567188e-09,
+     "max_sole_z": 9.354505614567188e-09
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 14,
+     "depths": [
+      0.0,
+      0.005295330658555031
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 147,
+   "phase": "Right",
+   "roll": 0.1998469857794409,
+   "swing": "Left",
+   "swing_u": 0.8,
+   "feet": {
+    "Left": {
+     "center_world": [
+      0.8779337406158447,
+      -1.8772389888763428,
+      0.18277812004089355
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.15633472800254822,
+     "max_sole_z": 0.2092215120792389
+    },
+    "Right": {
+     "center_world": [
+      1.8244110345840454,
+      -2.2111945152282715,
+      0.0
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "min_z": -1.5327293212408222e-08,
+     "max_sole_z": 1.5327293212408222e-08
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 15,
+     "depths": [
+      0.0,
+      0.0020368476398289204
+     ],
+     "counts": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "n": 148,
+   "phase": "Right",
+   "roll": 0.10506577808748216,
+   "swing": "Left",
+   "swing_u": 0.9,
+   "feet": {
+    "Left": {
+     "center_world": [
+      0.8891377449035645,
+      -1.9992364645004272,
+      0.09552156925201416
+     ],
+     "center_drift_xyz": null,
+     "min_z": 0.0816117599606514,
+     "max_sole_z": 0.10943137854337692
+    },
+    "Right": {
+     "center_world": [
+      1.8244109153747559,
+      -2.2111945152282715,
+      -2.384185791015625e-07
+     ],
+     "center_drift_xyz": [
+      -1.1920928955078125e-07,
+      0.0,
+      -2.384185791015625e-07
+     ],
+     "min_z": -2.391518592048669e-07,
+     "max_sole_z": -2.376853132091128e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 0,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 149,
+   "phase": "Right",
+   "roll": 4.163799117101001e-17,
+   "swing": "Left",
+   "swing_u": 1.0,
+   "feet": {
+    "Left": {
+     "center_world": [
+      0.938951849937439,
+      -2.05006742477417,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": null,
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    },
+    "Right": {
+     "center_world": [
+      1.8244110345840454,
+      -2.2111945152282715,
+      -1.1920928955078125e-07
+     ],
+     "center_drift_xyz": [
+      0.0,
+      0.0,
+      -1.1920928955078125e-07
+     ],
+     "min_z": -1.1920928955078125e-07,
+     "max_sole_z": -1.1920928955078125e-07
+    }
+   },
+   "physical_internal": [
+    {
+     "pair": [
+      "Redhead | Left Leg",
+      "Redhead | Right Leg"
+     ],
+     "triangle_pairs": 1,
+     "depths": [
+      0.0,
+      0.0
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

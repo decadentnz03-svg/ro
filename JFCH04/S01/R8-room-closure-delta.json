@@ -1,0 +1,63 @@
+{
+  "R7": "10ea37fe7826f5c2a46a874267961ea6c5eee15a241ec41bbb440acd7bd4c196",
+  "R8": "6adf8c6bfb791410a82ecff18241de38116ac6578b3f9ebead53bee3785c2c51",
+  "only_new_objects": [
+    {
+      "object": "House 01 • kitchen / white ceiling",
+      "world_bounds_center": [
+        0.0,
+        0.0,
+        8.40999984741211
+      ],
+      "dimensions": [
+        13.0,
+        11.0,
+        0.1599999964237213
+      ],
+      "material": "porcelain white"
+    },
+    {
+      "object": "House 01 • kitchen / upper wall closure",
+      "world_bounds_center": [
+        0.0,
+        5.300000190734863,
+        7.949999809265137
+      ],
+      "dimensions": [
+        13.0,
+        0.27000001072883606,
+        0.8999999761581421
+      ],
+      "material": "warm plaster"
+    },
+    {
+      "object": "House 03 • lounge / white ceiling",
+      "world_bounds_center": [
+        0.0,
+        50.0,
+        8.40999984741211
+      ],
+      "dimensions": [
+        13.0,
+        11.0,
+        0.1599999964237213
+      ],
+      "material": "porcelain white"
+    },
+    {
+      "object": "House 03 • lounge / upper wall closure",
+      "world_bounds_center": [
+        0.0,
+        55.29999923706055,
+        7.949999809265137
+      ],
+      "dimensions": [
+        13.0,
+        0.27000001072883606,
+        0.8999999761581421
+      ],
+      "material": "living sage"
+    }
+  ],
+  "basis": "Actual source home interiors have white ceilings. Producer R7 actual cinematic top rays escaped bare sky in lounge sign and kitchen reveal (declared source interior depth threshold unmet). Add true ceiling and upper wall architectural closure, no fake rays or camera change. Existing area lights all below closure."
+}
