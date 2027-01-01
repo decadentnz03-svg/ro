@@ -1,0 +1,555 @@
+{
+  "checks": {
+    "active_roles": [
+      "DAD_TANK",
+      "Redhead",
+      "blue.blond",
+      "blue.long-dark",
+      "fam.grandmother",
+      "purple.blond-leader",
+      "purple.long-brown",
+      "purple.short-dark",
+      "yellow.dark-short",
+      "yellow.rust-hair"
+    ],
+    "actual_role_anchors": [
+      {
+        "actor": "Redhead",
+        "error": 3.0743181284960685e-10,
+        "output_ordinal": 170,
+        "role": "fam.narrator",
+        "tolerance": 0.015
+      }
+    ],
+    "cinematic": {
+      "scene": "sky02",
+      "segments": [
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "green-family",
+          "mid_camera": {
+            "active": "S02 actual source camera 170",
+            "forward": [
+              0.0,
+              0.84464401,
+              -0.535328448
+            ],
+            "lens": 14.248600006,
+            "ortho_scale": 6.0,
+            "position": [
+              -0.255553007,
+              -12.618059158,
+              10.347223282
+            ],
+            "type": "PERSP",
+            "up": [
+              0.0,
+              0.535328448,
+              0.84464401
+            ]
+          },
+          "range": [
+            170,
+            197
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "start",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "green-family",
+          "mid_camera": {
+            "active": "S02 actual source camera 198",
+            "forward": [
+              0.0,
+              0.964122713,
+              -0.265456855
+            ],
+            "lens": 42.0,
+            "ortho_scale": 6.0,
+            "position": [
+              0.0,
+              -12.095710754,
+              4.931903839
+            ],
+            "type": "PERSP",
+            "up": [
+              0.0,
+              0.265456855,
+              0.964122713
+            ]
+          },
+          "range": [
+            198,
+            227
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "green-family",
+          "mid_camera": {
+            "active": "S02 actual source camera 228",
+            "forward": [
+              -0.315407693,
+              0.926813304,
+              -0.20380196
+            ],
+            "lens": 42.0,
+            "ortho_scale": 6.0,
+            "position": [
+              3.25,
+              -11.449999809,
+              4.900000095
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.065658756,
+              0.19293566,
+              0.979012251
+            ]
+          },
+          "range": [
+            228,
+            260
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 2,
+          "location_id": "blue-island",
+          "mid_camera": {
+            "active": "S02 actual source camera 261",
+            "forward": [
+              -0.002008726,
+              0.964203477,
+              -0.265156031
+            ],
+            "lens": 27.0,
+            "ortho_scale": 6.0,
+            "position": [
+              28.961763382,
+              -17.700000763,
+              5.75
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.000552399,
+              0.265155464,
+              0.964205623
+            ]
+          },
+          "range": [
+            261,
+            279
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "green-bridge",
+          "mid_camera": {
+            "active": "S02 actual source camera 280",
+            "forward": [
+              0.039470106,
+              0.970751405,
+              -0.236820549
+            ],
+            "lens": 33.0,
+            "ortho_scale": 6.0,
+            "position": [
+              4.300000191,
+              -21.799999237,
+              8.5
+            ],
+            "type": "PERSP",
+            "up": [
+              0.009621014,
+              0.23662506,
+              0.971553445
+            ]
+          },
+          "range": [
+            280,
+            322
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 0,
+          "location_id": "cloud-route-to-blue",
+          "mid_camera": {
+            "active": "S02 actual source camera 323",
+            "forward": [
+              0.109089762,
+              0.977262616,
+              -0.181816548
+            ],
+            "lens": 35.0,
+            "ortho_scale": 6.0,
+            "position": [
+              8.877352715,
+              -20.010000229,
+              15.749619484
+            ],
+            "type": "PERSP",
+            "up": [
+              0.020170523,
+              0.180694208,
+              0.983332515
+            ]
+          },
+          "range": [
+            323,
+            331
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "blue-island",
+          "mid_camera": {
+            "active": "S02 actual source camera 332",
+            "forward": [
+              0.069039263,
+              0.971481323,
+              -0.226843238
+            ],
+            "lens": 38.0,
+            "ortho_scale": 6.0,
+            "position": [
+              27.386764526,
+              -21.5,
+              8.399999619
+            ],
+            "type": "PERSP",
+            "up": [
+              0.016080283,
+              0.226272583,
+              0.973931372
+            ]
+          },
+          "range": [
+            332,
+            359
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "blue-island",
+          "mid_camera": {
+            "active": "S02 actual source camera 360",
+            "forward": [
+              0.459897816,
+              0.864607811,
+              -0.202355027
+            ],
+            "lens": 37.0,
+            "ortho_scale": 6.0,
+            "position": [
+              23.286764145,
+              -15.399999619,
+              6.5
+            ],
+            "type": "PERSP",
+            "up": [
+              0.095028572,
+              0.178653613,
+              0.979312301
+            ]
+          },
+          "range": [
+            360,
+            397
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "blue-island",
+          "mid_camera": {
+            "active": "S02 actual source camera 398",
+            "forward": [
+              0.28772521,
+              0.845075548,
+              -0.450623482
+            ],
+            "lens": 16.5,
+            "ortho_scale": 6.0,
+            "position": [
+              26.553333282,
+              -9.826666832,
+              8.513333321
+            ],
+            "type": "PERSP",
+            "up": [
+              0.145237714,
+              0.426576585,
+              0.892714083
+            ]
+          },
+          "range": [
+            398,
+            401
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 0,
+          "location_id": "cloud-route-to-yellow",
+          "mid_camera": {
+            "active": "S02 actual source camera 402",
+            "forward": [
+              0.86721468,
+              0.479800284,
+              -0.133155793
+            ],
+            "lens": 39.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -3.515231848,
+              25.935144424,
+              25.042074203
+            ],
+            "type": "PERSP",
+            "up": [
+              0.11651215,
+              0.0644622,
+              0.991095185
+            ]
+          },
+          "range": [
+            402,
+            419
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 1,
+          "location_id": "yellow-island",
+          "mid_camera": {
+            "active": "S02 actual source camera 420",
+            "forward": [
+              0.97857672,
+              0.148644552,
+              -0.142450884
+            ],
+            "lens": 39.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -17.273342133,
+              68.541954041,
+              6.199999809
+            ],
+            "type": "PERSP",
+            "up": [
+              0.140835419,
+              0.021392629,
+              0.989801764
+            ]
+          },
+          "range": [
+            420,
+            434
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        },
+        {
+          "actual_distinct_art_hits": 0,
+          "location_id": "purple-approach",
+          "mid_camera": {
+            "active": "S02 actual source camera 435",
+            "forward": [
+              -0.203601122,
+              0.932829499,
+              -0.29728055
+            ],
+            "lens": 29.0,
+            "ortho_scale": 6.0,
+            "position": [
+              -20.015810013,
+              34.501918793,
+              30.493682861
+            ],
+            "type": "PERSP",
+            "up": [
+              -0.063392609,
+              0.290442944,
+              0.954790235
+            ]
+          },
+          "range": [
+            435,
+            483
+          ],
+          "scene": "sky02",
+          "set_reuse_reason": "Existing approved island set reused for geographical continuity.",
+          "set_structure": "5e2c1b2ef30cdc5ac433a8911a110ab23e54cf1856ad052b3810b0e8445ab721",
+          "transition": "cut",
+          "view_reuse_reason": "Source actual distinct camera or same island gameplay angle, never same-frame duplication; source action reason above."
+        }
+      ]
+    },
+    "status": "FULL actual merged stock numerical cinematic and role/identity/asset scopes; physical candidate adjudication and stock init still pending."
+  },
+  "frames": 314,
+  "global_numerical_gate_ok": true,
+  "native_evidence_sha256": "67a4c9e51e83ba55ab1f421f513e0aa0df1cdb9b77d633bbfb7b90bed6b6a48b",
+  "native_sha256": "23b5dfdbe9ff511ec3e436679707098164b82647f593efb69ceada9016d84f21",
+  "rendered_frames": 0,
+  "scope": "actual stock native evidence four shards, exact whole-source scene numerical role/cinematic preflight; independent physical candidate decisions and full stock init not yet complete.",
+  "shards": [
+    {
+      "blender_first_frame": 1,
+      "collection_spec_sha256": "044828638b71665575b9d888da21a842c04c288bf945ed2f99b00c5c7be50d7b",
+      "frames": 79,
+      "full_spec_sha256": "d344d5594e4f1eb6e13d5e1805ad6a3cd4971e3e800bfb844a6dd56e56cd8ec3",
+      "inventory_sha256": "bc4c926d9647af1000e087a0950df01e6d4e1e61929acafc0ec707cd6c9a9365",
+      "job_id": 164672590996,
+      "manifest_sha256": "30833e833dec8e5adc056ee4305b9816bd4ec091ba9055903583bf74f042125f",
+      "native_evidence_sha256": "19d0f339fc9683f606664111eae366ac5a2dcdea8a91b36ca4f02087285f1802",
+      "native_sha256": "23b5dfdbe9ff511ec3e436679707098164b82647f593efb69ceada9016d84f21",
+      "range": [
+        170,
+        248
+      ],
+      "rendered_frames": 0,
+      "return_commit": "cffb1bbcbef79e4077045cc903210c59474f4273",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep02-s02-c07-stock-return-53177254555-1-00",
+      "runner_name": "GitHub Actions 1000000916",
+      "schema": 1,
+      "shard": "00",
+      "static_sha256": "7f801c523a60b32f00a29b148871e90c4a646aaf3e713a9d27d8a2a9541fb4a0",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164672590996,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 80,
+      "collection_spec_sha256": "6e39bb90ee3f2e7e46d6e8bec8fe40d3eb29a2d48970c97e6cb9f52416bc14b6",
+      "frames": 79,
+      "full_spec_sha256": "d344d5594e4f1eb6e13d5e1805ad6a3cd4971e3e800bfb844a6dd56e56cd8ec3",
+      "inventory_sha256": "bc4c926d9647af1000e087a0950df01e6d4e1e61929acafc0ec707cd6c9a9365",
+      "job_id": 164672590953,
+      "manifest_sha256": "7fab69dc8d29d433b7d84767a6b5a1c1dd0669a62fcf1fa7df3afa8b32818e8d",
+      "native_evidence_sha256": "9bb59f359f0e7841b3057eb674d6e8a6b4ce7fa61967b23baad8743927c56472",
+      "native_sha256": "23b5dfdbe9ff511ec3e436679707098164b82647f593efb69ceada9016d84f21",
+      "range": [
+        249,
+        327
+      ],
+      "rendered_frames": 0,
+      "return_commit": "5b86f31c3d8b8c9f8fedbbee4c7c3ca4daf463a7",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep02-s02-c07-stock-return-53177254555-1-01",
+      "runner_name": "GitHub Actions 1000000917",
+      "schema": 1,
+      "shard": "01",
+      "static_sha256": "7f801c523a60b32f00a29b148871e90c4a646aaf3e713a9d27d8a2a9541fb4a0",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164672590953,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 159,
+      "collection_spec_sha256": "d70c5f7faea9a8bdef2b6e4d4601026f6cf3cf35777316263f895c342c8e2fe3",
+      "frames": 78,
+      "full_spec_sha256": "d344d5594e4f1eb6e13d5e1805ad6a3cd4971e3e800bfb844a6dd56e56cd8ec3",
+      "inventory_sha256": "bc4c926d9647af1000e087a0950df01e6d4e1e61929acafc0ec707cd6c9a9365",
+      "job_id": 164672590589,
+      "manifest_sha256": "1c3f016f05041959f09476844b6702d265f237f2b1447ba621193d788a1186a3",
+      "native_evidence_sha256": "7f5bd0a47d6a6fed102a2122c342967ac518b22000ddd27be484586443d1ba15",
+      "native_sha256": "23b5dfdbe9ff511ec3e436679707098164b82647f593efb69ceada9016d84f21",
+      "range": [
+        328,
+        405
+      ],
+      "rendered_frames": 0,
+      "return_commit": "3ed1b39f82a639c4080c2b75262f88e2ad0879f3",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep02-s02-c07-stock-return-53177254555-1-02",
+      "runner_name": "GitHub Actions 1000000915",
+      "schema": 1,
+      "shard": "02",
+      "static_sha256": "7f801c523a60b32f00a29b148871e90c4a646aaf3e713a9d27d8a2a9541fb4a0",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164672590589,
+      "terminal_status": "completed"
+    },
+    {
+      "blender_first_frame": 237,
+      "collection_spec_sha256": "6f874366879c1ac529e999d68cf61b2f4e9ef609f710be6c9c57e3da243bc043",
+      "frames": 78,
+      "full_spec_sha256": "d344d5594e4f1eb6e13d5e1805ad6a3cd4971e3e800bfb844a6dd56e56cd8ec3",
+      "inventory_sha256": "bc4c926d9647af1000e087a0950df01e6d4e1e61929acafc0ec707cd6c9a9365",
+      "job_id": 164672591041,
+      "manifest_sha256": "d53f55e3bd7a3e8b29995a7863346527f735b71363ae4b031840a10a532481cb",
+      "native_evidence_sha256": "c2a7f39be1ff7e7f9c0e66b2483eefddd275db7a14bee72d4ae5eed6e06ea9eb",
+      "native_sha256": "23b5dfdbe9ff511ec3e436679707098164b82647f593efb69ceada9016d84f21",
+      "range": [
+        406,
+        483
+      ],
+      "rendered_frames": 0,
+      "return_commit": "b525dd3a9735e3845c7ca2301e62a38442d98c3a",
+      "return_ref": "refs/heads/jax-family/de-ch-20270101/ep02-s02-c07-stock-return-53177254555-1-03",
+      "runner_name": "GitHub Actions 1000000918",
+      "schema": 1,
+      "shard": "03",
+      "static_sha256": "7f801c523a60b32f00a29b148871e90c4a646aaf3e713a9d27d8a2a9541fb4a0",
+      "stock_collector_sha256": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+      "stock_v1_sha256": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb",
+      "terminal_conclusion": "success",
+      "terminal_job_id": 164672591041,
+      "terminal_status": "completed"
+    }
+  ]
+}
