@@ -1,0 +1,63 @@
+{
+  "status": "ACTUAL_CURRENT_V1_SCENE02_NATIVE_R1_SAVE_ONLY_NO_SOURCE_RENDER_OR_FINAL_PASS",
+  "source_range": [
+    130,
+    274
+  ],
+  "frame_count": 145,
+  "official_typed_remote_predecessor_gate_exit_code": 0,
+  "actual_gate_pinned_commit": "ce567caa4b5bff49b9f16ababb87ab229fb33276",
+  "actual_gate_sha256": "06bec2ffc62c4bf563e89e0511bcd17dcf19a0a14f009cab52741e1471a19104",
+  "actual_gate_log_sha256": "1ad56f888c0204f5c9e8b38887d8ec00f2903488c7326e91909138994216187b",
+  "actual_current_authorization_basis_sha256": "856b38e602bbbed4044529b4f8b33fc5367f24278a8c53dd26d22f1ecba8b7e5",
+  "actual_QA5_scope_auth_utc": "2026-12-31T02:44:23.981321Z",
+  "actual_root_scope_auth_utc": "2026-12-31T02:46:15Z",
+  "actual_current_START_utc": "2026-12-31T02:50:15.557421Z",
+  "actual_current_START_receipt_sha256": "6b873a7f3146024d0cfb6b17d8d15a9170157951dbcc52f60e6c1ffd71805853",
+  "previous_approved_remote_actual_basis_sha256": "44cedb910a78241b1ca86a199672316ff5e0946ee55b3990bb4dcf7c874e12ad",
+  "actual_current_distinct_native_sha256": "1034b073b311fcc2513fd1627da331e69fb2535027103edcaf6cae120d6321dd",
+  "actual_current_native_author_readback_sha256": "867a3b2733fd63e0750455f82f9c1df00f18e7ef5f694752276c9cc5f92516a4",
+  "actual_author_frames": 145,
+  "max_actual_author_evaluated_sole_z_error": 2.384185791015625e-07,
+  "actual_candidate_camera_numerical_residual_norm_by_anchor": [
+    {
+      "ordinal": 130,
+      "source_pixel_fit_residual_norm": 11.093596382690853
+    },
+    {
+      "ordinal": 146,
+      "source_pixel_fit_residual_norm": 19.764725961862958
+    },
+    {
+      "ordinal": 173,
+      "source_pixel_fit_residual_norm": 35.702394142778914
+    },
+    {
+      "ordinal": 174,
+      "source_pixel_fit_residual_norm": 170.46460577111432
+    },
+    {
+      "ordinal": 238,
+      "source_pixel_fit_residual_norm": 180.85655246271423
+    },
+    {
+      "ordinal": 245,
+      "source_pixel_fit_residual_norm": 228.85127267160377
+    },
+    {
+      "ordinal": 253,
+      "source_pixel_fit_residual_norm": 256.8629990978658
+    },
+    {
+      "ordinal": 263,
+      "source_pixel_fit_residual_norm": 274.048724440721
+    },
+    {
+      "ordinal": 274,
+      "source_pixel_fit_residual_norm": 277.82970982792125
+    }
+  ],
+  "technical_selfcheck": "P03 initial source head/clock fit promising; P04 high residual. CPU placement optimization not accepted due unsafe reduced depth, no native edit; require actual source rendered anchors and physical checks.",
+  "actual_clean_reopen_collision_and_actual_source_visual_status": "QUEUED_OR_PENDING; no source render or formal candidate pass",
+  "native_and_source_media_remain_private": true
+}

@@ -1,0 +1,45 @@
+{
+  "status": "ACTUAL_EXACT_SELECTED_OFFICIALLY_REVIEWED_MASTERS_AND_SIGNED_EDGE_ONLY",
+  "episode": "PRINCIPAL",
+  "selected_left_scene1_provider": "ACTUAL_OFFICIAL_GITHUB_REMOTE_R5D",
+  "selected_left_scene1_master": {
+    "sha256": "0d37778b149167dce9fd5bf8b156ae7dace565f39e7f4ba26c897ce20352d46c",
+    "bytes": 24679547,
+    "frame_count": 130,
+    "fps": 60,
+    "width": 360,
+    "height": 640,
+    "time_base": "1/60000",
+    "all_displayed_PTS_exact": true
+  },
+  "selected_right_scene2_provider": "ACTUAL_CURRENT_LOCAL_SCENE02",
+  "selected_right_scene2_master": {
+    "sha256": "2472defc993a1ab91d67a1616a5264ee519da0703dde30af0d6bf0dae02c2532",
+    "bytes": 24872232,
+    "frame_count": 145,
+    "fps": 60,
+    "width": 360,
+    "height": 640,
+    "time_base": "1/60000",
+    "all_displayed_PTS_exact": true
+  },
+  "actual_selected_prior_official_remote_release_sha256": "57356447aee5bf0a22b8f7b83456a8ef17ec9380690272fe5c407241ac888c0c",
+  "actual_signed_inbound_basis_sha256": "f9d45ab7e426881bc76b77776bd272fe48b6a8e62a5db944aefc3f787e3f0415",
+  "actual_signed_inbound_cut_proof_sha256": "dfa8b7b049f6499e9501145cb7c8591daec6b9400b11536077ae0dc871adee47",
+  "actual_selected_master_edge_decoded_RGB_proof_rows_sha256": "3ae3e161c4122edde247b94b89b1530d30e5cc545ae5dd6c9dfe19f1db0fc23c",
+  "actual_exact_edge_ordinals": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+  ],
+  "actual_direct_edge_all_exact": true,
+  "prior_incomplete_cloud_pixels_not_selected_or_mixed": true,
+  "actual_no_new_rerender_or_production_approval": true
+}

@@ -1,0 +1,26 @@
+# Exact reviewed future standard hosted runtime setup recipe; not a dispatch.
+# Derived unchanged from actual R5c full102 successful setup.
+set -euo pipefail
+sudo apt-get update -qq
+sudo apt-get install -y libgl1 libegl1 libgl1-mesa-dri libxrender1 libxi6 libxxf86vm1 libsm6 fonts-dejavu-core python3-venv ffmpeg
+ffmpeg -hide_banner -encoders | grep libx264rgb
+ffprobe -version
+python3 -m venv "$RUNNER_TEMP/python"
+"$RUNNER_TEMP/python/bin/python" -m pip install --disable-pip-version-check 'Pillow==13.0.0' 'numpy==2.3.5'
+mkdir -p "$RUNNER_TEMP/blender"
+artifact="$RUNNER_TEMP/blender.tar.xz"
+pinned='4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6'
+accepted=0
+for url in \
+  'https://mirror.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz' \
+  'https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz'; do
+  rm -f -- "$artifact.partial"
+  if curl -fL --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' "$url" -o "$artifact.partial"; then
+    if echo "$pinned  $artifact.partial" | sha256sum -c -; then mv "$artifact.partial" "$artifact"; accepted=1; break; fi
+    echo "Official archive bytes differ; refusing extraction."
+  fi
+done
+test "$accepted" = 1
+echo "$pinned  $artifact" | sha256sum -c -
+tar -xJf "$artifact" -C "$RUNNER_TEMP/blender" --strip-components=1
+"$RUNNER_TEMP/blender/blender" --version

@@ -1,0 +1,396 @@
+{
+  "scope": "Supplemental source-only manual landmark estimates for camera solving, from actual source normalized-grid visual boards, not exact 3D distances or approval/scene render. Coordinates (u,v), origin top-left. Approximate because native cast differs original geometry user override; evaluate matching actual rendered pixels rather than force pixel parity or resize rig.",
+  "S004": {
+    "source_camera_motion": "Direct frontal push, center held near Dad f158–191, enlarged seated body and chair front legs relative to camera; same source caregiver state. No body slide/seat or Jax rail movement caused by camera. Source roof cyan eave remains across top, source window1 Dad right and window2 farther right, physical contact lawn/pad. Source Mom edge later crop.",
+    "anchors": [
+      {
+        "f": 158,
+        "dad_head": [
+          0.45,
+          0.394
+        ],
+        "dad_head_top_v": 0.354,
+        "chair_front_l": [
+          0.28,
+          0.727
+        ],
+        "chair_front_r": [
+          0.59,
+          0.727
+        ],
+        "bird": [
+          0.452,
+          0.337
+        ],
+        "window1": [
+          0.563,
+          0.397
+        ],
+        "window2": [
+          0.938,
+          0.401
+        ],
+        "roof_eave_v": 0.287,
+        "jx_head": [
+          0.104,
+          0.484
+        ],
+        "mom_feet": [
+          0.946,
+          0.754
+        ]
+      },
+      {
+        "f": 166,
+        "dad_head": [
+          0.444,
+          0.395
+        ],
+        "dad_head_top_v": 0.351,
+        "chair_front_l": [
+          0.237,
+          0.804
+        ],
+        "chair_front_r": [
+          0.663,
+          0.803
+        ],
+        "bird": [
+          0.449,
+          0.316
+        ],
+        "window1": [
+          0.574,
+          0.398
+        ],
+        "window2": [
+          0.976,
+          0.397
+        ],
+        "roof_eave_v": 0.268,
+        "jx_head": [
+          0.071,
+          0.484
+        ],
+        "mom_feet": [
+          1.017,
+          0.817
+        ]
+      },
+      {
+        "f": 173,
+        "dad_head": [
+          0.446,
+          0.382
+        ],
+        "dad_head_top_v": 0.333,
+        "chair_front_l": [
+          0.205,
+          0.85
+        ],
+        "chair_front_r": [
+          0.69,
+          0.853
+        ],
+        "bird": [
+          0.418,
+          0.291
+        ],
+        "window1": [
+          0.59,
+          0.388
+        ],
+        "window2": [
+          1.017,
+          0.39
+        ],
+        "roof_eave_v": 0.257,
+        "jx_head": [
+          0.024,
+          0.504
+        ]
+      },
+      {
+        "f": 180,
+        "dad_head": [
+          0.444,
+          0.383
+        ],
+        "dad_head_top_v": 0.328,
+        "chair_front_l": [
+          0.195,
+          0.871
+        ],
+        "chair_front_r": [
+          0.703,
+          0.877
+        ],
+        "bird": [
+          0.156,
+          0.176
+        ],
+        "window1": [
+          0.593,
+          0.392
+        ],
+        "window2": [
+          1.032,
+          0.397
+        ],
+        "roof_eave_v": 0.252,
+        "jx_head": [
+          -0.013,
+          0.51
+        ]
+      },
+      {
+        "f": 191,
+        "dad_head": [
+          0.446,
+          0.381
+        ],
+        "dad_head_top_v": 0.324,
+        "chair_front_l": [
+          0.185,
+          0.899
+        ],
+        "chair_front_r": [
+          0.706,
+          0.901
+        ],
+        "window1": [
+          0.597,
+          0.387
+        ],
+        "window2": [
+          1.031,
+          0.395
+        ],
+        "roof_eave_v": 0.249,
+        "jx_head": [
+          -0.03,
+          0.51
+        ]
+      }
+    ],
+    "source_effect_motion": [
+      "bird/head source visible separation must compare body-relative; f167 to182 real up-left visible departure, not offscreen deletion at head, no animation past observable exit.",
+      "web center source relative normalized y f158~0.413; f170~0.430; f174~0.45; f178~0.55; f180~0.65; f184~0.77; f186 after actual ground contact; source full grid shows f191 web center~(0.447,0.912), not rigid facial attachment after release."
+    ]
+  },
+  "S005": {
+    "source_camera_motion": "New source camera reframe same stage near Mom+Brother, Dad cropped left. Source small lateral and forward change, both native actor roots planted. Ground and window screen projection drift coherently, camera not all actor sliding. Roof cyan source silhouette; warm windows, visible foundation, pale family pad bounded and actual gray sidewalk / curb and textured asphalt.",
+    "anchors": [
+      {
+        "f": 192,
+        "mom_head": [
+          0.447,
+          0.335
+        ],
+        "mom_head_top_v": 0.27,
+        "mom_feet": [
+          0.447,
+          0.65
+        ],
+        "bro_head": [
+          0.829,
+          0.349
+        ],
+        "bro_feet": [
+          0.851,
+          0.665
+        ],
+        "dad_should_edge_u": 0.14,
+        "window_left": [
+          0.148,
+          0.383
+        ],
+        "window_right": [
+          0.648,
+          0.382
+        ],
+        "pad_left_u": 0.242,
+        "pad_near_v": 0.678,
+        "sidewalk_top_v": 0.681,
+        "curb_bottom_v": 0.786,
+        "slide": [
+          0.3704,
+          0.5167
+        ]
+      },
+      {
+        "f": 211,
+        "mom_head": [
+          0.441,
+          0.332
+        ],
+        "mom_head_top_v": 0.266,
+        "mom_feet": [
+          0.446,
+          0.655
+        ],
+        "bro_head": [
+          0.844,
+          0.346
+        ],
+        "bro_feet": [
+          0.862,
+          0.668
+        ],
+        "dad_should_edge_u": 0.14,
+        "window_left": [
+          0.144,
+          0.384
+        ],
+        "window_right": [
+          0.643,
+          0.383
+        ],
+        "pad_left_u": 0.242,
+        "pad_near_v": 0.681,
+        "sidewalk_top_v": 0.682,
+        "curb_bottom_v": 0.804,
+        "slide": [
+          0.35,
+          0.5195
+        ]
+      },
+      {
+        "f": 212,
+        "mom_head": [
+          0.443,
+          0.331
+        ],
+        "mom_head_top_v": 0.266,
+        "mom_feet": [
+          0.445,
+          0.657
+        ],
+        "bro_head": [
+          0.843,
+          0.345
+        ],
+        "bro_feet": [
+          0.863,
+          0.669
+        ],
+        "slide": [
+          0.2528,
+          0.5292
+        ]
+      },
+      {
+        "f": 222,
+        "mom_head": [
+          0.441,
+          0.332
+        ],
+        "mom_head_top_v": 0.265,
+        "mom_feet": [
+          0.447,
+          0.66
+        ],
+        "bro_head": [
+          0.852,
+          0.343
+        ],
+        "bro_feet": [
+          0.872,
+          0.675
+        ],
+        "dad_should_edge_u": 0.141,
+        "window_left": [
+          0.146,
+          0.384
+        ],
+        "window_right": [
+          0.646,
+          0.384
+        ],
+        "pad_left_u": 0.23,
+        "pad_near_v": 0.688,
+        "sidewalk_top_v": 0.688,
+        "curb_bottom_v": 0.816,
+        "slide": [
+          0.294,
+          0.5594
+        ]
+      },
+      {
+        "f": 229,
+        "mom_head": [
+          0.45,
+          0.331
+        ],
+        "mom_head_top_v": 0.263,
+        "mom_feet": [
+          0.449,
+          0.666
+        ],
+        "bro_head": [
+          0.855,
+          0.34
+        ],
+        "bro_feet": [
+          0.873,
+          0.682
+        ],
+        "dad_should_edge_u": 0.14,
+        "window_left": [
+          0.147,
+          0.386
+        ],
+        "window_right": [
+          0.65,
+          0.386
+        ],
+        "pad_left_u": 0.23,
+        "pad_near_v": 0.691,
+        "sidewalk_top_v": 0.692,
+        "curb_bottom_v": 0.824,
+        "slide": [
+          0.2861,
+          0.6424
+        ]
+      },
+      {
+        "f": 251,
+        "mom_head": [
+          0.433,
+          0.326
+        ],
+        "mom_head_top_v": 0.255,
+        "mom_feet": [
+          0.444,
+          0.675
+        ],
+        "bro_head": [
+          0.871,
+          0.332
+        ],
+        "bro_feet": [
+          0.885,
+          0.69
+        ],
+        "dad_should_edge_u": 0.149,
+        "window_left": [
+          0.151,
+          0.386
+        ],
+        "window_right": [
+          0.655,
+          0.386
+        ],
+        "pad_left_u": 0.197,
+        "pad_near_v": 0.701,
+        "sidewalk_top_v": 0.703,
+        "curb_bottom_v": 0.86,
+        "ground_slide_dark_or_blue_visible_near": [
+          0.27,
+          0.68
+        ]
+      }
+    ],
+    "source_prop_pixel_track": "scene01-source-prop-pixel-track.json actual measured highly saturated blue component; final low saturation due source ground angle, do not identify unrelated source blue hair/foundation as prop."
+  }
+}
