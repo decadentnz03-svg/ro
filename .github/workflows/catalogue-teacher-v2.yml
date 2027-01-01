@@ -23,6 +23,10 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Set exact Python for upstream wardrobe generator
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Install checksum-verified Blender and stock graphics dependencies
         shell: bash
         run: |
@@ -40,7 +44,9 @@ jobs:
           tar -xJf "$file"
           printf '%s\n' "$RUNNER_TEMP/blender-$BLENDER_VERSION-linux-x64" >> "$GITHUB_PATH"
           sudo apt-get update -qq
-          sudo apt-get install -y -qq xvfb mesa-utils libgl1-mesa-dri zstd fonts-dejavu-core python3-pil python3-numpy
+          sudo apt-get install -y -qq xvfb mesa-utils libgl1-mesa-dri zstd fonts-dejavu-core
+          python -m pip install --disable-pip-version-check --no-input Pillow==11.0.0 numpy==1.26.4
+          python -c 'import PIL,numpy; from PIL import Image; assert PIL.__version__=="11.0.0" and numpy.__version__=="1.26.4" and hasattr(Image,"Transpose") and hasattr(Image,"Resampling"); print(PIL.__version__,numpy.__version__)'
       - name: Fetch exact EXISTING public project source and verify native cast transport
         shell: bash
         run: |
@@ -52,7 +58,7 @@ jobs:
           python catalogue/fetch_inputs.py catalogue/source-inputs.json "$work"
           python "$work/teacher/scripts/restore_transport.py" --group cast --output "$work/native"
           mkdir -p "$work/camera/cloth"
-          ( cd "$work/camera/cloth"; /usr/bin/python3 ../fabric.py )
+          ( cd "$work/camera/cloth"; python ../fabric.py )
           echo "CATALOGUE_WORK=$work" >> "$GITHUB_ENV"
           echo "CATALOGUE_CAMERA_DIR=$work/camera" >> "$GITHUB_ENV"
           echo "CATALOGUE_OUTPUT=$GITHUB_WORKSPACE/returned-evidence/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-teacher-catalogue" >> "$GITHUB_ENV"
@@ -80,7 +86,7 @@ jobs:
           PY
           xvfb-run -a blender --disable-autoexec -b -t 4 --python-exit-code 1 --python catalogue/portrait.py > "$RUNNER_TEMP/catalogue-native.log" 2>&1 || { tail -70 "$RUNNER_TEMP/catalogue-native.log"; exit 1; }
           tail -10 "$RUNNER_TEMP/catalogue-native.log"
-          /usr/bin/python3 - <<'PY'
+          python - <<'PY'
           import pathlib,os,json,hashlib
           from PIL import Image
           out=pathlib.Path(os.environ['CATALOGUE_OUTPUT']);r=json.loads((out/'portrait-receipt.json').read_text());assert r['mode']=='ACTUAL_GITHUB_RENDER' and len(r['records'])==15
