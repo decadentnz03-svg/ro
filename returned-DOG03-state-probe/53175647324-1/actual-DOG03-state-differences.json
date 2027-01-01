@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "status": "MEASURED_PROVIDER_DOG03_STATE_NO_RENDER",
+  "native_sha256": "4d56643021f583099d5e16d00dc02c8ce990d0362a6e9923b36608a34f479b8f",
+  "previous_actual_stock_sha256": "c92e2d6a148dbc89b08a40aaf04bc5c852f09304f7601c35a94269809f0eb8ca",
+  "current_actual_stock_sha256": "c92e2d6a148dbc89b08a40aaf04bc5c852f09304f7601c35a94269809f0eb8ca",
+  "previous_actual_DOG03_digest": "1ee6786bf73a4225689be70685631db0de63a89dacc212bf2ab8b0023b393392",
+  "local_DOG03_digest": "b319a9546674b86c680ec9aef29a5f473033a2bea8dbd08a8c5c69cf35ace79a",
+  "current_actual_DOG03_digest": "1ee6786bf73a4225689be70685631db0de63a89dacc212bf2ab8b0023b393392",
+  "local_raw_sha256": "d2b68d84f539f59547a826b7d0465eb332b24a683069a0bb5bdb2f6c3f0997e4",
+  "current_actual_raw_sha256": "e58f4be43051d3286c5f1cc5a2915cd59b3b1c11b30b83de7abbae9d8b3ea7b7",
+  "source_n": 346,
+  "source_F": 692,
+  "source_pts": 177152,
+  "part_count": 93,
+  "changed_part_count": 6,
+  "changed_parts": [
+    {
+      "part_id": "Dog foot",
+      "object": "Dog foot",
+      "state_digest_local": "abc997b4f64c104ad415b3314344c406f49d741561516acf3b08b7bbc55673d0",
+      "state_digest_provider": "b6d6db6e9f001b4b19ed474a4e929d3c8896cf5f8f3e67b46da98b29c42f1f6c",
+      "stock_field_differences": [
+        {
+          "field": [
+            "evaluated_geometry",
+            "all"
+          ],
+          "local": "1f192012a81a3c67c1c369bbbfb7c2488deb402e248e2e3732d2780b26b89192",
+          "provider": "50df27968ce78031909a67823c72a1a5d8f7fdd3156b52e8e921caf38a386cd8",
+          "abs_delta": null
+        }
+      ],
+      "world_matrix_raw": {
+        "shape_same": true,
+        "changed_components": 0,
+        "max_abs_delta": 0,
+        "mean_abs_delta_changed": 0
+      },
+      "mesh": {
+        "topology_exact": true,
+        "verts": {
+          "shape_same": true,
+          "changed_components": 116,
+          "max_abs_delta": 5.960464477539063e-08,
+          "mean_abs_delta_changed": 1.0319315057633252e-08
+        },
+        "uv": {
+          "shape_same": true,
+          "changed_components": 0,
+          "max_abs_delta": 0
+        }
+      },
+      "modifiers": [
+        [
+          "Weiche reale Kante",
+          "BEVEL",
+          true,
+          true
+        ],
+        [
+          "Flächennormale",
+          "WEIGHTED_NORMAL",
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "part_id": "Dog foot.001",
+      "object": "Dog foot.001",
+      "state_digest_local": "5d4924fc70b176ecb082798cdafe97eb4331f0cbfdb9053f4a58d7159206eb69",
+      "state_digest_provider": "2627730442b9871b70607deb1a24146ee10483652b7f24c365290e4147c26923",
+      "stock_field_differences": [
+        {
+          "field": [
+            "evaluated_geometry",
+            "all"
+          ],
+          "local": "91386b5c1d09c8818fdd427f8c55a3e37aa56e442c7352f1921c86a04abaef39",
+          "provider": "23f62c0b76b1eda496279c65746ca0c6c10d6628bd8e4917165382b72184d2ae",
+          "abs_delta": null
+        }
+      ],
+      "world_matrix_raw": {
+        "shape_same": true,
+        "changed_components": 0,
+        "max_abs_delta": 0,
+        "mean_abs_delta_changed": 0
+      },
+      "mesh": {
+        "topology_exact": true,
+        "verts": {
+          "shape_same": true,
+          "changed_components": 125,
+          "max_abs_delta": 1.1920928955078125e-07,
+          "mean_abs_delta_changed": 9.864335879683494e-09
+        },
+        "uv": {
+          "shape_same": true,
+          "changed_components": 0,
+          "max_abs_delta": 0
+        }
+      },
+      "modifiers": [
+        [
+          "Weiche reale Kante",
+          "BEVEL",
+          true,
+          true
+        ],
+        [
+          "Flächennormale",
+          "WEIGHTED_NORMAL",
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "part_id": "Dog foot.002",
+      "object": "Dog foot.002",
+      "state_digest_local": "07b2c3d5eee9a6ba28c87b9dee27332e1a4f70a118d5c55a1640b9e8b7ed1d64",
+      "state_digest_provider": "2283c55f13ceb78c2a81ec9eb20b3435da3855b805549ae9fadbb24aae730ef8",
+      "stock_field_differences": [
+        {
+          "field": [
+            "evaluated_geometry",
+            "all"
+          ],
+          "local": "1f192012a81a3c67c1c369bbbfb7c2488deb402e248e2e3732d2780b26b89192",
+          "provider": "50df27968ce78031909a67823c72a1a5d8f7fdd3156b52e8e921caf38a386cd8",
+          "abs_delta": null
+        }
+      ],
+      "world_matrix_raw": {
+        "shape_same": true,
+        "changed_components": 0,
+        "max_abs_delta": 0,
+        "mean_abs_delta_changed": 0
+      },
+      "mesh": {
+        "topology_exact": true,
+        "verts": {
+          "shape_same": true,
+          "changed_components": 116,
+          "max_abs_delta": 5.960464477539063e-08,
+          "mean_abs_delta_changed": 1.0319315057633252e-08
+        },
+        "uv": {
+          "shape_same": true,
+          "changed_components": 0,
+          "max_abs_delta": 0
+        }
+      },
+      "modifiers": [
+        [
+          "Weiche reale Kante",
+          "BEVEL",
+          true,
+          true
+        ],
+        [
+          "Flächennormale",
+          "WEIGHTED_NORMAL",
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "part_id": "Dog foot.003",
+      "object": "Dog foot.003",
+      "state_digest_local": "ed174267f68412cd0d52adebf88d5526b31e9cfa816e4b1954504eefb20d787d",
+      "state_digest_provider": "de4a9ad57576af516c9e4467888c18799ed37716041ac0787355ce8840209233",
+      "stock_field_differences": [
+        {
+          "field": [
+            "evaluated_geometry",
+            "all"
+          ],
+          "local": "91386b5c1d09c8818fdd427f8c55a3e37aa56e442c7352f1921c86a04abaef39",
+          "provider": "23f62c0b76b1eda496279c65746ca0c6c10d6628bd8e4917165382b72184d2ae",
+          "abs_delta": null
+        }
+      ],
+      "world_matrix_raw": {
+        "shape_same": true,
+        "changed_components": 0,
+        "max_abs_delta": 0,
+        "mean_abs_delta_changed": 0
+      },
+      "mesh": {
+        "topology_exact": true,
+        "verts": {
+          "shape_same": true,
+          "changed_components": 125,
+          "max_abs_delta": 1.1920928955078125e-07,
+          "mean_abs_delta_changed": 9.864335879683494e-09
+        },
+        "uv": {
+          "shape_same": true,
+          "changed_components": 0,
+          "max_abs_delta": 0
+        }
+      },
+      "modifiers": [
+        [
+          "Weiche reale Kante",
+          "BEVEL",
+          true,
+          true
+        ],
+        [
+          "Flächennormale",
+          "WEIGHTED_NORMAL",
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "part_id": "Dog red collar",
+      "object": "Dog red collar",
+      "state_digest_local": "8045db6073d193ffd7a100fed5a7516841deb6795d069df235b4c0ddafeefdce",
+      "state_digest_provider": "899f1a8733af7242bc8a5933ce58aa1014f176b993ab4feb6550f2badd9d2848",
+      "stock_field_differences": [
+        {
+          "field": [
+            "evaluated_geometry",
+            "all"
+          ],
+          "local": "d67f7fe4543690816cb03b938380737ec4dfbe9257309704aa2b4c447ded8fba",
+          "provider": "7acab9ee5fb3224fc99689ca86d5cd28f4746816c5f90b9b30422830769181e1",
+          "abs_delta": null
+        }
+      ],
+      "world_matrix_raw": {
+        "shape_same": true,
+        "changed_components": 0,
+        "max_abs_delta": 0,
+        "mean_abs_delta_changed": 0
+      },
+      "mesh": {
+        "topology_exact": true,
+        "verts": {
+          "shape_same": true,
+          "changed_components": 7,
+          "max_abs_delta": 5.960464477539063e-08,
+          "mean_abs_delta_changed": 3.6188534327915734e-08
+        },
+        "uv": {
+          "shape_same": true,
+          "changed_components": 0,
+          "max_abs_delta": 0
+        }
+      },
+      "modifiers": [
+        [
+          "Weiche reale Kante",
+          "BEVEL",
+          true,
+          true
+        ],
+        [
+          "Flächennormale",
+          "WEIGHTED_NORMAL",
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "part_id": "Dog tail",
+      "object": "Dog tail",
+      "state_digest_local": "98b0d1ca89291e188328a78f873eb03563158f7405fa7601b182ac3960f5a330",
+      "state_digest_provider": "ec6920cedd7b8eb072a76a888aa46c20840e62696ab491ce807d56fcd6036fc9",
+      "stock_field_differences": [
+        {
+          "field": [
+            "evaluated_geometry",
+            "all"
+          ],
+          "local": "4daeebe18886e6a5f6222d166bb39c750316a9baecc4fb2d7b8b35eea1c8a201",
+          "provider": "d66ac5f53f39c78cb9ed519f607f9bd9a482d58bb68e2fd8bb466dd59b821158",
+          "abs_delta": null
+        }
+      ],
+      "world_matrix_raw": {
+        "shape_same": true,
+        "changed_components": 0,
+        "max_abs_delta": 0,
+        "mean_abs_delta_changed": 0
+      },
+      "mesh": {
+        "topology_exact": true,
+        "verts": {
+          "shape_same": true,
+          "changed_components": 2,
+          "max_abs_delta": 1.4901161193847656e-08,
+          "mean_abs_delta_changed": 1.1175870895385742e-08
+        },
+        "uv": {
+          "shape_same": true,
+          "changed_components": 0,
+          "max_abs_delta": 0
+        }
+      },
+      "modifiers": [
+        [
+          "Weiche reale Kante",
+          "BEVEL",
+          true,
+          true
+        ],
+        [
+          "Flächennormale",
+          "WEIGHTED_NORMAL",
+          true,
+          true
+        ]
+      ]
+    }
+  ],
+  "actual_provider_snapshot_differences": [],
+  "other_actual_stock_fields_changed": [],
+  "scope": "Real exact native and genuine stock raw object state; measured all numeric/topology/UV differences. No visual render, no stock or review approval, no tolerance assumed."
+}

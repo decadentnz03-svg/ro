@@ -1,0 +1,81 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 164667514825,
+      "run_id": 53175647324,
+      "workflow_name": "JFCH03 S03 exact DOG03 n346 state discrepancy proof no render",
+      "head_branch": "jax-family/de-ch-20270101/ep03-s03-dog03-state-diagnostic",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53175647324",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmVvLfyQ",
+      "head_sha": "7ea0538f43694d962626281ad26d1c5d44df0730",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164667514825",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53175647324/job/164667514825",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T17:47:35Z",
+      "started_at": "2027-01-01T17:47:42Z",
+      "completed_at": null,
+      "name": "dog03-native-probe",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T17:47:43Z",
+          "completed_at": "2027-01-01T17:47:43Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T17:47:43Z",
+          "completed_at": "2027-01-01T17:47:45Z"
+        },
+        {
+          "name": "Install exact official Blender for data-only collection",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T17:47:45Z",
+          "completed_at": "2027-01-01T17:48:07Z"
+        },
+        {
+          "name": "Actual source/native provider and exact preflight raw state comparison, no render",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T17:48:07Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only actual generated data discrepancy proof",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164667514825",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000907,
+      "runner_name": "GitHub Actions 1000000907",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
