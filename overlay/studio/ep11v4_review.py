@@ -17,7 +17,11 @@ def review(source, target):
         raise RuntimeError('Use the GitHub Actions runner for this cut.')
     if target.exists() or target.resolve() == source.resolve():
         raise FileExistsError(target)
+    gate = json.loads((target.parent/'lighting-qa-v5.json').read_text())
+    if gate.get('passed') is not True or len(gate['shots']) != 10:
+        raise RuntimeError('V5 lighting gate is closed')
     report = routes()
+    report['version'] = 'EP11 V5'
     stage.select_cast('jax20_ai1')
     movie.setup(1080)
     poses = {}

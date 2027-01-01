@@ -1,4 +1,4 @@
-name: Jax EP11 V4 public render
+name: Jax EP11 V5 public render
 on:
   push:
     branches: [render/studio]
@@ -44,12 +44,25 @@ jobs:
       - name: Render the critical frames and record gate evidence
         working-directory: project
         run: .venv/bin/python -u studio/produce.py
-      - name: Render the full motion preview with the supplied AAC and verify playback
+      - name: Compare all ten shots with the reference and V4
+        id: lighting
+        working-directory: project/jax_donut
+        run: ../.venv/bin/python -u ../studio/lighting_qa11v5.py
+      - name: Save lighting QA and review sheet
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: lighting-qa-v5
+          path: |
+            project/out/lighting-qa-v5.json
+            project/out/review-1.jpg
+      - name: Render full EP11 V5 with supplied AAC and verify playback
+        if: success() && steps.lighting.outcome == 'success'
         working-directory: project/jax_donut
         run: |
-          ../.venv/bin/python -u ../studio/ep11v4_review.py ../../audio.m4a ../out/JAX-EP11-V4.mp4
+          ../.venv/bin/python -u ../studio/ep11v4_review.py ../../audio.m4a ../out/JAX-EP11-V5.mp4
           cd ../out
-          sha256sum JAX-EP11-V4.mp4 > SHA256SUMS
+          sha256sum JAX-EP11-V5.mp4 > SHA256SUMS
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: verified-build
@@ -73,10 +86,10 @@ jobs:
           gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" -n verified-build -D evidence
           cd evidence
           sha256sum --check SHA256SUMS
-          branch="ep11v4-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          branch="ep11v5-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           git init --initial-branch="$branch"
-          git add -- JAX-EP11-V4.mp4 JAX-EP11-V4.json review-1.jpg SHA256SUMS
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "EP11 V4 motion preview $GITHUB_RUN_ID"
+          git add -- JAX-EP11-V5.mp4 JAX-EP11-V5.json review-1.jpg lighting-qa-v5.json SHA256SUMS
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "EP11 V5 motion preview $GITHUB_RUN_ID"
           gh auth setup-git
           git push "https://github.com/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/$branch"
-          echo "[Download MP4](https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$branch/JAX-EP11-V4.mp4)" >> "$GITHUB_STEP_SUMMARY"
+          echo "[Download MP4](https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$branch/JAX-EP11-V5.mp4)" >> "$GITHUB_STEP_SUMMARY"

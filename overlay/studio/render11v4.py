@@ -12,4 +12,6 @@ def portrait_icons():
 
 def finish(im, f):
     pixels(f, im)
+    from lighting_qa11v5 import record
+    record(f, im)
     return im

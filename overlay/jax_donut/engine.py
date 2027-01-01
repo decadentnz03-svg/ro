@@ -40,6 +40,7 @@ uniform sampler2DShadow sh;
 uniform float kind;
 // Opt-in school and stage lighting. Zero preserves the standard material.
 uniform float cinematic;
+uniform float shot;
 out vec4 f;
 void main(){
  vec3 n=normalize(N),v=normalize(eye-P),l=normalize(vec3(-.52,.9,.53));
@@ -52,7 +53,11 @@ void main(){
  vec4 t=texture(tex,uv);
  vec3 c=mix(col,t.rgb*col,t.a);
  if(kind==3.)c=mix(col,t.rgb,t.a);
- if(kind==1.){f=vec4(c,1);return;}
+ if(kind==1.){
+  if(cinematic>0. && shot>=3. && max(max(c.r,c.g),c.b)<.66)
+   c*=vec3(.24,.23,.19);
+  f=vec4(c,1);return;
+ }
  if(kind>=4.){
   vec3 ray=reflect(-v,n);
   float k=ray.y+.45*ray.x;
@@ -107,25 +112,38 @@ void main(){
  vec3 rgb=c*(amb+vec3(.412,.367,.29)*max(0.,d)*shade)*(1.-.09*(1.-shade))*contact;
  rgb+=vec3(1.,.95,.87)*h*shade*(kind==2.?.038:.15)+rim*vec3(.087,.106,.136);
  if(cinematic>0.){
-  // Warm key and a cool fill. The portal supplies the back light in world space.
-  bool throne=cinematic>1.5;
-  float faceLight=kind==3.?1.:0.;
-  vec3 source=throne?vec3(0.,9.,-2.25):vec3(-10.,7.,3.);
-  vec3 incident=normalize(source-P);
-  float back=max(dot(n,incident),0.);
-  float fresnel=pow(1.-clamp(abs(dot(n,v)),0.,1.),2.2);
-  float falloff=1./(1.+.006*dot(P-source,P-source));
-  float key=max(dot(n,normalize(vec3(-.84,.52,.52))),0.)*(.32+.68*shade);
-  float bounce=smoothstep(.0,1.2,P.y);
-  vec3 base=throne?vec3(.43,.44,.55):vec3(.57,.59,.68);
-  vec3 daylight=vec3(1.,.86,.65);
-  vec3 diffuse=base+vec3(.52,.46,.39)*key+.09*n.y+.08*bounce;
-  diffuse+=daylight*back*falloff*(throne?.86:.49);
-  diffuse+=faceLight*vec3(.23,.19,.14);
-  rgb=c*diffuse*contact;
-  rgb+=daylight*(.75*back+.48)*fresnel*falloff*(throne?1.48:.65);
-  rgb+=daylight*(.15*h*shade+.18*pow(back,8.)*falloff);
-  if(throne)rgb+=vec3(.13,.035,.012)*max(-n.y,0.)*bounce;
+  // The window key becomes a side kicker at the board, then a large
+  // luminous doorway. The direction stays in world space on the reverse.
+  bool court=shot>=3.;
+  bool reverse=shot==4.;
+  bool pivot=shot==2.;
+  float skin=kind==3.?1.:0.;
+  vec3 source=court?vec3(0.,8.,-2.2):vec3(pivot?10.:-10.,7.,pivot?6.:3.);
+  vec3 ray=source-P;
+  vec3 inc=normalize(ray);
+  float distanceGain=1./(1.+(court?.004:.0018)*dot(ray,ray));
+  float wrap=max(0.,(dot(n,inc)+.23)/1.23);
+  float edge=pow(1.-clamp(abs(dot(n,v)),0.,1.),2.25);
+  float key=max(dot(n,normalize(vec3(-.84,.52,.52))),0.)*(.21+.79*shade);
+  float fill=shot==0.?.56:shot==1.?.64:pivot?.21:reverse?.26:shot==5.?.32:shot==9.?.12:.25;
+  vec3 warm=court?vec3(1.,.79,.43):vec3(1.,.91,.77);
+  float strength=reverse?2.95:court?1.72:pivot?1.48:.68;
+  float nearGate=1.-smoothstep(2.,12.,P.z);
+  float spill=wrap*distanceGain*strength;
+  vec3 base=vec3(fill,fill,fill+.054)+vec3(.54,.48,.41)*key*(pivot?.28:1.);
+  base+=skin*vec3(.30,.26,.20)+vec3(.08)*max(n.y,0.);
+  rgb=c*(base+warm*spill)*contact;
+  float rimGain=court?1.38:pivot?1.22:.39;
+  rgb+=warm*edge*(.34+wrap)*distanceGain*rimGain;
+  rgb+=warm*(.17*h*shade+.24*pow(wrap,6.)*distanceGain);
+  if(court){
+   // Saturated warm reflection on the runner and underside of sleeves.
+   rgb+=vec3(.18,.038,.013)*max(-n.y,0.)*smoothstep(0.,1.,P.y);
+   if(P.y<2.15 && abs(P.x)<3.71 && n.y>.9)
+    rgb+=vec3(.30,.066,.012)*(.35+.65*shade);
+   if(reverse)rgb+=warm*nearGate*(.08+.78*wrap)*smoothstep(1.2,4.,P.y);
+   if(shot==9.){rgb*=.56+.57*nearGate; if(P.y<2.15 && abs(P.x)<3.71 && n.y>.9)rgb+=vec3(.48,.051,.009);}
+  }
  }
  f=vec4(rgb,1);
 }'''

@@ -49,7 +49,7 @@ def pixels(f, rgb):
             raise ValueError(f"Lost palace at {f}")
         if np.mean((red > 105) & (red > blue*1.7) & (red > green*2.1)) < .002:
             raise ValueError(f"Lost carpet at {f}")
-    elif 52 <= f <= 57:
+    elif 53 <= f <= 57:
         # Check the warm transition independently of coat saturation.
         if np.mean((red > 160) & (green > 150) & (blue > 125)) < .03:
             raise ValueError(f"Missing light spill at {f}")

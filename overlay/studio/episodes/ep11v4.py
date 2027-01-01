@@ -14,7 +14,7 @@ from episodes.pov_acting import (
 )
 from episodes.ep11v4_clock import END
 from episodes.ep11v4_acting import child, panel, jax_face, reaction
-from episodes.ep11v4_light import photograph
+from episodes.ep11v5_light import photograph, print_grade
 
 def school_pose(f):
     # A short step off the board, then the rear foot comes around.
@@ -83,7 +83,7 @@ def dais(f):
             box(T(6.10*side,-.10,19.75),4.74,.20,26.5,'211928')
         if not 92 <= f < 142:
             # Sunrise behind the rings silhouettes the crown and shoulders.
-            lit(T(0,8.27,-2.21),10.07,14.51,.025,'fff4d9')
+            lit(T(0,8.27,-2.21),10.07,14.51,.025,'fff9e7')
         if 92 <= f < 142:
             engine.queue[:] = [item for item in engine.queue
                                if item[0] is not engine.meshes['starsphere']]
@@ -167,7 +167,7 @@ def coronation(f):
         lens(camera,(0,3.60,8+3*q),13.95+1.2*q,172+17*q,15+14*q,3-4*q,.76)
     elif f < 182:
         q = t(f,142,182)
-        lens(camera,(0,6.27,.46),3.85-.86*q,-13+14*q,-16+7*q,-11+5*q,.63)
+        lens(camera,(0,6.27,.46),4.65-.53*q,-13+14*q,-16+7*q,-11+5*q,.63)
     elif f < 200:
         q = t(f,182,200)
         lens(camera,(0,5.26,.46),6.6+1.65*q,3-6*q,-12+3*q,-9+5*q,.78)
@@ -179,7 +179,7 @@ def coronation(f):
         lens(camera,(0,4.26,3.11),15.5+4.3*q,3-6*q,-10+2*q,1-2*q,1.05)
     else:
         q = t(f,246,297)
-        lens(camera,(0,6.2,11.8),43-4*q,-69-15*q,2+2*q,2-4*q,1.16)
+        lens(camera,(0,6.2,11.8),43-4*q,-69-15*q,1+1*q,2-4*q,1.16)
 
     # Sky stays behind all geometry on the long pullback and lateral shot.
     if f >= 217:
@@ -221,6 +221,7 @@ def frame(f):
         span = max(3,int(width*(.07 if f in (92,142) else .025))|1)
         im = cv2.blur(im,(span,1))
     im = (im*vignette(width,height)).astype(np.uint8)
+    im = print_grade(im,f)
     strip = lettering(width)
     alpha = strip[:,:,3:].astype('f')/255
     top = im[:len(strip)]
