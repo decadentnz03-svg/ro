@@ -126,7 +126,7 @@
         "younger"
       ],
       "source_event": "Older boy opens fridge, finds empty shelves and explains banana shortage. Cropped younger Brother stands at edge, partial banana visible.",
-      "ownership": "motivation for later recovery; nobody else conflated; shorter brother held yellow banana at edge (n135–148); no invented causal explanation.",
+      "ownership": "motivation for later recovery; nobody else conflated; shorter brother held yellow banana at edge (n135\u2013148); no invented causal explanation.",
       "location_id": "kitchen",
       "prop_ids": [
         "fridge_door",
@@ -811,7 +811,7 @@
     }
   ],
   "source_motion_design": "Montage of weak Dad kitchen effort, failed grip/backward fall, tiny toothbrush, sign failure, narrator reveals empty refrigerator. Original source bathroom small angle cut at f152 included in single new actual bathroom setup; source intent preserved with different framing/not tracing source. Native grounded turn n119-149, exact source older sibling. Actual kitchen/bath/living geometries separate; no static one-background substitute.",
-  "R9_source_cameo": "Source n118–148/F236–296 actual partial shorter black-haired printed black-shirt Brother at right edge by blue counter, yellow banana edge visible n135–148; independent A5 source confirmation. Same younger role later in park, not foreground Redhead narrator.",
+  "R9_source_cameo": "Source n118\u2013148/F236\u2013296 actual partial shorter black-haired printed black-shirt Brother at right edge by blue counter, yellow banana edge visible n135\u2013148; independent A5 source confirmation. Same younger role later in park, not foreground Redhead narrator.",
   "R12_source_camera_fit": {
     "source_reference_ordinals": [
       236,
@@ -1442,5 +1442,14 @@
         }
       }
     }
+  },
+  "R13_source_camera": {
+    "exact_source_sha256": "a9513999bad24335b1f974724e890994ce5ae5c1c7d3d234d8b86d756f27cef2",
+    "chronological_mapping": "output n -> source 2n and PTS512n; native world orientation never reversed/mirrored/flipped",
+    "source_fit_calibration_sha256": "7f16f043f760f7485d83e1b64ec1c9d52ebb653b45ca23f78b57e5931a3aa11c",
+    "saved_camera_keys_sha256": "c2aa6f9d15ff973df48a70edf354142b67dab03c9a2d9269f152e51aed83142c",
+    "R12_approved_final_shot": "n118\u2013148 existing exact R12 original camera path, final approved n148 exact",
+    "scope": "source actual anchor calibration and native saved data; full 540p visual every-frame comparison remains ahead",
+    "R13_early_reframe_delta_sha256": "332e0327bc9e500a5326d50107b9a92b6fa50382dcbb71ae57d93be07b2e3fa6"
   }
 }
