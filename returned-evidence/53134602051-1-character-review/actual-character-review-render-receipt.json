@@ -1,0 +1,1320 @@
+{
+  "schema": 1,
+  "scope": "Actual GHA review-only isolated actor focus and original scene position renders. No V1.1 stock chunk or appearance/scene approval.",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep01",
+  "commit": "3e8c85a4c0215edc4940fc40815e6bfd9435fc81",
+  "run_id": 53134602051,
+  "run_attempt": 1,
+  "job_key": "character-review-only",
+  "runner_name": "GitHub Actions 1000000735",
+  "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+  "plan_sha256": "5b14c8068a16d0523c0ab3da1c354dbd63158108dc858d4310160be5e3b8c6e2",
+  "rows": [
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "grandma_front",
+        "role": "grandmother",
+        "source_role_id": "grandmother",
+        "actor": "FR01.Grandma",
+        "output_ordinal": 24,
+        "source_ordinal": 48,
+        "source_pts": 12288,
+        "time_base": "1/15360",
+        "yaw_deg": 0,
+        "review_view": "front",
+        "source_direction_visible": true,
+        "source_view_limitation": "Source f48 true front/near frontal cheerful elder.",
+        "source_role_framing_note": "Source f48 true front/near frontal cheerful elder."
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 25,
+      "source_native_pose_sha256": "e1d27f4124c33a702ef4ec9c01b8855fb623e6399f7ab827564f1b49129d8683",
+      "native_original_scene_camera": "S01 / Die T\u00fcre",
+      "real_render_sha256": "1e05cdbd412bc3765da406c076345043da05821a5cba8107fa57b8719d066df5",
+      "bytes": 452625,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/grandma_front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY grandma_front",
+        "camera_object": "JFCH real focus camera grandma_front",
+        "camera_world": [
+          5.18792724609375,
+          1.2600003480911255,
+          2.8864245414733887
+        ],
+        "target_world": [
+          -1.6369919776916504,
+          1.2599999904632568,
+          2.2970499992370605
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.055077845003465464,
+          0.22020975719710634,
+          0.8885540377194554,
+          0.7902568454595293
+        ],
+        "actor_world_bbox": [
+          [
+            -2.6239840984344482,
+            -0.41999995708465576,
+            0.030225038528442383
+          ],
+          [
+            -0.6499999761581421,
+            2.940000057220459,
+            4.5638747215271
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 45,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Grandma",
+          "single_owner_root": "FR01.Grandma"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "48fbd828d3a3ebb963f7aaafa8652936fad8ea7785b69a96f8bade3ba2e95e24",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection grandma_front",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "e1d27f4124c33a702ef4ec9c01b8855fb623e6399f7ab827564f1b49129d8683",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Grandma | Head",
+          "head_mat": "FR01 Grandma / existing face surface",
+          "image": "Grandma | owner exact Misc 0047",
+          "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 25,
+          "scene": "JFCH REVIEW ONLY grandma_front",
+          "camera": "JFCH real focus camera grandma_front",
+          "object_count": 49,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Grandma | Head",
+            "head_mat": "FR01 Grandma / existing face surface",
+            "image": "Grandma | owner exact Misc 0047",
+            "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 25,
+          "scene": "JFCH REVIEW ONLY grandma_front",
+          "camera": "JFCH real focus camera grandma_front",
+          "object_count": 49,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Grandma | Head",
+            "head_mat": "FR01 Grandma / existing face surface",
+            "image": "Grandma | owner exact Misc 0047",
+            "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "grandma_side",
+        "role": "grandmother",
+        "source_role_id": "grandmother",
+        "actor": "FR01.Grandma",
+        "output_ordinal": 38,
+        "source_ordinal": 76,
+        "source_pts": 19456,
+        "time_base": "1/15360",
+        "yaw_deg": 55,
+        "review_view": "side",
+        "source_direction_visible": true,
+        "source_view_limitation": "Source f76 true side cheerful elder hair cap and flower print.",
+        "source_role_framing_note": "Source f76 true side cheerful elder hair cap and flower print."
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 39,
+      "source_native_pose_sha256": "e079e205446bfc78c9aa11b6c9dfc6c62f9b002f763c9f481b32f84c29e5c38a",
+      "native_original_scene_camera": "S01 / Das erste P\u00e4ckli",
+      "real_render_sha256": "6d9609ee46a3001eb4b3763e0f136e4968db9b6fa3dd7c848b020602edb7b85e",
+      "bytes": 479184,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/grandma_side.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY grandma_side",
+        "camera_object": "JFCH real focus camera grandma_side",
+        "camera_world": [
+          2.0568666458129883,
+          6.4872589111328125,
+          2.9021501541137695
+        ],
+        "target_world": [
+          -1.6032986640930176,
+          1.2599999904632568,
+          2.3115477561950684
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.1264129298286804,
+          0.15858415847668594,
+          0.9449160827960954,
+          0.8233004318208496
+        ],
+        "actor_world_bbox": [
+          [
+            -2.5565972328186035,
+            -0.41999995708465576,
+            0.040000081062316895
+          ],
+          [
+            -0.6499999761581421,
+            2.940000057220459,
+            4.583095550537109
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 55,
+        "actual_same_linked_owner_objects": 45,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Grandma",
+          "single_owner_root": "FR01.Grandma"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "48fbd828d3a3ebb963f7aaafa8652936fad8ea7785b69a96f8bade3ba2e95e24",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection grandma_side",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "e079e205446bfc78c9aa11b6c9dfc6c62f9b002f763c9f481b32f84c29e5c38a",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Grandma | Head",
+          "head_mat": "FR01 Grandma / existing face surface",
+          "image": "Grandma | owner exact Misc 0047",
+          "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 39,
+          "scene": "JFCH REVIEW ONLY grandma_side",
+          "camera": "JFCH real focus camera grandma_side",
+          "object_count": 49,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Grandma | Head",
+            "head_mat": "FR01 Grandma / existing face surface",
+            "image": "Grandma | owner exact Misc 0047",
+            "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 39,
+          "scene": "JFCH REVIEW ONLY grandma_side",
+          "camera": "JFCH real focus camera grandma_side",
+          "object_count": 49,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Grandma | Head",
+            "head_mat": "FR01 Grandma / existing face surface",
+            "image": "Grandma | owner exact Misc 0047",
+            "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "grandma_rear",
+        "role": "grandmother",
+        "source_role_id": "grandmother",
+        "actor": "FR01.Grandma",
+        "output_ordinal": 178,
+        "source_ordinal": 356,
+        "source_pts": 91136,
+        "time_base": "1/15360",
+        "yaw_deg": 180,
+        "review_view": "rear",
+        "source_direction_visible": true,
+        "source_view_limitation": "Source f356 actual rear (walk toward door), dense stacked rolls and dark leafy rear print. Isolated role, no source scenery.",
+        "source_role_framing_note": "Source f356 actual rear (walk toward door), dense stacked rolls and dark leafy rear print. Isolated role, no source scenery."
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 179,
+      "source_native_pose_sha256": "bc8bfc71d7af0059bf20c91eaf98c4ee93abd7b761ab1fafef3e5191a7872f0a",
+      "native_original_scene_camera": "S01 / Zur\u00fcck bei Oma",
+      "real_render_sha256": "c08381183e3a9c399f6fb72b4dd1a8f755ac69b09af7a493194406f4eaa43b0f",
+      "bytes": 467973,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/grandma_rear.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY grandma_rear",
+        "camera_object": "JFCH real focus camera grandma_rear",
+        "camera_world": [
+          7.550800800323486,
+          31.22632598876953,
+          2.9922401905059814
+        ],
+        "target_world": [
+          0.9479807019233704,
+          31.226327896118164,
+          2.3979389667510986
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05507671932738678,
+          0.17722919410289867,
+          0.9382397727199697,
+          0.823683788026873
+        ],
+        "actor_world_bbox": [
+          [
+            -0.06658240407705307,
+            29.514225006103516,
+            0.11216477304697037
+          ],
+          [
+            1.9625438451766968,
+            32.93843078613281,
+            4.683712959289551
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 45,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Grandma",
+          "single_owner_root": "FR01.Grandma"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "48fbd828d3a3ebb963f7aaafa8652936fad8ea7785b69a96f8bade3ba2e95e24",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection grandma_rear",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "bc8bfc71d7af0059bf20c91eaf98c4ee93abd7b761ab1fafef3e5191a7872f0a",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Grandma | Head",
+          "head_mat": "FR01 Grandma / existing face surface",
+          "image": "Grandma | owner exact Misc 0047",
+          "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 179,
+          "scene": "JFCH REVIEW ONLY grandma_rear",
+          "camera": "JFCH real focus camera grandma_rear",
+          "object_count": 49,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Grandma | Head",
+            "head_mat": "FR01 Grandma / existing face surface",
+            "image": "Grandma | owner exact Misc 0047",
+            "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 179,
+          "scene": "JFCH REVIEW ONLY grandma_rear",
+          "camera": "JFCH real focus camera grandma_rear",
+          "object_count": 49,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Grandma | Head",
+            "head_mat": "FR01 Grandma / existing face surface",
+            "image": "Grandma | owner exact Misc 0047",
+            "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "uncle_front",
+        "role": "uncle",
+        "source_role_id": "uncle",
+        "actor": "FR01.Uncle",
+        "output_ordinal": 96,
+        "source_ordinal": 192,
+        "source_pts": 49152,
+        "time_base": "1/15360",
+        "yaw_deg": 0,
+        "review_view": "front",
+        "source_direction_visible": true,
+        "source_view_limitation": "Source f192 true front worried two-tone hair, collar.",
+        "source_role_framing_note": "Source f192 true front worried two-tone hair, collar."
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 97,
+      "source_native_pose_sha256": "55eaeb35bbdc0bc2c1d3b2d50090d25f63c26d262916e8c8a527540cf6081b00",
+      "native_original_scene_camera": "S01 / Mutter schiebt weiter",
+      "real_render_sha256": "cacfa470f4af0e9a3bde88d3b79fb3e1cca45ea0220943e629eefc5fcba4d7e5",
+      "bytes": 424544,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/uncle_front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY uncle_front",
+        "camera_object": "JFCH real focus camera uncle_front",
+        "camera_world": [
+          -5.871891975402832,
+          1.409999966621399,
+          3.3029346466064453
+        ],
+        "target_world": [
+          1.968114972114563,
+          1.409999966621399,
+          2.6296305656433105
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.11144143651525856,
+          0.2089464522389623,
+          0.9449302302993122,
+          0.8070577796355802
+        ],
+        "actor_world_bbox": [
+          [
+            0.6499998569488525,
+            -0.4700000286102295,
+            0.03999984264373779
+          ],
+          [
+            3.2862300872802734,
+            3.2899999618530273,
+            5.219261169433594
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 37,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Uncle",
+          "single_owner_root": "FR01.Uncle"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "f1e50f7193354b23c63f98d27c4182f06b2bc9897f3e6612dd49d09a6f05b205",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection uncle_front",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "55eaeb35bbdc0bc2c1d3b2d50090d25f63c26d262916e8c8a527540cf6081b00",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Uncle | Head",
+          "head_mat": "FR01 Uncle / existing face surface",
+          "image": "Uncle | owner exact Misc 0020",
+          "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 97,
+          "scene": "JFCH REVIEW ONLY uncle_front",
+          "camera": "JFCH real focus camera uncle_front",
+          "object_count": 41,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Uncle | Head",
+            "head_mat": "FR01 Uncle / existing face surface",
+            "image": "Uncle | owner exact Misc 0020",
+            "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 97,
+          "scene": "JFCH REVIEW ONLY uncle_front",
+          "camera": "JFCH real focus camera uncle_front",
+          "object_count": 41,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Uncle | Head",
+            "head_mat": "FR01 Uncle / existing face surface",
+            "image": "Uncle | owner exact Misc 0020",
+            "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "uncle_rear",
+        "role": "uncle",
+        "source_role_id": "uncle",
+        "actor": "FR01.Uncle",
+        "output_ordinal": 114,
+        "source_ordinal": 228,
+        "source_pts": 58368,
+        "time_base": "1/15360",
+        "yaw_deg": 180,
+        "review_view": "rear",
+        "source_direction_visible": true,
+        "source_view_limitation": "Source f228 actual reverse backpack, green roll and visible light lower roll; not headband.",
+        "source_role_framing_note": "Source f228 actual reverse backpack, green roll and visible light lower roll; not headband."
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 115,
+      "source_native_pose_sha256": "cce754bccf97a3f860c663744d480e87882086a048830893b2a75677ff5e6ae3",
+      "native_original_scene_camera": "S01 / Der n\u00e4chste Empf\u00e4nger",
+      "real_render_sha256": "13787c0e5a3923838543eee4e1d9523716c93ca4035c908edca9ddfdb3f540e6",
+      "bytes": 428334,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/uncle_rear.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY uncle_rear",
+        "camera_object": "JFCH real focus camera uncle_rear",
+        "camera_world": [
+          -9.061261177062988,
+          1.4100005626678467,
+          3.3090264797210693
+        ],
+        "target_world": [
+          -1.968114972114563,
+          1.409999966621399,
+          2.634465456008911
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05506983048085068,
+          0.1674230127656572,
+          0.9449303059299488,
+          0.8555617195057166
+        ],
+        "actor_world_bbox": [
+          [
+            -3.2862300872802734,
+            -0.4700000286102295,
+            0.03999984264373779
+          ],
+          [
+            -0.6499998569488525,
+            3.2899999618530273,
+            5.228930950164795
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 37,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Uncle",
+          "single_owner_root": "FR01.Uncle"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "f1e50f7193354b23c63f98d27c4182f06b2bc9897f3e6612dd49d09a6f05b205",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection uncle_rear",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "cce754bccf97a3f860c663744d480e87882086a048830893b2a75677ff5e6ae3",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Uncle | Head",
+          "head_mat": "FR01 Uncle / existing face surface",
+          "image": "Uncle | owner exact Misc 0020",
+          "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 115,
+          "scene": "JFCH REVIEW ONLY uncle_rear",
+          "camera": "JFCH real focus camera uncle_rear",
+          "object_count": 41,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Uncle | Head",
+            "head_mat": "FR01 Uncle / existing face surface",
+            "image": "Uncle | owner exact Misc 0020",
+            "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 115,
+          "scene": "JFCH REVIEW ONLY uncle_rear",
+          "camera": "JFCH real focus camera uncle_rear",
+          "object_count": 41,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Uncle | Head",
+            "head_mat": "FR01 Uncle / existing face surface",
+            "image": "Uncle | owner exact Misc 0020",
+            "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "uncle_rear_three_quarter",
+        "role": "uncle",
+        "source_role_id": "uncle",
+        "actor": "FR01.Uncle",
+        "output_ordinal": 119,
+        "source_ordinal": 238,
+        "source_pts": 60928,
+        "time_base": "1/15360",
+        "yaw_deg": 145,
+        "review_view": "rear_oblique",
+        "source_direction_visible": true,
+        "source_view_limitation": "Source f238 actual reverse oblique pack straps, light bag, rolled mat ends, side dark bottle and pale holder.",
+        "source_role_framing_note": "Source f238 actual reverse oblique pack straps, light bag, rolled mat ends, side dark bottle and pale holder."
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 120,
+      "source_native_pose_sha256": "e89afb904897900282cd44ec965e7773502a27c7ede837bd3760a218ebe734aa",
+      "native_original_scene_camera": "S01 / Der n\u00e4chste Empf\u00e4nger",
+      "real_render_sha256": "e6968825cffc64d7c920a8a8c5a9e0ffa1ce7c6ed13a40447273cfa3c0096d10",
+      "bytes": 441364,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/uncle_rear_three_quarter.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY uncle_rear_three_quarter",
+        "camera_object": "JFCH real focus camera uncle_rear_three_quarter",
+        "camera_world": [
+          -7.888457775115967,
+          5.4513139724731445,
+          3.3078064918518066
+        ],
+        "target_world": [
+          -1.9686180353164673,
+          1.3061991930007935,
+          2.6334972381591797
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05507115335377555,
+          0.14257413116775436,
+          0.8601600805471381,
+          0.8524560458800466
+        ],
+        "actor_world_bbox": [
+          [
+            -3.2862300872802734,
+            -0.6776016354560852,
+            0.03999984264373779
+          ],
+          [
+            -0.6510059833526611,
+            3.2899999618530273,
+            5.226994514465332
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 145,
+        "actual_same_linked_owner_objects": 37,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Uncle",
+          "single_owner_root": "FR01.Uncle"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "f1e50f7193354b23c63f98d27c4182f06b2bc9897f3e6612dd49d09a6f05b205",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection uncle_rear_three_q",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "e89afb904897900282cd44ec965e7773502a27c7ede837bd3760a218ebe734aa",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Uncle | Head",
+          "head_mat": "FR01 Uncle / existing face surface",
+          "image": "Uncle | owner exact Misc 0020",
+          "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 120,
+          "scene": "JFCH REVIEW ONLY uncle_rear_three_quarter",
+          "camera": "JFCH real focus camera uncle_rear_three_quarter",
+          "object_count": 41,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Uncle | Head",
+            "head_mat": "FR01 Uncle / existing face surface",
+            "image": "Uncle | owner exact Misc 0020",
+            "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 120,
+          "scene": "JFCH REVIEW ONLY uncle_rear_three_quarter",
+          "camera": "JFCH real focus camera uncle_rear_three_quarter",
+          "object_count": 41,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Uncle | Head",
+            "head_mat": "FR01 Uncle / existing face surface",
+            "image": "Uncle | owner exact Misc 0020",
+            "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "neighbor_front",
+        "role": "neighbor",
+        "source_role_id": "neighbour",
+        "actor": "FR01.Neighbor",
+        "output_ordinal": 119,
+        "source_ordinal": 238,
+        "source_pts": 60928,
+        "time_base": "1/15360",
+        "yaw_deg": 0,
+        "review_view": "front",
+        "source_direction_visible": true,
+        "source_view_limitation": "Source f238 actual stern expression, eyes.",
+        "source_role_framing_note": "Source f238 actual stern expression, eyes."
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 120,
+      "source_native_pose_sha256": "3dd50ce44abebe5ec43b1d000490b43dfc5bbe8c888f0fe7d1ec5c477975ddc8",
+      "native_original_scene_camera": "S01 / Der n\u00e4chste Empf\u00e4nger",
+      "real_render_sha256": "98d0cabd4ca599ad220b3de28b692765816b5cf36bce83b3d6ef52db1dfd7bae",
+      "bytes": 443065,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/neighbor_front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY neighbor_front",
+        "camera_object": "JFCH real focus camera neighbor_front",
+        "camera_world": [
+          -6.026599884033203,
+          1.440000057220459,
+          3.134577751159668
+        ],
+        "target_world": [
+          1.7184231281280518,
+          1.440000057220459,
+          2.49601411819458
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.11145458261055868,
+          0.23157765377340345,
+          0.9449319089992712,
+          0.7841795643670209
+        ],
+        "actor_world_bbox": [
+          [
+            0.6499998569488525,
+            -0.4799998998641968,
+            0.04000002145767212
+          ],
+          [
+            2.786846399307251,
+            3.3600001335144043,
+            4.952028274536133
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 14,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Neighbor",
+          "single_owner_root": "FR01.Neighbor"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "9d5fb623e8087bf3b3dbca34297f563f8992f70635bec3be27c3e96224fca0c9",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection neighbor_front",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "3dd50ce44abebe5ec43b1d000490b43dfc5bbe8c888f0fe7d1ec5c477975ddc8",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Neighbor | Head",
+          "head_mat": "FR01 Neighbor / existing face surface",
+          "image": "Neighbor | owner exact Misc 0016",
+          "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 120,
+          "scene": "JFCH REVIEW ONLY neighbor_front",
+          "camera": "JFCH real focus camera neighbor_front",
+          "object_count": 18,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Neighbor | Head",
+            "head_mat": "FR01 Neighbor / existing face surface",
+            "image": "Neighbor | owner exact Misc 0016",
+            "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 120,
+          "scene": "JFCH REVIEW ONLY neighbor_front",
+          "camera": "JFCH real focus camera neighbor_front",
+          "object_count": 18,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Neighbor | Head",
+            "head_mat": "FR01 Neighbor / existing face surface",
+            "image": "Neighbor | owner exact Misc 0016",
+            "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "neighbor_side",
+        "role": "neighbor",
+        "source_role_id": "neighbour",
+        "actor": "FR01.Neighbor",
+        "output_ordinal": 119,
+        "source_ordinal": 238,
+        "source_pts": 60928,
+        "time_base": "1/15360",
+        "yaw_deg": -35,
+        "review_view": "side_diagnostic",
+        "source_direction_visible": false,
+        "source_view_limitation": "Same source f238 expression time; isolated side angle completeness only. Source f294 reveals side wardrobe context but different expression; do not pretend f294 face matched.",
+        "source_role_framing_note": "Same source f238 expression time; isolated side angle completeness only. Source f294 reveals side wardrobe context but different expression; do not pretend f294 face matched."
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 120,
+      "source_native_pose_sha256": "3dd50ce44abebe5ec43b1d000490b43dfc5bbe8c888f0fe7d1ec5c477975ddc8",
+      "native_original_scene_camera": "S01 / Der n\u00e4chste Empf\u00e4nger",
+      "real_render_sha256": "f342f2a273f0eb5d9e358459362f71c491e474102ba4028c95621ab667ecedf3",
+      "bytes": 456711,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/neighbor_side.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY neighbor_side",
+        "camera_object": "JFCH real focus camera neighbor_side",
+        "camera_world": [
+          -4.481999397277832,
+          5.781583309173584,
+          3.134577751159668
+        ],
+        "target_world": [
+          1.7184231281280518,
+          1.440000057220459,
+          2.49601411819458
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05506341438590784,
+          0.2000396369151186,
+          0.9333608263888666,
+          0.7968690330008528
+        ],
+        "actor_world_bbox": [
+          [
+            0.6499998569488525,
+            -0.4799998998641968,
+            0.04000002145767212
+          ],
+          [
+            2.786846399307251,
+            3.3600001335144043,
+            4.952028274536133
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": -35,
+        "actual_same_linked_owner_objects": 14,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Neighbor",
+          "single_owner_root": "FR01.Neighbor"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "9d5fb623e8087bf3b3dbca34297f563f8992f70635bec3be27c3e96224fca0c9",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection neighbor_side",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "3dd50ce44abebe5ec43b1d000490b43dfc5bbe8c888f0fe7d1ec5c477975ddc8",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Neighbor | Head",
+          "head_mat": "FR01 Neighbor / existing face surface",
+          "image": "Neighbor | owner exact Misc 0016",
+          "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 120,
+          "scene": "JFCH REVIEW ONLY neighbor_side",
+          "camera": "JFCH real focus camera neighbor_side",
+          "object_count": 18,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Neighbor | Head",
+            "head_mat": "FR01 Neighbor / existing face surface",
+            "image": "Neighbor | owner exact Misc 0016",
+            "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 120,
+          "scene": "JFCH REVIEW ONLY neighbor_side",
+          "camera": "JFCH real focus camera neighbor_side",
+          "object_count": 18,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Neighbor | Head",
+            "head_mat": "FR01 Neighbor / existing face surface",
+            "image": "Neighbor | owner exact Misc 0016",
+            "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "neighbor_rear",
+        "role": "neighbor",
+        "source_role_id": "neighbour",
+        "actor": "FR01.Neighbor",
+        "output_ordinal": 119,
+        "source_ordinal": 238,
+        "source_pts": 60928,
+        "time_base": "1/15360",
+        "yaw_deg": 180,
+        "review_view": "rear",
+        "source_direction_visible": false,
+        "source_view_limitation": "SOURCE REAR NOT VISIBLE; original f238 wardrobe motif only, do not claim source rear match",
+        "source_role_framing_note": "SOURCE REAR NOT VISIBLE; original f238 wardrobe motif only, do not claim source rear match"
+      },
+      "source_sha256": "69e0ddc7587c470c7f3f3d274755993d7a4c84bc5a8a61ebe39a82a933302860",
+      "native_sha256": "530df1a9e7a3f4feeba075cd77cb33547bfc0537de3fd2e6f27c87df99bd174a",
+      "source_actual_native_frame1": 120,
+      "source_native_pose_sha256": "3dd50ce44abebe5ec43b1d000490b43dfc5bbe8c888f0fe7d1ec5c477975ddc8",
+      "native_original_scene_camera": "S01 / Der n\u00e4chste Empf\u00e4nger",
+      "real_render_sha256": "87ae7ef267fe58a4573cbea6eb3435137421d54548cde5261c518834f9533698",
+      "bytes": 440252,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/neighbor_rear.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY neighbor_rear",
+        "camera_object": "JFCH real focus camera neighbor_rear",
+        "camera_world": [
+          9.249631881713867,
+          1.4399993419647217,
+          3.134577751159668
+        ],
+        "target_world": [
+          1.7184231281280518,
+          1.440000057220459,
+          2.49601411819458
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05506813713929648,
+          0.18702354595201176,
+          0.944931494624414,
+          0.8210507318118612
+        ],
+        "actor_world_bbox": [
+          [
+            0.6499998569488525,
+            -0.4799998998641968,
+            0.04000002145767212
+          ],
+          [
+            2.786846399307251,
+            3.3600001335144043,
+            4.952028274536133
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 14,
+        "actual_owner_structure": {
+          "anatomical_root": "FR01.Neighbor",
+          "single_owner_root": "FR01.Neighbor"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "9d5fb623e8087bf3b3dbca34297f563f8992f70635bec3be27c3e96224fca0c9",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection neighbor_rear",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "3dd50ce44abebe5ec43b1d000490b43dfc5bbe8c888f0fe7d1ec5c477975ddc8",
+        "original_source_scene_unchanged_after_focus": true,
+        "source_focus_after_restored_actual_face_state": {
+          "head_object": "Neighbor | Head",
+          "head_mat": "FR01 Neighbor / existing face surface",
+          "image": "Neighbor | owner exact Misc 0016",
+          "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+          "direct_color_link": true,
+          "colorspace": "Linear Rec.709",
+          "dimensions": [
+            384,
+            384
+          ],
+          "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+          "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+        }
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "actual_native_frame1": 120,
+          "scene": "JFCH REVIEW ONLY neighbor_rear",
+          "camera": "JFCH real focus camera neighbor_rear",
+          "object_count": 18,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Neighbor | Head",
+            "head_mat": "FR01 Neighbor / existing face surface",
+            "image": "Neighbor | owner exact Misc 0016",
+            "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+          }
+        },
+        {
+          "phase": "render_post",
+          "actual_native_frame1": 120,
+          "scene": "JFCH REVIEW ONLY neighbor_rear",
+          "camera": "JFCH real focus camera neighbor_rear",
+          "object_count": 18,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true,
+          "actual_face_state": {
+            "head_object": "Neighbor | Head",
+            "head_mat": "FR01 Neighbor / existing face surface",
+            "image": "Neighbor | owner exact Misc 0016",
+            "packed_composite_sha256": "ae1303ecaab8d979d17e6ac544b2b417ca209378e12c8e97b39ecc28b55c4287",
+            "direct_color_link": true,
+            "colorspace": "Linear Rec.709",
+            "dimensions": [
+              384,
+              384
+            ],
+            "raw_owner_png_sha256": "96f9845e904e1cc1da2bf3ef1066fa450f12bf1b7ef1412181d398cbf85ebc47",
+            "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0016.png"
+          }
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    }
+  ]
+}
