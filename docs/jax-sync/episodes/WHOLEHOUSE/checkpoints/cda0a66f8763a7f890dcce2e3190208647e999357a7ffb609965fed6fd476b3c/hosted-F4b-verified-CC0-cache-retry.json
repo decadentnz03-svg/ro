@@ -1,0 +1,53 @@
+{
+  "status": "Actual GitHub F4 technical run 52859953891 failed before native build/render at pan CDN HTTP403; no output. The owner-approved recovery uses only exact independently verified CC0 distributable original bytes from an immutable GitHub cache. No spoof, no repeat blocked CDN fetch, no substitute/new asset.",
+  "root_authorized_current_retry": "F4b current two technical anchors f253 and f310 only; no full dispatch, no formal pass. Cloud current V1 unaffected.",
+  "cache_pin": "0d12e44143870374d3526d10fac447b4934f51b8",
+  "assets": {
+    "pan": {
+      "title": "Frying Pan",
+      "author": "CreativeTrio",
+      "source_url": "https://poly.pizza/m/JeVqTzcwUT",
+      "source_cdn_sha256": "a1cd23d3ae128c3de59001f2098236095872ca04434e883802e589eb1d81b3de",
+      "bytes": 46212,
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "old_url": "https://static.poly.pizza/d9b6e530-535e-4f1b-8ac0-df9928150e95.glb",
+      "verified_pin_url": "https://raw.githubusercontent.com/decadentnz03-svg/ro/0d12e44143870374d3526d10fac447b4934f51b8/public-render-assets/cc0/creative-trio/frying-pan/a1cd23d3ae128c3de59001f2098236095872ca04434e883802e589eb1d81b3de/pan.glb",
+      "embedded_texture": true
+    },
+    "egg": {
+      "title": "Egg Fried",
+      "author": "Quaternius",
+      "source_url": "https://poly.pizza/m/NVrB2yd66v",
+      "source_cdn_sha256": "6eafcf7b79e0ed698dd51f77a98abf9231a3fe9553658dc20e428cac64a83413",
+      "bytes": 7840,
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "old_url": "https://static.poly.pizza/967f8795-000c-46ee-bb90-9a5a4e7d2c87.glb",
+      "verified_pin_url": "https://raw.githubusercontent.com/decadentnz03-svg/ro/0d12e44143870374d3526d10fac447b4934f51b8/public-render-assets/cc0/quaternius/egg-fried/6eafcf7b79e0ed698dd51f77a98abf9231a3fe9553658dc20e428cac64a83413/egg.glb",
+      "embedded_texture": false
+    }
+  },
+  "central_git_blob_readback_exact": true,
+  "independent_actual_raw_git_download_sha_and_cmp_exact": true,
+  "adapter_fetch_only_changes": [
+    {
+      "script": "github_runner_WHOLEHOUSE_probe.py",
+      "before_sha256": "7d5d18c36e0275e1ae506163d46d4ad74fb675df02bf82e6a9853e193cddfe75",
+      "after_sha256": "e128f611c25fbf94f4e4296a0b7ff8d362e7f46fb35f9e0475522a0aebb1f2de",
+      "exact_only_two_url_literals_changed": true
+    },
+    {
+      "script": "github_runner_WHOLEHOUSE_full.py",
+      "before_sha256": "fa60b71c75b31395273876939a8a821ea47fe748a9ca24fc4815ae702ba146ef",
+      "after_sha256": "b00e4d152fb130c844c1cc2155214170c6a6411db2a956252907c235d1b175e6",
+      "exact_only_two_url_literals_changed": true
+    }
+  ],
+  "actual_unchanged_current_native_hash_only": "5534e63d86b7a97aa4da412e20a7c301f0239c9ee2d30f6b99251099b8900b99",
+  "actual_unchanged_current_numeric_sha256": "0965627b1895877da7d843ca06350de09cc5e16701986c63dcfe6710461a4404",
+  "actual_current_source_ordinal_scope": [
+    253,
+    310
+  ]
+}

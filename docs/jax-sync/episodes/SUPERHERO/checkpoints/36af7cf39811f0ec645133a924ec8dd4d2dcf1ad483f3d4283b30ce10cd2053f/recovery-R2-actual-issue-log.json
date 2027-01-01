@@ -1,0 +1,63 @@
+{
+  "current_scope": "SUPERHERO-SCENE001 fresh BUILD1 actual start, not approved",
+  "actual_R2_native_sha256": "ce02b5d6d904a8e10ab2d4c0394eea8b78c5adfbad7f4dfb56d6606a04bd13a1",
+  "actual_R2_partial_anchors": [
+    {
+      "ordinal": 0,
+      "pts": 0,
+      "actual_native_sha256": "eaf6e20227035cc4b4ed519628e021e34e2a7c06891c59275b74f9d27495b6ed",
+      "actual_native_raw_sha256": "5019b442cec9d10e2671725c0e9252fb08a350381d5acba4366c605f18f5d59e",
+      "actual_world_witness_sha256": "6cfbe36e8cd2f7c14d7a1906919d9797ba2974dbd727c53afcc36e510c6fb176"
+    },
+    {
+      "ordinal": 15,
+      "pts": 7680,
+      "actual_native_sha256": "683eb7337e77759aa7cb46177ada307a177c4e4b2e0797bd0e4014d877590c2f",
+      "actual_native_raw_sha256": "3ce13cda54dc6b9b084840c3e2b2be6b50c179460d650457cd477f68ec169f6e",
+      "actual_world_witness_sha256": "9273e453cf881b744ca13ea203a690d404a0c0818e1b989d040acf417e890ac8"
+    },
+    {
+      "ordinal": 19,
+      "pts": 9728,
+      "actual_native_sha256": "f8a5ffbc74f7114e9792d864fae0ef135c8db9b92b0e3e358da5263770572eac",
+      "actual_native_raw_sha256": "eb43e8b788109cb4ad4dd9d4bbf2990ac740789d588d0fc2fa2b631ad80a3439",
+      "actual_world_witness_sha256": "897b8d7a740a1a1c342b4e6166fe5ffab0d91348e9969b95c5bffe38cc919c1e"
+    },
+    {
+      "ordinal": 41,
+      "pts": 20992,
+      "actual_native_sha256": "586bb4e410061b9f61b80a8552dfd27d0e8ac81e93bd59f1e0f3566a60316acd",
+      "actual_native_raw_sha256": "8a33961a403b772431ff8a3f9e6d33184c2d32231b0fe7850fc7617ad60f0119",
+      "actual_world_witness_sha256": "429175323088de8873973452447c8117bf9484900af52b099ed6c79f770d123e"
+    }
+  ],
+  "observed": [
+    {
+      "id": "SH-RECOVERY-SCENE1-I01",
+      "source_ordinals": [
+        0,
+        15
+      ],
+      "actual_issue": "Physical portrait visible in source angle where original crop excludes it; physical board title lower; abrupt dark retaining terrace and actual native source sculpture support front footprint. Gold local material too muted vs original.",
+      "repair": "Native physical raised plaque/title/portrait and source actual terrace deck+slope to support original frozen statue, source color/foil response and real local lighting. Do not change actor rig."
+    },
+    {
+      "id": "SH-RECOVERY-SCENE1-I02",
+      "source_ordinals": [
+        19,
+        41
+      ],
+      "actual_issue": "R2 camera physically behind live Hero introduces foreground Hero hair in source angle with only statue/display; actual source display too low, glass facade ends in empty upper sky. White source confetti too high above lenses at f41.",
+      "repair": "Actual camera in source angle ahead of Hero, physically reposition display per source, extend source glass architecture upward, source white paper lens crossing. Source original whole scene cause and exact cuts, no per-angle formal release."
+    },
+    {
+      "id": "SH-RECOVERY-SCENE1-T01",
+      "source_ordinals": [
+        55
+      ],
+      "actual_issue": "Native raw R2 renderer blocked before f55: inactive original Hero Misc16/139 images orphan-purged at native save/reopen. No actual R2 f55 produced; technical blocker not before/after visual evidence.",
+      "repair": "Canonical existing repo lab/v2/face.py generates exact source original stepped textures, pack only once and persistent fake user. Clean reopen actual all required steps first; no invented expression geometry/source hand changes."
+    }
+  ],
+  "current_status": "R3 save/actual retest pending, no formal scene issue resolution or scene pass yet. Original native R2 and partial proof preserved privately."
+}
