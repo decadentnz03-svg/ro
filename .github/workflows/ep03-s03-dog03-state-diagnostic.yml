@@ -1,0 +1,112 @@
+name: JFCH03 S03 exact DOG03 n346 state discrepancy proof no render
+on:
+  push:
+    branches: ["jax-family/de-ch-20270101/ep03-s03-dog03-state-diagnostic"]
+    paths: [".github/workflows/ep03-s03-dog03-state-diagnostic.yml"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  dog03-native-probe:
+    if: github.repository == 'decadentnz03-svg/ro' && github.ref == 'refs/heads/jax-family/de-ch-20270101/ep03-s03-dog03-state-diagnostic'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    env:
+      JOB_DIR: JFCH03/S03
+      EXPECTED_BRANCH: refs/heads/jax-family/de-ch-20270101/ep03-s03-dog03-state-diagnostic
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+      BLENDER_VERSION: "4.3.2"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Install exact official Blender for data-only collection
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTIONS" = true
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          file=blender-$BLENDER_VERSION-linux-x64.tar.xz
+          base=https://download.blender.org/release/Blender4.3
+          cd "$RUNNER_TEMP"
+          curl --proto '=https' --tlsv1.2 --fail --silent --show-error --location --retry 2 -O "$base/$file"
+          curl --proto '=https' --tlsv1.2 --fail --silent --show-error --location --retry 2 -O "$base/blender-$BLENDER_VERSION.sha256"
+          grep -E "^[0-9a-fA-F]{64} +\*?${file//./\\.}$" "blender-$BLENDER_VERSION.sha256" > exact-blender.sha256
+          test "$(wc -l < exact-blender.sha256)" -eq 1
+          sha256sum --check exact-blender.sha256
+          tar -xJf "$file"
+          printf '%s\n' "$RUNNER_TEMP/blender-$BLENDER_VERSION-linux-x64" >> "$GITHUB_PATH"
+      - name: Actual source/native provider and exact preflight raw state comparison, no render
+        shell: bash
+        env:
+          GH_READ_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          sha256sum --check EP03_S03_DOG03_PROBE_SHA256SUMS
+          sha256sum --check EP03_S03_DIAGNOSTIC_TOOL_SHA256SUMS
+          (cd "$JOB_DIR"; sha256sum --check SCENE_DIAGNOSTIC_SHA256SUMS)
+          prior=returned-evidence/53174440773-1-scene-diagnostic
+          (cd "$prior"; sha256sum --check SHA256SUMS)
+          out="returned-DOG03-state-probe/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$out"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_READ_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY" > "$out/provider-repository-readback.json"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_READ_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$out/provider-current-job-readback.json"
+          unset GH_READ_TOKEN
+          python -B - <<'PY'
+          import json,pathlib,hashlib,os,shutil,subprocess
+          H=lambda p:hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+          q=pathlib.Path(os.environ['JOB_DIR']);p=json.loads(pathlib.Path('S03_DOG03_PROBE_PLAN.json').read_text());out=pathlib.Path(f"returned-DOG03-state-probe/{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}")
+          assert p['purpose']=='exact_S03_DOG03_n346_raw_provider_discrepancy_analysis_only_no_render' and p['branch']==os.environ['GITHUB_REF'] and p['native_sha256']==H(q/'native.blend')
+          rr=json.loads((out/'provider-repository-readback.json').read_text());assert rr['full_name']==p['repository'] and rr['private'] is False
+          j=[x for x in json.loads((out/'provider-current-job-readback.json').read_text())['jobs'] if x['name']==os.environ['GITHUB_JOB']and x['runner_name']==os.environ['RUNNER_NAME']and x['head_sha']==os.environ['GITHUB_SHA']and x['run_id']==int(os.environ['GITHUB_RUN_ID'])and x['run_attempt']==int(os.environ['GITHUB_RUN_ATTEMPT'])];assert len(j)==1 and j[0]['status']=='in_progress' and 'ubuntu-22.04'in j[0]['labels']
+          binary=pathlib.Path(shutil.which('blender')).resolve();assert H(binary)=='23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4'
+          (out/'actual-runtime.json').write_text(json.dumps({'plan_sha256':H('S03_DOG03_PROBE_PLAN.json'),'provider_run':j[0]['run_id'],'provider_job':j[0]['id'],'runner':j[0]['runner_name'],'commit':j[0]['head_sha'],'blender_binary_sha256':H(binary),'cpu':subprocess.check_output(['lscpu'],text=True),'rendered_frames':0},indent=2)+'\n')
+          spec=json.loads((q/'spec.json').read_text());c=json.loads((q/'source-clock.json').read_text());assert c['source_sha256']==p['source_sha256'] and c['output_to_source_ordinal'][346]==692 and c['source_pts'][692]==177152
+          work=pathlib.Path(os.environ['RUNNER_TEMP'])/'S03-DOG03-oneframe';work.mkdir()
+          for n in ['native.blend','inventory.json','source-clock.json']:shutil.copy2(q/n,work/n)
+          one={**spec,'attempt':'S03-DOG03-oneframe-probe','output_ordinals':[346,346],'blender_first_frame':91};(work/'spec.json').write_text(json.dumps(one,indent=2)+'\n')
+          PY
+          python -B production-v1-system/v1.py style-collect "$RUNNER_TEMP/S03-DOG03-oneframe" "$out/actual-one-frame-stock.json" --threads 2 > "$out/actual-one-frame-stock-receipt.json"
+          blender --disable-autoexec -b "$JOB_DIR/native.blend" -t 2 --python-exit-code 1 --python production-v1-system/probe_S03_DOG03_part_decomposition.py -- "$JOB_DIR" "$out/actual-one-frame-stock.json" "$out/actual-DOG03-decomposition.json.gz" production-v1-system/style_collect.py > "$out/actual-decomposition.log" 2>&1
+          python -B production-v1-system/compare_S03_DOG03_part_decomposition.py S03_DOG03_PROBE_PLAN.json S03-local-n346-DOG03-decomposition.json.gz "$out/actual-DOG03-decomposition.json.gz" "$out/actual-one-frame-stock.json" "$prior/actual-one-frame-stock.json" "$out/actual-DOG03-state-differences.json"
+      - name: Return only actual generated data discrepancy proof
+        shell: bash
+        env:
+          GH_RETURN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REPOSITORY" = decadentnz03-svg/ro
+          test "$GITHUB_REF" = "$EXPECTED_BRANCH"
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          case "$(git remote get-url origin)" in https://github.com/decadentnz03-svg/ro|https://github.com/decadentnz03-svg/ro.git) ;; *) exit 2;; esac
+          out="returned-DOG03-state-probe/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          python -B - "$out" <<'PY'
+          import pathlib,sys,json
+          p=pathlib.Path(sys.argv[1])
+          assert {f.name for f in p.iterdir()if f.is_file()}=={'actual-runtime.json','provider-repository-readback.json','provider-current-job-readback.json','actual-one-frame-stock.json','actual-one-frame-stock-receipt.json','actual-DOG03-decomposition.json.gz','actual-decomposition.log','actual-DOG03-state-differences.json'}
+          assert json.loads((p/'actual-runtime.json').read_text())['rendered_frames']==0
+          PY
+          (cd "$out"; find . -type f ! -name SHA256SUMS -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS)
+          git add -- "$out/"
+          while IFS= read -r f; do case "$f" in "$out/"*) ;; *) exit 2;; esac; done < <(git diff --cached --name-only)
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "JFCH03 S03 actual DOG03 raw discrepancy only $GITHUB_RUN_ID"
+          export GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$RUNNER_TEMP/dog03-return-askpass.sh"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *) printf '%s\n' "$GH_RETURN_TOKEN" ;;
+          esac
+          ASKPASS
+          chmod 0700 "$GIT_ASKPASS"
+          test "$(git ls-remote origin "$EXPECTED_BRANCH" | cut -f1)" = "$GITHUB_SHA"
+          git push origin "HEAD:$EXPECTED_BRANCH"
+          unset GH_RETURN_TOKEN GIT_ASKPASS
