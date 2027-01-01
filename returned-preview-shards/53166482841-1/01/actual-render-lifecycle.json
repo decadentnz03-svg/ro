@@ -1,0 +1,4620 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "ff268065dd00a6262cc4900ccc30e94b67172ba2c3e476036c20740b872c3c6e",
+  "plan_sha256": "dcc8d6a0fe8eb535956189b0dc528d0c5398443b2f135f62e7ecc2fc37608cee",
+  "shard": "01",
+  "source_range": [
+    45,
+    89
+  ],
+  "common_anchor_ordinal": 38,
+  "rendered_ordinals": [
+    38,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+  ],
+  "run_id": 53166482841,
+  "job_id": 164638578442,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "//_runner_only"
+  },
+  "temporary_resolution_percentage": 50,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 38,
+      "source_F": 76,
+      "source_pts": 19456,
+      "time_base": "1/15360",
+      "blender_frame": 39,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3499999940395355,
+        5.199999809265137,
+        3.4000000953674316
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -7.987076600102228e-08
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.05322424512633e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.479198932647705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000038.png",
+      "bytes": 570670,
+      "png_sha256": "1f9e4851e4827e6e90a5a89e6e977939386c9b28a97bc80c97b2b380fa5f9356"
+    },
+    {
+      "n": 45,
+      "source_F": 90,
+      "source_pts": 23040,
+      "time_base": "1/15360",
+      "blender_frame": 46,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3472248911857605,
+        5.1753010749816895,
+        3.3958375453948975
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000045.png",
+      "bytes": 572388,
+      "png_sha256": "1f1b422b7a80587de4de337c986cdf5b8fbfaa69e873a951ec0eeaed08e7a04c"
+    },
+    {
+      "n": 46,
+      "source_F": 92,
+      "source_pts": 23552,
+      "time_base": "1/15360",
+      "blender_frame": 47,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3468284606933594,
+        5.1717729568481445,
+        3.395242929458618
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000046.png",
+      "bytes": 573144,
+      "png_sha256": "3219f7e154a4a0a7c5e13cefaa0558c627e2e85a7f80cafa194668d96e2dbdf5"
+    },
+    {
+      "n": 47,
+      "source_F": 94,
+      "source_pts": 24064,
+      "time_base": "1/15360",
+      "blender_frame": 48,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.34643200039863586,
+        5.168244361877441,
+        3.394648313522339
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000047.png",
+      "bytes": 572977,
+      "png_sha256": "6d1e865ff87ba0a839b1abd3c545b0d7cdc09922c432f2295dd92e8c79e55b12"
+    },
+    {
+      "n": 48,
+      "source_F": 96,
+      "source_pts": 24576,
+      "time_base": "1/15360",
+      "blender_frame": 49,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.34603556990623474,
+        5.1647162437438965,
+        3.3940534591674805
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000048.png",
+      "bytes": 572633,
+      "png_sha256": "3ba358c9c8d8d8eb4119b49ac491c97fb184dd1cd9c21f87b867ef466978c83d"
+    },
+    {
+      "n": 49,
+      "source_F": 98,
+      "source_pts": 25088,
+      "time_base": "1/15360",
+      "blender_frame": 50,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.34563910961151123,
+        5.161187648773193,
+        3.393458843231201
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000049.png",
+      "bytes": 572345,
+      "png_sha256": "094b0f0a9e23ce46daffd2c2b1c23e88fd4913298a1c3b624fad6c87e5ae844f"
+    },
+    {
+      "n": 50,
+      "source_F": 100,
+      "source_pts": 25600,
+      "time_base": "1/15360",
+      "blender_frame": 51,
+      "camera": "S01 / Das erste Päckli",
+      "position": [
+        0.3452426791191101,
+        5.157659530639648,
+        3.392864227294922
+      ],
+      "forward": [
+        -0.11012303829193115,
+        -0.980095386505127,
+        -0.1651846021413803
+      ],
+      "up": [
+        -0.018443970009684563,
+        -0.16415169835090637,
+        0.9862626194953918
+      ],
+      "lens": 26.0,
+      "visible_roles": [
+        "FR01.Grandma",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "FR01.Grandma": 47,
+        "Redhead": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.6399998664855957
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 1.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 0.0
+        },
+        "Mom": {
+          "20": 0.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000050.png",
+      "bytes": 571778,
+      "png_sha256": "6a90fa57da924d6905bfdef2e28430c6074a8095c73d17990e0baabce95f11ca"
+    },
+    {
+      "n": 51,
+      "source_F": 102,
+      "source_pts": 26112,
+      "time_base": "1/15360",
+      "blender_frame": 52,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.30000001192092896,
+        -8.649999618530273,
+        3.1500000953674316
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000051.png",
+      "bytes": 517902,
+      "png_sha256": "1a0737dde115df94edf82ae4616511020f951d00e9cdd24c754cbfc02e87cb26"
+    },
+    {
+      "n": 52,
+      "source_F": 104,
+      "source_pts": 26624,
+      "time_base": "1/15360",
+      "blender_frame": 53,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2998255491256714,
+        -8.64539909362793,
+        3.1496760845184326
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000052.png",
+      "bytes": 518079,
+      "png_sha256": "b8b4ba319a29adb0491752dbd912e0a28e57e18b1209888d841c991ab2462a7d"
+    },
+    {
+      "n": 53,
+      "source_F": 106,
+      "source_pts": 27136,
+      "time_base": "1/15360",
+      "blender_frame": 54,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2996510863304138,
+        -8.640798568725586,
+        3.1493520736694336
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000053.png",
+      "bytes": 517741,
+      "png_sha256": "f7d6645d8e96220391d0e0bc80e98f7b3df0d0f64433b281c2e19a89e0d3cdbe"
+    },
+    {
+      "n": 54,
+      "source_F": 108,
+      "source_pts": 27648,
+      "time_base": "1/15360",
+      "blender_frame": 55,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29947665333747864,
+        -8.636197090148926,
+        3.1490280628204346
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000054.png",
+      "bytes": 518197,
+      "png_sha256": "9b711535c73b0ae1b9c16b95e6a100fcde3c82c4c4ed94a0fdf876a70daff3e5"
+    },
+    {
+      "n": 55,
+      "source_F": 110,
+      "source_pts": 28160,
+      "time_base": "1/15360",
+      "blender_frame": 56,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29930219054222107,
+        -8.631596565246582,
+        3.1487040519714355
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000055.png",
+      "bytes": 518217,
+      "png_sha256": "9af1fe672eee5957d9fd6aaf6ffeb00b7d3fc8570390633c601784fb89ba2d32"
+    },
+    {
+      "n": 56,
+      "source_F": 112,
+      "source_pts": 28672,
+      "time_base": "1/15360",
+      "blender_frame": 57,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2991277277469635,
+        -8.626996040344238,
+        3.1483800411224365
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000056.png",
+      "bytes": 518663,
+      "png_sha256": "90ee400cb52a9f55d3d9c8a6f0440d67dd95d92775e1fdd4af6af850747cbdb6"
+    },
+    {
+      "n": 57,
+      "source_F": 114,
+      "source_pts": 29184,
+      "time_base": "1/15360",
+      "blender_frame": 58,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29895326495170593,
+        -8.622395515441895,
+        3.1480560302734375
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000057.png",
+      "bytes": 518749,
+      "png_sha256": "3d1f5a5a133b188d2e2be28a72d40ab8afb91a8fd08133bdbdc83474f398ffe5"
+    },
+    {
+      "n": 58,
+      "source_F": 116,
+      "source_pts": 29696,
+      "time_base": "1/15360",
+      "blender_frame": 59,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29877880215644836,
+        -8.61779499053955,
+        3.1477322578430176
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000058.png",
+      "bytes": 518174,
+      "png_sha256": "f76571261d45591a467dfc063ad9e73a8130e87618eed91378afbb6fb81217fe"
+    },
+    {
+      "n": 59,
+      "source_F": 118,
+      "source_pts": 30208,
+      "time_base": "1/15360",
+      "blender_frame": 60,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2986043691635132,
+        -8.61319351196289,
+        3.1474082469940186
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000059.png",
+      "bytes": 517895,
+      "png_sha256": "dda6cbe645d136f6e4a00fb1c4a0fce9a03c6be18d4ecace8ba0ad18b2c35b3e"
+    },
+    {
+      "n": 60,
+      "source_F": 120,
+      "source_pts": 30720,
+      "time_base": "1/15360",
+      "blender_frame": 61,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2984299063682556,
+        -8.608592987060547,
+        3.1470842361450195
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000060.png",
+      "bytes": 520738,
+      "png_sha256": "afc8a56c7b835c8e89942885feeaeef82593f00820f3a649affe15c7e38e8e56"
+    },
+    {
+      "n": 61,
+      "source_F": 122,
+      "source_pts": 31232,
+      "time_base": "1/15360",
+      "blender_frame": 62,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29825544357299805,
+        -8.603992462158203,
+        3.1467602252960205
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000061.png",
+      "bytes": 525054,
+      "png_sha256": "1b8927773852332c8f4d83f9ab44f7a09311482bd0c3b1ff0eaba16eb0818f92"
+    },
+    {
+      "n": 62,
+      "source_F": 124,
+      "source_pts": 31744,
+      "time_base": "1/15360",
+      "blender_frame": 63,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2980809807777405,
+        -8.59939193725586,
+        3.1464362144470215
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000062.png",
+      "bytes": 527435,
+      "png_sha256": "c1af578e23c1f177308c117c9625df1597efb45a4888c70c2f931774e5558ea4"
+    },
+    {
+      "n": 63,
+      "source_F": 126,
+      "source_pts": 32256,
+      "time_base": "1/15360",
+      "blender_frame": 64,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2979065179824829,
+        -8.594791412353516,
+        3.1461122035980225
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000063.png",
+      "bytes": 526178,
+      "png_sha256": "39e913c67ac0afbf13b9c04ec20f20456953c41897f60a9d86634faecc0de064"
+    },
+    {
+      "n": 64,
+      "source_F": 128,
+      "source_pts": 32768,
+      "time_base": "1/15360",
+      "blender_frame": 65,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29773205518722534,
+        -8.590190887451172,
+        3.1457881927490234
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000064.png",
+      "bytes": 523953,
+      "png_sha256": "6bb3250005f4621fc1a03efff893c92ae5fe4501c1e03588ae5c57cf918c12ce"
+    },
+    {
+      "n": 65,
+      "source_F": 130,
+      "source_pts": 33280,
+      "time_base": "1/15360",
+      "blender_frame": 66,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29755762219429016,
+        -8.585589408874512,
+        3.1454641819000244
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000065.png",
+      "bytes": 522158,
+      "png_sha256": "2a6e5b1d2e3eaec49cf4f213bea759a323b575548d88cd927d3cc26343ee2b20"
+    },
+    {
+      "n": 66,
+      "source_F": 132,
+      "source_pts": 33792,
+      "time_base": "1/15360",
+      "blender_frame": 67,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2973831593990326,
+        -8.580988883972168,
+        3.1451401710510254
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000066.png",
+      "bytes": 521923,
+      "png_sha256": "a3fe37a350497879f9d8bf58287226d3806625210c23821516678898bd48adcd"
+    },
+    {
+      "n": 67,
+      "source_F": 134,
+      "source_pts": 34304,
+      "time_base": "1/15360",
+      "blender_frame": 68,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.297208696603775,
+        -8.576388359069824,
+        3.1448161602020264
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000067.png",
+      "bytes": 521474,
+      "png_sha256": "3664c621c99ffcef192f28ce3e5586f4bba453110f32a344d96a782633f5cbfa"
+    },
+    {
+      "n": 68,
+      "source_F": 136,
+      "source_pts": 34816,
+      "time_base": "1/15360",
+      "blender_frame": 69,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29703423380851746,
+        -8.57178783416748,
+        3.1444921493530273
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000068.png",
+      "bytes": 521260,
+      "png_sha256": "430c8f95dadd394abe980baead9e936a31ef3fcdcce581fb2997de2193d9a6c9"
+    },
+    {
+      "n": 69,
+      "source_F": 138,
+      "source_pts": 35328,
+      "time_base": "1/15360",
+      "blender_frame": 70,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2968597710132599,
+        -8.567187309265137,
+        3.1441681385040283
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000069.png",
+      "bytes": 521791,
+      "png_sha256": "f68c9369f5cc9227608ecb63a2a5b5ead984707bd4f9d918fc00822e9c460cf7"
+    },
+    {
+      "n": 70,
+      "source_F": 140,
+      "source_pts": 35840,
+      "time_base": "1/15360",
+      "blender_frame": 71,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2966853380203247,
+        -8.562585830688477,
+        3.1438441276550293
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000070.png",
+      "bytes": 522305,
+      "png_sha256": "5a27a311258221338d35bd3e238d38496a99385e502448192898f3d3d919b73f"
+    },
+    {
+      "n": 71,
+      "source_F": 142,
+      "source_pts": 36352,
+      "time_base": "1/15360",
+      "blender_frame": 72,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29651087522506714,
+        -8.557985305786133,
+        3.1435203552246094
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000071.png",
+      "bytes": 522063,
+      "png_sha256": "65b935629c21e10f99d6100d6b12748092958098fabdb109ba9b70ea21c079ac"
+    },
+    {
+      "n": 72,
+      "source_F": 144,
+      "source_pts": 36864,
+      "time_base": "1/15360",
+      "blender_frame": 73,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29633641242980957,
+        -8.553384780883789,
+        3.1431963443756104
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000072.png",
+      "bytes": 521901,
+      "png_sha256": "07b45ec489dd40624b50f3722d0584f36c9e71d20dc5383d89d3ad0790c1d776"
+    },
+    {
+      "n": 73,
+      "source_F": 146,
+      "source_pts": 37376,
+      "time_base": "1/15360",
+      "blender_frame": 74,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.296161949634552,
+        -8.548784255981445,
+        3.1428723335266113
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000073.png",
+      "bytes": 522050,
+      "png_sha256": "718a2fb7f77c70b0ecc8e159b0209df11704cca6127664c0519382ff81361d1a"
+    },
+    {
+      "n": 74,
+      "source_F": 148,
+      "source_pts": 37888,
+      "time_base": "1/15360",
+      "blender_frame": 75,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29598748683929443,
+        -8.544183731079102,
+        3.1425483226776123
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000074.png",
+      "bytes": 522430,
+      "png_sha256": "97f378ff666073cbaebb7fdbec9bb39dc53eeed27165d36a53e195892d379f45"
+    },
+    {
+      "n": 75,
+      "source_F": 150,
+      "source_pts": 38400,
+      "time_base": "1/15360",
+      "blender_frame": 76,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.29581305384635925,
+        -8.539582252502441,
+        3.1422243118286133
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000075.png",
+      "bytes": 522798,
+      "png_sha256": "06503077b15120297a471412e4cbbe228c84ad03e28da06334df4671a1cd644c"
+    },
+    {
+      "n": 76,
+      "source_F": 152,
+      "source_pts": 38912,
+      "time_base": "1/15360",
+      "blender_frame": 77,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2956385910511017,
+        -8.534981727600098,
+        3.1419003009796143
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000076.png",
+      "bytes": 522552,
+      "png_sha256": "34f3561c957021c3e28074c373158942862e1b9d1084993416155d01342904dc"
+    },
+    {
+      "n": 77,
+      "source_F": 154,
+      "source_pts": 39424,
+      "time_base": "1/15360",
+      "blender_frame": 78,
+      "camera": "S01 / Keiner mag ihn",
+      "position": [
+        0.2954641282558441,
+        -8.530381202697754,
+        3.1415762901306152
+      ],
+      "forward": [
+        -0.03779911994934082,
+        0.9968166947364807,
+        -0.07019820809364319
+      ],
+      "up": [
+        -0.0026599951088428497,
+        0.0701477974653244,
+        0.9975331425666809
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "Mom",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "Mom": 20,
+        "Redhead": 32
+      },
+      "gift_anchor": [
+        [
+          -0.30901703238487244,
+          -0.9510564804077148,
+          0.0,
+          -0.6427154541015625
+        ],
+        [
+          0.9510564804077148,
+          -0.30901703238487244,
+          0.0,
+          -0.3013269901275635
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5845658779144287
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 1.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000077.png",
+      "bytes": 522265,
+      "png_sha256": "8c629dc596d132be43cb3d877b34d487b040771451268a42c005530a887259ce"
+    },
+    {
+      "n": 78,
+      "source_F": 156,
+      "source_pts": 39936,
+      "time_base": "1/15360",
+      "blender_frame": 79,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.66618013381958,
+        4.449999809265137
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 115,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 1.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000078.png",
+      "bytes": 558129,
+      "png_sha256": "6d35e3e5473589a3e7a4b83f86f68fc9faaaabbb9b96b099d827062673cfcbb0"
+    },
+    {
+      "n": 79,
+      "source_F": 158,
+      "source_pts": 40448,
+      "time_base": "1/15360",
+      "blender_frame": 80,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.662067413330078,
+        4.448794364929199
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 115,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 1.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000079.png",
+      "bytes": 558616,
+      "png_sha256": "ddc0bb03a866a341cf3ffae849e82b04ba21b8ce7b15f370a45e3ddc75daef7d"
+    },
+    {
+      "n": 80,
+      "source_F": 160,
+      "source_pts": 40960,
+      "time_base": "1/15360",
+      "blender_frame": 81,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.657954692840576,
+        4.447588920593262
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 115,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 1.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000080.png",
+      "bytes": 558623,
+      "png_sha256": "2485c723db985f415b66c6776d0a07a1a924ab3ce8381df48f1a401841ea7f68"
+    },
+    {
+      "n": 81,
+      "source_F": 162,
+      "source_pts": 41472,
+      "time_base": "1/15360",
+      "blender_frame": 82,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.653841972351074,
+        4.446383476257324
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 115,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 1.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000081.png",
+      "bytes": 559187,
+      "png_sha256": "b3119dc55c2b87937f823bdf87847f56598628c04b8b89ac80c2c89aa72037ec"
+    },
+    {
+      "n": 82,
+      "source_F": 164,
+      "source_pts": 41984,
+      "time_base": "1/15360",
+      "blender_frame": 83,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.649729251861572,
+        4.445178031921387
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 115,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 1.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000082.png",
+      "bytes": 559945,
+      "png_sha256": "6857bf1bd721a7bba9d6d2cec161fd13412ad480a23781082e7938184cac8d9f"
+    },
+    {
+      "n": 83,
+      "source_F": 166,
+      "source_pts": 42496,
+      "time_base": "1/15360",
+      "blender_frame": 84,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.64561653137207,
+        4.443972587585449
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 115,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 1.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000083.png",
+      "bytes": 562090,
+      "png_sha256": "10fda09e79ed61c37aff4458f0eabea7b8a51e3cc55585f115971efcb4407e4e"
+    },
+    {
+      "n": 84,
+      "source_F": 168,
+      "source_pts": 43008,
+      "time_base": "1/15360",
+      "blender_frame": 85,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.641503810882568,
+        4.442767143249512
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 115,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 1.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000084.png",
+      "bytes": 562577,
+      "png_sha256": "6d11b6c148b8e0d438f1d873f41a18bc1d27f560a2fb8d4faacff6d077a3705a"
+    },
+    {
+      "n": 85,
+      "source_F": 170,
+      "source_pts": 43520,
+      "time_base": "1/15360",
+      "blender_frame": 86,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.637391090393066,
+        4.441561698913574
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 115,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 1.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000085.png",
+      "bytes": 564040,
+      "png_sha256": "e4aff293ea397e8c5acce02a59193b1944b4b93394a89bd67df62eb164f9c5c0"
+    },
+    {
+      "n": 86,
+      "source_F": 172,
+      "source_pts": 44032,
+      "time_base": "1/15360",
+      "blender_frame": 87,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.6332783699035645,
+        4.440356254577637
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000086.png",
+      "bytes": 565091,
+      "png_sha256": "998fd55e0243413595528ebe65121c9a96aac670c8377a8f42a14f2d1be2f25c"
+    },
+    {
+      "n": 87,
+      "source_F": 174,
+      "source_pts": 44544,
+      "time_base": "1/15360",
+      "blender_frame": 88,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.6291656494140625,
+        4.439150810241699
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1920928955078125e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680000066757202
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000087.png",
+      "bytes": 560917,
+      "png_sha256": "bcd7bde3936f7810b0cae460df45a9c28cd797623559c7b9076267666ac4eea9"
+    },
+    {
+      "n": 88,
+      "source_F": 176,
+      "source_pts": 45056,
+      "time_base": "1/15360",
+      "blender_frame": 89,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.6250529289245605,
+        4.437945365905762
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.1763887641791371e-07
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.680790662765503
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000088.png",
+      "bytes": 560245,
+      "png_sha256": "3d6a16e1c735b4b11338c3f2836ef87655b19051345c9b45aac684513fa0caf2"
+    },
+    {
+      "n": 89,
+      "source_F": 178,
+      "source_pts": 45568,
+      "time_base": "1/15360",
+      "blender_frame": 90,
+      "camera": "S01 / Mutter schiebt weiter",
+      "position": [
+        0.02228367328643799,
+        -4.620940685272217,
+        4.436739921569824
+      ],
+      "forward": [
+        0.0,
+        0.9596284627914429,
+        -0.2812705338001251
+      ],
+      "up": [
+        0.0,
+        0.2812705338001251,
+        0.9596284627914429
+      ],
+      "lens": 32.0,
+      "visible_roles": [
+        "Brother",
+        "FR01.Uncle",
+        "Mom"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 32,
+        "FR01.Uncle": 20,
+        "Mom": 20
+      },
+      "gift_anchor": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -3.0480663326670765e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.724658727645874
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_face_selector_factors": {
+        "Redhead": {
+          "16": 0.0,
+          "20": 0.0,
+          "32": 0.0,
+          "115": 0.0
+        },
+        "Brother": {
+          "32": 1.0
+        },
+        "Mom": {
+          "20": 1.0
+        },
+        "FR01.Grandma": {
+          "59": 0.0
+        },
+        "FR01.Uncle": {
+          "115": 0.0
+        },
+        "TCH-PRINCIPAL": {
+          "16": 0.0,
+          "17": 0.0,
+          "24": 0.0
+        }
+      },
+      "dad_visible_face_parts": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000089.png",
+      "bytes": 560856,
+      "png_sha256": "20f9e5eabc9f2f116fe2a4f4e7e066ffc44642fade4279cea350464c1a7ab841"
+    }
+  ]
+}
