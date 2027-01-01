@@ -1,0 +1,1041 @@
+{
+  "schema": 1,
+  "scope": "Actual GHA review-only isolated actor focus and original scene position renders. No V1.1 stock chunk or appearance/scene approval.",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep02-hair-blue",
+  "commit": "3c0773987414606f5422bab4d090cfc39faaae6b",
+  "run_id": 53138296510,
+  "run_attempt": 1,
+  "job_key": "character-review-only",
+  "runner_name": "GitHub Actions 1000000747",
+  "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+  "plan_sha256": "fa7fbe737a4790a3d356968a9bba66f760ae9ee1ff7b6cde6983462460a62e26",
+  "rows": [
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_blue-blond_front",
+        "actor": "blue.blond",
+        "yaw_deg": 0,
+        "role_intent": "friendly_front_team_role",
+        "output_ordinal": 34,
+        "source_ordinal": 68,
+        "source_pts": 17408,
+        "time_base": "1/15360",
+        "role": "blue.blond",
+        "source_role_id": "source/blue.blond",
+        "expected_misc_index": 1,
+        "expected_misc_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+        "view_angle": "front",
+        "angle_source_reference_ordinal": 68,
+        "angle_source_reference_output_ordinal": 34,
+        "angle_source_reference_pts": 17408,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "Source actual front team member.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 35,
+      "source_native_pose_sha256": "8af34c7ed1ea550b4e320d2e919d27744a35e8c1149e22831c1f3d780ac7a1aa",
+      "native_original_scene_camera": "CAM02_blue-bed",
+      "real_render_sha256": "11e3725e2c43a5b966d798a24e7ccd6b3e8e7c8d3ef394b1f10f91828c9b1bcd",
+      "bytes": 484276,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_blue-blond_front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_front",
+        "camera_object": "JFCH real focus camera EP02_C08H2_blue-blond_front",
+        "camera_world": [
+          24.341049194335938,
+          -7.879998207092285,
+          3.1381587982177734
+        ],
+        "target_world": [
+          24.341049194335938,
+          -0.7798060178756714,
+          2.4906022548675537
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05507444772337472,
+          0.20410952887622275,
+          0.8925635380688663,
+          0.8180774841197723
+        ],
+        "actor_world_bbox": [
+          [
+            22.564010620117188,
+            -1.836891531944275,
+            -1.1920928955078125e-07
+          ],
+          [
+            26.11808967590332,
+            0.27727943658828735,
+            4.981204509735107
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 47,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 blue.blond root",
+          "owned_stage_carrier": "Episode carrier blue.blond",
+          "owned_semantic_leaf_slot": "slot.blue.blond",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "cf965219c32c2db28d13deeb0f435719fbf8f3dcb1729ae34d5a3174eefed8aa",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_blue-bl",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "8af34c7ed1ea550b4e320d2e919d27744a35e8c1149e22831c1f3d780ac7a1aa",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 blue.blond BlondWhite | Head",
+          "head_material": "blue.blond authored skin",
+          "selected_misc_index": 1,
+          "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+          "selected_image": "blue.blond genuine Misc 01 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector blue.blond_0008",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0001 blue.blond",
+              "blue.blond genuine Misc 01 alpha matte",
+              "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+            ],
+            [
+              "Exactly authorized original MISC0008 blue.blond",
+              "blue.blond genuine Misc 08 alpha matte",
+              "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.blond BlondWhite | Head",
+            "head_material": "blue.blond authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+            "selected_image": "blue.blond genuine Misc 01 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector blue.blond_0008",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.blond",
+                "blue.blond genuine Misc 01 alpha matte",
+                "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+              ],
+              [
+                "Exactly authorized original MISC0008 blue.blond",
+                "blue.blond genuine Misc 08 alpha matte",
+                "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_front",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-blond_front",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.blond BlondWhite | Head",
+            "head_material": "blue.blond authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+            "selected_image": "blue.blond genuine Misc 01 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector blue.blond_0008",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.blond",
+                "blue.blond genuine Misc 01 alpha matte",
+                "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+              ],
+              [
+                "Exactly authorized original MISC0008 blue.blond",
+                "blue.blond genuine Misc 08 alpha matte",
+                "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_front",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-blond_front",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_blue-blond_back",
+        "actor": "blue.blond",
+        "yaw_deg": 180,
+        "role_intent": "friendly_front_team_role",
+        "output_ordinal": 34,
+        "source_ordinal": 68,
+        "source_pts": 17408,
+        "time_base": "1/15360",
+        "role": "blue.blond",
+        "source_role_id": "source/blue.blond",
+        "expected_misc_index": 1,
+        "expected_misc_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+        "view_angle": "back",
+        "angle_source_reference_ordinal": 68,
+        "angle_source_reference_output_ordinal": 34,
+        "angle_source_reference_pts": 17408,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "SOURCE REAR NOT VISIBLE, source frontal reference only.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 35,
+      "source_native_pose_sha256": "8af34c7ed1ea550b4e320d2e919d27744a35e8c1149e22831c1f3d780ac7a1aa",
+      "native_original_scene_camera": "CAM02_blue-bed",
+      "real_render_sha256": "ae556f436a4be1eebfc7206fdfcaa1204090a66d23d86f3f76dde2e3371fd282",
+      "bytes": 497459,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_blue-blond_back.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_back",
+        "camera_object": "JFCH real focus camera EP02_C08H2_blue-blond_back",
+        "camera_world": [
+          24.341049194335938,
+          6.172873497009277,
+          3.1381587982177734
+        ],
+        "target_world": [
+          24.341049194335938,
+          -0.7798060178756714,
+          2.4906022548675537
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.057207136145575876,
+          0.1606201989872832,
+          0.9449256566677235,
+          0.8527328318147063
+        ],
+        "actor_world_bbox": [
+          [
+            22.564010620117188,
+            -1.836891531944275,
+            -1.1920928955078125e-07
+          ],
+          [
+            26.11808967590332,
+            0.27727943658828735,
+            4.981204509735107
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 47,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 blue.blond root",
+          "owned_stage_carrier": "Episode carrier blue.blond",
+          "owned_semantic_leaf_slot": "slot.blue.blond",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "cf965219c32c2db28d13deeb0f435719fbf8f3dcb1729ae34d5a3174eefed8aa",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_blue-bl",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "8af34c7ed1ea550b4e320d2e919d27744a35e8c1149e22831c1f3d780ac7a1aa",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 blue.blond BlondWhite | Head",
+          "head_material": "blue.blond authored skin",
+          "selected_misc_index": 1,
+          "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+          "selected_image": "blue.blond genuine Misc 01 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector blue.blond_0008",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0001 blue.blond",
+              "blue.blond genuine Misc 01 alpha matte",
+              "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+            ],
+            [
+              "Exactly authorized original MISC0008 blue.blond",
+              "blue.blond genuine Misc 08 alpha matte",
+              "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.blond BlondWhite | Head",
+            "head_material": "blue.blond authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+            "selected_image": "blue.blond genuine Misc 01 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector blue.blond_0008",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.blond",
+                "blue.blond genuine Misc 01 alpha matte",
+                "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+              ],
+              [
+                "Exactly authorized original MISC0008 blue.blond",
+                "blue.blond genuine Misc 08 alpha matte",
+                "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_back",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-blond_back",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.blond BlondWhite | Head",
+            "head_material": "blue.blond authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+            "selected_image": "blue.blond genuine Misc 01 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector blue.blond_0008",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.blond",
+                "blue.blond genuine Misc 01 alpha matte",
+                "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+              ],
+              [
+                "Exactly authorized original MISC0008 blue.blond",
+                "blue.blond genuine Misc 08 alpha matte",
+                "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_back",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-blond_back",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_blue-blond_side",
+        "actor": "blue.blond",
+        "yaw_deg": 90,
+        "role_intent": "friendly_front_team_role",
+        "output_ordinal": 34,
+        "source_ordinal": 68,
+        "source_pts": 17408,
+        "time_base": "1/15360",
+        "role": "blue.blond",
+        "source_role_id": "source/blue.blond",
+        "expected_misc_index": 1,
+        "expected_misc_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+        "view_angle": "side",
+        "angle_source_reference_ordinal": 210,
+        "angle_source_reference_output_ordinal": 105,
+        "angle_source_reference_pts": 53760,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "Source actual side attack profile, different beat.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 35,
+      "source_native_pose_sha256": "8af34c7ed1ea550b4e320d2e919d27744a35e8c1149e22831c1f3d780ac7a1aa",
+      "native_original_scene_camera": "CAM02_blue-bed",
+      "real_render_sha256": "43ab3fb028abbd8ea9b36ed0d8fa8f61d96e05e0ac8061f3c8c8573494efd9c8",
+      "bytes": 478715,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_blue-blond_side.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_side",
+        "camera_object": "JFCH real focus camera EP02_C08H2_blue-blond_side",
+        "camera_world": [
+          29.931026458740234,
+          -0.7798064351081848,
+          3.1381587982177734
+        ],
+        "target_world": [
+          24.341049194335938,
+          -0.7798060178756714,
+          2.4906022548675537
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.247671508959179,
+          0.059047095505811,
+          0.8275918763532659,
+          0.9449023822718221
+        ],
+        "actor_world_bbox": [
+          [
+            22.564010620117188,
+            -1.836891531944275,
+            -1.1920928955078125e-07
+          ],
+          [
+            26.11808967590332,
+            0.27727943658828735,
+            4.981204509735107
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 90,
+        "actual_same_linked_owner_objects": 47,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 blue.blond root",
+          "owned_stage_carrier": "Episode carrier blue.blond",
+          "owned_semantic_leaf_slot": "slot.blue.blond",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "cf965219c32c2db28d13deeb0f435719fbf8f3dcb1729ae34d5a3174eefed8aa",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_blue-bl",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "8af34c7ed1ea550b4e320d2e919d27744a35e8c1149e22831c1f3d780ac7a1aa",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 blue.blond BlondWhite | Head",
+          "head_material": "blue.blond authored skin",
+          "selected_misc_index": 1,
+          "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+          "selected_image": "blue.blond genuine Misc 01 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector blue.blond_0008",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0001 blue.blond",
+              "blue.blond genuine Misc 01 alpha matte",
+              "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+            ],
+            [
+              "Exactly authorized original MISC0008 blue.blond",
+              "blue.blond genuine Misc 08 alpha matte",
+              "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.blond BlondWhite | Head",
+            "head_material": "blue.blond authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+            "selected_image": "blue.blond genuine Misc 01 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector blue.blond_0008",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.blond",
+                "blue.blond genuine Misc 01 alpha matte",
+                "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+              ],
+              [
+                "Exactly authorized original MISC0008 blue.blond",
+                "blue.blond genuine Misc 08 alpha matte",
+                "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_side",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-blond_side",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.blond BlondWhite | Head",
+            "head_material": "blue.blond authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f",
+            "selected_image": "blue.blond genuine Misc 01 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector blue.blond_0008",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.blond",
+                "blue.blond genuine Misc 01 alpha matte",
+                "bc806120db9cc1b6eaac0c32aada94319f1c21adcd2db02683e11e512267f95f"
+              ],
+              [
+                "Exactly authorized original MISC0008 blue.blond",
+                "blue.blond genuine Misc 08 alpha matte",
+                "68f285efc9abdc6ada6018c7ccd1520b5778c4211367694a6bdc70258c3138ee"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-blond_side",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-blond_side",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_blue-long-dark_front",
+        "actor": "blue.long-dark",
+        "yaw_deg": 0,
+        "role_intent": "dark_long_hair_role",
+        "output_ordinal": 34,
+        "source_ordinal": 68,
+        "source_pts": 17408,
+        "time_base": "1/15360",
+        "role": "blue.long-dark",
+        "source_role_id": "source/blue.long-dark",
+        "expected_misc_index": 1,
+        "expected_misc_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+        "view_angle": "front",
+        "angle_source_reference_ordinal": 68,
+        "angle_source_reference_output_ordinal": 34,
+        "angle_source_reference_pts": 17408,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "Source front, long dark front locks visible.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 35,
+      "source_native_pose_sha256": "b833ef0fd023b0e77090e6227952092c7cec52903eed74c95a2328a6d6142ad6",
+      "native_original_scene_camera": "CAM02_blue-bed",
+      "real_render_sha256": "e8097b8d6c4d77405c1f8f6eada1fc7ccee223ca97ba5f3f9a64fdf288b4241d",
+      "bytes": 475327,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_blue-long-dark_front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_front",
+        "camera_object": "JFCH real focus camera EP02_C08H2_blue-long-dark_front",
+        "camera_world": [
+          33.31333923339844,
+          -7.478457450866699,
+          2.9695732593536377
+        ],
+        "target_world": [
+          33.31333923339844,
+          -0.4819137752056122,
+          2.356804132461548
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.055075683107958184,
+          0.2119617971823321,
+          0.8914253944119527,
+          0.8022856719122802
+        ],
+        "actor_world_bbox": [
+          [
+            31.583662033081055,
+            -1.559474229812622,
+            -1.1920928955078125e-07
+          ],
+          [
+            35.04301452636719,
+            0.5956466794013977,
+            4.713608264923096
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 34,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 blue.long-dark root",
+          "owned_stage_carrier": "Episode carrier blue.long-dark",
+          "owned_semantic_leaf_slot": "slot.blue.long-dark",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "5c717b3cf8d5246af28847a31e1f655ab02a0d1da3c9135c31f15c7ba81de5d6",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_blue-lo",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "b833ef0fd023b0e77090e6227952092c7cec52903eed74c95a2328a6d6142ad6",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 blue.long-dark Brunette | Head",
+          "head_material": "blue.long-dark authored skin",
+          "selected_misc_index": 1,
+          "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+          "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+          "selectors": [],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0001 blue.long-dark",
+              "blue.long-dark genuine Misc 01 alpha matte",
+              "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.long-dark Brunette | Head",
+            "head_material": "blue.long-dark authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+            "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+            "selectors": [],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.long-dark",
+                "blue.long-dark genuine Misc 01 alpha matte",
+                "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_front",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-long-dark_front",
+          "object_count": 38,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.long-dark Brunette | Head",
+            "head_material": "blue.long-dark authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+            "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+            "selectors": [],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.long-dark",
+                "blue.long-dark genuine Misc 01 alpha matte",
+                "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_front",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-long-dark_front",
+          "object_count": 38,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_blue-long-dark_back",
+        "actor": "blue.long-dark",
+        "yaw_deg": 180,
+        "role_intent": "dark_long_hair_role",
+        "output_ordinal": 34,
+        "source_ordinal": 68,
+        "source_pts": 17408,
+        "time_base": "1/15360",
+        "role": "blue.long-dark",
+        "source_role_id": "source/blue.long-dark",
+        "expected_misc_index": 1,
+        "expected_misc_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+        "view_angle": "back",
+        "angle_source_reference_ordinal": 68,
+        "angle_source_reference_output_ordinal": 34,
+        "angle_source_reference_pts": 17408,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "SOURCE REAR NOT VISIBLE; actual source front reference only.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 35,
+      "source_native_pose_sha256": "b833ef0fd023b0e77090e6227952092c7cec52903eed74c95a2328a6d6142ad6",
+      "native_original_scene_camera": "CAM02_blue-bed",
+      "real_render_sha256": "b34825c8152a791e2491eb3e371de7becca2f0c5c72b72276dbb01101ac613dd",
+      "bytes": 476307,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_blue-long-dark_back.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_back",
+        "camera_object": "JFCH real focus camera EP02_C08H2_blue-long-dark_back",
+        "camera_world": [
+          33.31333923339844,
+          6.221224308013916,
+          2.9695732593536377
+        ],
+        "target_world": [
+          33.31333923339844,
+          -0.4819137752056122,
+          2.356804132461548
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05614745620599282,
+          0.16964367968302324,
+          0.9449241438908014,
+          0.8471561374884138
+        ],
+        "actor_world_bbox": [
+          [
+            31.583662033081055,
+            -1.559474229812622,
+            -1.1920928955078125e-07
+          ],
+          [
+            35.04301452636719,
+            0.5956466794013977,
+            4.713608264923096
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 34,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 blue.long-dark root",
+          "owned_stage_carrier": "Episode carrier blue.long-dark",
+          "owned_semantic_leaf_slot": "slot.blue.long-dark",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "5c717b3cf8d5246af28847a31e1f655ab02a0d1da3c9135c31f15c7ba81de5d6",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_blue-lo",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "b833ef0fd023b0e77090e6227952092c7cec52903eed74c95a2328a6d6142ad6",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 blue.long-dark Brunette | Head",
+          "head_material": "blue.long-dark authored skin",
+          "selected_misc_index": 1,
+          "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+          "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+          "selectors": [],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0001 blue.long-dark",
+              "blue.long-dark genuine Misc 01 alpha matte",
+              "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.long-dark Brunette | Head",
+            "head_material": "blue.long-dark authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+            "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+            "selectors": [],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.long-dark",
+                "blue.long-dark genuine Misc 01 alpha matte",
+                "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_back",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-long-dark_back",
+          "object_count": 38,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.long-dark Brunette | Head",
+            "head_material": "blue.long-dark authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+            "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+            "selectors": [],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.long-dark",
+                "blue.long-dark genuine Misc 01 alpha matte",
+                "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_back",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-long-dark_back",
+          "object_count": 38,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_blue-long-dark_side",
+        "actor": "blue.long-dark",
+        "yaw_deg": 90,
+        "role_intent": "dark_long_hair_role",
+        "output_ordinal": 34,
+        "source_ordinal": 68,
+        "source_pts": 17408,
+        "time_base": "1/15360",
+        "role": "blue.long-dark",
+        "source_role_id": "source/blue.long-dark",
+        "expected_misc_index": 1,
+        "expected_misc_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+        "view_angle": "side",
+        "angle_source_reference_ordinal": 728,
+        "angle_source_reference_output_ordinal": 364,
+        "angle_source_reference_pts": 186368,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "Source partial cropped side/front 3Q, later pose.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 35,
+      "source_native_pose_sha256": "b833ef0fd023b0e77090e6227952092c7cec52903eed74c95a2328a6d6142ad6",
+      "native_original_scene_camera": "CAM02_blue-bed",
+      "real_render_sha256": "7a18fa2ed5675e15fb3f57fe1b7a1a48fcecb8026018802d029b391bab22fa1b",
+      "bytes": 465352,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_blue-long-dark_side.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_side",
+        "camera_object": "JFCH real focus camera EP02_C08H2_blue-long-dark_side",
+        "camera_world": [
+          38.64420700073242,
+          -0.4819141924381256,
+          2.9695732593536377
+        ],
+        "target_world": [
+          33.31333923339844,
+          -0.4819137752056122,
+          2.356804132461548
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.23270036117362536,
+          0.06038075689989714,
+          0.821874512373404,
+          0.944897904534397
+        ],
+        "actor_world_bbox": [
+          [
+            31.583662033081055,
+            -1.559474229812622,
+            -1.1920928955078125e-07
+          ],
+          [
+            35.04301452636719,
+            0.5956466794013977,
+            4.713608264923096
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 90,
+        "actual_same_linked_owner_objects": 34,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 blue.long-dark root",
+          "owned_stage_carrier": "Episode carrier blue.long-dark",
+          "owned_semantic_leaf_slot": "slot.blue.long-dark",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "5c717b3cf8d5246af28847a31e1f655ab02a0d1da3c9135c31f15c7ba81de5d6",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_blue-lo",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "b833ef0fd023b0e77090e6227952092c7cec52903eed74c95a2328a6d6142ad6",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 blue.long-dark Brunette | Head",
+          "head_material": "blue.long-dark authored skin",
+          "selected_misc_index": 1,
+          "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+          "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+          "selectors": [],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0001 blue.long-dark",
+              "blue.long-dark genuine Misc 01 alpha matte",
+              "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.long-dark Brunette | Head",
+            "head_material": "blue.long-dark authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+            "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+            "selectors": [],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.long-dark",
+                "blue.long-dark genuine Misc 01 alpha matte",
+                "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_side",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-long-dark_side",
+          "object_count": 38,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 blue.long-dark Brunette | Head",
+            "head_material": "blue.long-dark authored skin",
+            "selected_misc_index": 1,
+            "selected_packed_sha256": "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713",
+            "selected_image": "blue.long-dark genuine Misc 01 alpha matte",
+            "selectors": [],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0001 blue.long-dark",
+                "blue.long-dark genuine Misc 01 alpha matte",
+                "1cea93f614e6056f88b5e7fdc22049477967b67ded1531d1153a86d4a126a713"
+              ]
+            ]
+          },
+          "actual_native_frame1": 35,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_blue-long-dark_side",
+          "camera": "JFCH real focus camera EP02_C08H2_blue-long-dark_side",
+          "object_count": 38,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    }
+  ]
+}
