@@ -65,7 +65,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,pathlib
           p=pathlib.Path('JFCH04/S01');a=json.loads((p/'native.json').read_text())
-          assert a['native_sha256']=='3f847245b707f5a158b281b56c691044d678e97c6388592ddf140d8cf6c3e100'
+          assert a['native_sha256']=='7dce3a97dc5e73fbd0b63e744b3e53cc9d1a34887c7017b84b6794a068e689dc'
           assert a['frame_range']==[0,148] and len(a['diagnostics'])==149
           assert set(a['actor_identities'])=={'DAD | R6','Redhead','Brother'}, a['actor_identities'].keys()
           assert a['actor_identities']['Brother']==json.loads((p/'donor.json').read_text())['actor_identities']['Brother'], 'Brother exact native identity differs from pinned donor'

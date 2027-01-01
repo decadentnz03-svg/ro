@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "JFCH04",
   "scene": "S01",
-  "attempt": "actual-native-r9",
+  "attempt": "actual-native-r10",
   "workflow": "stylized_stages",
   "stage": "V1.1",
   "audience_locale": "de-CH",
@@ -77,7 +77,16 @@
     "R9-narrow-delta.json",
     "R8-producer-pair-dispositions.pending.json",
     "actual_r8_Dad_floor.json",
-    "actual_r8_fixtures_scaffold.json"
+    "actual_r8_fixtures_scaffold.json",
+    "fix_R10_actor_arm.py",
+    "R10-arm-collision-delta.json",
+    "R9-real-cross-depth.json",
+    "R9-cameo-visibility.json",
+    "R10-cameo-visibility.json",
+    "R10-targeted-evaluated.json",
+    "R9-provider-readback.json",
+    "r10_cameo_visibility.py",
+    "r10_targeted.py"
   ],
-  "status": "R9 actual native correction, active3 source roster; source-cameo and mirror-window fix. No rendered frame or admission. Actual standard GH stock collection required."
+  "status": "Actual R10 narrow actor-cross fix, same approved active3 scope. Fresh GH full149 nonrender stock collection only prior to single representative PNG. No physical approval/render."
 }
