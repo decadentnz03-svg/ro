@@ -136,6 +136,11 @@ void main(){
   float rimGain=court?1.38:pivot?1.22:.39;
   rgb+=warm*edge*(.34+wrap)*distanceGain*rimGain;
   rgb+=warm*(.17*h*shade+.24*pow(wrap,6.)*distanceGain);
+  // Cool return on the blue fabric, strongest during the board turn.
+  if(c.b>c.r+.15 && c.b>c.g+.10 && kind!=3.){
+    float fabric=smoothstep(.15,.48,c.b-c.r);
+    rgb+=fabric*vec3(.0,.042,.30)*(pivot?1.45:.56);
+  }
   if(court){
    // Saturated warm reflection on the runner and underside of sleeves.
    rgb+=vec3(.18,.038,.013)*max(-n.y,0.)*smoothstep(0.,1.,P.y);

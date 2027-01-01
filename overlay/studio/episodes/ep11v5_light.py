@@ -106,6 +106,11 @@ def print_grade(rgb,f):
     gain=np.minimum((result.astype('f')+2)/(yy+2),(255.-result)/ceiling)
     lift=result-yy*gain
     out=rgb*gain[:,:,None]+lift[:,:,None]
+    if shot==2:
+        # Retain blue chroma in midtones as the room drops into shadow.
+        blue=rgb[:,:,2].astype('f')
+        mask=np.clip((blue-rgb[:,:,0]-32)/40,0,1)*np.clip((blue-rgb[:,:,1]-16)/32,0,1)
+        out[:,:,2]+=mask*np.maximum(0,.86*blue-out[:,:,2])
     if shot>=3:
         # Keep ivory in the gate even when one channel reaches the display limit.
         out[:,:,2]-=np.clip((result.astype('f')-208)*.38,0,16)
