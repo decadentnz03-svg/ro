@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "producer": "/root/a3_water",
+  "qa": "/root/a5_qa",
+  "root": "/root",
+  "observed_signoff_utc": "2027-01-01T14:14:46Z",
+  "native_sha256": "c1c5b0f783e20da9a0472ed48ede4496692a8f66ea5ecb23f4bf602ea5db3cc3",
+  "provider_snapshot_sha256": "f85950283b57a05fdab354c1e01d2c8be1dc8725b709694db98172d90d5d3962",
+  "actual_provider_run": 53146584576,
+  "actual_job_id": 164576074893,
+  "producer_decision": "PASS",
+  "A5_decision": "PASS",
+  "ROOT_decision": "PASS",
+  "A5_actual_attestation": {
+    "path": "r7-a5-independent-actual-attestation.json",
+    "sha256": "524a7a0c3ed89f031f416556c76f5af294d3c188965dca0c8456c0c03d23073a"
+  },
+  "root_scope": "Root numerical admission for actual R7 full140 based on actual provider and A5 independent changed physical PASS, exact one representative native scene n100/F200/PTS51200 only after executable style.validate. Owner requested exact one same-time scene image, no extra close-up, actor loop, FX or scene/full video before visual. Current standard GH free only; future disjoint parallel jobs max20 root coordinated, no paid runner.",
+  "requested_witness_ordinals": [
+    100
+  ]
+}

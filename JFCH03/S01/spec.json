@@ -13,7 +13,7 @@
   ],
   "schema": 1,
   "stage": "V1.1",
-  "attempt": "spelling-s01-r7-scene-source-targeted-single-next",
+  "attempt": "spelling-s01-r7-source-graphics-one-witness-n100",
   "backend": "github-actions-ubuntu22.04-blender4.3.2-eevee",
   "source_clock": "source-clock.json",
   "native_blend": "native.blend",
@@ -34,6 +34,7 @@
   "execution_policy": "github_actions_only",
   "dependencies": [
     "JFCH03_S01.de-CH.srt",
+    "actual-runner-runtime.json",
     "assets.json",
     "camera-source-fit-proof-v2.json",
     "canonical-donor-evidence.json",
@@ -41,12 +42,14 @@
     "cat-donor-origin-proof.json",
     "cat-only-extract-proof.json",
     "cinematic.json",
+    "completed-stock-provider-readback.json",
     "contract.json",
     "current-family-existing-asset-mapping.json",
     "donor-acting-proof.json",
     "donor-origin-proof.json",
     "donor-wardrobe-native-proof.json",
     "donor.json",
+    "free-authorization.json",
     "inventory.json",
     "mom-clasp-final-choice.json",
     "mom-source-placement-proof.json",
@@ -58,6 +61,8 @@
     "physical.json",
     "physical.pending.json",
     "pose-source-proof.json",
+    "prepare-result.json",
+    "previous-r6-exact-word-glyph-proof.json",
     "previous-room-art-signature.json",
     "r3-previous-core-proof.json",
     "r4-core-pose-scope-proof.json",
@@ -79,7 +84,12 @@
     "r6-actual-n100-self-review.json",
     "r6-base-data-evidence.json",
     "r6-role-anchors.json",
+    "r7-a5-independent-actual-attestation.json",
+    "r7-actual-provider-contact-rows.json.gz",
+    "r7-actual-provider-delta-proof.json",
+    "r7-actual-provider-summary.json",
     "r7-actual-scene-delta-proof.json",
+    "r7-actual-stock-a5-root-signoff.json",
     "r7-scene-targeted-data-evidence.json",
     "redhead-outfit-witness.json",
     "rest-provenance.json",
@@ -104,5 +114,8 @@
     "wardrobe-texture-proof.json",
     "world-props-native-proof.json"
   ],
-  "native_cast_policy": "source_locked_scene_roster_v1"
+  "native_cast_policy": "source_locked_scene_roster_v1",
+  "requested_witness_ordinals": [
+    100
+  ]
 }
