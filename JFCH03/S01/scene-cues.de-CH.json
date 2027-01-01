@@ -7,9 +7,7 @@
   "titles": [],
   "on_screen_text": [
     "KUH",
-    "MAMA",
-    "MEIN PAPI IST",
-    "EIN GORILLA"
+    "MAMA"
   ],
   "cues": [
     {
@@ -64,15 +62,8 @@
       "source_error": "MOM label wrong; not corrected to PAPA; father remains muscular father."
     }
   ],
-  "wardrobe_text_localization": {
-    "source": "MY DAD IS GORILLA",
-    "de-CH": [
-      "MEIN PAPI IST",
-      "EIN GORILLA"
-    ],
-    "owner_scope": {
-      "path": "r5-owner-appearance-approval-and-texture-scope.json",
-      "sha256": "84ffb24678b8d1af39a77bcf78192784bf962cae1682630592bf9535bbecf1c4"
-    }
+  "owner_outfit_visual_override": {
+    "scope": "Latest owner reference monochrome scarf and black star denim outfit has no lettering; prior garment words no longer visible, preserve actual de-CH spoken story and wrong prop labels unchanged.",
+    "reference_sha256": "59262da95a6c564ff8eac13021b01055a1b8eff2264482123dedcd47cb5d36e9"
   }
 }
