@@ -1,32 +1,15 @@
 {
-  "private_native_sha256": "00518ecc38b3c2f0aaa7a05a82f83a9da5362f80a14a446dd65cfd615c230812",
-  "public_native_sha256": "7365076cd65f7e9979998a5b1df15fc7496d82e46892497210fe6bd72e2b8db9",
-  "change": "Blender official make_paths_relative on separate copy, 134 historical append references made relative, packed images already relative. No geometry/skin/face/rig/camera/timing/audio modifications. No external source duplicate or private filesystem paths.",
-  "stock_evaluated_n0_exact_all_fields_except_native_file_sha": true,
-  "all_170_native_regression_probes": {
-    "preflight-evaluated-all.json": {
-      "same_as_reviewed_private_scene": true,
-      "post_relative_native_probe_sha256": "4949f7a6bdb91d48c86d9e5e01b088b19b9c1f3ed6bae96712c1045fd7aec808"
-    },
-    "action-contact-scan.json": {
-      "same_as_reviewed_private_scene": true,
-      "post_relative_native_probe_sha256": "7e1f484d9fb9ab7eb6267c35e41eb0d85847853dbe3584a1f891eaa277b6ae71"
-    },
-    "action-costume-contact-scan.json": {
-      "same_as_reviewed_private_scene": true,
-      "post_relative_native_probe_sha256": "8054e8c0af7071ab7956446e2b39cac75ab30ffedf50a3976e35d78e7c0cb69d"
-    },
-    "face-frustum-rays.json": {
-      "same_as_reviewed_private_scene": true,
-      "post_relative_native_probe_sha256": "154ae391cf557262b1788eebdb4b6ca8fce2c77a5735c8adfdfc4d600666abab"
-    }
+  "current_public_native_sha256": "3d48e05f5b9f42ad36aab0ed76115a0bb68c7921ea633d11ca76f5c4c7339ad7",
+  "previous_private_C06_sha256": "42a123fe84469de32c2fd31263d24d4fbceaa02c04ce5159ff7e07f3ab47cff1",
+  "closure": {
+    "packed_history_exempt_path_count": 10,
+    "live_dependency_count": 0,
+    "required_external_count": 0,
+    "packed_images": 8
   },
-  "actual_target_identity_sample_scope": [
-    0,
-    0
-  ],
-  "scope": "Actual non-render evidence only, not stage lock or visual approval.",
-  "previous_verified_public_basis_sha256": "73b7cdef1e7e5e9de14fa02d4aa480c639b98958a753ca86903e092848feddcd",
-  "C04_change": "Only source-inactive root parking to resolve actual provider frusta collision. Prior path-normalization unchanged. Native active stock role hashes and camera/prop state exactly compared with actual previous provider.",
-  "C04_regression_sha256": "3a84d585eeedb69cd6a4f383ecd5c02c88def837e87f7a6fc444c692ea7f6713"
+  "proof": {
+    "path": "C06B-targeted-stock.json",
+    "sha256": "c289d87174ed43c5e649774681a635aae3c0af9d24ed8b45c87ecf1657a4a46e"
+  },
+  "scope": "Verified actual native path closure; no live external dependencies and exact packed/source lineage. No raw source or native donor duplicate in public scope."
 }

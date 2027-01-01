@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "purpose": "character_review_only_no_scene_lock",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep02",
+  "native_sha256": "3d48e05f5b9f42ad36aab0ed76115a0bb68c7921ea633d11ca76f5c4c7339ad7",
+  "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+  "source_clock_sha256": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032",
+  "donor_snapshot_sha256": "c52134ec67e4efde90775b5873b7ca65abbda7bf12da1ae46b048f9976434c9a",
+  "portraits": [
+    {
+      "id": "EP02_role_Redhead_n008",
+      "actor": "Redhead",
+      "yaw_deg": 0,
+      "role_intent": "narrator_delighted_intent_canonical_fixed",
+      "output_ordinal": 8,
+      "source_ordinal": 16,
+      "source_pts": 4096,
+      "time_base": "1/15360",
+      "role": "fam.narrator",
+      "source_role_id": "source/fam.narrator"
+    },
+    {
+      "id": "EP02_role_blue-blond_n034",
+      "actor": "blue.blond",
+      "yaw_deg": 0,
+      "role_intent": "friendly_front_team_role",
+      "output_ordinal": 34,
+      "source_ordinal": 68,
+      "source_pts": 17408,
+      "time_base": "1/15360",
+      "role": "blue.blond",
+      "source_role_id": "source/blue.blond"
+    },
+    {
+      "id": "EP02_role_blue-long-dark_n034",
+      "actor": "blue.long-dark",
+      "yaw_deg": 0,
+      "role_intent": "dark_long_hair_role",
+      "output_ordinal": 34,
+      "source_ordinal": 68,
+      "source_pts": 17408,
+      "time_base": "1/15360",
+      "role": "blue.long-dark",
+      "source_role_id": "source/blue.long-dark"
+    },
+    {
+      "id": "EP02_role_yellow-rust-hair_n058",
+      "actor": "yellow.rust-hair",
+      "yaw_deg": -5,
+      "role_intent": "yellow_rust_hair_flank",
+      "output_ordinal": 58,
+      "source_ordinal": 116,
+      "source_pts": 29696,
+      "time_base": "1/15360",
+      "role": "yellow.rust-hair",
+      "source_role_id": "source/yellow.rust-hair"
+    },
+    {
+      "id": "EP02_role_red-blond-long_n095",
+      "actor": "red.blond-long",
+      "yaw_deg": -96,
+      "role_intent": "red_long_blonde_source_back_side",
+      "output_ordinal": 95,
+      "source_ordinal": 190,
+      "source_pts": 48640,
+      "time_base": "1/15360",
+      "role": "red.blond-long",
+      "source_role_id": "source/red.blond-long"
+    },
+    {
+      "id": "EP02_role_red-rust-hair_n105",
+      "actor": "red.rust-hair",
+      "yaw_deg": -15,
+      "role_intent": "red_rust_fear_reaction",
+      "output_ordinal": 105,
+      "source_ordinal": 210,
+      "source_pts": 53760,
+      "time_base": "1/15360",
+      "role": "red.rust-hair",
+      "source_role_id": "source/red.rust-hair"
+    },
+    {
+      "id": "EP02_role_blue-blond_n105",
+      "actor": "blue.blond",
+      "yaw_deg": 90,
+      "role_intent": "determined_sideon_strike",
+      "output_ordinal": 105,
+      "source_ordinal": 210,
+      "source_pts": 53760,
+      "time_base": "1/15360",
+      "role": "blue.blond",
+      "source_role_id": "source/blue.blond"
+    },
+    {
+      "id": "EP02_role_red-rust-hair_n116",
+      "actor": "red.rust-hair",
+      "yaw_deg": -15,
+      "role_intent": "both_arms_disappointed_reaction",
+      "output_ordinal": 116,
+      "source_ordinal": 232,
+      "source_pts": 59392,
+      "time_base": "1/15360",
+      "role": "red.rust-hair",
+      "source_role_id": "source/red.rust-hair"
+    },
+    {
+      "id": "EP02_role_yellow-dark-short_n151",
+      "actor": "yellow.dark-short",
+      "yaw_deg": 0,
+      "role_intent": "stern_one_fist_airborne",
+      "output_ordinal": 151,
+      "source_ordinal": 302,
+      "source_pts": 77312,
+      "time_base": "1/15360",
+      "role": "yellow.dark-short",
+      "source_role_id": "source/yellow.dark-short"
+    },
+    {
+      "id": "EP02_role_yellow-dark-short_n160",
+      "actor": "yellow.dark-short",
+      "yaw_deg": 0,
+      "role_intent": "happy_two_fists_end_beat",
+      "output_ordinal": 160,
+      "source_ordinal": 320,
+      "source_pts": 81920,
+      "time_base": "1/15360",
+      "role": "yellow.dark-short",
+      "source_role_id": "source/yellow.dark-short"
+    }
+  ],
+  "positions": [
+    {
+      "id": "EP02_position_n008",
+      "roles": [
+        "fam.narrator"
+      ],
+      "output_ordinal": 8,
+      "source_ordinal": 16,
+      "source_pts": 4096,
+      "time_base": "1/15360"
+    },
+    {
+      "id": "EP02_position_n042",
+      "roles": [
+        "blue.blond",
+        "blue.long-dark"
+      ],
+      "output_ordinal": 42,
+      "source_ordinal": 84,
+      "source_pts": 21504,
+      "time_base": "1/15360"
+    },
+    {
+      "id": "EP02_position_n058",
+      "roles": [
+        "yellow.dark-short",
+        "yellow.rust-hair"
+      ],
+      "output_ordinal": 58,
+      "source_ordinal": 116,
+      "source_pts": 29696,
+      "time_base": "1/15360"
+    },
+    {
+      "id": "EP02_position_n077",
+      "roles": [
+        "yellow.dark-short",
+        "yellow.rust-hair"
+      ],
+      "output_ordinal": 77,
+      "source_ordinal": 154,
+      "source_pts": 39424,
+      "time_base": "1/15360"
+    },
+    {
+      "id": "EP02_position_n105",
+      "roles": [
+        "red.blond-long",
+        "red.rust-hair",
+        "blue.blond"
+      ],
+      "output_ordinal": 105,
+      "source_ordinal": 210,
+      "source_pts": 53760,
+      "time_base": "1/15360"
+    },
+    {
+      "id": "EP02_position_n132",
+      "roles": [
+        "red.blond-long",
+        "red.rust-hair",
+        "blue.blond"
+      ],
+      "output_ordinal": 132,
+      "source_ordinal": 264,
+      "source_pts": 67584,
+      "time_base": "1/15360",
+      "visible_role_intent": "Only blue.blond remains visible after red elimination; source beat roster still exact 3."
+    },
+    {
+      "id": "EP02_position_n151",
+      "roles": [
+        "yellow.dark-short"
+      ],
+      "output_ordinal": 151,
+      "source_ordinal": 302,
+      "source_pts": 77312,
+      "time_base": "1/15360"
+    }
+  ],
+  "status": "PENDING actual GitHub render and source-left/right producer self-review then A5/Kay; no scene or owner lock.",
+  "current_user_rule": "Characters first, correct expressive source poses/placement. Environment postponed, effects final. Source-only role crops private.",
+  "review_live_external_dependencies": [],
+  "tool_sha256": {
+    "blender_worker.py": "0a3d0ec8f3ea5cea0c2c1033be25865ea6d644467a3ed55c39ce6c763c50e6e8",
+    "character_review_admission.py": "efb368e686c0b69bbab8bae16ef4fe5c3530219be52bfdf6413c921d4fc6211f",
+    "character_review_blender.py": "016178987bc89a7cc4a8b26961f5532a1003da9ddecc979fcec14559341c1c54",
+    "cinematic_guard.py": "7b141c6e442b221f9e22ef99976dbddfdf4b3415d045aef432a62e38f38d0a6a",
+    "family_policy.py": "0dbcd196c81cb673fcc528669a632f74d371dc0999901227df7ceebe9f1b652b",
+    "runner_policy.py": "dcac1723cbead2d6fd6850d98926cd8d18903ba76220546bb5f1c90497be877b",
+    "style_collect.py": "0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9",
+    "style_guard.py": "fa265ac55c9db18ce97a4e5390745912d9459a6fdae9b916eec549ba330a66bd",
+    "v1.py": "684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
+  }
+}
