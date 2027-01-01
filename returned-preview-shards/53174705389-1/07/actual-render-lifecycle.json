@@ -1,0 +1,1313 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
+  "plan_sha256": "857a98bb4e32671ba922a3fc0255ae2aeecb3af8c6abd8297275f44ce42e16aa",
+  "shard": "07",
+  "source_range": [
+    241,
+    255
+  ],
+  "common_anchor_ordinal": 244,
+  "rendered_ordinals": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255
+  ],
+  "run_id": 53174705389,
+  "job_id": 164664557504,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "/tmp/",
+    "eevee_render_samples": 64
+  },
+  "temporary_resolution_percentage": 50,
+  "temporary_eevee_render_samples": 16,
+  "restored_native_eevee_render_samples": 64,
+  "restored_native_resolution_percentage": 100,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 241,
+      "source_F": 482,
+      "source_pts": 123392,
+      "time_base": "1/15360",
+      "blender_frame": 102,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.367647171020508,
+        -7.2676472663879395,
+        3.611764669418335
+      ],
+      "forward": [
+        0.0,
+        0.9981873035430908,
+        -0.06018558144569397
+      ],
+      "up": [
+        0.0,
+        0.06018558144569397,
+        0.9981873035430908
+      ],
+      "lens": 39.588233947753906,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000241.png",
+      "bytes": 587660,
+      "png_sha256": "1feecaff9a041fc50d70dc5f429b7828991cf06598d028dfb3b00b61e50bb2bf"
+    },
+    {
+      "n": 242,
+      "source_F": 484,
+      "source_pts": 123904,
+      "time_base": "1/15360",
+      "blender_frame": 103,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.373529434204102,
+        -7.248529434204102,
+        3.6073529720306396
+      ],
+      "forward": [
+        0.0,
+        0.9982062578201294,
+        -0.059868842363357544
+      ],
+      "up": [
+        0.0,
+        0.059868842363357544,
+        0.9982062578201294
+      ],
+      "lens": 39.617645263671875,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000242.png",
+      "bytes": 589892,
+      "png_sha256": "68ffc8d14af2508acfccda7ea4dde2c7aed8a4011cb66ccaf239d6e5ca3ffb3a"
+    },
+    {
+      "n": 243,
+      "source_F": 486,
+      "source_pts": 124416,
+      "time_base": "1/15360",
+      "blender_frame": 104,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.379411697387695,
+        -7.229411602020264,
+        3.6029412746429443
+      ],
+      "forward": [
+        0.0,
+        0.9982251524925232,
+        -0.059552013874053955
+      ],
+      "up": [
+        0.0,
+        0.059552013874053955,
+        0.9982251524925232
+      ],
+      "lens": 39.64706039428711,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000243.png",
+      "bytes": 593416,
+      "png_sha256": "742c884371d962da37e46a59f85212693cb5a6c44df3eaca43c7040b22fecbc4"
+    },
+    {
+      "n": 244,
+      "source_F": 488,
+      "source_pts": 124928,
+      "time_base": "1/15360",
+      "blender_frame": 105,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.385293960571289,
+        -7.210294246673584,
+        3.59852933883667
+      ],
+      "forward": [
+        0.0,
+        0.9982439875602722,
+        -0.059235334396362305
+      ],
+      "up": [
+        0.0,
+        0.059235334396362305,
+        0.9982439875602722
+      ],
+      "lens": 39.67647171020508,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000244.png",
+      "bytes": 594098,
+      "png_sha256": "b5103a0b912cc9d6cdb4f8a0e962f4a169bc8d7fe4532eb7eff83e5c280654b2"
+    },
+    {
+      "n": 245,
+      "source_F": 490,
+      "source_pts": 125440,
+      "time_base": "1/15360",
+      "blender_frame": 106,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.391176223754883,
+        -7.191176414489746,
+        3.5941176414489746
+      ],
+      "forward": [
+        0.0,
+        0.9982628226280212,
+        -0.05891844630241394
+      ],
+      "up": [
+        0.0,
+        0.05891844630241394,
+        0.9982628226280212
+      ],
+      "lens": 39.70588302612305,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 239 INS outline",
+        "S02 DE-CH Caption 239 INS white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000245.png",
+      "bytes": 594673,
+      "png_sha256": "c59e0f251debaabac400e5e9be53f43e261334376a50967ab690dab3a58a9c99"
+    },
+    {
+      "n": 246,
+      "source_F": 492,
+      "source_pts": 125952,
+      "time_base": "1/15360",
+      "blender_frame": 107,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.397058486938477,
+        -7.172059059143066,
+        3.5897059440612793
+      ],
+      "forward": [
+        0.0,
+        0.9982814192771912,
+        -0.058601558208465576
+      ],
+      "up": [
+        0.0,
+        0.058601558208465576,
+        0.9982814192771912
+      ],
+      "lens": 39.735294342041016,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 246 SOFA outline",
+        "S02 DE-CH Caption 246 SOFA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000246.png",
+      "bytes": 595520,
+      "png_sha256": "541b2e345ac9909178af0ca3c982a4485c1966498a49ec88ccd24e51718e50e2"
+    },
+    {
+      "n": 247,
+      "source_F": 494,
+      "source_pts": 126464,
+      "time_base": "1/15360",
+      "blender_frame": 108,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.4029412269592285,
+        -7.1529412269592285,
+        3.585294008255005
+      ],
+      "forward": [
+        0.0,
+        0.9983001351356506,
+        -0.058284878730773926
+      ],
+      "up": [
+        0.0,
+        0.058284878730773926,
+        0.9983001351356506
+      ],
+      "lens": 39.764705657958984,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 246 SOFA outline",
+        "S02 DE-CH Caption 246 SOFA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000247.png",
+      "bytes": 596549,
+      "png_sha256": "e5e8321014e8bcd82ba3efcea03f4c66d41f297c24c633a3eb78fd34c7c3a778"
+    },
+    {
+      "n": 248,
+      "source_F": 496,
+      "source_pts": 126976,
+      "time_base": "1/15360",
+      "blender_frame": 109,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.408823490142822,
+        -7.133823394775391,
+        3.5808823108673096
+      ],
+      "forward": [
+        0.0,
+        0.9983184337615967,
+        -0.0579681396484375
+      ],
+      "up": [
+        0.0,
+        0.0579681396484375,
+        0.9983184337615967
+      ],
+      "lens": 39.79411697387695,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 246 SOFA outline",
+        "S02 DE-CH Caption 246 SOFA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000248.png",
+      "bytes": 597699,
+      "png_sha256": "2f826778ce9b218bbbb95b41f784f345c2f2d31c6830f162b646e41ab1a908f6"
+    },
+    {
+      "n": 249,
+      "source_F": 498,
+      "source_pts": 127488,
+      "time_base": "1/15360",
+      "blender_frame": 110,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.414705753326416,
+        -7.114706039428711,
+        3.5764706134796143
+      ],
+      "forward": [
+        0.0,
+        0.9983367919921875,
+        -0.057651519775390625
+      ],
+      "up": [
+        0.0,
+        0.057651519775390625,
+        0.9983367919921875
+      ],
+      "lens": 39.82352828979492,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 246 SOFA outline",
+        "S02 DE-CH Caption 246 SOFA white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000249.png",
+      "bytes": 598832,
+      "png_sha256": "509dc24c3771a56507debae5413331405aaa7dec78f479179b41f15038cca318"
+    },
+    {
+      "n": 250,
+      "source_F": 500,
+      "source_pts": 128000,
+      "time_base": "1/15360",
+      "blender_frame": 111,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.42058801651001,
+        -7.095588207244873,
+        3.57205867767334
+      ],
+      "forward": [
+        0.0,
+        0.9983550310134888,
+        -0.05733466148376465
+      ],
+      "up": [
+        0.0,
+        0.05733466148376465,
+        0.9983550310134888
+      ],
+      "lens": 39.85293960571289,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 250 AU! outline",
+        "S02 DE-CH Caption 250 AU! white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000250.png",
+      "bytes": 597553,
+      "png_sha256": "c97a47009f012e86676e5ad3c49e490b83fc9c9634fecdf19a96d017930d8a66"
+    },
+    {
+      "n": 251,
+      "source_F": 502,
+      "source_pts": 128512,
+      "time_base": "1/15360",
+      "blender_frame": 112,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.4264702796936035,
+        -7.076470375061035,
+        3.5676469802856445
+      ],
+      "forward": [
+        0.0,
+        0.99837327003479,
+        -0.05701768398284912
+      ],
+      "up": [
+        0.0,
+        0.05701768398284912,
+        0.99837327003479
+      ],
+      "lens": 39.882354736328125,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 250 AU! outline",
+        "S02 DE-CH Caption 250 AU! white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000251.png",
+      "bytes": 598045,
+      "png_sha256": "b5f480ed96063f7a19890f877841ee391216795ea679a351d50d488f961ae307"
+    },
+    {
+      "n": 252,
+      "source_F": 504,
+      "source_pts": 129024,
+      "time_base": "1/15360",
+      "blender_frame": 113,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.432352542877197,
+        -7.0573530197143555,
+        3.563235282897949
+      ],
+      "forward": [
+        0.0,
+        0.9983912110328674,
+        -0.05670091509819031
+      ],
+      "up": [
+        0.0,
+        0.05670091509819031,
+        0.9983912110328674
+      ],
+      "lens": 39.911766052246094,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 250 AU! outline",
+        "S02 DE-CH Caption 250 AU! white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000252.png",
+      "bytes": 598619,
+      "png_sha256": "d7cf7e98407477b8e184ddf12dcaea8812a7e1ec0453e5df597c6ac5fb494495"
+    },
+    {
+      "n": 253,
+      "source_F": 506,
+      "source_pts": 129536,
+      "time_base": "1/15360",
+      "blender_frame": 114,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.438235282897949,
+        -7.038235187530518,
+        3.558823585510254
+      ],
+      "forward": [
+        0.0,
+        0.9984091520309448,
+        -0.05638435482978821
+      ],
+      "up": [
+        0.0,
+        0.05638435482978821,
+        0.9984091520309448
+      ],
+      "lens": 39.94117736816406,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 250 AU! outline",
+        "S02 DE-CH Caption 250 AU! white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000253.png",
+      "bytes": 599893,
+      "png_sha256": "151d010e83ed3644dc9b1a8f7d2f1f43af69f8bf9780c328dadfa19d0716d247"
+    },
+    {
+      "n": 254,
+      "source_F": 508,
+      "source_pts": 130048,
+      "time_base": "1/15360",
+      "blender_frame": 115,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.444117546081543,
+        -7.019117832183838,
+        3.5544116497039795
+      ],
+      "forward": [
+        0.0,
+        0.9984269738197327,
+        -0.056067466735839844
+      ],
+      "up": [
+        0.0,
+        0.056067466735839844,
+        0.9984269738197327
+      ],
+      "lens": 39.97058868408203,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 250 AU! outline",
+        "S02 DE-CH Caption 250 AU! white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000254.png",
+      "bytes": 599747,
+      "png_sha256": "ad6e797e0971222672f1bc604f5a9fe9495c4c9efb8aad43b2bed9d387f28594"
+    },
+    {
+      "n": 255,
+      "source_F": 510,
+      "source_pts": 130560,
+      "time_base": "1/15360",
+      "blender_frame": 116,
+      "camera": "S02 03 · Mama schmilzt",
+      "position": [
+        7.449999809265137,
+        -7.0,
+        3.549999952316284
+      ],
+      "forward": [
+        0.0,
+        0.998444676399231,
+        -0.055750638246536255
+      ],
+      "up": [
+        0.0,
+        0.055750638246536255,
+        0.998444676399231
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "MOM_REAL"
+      ],
+      "actual_visible_Misc": {
+        "MOM_REAL": 126
+      },
+      "caption_meshes": [
+        "S02 DE-CH Caption 250 AU! outline",
+        "S02 DE-CH Caption 250 AU! white"
+      ],
+      "heart_meshes": [
+        "S02 source affection heart 00",
+        "S02 source affection heart 01",
+        "S02 source affection heart 02",
+        "S02 source affection heart 03",
+        "S02 source affection heart 04",
+        "S02 source affection heart 05",
+        "S02 source affection heart 06",
+        "S02 source affection heart 07"
+      ],
+      "melt_meshes": [
+        "S02 source melt seat lobe 00",
+        "S02 source melt seat lobe 01",
+        "S02 source melt seat lobe 02",
+        "S02 source melt seat lobe 03",
+        "S02 source melt seat lobe 04",
+        "S02 source melt seat lobe 05",
+        "S02 source melt seat lobe 06",
+        "S02 source melt seat lobe 07",
+        "S02 source melt seat lobe 08",
+        "S02 source melt seat lobe 09",
+        "S02 source melt seat lobe 10",
+        "S02 source mint front drip 00",
+        "S02 source mint front drip 01",
+        "S02 source mint front drip 02",
+        "S02 source mint front drip 03",
+        "S02 source mint front drip 04",
+        "S02 source mint front drip 05",
+        "S02 source mint front drip 06",
+        "S02 source mint front drip 07",
+        "S02 source mint front drip 08",
+        "S02 source mint front drip 09",
+        "S02 source mint front drip 10",
+        "S02 source mint front drip 11"
+      ],
+      "actual_cat_tail_yaw": 0.0,
+      "render_resolution": [
+        540,
+        960
+      ],
+      "temporary_eevee_render_samples": 16,
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000255.png",
+      "bytes": 600299,
+      "png_sha256": "bc1ef2534d887a1131b1d539993c61faa2e714b05447100791fb32b3ee5f9278"
+    }
+  ]
+}
