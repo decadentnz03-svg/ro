@@ -181,7 +181,7 @@ def main():
  a=sys.argv[sys.argv.index('--')+1:];P=Path(a[0]);out=Path(a[1]);admit=Path(a[2]);plan=json.loads((P/'character-review-plan.json').read_text());approval=json.loads(admit.read_text());source=bpy.context.scene
  assert os.environ.get('GITHUB_ACTIONS')=='true' and os.environ.get('RUNNER_ENVIRONMENT')=='github-hosted'
  assert os.environ.get('GITHUB_REPOSITORY')==plan['repository'] and os.environ.get('GITHUB_REF')==plan['branch'] and os.environ.get('GITHUB_RUN_ID','').isdigit()
- assert not plan['positions'] and len(plan['portraits'])==6 and plan['selection_scope']=='producer_authored_individual_roles_owner_20270101_1117'
+ assert not plan['positions'] and len(plan['portraits'])==6 and len({r['actor']for r in plan['portraits']})==2 and plan['selection_scope']=='producer_authored_current_native_supplemental_angles_only'
  assert plan['purpose']=='character_review_only_no_scene_lock' and approval['status']=='REVIEW_ONLY_ADMITTED_NO_PRODUCTION_LOCK'
  assert sha(Path(bpy.data.filepath))==plan['native_sha256']==approval['native_sha256'] and sha(P/'character-review-plan.json')==approval['plan_sha256']
  spec=json.loads((P/'spec.json').read_text());inv=json.loads((P/spec['inventory']).read_text())
