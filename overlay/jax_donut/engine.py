@@ -126,7 +126,7 @@ void main(){
   float edge=pow(1.-clamp(abs(dot(n,v)),0.,1.),2.25);
   float key=max(dot(n,normalize(vec3(-.84,.52,.52))),0.)*(.21+.79*shade);
   float fill=shot==0.?.56:shot==1.?.64:pivot?.21:reverse?.26:shot==5.?.32:shot==9.?.12:.25;
-  vec3 warm=court?vec3(1.,.79,.43):vec3(1.,.91,.77);
+  vec3 warm=court?vec3(1.,.68,.22):vec3(1.,.91,.77);
   float strength=reverse?2.95:court?1.72:pivot?1.48:.68;
   float nearGate=1.-smoothstep(2.,12.,P.z);
   float spill=wrap*distanceGain*strength;
@@ -141,7 +141,12 @@ void main(){
     float fabric=smoothstep(.15,.48,c.b-c.r);
     rgb+=fabric*vec3(.0,.042,.30)*(pivot?1.45:.56);
   }
+  // Soft amber edge under the crown and on shoulders facing the gate.
   if(court){
+   float kicker=(.14+.63*edge+.32*wrap)*distanceGain;
+   rgb+=vec3(1.,.52,.07)*kicker*(.24+.43*skin);
+   rgb.b*=1.-.26*skin;
+   rgb.g*=1.-.07*skin;
    // Saturated warm reflection on the runner and underside of sleeves.
    rgb+=vec3(.18,.038,.013)*max(-n.y,0.)*smoothstep(0.,1.,P.y);
    if(P.y<2.15 && abs(P.x)<3.71 && n.y>.9)

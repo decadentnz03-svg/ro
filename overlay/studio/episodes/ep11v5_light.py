@@ -54,9 +54,9 @@ def photograph(f, render):
     highlights = cv2.subtract(values,196)
     glow = cv2.addWeighted(cv2.GaussianBlur(highlights,(0,0),3),.65,
                            cv2.GaussianBlur(highlights,(0,0),16),.80,0)
-    strength = (.23,.32,.47,1.09,1.22,1.05,.98,.89,.78,.71)[shot]
+    strength = (.23,.32,.47,.88,.86,.81,.74,.76,.67,.71)[shot]
     bloom = cv2.resize(glow,(width,height))[:,:,None] * np.array(
-        [1.,.81,.52],dtype='f') * strength
+        [1.,.70,.27],dtype='f') * strength
     exposure = (1.01,1.06,.86,1.,1.14,.99,1.,1.02,1.1,.76)[shot]
     frame = image.astype('f')*exposure-5
     frame += bloom * np.clip((265-frame)/135,0,1)
@@ -67,7 +67,7 @@ def photograph(f, render):
     if shot == 4:
         # Let light wash over the near shoulders without lifting the distant audience.
         y = np.linspace(0,1,height,dtype='f')[:,None,None]
-        frame += np.array([49,36,19],dtype='f') * np.clip((y-.44)*3,0,1)
+        frame += np.array([34,20,6],dtype='f') * np.clip((y-.44)*3,0,1)
     return np.clip(frame,0,255).astype('uint8')
 
 from pathlib import Path
@@ -121,7 +121,26 @@ def print_grade(rgb,f):
         out[:,:,1]-=green_cut
         remaining=np.maximum(0,cost-.299*red_cut-.587*green_cut)
         out[:,:,2]-=np.minimum(remaining/.114,np.maximum(0,out[:,:,2]-119))
+    # Preserve local colour when the luminance curve lifts saturated fabric.
+    # In particular, avoid forcing a blue sleeve to grey at the portal.
+    source=rgb.astype('f')
+    chroma=source.max(2)-source.min(2)
+    retain=np.clip((chroma-22)/85,0,1)*np.clip((result.astype('f')-yy)/72,0,1)
+    weight=(.30,.20,.10,.67,.68,.69,.76,.48,.45,.25)[shot]
+    out+=(source-out)*(retain*weight)[:,:,None]
+    # The doorway core is ivory. Amber is concentrated on the penumbra
+    # and warm surfaces, with blue fabric excluded from the colour split.
+    r,g,b=source.transpose(2,0,1)
+    strength=(.44,.18,.60,.93,1.,1.,1.,.87,.85,.48)[shot]
+    level=out[:,:,0]*.299+out[:,:,1]*.587+out[:,:,2]*.114
+    mid=np.clip((level-32)/91,0,1)*np.clip((251-level)/48,0,1)
+    warm=np.clip((r-b+14)/38,0,1)*np.clip((r-g+12)/16,0,1)
+    amber=strength*mid*warm
+    out+=amber[:,:,None]*np.array([29.,-3.,-48.],dtype='f')
+    # Protect the blue of the hoodie and the reds of the carpet separately.
+    sat=np.clip((chroma-14)/62,0,1)*mid
+    out+=(out-level[:,:,None])*(sat*.18)[:,:,None]
     if shot>=3:
-        # Keep ivory in the gate even when one channel reaches the display limit.
-        out[:,:,2]-=np.clip((result.astype('f')-208)*.38,0,16)
+        core=np.clip((level-213)/39,0,1)*np.clip((r-b+20)/30,0,1)
+        out+=(np.array([255.,251.,234.],dtype='f')-out)*(.74*core)[:,:,None]
     return np.clip(out,0,255).astype('uint8')
