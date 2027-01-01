@@ -1,0 +1,309 @@
+{
+  "total_count": 4,
+  "jobs": [
+    {
+      "id": 164614624396,
+      "run_id": 53158867835,
+      "workflow_name": "JFCH02 S01 C13 four exact stock native collections (no render)",
+      "head_branch": "jax-family/de-ch-20270101/ep02-c13-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53158867835",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmU8vUjA",
+      "head_sha": "f96f0d8ac3743cd7da6b3a3402b1e5daeb0de6d7",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164614624396",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53158867835/job/164614624396",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T15:28:49Z",
+      "started_at": "2027-01-01T15:28:54Z",
+      "completed_at": null,
+      "name": "stock-shard-01",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T15:28:55Z",
+          "completed_at": "2027-01-01T15:28:55Z"
+        },
+        {
+          "name": "Check out exact committed preparation scope",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T15:28:55Z",
+          "completed_at": "2027-01-01T15:28:57Z"
+        },
+        {
+          "name": "Install exact official Blender and verification tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T15:28:57Z",
+          "completed_at": "2027-01-01T15:29:51Z"
+        },
+        {
+          "name": "Collect exact stock shard with independent temporary spec",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T15:29:51Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only this shard to its unique immutable generated branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Check out exact committed preparation scope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164614624396",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000784,
+      "runner_name": "GitHub Actions 1000000784",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164614624596,
+      "run_id": 53158867835,
+      "workflow_name": "JFCH02 S01 C13 four exact stock native collections (no render)",
+      "head_branch": "jax-family/de-ch-20270101/ep02-c13-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53158867835",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmU8vVVA",
+      "head_sha": "f96f0d8ac3743cd7da6b3a3402b1e5daeb0de6d7",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164614624596",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53158867835/job/164614624596",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T15:28:49Z",
+      "started_at": "2027-01-01T15:28:55Z",
+      "completed_at": null,
+      "name": "stock-shard-03",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T15:28:55Z",
+          "completed_at": "2027-01-01T15:28:56Z"
+        },
+        {
+          "name": "Check out exact committed preparation scope",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T15:28:56Z",
+          "completed_at": "2027-01-01T15:28:57Z"
+        },
+        {
+          "name": "Install exact official Blender and verification tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T15:28:57Z",
+          "completed_at": "2027-01-01T15:29:43Z"
+        },
+        {
+          "name": "Collect exact stock shard with independent temporary spec",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T15:29:43Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only this shard to its unique immutable generated branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Check out exact committed preparation scope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164614624596",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000785,
+      "runner_name": "GitHub Actions 1000000785",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164614624663,
+      "run_id": 53158867835,
+      "workflow_name": "JFCH02 S01 C13 four exact stock native collections (no render)",
+      "head_branch": "jax-family/de-ch-20270101/ep02-c13-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53158867835",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmU8vVlw",
+      "head_sha": "f96f0d8ac3743cd7da6b3a3402b1e5daeb0de6d7",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164614624663",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53158867835/job/164614624663",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T15:28:49Z",
+      "started_at": "2027-01-01T15:28:54Z",
+      "completed_at": null,
+      "name": "stock-shard-02",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T15:28:55Z",
+          "completed_at": "2027-01-01T15:28:56Z"
+        },
+        {
+          "name": "Check out exact committed preparation scope",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T15:28:56Z",
+          "completed_at": "2027-01-01T15:28:57Z"
+        },
+        {
+          "name": "Install exact official Blender and verification tools",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 3,
+          "started_at": "2027-01-01T15:28:57Z",
+          "completed_at": null
+        },
+        {
+          "name": "Collect exact stock shard with independent temporary spec",
+          "status": "pending",
+          "conclusion": null,
+          "number": 4,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Return only this shard to its unique immutable generated branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Check out exact committed preparation scope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164614624663",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000787,
+      "runner_name": "GitHub Actions 1000000787",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164614624723,
+      "run_id": 53158867835,
+      "workflow_name": "JFCH02 S01 C13 four exact stock native collections (no render)",
+      "head_branch": "jax-family/de-ch-20270101/ep02-c13-production-s01",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53158867835",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmU8vV0w",
+      "head_sha": "f96f0d8ac3743cd7da6b3a3402b1e5daeb0de6d7",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164614624723",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53158867835/job/164614624723",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T15:28:49Z",
+      "started_at": "2027-01-01T15:29:01Z",
+      "completed_at": null,
+      "name": "stock-shard-00",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T15:29:02Z",
+          "completed_at": "2027-01-01T15:29:03Z"
+        },
+        {
+          "name": "Check out exact committed preparation scope",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T15:29:03Z",
+          "completed_at": "2027-01-01T15:29:04Z"
+        },
+        {
+          "name": "Install exact official Blender and verification tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T15:29:04Z",
+          "completed_at": "2027-01-01T15:30:08Z"
+        },
+        {
+          "name": "Collect exact stock shard with independent temporary spec",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T15:30:08Z",
+          "completed_at": null
+        },
+        {
+          "name": "Return only this shard to its unique immutable generated branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Check out exact committed preparation scope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164614624723",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000786,
+      "runner_name": "GitHub Actions 1000000786",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
