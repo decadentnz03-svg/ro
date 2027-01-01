@@ -1,0 +1,1822 @@
+{
+  "schema": 1,
+  "scope": "540p review only, no raw stage lock",
+  "native_sha256": "087cfc59bb28513b86f574e01b9d74e152781abe101b82fb89630bb6acf2ec34",
+  "plan_sha256": "36a70187cca5551a0b590682ec1711262ae1f9880371c8bd6d17f3a3f5ad269e",
+  "shard": "01",
+  "source_range": [
+    38,
+    74
+  ],
+  "common_anchor_ordinal": 148,
+  "rendered_ordinals": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    148
+  ],
+  "run_id": 53167650995,
+  "job_id": 164642250095,
+  "base_native_config": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "percentage": 100,
+    "fps": 30,
+    "fps_base": 1.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "filepath": "//github_only"
+  },
+  "temporary_resolution_percentage": 50,
+  "native_unchanged": true,
+  "rows": [
+    {
+      "n": 38,
+      "source_F": 76,
+      "source_pts": 19456,
+      "time_base": "1/15360",
+      "blender_frame": 39,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        7.1666669845581055,
+        -4.622382164001465,
+        4.483077526092529
+      ],
+      "forward": [
+        -0.7797045707702637,
+        0.5598639845848083,
+        -0.2803805470466614
+      ],
+      "up": [
+        -0.22774922847747803,
+        0.16353444755077362,
+        0.9598889946937561
+      ],
+      "lens": 32.056121826171875,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000038.png",
+      "bytes": 515409,
+      "png_sha256": "06f2e15483652c69af4c55928f77d1b7d050a4860009e8b024809b61067bcf0d"
+    },
+    {
+      "n": 39,
+      "source_F": 78,
+      "source_pts": 19968,
+      "time_base": "1/15360",
+      "blender_frame": 40,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        6.933333396911621,
+        -4.844764232635498,
+        4.841517448425293
+      ],
+      "forward": [
+        -0.7267659306526184,
+        0.5940008163452148,
+        -0.344926655292511
+      ],
+      "up": [
+        -0.2670711278915405,
+        0.2182827740907669,
+        0.9386296272277832
+      ],
+      "lens": 33.74089050292969,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000039.png",
+      "bytes": 517402,
+      "png_sha256": "381da68b8aa6ce603004cdc4acf5cd5e48a6c08541ebbecec8b214a382b03d99"
+    },
+    {
+      "n": 40,
+      "source_F": 80,
+      "source_pts": 20480,
+      "time_base": "1/15360",
+      "blender_frame": 41,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        6.699999809265137,
+        -5.0671467781066895,
+        5.199957847595215
+      ],
+      "forward": [
+        -0.6694928407669067,
+        0.6208169460296631,
+        -0.4078793525695801
+      ],
+      "up": [
+        -0.29908180236816406,
+        0.27733680605888367,
+        0.9130358695983887
+      ],
+      "lens": 35.4256591796875,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000040.png",
+      "bytes": 516992,
+      "png_sha256": "6a1e632039abc12274b2aac6100d2ddf7db97a47176d5529ac585f07130a8d90"
+    },
+    {
+      "n": 41,
+      "source_F": 82,
+      "source_pts": 20992,
+      "time_base": "1/15360",
+      "blender_frame": 42,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        6.4666666984558105,
+        -5.289528846740723,
+        5.5583977699279785
+      ],
+      "forward": [
+        -0.608873724937439,
+        0.6398124694824219,
+        -0.4689486026763916
+      ],
+      "up": [
+        -0.3232816457748413,
+        0.3397083580493927,
+        0.8832254409790039
+      ],
+      "lens": 37.11042785644531,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000041.png",
+      "bytes": 519128,
+      "png_sha256": "912188fc875f888a1024927b1acd56d07e8dc5102178a8ff0ca30caed576e9d6"
+    },
+    {
+      "n": 42,
+      "source_F": 84,
+      "source_pts": 21504,
+      "time_base": "1/15360",
+      "blender_frame": 43,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        6.233333587646484,
+        -5.511911392211914,
+        5.916837692260742
+      ],
+      "forward": [
+        -0.5459532141685486,
+        0.6506204605102539,
+        -0.5278524160385132
+      ],
+      "up": [
+        -0.33930355310440063,
+        0.40435296297073364,
+        0.8493361473083496
+      ],
+      "lens": 38.795196533203125,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000042.png",
+      "bytes": 522149,
+      "png_sha256": "924645d0f211c3acdef0d7fb9f8b4849be99247a94192ce093fa620b050dc8cc"
+    },
+    {
+      "n": 43,
+      "source_F": 86,
+      "source_pts": 22016,
+      "time_base": "1/15360",
+      "blender_frame": 44,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        6.0,
+        -5.7342939376831055,
+        6.275278091430664
+      ],
+      "forward": [
+        -0.4818153381347656,
+        0.6530130505561829,
+        -0.5843184590339661
+      ],
+      "up": [
+        -0.34691938757896423,
+        0.4701860845088959,
+        0.8115245699882507
+      ],
+      "lens": 40.47996520996094,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000043.png",
+      "bytes": 525641,
+      "png_sha256": "aad6ee5a526b665950a85a1658b2fad4712fbc82052729701d911331f93bce91"
+    },
+    {
+      "n": 44,
+      "source_F": 88,
+      "source_pts": 22528,
+      "time_base": "1/15360",
+      "blender_frame": 45,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.766666412353516,
+        -5.956676483154297,
+        6.633718013763428
+      ],
+      "forward": [
+        -0.41756439208984375,
+        0.6469053030014038,
+        -0.6380857825279236
+      ],
+      "up": [
+        -0.3460441827774048,
+        0.5361034274101257,
+        0.7699652910232544
+      ],
+      "lens": 42.16473388671875,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000044.png",
+      "bytes": 528462,
+      "png_sha256": "5a5b9341e4c8ad0fc07786b86777fdb706b823de633e47cd5ea0d058c1cda09b"
+    },
+    {
+      "n": 45,
+      "source_F": 90,
+      "source_pts": 23040,
+      "time_base": "1/15360",
+      "blender_frame": 46,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.5333333015441895,
+        -6.17905855178833,
+        6.992157936096191
+      ],
+      "forward": [
+        -0.35430610179901123,
+        0.6323565244674683,
+        -0.688906729221344
+      ],
+      "up": [
+        -0.33673709630966187,
+        0.600999653339386,
+        0.724850058555603
+      ],
+      "lens": 43.84950256347656,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000045.png",
+      "bytes": 528191,
+      "png_sha256": "ee44c78c536e8fdc2e1a851e9626bdc0f81f0141853698dfbfb427ba2ea7eb5b"
+    },
+    {
+      "n": 46,
+      "source_F": 92,
+      "source_pts": 23552,
+      "time_base": "1/15360",
+      "blender_frame": 47,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.522881031036377,
+        -6.161447525024414,
+        6.550421237945557
+      ],
+      "forward": [
+        -0.36694544553756714,
+        0.6626510620117188,
+        -0.652874231338501
+      ],
+      "up": [
+        -0.31627708673477173,
+        0.571151077747345,
+        0.7574663758277893
+      ],
+      "lens": 44.76166915893555,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000046.png",
+      "bytes": 532741,
+      "png_sha256": "528af24c3a6c56fdc19008ecfc8db39d07976ac9c2d1e758d7266a0a8d3c742b"
+    },
+    {
+      "n": 47,
+      "source_F": 94,
+      "source_pts": 24064,
+      "time_base": "1/15360",
+      "blender_frame": 48,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.512429237365723,
+        -6.143836498260498,
+        6.108684062957764
+      ],
+      "forward": [
+        -0.37843161821365356,
+        0.6915169954299927,
+        -0.6152998208999634
+      ],
+      "up": [
+        -0.29538363218307495,
+        0.5397613048553467,
+        0.7882932424545288
+      ],
+      "lens": 45.67383575439453,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000047.png",
+      "bytes": 533262,
+      "png_sha256": "10120f8c66239c685d2b5794c6dc0387c85e415c870b88b12848901da17e3929"
+    },
+    {
+      "n": 48,
+      "source_F": 96,
+      "source_pts": 24576,
+      "time_base": "1/15360",
+      "blender_frame": 49,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.50197696685791,
+        -6.126225471496582,
+        5.666947364807129
+      ],
+      "forward": [
+        -0.388752818107605,
+        0.7188756465911865,
+        -0.5762715935707092
+      ],
+      "up": [
+        -0.274120569229126,
+        0.5068992972373962,
+        0.8172581791877747
+      ],
+      "lens": 46.586002349853516,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000048.png",
+      "bytes": 534379,
+      "png_sha256": "497c439e91ddb91641d227454a7df6be1f77ccfee0862a8f77db7ce20b7c8600"
+    },
+    {
+      "n": 49,
+      "source_F": 98,
+      "source_pts": 25088,
+      "time_base": "1/15360",
+      "blender_frame": 50,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.491524696350098,
+        -6.108614921569824,
+        5.225210666656494
+      ],
+      "forward": [
+        -0.3979000449180603,
+        0.7446513175964355,
+        -0.5358824729919434
+      ],
+      "up": [
+        -0.2525519132614136,
+        0.47263896465301514,
+        0.8442926406860352
+      ],
+      "lens": 47.4981689453125,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000049.png",
+      "bytes": 536385,
+      "png_sha256": "7f7228d30656fe1c7c5fcb8863f92396bfff65bae11a9d931cbd76dd6e8a4a37"
+    },
+    {
+      "n": 50,
+      "source_F": 100,
+      "source_pts": 25600,
+      "time_base": "1/15360",
+      "blender_frame": 51,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.481072425842285,
+        -6.091003894805908,
+        4.783473968505859
+      ],
+      "forward": [
+        -0.40586817264556885,
+        0.7687720060348511,
+        -0.4942275285720825
+      ],
+      "up": [
+        -0.23074164986610413,
+        0.4370572865009308,
+        0.8693326711654663
+      ],
+      "lens": 48.410335540771484,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000050.png",
+      "bytes": 535922,
+      "png_sha256": "58972c3b4131570e15cdfb84742a1d70b1adff31f4dc2431a7d389ee69d3b894"
+    },
+    {
+      "n": 51,
+      "source_F": 102,
+      "source_pts": 26112,
+      "time_base": "1/15360",
+      "blender_frame": 52,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.470620632171631,
+        -6.073392868041992,
+        4.341736793518066
+      ],
+      "forward": [
+        -0.4126555323600769,
+        0.7911694645881653,
+        -0.4514048099517822
+      ],
+      "up": [
+        -0.2087535262107849,
+        0.40023520588874817,
+        0.8923192620277405
+      ],
+      "lens": 49.32250213623047,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000051.png",
+      "bytes": 538277,
+      "png_sha256": "1010f217277e0365f021f8a8b259c5b9db39cc7502126e50c30977d1ec87c6cc"
+    },
+    {
+      "n": 52,
+      "source_F": 104,
+      "source_pts": 26624,
+      "time_base": "1/15360",
+      "blender_frame": 53,
+      "camera": "Falls back on kitchen floor",
+      "position": [
+        5.460168361663818,
+        -6.055781841278076,
+        3.9000000953674316
+      ],
+      "forward": [
+        -0.41826364398002625,
+        0.8117797374725342,
+        -0.4075160324573517
+      ],
+      "up": [
+        -0.18665087223052979,
+        0.3622578978538513,
+        0.9131981134414673
+      ],
+      "lens": 50.23466873168945,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000052.png",
+      "bytes": 539120,
+      "png_sha256": "23101257af5b54a427440762d43033af16a359cd8eb9617aff9070846fc5fda7"
+    },
+    {
+      "n": 53,
+      "source_F": 106,
+      "source_pts": 27136,
+      "time_base": "1/15360",
+      "blender_frame": 54,
+      "camera": "The toothbrush",
+      "position": [
+        -4.8000006675720215,
+        21.200000762939453,
+        4.099999904632568
+      ],
+      "forward": [
+        0.7874823212623596,
+        0.5840491652488708,
+        -0.1968706250190735
+      ],
+      "up": [
+        0.15812677145004272,
+        0.11727732419967651,
+        0.9804294109344482
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000053.png",
+      "bytes": 443289,
+      "png_sha256": "c628819e5f4cc582b1859b74b9d56b1a5dfbad6f27c31b6598923b602b73c67a"
+    },
+    {
+      "n": 54,
+      "source_F": 108,
+      "source_pts": 27648,
+      "time_base": "1/15360",
+      "blender_frame": 55,
+      "camera": "The toothbrush",
+      "position": [
+        -4.8000006675720215,
+        21.200000762939453,
+        4.105999946594238
+      ],
+      "forward": [
+        0.7873604893684387,
+        0.5839587450027466,
+        -0.1976255476474762
+      ],
+      "up": [
+        0.15873317420482635,
+        0.11772695928812027,
+        0.9802776575088501
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000054.png",
+      "bytes": 443103,
+      "png_sha256": "768a59339ae9d4b079d83effe300871cd15b9ffea97af3151970bd40729dbe41"
+    },
+    {
+      "n": 55,
+      "source_F": 110,
+      "source_pts": 28160,
+      "time_base": "1/15360",
+      "blender_frame": 56,
+      "camera": "The toothbrush",
+      "position": [
+        -4.8000006675720215,
+        21.200000762939453,
+        4.111999988555908
+      ],
+      "forward": [
+        0.7872378826141357,
+        0.5838679671287537,
+        -0.19838076829910278
+      ],
+      "up": [
+        0.15933974087238312,
+        0.1181768923997879,
+        0.9801250696182251
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000055.png",
+      "bytes": 443331,
+      "png_sha256": "58ea46e620bcfa654db6ba89aed23798cbd3a1b6d8504ba261da4f0cf460d318"
+    },
+    {
+      "n": 56,
+      "source_F": 112,
+      "source_pts": 28672,
+      "time_base": "1/15360",
+      "blender_frame": 57,
+      "camera": "The toothbrush",
+      "position": [
+        -4.8000006675720215,
+        21.200000762939453,
+        4.118000030517578
+      ],
+      "forward": [
+        0.7871146202087402,
+        0.5837766528129578,
+        -0.19913572072982788
+      ],
+      "up": [
+        0.15994605422019958,
+        0.11862669885158539,
+        0.9799717664718628
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000056.png",
+      "bytes": 443492,
+      "png_sha256": "a2fcff8cfd99ab0ac639d28f3b1042bc998da30153b742157c9dd09146d451a7"
+    },
+    {
+      "n": 57,
+      "source_F": 114,
+      "source_pts": 29184,
+      "time_base": "1/15360",
+      "blender_frame": 58,
+      "camera": "The toothbrush",
+      "position": [
+        -4.8000006675720215,
+        21.200000762939453,
+        4.124000072479248
+      ],
+      "forward": [
+        0.7869914770126343,
+        0.5836851596832275,
+        -0.19989025592803955
+      ],
+      "up": [
+        0.16055217385292053,
+        0.11907608062028885,
+        0.9798183441162109
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000057.png",
+      "bytes": 443243,
+      "png_sha256": "f6407a2d2e6a94b33f19d53713695f338ce14086c121bfab4c23281f5b189e07"
+    },
+    {
+      "n": 58,
+      "source_F": 116,
+      "source_pts": 29696,
+      "time_base": "1/15360",
+      "blender_frame": 59,
+      "camera": "The toothbrush",
+      "position": [
+        -4.8000006675720215,
+        21.200000762939453,
+        4.130000114440918
+      ],
+      "forward": [
+        0.7868673801422119,
+        0.5835932493209839,
+        -0.20064514875411987
+      ],
+      "up": [
+        0.1611584722995758,
+        0.11952583491802216,
+        0.9796639680862427
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000058.png",
+      "bytes": 443419,
+      "png_sha256": "ec149d85fb170db5d05714ed0d940fd364cf6bf18deeb7554353aa06741f0690"
+    },
+    {
+      "n": 59,
+      "source_F": 118,
+      "source_pts": 30208,
+      "time_base": "1/15360",
+      "blender_frame": 60,
+      "camera": "The toothbrush",
+      "position": [
+        -4.8000006675720215,
+        21.200000762939453,
+        4.136000156402588
+      ],
+      "forward": [
+        0.7867431640625,
+        0.5835011005401611,
+        -0.20139950513839722
+      ],
+      "up": [
+        0.1617644727230072,
+        0.11997514963150024,
+        0.9795092344284058
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000059.png",
+      "bytes": 443619,
+      "png_sha256": "f58992f97936467f467308c0029e66fe2efbecee5d87cce770a4f83d5b67654e"
+    },
+    {
+      "n": 60,
+      "source_F": 120,
+      "source_pts": 30720,
+      "time_base": "1/15360",
+      "blender_frame": 61,
+      "camera": "The toothbrush",
+      "position": [
+        -4.8000006675720215,
+        21.200000762939453,
+        4.142000198364258
+      ],
+      "forward": [
+        0.7866182327270508,
+        0.5834084749221802,
+        -0.20215395092964172
+      ],
+      "up": [
+        0.16237038373947144,
+        0.1204245388507843,
+        0.9793537855148315
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000060.png",
+      "bytes": 443924,
+      "png_sha256": "5e3153f4cdb1c1ed67144dd305ccef4987742ee51a6995bb7de65d4d8b9ea651"
+    },
+    {
+      "n": 61,
+      "source_F": 122,
+      "source_pts": 31232,
+      "time_base": "1/15360",
+      "blender_frame": 62,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.1479997634887695
+      ],
+      "forward": [
+        0.7864928245544434,
+        0.5833155512809753,
+        -0.20290830731391907
+      ],
+      "up": [
+        0.16297630965709686,
+        0.12087396532297134,
+        0.97919762134552
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000061.png",
+      "bytes": 443793,
+      "png_sha256": "9c5e7b6b83c74783ef7d3370dedc200e424dd0c54a9a6177c983e06b133f2334"
+    },
+    {
+      "n": 62,
+      "source_F": 124,
+      "source_pts": 31744,
+      "time_base": "1/15360",
+      "blender_frame": 63,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.1539998054504395
+      ],
+      "forward": [
+        0.7863671779632568,
+        0.5832222104072571,
+        -0.2036624252796173
+      ],
+      "up": [
+        0.1635819524526596,
+        0.12132313847541809,
+        0.9790410995483398
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000062.png",
+      "bytes": 443695,
+      "png_sha256": "24d2e96f4ed004c700e7f0fad4e2c612060104bf63b23d675aefe22f3d5802ea"
+    },
+    {
+      "n": 63,
+      "source_F": 126,
+      "source_pts": 32256,
+      "time_base": "1/15360",
+      "blender_frame": 64,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.159999847412109
+      ],
+      "forward": [
+        0.7862409949302673,
+        0.5831287503242493,
+        -0.20441633462905884
+      ],
+      "up": [
+        0.16418759524822235,
+        0.12177225947380066,
+        0.9788841009140015
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000063.png",
+      "bytes": 443714,
+      "png_sha256": "d63e22f344b15cb6900360c6bb63a6d3e573aafe821ee4dde3add8979a31cc31"
+    },
+    {
+      "n": 64,
+      "source_F": 128,
+      "source_pts": 32768,
+      "time_base": "1/15360",
+      "blender_frame": 65,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.165999889373779
+      ],
+      "forward": [
+        0.7861142158508301,
+        0.583034873008728,
+        -0.20517036318778992
+      ],
+      "up": [
+        0.16479316353797913,
+        0.12222151458263397,
+        0.978726327419281
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000064.png",
+      "bytes": 444136,
+      "png_sha256": "d7d4c64fbafdec1a389ea59d6c8e45a8b0b354e240637d5e73ff554ca34bc9d4"
+    },
+    {
+      "n": 65,
+      "source_F": 130,
+      "source_pts": 33280,
+      "time_base": "1/15360",
+      "blender_frame": 66,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.171999931335449
+      ],
+      "forward": [
+        0.7859870791435242,
+        0.5829404592514038,
+        -0.2059241533279419
+      ],
+      "up": [
+        0.16539862751960754,
+        0.12267053127288818,
+        0.9785679578781128
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000065.png",
+      "bytes": 443999,
+      "png_sha256": "968c38f4aa9e3e77c22143956c06daafe3b2ea62ee86a1c12fc63003c24b0f63"
+    },
+    {
+      "n": 66,
+      "source_F": 132,
+      "source_pts": 33792,
+      "time_base": "1/15360",
+      "blender_frame": 67,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.177999973297119
+      ],
+      "forward": [
+        0.7858594655990601,
+        0.5828458070755005,
+        -0.2066778540611267
+      ],
+      "up": [
+        0.1660039871931076,
+        0.12311947345733643,
+        0.9784090518951416
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000066.png",
+      "bytes": 444135,
+      "png_sha256": "2c79900f05431650d7639046366dd3afb5b7993625d704f42b5550114097da36"
+    },
+    {
+      "n": 67,
+      "source_F": 134,
+      "source_pts": 34304,
+      "time_base": "1/15360",
+      "blender_frame": 68,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.184000015258789
+      ],
+      "forward": [
+        0.7857312560081482,
+        0.5827507972717285,
+        -0.20743149518966675
+      ],
+      "up": [
+        0.1666092723608017,
+        0.12356837093830109,
+        0.9782495498657227
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000067.png",
+      "bytes": 443693,
+      "png_sha256": "856fdcc437f9aa6bd960fcf83cef7ff2125cb60fd90c7a31d8cb12442da01c09"
+    },
+    {
+      "n": 68,
+      "source_F": 136,
+      "source_pts": 34816,
+      "time_base": "1/15360",
+      "blender_frame": 69,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.190000057220459
+      ],
+      "forward": [
+        0.7856028079986572,
+        0.5826554894447327,
+        -0.20818480849266052
+      ],
+      "up": [
+        0.16721442341804504,
+        0.12401709705591202,
+        0.9780895709991455
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000068.png",
+      "bytes": 443929,
+      "png_sha256": "cdac7b420f23119f38c7b8e7e9fd8adbfd1f3ff15cab4f6dbbbe87b056234f50"
+    },
+    {
+      "n": 69,
+      "source_F": 138,
+      "source_pts": 35328,
+      "time_base": "1/15360",
+      "blender_frame": 70,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.196000099182129
+      ],
+      "forward": [
+        0.785474419593811,
+        0.5825601816177368,
+        -0.208934485912323
+      ],
+      "up": [
+        0.16781650483608246,
+        0.12446373701095581,
+        0.9779296517372131
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000069.png",
+      "bytes": 443951,
+      "png_sha256": "1eef6c9bb9c60eb01bc463417f2368805982169a796688a4f9e58726e3fd68f7"
+    },
+    {
+      "n": 70,
+      "source_F": 140,
+      "source_pts": 35840,
+      "time_base": "1/15360",
+      "blender_frame": 71,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.202000141143799
+      ],
+      "forward": [
+        0.7853456735610962,
+        0.5824646949768066,
+        -0.20968392491340637
+      ],
+      "up": [
+        0.16841842234134674,
+        0.12491016089916229,
+        0.9777693748474121
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000070.png",
+      "bytes": 444189,
+      "png_sha256": "9ffc66cf64719be93e7d8d2a110b20b3859b45c44be8058cb053f762106e7e92"
+    },
+    {
+      "n": 71,
+      "source_F": 142,
+      "source_pts": 36352,
+      "time_base": "1/15360",
+      "blender_frame": 72,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.208000183105469
+      ],
+      "forward": [
+        0.7852161526679993,
+        0.5823687314987183,
+        -0.21043342351913452
+      ],
+      "up": [
+        0.16902050375938416,
+        0.12535670399665833,
+        0.9776082038879395
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000071.png",
+      "bytes": 444204,
+      "png_sha256": "54a9298d1fe3cb615583be4aae47f9694ef2ee6e9cb75d16d8f8be868ee7e2eb"
+    },
+    {
+      "n": 72,
+      "source_F": 144,
+      "source_pts": 36864,
+      "time_base": "1/15360",
+      "blender_frame": 73,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.214000225067139
+      ],
+      "forward": [
+        0.7850865125656128,
+        0.5822725892066956,
+        -0.21118250489234924
+      ],
+      "up": [
+        0.16962213814258575,
+        0.1258029043674469,
+        0.9774467349052429
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000072.png",
+      "bytes": 443982,
+      "png_sha256": "82b533a0bbcec28b3d4006652eb1f53bb96675c4eaab3be2f080c40c643b675a"
+    },
+    {
+      "n": 73,
+      "source_F": 146,
+      "source_pts": 37376,
+      "time_base": "1/15360",
+      "blender_frame": 74,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.220000267028809
+      ],
+      "forward": [
+        0.7849562764167786,
+        0.5821759700775146,
+        -0.21193161606788635
+      ],
+      "up": [
+        0.17022380232810974,
+        0.12624920904636383,
+        0.9772845506668091
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000073.png",
+      "bytes": 443437,
+      "png_sha256": "a8bf5b638bf04def4536dc7f096fc4e0dc6c926030daef2a14d81b14a47fc846"
+    },
+    {
+      "n": 74,
+      "source_F": 148,
+      "source_pts": 37888,
+      "time_base": "1/15360",
+      "blender_frame": 75,
+      "camera": "The toothbrush",
+      "position": [
+        -4.800000190734863,
+        21.200000762939453,
+        4.2260003089904785
+      ],
+      "forward": [
+        0.7848256826400757,
+        0.5820789337158203,
+        -0.21268057823181152
+      ],
+      "up": [
+        0.17082542181015015,
+        0.12669533491134644,
+        0.9771219491958618
+      ],
+      "lens": 40.0,
+      "visible_roles": [
+        "DAD | R6"
+      ],
+      "actual_visible_Misc": {
+        "DAD | R6": null
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000074.png",
+      "bytes": 443982,
+      "png_sha256": "81061cb7e7b936f0e8764a02f198a7f0210cc02e2ef3d5410a7c9dce221c62b6"
+    },
+    {
+      "n": 148,
+      "source_F": 296,
+      "source_pts": 75776,
+      "time_base": "1/15360",
+      "blender_frame": 149,
+      "camera": "Jax / empty fridge",
+      "position": [
+        -2.0,
+        -6.5,
+        3.5
+      ],
+      "forward": [
+        0.7060232758522034,
+        0.7000902891159058,
+        -0.10679319500923157
+      ],
+      "up": [
+        0.07583215832710266,
+        0.07519495487213135,
+        0.9942812323570251
+      ],
+      "lens": 43.0,
+      "visible_roles": [
+        "Brother",
+        "Redhead"
+      ],
+      "actual_visible_Misc": {
+        "Brother": 88,
+        "Redhead": 135
+      },
+      "actual_dad_sculpt_face": [],
+      "caption_meshes": [],
+      "heart_meshes": [],
+      "render_resolution": [
+        540,
+        960
+      ],
+      "fps": "30/1",
+      "before_pre_post_after_same": true,
+      "lifecycle": [
+        "render_pre",
+        "render_post"
+      ],
+      "file": "preview_00000148.png",
+      "bytes": 550564,
+      "png_sha256": "4ec336350692d34cc0c2f94f6981d44dd798f0b5885a66c7165eaccab92410c9"
+    }
+  ]
+}
