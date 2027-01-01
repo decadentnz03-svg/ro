@@ -1,0 +1,1212 @@
+{
+  "schema": 1,
+  "scope": "Actual GHA review-only isolated actor focus and original scene position renders. No V1.1 stock chunk or appearance/scene approval.",
+  "repository": "decadentnz03-svg/ro",
+  "branch": "refs/heads/jax-family/de-ch-20270101/ep02-hair-red",
+  "commit": "41a27f5181d16b5dac72fd4804da0ee5e8c21e76",
+  "run_id": 53138300071,
+  "run_attempt": 1,
+  "job_key": "character-review-only",
+  "runner_name": "GitHub Actions 1000000748",
+  "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+  "plan_sha256": "3a42184177714037bf906748f8c5427e1382c550af89117849d78b858c7636d1",
+  "rows": [
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_red-blond-long_front",
+        "actor": "red.blond-long",
+        "yaw_deg": 0,
+        "role_intent": "red_long_blonde_source_back_side",
+        "output_ordinal": 95,
+        "source_ordinal": 190,
+        "source_pts": 48640,
+        "time_base": "1/15360",
+        "role": "red.blond-long",
+        "source_role_id": "source/red.blond-long",
+        "expected_misc_index": 47,
+        "expected_misc_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+        "view_angle": "front",
+        "angle_source_reference_ordinal": 190,
+        "angle_source_reference_output_ordinal": 95,
+        "angle_source_reference_pts": 48640,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "SOURCE FRONT NOT VISIBLE; source actual partial side/back only.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 96,
+      "source_native_pose_sha256": "edce514714c77cf843d4f8500605d9bdbf2f5bf957ded070e0daa36a38078ae9",
+      "native_original_scene_camera": "CAM04_rule-example",
+      "real_render_sha256": "39845a4d1b4bbe01b936a17724f5183f2c5402e4b07e676ba0bf98c2ea81c259",
+      "bytes": 484879,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_red-blond-long_front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_front",
+        "camera_object": "JFCH real focus camera EP02_C08H2_red-blond-long_front",
+        "camera_world": [
+          -25.361343383789062,
+          22.5501708984375,
+          3.022913932800293
+        ],
+        "target_world": [
+          -30.220165252685547,
+          18.380598068237305,
+          2.3991379737854004
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05507322181390417,
+          0.16782539147567743,
+          0.9449266616062778,
+          0.850286231496578
+        ],
+        "actor_world_bbox": [
+          [
+            -31.747682571411133,
+            16.72171401977539,
+            1.1920928955078125e-07
+          ],
+          [
+            -28.69264793395996,
+            20.03948211669922,
+            4.798275947570801
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 38,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 red.blond-long root",
+          "owned_stage_carrier": "Episode carrier red.blond-long",
+          "owned_semantic_leaf_slot": "slot.red.blond-long",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "dc2127b5a64eaf46e8012f1c0f5633b44b44315a4459e9d11670127185eaffe3",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_red-blo",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "edce514714c77cf843d4f8500605d9bdbf2f5bf957ded070e0daa36a38078ae9",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 red.blond-long Orange | Head",
+          "head_material": "red.blond-long authored skin",
+          "selected_misc_index": 47,
+          "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+          "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector red.blond-long_0029",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0029 red.blond-long",
+              "red.blond-long genuine Misc 29 alpha matte",
+              "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+            ],
+            [
+              "Exactly authorized original MISC0047 red.blond-long",
+              "red.blond-long genuine Misc 47 alpha matte",
+              "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 red.blond-long Orange | Head",
+            "head_material": "red.blond-long authored skin",
+            "selected_misc_index": 47,
+            "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+            "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.blond-long_0029",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.blond-long",
+                "red.blond-long genuine Misc 29 alpha matte",
+                "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.blond-long",
+                "red.blond-long genuine Misc 47 alpha matte",
+                "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+              ]
+            ]
+          },
+          "actual_native_frame1": 96,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_front",
+          "camera": "JFCH real focus camera EP02_C08H2_red-blond-long_front",
+          "object_count": 42,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 red.blond-long Orange | Head",
+            "head_material": "red.blond-long authored skin",
+            "selected_misc_index": 47,
+            "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+            "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.blond-long_0029",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.blond-long",
+                "red.blond-long genuine Misc 29 alpha matte",
+                "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.blond-long",
+                "red.blond-long genuine Misc 47 alpha matte",
+                "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+              ]
+            ]
+          },
+          "actual_native_frame1": 96,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_front",
+          "camera": "JFCH real focus camera EP02_C08H2_red-blond-long_front",
+          "object_count": 42,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_red-blond-long_back",
+        "actor": "red.blond-long",
+        "yaw_deg": 180,
+        "role_intent": "red_long_blonde_source_back_side",
+        "output_ordinal": 95,
+        "source_ordinal": 190,
+        "source_pts": 48640,
+        "time_base": "1/15360",
+        "role": "red.blond-long",
+        "source_role_id": "source/red.blond-long",
+        "expected_misc_index": 47,
+        "expected_misc_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+        "view_angle": "back",
+        "angle_source_reference_ordinal": 190,
+        "angle_source_reference_output_ordinal": 95,
+        "angle_source_reference_pts": 48640,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "Source partial side/rear hair broad blond fall, left edge cropped.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 96,
+      "source_native_pose_sha256": "edce514714c77cf843d4f8500605d9bdbf2f5bf957ded070e0daa36a38078ae9",
+      "native_original_scene_camera": "CAM04_rule-example",
+      "real_render_sha256": "9dc62e4959000477936ab8ab4e45052dc690459af446dfc083ef558389262748",
+      "bytes": 480960,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_red-blond-long_back.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_back",
+        "camera_object": "JFCH real focus camera EP02_C08H2_red-blond-long_back",
+        "camera_world": [
+          -35.19883728027344,
+          14.108176231384277,
+          3.022913932800293
+        ],
+        "target_world": [
+          -30.220165252685547,
+          18.380598068237305,
+          2.3991379737854004
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05507526624374903,
+          0.17017202966006545,
+          0.9449247086245598,
+          0.8382305661999467
+        ],
+        "actor_world_bbox": [
+          [
+            -31.747682571411133,
+            16.72171401977539,
+            1.1920928955078125e-07
+          ],
+          [
+            -28.69264793395996,
+            20.03948211669922,
+            4.798275947570801
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 38,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 red.blond-long root",
+          "owned_stage_carrier": "Episode carrier red.blond-long",
+          "owned_semantic_leaf_slot": "slot.red.blond-long",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "dc2127b5a64eaf46e8012f1c0f5633b44b44315a4459e9d11670127185eaffe3",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_red-blo",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "edce514714c77cf843d4f8500605d9bdbf2f5bf957ded070e0daa36a38078ae9",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 red.blond-long Orange | Head",
+          "head_material": "red.blond-long authored skin",
+          "selected_misc_index": 47,
+          "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+          "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector red.blond-long_0029",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0029 red.blond-long",
+              "red.blond-long genuine Misc 29 alpha matte",
+              "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+            ],
+            [
+              "Exactly authorized original MISC0047 red.blond-long",
+              "red.blond-long genuine Misc 47 alpha matte",
+              "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 red.blond-long Orange | Head",
+            "head_material": "red.blond-long authored skin",
+            "selected_misc_index": 47,
+            "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+            "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.blond-long_0029",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.blond-long",
+                "red.blond-long genuine Misc 29 alpha matte",
+                "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.blond-long",
+                "red.blond-long genuine Misc 47 alpha matte",
+                "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+              ]
+            ]
+          },
+          "actual_native_frame1": 96,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_back",
+          "camera": "JFCH real focus camera EP02_C08H2_red-blond-long_back",
+          "object_count": 42,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 red.blond-long Orange | Head",
+            "head_material": "red.blond-long authored skin",
+            "selected_misc_index": 47,
+            "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+            "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.blond-long_0029",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.blond-long",
+                "red.blond-long genuine Misc 29 alpha matte",
+                "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.blond-long",
+                "red.blond-long genuine Misc 47 alpha matte",
+                "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+              ]
+            ]
+          },
+          "actual_native_frame1": 96,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_back",
+          "camera": "JFCH real focus camera EP02_C08H2_red-blond-long_back",
+          "object_count": 42,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_red-blond-long_side",
+        "actor": "red.blond-long",
+        "yaw_deg": -90,
+        "role_intent": "red_long_blonde_source_back_side",
+        "output_ordinal": 95,
+        "source_ordinal": 190,
+        "source_pts": 48640,
+        "time_base": "1/15360",
+        "role": "red.blond-long",
+        "source_role_id": "source/red.blond-long",
+        "expected_misc_index": 47,
+        "expected_misc_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+        "view_angle": "side",
+        "angle_source_reference_ordinal": 190,
+        "angle_source_reference_output_ordinal": 95,
+        "angle_source_reference_pts": 48640,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "Source actual partial side/back, left edge cropped.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 96,
+      "source_native_pose_sha256": "edce514714c77cf843d4f8500605d9bdbf2f5bf957ded070e0daa36a38078ae9",
+      "native_original_scene_camera": "CAM04_rule-example",
+      "real_render_sha256": "c588dfd1ed03b63fa675373ee71481f7bb5e5ac04a514133416a0b6fa13dd61f",
+      "bytes": 478940,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_red-blond-long_side.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_side",
+        "camera_object": "JFCH real focus camera EP02_C08H2_red-blond-long_side",
+        "camera_world": [
+          -26.737712860107422,
+          14.322480201721191,
+          3.022913932800293
+        ],
+        "target_world": [
+          -30.220165252685547,
+          18.380598068237305,
+          2.3991379737854004
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.1877412987297729,
+          0.05508935555862898,
+          0.713083115693102,
+          0.9310881906733377
+        ],
+        "actor_world_bbox": [
+          [
+            -31.747682571411133,
+            16.72171401977539,
+            1.1920928955078125e-07
+          ],
+          [
+            -28.69264793395996,
+            20.03948211669922,
+            4.798275947570801
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": -90,
+        "actual_same_linked_owner_objects": 38,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 red.blond-long root",
+          "owned_stage_carrier": "Episode carrier red.blond-long",
+          "owned_semantic_leaf_slot": "slot.red.blond-long",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "dc2127b5a64eaf46e8012f1c0f5633b44b44315a4459e9d11670127185eaffe3",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_red-blo",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "edce514714c77cf843d4f8500605d9bdbf2f5bf957ded070e0daa36a38078ae9",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 red.blond-long Orange | Head",
+          "head_material": "red.blond-long authored skin",
+          "selected_misc_index": 47,
+          "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+          "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector red.blond-long_0029",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0029 red.blond-long",
+              "red.blond-long genuine Misc 29 alpha matte",
+              "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+            ],
+            [
+              "Exactly authorized original MISC0047 red.blond-long",
+              "red.blond-long genuine Misc 47 alpha matte",
+              "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 red.blond-long Orange | Head",
+            "head_material": "red.blond-long authored skin",
+            "selected_misc_index": 47,
+            "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+            "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.blond-long_0029",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.blond-long",
+                "red.blond-long genuine Misc 29 alpha matte",
+                "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.blond-long",
+                "red.blond-long genuine Misc 47 alpha matte",
+                "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+              ]
+            ]
+          },
+          "actual_native_frame1": 96,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_side",
+          "camera": "JFCH real focus camera EP02_C08H2_red-blond-long_side",
+          "object_count": 42,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 red.blond-long Orange | Head",
+            "head_material": "red.blond-long authored skin",
+            "selected_misc_index": 47,
+            "selected_packed_sha256": "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6",
+            "selected_image": "red.blond-long genuine Misc 47 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.blond-long_0029",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.blond-long",
+                "red.blond-long genuine Misc 29 alpha matte",
+                "74bb01a317eb37190d045489772df18444cbc70454898b676258fbf994935c5b"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.blond-long",
+                "red.blond-long genuine Misc 47 alpha matte",
+                "7bed8d32f5e761ff583aaeb3259462caf94df3b233ab527d034be59fefe9bbc6"
+              ]
+            ]
+          },
+          "actual_native_frame1": 96,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-blond-long_side",
+          "camera": "JFCH real focus camera EP02_C08H2_red-blond-long_side",
+          "object_count": 42,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_red-rust-hair_front",
+        "actor": "red.rust-hair",
+        "yaw_deg": 0,
+        "role_intent": "red_rust_fear_reaction",
+        "output_ordinal": 105,
+        "source_ordinal": 210,
+        "source_pts": 53760,
+        "time_base": "1/15360",
+        "role": "red.rust-hair",
+        "source_role_id": "source/red.rust-hair",
+        "expected_misc_index": 29,
+        "expected_misc_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+        "view_angle": "front",
+        "angle_source_reference_ordinal": 210,
+        "angle_source_reference_output_ordinal": 105,
+        "angle_source_reference_pts": 53760,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "Source front 3Q fear reaction, lower body partially occluded.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 106,
+      "source_native_pose_sha256": "b4edcb9846ba3472a1a6ce83467631fd7b5d271b69cd64e0caf274a18e3713d5",
+      "native_original_scene_camera": "CAM04_rule-example",
+      "real_render_sha256": "c479246cbfd155d617923235fcc50ea2c4801e72b4b4cab549e2f41571059453",
+      "bytes": 472391,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_red-rust-hair_front.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_front",
+        "camera_object": "JFCH real focus camera EP02_C08H2_red-rust-hair_front",
+        "camera_world": [
+          -21.60110855102539,
+          19.672611236572266,
+          3.2218079566955566
+        ],
+        "target_world": [
+          -28.461313247680664,
+          21.876148223876953,
+          2.556990385055542
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.05628139777685631,
+          0.20739971362015214,
+          0.944928330888181,
+          0.8136637179044224
+        ],
+        "actor_world_bbox": [
+          [
+            -29.88498306274414,
+            19.871644973754883,
+            -1.1920928955078125e-07
+          ],
+          [
+            -27.037643432617188,
+            23.880653381347656,
+            5.113980770111084
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 0,
+        "actual_same_linked_owner_objects": 47,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 red.rust-hair root",
+          "owned_stage_carrier": "Episode carrier red.rust-hair",
+          "owned_semantic_leaf_slot": "slot.red.rust-hair",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "6fca9f0612b5883789c56e34fd686141b47a9f0ace9ecfe87413fe224af57f3f",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_red-rus",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "b4edcb9846ba3472a1a6ce83467631fd7b5d271b69cd64e0caf274a18e3713d5",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+          "head_material": "red.rust-hair authored skin",
+          "selected_misc_index": 29,
+          "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+          "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector red.rust-hair_0029",
+              1.0
+            ],
+            [
+              "Native source Misc selector red.rust-hair_0077",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0029 red.rust-hair",
+              "red.rust-hair genuine Misc 29 alpha matte",
+              "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+            ],
+            [
+              "Exactly authorized original MISC0047 red.rust-hair",
+              "red.rust-hair genuine Misc 47 alpha matte",
+              "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+            ],
+            [
+              "Exactly authorized original MISC0077 red.rust-hair",
+              "red.rust-hair genuine Misc 77 alpha matte",
+              "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+            "head_material": "red.rust-hair authored skin",
+            "selected_misc_index": 29,
+            "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+            "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.rust-hair_0029",
+                1.0
+              ],
+              [
+                "Native source Misc selector red.rust-hair_0077",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.rust-hair",
+                "red.rust-hair genuine Misc 29 alpha matte",
+                "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.rust-hair",
+                "red.rust-hair genuine Misc 47 alpha matte",
+                "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+              ],
+              [
+                "Exactly authorized original MISC0077 red.rust-hair",
+                "red.rust-hair genuine Misc 77 alpha matte",
+                "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+              ]
+            ]
+          },
+          "actual_native_frame1": 106,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_front",
+          "camera": "JFCH real focus camera EP02_C08H2_red-rust-hair_front",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+            "head_material": "red.rust-hair authored skin",
+            "selected_misc_index": 29,
+            "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+            "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.rust-hair_0029",
+                1.0
+              ],
+              [
+                "Native source Misc selector red.rust-hair_0077",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.rust-hair",
+                "red.rust-hair genuine Misc 29 alpha matte",
+                "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.rust-hair",
+                "red.rust-hair genuine Misc 47 alpha matte",
+                "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+              ],
+              [
+                "Exactly authorized original MISC0077 red.rust-hair",
+                "red.rust-hair genuine Misc 77 alpha matte",
+                "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+              ]
+            ]
+          },
+          "actual_native_frame1": 106,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_front",
+          "camera": "JFCH real focus camera EP02_C08H2_red-rust-hair_front",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_red-rust-hair_back",
+        "actor": "red.rust-hair",
+        "yaw_deg": 180,
+        "role_intent": "red_rust_fear_reaction",
+        "output_ordinal": 105,
+        "source_ordinal": 210,
+        "source_pts": 53760,
+        "time_base": "1/15360",
+        "role": "red.rust-hair",
+        "source_role_id": "source/red.rust-hair",
+        "expected_misc_index": 29,
+        "expected_misc_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+        "view_angle": "back",
+        "angle_source_reference_ordinal": 210,
+        "angle_source_reference_output_ordinal": 105,
+        "angle_source_reference_pts": 53760,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "SOURCE REAR NOT VISIBLE; source 3Q/profile only.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 106,
+      "source_native_pose_sha256": "b4edcb9846ba3472a1a6ce83467631fd7b5d271b69cd64e0caf274a18e3713d5",
+      "native_original_scene_camera": "CAM04_rule-example",
+      "real_render_sha256": "0b7ac1296900c7fdb6c0ae428e4483d2f4a46f7974168c2c36237f2480d562b5",
+      "bytes": 485059,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_red-rust-hair_back.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_back",
+        "camera_object": "JFCH real focus camera EP02_C08H2_red-rust-hair_back",
+        "camera_world": [
+          -35.3143424987793,
+          24.077381134033203,
+          3.2218079566955566
+        ],
+        "target_world": [
+          -28.461313247680664,
+          21.876148223876953,
+          2.556990385055542
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.055071549678749276,
+          0.1556299376085034,
+          0.9437212433561385,
+          0.8482956078124235
+        ],
+        "actor_world_bbox": [
+          [
+            -29.88498306274414,
+            19.871644973754883,
+            -1.1920928955078125e-07
+          ],
+          [
+            -27.037643432617188,
+            23.880653381347656,
+            5.113980770111084
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 180,
+        "actual_same_linked_owner_objects": 47,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 red.rust-hair root",
+          "owned_stage_carrier": "Episode carrier red.rust-hair",
+          "owned_semantic_leaf_slot": "slot.red.rust-hair",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "6fca9f0612b5883789c56e34fd686141b47a9f0ace9ecfe87413fe224af57f3f",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_red-rus",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "b4edcb9846ba3472a1a6ce83467631fd7b5d271b69cd64e0caf274a18e3713d5",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+          "head_material": "red.rust-hair authored skin",
+          "selected_misc_index": 29,
+          "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+          "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector red.rust-hair_0029",
+              1.0
+            ],
+            [
+              "Native source Misc selector red.rust-hair_0077",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0029 red.rust-hair",
+              "red.rust-hair genuine Misc 29 alpha matte",
+              "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+            ],
+            [
+              "Exactly authorized original MISC0047 red.rust-hair",
+              "red.rust-hair genuine Misc 47 alpha matte",
+              "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+            ],
+            [
+              "Exactly authorized original MISC0077 red.rust-hair",
+              "red.rust-hair genuine Misc 77 alpha matte",
+              "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+            "head_material": "red.rust-hair authored skin",
+            "selected_misc_index": 29,
+            "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+            "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.rust-hair_0029",
+                1.0
+              ],
+              [
+                "Native source Misc selector red.rust-hair_0077",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.rust-hair",
+                "red.rust-hair genuine Misc 29 alpha matte",
+                "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.rust-hair",
+                "red.rust-hair genuine Misc 47 alpha matte",
+                "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+              ],
+              [
+                "Exactly authorized original MISC0077 red.rust-hair",
+                "red.rust-hair genuine Misc 77 alpha matte",
+                "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+              ]
+            ]
+          },
+          "actual_native_frame1": 106,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_back",
+          "camera": "JFCH real focus camera EP02_C08H2_red-rust-hair_back",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+            "head_material": "red.rust-hair authored skin",
+            "selected_misc_index": 29,
+            "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+            "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.rust-hair_0029",
+                1.0
+              ],
+              [
+                "Native source Misc selector red.rust-hair_0077",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.rust-hair",
+                "red.rust-hair genuine Misc 29 alpha matte",
+                "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.rust-hair",
+                "red.rust-hair genuine Misc 47 alpha matte",
+                "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+              ],
+              [
+                "Exactly authorized original MISC0077 red.rust-hair",
+                "red.rust-hair genuine Misc 77 alpha matte",
+                "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+              ]
+            ]
+          },
+          "actual_native_frame1": 106,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_back",
+          "camera": "JFCH real focus camera EP02_C08H2_red-rust-hair_back",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    },
+    {
+      "kind": "focused-role",
+      "row": {
+        "id": "EP02_C08H2_red-rust-hair_side",
+        "actor": "red.rust-hair",
+        "yaw_deg": 90,
+        "role_intent": "red_rust_fear_reaction",
+        "output_ordinal": 105,
+        "source_ordinal": 210,
+        "source_pts": 53760,
+        "time_base": "1/15360",
+        "role": "red.rust-hair",
+        "source_role_id": "source/red.rust-hair",
+        "expected_misc_index": 29,
+        "expected_misc_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+        "view_angle": "side",
+        "angle_source_reference_ordinal": 210,
+        "angle_source_reference_output_ordinal": 105,
+        "angle_source_reference_pts": 53760,
+        "angle_source_reference_time_base": "1/15360",
+        "angle_source_reference_visibility": "Source 3Q/profile, source fear beat.",
+        "source_angle_pose_notice": "REFERENCE ANGLE ONLY; actual native pose unchanged from earlier admitted original pose, not source reverse pose."
+      },
+      "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
+      "native_sha256": "358aa0ee5d3e4446f9be5d581470e18ef9b3d45f02ad28f31ff0035fe4daa28a",
+      "source_actual_native_frame1": 106,
+      "source_native_pose_sha256": "b4edcb9846ba3472a1a6ce83467631fd7b5d271b69cd64e0caf274a18e3713d5",
+      "native_original_scene_camera": "CAM04_rule-example",
+      "real_render_sha256": "9c19c3674bb5ec4671347c2dd49dd6a6c309eaeaa69e508641f97f1c4c31a040",
+      "bytes": 478000,
+      "size": [
+        540,
+        960
+      ],
+      "file": "png/EP02_C08H2_red-rust-hair_side.png",
+      "camera_evidence": {
+        "focus_scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_side",
+        "camera_object": "JFCH real focus camera EP02_C08H2_red-rust-hair_side",
+        "camera_world": [
+          -26.72391700744629,
+          27.28512954711914,
+          3.2218079566955566
+        ],
+        "target_world": [
+          -28.461313247680664,
+          21.876148223876953,
+          2.556990385055542
+        ],
+        "lens": 55,
+        "actual_actor_ndc_bbox": [
+          0.13393124903052345,
+          0.05618755344987264,
+          0.8664446545317037,
+          0.9449052768750713
+        ],
+        "actor_world_bbox": [
+          [
+            -29.88498306274414,
+            19.871644973754883,
+            -1.1920928955078125e-07
+          ],
+          [
+            -27.037643432617188,
+            23.880653381347656,
+            5.113980770111084
+          ]
+        ],
+        "review_yaw_from_actual_actor_front_deg": 90,
+        "actual_same_linked_owner_objects": 47,
+        "actual_owner_structure": {
+          "anatomical_root": "Sky02 red.rust-hair root",
+          "owned_stage_carrier": "Episode carrier red.rust-hair",
+          "owned_semantic_leaf_slot": "slot.red.rust-hair",
+          "exact_scope": "JFCH02 sky01 only"
+        },
+        "effective_source_owner_visibility_equal": true,
+        "effective_source_owner_visibility_sha256": "6fca9f0612b5883789c56e34fd686141b47a9f0ace9ecfe87413fe224af57f3f",
+        "temporary_hidden_collection": "JFCH review preserve hidden owner collection EP02_C08H2_red-rus",
+        "foreign_source_actor_objects": 0,
+        "marker_count": 0,
+        "actual_focus_pose_sha256_equal_source": true,
+        "neutral_focus_only": "Exact source native actor pose and materials, independent neutral light, no parcel/environment/compositor effects; source scene/group images separately use actual native camera.",
+        "confirmed_actual_after_render_pose_sha256": "b4edcb9846ba3472a1a6ce83467631fd7b5d271b69cd64e0caf274a18e3713d5",
+        "actual_evaluated_source_focus_restored_Misc_face": {
+          "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+          "head_material": "red.rust-hair authored skin",
+          "selected_misc_index": 29,
+          "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+          "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+          "selectors": [
+            [
+              "Native source Misc selector red.rust-hair_0029",
+              1.0
+            ],
+            [
+              "Native source Misc selector red.rust-hair_0077",
+              0.0
+            ]
+          ],
+          "exact_available_images": [
+            [
+              "Exactly authorized original MISC0029 red.rust-hair",
+              "red.rust-hair genuine Misc 29 alpha matte",
+              "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+            ],
+            [
+              "Exactly authorized original MISC0047 red.rust-hair",
+              "red.rust-hair genuine Misc 47 alpha matte",
+              "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+            ],
+            [
+              "Exactly authorized original MISC0077 red.rust-hair",
+              "red.rust-hair genuine Misc 77 alpha matte",
+              "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+            ]
+          ]
+        },
+        "original_source_scene_unchanged_after_focus": true
+      },
+      "render_lifecycle_evidence": [
+        {
+          "phase": "render_pre",
+          "evaluated_face": {
+            "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+            "head_material": "red.rust-hair authored skin",
+            "selected_misc_index": 29,
+            "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+            "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.rust-hair_0029",
+                1.0
+              ],
+              [
+                "Native source Misc selector red.rust-hair_0077",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.rust-hair",
+                "red.rust-hair genuine Misc 29 alpha matte",
+                "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.rust-hair",
+                "red.rust-hair genuine Misc 47 alpha matte",
+                "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+              ],
+              [
+                "Exactly authorized original MISC0077 red.rust-hair",
+                "red.rust-hair genuine Misc 77 alpha matte",
+                "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+              ]
+            ]
+          },
+          "actual_native_frame1": 106,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_side",
+          "camera": "JFCH real focus camera EP02_C08H2_red-rust-hair_side",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        },
+        {
+          "phase": "render_post",
+          "evaluated_face": {
+            "head_object": "Sky02 red.rust-hair AuburnPlaid | Head",
+            "head_material": "red.rust-hair authored skin",
+            "selected_misc_index": 29,
+            "selected_packed_sha256": "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314",
+            "selected_image": "red.rust-hair genuine Misc 29 alpha matte",
+            "selectors": [
+              [
+                "Native source Misc selector red.rust-hair_0029",
+                1.0
+              ],
+              [
+                "Native source Misc selector red.rust-hair_0077",
+                0.0
+              ]
+            ],
+            "exact_available_images": [
+              [
+                "Exactly authorized original MISC0029 red.rust-hair",
+                "red.rust-hair genuine Misc 29 alpha matte",
+                "93592283dd9892edbbbeef5f58801f4cc3ccb222648b43f292a12b63d5d2e314"
+              ],
+              [
+                "Exactly authorized original MISC0047 red.rust-hair",
+                "red.rust-hair genuine Misc 47 alpha matte",
+                "f31481c7e0b03372c4728d0866271a078cd7d9a2bfcaf669ec0ddbde72a419b4"
+              ],
+              [
+                "Exactly authorized original MISC0077 red.rust-hair",
+                "red.rust-hair genuine Misc 77 alpha matte",
+                "878c27c45fc7ce21faa0d5e835efb2c914732975217f0fe7c9eacf8d0fbd2262"
+              ]
+            ]
+          },
+          "actual_native_frame1": 106,
+          "scene": "JFCH REVIEW ONLY EP02_C08H2_red-rust-hair_side",
+          "camera": "JFCH real focus camera EP02_C08H2_red-rust-hair_side",
+          "object_count": 51,
+          "camera_count": 1,
+          "marker_count": 0,
+          "same_expected_scene_camera_objects": true,
+          "selected_owner_objects_present": true
+        }
+      ],
+      "scope": "Actual GitHub character/placement review-only, not V1.1 stock chunk or character appearance approval."
+    }
+  ]
+}
