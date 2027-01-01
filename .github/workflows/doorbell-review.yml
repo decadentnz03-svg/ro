@@ -15,6 +15,7 @@ jobs:
     env:
       LIBGL_ALWAYS_SOFTWARE: '1'
       OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
       LP_NUM_THREADS: '2'
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
@@ -33,7 +34,7 @@ jobs:
       - name: Install Blender and the Jax Studio cast dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends blender libegl1 libegl-mesa0 libgl1-mesa-dri
+          sudo apt-get install -y --no-install-recommends blender python3-numpy libegl1 libegl-mesa0 libgl1-mesa-dri
           python3 -m venv .venv
           .venv/bin/pip install --disable-pip-version-check -q -r project/studio/renderer.txt
       - name: Fetch licensed 3D assets and HDRI
@@ -44,7 +45,8 @@ jobs:
           PYTHONPATH=../../doorbell:.:../studio:.. ../../.venv/bin/python ../../doorbell/export_cast.py "$RUNNER_TEMP/doorbell-cast"
       - name: Render the eleven portrait stills
         run: |
-          blender -b -t 4 --python-exit-code 1 --python doorbell/render.py --             "$RUNNER_TEMP/doorbell-assets" "$RUNNER_TEMP/doorbell-cast" "$GITHUB_WORKSPACE/doorbell-stills"
+          blender -b -t 4 --python-exit-code 1 --python doorbell/render.py -- \
+            "$RUNNER_TEMP/doorbell-assets" "$RUNNER_TEMP/doorbell-cast" "$GITHUB_WORKSPACE/doorbell-stills"
       - name: Validate the image set
         run: |
           .venv/bin/python - <<'PY'

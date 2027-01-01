@@ -133,8 +133,8 @@ def frame(f):
         parcel = None
         cast('j',1.25,-1.37,-36,ground=.74,mood='smirk',turn=-17,gesture=(9,73))
         improvised = ramp(f,982,1012)
-        cast('a',-4.6,7.0,-155,mood='wow',turn=27,gesture=(23,29),lean=6*(1-improvised))
-        cast('b',-6.6,7.85,-175,mood='panic',turn=29,gesture=(38,17),lean=-5*(1-improvised))
-        cam = view((10.8,7.1,22.0),(-2.7,3.32,6.8),40)
+        cast('a',-3.8,7.4,121,mood='wow',turn=10,gesture=(23,29),lean=6*(1-improvised))
+        cast('b',-6.55,6.42,132,mood='panic',turn=-12,gesture=(38,17),lean=-5*(1-improvised))
+        cam = view((8.0,6.0,-3.2),(-1.0,3.3,3.67),30)
     return {"camera": cam, "door": door, "button": button,
             "parcel": None if parcel is None else parcel.tolist(), "resident_arm": arm}
