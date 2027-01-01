@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "native_sha256": "3e3bcb3a45e8d8e575b6de386cb12e39ebfacabcdf7d947271a4424c5fc0077e",
+  "previous_r9_native_sha256": "aa2bb883eb162e444dd37716412693d23977722504dfa5e5f5997abd537cf4e0",
+  "current_full7_donor_snapshot_sha256": "df2cf3de7b2a44dc263d1d1db5f45df97b24c2754f3ed7461dc911e683b6ac88",
+  "actual_current_single_data_stock": {
+    "path": "R10-current-n100-local-stock.json",
+    "sha256": "a96a19380e9a9626ae7670eb0a0aba26e6ddc8e95534d5b7fbc92192b96284d5"
+  },
+  "actual_base_n100_reviewed": {
+    "path": "r10-actual-s01-base-self-review.json",
+    "sha256": "17a8b9d3a1d5da08bf218c2326f6808d667073602208bd8051439dbc97af9ee0"
+  },
+  "source_camera_exact_current": {
+    "path": "r9-current-source-camera-proof.json",
+    "sha256": "64d56545d9d53ee5d0894dcd9a4f74287389131a8c1fc3589e76267ac310c773"
+  },
+  "current_misc_and_clasp": {
+    "path": "r9-current-full-expression-and-clasp-data.json",
+    "sha256": "5d36dad5038e0d63df54f1d2cbeafb4686b62e2438b041923de0f54e618812f6"
+  },
+  "preplanned_expression_ledger": {
+    "path": "r10-expression-ledger.json",
+    "sha256": "f516626297056a6301445271db6ed75c640e62c45c6d9f35b345f49f6d3631e2"
+  },
+  "source_fx_clock": {
+    "path": "source-fx-clock-r10.json",
+    "sha256": "661d78ccbf1959d6255c526439da9726d28ec64f64c6ce2a2ed46477392bfe6c"
+  },
+  "native_fx_proof": {
+    "path": "r10-source-native-fx-proof.json",
+    "sha256": "274dcf1d20d52e8e5b3ceb2b4870f32ad202f4f3bf9875e618966b9747fbbd2e"
+  },
+  "source_scope": "Owner authorized proceed after R9 actual base, correct source lens-equivalent camera/pose. Current native actual source-derived captions and original 3D hearts final effects; no actor/donor/camera or other world geometry changes. Full current stock before scene video, no lock. No audio generated, no clean M&E available."
+}

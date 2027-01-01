@@ -7,39 +7,55 @@
   "titles": [],
   "on_screen_text": [
     "KUH",
-    "MAMA"
+    "MAMA",
+    "MEINE",
+    "KLEINE",
+    "SCHWESTER",
+    "LERNT",
+    "BUCHSTABIEREN",
+    "SIE",
+    "BUCHSTABIERT",
+    "JEDES WORT",
+    "FALSCH",
+    "ABER SIE",
+    "KLINGT",
+    "SO",
+    "SÜSS",
+    "NIEMAND",
+    "KANN",
+    "IHR"
   ],
   "cues": [
     {
       "ordinal_first": 0,
-      "ordinal_last": 41,
+      "ordinal_last": 42,
       "locale": "de-CH",
       "role": "lead narrator",
-      "text": "Meine kleine Schwester buchstabiert."
+      "text": "Meine kleine Schwester lernt buchstabieren."
     },
     {
-      "ordinal_first": 42,
-      "ordinal_last": 57,
+      "ordinal_first": 43,
+      "ordinal_last": 83,
       "locale": "de-CH",
       "role": "lead narrator",
-      "text": "Kuh!"
+      "text": "Sie buchstabiert jedes Wort falsch."
     },
     {
-      "ordinal_first": 58,
-      "ordinal_last": 81,
+      "ordinal_first": 84,
+      "ordinal_last": 117,
       "locale": "de-CH",
       "role": "lead narrator",
-      "text": "Mama!"
+      "text": "Aber sie klingt so süss."
     },
     {
-      "ordinal_first": 82,
+      "ordinal_first": 118,
       "ordinal_last": 139,
       "locale": "de-CH",
       "role": "lead narrator",
-      "text": "Alles falsch, aber zu süss für ein Nein."
+      "text": "Niemand kann ihr …"
     }
   ],
-  "status": "source-motivated narrated wrong labels Kuh/Mama instead of generic every-word-wrong line; letter cues align to actual wrong referent. Actual German speech timing/listening still pending.",
+  "status": "Actual source top kinetic captions reviewed across all140 and de-CH native caption text timed before production. Source wrong labels are physical alphabet blocks, not spoken separate source dialogue. German voice draft only, actual dub/clean M&E and listening unresolved. Phrase ends at source F278 before final words next scene, no premature reveal.",
   "deliberate_wrong_answers": [
     {
       "n": [
@@ -48,7 +64,7 @@
       ],
       "actual_referent": "dog / Hund",
       "visible_letters": "KUH",
-      "spoken": "Kuh!",
+      "spoken": "Narrator general incorrect spelling line; KUH visible wrong dog label.",
       "source_error": "COW label wrong; not corrected to HUND; animal remains dog."
     },
     {
@@ -58,12 +74,16 @@
       ],
       "actual_referent": "Dad / Papa",
       "visible_letters": "MAMA",
-      "spoken": "Mama!",
+      "spoken": "Narrator general incorrect spelling line; MAMA visible wrong Dad label.",
       "source_error": "MOM label wrong; not corrected to PAPA; father remains muscular father."
     }
   ],
   "owner_outfit_visual_override": {
     "scope": "Latest owner reference monochrome scarf and black star denim outfit has no lettering; prior garment words no longer visible, preserve actual de-CH spoken story and wrong prop labels unchanged.",
     "reference_sha256": "59262da95a6c564ff8eac13021b01055a1b8eff2264482123dedcd47cb5d36e9"
+  },
+  "kinetic_caption_source_clock": {
+    "path": "source-fx-clock-r10.json",
+    "sha256": "661d78ccbf1959d6255c526439da9726d28ec64f64c6ce2a2ed46477392bfe6c"
   }
 }

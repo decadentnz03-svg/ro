@@ -69,7 +69,7 @@
     "path": "r4-misc-source-review.json",
     "sha256": "1a15026f8b4aa88a3ea6cdc265dc4014ae8c87daef40093d4d54f897ce8f0385"
   },
-  "scope": "Current R7 source shot n82..114 true angled camera based on actual source set landmarks and roles, 3 actual source anchors n82/100/114. R6 prior actual n100 sample proved source composition difference; new source n100 Mom no right crop, door right edge ~.409 source .405, source moving composition. Same camera continuous source cut path, same other cameras/prop states. Actual visual lighting/graphics/pose/texture review pending single witness. Effects held until base.",
+  "scope": "Actual all140 camera cut n42,82,115; source-matched continuous n42..81 pan/rightward n56..66, exact 10 current source projected manual anchors. Source original lens numerical calibration unavailable, actual lens-equivalent source layout fitted, not arbitrary alternate. Final FX adds screen-oriented meshes to original exact current camera without changing it. Actual full frame source visual QA pending.",
   "r6_actual_source_camera": {
     "path": "camera-source-fit-proof-v2.json",
     "sha256": "4a66cfcc1d4579da22b1b6300883fe8ff3675f5dcee5a54898f9f4aca50616c2"
@@ -85,5 +85,9 @@
   "r7_actual_delta": {
     "path": "r7-scene-targeted-data-evidence.json",
     "sha256": "ad3294258eeb6c40402f87bcdf73598254c3bf0bb79b817022e62c8f2ef89eb5"
+  },
+  "r9_current_source_camera_audit": {
+    "path": "r9-current-source-camera-proof.json",
+    "sha256": "64d56545d9d53ee5d0894dcd9a4f74287389131a8c1fc3589e76267ac310c773"
   }
 }
