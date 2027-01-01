@@ -5,7 +5,7 @@
   "source_sha256": "cc43465b7f9fdeee3fe5f7f25caa502353054f9c885918f79c5367fb6b3ba7e6",
   "source_clock_sha256": "f7fdb46f5ffb9aacb0bf16475ef962707649006d38fb3faab87919ceac415032",
   "story_sha256": "2f24a5e061a45d0d8d6ca3c768bf04a77e690c0397c919811b8423e0f4d937b1",
-  "donor_snapshot_sha256": "5535c96ec000810b020238ecc0dc0adeec93d796ac11b791009f1e00efb72835",
+  "donor_snapshot_sha256": "58b4af2961498e88722bd8d59ee1fe7f0ab159c09f33d579a780e44578929cb3",
   "source_roles": {
     "fam.narrator": {
       "source_actor_id": "source/fam.narrator",
@@ -207,14 +207,14 @@
       "outfit_intent": "Preserve authentic Mom base pale hair, mint knit, white collar, pale legs; no unrelated optional blue sunglasses."
     },
     "fam.grandmother": {
-      "donor_id": "EP02 original role-neutral pre-costume independent actor fam.grandmother",
+      "donor_id": "Existing owner-selected A1 R11B actor-only no-purse d76a9be738d2055670f476fa845cbfdca27eb563e9e863bdc3d2353a73683da0",
       "donor_source_actor_id": "source/fam.grandmother",
       "family_role": "other",
-      "canonical_actor_id": "fam.grandmother",
-      "story_assignment": "separate grey roll hairstyle, glasses/kimono-knit; new source-grounded asset on permitted original rigid system unless matching known donor",
+      "canonical_actor_id": "FR01.Grandma",
+      "story_assignment": "Grandma source guard and later family role; existing owner-selected A1 FR01.Grandma; future only, absent sky01",
       "identity_overrides": {},
-      "wardrobe": "new_design",
-      "outfit_intent": "Original source-role wardrobe design, distinct native garment design and surface. Preserve exact independent neutral donor rig, face, skin and hair; not a C6 actor import."
+      "wardrobe": "preserve",
+      "outfit_intent": "Owner explicitly selected existing R11B Grandma rendered look. Preserve exact complete original hair, face genuine MISC47, body, UV, rig and wardrobe; hide only nine original purse pieces matching selected existing appearance. No new outfit or supporting actor."
     },
     "blue.blond": {
       "donor_id": "EP02 original role-neutral pre-costume independent actor blue.blond",
@@ -326,7 +326,7 @@
     "fam.grandmother": {
       "actor": "fam.grandmother",
       "change_intent": "retain_role",
-      "why": "Keep the same individual causal role; not a disguised imported school actor."
+      "why": "Same source causal/family role, owner explicitly requests existing A1 FR01.Grandma actor-only. No new original character; future inactive in sky01."
     },
     "blue.blond": {
       "actor": "blue.blond",
@@ -952,7 +952,7 @@
     "lifecycle": "new",
     "canonical_donor_evidence": {
       "path": "canonical-donor-evidence.json",
-      "sha256": "584a4ad55d4dd7a5fd09bd82323dcf659b77a458dc568fec3ef9f76dba81ab3c"
+      "sha256": "ebc8688517724e7e9c45c38a29a5419ffad5a19b5cd265d3fac87bf0a202fc54"
     }
   },
   "language_policy": {
@@ -969,6 +969,6 @@
     "sha256": "1c70004d5da6f3a80061d4f982a24e09b130cd49a3d8c924888634de610a2c02"
   },
   "script_language_review": "Schweizer Standarddeutsch; eigener Text mit ss und Schweizer Anführungszeichen. Schrift gegen die Handlung geprüft; unabhängiges Hörurteil, Tempo und Betonung noch offen.",
-  "admission_state": "OWNER AUTHORED SIX INDIVIDUAL CHARACTER REVIEW ONLY. Prior C06B actual witness rejected; no group frame, no environment/VFX polish, no later scene, no V1.1 lock. Exact current protected roles and full donor verified independently only after A5 pin.",
+  "admission_state": "Owner current six hair-only individual angles, not scene lock. Existing A1 Grandma future donor only; three future purple roles provisional and must use existing GitHub actors when their source scene opens. No art/FX or later scene.",
   "audience_locale": "de-CH"
 }
