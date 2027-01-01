@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "scope": "ACTUAL ORIGINAL CAMERA SCENE DIAGNOSTIC ONLY; no V1.1 lock or full stock approval",
+  "native_sha256": "92e47e5eba34c78d8e1c1ab1eab6afb59f9151e6708df9f97320e73281e4db3e",
+  "source_sha256": "a9513999bad24335b1f974724e890994ce5ae5c1c7d3d234d8b86d756f27cef2",
+  "output_ordinal": 148,
+  "blender_frame": 149,
+  "source_ordinal": 296,
+  "source_pts": 75776,
+  "time_base": "1/15360",
+  "run_id": 53156223893,
+  "job_id": 164606311493,
+  "admission_sha256": "be7e03f1bb93645d987b1a60d852a858668e1a0ed842f8e08122ef99bbb1de93",
+  "camera_state": {
+    "scene": "JFCH04 S01 | Keine Kraft mehr",
+    "frame": 149,
+    "camera": "Jax / empty fridge",
+    "position": [
+      -2.0,
+      -6.5,
+      3.5
+    ],
+    "forward": [
+      0.7089802026748657,
+      0.6971638798713684,
+      -0.1063469648361206
+    ],
+    "up": [
+      0.07582792639732361,
+      0.07456409931182861,
+      0.9943290948867798
+    ],
+    "lens": 46.0,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "resolution_percentage": 100,
+    "scene_object_count": 357
+  },
+  "render_lifecycle": [
+    {
+      "event": "render_pre",
+      "state": {
+        "scene": "JFCH04 S01 | Keine Kraft mehr",
+        "frame": 149,
+        "camera": "Jax / empty fridge",
+        "position": [
+          -2.0,
+          -6.5,
+          3.5
+        ],
+        "forward": [
+          0.7089802026748657,
+          0.6971638798713684,
+          -0.1063469648361206
+        ],
+        "up": [
+          0.07582792639732361,
+          0.07456409931182861,
+          0.9943290948867798
+        ],
+        "lens": 46.0,
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 357
+      }
+    },
+    {
+      "event": "render_post",
+      "state": {
+        "scene": "JFCH04 S01 | Keine Kraft mehr",
+        "frame": 149,
+        "camera": "Jax / empty fridge",
+        "position": [
+          -2.0,
+          -6.5,
+          3.5
+        ],
+        "forward": [
+          0.7089802026748657,
+          0.6971638798713684,
+          -0.1063469648361206
+        ],
+        "up": [
+          0.07582792639732361,
+          0.07456409931182861,
+          0.9943290948867798
+        ],
+        "lens": 46.0,
+        "engine": "BLENDER_EEVEE_NEXT",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "resolution_percentage": 100,
+        "scene_object_count": 357
+      }
+    }
+  ],
+  "camera_and_scene_same_before_after": true,
+  "rendered_frames": 1,
+  "actual_png_sha256": "5d1699051991eebfa658d9638acfaeb50ae0024954b7798b1bf352cfe098adf2",
+  "actual_png_bytes": 2289383,
+  "file": "n148.png"
+}
