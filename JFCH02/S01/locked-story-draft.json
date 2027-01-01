@@ -70,10 +70,12 @@
         52
       ],
       "roles": [
-        "fam.narrator"
+        "fam.narrator",
+        "fam.grandmother",
+        "fam.father"
       ],
-      "event": "Unusual household game takes place on floating turf.",
-      "intent": "Establish a narrator alone over the void. The playing field, not a real home.",
+      "event": "Narrator opens on green floating home island; camera pulls back revealing Grandma and Dad already beside intact green bed in background left.",
+      "intent": "Establish narrator main and actual home-bed context, family roles visible as silent contextual cameos, not invented lines or new scene.",
       "prop_ids": [
         "bed.green"
       ]
@@ -87,8 +89,8 @@
         "blue.blond",
         "blue.long-dark"
       ],
-      "event": "A pair in blue flanks their home bed.",
-      "intent": "Defend a bed. Color/bed custody is clear before defeat.",
+      "event": "Blue team pair flanks centred blue bed, both one-arm smile poses; camera progressively bed-led/crops edges.",
+      "intent": "Defend own blue bed; geography and custody shown before red attack.",
       "prop_ids": [
         "bed.blue"
       ]
@@ -102,8 +104,8 @@
         "yellow.dark-short",
         "yellow.rust-hair"
       ],
-      "event": "Yellow bedding matches two yellow players.",
-      "intent": "Give the next island its own bed. Readable second opponent and a contrast.",
+      "event": "Yellow pair flank their intact yellow bed; rust hands together, camera deliberately close enough to crop their heads at sides.",
+      "intent": "Each island has one bed. Prop-led framing and source role left/right relation.",
       "prop_ids": [
         "bed.yellow"
       ]
@@ -116,12 +118,20 @@
       "roles": [
         "red.blond-long",
         "red.rust-hair",
-        "blue.blond"
+        "blue.blond",
+        "yellow.dark-short",
+        "yellow.rust-hair",
+        "purple.short-dark",
+        "purple.long-brown",
+        "purple.blond-leader"
       ],
-      "event": "Blond blue visitor attacks red bed; red pair reacts and vanishes.",
-      "intent": "Try to survive by guarding red. Someone else breaks your bed, you are out.",
+      "event": "Blue blond attacks red bed from right profile; two red defenders fear/react hands upward. With strike red bed damage/tilt remains visible; n127 source elimination cloud begins, n128–136 red pair visually absent. Distant yellow pair with yellow bed and purple trio with black bedrock actual contextual silhouettes; no foreground action.",
+      "intent": "Cause before consequence; attacker agency side-on, victims preserve source reaction order, damaged bed remains; same original distant context and own beds, no added dialogue. Source late VFX not part of base lock.",
       "prop_ids": [
-        "bed.red"
+        "bed.red",
+        "bed.yellow",
+        "stone_half.-1",
+        "stone_half.1"
       ]
     },
     {
@@ -130,10 +140,11 @@
         338
       ],
       "roles": [
-        "yellow.dark-short"
+        "yellow.dark-short",
+        "yellow.rust-hair"
       ],
-      "event": "Yellow teammate celebrates at his own surviving bed.",
-      "intent": "Remain in the match. The mirror rule (keep it and win).",
+      "event": "Winner one fist stern in front of his intact yellow bed; teammate rust sleeve cropped at right. n157 face/winner hand change; n160–169 two arms raised in celebration.",
+      "intent": "Protect own bed and win. Keep camera center winner with intact bed behind, source contextual right-edge teammate and exact celebration progression.",
       "prop_ids": [
         "bed.yellow"
       ]
@@ -623,5 +634,9 @@
     "path": "EP02_STORY_AND_QA.md",
     "sha256": "0cc504d2609201760c90aff40af0ebeea198777c798bae2c7e9167c2db80c231"
   },
-  "proposed_review_state": "DRAFT_NO_ART_OR_SOUND_STAMP"
+  "proposed_review_state": "SOURCE S01 scope correction ACTIVE12 (source actual background known roles) only; source visual evidence independently verified; existing donor mapping and current actual native remain separate pending production stock. Mom offstage. No scene lock.",
+  "source_visual_scope_correction": {
+    "path": "source-role-action-ledger.json",
+    "sha256": "e697056bb77ff6944201fc750e8566b54fe89f66bd6ef6743c1087a9373c6beb"
+  }
 }
