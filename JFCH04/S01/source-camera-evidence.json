@@ -122,17 +122,694 @@
       ],
       "scene": "S01",
       "roles": [
-        "lead"
+        "lead",
+        "younger"
       ],
-      "source_event": "Older boy opens fridge, finds empty shelves and explains banana shortage.",
-      "ownership": "motivation for later recovery; nobody else conflated",
+      "source_event": "Older boy opens fridge, finds empty shelves and explains banana shortage. Cropped younger Brother stands at edge, partial banana visible.",
+      "ownership": "motivation for later recovery; nobody else conflated; shorter brother held yellow banana at edge (n135–148); no invented causal explanation.",
       "location_id": "kitchen",
       "prop_ids": [
         "fridge_door",
         "toothbrush",
-        "help_sign"
+        "help_sign",
+        "banana_cameo"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        297,
+        384
+      ],
+      "output_ordinals": [
+        149,
+        192
+      ],
+      "scene": "S02",
+      "roles": [
+        "father",
+        "lead",
+        "younger",
+        "baby"
+      ],
+      "source_event": "Family enters Sunny Park and decides to protect Dad.",
+      "ownership": "three distinct siblings; light-haired baby and dog-print boy",
+      "location_id": "park_gate",
+      "prop_ids": [
+        "soccer_ball",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        385,
+        467
+      ],
+      "output_ordinals": [
+        193,
+        233
+      ],
+      "scene": "S02",
+      "roles": [
+        "father",
+        "lead",
+        "younger",
+        "baby"
+      ],
+      "source_event": "Soccer ball flies toward Dad and hits his weakened body.",
+      "ownership": "ball actually contacts and disturbs Dad",
+      "location_id": "park_gate",
+      "prop_ids": [
+        "soccer_ball",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        468,
+        536
+      ],
+      "output_ordinals": [
+        234,
+        268
+      ],
+      "scene": "S02",
+      "roles": [
+        "father",
+        "baby"
+      ],
+      "source_event": "Dad flies back into bushes near playground, warning sign visible.",
+      "ownership": "source exaggerated comic weakness, not injury detail",
+      "location_id": "park_playground",
+      "prop_ids": [
+        "soccer_ball",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        537,
+        607
+      ],
+      "output_ordinals": [
+        269,
+        303
+      ],
+      "scene": "S02",
+      "roles": [
+        "younger",
+        "baby",
+        "father"
+      ],
+      "source_event": "Younger brother shields with hands; baby holds sign nearby.",
+      "ownership": "do not substitute older narrator as shield",
+      "location_id": "park_playground",
+      "prop_ids": [
+        "soccer_ball",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        608,
+        678
+      ],
+      "output_ordinals": [
+        304,
+        339
+      ],
+      "scene": "S02",
+      "roles": [
+        "lead",
+        "younger"
+      ],
+      "source_event": "Football is kicked, younger brother prepares to intercept.",
+      "ownership": "setup for ball-eating gag",
+      "location_id": "park_gate",
+      "prop_ids": [
+        "soccer_ball",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        679,
+        794
+      ],
+      "output_ordinals": [
+        340,
+        397
+      ],
+      "scene": "S02",
+      "roles": [
+        "younger",
+        "father",
+        "baby"
+      ],
+      "source_event": "Ball hits mouth; brother catches/eats it with defiant face.",
+      "ownership": "source absurd comic action; next kick stops",
+      "location_id": "park_playground",
+      "prop_ids": [
+        "soccer_ball",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        795,
+        860
+      ],
+      "output_ordinals": [
+        398,
+        430
+      ],
+      "scene": "S02",
+      "roles": [
+        "lead",
+        "player_red",
+        "player_blue"
+      ],
+      "source_event": "Football visitors stop kicking after spectacle.",
+      "ownership": "pause and source consequent relief, no invented dialogue",
+      "location_id": "park_gate",
+      "prop_ids": [
+        "soccer_ball",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        861,
+        965
+      ],
+      "output_ordinals": [
+        431,
+        482
+      ],
+      "scene": "S03",
+      "roles": [
+        "karen",
+        "father",
+        "lead",
+        "younger",
+        "baby"
+      ],
+      "source_event": "Karen approaches in blue and orders weak Dad to move.",
+      "ownership": "source adult antagonist separate from baby/park kids",
+      "location_id": "park_playground",
+      "prop_ids": [
+        "back_off_sign",
+        "pond"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        966,
+        1047
+      ],
+      "output_ordinals": [
+        483,
+        523
+      ],
+      "scene": "S03",
+      "roles": [
+        "karen",
+        "father",
+        "baby"
+      ],
+      "source_event": "Karen pushes Dad down; source stylized backward collapse.",
+      "ownership": "same weak Dad and warning sign",
+      "location_id": "park_playground",
+      "prop_ids": [
+        "back_off_sign",
+        "pond"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1048,
+        1124
+      ],
+      "output_ordinals": [
+        524,
+        562
+      ],
+      "scene": "S03",
+      "roles": [
+        "lead",
+        "karen",
+        "younger",
+        "father"
+      ],
+      "source_event": "Narrator protests: he could barely lift a toothbrush.",
+      "ownership": "Jax addresses Karen; Dad lying on grass",
+      "location_id": "park_walk",
+      "prop_ids": [
+        "back_off_sign",
+        "pond"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1125,
+        1226
+      ],
+      "output_ordinals": [
+        563,
+        613
+      ],
+      "scene": "S03",
+      "roles": [
+        "father",
+        "karen",
+        "younger",
+        "baby"
+      ],
+      "source_event": "Dad on ground with BACK OFF sign; Karen dismissive.",
+      "ownership": "baby sees and intervenes",
+      "location_id": "park_playground",
+      "prop_ids": [
+        "back_off_sign",
+        "pond"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1227,
+        1343
+      ],
+      "output_ordinals": [
+        614,
+        671
+      ],
+      "scene": "S03",
+      "roles": [
+        "baby",
+        "father",
+        "karen"
+      ],
+      "source_event": "Baby sister takes giant sign, holds it up.",
+      "ownership": "contrast toddler effort and weak adult",
+      "location_id": "park_playground",
+      "prop_ids": [
+        "back_off_sign",
+        "pond"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1344,
+        1406
+      ],
+      "output_ordinals": [
+        672,
+        703
+      ],
+      "scene": "S03",
+      "roles": [
+        "baby",
+        "father",
+        "karen"
+      ],
+      "source_event": "Baby counters Karen; sign and comic motion cue.",
+      "ownership": "actual consequence: antagonist travels toward pond",
+      "location_id": "park_playground",
+      "prop_ids": [
+        "back_off_sign",
+        "pond"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1407,
+        1481
+      ],
+      "output_ordinals": [
+        704,
+        740
+      ],
+      "scene": "S03",
+      "roles": [
+        "karen",
+        "player_red",
+        "player_blue",
+        "player_brown"
+      ],
+      "source_event": "Karen lands in small pond.",
+      "ownership": "town visitors witness; same park geography",
+      "location_id": "park_pond",
+      "prop_ids": [
+        "back_off_sign",
+        "pond"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1482,
+        1559
+      ],
+      "output_ordinals": [
+        741,
+        779
+      ],
+      "scene": "S04",
+      "roles": [
+        "vendor",
+        "lead",
+        "younger"
+      ],
+      "source_event": "Musical banana truck arrives at gate; source sound cues from uploaded audio only when separable.",
+      "ownership": "seller/truck introduces fruit causally",
+      "location_id": "park_gate",
+      "prop_ids": [
+        "banana_truck",
+        "banana",
+        "pond",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1560,
+        1625
+      ],
+      "output_ordinals": [
+        780,
+        812
+      ],
+      "scene": "S04",
+      "roles": [
+        "father",
+        "vendor",
+        "baby"
+      ],
+      "source_event": "Weak Dad crawls toward truck.",
+      "ownership": "low floor support and determined reach",
+      "location_id": "park_truck",
+      "prop_ids": [
+        "banana_truck",
+        "banana",
+        "pond",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1626,
+        1689
+      ],
+      "output_ordinals": [
+        813,
+        844
+      ],
+      "scene": "S04",
+      "roles": [
+        "father",
+        "vendor",
+        "baby"
+      ],
+      "source_event": "Dad takes one banana and eats it.",
+      "ownership": "actual fruit reaches mouth; restores energy",
+      "location_id": "park_truck",
+      "prop_ids": [
+        "banana_truck",
+        "banana",
+        "pond",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1690,
+        1768
+      ],
+      "output_ordinals": [
+        845,
+        884
+      ],
+      "scene": "S04",
+      "roles": [
+        "father",
+        "vendor",
+        "baby"
+      ],
+      "source_event": "Dad rises and muscular shape returns; same rig/face/hair.",
+      "ownership": "source visual transformation motivated by banana",
+      "location_id": "park_truck",
+      "prop_ids": [
+        "banana_truck",
+        "banana",
+        "pond",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1769,
+        1873
+      ],
+      "output_ordinals": [
+        885,
+        936
+      ],
+      "scene": "S04",
+      "roles": [
+        "father",
+        "vendor",
+        "baby",
+        "lead",
+        "younger"
+      ],
+      "source_event": "Recovered Dad lifts whole banana truck; sign remains nearby.",
+      "ownership": "truck lifted by actual hand contacts, no floating",
+      "location_id": "park_truck",
+      "prop_ids": [
+        "banana_truck",
+        "banana",
+        "pond",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1874,
+        1985
+      ],
+      "output_ordinals": [
+        937,
+        992
+      ],
+      "scene": "S04",
+      "roles": [
+        "father",
+        "vendor",
+        "lead",
+        "younger",
+        "player_red",
+        "player_blue",
+        "player_brown"
+      ],
+      "source_event": "Bananas rain through park.",
+      "ownership": "fruit drops to visitors and pond",
+      "location_id": "park_gate",
+      "prop_ids": [
+        "banana_truck",
+        "banana",
+        "pond",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        1986,
+        2115
+      ],
+      "output_ordinals": [
+        993,
+        1057
+      ],
+      "scene": "S04",
+      "roles": [
+        "karen",
+        "player_red",
+        "player_blue",
+        "player_brown"
+      ],
+      "source_event": "Karen underwater missed fruit; rises from pond.",
+      "ownership": "same water entry and missed-bananas gag",
+      "location_id": "park_pond",
+      "prop_ids": [
+        "banana_truck",
+        "banana",
+        "pond",
+        "back_off_sign"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        2116,
+        2283
+      ],
+      "output_ordinals": [
+        1058,
+        1141
+      ],
+      "scene": "S05",
+      "roles": [
+        "father",
+        "baby",
+        "karen"
+      ],
+      "source_event": "Recovered Dad sits at bench eating banana; Karen looks for baby.",
+      "ownership": "tiny sister remains distinct; source bench geography",
+      "location_id": "park_bench",
+      "prop_ids": [
+        "banana",
+        "bench",
+        "banana_truck"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        2284,
+        2402
+      ],
+      "output_ordinals": [
+        1142,
+        1201
+      ],
+      "scene": "S05",
+      "roles": [
+        "father",
+        "baby",
+        "vendor",
+        "karen"
+      ],
+      "source_event": "Narrator notes sister buys more from seller; Dad recovered at bench.",
+      "ownership": "fruit seller and daughter interact, no adult/baby confusion",
+      "location_id": "park_truck_bench",
+      "prop_ids": [
+        "banana",
+        "bench",
+        "banana_truck"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        2403,
+        2487
+      ],
+      "output_ordinals": [
+        1202,
+        1243
+      ],
+      "scene": "S05",
+      "roles": [
+        "karen",
+        "father"
+      ],
+      "source_event": "Karen approaches recovered Dad and asks about child.",
+      "ownership": "she has not recognized restored strength",
+      "location_id": "park_bench",
+      "prop_ids": [
+        "banana",
+        "bench",
+        "banana_truck"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        2488,
+        2588
+      ],
+      "output_ordinals": [
+        1244,
+        1294
+      ],
+      "scene": "S05",
+      "roles": [
+        "karen",
+        "father"
+      ],
+      "source_event": "Karen reaches/strikes Dad hand in comic attempt; source contact then consequence.",
+      "ownership": "no weapon detail; stylized contact and surprised reaction",
+      "location_id": "park_bench",
+      "prop_ids": [
+        "banana",
+        "bench",
+        "banana_truck"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        2589,
+        2700
+      ],
+      "output_ordinals": [
+        1295,
+        1350
+      ],
+      "scene": "S05",
+      "roles": [
+        "karen",
+        "father",
+        "lead"
+      ],
+      "source_event": "Karen sees her hand has hurt and looks up at Dad.",
+      "ownership": "recovered muscular contrast, intimidation joke",
+      "location_id": "park_bench",
+      "prop_ids": [
+        "banana",
+        "bench",
+        "banana_truck"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        2701,
+        2903
+      ],
+      "output_ordinals": [
+        1351,
+        1451
+      ],
+      "scene": "S05",
+      "roles": [
+        "father",
+        "karen",
+        "lead",
+        "vendor",
+        "player_red"
+      ],
+      "source_event": "Dad stands, shadow covers Karen; older son turns to audience and wonders what happens next.",
+      "ownership": "preserve source ending and joke, no added injury",
+      "location_id": "park_bench",
+      "prop_ids": [
+        "banana",
+        "bench",
+        "banana_truck"
+      ]
+    },
+    {
+      "source_frames_inclusive": [
+        2904,
+        2915
+      ],
+      "output_ordinals": [
+        1452,
+        1457
+      ],
+      "scene": "S05",
+      "roles": [],
+      "source_event": "Abrupt brief high-key visual cutaway/flash, no additional character.",
+      "ownership": "source final sting; no appended freeze",
+      "location_id": "source_sting",
+      "prop_ids": [
+        "banana",
+        "bench",
+        "banana_truck"
       ]
     }
   ],
-  "source_motion_design": "Montage of weak Dad kitchen effort, failed grip/backward fall, tiny toothbrush, sign failure, narrator reveals empty refrigerator. Original source bathroom small angle cut at f152 included in single new actual bathroom setup; source intent preserved with different framing/not tracing source. Native grounded turn n119-149, exact source older sibling. Actual kitchen/bath/living geometries separate; no static one-background substitute."
+  "source_motion_design": "Montage of weak Dad kitchen effort, failed grip/backward fall, tiny toothbrush, sign failure, narrator reveals empty refrigerator. Original source bathroom small angle cut at f152 included in single new actual bathroom setup; source intent preserved with different framing/not tracing source. Native grounded turn n119-149, exact source older sibling. Actual kitchen/bath/living geometries separate; no static one-background substitute.",
+  "R9_source_cameo": "Source n118–148/F236–296 actual partial shorter black-haired printed black-shirt Brother at right edge by blue counter, yellow banana edge visible n135–148; independent A5 source confirmation. Same younger role later in park, not foreground Redhead narrator."
 }

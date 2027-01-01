@@ -1,0 +1,709 @@
+{
+  "status": "NOT_ADMITTED",
+  "native_sha256": "6adf8c6bfb791410a82ecff18241de38116ac6578b3f9ebead53bee3785c2c51",
+  "actual_provider_run": 53124931126,
+  "actual_rows": 6105,
+  "distinct_pairs": 49,
+  "count_by_status": {
+    "UNRESOLVED": 3,
+    "INTENTIONAL_CONTACT": 43,
+    "NON_VISIBLE": 3
+  },
+  "reviewed_intersections": [
+    {
+      "actor": "Bathroom mirror",
+      "art": "House 02 • bathroom / window glass",
+      "status": "UNRESOLVED",
+      "basis": "Actual different fixtures meaningfully overlap: mirror at x[-2.32,.88], bezel [-2.395,.955], window surround [-5.5,-2.1], glass [-5.36,-2.24]; not intended joint. Proposed exact −0.35 BU full window assembly move, re-collect.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 22
+    },
+    {
+      "actor": "Bathroom mirror",
+      "art": "House 02 • bathroom / window surround",
+      "status": "UNRESOLVED",
+      "basis": "Actual different fixtures meaningfully overlap: mirror at x[-2.32,.88], bezel [-2.395,.955], window surround [-5.5,-2.1], glass [-5.36,-2.24]; not intended joint. Proposed exact −0.35 BU full window assembly move, re-collect.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 18
+    },
+    {
+      "actor": "Bathroom mirror bezel",
+      "art": "House 02 • bathroom / window surround",
+      "status": "UNRESOLVED",
+      "basis": "Actual different fixtures meaningfully overlap: mirror at x[-2.32,.88], bezel [-2.395,.955], window surround [-5.5,-2.1], glass [-5.36,-2.24]; not intended joint. Proposed exact −0.35 BU full window assembly move, re-collect.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 18
+    },
+    {
+      "actor": "Bathroom vanity",
+      "art": "basin back",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual inset sink assembly: attached porcelain basin ledge or front/back rim bound to vanity top. Inset opening preserved.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Bathroom vanity",
+      "art": "basin front",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual inset sink assembly: attached porcelain basin ledge or front/back rim bound to vanity top. Inset opening preserved.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 8
+    },
+    {
+      "actor": "Bathroom vanity",
+      "art": "basin ledge left",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual inset sink assembly: attached porcelain basin ledge or front/back rim bound to vanity top. Inset opening preserved.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Bathroom vanity",
+      "art": "basin ledge right",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual inset sink assembly: attached porcelain basin ledge or front/back rim bound to vanity top. Inset opening preserved.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Fridge grab handle",
+      "art": "Fridge handle strut",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Same rigid hinged fridge door mechanical handle strut connects handle to shell; invariant across open and closed states.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 16
+    },
+    {
+      "actor": "Fridge grab handle",
+      "art": "Fridge handle strut.001",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Same rigid hinged fridge door mechanical handle strut connects handle to shell; invariant across open and closed states.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 16
+    },
+    {
+      "actor": "Fridge hinged closed shell",
+      "art": "Fridge handle strut",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Same rigid hinged fridge door mechanical handle strut connects handle to shell; invariant across open and closed states.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 18
+    },
+    {
+      "actor": "Fridge hinged closed shell",
+      "art": "Fridge handle strut.001",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Same rigid hinged fridge door mechanical handle strut connects handle to shell; invariant across open and closed states.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 18
+    },
+    {
+      "actor": "Kitchen counter",
+      "art": "Kitchen cupboard",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual same fixed cabinet installation: worktop bears on cabinet, doors attach to front and meet underside of worktop. Fitted assembly.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Kitchen counter",
+      "art": "Kitchen cupboard.001",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual same fixed cabinet installation: worktop bears on cabinet, doors attach to front and meet underside of worktop. Fitted assembly.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Kitchen counter",
+      "art": "Kitchen cupboard.002",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual same fixed cabinet installation: worktop bears on cabinet, doors attach to front and meet underside of worktop. Fitted assembly.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Kitchen counter",
+      "art": "Kitchen worktop",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual same fixed cabinet installation: worktop bears on cabinet, doors attach to front and meet underside of worktop. Fitted assembly.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Kitchen worktop",
+      "art": "Kitchen cupboard",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual same fixed cabinet installation: worktop bears on cabinet, doors attach to front and meet underside of worktop. Fitted assembly.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Kitchen worktop",
+      "art": "Kitchen cupboard.001",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual same fixed cabinet installation: worktop bears on cabinet, doors attach to front and meet underside of worktop. Fitted assembly.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Kitchen worktop",
+      "art": "Kitchen cupboard.002",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual same fixed cabinet installation: worktop bears on cabinet, doors attach to front and meet underside of worktop. Fitted assembly.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Left Hand | sculpt",
+      "art": "Fridge grab handle",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Source-intended Dad palm grip to closed refrigerator/brush resting on ledge/sign pole; A5 exact R7 targeted grip/clearance, 84 hand-prop distances ≤1.06e−6 BU, R8 unchanged. Final visual review still needed.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          36
+        ]
+      ],
+      "actual_stock_row_count": 37,
+      "max_bvh_triangle_candidates": 44
+    },
+    {
+      "actor": "Left Hand | sculpt",
+      "art": "Sign / timber handle",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Source-intended Dad palm grip to closed refrigerator/brush resting on ledge/sign pole; A5 exact R7 targeted grip/clearance, 84 hand-prop distances ≤1.06e−6 BU, R8 unchanged. Final visual review still needed.",
+      "actual_output_ordinals_inclusive": [
+        [
+          84,
+          94
+        ]
+      ],
+      "actual_stock_row_count": 11,
+      "max_bvh_triangle_candidates": 4
+    },
+    {
+      "actor": "Lounge / TV cabinet",
+      "art": "House 03 • lounge / floor",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual TV cabinet rests on floor with fitted plinth or TV frame seated onto cabinet top; static furniture support.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 8
+    },
+    {
+      "actor": "Lounge / TV cabinet",
+      "art": "Lounge / TV frame",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual TV cabinet rests on floor with fitted plinth or TV frame seated onto cabinet top; static furniture support.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Lounge / sofa base",
+      "art": "Lounge / sofa back",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Same sofa cushion/back fitted assembly joint.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 26
+    },
+    {
+      "actor": "R6 | Left Arm",
+      "art": "Sign / timber handle",
+      "status": "NON_VISIBLE",
+      "basis": "Hidden original Dad R6 scaffold (not visible sculpt); exact fresh evaluated hide_render true over all relevant ordinals. Sculpt leg actual evaluated min z=.00012929 BU, zero visible floor penetration.",
+      "actual_output_ordinals_inclusive": [
+        [
+          84,
+          94
+        ]
+      ],
+      "actual_stock_row_count": 11,
+      "max_bvh_triangle_candidates": 15
+    },
+    {
+      "actor": "R6 | Left Leg",
+      "art": "House 01 • kitchen / floor",
+      "status": "NON_VISIBLE",
+      "basis": "Hidden original Dad R6 scaffold (not visible sculpt); exact fresh evaluated hide_render true over all relevant ordinals. Sculpt leg actual evaluated min z=.00012929 BU, zero visible floor penetration.",
+      "actual_output_ordinals_inclusive": [
+        [
+          47,
+          49
+        ]
+      ],
+      "actual_stock_row_count": 3,
+      "max_bvh_triangle_candidates": 15
+    },
+    {
+      "actor": "R6 | Right Leg",
+      "art": "House 01 • kitchen / floor",
+      "status": "NON_VISIBLE",
+      "basis": "Hidden original Dad R6 scaffold (not visible sculpt); exact fresh evaluated hide_render true over all relevant ordinals. Sculpt leg actual evaluated min z=.00012929 BU, zero visible floor penetration.",
+      "actual_output_ordinals_inclusive": [
+        [
+          47,
+          49
+        ]
+      ],
+      "actual_stock_row_count": 3,
+      "max_bvh_triangle_candidates": 15
+    },
+    {
+      "actor": "Redhead | Left Arm",
+      "art": "Fridge grab handle",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual grip to opening handle only n118..122; R7 source grip hand→prop sub-micrometer distance, no visible sampled excess intrusion; R8 exact motion equal; release n123 onward no actual assembly BVH overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          118,
+          122
+        ]
+      ],
+      "actual_stock_row_count": 5,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Redhead | Left Leg",
+      "art": "House 01 • kitchen / floor",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual R7 independent all31 frame pair stance/foot probes, 62 rows; actual planted min surface/support error <2.67e−7 BU, R8 unchanged actor/pose/prop state. Tangency.",
+      "actual_output_ordinals_inclusive": [
+        [
+          118,
+          138
+        ],
+        [
+          148,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 22,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Redhead | Right Leg",
+      "art": "House 01 • kitchen / floor",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual R7 independent all31 frame pair stance/foot probes, 62 rows; actual planted min surface/support error <2.67e−7 BU, R8 unchanged actor/pose/prop state. Tangency.",
+      "actual_output_ordinals_inclusive": [
+        [
+          118,
+          128
+        ],
+        [
+          138,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 22,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet L",
+      "art": "Refrigerator / EMPTY shelf",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet L",
+      "art": "Refrigerator / EMPTY shelf.001",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet L",
+      "art": "Refrigerator / EMPTY shelf.002",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet L",
+      "art": "Refrigerator / cabinet base",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 20
+    },
+    {
+      "actor": "Refrigerator / cabinet L",
+      "art": "Refrigerator / cabinet top",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 22
+    },
+    {
+      "actor": "Refrigerator / cabinet R",
+      "art": "Refrigerator / EMPTY shelf",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet R",
+      "art": "Refrigerator / EMPTY shelf.001",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet R",
+      "art": "Refrigerator / EMPTY shelf.002",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet R",
+      "art": "Refrigerator / cabinet base",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 20
+    },
+    {
+      "actor": "Refrigerator / cabinet R",
+      "art": "Refrigerator / cabinet top",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 19
+    },
+    {
+      "actor": "Refrigerator / cabinet back",
+      "art": "Refrigerator / EMPTY shelf",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet back",
+      "art": "Refrigerator / EMPTY shelf.001",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet back",
+      "art": "Refrigerator / EMPTY shelf.002",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 12
+    },
+    {
+      "actor": "Refrigerator / cabinet back",
+      "art": "Refrigerator / cabinet L",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 26
+    },
+    {
+      "actor": "Refrigerator / cabinet back",
+      "art": "Refrigerator / cabinet R",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 25
+    },
+    {
+      "actor": "Refrigerator / cabinet back",
+      "art": "Refrigerator / cabinet base",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Refrigerator / cabinet back",
+      "art": "Refrigerator / cabinet top",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Actual connected empty refrigerator carcass: fitted panel-to-panel lap joint or shelf end/back connection. Stationary structural seam, no actor overlap.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 14
+    },
+    {
+      "actor": "Right Hand | sculpt",
+      "art": "Toothbrush / blue handle",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Source-intended Dad palm grip to closed refrigerator/brush resting on ledge/sign pole; A5 exact R7 targeted grip/clearance, 84 hand-prop distances ≤1.06e−6 BU, R8 unchanged. Final visual review still needed.",
+      "actual_output_ordinals_inclusive": [
+        [
+          53,
+          83
+        ]
+      ],
+      "actual_stock_row_count": 31,
+      "max_bvh_triangle_candidates": 45
+    },
+    {
+      "actor": "Sign / timber handle",
+      "art": "Sign / white board",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Same carried rigid sign wooden pole inserted into back of board.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 24
+    },
+    {
+      "actor": "Toothbrush / blue handle",
+      "art": "Toothbrush / bristles",
+      "status": "INTENTIONAL_CONTACT",
+      "basis": "Same rigid brush bristle head attached physically to toothbrush stem.",
+      "actual_output_ordinals_inclusive": [
+        [
+          0,
+          148
+        ]
+      ],
+      "actual_stock_row_count": 149,
+      "max_bvh_triangle_candidates": 18
+    }
+  ],
+  "notes": "Draft producer only; independent QA and Root pending; R9 recomputation required, not physical.json."
+}

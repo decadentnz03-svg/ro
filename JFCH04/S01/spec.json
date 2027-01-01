@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "JFCH04",
   "scene": "S01",
-  "attempt": "actual-native-r8",
+  "attempt": "actual-native-r9",
   "workflow": "stylized_stages",
   "stage": "V1.1",
   "audience_locale": "de-CH",
@@ -72,7 +72,12 @@
     "fix_room_closure_r8.py",
     "fixed_scene_r8_proof.py",
     "camera_midpoint_precheck.py",
-    "R7-independent-targeted-A5.json"
+    "R7-independent-targeted-A5.json",
+    "fix_cameo_R9.py",
+    "R9-narrow-delta.json",
+    "R8-producer-pair-dispositions.pending.json",
+    "actual_r8_Dad_floor.json",
+    "actual_r8_fixtures_scaffold.json"
   ],
-  "status": "Actual nonrender stock collection candidate. Independent exact whole roster pin/physical/cinematic validation BEFORE init; no rendered witness yet."
+  "status": "R9 actual native correction, active3 source roster; source-cameo and mirror-window fix. No rendered frame or admission. Actual standard GH stock collection required."
 }
