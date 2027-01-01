@@ -103,6 +103,14 @@ jobs:
           for x in rows:
               f=p/x['file'];assert f.stat().st_size==x['bytes'] and hashlib.sha256(f.read_bytes()).hexdigest()==x['real_render_sha256']
               with Image.open(f) as im:assert list(im.size)==x['size']==[540,960];im.verify()
+              events=x['render_lifecycle_evidence'];assert {r['phase'] for r in events}=={'render_pre','render_post'} and all(r['same_expected_scene_camera_objects'] and r['selected_owner_objects_present'] and r['actual_native_frame1']==x['source_actual_native_frame1'] for r in events)
+              if x['kind']=='focused-role':
+                  cam=x['camera_evidence'];assert cam['foreign_source_actor_objects']==0 and cam['marker_count']==0 and cam['effective_source_owner_visibility_equal'] and cam['actual_focus_pose_sha256_equal_source'] and cam['confirmed_actual_after_render_pose_sha256']==x['source_native_pose_sha256'] and cam['original_source_scene_unchanged_after_focus']
+                  assert all(r['camera_count']==1 and r['marker_count']==0 and r['camera']==cam['camera_object'] and r['scene']==cam['focus_scene'] for r in events)
+                  exact=plan['exact_authored_role_face_states'][x['row']['actor']];face=cam['source_focus_after_restored_actual_face_state']
+                  assert all(e['actual_face_state']==face for e in events) and face['packed_composite_sha256']==exact['packed_composite_sha256'] and face['raw_owner_png_sha256']==exact['raw_owner_png_sha256'] and face['source_member']==exact['member'] and face['direct_color_link']
+              else:
+                  assert all(r['camera']==x['native_original_scene_camera'] for r in events)
           print(f"Actual verified {len(rows)} review PNGs. No scene/V1.1 lock.")
           PY
       - name: Return generated review proof only to exact dedicated branch (no artifacts)

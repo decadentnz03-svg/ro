@@ -1,0 +1,188 @@
+{
+  "actual_native_sha256": "7c71b3406d5a197ecf006f18d7a914003d472c3d888132c879b543be4796b107",
+  "helper_sha256": "dc5cfa04f699b933042ba3f798aee0cfc61000fce456a5c2e967347d97ea1d02",
+  "mode": "Data-only actual Blender fresh native scene creation/re-evaluation/pose equivalence; no render. Actual GHA render pre/post receipt + pixels still required.",
+  "all_pass": true,
+  "rows": [
+    {
+      "row": "grandma_front",
+      "actor": "FR01.Grandma",
+      "actual_native_frame": 25,
+      "same_pose": true,
+      "isolated_actual_scene_after_reeval": true,
+      "bbox": [
+        0.055077781861997466,
+        0.21494957976224655,
+        0.8885610203911198,
+        0.8079710658708925
+      ],
+      "source_cameras_restored": true,
+      "exact_pose_hash": "b1ecc3e43cd38357501f39172077e065ce26b179a96d807aa5d2ab6c67876012",
+      "actor_parts": 38,
+      "exact_source_focus_restore_material_state": {
+        "head_object": "Grandma | Head",
+        "head_mat": "FR01 Grandma / existing face surface",
+        "image": "Grandma | owner exact Misc 0047",
+        "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+        "direct_color_link": true,
+        "colorspace": "Linear Rec.709",
+        "dimensions": [
+          384,
+          384
+        ],
+        "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+        "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+      }
+    },
+    {
+      "row": "grandma_three_quarter",
+      "actor": "FR01.Grandma",
+      "actual_native_frame": 39,
+      "same_pose": true,
+      "isolated_actual_scene_after_reeval": true,
+      "bbox": [
+        0.12961445866946658,
+        0.16065527481752084,
+        0.944916528970603,
+        0.8265381326000569
+      ],
+      "source_cameras_restored": true,
+      "exact_pose_hash": "5d7878f3827ec0e7da14f9739b3da0a06e8053f9ea8a9b07847d71ccb6f356ed",
+      "actor_parts": 38,
+      "exact_source_focus_restore_material_state": {
+        "head_object": "Grandma | Head",
+        "head_mat": "FR01 Grandma / existing face surface",
+        "image": "Grandma | owner exact Misc 0047",
+        "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+        "direct_color_link": true,
+        "colorspace": "Linear Rec.709",
+        "dimensions": [
+          384,
+          384
+        ],
+        "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+        "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png"
+      }
+    },
+    {
+      "row": "uncle_front",
+      "actor": "FR01.Uncle",
+      "actual_native_frame": 97,
+      "same_pose": true,
+      "isolated_actual_scene_after_reeval": true,
+      "bbox": [
+        0.11140493868449003,
+        0.18543136368332985,
+        0.9449306156742203,
+        0.8567645862280286
+      ],
+      "source_cameras_restored": true,
+      "exact_pose_hash": "af454195b7909a860a838594994b71a7e8f6478f7925054afb9ba97d42f9dece",
+      "actor_parts": 23,
+      "exact_source_focus_restore_material_state": {
+        "head_object": "Uncle | Head",
+        "head_mat": "FR01 Uncle / existing face surface",
+        "image": "Uncle | owner exact Misc 0020",
+        "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+        "direct_color_link": true,
+        "colorspace": "Linear Rec.709",
+        "dimensions": [
+          384,
+          384
+        ],
+        "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+        "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+      }
+    },
+    {
+      "row": "uncle_three_quarter",
+      "actor": "FR01.Uncle",
+      "actual_native_frame": 97,
+      "same_pose": true,
+      "isolated_actual_scene_after_reeval": true,
+      "bbox": [
+        0.16398283241424166,
+        0.12682625070386827,
+        0.9449308491245131,
+        0.9117162690724322
+      ],
+      "source_cameras_restored": true,
+      "exact_pose_hash": "af454195b7909a860a838594994b71a7e8f6478f7925054afb9ba97d42f9dece",
+      "actor_parts": 23,
+      "exact_source_focus_restore_material_state": {
+        "head_object": "Uncle | Head",
+        "head_mat": "FR01 Uncle / existing face surface",
+        "image": "Uncle | owner exact Misc 0020",
+        "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+        "direct_color_link": true,
+        "colorspace": "Linear Rec.709",
+        "dimensions": [
+          384,
+          384
+        ],
+        "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+        "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png"
+      }
+    },
+    {
+      "row": "neighbor_front",
+      "actor": "FR01.Neighbor",
+      "actual_native_frame": 120,
+      "same_pose": true,
+      "isolated_actual_scene_after_reeval": true,
+      "bbox": [
+        0.11145458261055868,
+        0.23157765377340345,
+        0.9449319089992712,
+        0.7841795643670209
+      ],
+      "source_cameras_restored": true,
+      "exact_pose_hash": "3dd50ce44abebe5ec43b1d000490b43dfc5bbe8c888f0fe7d1ec5c477975ddc8",
+      "actor_parts": 14,
+      "exact_source_focus_restore_material_state": {
+        "head_object": "Neighbor | Head",
+        "head_mat": "FR01 Neighbor / existing face surface",
+        "image": "Neighbor | owner exact Misc 0015",
+        "packed_composite_sha256": "49f3039b47233d716d7f9c36f7d0a5f40d37346894c678a31a0bbd0c7bf259f4",
+        "direct_color_link": true,
+        "colorspace": "Linear Rec.709",
+        "dimensions": [
+          384,
+          384
+        ],
+        "raw_owner_png_sha256": "68f37b10d17a455117a0c20128a2a1cd513d74c825ff89a2b32133c9197be9a7",
+        "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0015.png"
+      }
+    },
+    {
+      "row": "neighbor_three_quarter",
+      "actor": "FR01.Neighbor",
+      "actual_native_frame": 120,
+      "same_pose": true,
+      "isolated_actual_scene_after_reeval": true,
+      "bbox": [
+        0.05506341438590784,
+        0.2000396369151186,
+        0.9333608263888666,
+        0.7968690330008528
+      ],
+      "source_cameras_restored": true,
+      "exact_pose_hash": "3dd50ce44abebe5ec43b1d000490b43dfc5bbe8c888f0fe7d1ec5c477975ddc8",
+      "actor_parts": 14,
+      "exact_source_focus_restore_material_state": {
+        "head_object": "Neighbor | Head",
+        "head_mat": "FR01 Neighbor / existing face surface",
+        "image": "Neighbor | owner exact Misc 0015",
+        "packed_composite_sha256": "49f3039b47233d716d7f9c36f7d0a5f40d37346894c678a31a0bbd0c7bf259f4",
+        "direct_color_link": true,
+        "colorspace": "Linear Rec.709",
+        "dimensions": [
+          384,
+          384
+        ],
+        "raw_owner_png_sha256": "68f37b10d17a455117a0c20128a2a1cd513d74c825ff89a2b32133c9197be9a7",
+        "source_member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0015.png"
+      }
+    }
+  ]
+}

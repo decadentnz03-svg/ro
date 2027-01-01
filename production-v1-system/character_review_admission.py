@@ -41,7 +41,19 @@ for a in active:
  elif target['wardrobe']=='new_design':
   assert all(new[k]!=old[k] for k in ('wardrobe_design','wardrobe_appearance')),f'new wardrobe design and appearance must both actually differ: {a}'
  else:raise ValueError('invalid stock wardrobe policy')
-assert {x['actor'] for x in plan['portraits']}==active and len(set(x['id'] for x in [*plan['portraits'],*plan['positions']]))==len(plan['portraits'])+len(plan['positions'])
+# Exact owner 2027-01-01 11:17 UTC authored-support-role individual diagnostics only.
+# Full active seven actual native identities + full episode ten donor coverage above remain unchanged.
+authored={'FR01.Grandma','FR01.Uncle','FR01.Neighbor'}
+assert s['episode']=='JFCH01' and s['scene']=='S01' and plan['selection_scope']=='producer_authored_individual_roles_owner_20270101_1117'
+assert not plan['positions'] and authored<=active and {x['actor'] for x in plan['portraits']}==authored
+assert len(plan['portraits'])==6 and all(sum(x['actor']==actor for x in plan['portraits'])==2 for actor in authored)
+assert len({x['id'] for x in plan['portraits']})==6
+assert set(plan['exact_authored_role_face_states'])==authored
+proof=read('scene-support-look-r10.json')
+assert proof['new_native_sha256']==plan['native_sha256'] and proof['owner_exact_archive_sha256']=='4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f'
+for actor in authored:
+    q=proof['role_source_frame_choices'][actor.split('.')[-1]]
+    assert q['custom_face_removed'] and plan['exact_authored_role_face_states'][actor]=={'head_object':q['head_object'],'head_mat':q['head_mat'],'member':q['member'],'raw_owner_png_sha256':q['raw_owner_png_sha256'],'packed_composite_sha256':q['packed_composite_sha256']}
 for row in plan['portraits']+plan['positions']:
  n=row['output_ordinal'];i=clock['output_to_source_ordinal'][n]
  assert s['output_ordinals'][0]<=n<=s['output_ordinals'][1] and row['source_ordinal']==i and row['source_pts']==clock['source_pts'][i] and row['time_base']==clock['time_base']

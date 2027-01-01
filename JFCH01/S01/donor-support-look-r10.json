@@ -1,0 +1,470 @@
+{
+  "schema": 1,
+  "mode": "donor",
+  "prior_native_sha256": "481634a4d7352beeee86a56ec6d91e262758efec3b79b2ffab26485e4193c713",
+  "new_native_sha256": "daf1e1f9f4e2ed16f81f6b1dcac2ee1e574bd6a1c8b13f199a27eba57ed68b5b",
+  "owner_exact_archive_sha256": "4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f",
+  "role_source_frame_choices": {
+    "Grandma": {
+      "source_frame": 48,
+      "output_ordinal": 24,
+      "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0047.png",
+      "raw_owner_png_sha256": "a8e8a83147906362dd762e2ae36f5a8a260c73ca9761fef04f53fa14dd1aa298",
+      "packed_composite_sha256": "5c2d1c4f22a731cc2c373dc4f400134f823ad51c168a4dd4a000aee1bc1546f4",
+      "native_skin_original_srgb": [
+        244,
+        215,
+        180
+      ],
+      "native_skin_linear": [
+        0.9046611743911496,
+        0.6795424696330938,
+        0.45641102318040466
+      ],
+      "prior_rejected_custom_face_sha256": "9c43db1434e882e4ee5b8deb0c96d60e04acb4dcc95da005e29bd0605a01a11b",
+      "custom_face_removed": true,
+      "head_mat": "FR01 Grandma / existing face surface",
+      "head_object": "Grandma | Head",
+      "native_uv_sha256": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+      "reason": "Source dot eyes, curved smile (f48,76,494); playful friendly giver across visible S01 beats",
+      "method": "actual exact owner PNG scaled384; straight alpha composite only onto existing role skin, no generated/drawn face pixels. Same native UV, same R6 shape, same head material/node topology."
+    },
+    "Uncle": {
+      "source_frame": 192,
+      "output_ordinal": 96,
+      "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0020.png",
+      "raw_owner_png_sha256": "0472210f829510499d1bcf33f1dd2483cb4205f8408fe1da1447cc5ae4cbf7d9",
+      "packed_composite_sha256": "0452ef0581f90895e9df2f3233e7b208d082baea595ade3a5e84a54dcb860ebf",
+      "native_skin_original_srgb": [
+        242,
+        204,
+        160
+      ],
+      "native_skin_linear": [
+        0.8879231178819663,
+        0.6038273388553378,
+        0.35153259950043936
+      ],
+      "prior_rejected_custom_face_sha256": "010a4db795758bc7f80c7d9cb6e4bdd6c54432d65b5ba2d051157887d7b7d217",
+      "custom_face_removed": true,
+      "head_mat": "FR01 Uncle / existing face surface",
+      "head_object": "Uncle | Head",
+      "native_uv_sha256": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+      "reason": "Source f192 white oval eyes + arched eyebrows + open worried mouth; uncertain recipient",
+      "method": "actual exact owner PNG scaled384; straight alpha composite only onto existing role skin, no generated/drawn face pixels. Same native UV, same R6 shape, same head material/node topology."
+    },
+    "Neighbor": {
+      "source_frame": 238,
+      "output_ordinal": 119,
+      "member": "RbxFacePanelRig_v0.1_MrXen0/RbxFacePanelRig_v0.1_MrXen0/textures/Misc/texture.0015.png",
+      "raw_owner_png_sha256": "68f37b10d17a455117a0c20128a2a1cd513d74c825ff89a2b32133c9197be9a7",
+      "packed_composite_sha256": "49f3039b47233d716d7f9c36f7d0a5f40d37346894c678a31a0bbd0c7bf259f4",
+      "native_skin_original_srgb": [
+        226,
+        189,
+        143
+      ],
+      "native_skin_linear": [
+        0.7605245046752924,
+        0.5088813208549338,
+        0.27467731206038465
+      ],
+      "prior_rejected_custom_face_sha256": "d51e312663adfa5b6ea0340d6f1444109389bf3cca0ce458485e67163ff59ea1",
+      "custom_face_removed": true,
+      "head_mat": "FR01 Neighbor / existing face surface",
+      "head_object": "Neighbor | Head",
+      "native_uv_sha256": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+      "reason": "Source f238 unequal eyes, furrowed brows and downturned straight mouth; distrustful recipient",
+      "method": "actual exact owner PNG scaled384; straight alpha composite only onto existing role skin, no generated/drawn face pixels. Same native UV, same R6 shape, same head material/node topology."
+    }
+  },
+  "R6_six_native_parts_unchanged": {
+    "Grandma": {
+      "Head": {
+        "pivot": "Grandma Head",
+        "parent": "FR01.Grandma",
+        "pivot_local": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_mesh": "Grandma | Head",
+        "mesh_local_dims": [
+          1.1978399753570557,
+          1.1978399753570557,
+          1.2024199962615967
+        ],
+        "mesh_uv_sha256": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Torso": {
+        "pivot": "Grandma Torso",
+        "parent": "FR01.Grandma",
+        "pivot_local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body_mesh": "Grandma | Torso",
+        "mesh_local_dims": [
+          2.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "0071083a90f85128eabdb33adda81c1c3e6bdbca9fe4a6c9d9814c0908e25031",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Left Arm": {
+        "pivot": "Grandma Left Arm",
+        "parent": "FR01.Grandma",
+        "pivot_local": [
+          -1.0,
+          0.0,
+          0.5
+        ],
+        "body_mesh": "Grandma | Left Arm",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "315822234d9033383711911c29a6f00e09ef34428a56f559b7ff2ea333083d07",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Right Arm": {
+        "pivot": "Grandma Right Arm",
+        "parent": "FR01.Grandma",
+        "pivot_local": [
+          1.0,
+          0.0,
+          0.5
+        ],
+        "body_mesh": "Grandma | Right Arm",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "2d9302d8b9919f4517676102ca065dbec760fbbf05f7d424cd060a9870cfb4e8",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Left Leg": {
+        "pivot": "Grandma Left Leg",
+        "parent": "FR01.Grandma",
+        "pivot_local": [
+          -0.5,
+          0.0,
+          -1.0
+        ],
+        "body_mesh": "Grandma | Left Leg",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "9cd8036ef174ab9b657919cb0f7fc054b7821fa8a182839e3e5d1351f41adecb",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Right Leg": {
+        "pivot": "Grandma Right Leg",
+        "parent": "FR01.Grandma",
+        "pivot_local": [
+          0.5,
+          0.0,
+          -1.0
+        ],
+        "body_mesh": "Grandma | Right Leg",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "9be3dd10f9d2ae0eabfbe477c4a81abaa7810df55e43038a2d9b6ec8d1bb6c87",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "Uncle": {
+      "Head": {
+        "pivot": "Uncle Head",
+        "parent": "FR01.Uncle",
+        "pivot_local": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_mesh": "Uncle | Head",
+        "mesh_local_dims": [
+          1.1978399753570557,
+          1.1978399753570557,
+          1.2024199962615967
+        ],
+        "mesh_uv_sha256": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Torso": {
+        "pivot": "Uncle Torso",
+        "parent": "FR01.Uncle",
+        "pivot_local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body_mesh": "Uncle | Torso",
+        "mesh_local_dims": [
+          2.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "0071083a90f85128eabdb33adda81c1c3e6bdbca9fe4a6c9d9814c0908e25031",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Left Arm": {
+        "pivot": "Uncle Left Arm",
+        "parent": "FR01.Uncle",
+        "pivot_local": [
+          -1.0,
+          0.0,
+          0.5
+        ],
+        "body_mesh": "Uncle | Left Arm",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "315822234d9033383711911c29a6f00e09ef34428a56f559b7ff2ea333083d07",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Right Arm": {
+        "pivot": "Uncle Right Arm",
+        "parent": "FR01.Uncle",
+        "pivot_local": [
+          1.0,
+          0.0,
+          0.5
+        ],
+        "body_mesh": "Uncle | Right Arm",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "2d9302d8b9919f4517676102ca065dbec760fbbf05f7d424cd060a9870cfb4e8",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Left Leg": {
+        "pivot": "Uncle Left Leg",
+        "parent": "FR01.Uncle",
+        "pivot_local": [
+          -0.5,
+          0.0,
+          -1.0
+        ],
+        "body_mesh": "Uncle | Left Leg",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "9cd8036ef174ab9b657919cb0f7fc054b7821fa8a182839e3e5d1351f41adecb",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Right Leg": {
+        "pivot": "Uncle Right Leg",
+        "parent": "FR01.Uncle",
+        "pivot_local": [
+          0.5,
+          0.0,
+          -1.0
+        ],
+        "body_mesh": "Uncle | Right Leg",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "9be3dd10f9d2ae0eabfbe477c4a81abaa7810df55e43038a2d9b6ec8d1bb6c87",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "Neighbor": {
+      "Head": {
+        "pivot": "Neighbor Head",
+        "parent": "FR01.Neighbor",
+        "pivot_local": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_mesh": "Neighbor | Head",
+        "mesh_local_dims": [
+          1.1978399753570557,
+          1.1978399753570557,
+          1.2024199962615967
+        ],
+        "mesh_uv_sha256": "92ba2f2fbc17f2ebaca559dae764e668d67d11f4d0854a12ee636aeae301f22d",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Torso": {
+        "pivot": "Neighbor Torso",
+        "parent": "FR01.Neighbor",
+        "pivot_local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body_mesh": "Neighbor | Torso",
+        "mesh_local_dims": [
+          2.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "0071083a90f85128eabdb33adda81c1c3e6bdbca9fe4a6c9d9814c0908e25031",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Left Arm": {
+        "pivot": "Neighbor Left Arm",
+        "parent": "FR01.Neighbor",
+        "pivot_local": [
+          -1.0,
+          0.0,
+          0.5
+        ],
+        "body_mesh": "Neighbor | Left Arm",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "315822234d9033383711911c29a6f00e09ef34428a56f559b7ff2ea333083d07",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Right Arm": {
+        "pivot": "Neighbor Right Arm",
+        "parent": "FR01.Neighbor",
+        "pivot_local": [
+          1.0,
+          0.0,
+          0.5
+        ],
+        "body_mesh": "Neighbor | Right Arm",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "2d9302d8b9919f4517676102ca065dbec760fbbf05f7d424cd060a9870cfb4e8",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Left Leg": {
+        "pivot": "Neighbor Left Leg",
+        "parent": "FR01.Neighbor",
+        "pivot_local": [
+          -0.5,
+          0.0,
+          -1.0
+        ],
+        "body_mesh": "Neighbor | Left Leg",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "9cd8036ef174ab9b657919cb0f7fc054b7821fa8a182839e3e5d1351f41adecb",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "Right Leg": {
+        "pivot": "Neighbor Right Leg",
+        "parent": "FR01.Neighbor",
+        "pivot_local": [
+          0.5,
+          0.0,
+          -1.0
+        ],
+        "body_mesh": "Neighbor | Right Leg",
+        "mesh_local_dims": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "mesh_uv_sha256": "9be3dd10f9d2ae0eabfbe477c4a81abaa7810df55e43038a2d9b6ec8d1bb6c87",
+        "local_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "body_geometry_hair_wardrobe_uv_and_pose_unchanged": true,
+  "no_render": true,
+  "role_rig_scope": "same genuine six original R6 parent pivots and meshes. Source-specific supporting look authored on verified R6 donor, not scratch replacement."
+}
