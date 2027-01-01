@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Exact S02 R6 nonrender evidence collection and aggregate; no production stage approval."""
+"""Exact S02 R7 nonrender evidence collection and aggregate; no production stage approval."""
 import argparse, hashlib, json, math, os, pathlib, re, shutil, subprocess, sys, tempfile, gzip
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 import v1, style_guard as style, family_policy as family, cinematic_guard as cinema
-NATIVE="e66d52b0017126462df1c40bb2dce82c02850805e23afd773350784fc8a9a6fb"
-SPEC="7e3a77590c4304348df55b675b2b8aa87171d981814a451f165838b84d41ae65"
+NATIVE="9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1"
+SPEC="1ea2ea466297311fbd45eb30b5d236e5fedc3c8786967b5da014a8efd2751490"
 INVENTORY="be94628ec438ecf44ee1ee720c1d2259dd56817c4cec08ffd37799694c04cec2"
 COLLECTOR="0c16bb9720991ec36acbf2967c79628aa5dd76dac872a72eb2109cc156a148b9"
 V1="684db5545c178356e17bc5ff816e7f5204aca3a7f57744adf71defadd19c0abb"
@@ -15,7 +15,7 @@ SHARDS={"00":(140,168),"01":(169,197),"02":(198,226),"03":(227,255)}
 DYNAMIC=("frames","diagnostics","cinematic")
 RANGE=("frame_range","blender_first_frame")
 REPO="decadentnz03-svg/ro"
-BRANCH="refs/heads/jax-family/de-ch-20270101/ep03-r6-production-s02"
+BRANCH="refs/heads/jax-family/de-ch-20270101/ep03-r7-production-s02"
 STATIC={"schema","method","native_sha256","inventory_sha256","actor_identities","roles","prop_anchors","cameras","fps","resolution","engine","camera_render_mapping","limits"}
 
 def need(x,msg):
@@ -100,7 +100,7 @@ def unpack(dir):
     need(raw==data(result),"noncanonical stock serialization")
     return result,hashlib.sha256(raw).hexdigest()
 def return_ref(shard,e):
-    return f"refs/heads/jax-family/de-ch-20270101/ep03-s02-r6-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
+    return f"refs/heads/jax-family/de-ch-20270101/ep03-s02-r7-stock-return-{e['GITHUB_RUN_ID']}-{e['GITHUB_RUN_ATTEMPT']}-{shard}"
 def collect(args):
     e=env();root=args.root.resolve();s,_=cfg(root)
     shard=args.shard

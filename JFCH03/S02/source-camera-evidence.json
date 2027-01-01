@@ -72,7 +72,7 @@
     "path": "S02-source-timeline.json",
     "sha256": "9a030cb6a5f2af9b66357bceb797a23a0faab75b1811415d3807e9e82f481d9e"
   },
-  "actual_current_native_sha256": "e66d52b0017126462df1c40bb2dce82c02850805e23afd773350784fc8a9a6fb",
+  "actual_current_native_sha256": "9fbe1e8e87158b67df2e857f83342373b30b9d3f3f9dad554313826b8954e0f1",
   "actual_data_source_pose_and_camera_proof": {
     "path": "S02-r6-actual-preflight.json",
     "sha256": "40a1014e5d0c10cb6e5ed5976cfd6fa7d44dd9b778c7780a225beb2844d3a2b8"
@@ -81,5 +81,10 @@
   "neutral_startup_only": {
     "path": "S02-r6-neutral-startup-proof.json",
     "sha256": "ec4078f3445c3bbf0cd8c8f9c70cbcb748a26473879d422c1314d37cc47e8ba4"
-  }
+  },
+  "current_exact_visible_delta": {
+    "path": "S02-r7-current-exact-scope.json",
+    "sha256": "db9278f757aef28ab6648ec1952c8594b78f22e4626cb34b22a5afde719eff88"
+  },
+  "prior_actual_source_camera_proof_same_116": "Prior source camera data retained because actual all116 visible matrices and camera states exactly equal after sole tail source pose correction."
 }
