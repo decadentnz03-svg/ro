@@ -1,0 +1,89 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 164540003078,
+      "run_id": 53135076834,
+      "workflow_name": "JFCH02 NEUTRAL_DONORS same-hash supplemental actor angles only",
+      "head_branch": "jax-family/de-ch-20270101/ep02-angles-purple",
+      "run_url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/runs/53135076834",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWht8dc8AAAAmT1kzBg",
+      "head_sha": "dd06ebd1e4d245d877aa16a4d1ca216811d00478",
+      "url": "https://api.github.com/repos/decadentnz03-svg/ro/actions/jobs/164540003078",
+      "html_url": "https://github.com/decadentnz03-svg/ro/actions/runs/53135076834/job/164540003078",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T11:57:11Z",
+      "started_at": "2027-01-01T11:57:16Z",
+      "completed_at": null,
+      "name": "character-review-only",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-01T11:57:16Z",
+          "completed_at": "2027-01-01T11:57:17Z"
+        },
+        {
+          "name": "Check out exact authorized source-role review inputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-01T11:57:17Z",
+          "completed_at": "2027-01-01T11:57:17Z"
+        },
+        {
+          "name": "Install exact official Blender, native graphics and verification tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-01T11:57:17Z",
+          "completed_at": "2027-01-01T11:57:55Z"
+        },
+        {
+          "name": "Actual provider runtime and verified prior exact immutable identity reuse admission",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 4,
+          "started_at": "2027-01-01T11:57:55Z",
+          "completed_at": null
+        },
+        {
+          "name": "Actual individual native character review PNGs only",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Return generated review proof only to exact dedicated branch (no artifacts)",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Check out exact authorized source-role review inputs",
+          "status": "pending",
+          "conclusion": null,
+          "number": 12,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/decadentnz03-svg/ro/check-runs/164540003078",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000000745,
+      "runner_name": "GitHub Actions 1000000745",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
