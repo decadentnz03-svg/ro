@@ -28,29 +28,46 @@ assert sha(P/'CHARACTER_REVIEW_SHA256SUMS')==runtime['character_manifest_sha256'
 assert plan['native_sha256']==actual['native_sha256']==sha(P/s['native_blend'])
 assert plan['source_sha256']==clock['source_sha256'] and plan['source_clock_sha256']==sha(P/s['source_clock']) and plan['donor_snapshot_sha256']==sha(P/s['donor_snapshot'])
 assert v1.profile(s,clock)==tuple(s['output_ordinals'])
-language=family.language(P,c,s,deps);family.family_roles(P,c,s,deps);style.asset_checks(P,inv,read(s['asset_ledger']))
-active=style.native_cast_required(P,s,c,clock,deps,inv,actual,donor)
-style.donor_coverage(P,s,c,deps,donor,set(c['targets']))
-assert set(actual['actor_identities'])==active
-for a in active:
- target=c['targets'][a];old=donor['actor_identities'][a];new=actual['actor_identities'][a]
- assert not target.get('identity_overrides'),f'character review lane does not admit protected identity overrides: {a}'
- assert all(new[k]==old[k] for k in ('rig','skin','hair','face')),f'protected actual role region changed: {a}'
- if target['wardrobe']=='preserve':
-  assert all(new[k]==old[k] for k in ('wardrobe_design','wardrobe_appearance')),f'preserved actual wardrobe changed: {a}'
- elif target['wardrobe']=='new_design':
-  assert all(new[k]!=old[k] for k in ('wardrobe_design','wardrobe_appearance')),f'new wardrobe design and appearance must both actually differ: {a}'
- else:raise ValueError('invalid stock wardrobe policy')
-# Owner authored-individual request: exact six source-specific producer-built active roles, not canonical actors.
-# Full 7 actual scene identities and full13 genuine independent donor coverage above remain unchanged.
-authored={'blue.blond','blue.long-dark','yellow.dark-short','yellow.rust-hair','red.blond-long','red.rust-hair'}
-assert s['episode']=='JFCH02' and s['scene']=='sky01' and plan['selection_scope']=='producer_authored_individual_roles_owner_20270101_1117'
-assert not plan['positions'] and active==authored|{'Redhead'} and {x['actor'] for x in plan['portraits']}==authored
-assert len(plan['portraits'])==6 and len({x['id'] for x in plan['portraits']})==6
+# The actual review native is an authentic four-role neutral donor subset, not source scene and
+# not a fabricated active roster. The exact EP02 first-scene *reference* contract and full13
+# donor pin still verify using the independent prior actual active stock sample. They bind source
+# roles without pretending these four donor objects are active in S01 or a later scene.
+source_spec=read('source-sky01-spec.json');source_actual=read('source-sky01-active-stock.json');assert source_actual['native_sha256']!=actual['native_sha256'] and set(source_actual['actor_identities'])=={'Redhead','blue.blond','blue.long-dark','yellow.dark-short','yellow.rust-hair','red.blond-long','red.rust-hair'}
+assert source_spec['episode']=='JFCH02' and source_spec['scene']=='sky01' and v1.profile(source_spec,clock)==(0,169)
+refdeps=set(source_spec['dependencies'])
+language=family.language(P,c,source_spec,refdeps);family.family_roles(P,c,source_spec,refdeps)
+full=set(c['targets']);style.donor_coverage(P,source_spec,c,refdeps,donor,full)
+src,tgt,mp=c['source_roles'],c['targets'],c['mapping']
+reg={r:[a['source_actor_id'],a['family_role'],a['story_lead'],mp[r]['actor'],
+        tgt[mp[r]['actor']]['canonical_actor_id'],tgt[mp[r]['actor']]['family_role'],
+        tgt[mp[r]['actor']]['donor_source_actor_id']] for r,a in src.items()}
+assert set(src)==set(mp) and full=={m['actor'] for m in mp.values()} and len(src)==len(full)==13
+assert style.hashval(reg)==style._JFCH02_REGISTRY and c['story_sha256']==sha(P/source_spec['story_lock'])==style._JFCH02_SKY01_STORY
+assert c['source_sha256']==clock['source_sha256'] and c['source_clock_sha256']==sha(P/s['source_clock'])
+assert c['beats']==read(source_spec['story_lock'])['beats']
+source_inv=read('source-sky01-inventory.json');assert source_actual['inventory_sha256']==sha(P/'source-sky01-inventory.json')
+assert source_actual['native_sha256']==plan['reference_sky01_native_sha256']=='5f4b34b14843e018b995c53fc1d82e695731afb883611746d1eb9e21a1a81b90' and sha(P/'source-sky01-active-stock.json')==plan['reference_sky01_actual_stock_sha256']=='a2b18afbf740ed2b61afef1e641f5b22e2cd6512e739da683138f11cb6b369cd'
+assert style.native_cast_required(P,source_spec,c,clock,refdeps,source_inv,source_actual,donor)==set(source_actual['actor_identities'])
+for a in source_actual['actor_identities']:
+    old=donor['actor_identities'][a];new=source_actual['actor_identities'][a]
+    assert all(new[k]==old[k] for k in ('rig','skin','hair','face'))
+    assert all((new[k]==old[k])==(c['targets'][a]['wardrobe']=='preserve') for k in ('wardrobe_design','wardrobe_appearance'))
+
+authored={'purple.blond-leader','purple.long-brown','purple.short-dark','fam.grandmother'}
+assert s['episode']=='JFCH02' and s['scene']=='neutral_donor_gallery_not_scene' and plan['selection_scope']=='producer_authored_existing_four_NEUTRAL_DONORS_only'
+assert plan['source_comparison_pose']=='NEUTRAL_DONOR_NOT_SOURCE_SCENE_POSE'
+assert s['output_ordinals']==[0,0] and s['blender_first_frame']==1 and set(inv['actors'])==set(actual['actor_identities'])==authored
+assert not inv['art'] and not inv['prop_anchors'] and not plan['positions']
+assert {x['actor'] for x in plan['portraits']}==authored and len(plan['portraits'])==len({x['id'] for x in plan['portraits']})==4
+for a in authored:
+ assert not c['targets'][a].get('identity_overrides') and actual['actor_identities'][a]==donor['actor_identities'][a]
 assert set(plan['exact_authored_role_face_states'])==authored
+extract=read('extract-proof.json')
+assert extract['native_sha256']==plan['native_sha256'] and extract['authentic_full13_native_sha256']==donor['native_sha256'] and set(extract['roles'])==authored
+active=authored
 proof=read('C07M2-genuine-Misc-donor-evidence.json')
 assert proof['new_donor_native_sha256']==donor['native_sha256'] and proof['authorized_archive_sha256']=='4d5f34b6c796979abba2c9a845d3f81625b630a953684bffee3249cf2a84a89f'
-assert sum(1 for x in proof['roles'] if x in active)==7
+assert sum(1 for x in proof['roles'] if x in active)==4
 for actor in authored:
     q=proof['roles'][actor]
     assert len(q['states'])>=1 and q['head_object'] in {v['object'] for v in inv['actors'][actor]['parts']}
@@ -63,8 +80,8 @@ for actor in authored:
     assert len(matches)==1 and matches[0]['packed_bytes_sha256']==row['expected_misc_packed_sha256']
     assert row['expected_misc_index'] in {x['misc_index'] for x in q['states']}
 for row in plan['portraits']+plan['positions']:
- n=row['output_ordinal'];i=clock['output_to_source_ordinal'][n]
- assert s['output_ordinals'][0]<=n<=s['output_ordinals'][1] and row['source_ordinal']==i and row['source_pts']==clock['source_pts'][i] and row['time_base']==clock['time_base']
+ n=row['source_reference_output_ordinal'];i=clock['output_to_source_ordinal'][n]
+ assert row['output_ordinal']==0 and n>169 and n<len(clock['output_to_source_ordinal']) and row['source_ordinal']==i and row['source_pts']==clock['source_pts'][i] and row['time_base']==clock['time_base']
  assert isinstance(row['id'],str) and re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,60}',row['id'])
  beat=next(x for x in c['beats'] if x['source_ordinals'][0]<=i<=x['source_ordinals'][1])
  if row.get('actor'):
@@ -73,5 +90,5 @@ for row in plan['portraits']+plan['positions']:
   assert type(row['yaw_deg']) in (int,float) and math.isfinite(row['yaw_deg']) and -180<=row['yaw_deg']<=180
  else:
   assert sorted(set(row['roles']))==sorted(set(beat['roles'])) and len(row['roles'])==len(set(row['roles']))
-out.write_text(json.dumps({'schema':1,'scope':'Actual one-frame stock collector authentic identity/locale/whole donor and source mapping only. CHARACTER REVIEW ONLY; physical/cinematic full provider collect, stock V1.1 init and witness lock remain required.','plan_sha256':sha(P/'character-review-plan.json'),'native_sha256':plan['native_sha256'],'source_sha256':plan['source_sha256'],'donor_snapshot_sha256':plan['donor_snapshot_sha256'],'active_all_roles':sorted(active),'actual_protected_identity_and_exact_stock_wardrobe_policy_verified':True,'actual_snapshot_sha256':sha(snap),'provider_actual_runtime_sha256':sha(run/'actual-runtime.json'),'actual_collector_receipt_sha256':sha(run/'actual-one-frame-stock-receipt.json'),'closure':'Clean temp stock collection with only exact native, source clock, inventory and listed current live external dependencies; closure guard passed without bypass.','language':language,'status':'REVIEW_ONLY_ADMITTED_NO_PRODUCTION_LOCK'},indent=2)+'\n')
+out.write_text(json.dumps({'schema':1,'scope':'Actual four existing neutral donor-only objects exact six region identity to independent full13, source role reference separately bound. No active scene roster, no new costume/pose, no scene/V1.1 approval.','plan_sha256':sha(P/'character-review-plan.json'),'native_sha256':plan['native_sha256'],'source_sha256':plan['source_sha256'],'donor_snapshot_sha256':plan['donor_snapshot_sha256'],'actual_neutral_donor_roles':sorted(active),'all_six_existing_neutral_identity_regions_exact':True,'actual_snapshot_sha256':sha(snap),'provider_actual_runtime_sha256':sha(run/'actual-runtime.json'),'actual_collector_receipt_sha256':sha(run/'actual-one-frame-stock-receipt.json'),'closure':'Clean temp stock collection with only exact native, source clock, inventory and listed current live external dependencies; closure guard passed without bypass.','language':language,'status':'REVIEW_ONLY_ADMITTED_NO_PRODUCTION_LOCK'},indent=2)+'\n')
 print(out)

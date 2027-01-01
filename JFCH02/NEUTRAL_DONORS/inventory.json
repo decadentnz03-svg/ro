@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "actors": {
+    "purple.blond-leader": {
+      "parts": [
+        {
+          "part_id": "root",
+          "object": "Sky02 purple.blond-leader root"
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite Torso",
+          "object": "Sky02 purple.blond-leader BlondWhite Torso",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.blond-leader BlondWhite Torso"
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite | Torso",
+          "object": "Sky02 purple.blond-leader BlondWhite | Torso",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite Head",
+          "object": "Sky02 purple.blond-leader BlondWhite Head",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.blond-leader BlondWhite Head"
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite | Head",
+          "object": "Sky02 purple.blond-leader BlondWhite | Head",
+          "material_roles": {
+            "0": "face"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite Left Arm",
+          "object": "Sky02 purple.blond-leader BlondWhite Left Arm",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.blond-leader BlondWhite Left Arm"
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite | Left Arm",
+          "object": "Sky02 purple.blond-leader BlondWhite | Left Arm",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite Right Arm",
+          "object": "Sky02 purple.blond-leader BlondWhite Right Arm",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.blond-leader BlondWhite Right Arm"
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite | Right Arm",
+          "object": "Sky02 purple.blond-leader BlondWhite | Right Arm",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite Left Leg",
+          "object": "Sky02 purple.blond-leader BlondWhite Left Leg",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.blond-leader BlondWhite Left Leg"
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite | Left Leg",
+          "object": "Sky02 purple.blond-leader BlondWhite | Left Leg",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite Right Leg",
+          "object": "Sky02 purple.blond-leader BlondWhite Right Leg",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.blond-leader BlondWhite Right Leg"
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite | Right Leg",
+          "object": "Sky02 purple.blond-leader BlondWhite | Right Leg",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite new rounded hair cap",
+          "object": "Sky02 purple.blond-leader BlondWhite new rounded hair cap",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite original lock 0",
+          "object": "Sky02 purple.blond-leader BlondWhite original lock 0",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite original lock 1",
+          "object": "Sky02 purple.blond-leader BlondWhite original lock 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite original lock 2",
+          "object": "Sky02 purple.blond-leader BlondWhite original lock 2",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite original lock 3",
+          "object": "Sky02 purple.blond-leader BlondWhite original lock 3",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite original lock 4",
+          "object": "Sky02 purple.blond-leader BlondWhite original lock 4",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite original earcup -1",
+          "object": "Sky02 purple.blond-leader BlondWhite original earcup -1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.blond-leader BlondWhite original earcup 1",
+          "object": "Sky02 purple.blond-leader BlondWhite original earcup 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        }
+      ],
+      "absent_regions": {
+        "skin": "Original face mat contains skin; other body regions have neutral clothing in independent donor."
+      }
+    },
+    "purple.short-dark": {
+      "parts": [
+        {
+          "part_id": "root",
+          "object": "Sky02 purple.short-dark root"
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue Torso",
+          "object": "Sky02 purple.short-dark SkyBlue Torso",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.short-dark SkyBlue Torso"
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue | Torso",
+          "object": "Sky02 purple.short-dark SkyBlue | Torso",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue Head",
+          "object": "Sky02 purple.short-dark SkyBlue Head",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.short-dark SkyBlue Head"
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue | Head",
+          "object": "Sky02 purple.short-dark SkyBlue | Head",
+          "material_roles": {
+            "0": "face"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue Left Arm",
+          "object": "Sky02 purple.short-dark SkyBlue Left Arm",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.short-dark SkyBlue Left Arm"
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue | Left Arm",
+          "object": "Sky02 purple.short-dark SkyBlue | Left Arm",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue Right Arm",
+          "object": "Sky02 purple.short-dark SkyBlue Right Arm",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.short-dark SkyBlue Right Arm"
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue | Right Arm",
+          "object": "Sky02 purple.short-dark SkyBlue | Right Arm",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue Left Leg",
+          "object": "Sky02 purple.short-dark SkyBlue Left Leg",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.short-dark SkyBlue Left Leg"
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue | Left Leg",
+          "object": "Sky02 purple.short-dark SkyBlue | Left Leg",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue Right Leg",
+          "object": "Sky02 purple.short-dark SkyBlue Right Leg",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.short-dark SkyBlue Right Leg"
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue | Right Leg",
+          "object": "Sky02 purple.short-dark SkyBlue | Right Leg",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue new rounded hair cap",
+          "object": "Sky02 purple.short-dark SkyBlue new rounded hair cap",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original lock 0",
+          "object": "Sky02 purple.short-dark SkyBlue original lock 0",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original lock 1",
+          "object": "Sky02 purple.short-dark SkyBlue original lock 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original lock 2",
+          "object": "Sky02 purple.short-dark SkyBlue original lock 2",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original lock 3",
+          "object": "Sky02 purple.short-dark SkyBlue original lock 3",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original lock 4",
+          "object": "Sky02 purple.short-dark SkyBlue original lock 4",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original lock 5",
+          "object": "Sky02 purple.short-dark SkyBlue original lock 5",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original lock 6",
+          "object": "Sky02 purple.short-dark SkyBlue original lock 6",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original earcup -1",
+          "object": "Sky02 purple.short-dark SkyBlue original earcup -1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.short-dark SkyBlue original earcup 1",
+          "object": "Sky02 purple.short-dark SkyBlue original earcup 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        }
+      ],
+      "absent_regions": {
+        "skin": "Original face mat contains skin; other body regions have neutral clothing in independent donor."
+      }
+    },
+    "purple.long-brown": {
+      "parts": [
+        {
+          "part_id": "root",
+          "object": "Sky02 purple.long-brown root"
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette Torso",
+          "object": "Sky02 purple.long-brown Brunette Torso",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.long-brown Brunette Torso"
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette | Torso",
+          "object": "Sky02 purple.long-brown Brunette | Torso",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette Head",
+          "object": "Sky02 purple.long-brown Brunette Head",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.long-brown Brunette Head"
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette | Head",
+          "object": "Sky02 purple.long-brown Brunette | Head",
+          "material_roles": {
+            "0": "face"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette Left Arm",
+          "object": "Sky02 purple.long-brown Brunette Left Arm",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.long-brown Brunette Left Arm"
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette | Left Arm",
+          "object": "Sky02 purple.long-brown Brunette | Left Arm",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette Right Arm",
+          "object": "Sky02 purple.long-brown Brunette Right Arm",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.long-brown Brunette Right Arm"
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette | Right Arm",
+          "object": "Sky02 purple.long-brown Brunette | Right Arm",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette Left Leg",
+          "object": "Sky02 purple.long-brown Brunette Left Leg",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.long-brown Brunette Left Leg"
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette | Left Leg",
+          "object": "Sky02 purple.long-brown Brunette | Left Leg",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette Right Leg",
+          "object": "Sky02 purple.long-brown Brunette Right Leg",
+          "native_joint": true,
+          "rest_id": "native part Sky02 purple.long-brown Brunette Right Leg"
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette | Right Leg",
+          "object": "Sky02 purple.long-brown Brunette | Right Leg",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette new rounded hair cap",
+          "object": "Sky02 purple.long-brown Brunette new rounded hair cap",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original long lock -1 0",
+          "object": "Sky02 purple.long-brown Brunette original long lock -1 0",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original long lock -1 1",
+          "object": "Sky02 purple.long-brown Brunette original long lock -1 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original long lock -1 2",
+          "object": "Sky02 purple.long-brown Brunette original long lock -1 2",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original long lock 1 0",
+          "object": "Sky02 purple.long-brown Brunette original long lock 1 0",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original long lock 1 1",
+          "object": "Sky02 purple.long-brown Brunette original long lock 1 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original long lock 1 2",
+          "object": "Sky02 purple.long-brown Brunette original long lock 1 2",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original part 0",
+          "object": "Sky02 purple.long-brown Brunette original part 0",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original part 1",
+          "object": "Sky02 purple.long-brown Brunette original part 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original part 2",
+          "object": "Sky02 purple.long-brown Brunette original part 2",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original part 3",
+          "object": "Sky02 purple.long-brown Brunette original part 3",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original part 4",
+          "object": "Sky02 purple.long-brown Brunette original part 4",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original earcup -1",
+          "object": "Sky02 purple.long-brown Brunette original earcup -1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 purple.long-brown Brunette original earcup 1",
+          "object": "Sky02 purple.long-brown Brunette original earcup 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        }
+      ],
+      "absent_regions": {
+        "skin": "Original face mat contains skin; other body regions have neutral clothing in independent donor."
+      }
+    },
+    "fam.grandmother": {
+      "parts": [
+        {
+          "part_id": "root",
+          "object": "Sky02 fam.grandmother root"
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite Torso",
+          "object": "Sky02 fam.grandmother BlondWhite Torso",
+          "native_joint": true,
+          "rest_id": "native part Sky02 fam.grandmother BlondWhite Torso"
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite | Torso",
+          "object": "Sky02 fam.grandmother BlondWhite | Torso",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite Head",
+          "object": "Sky02 fam.grandmother BlondWhite Head",
+          "native_joint": true,
+          "rest_id": "native part Sky02 fam.grandmother BlondWhite Head"
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite | Head",
+          "object": "Sky02 fam.grandmother BlondWhite | Head",
+          "material_roles": {
+            "0": "face"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite Left Arm",
+          "object": "Sky02 fam.grandmother BlondWhite Left Arm",
+          "native_joint": true,
+          "rest_id": "native part Sky02 fam.grandmother BlondWhite Left Arm"
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite | Left Arm",
+          "object": "Sky02 fam.grandmother BlondWhite | Left Arm",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite Right Arm",
+          "object": "Sky02 fam.grandmother BlondWhite Right Arm",
+          "native_joint": true,
+          "rest_id": "native part Sky02 fam.grandmother BlondWhite Right Arm"
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite | Right Arm",
+          "object": "Sky02 fam.grandmother BlondWhite | Right Arm",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite Left Leg",
+          "object": "Sky02 fam.grandmother BlondWhite Left Leg",
+          "native_joint": true,
+          "rest_id": "native part Sky02 fam.grandmother BlondWhite Left Leg"
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite | Left Leg",
+          "object": "Sky02 fam.grandmother BlondWhite | Left Leg",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite Right Leg",
+          "object": "Sky02 fam.grandmother BlondWhite Right Leg",
+          "native_joint": true,
+          "rest_id": "native part Sky02 fam.grandmother BlondWhite Right Leg"
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite | Right Leg",
+          "object": "Sky02 fam.grandmother BlondWhite | Right Leg",
+          "material_roles": {
+            "0": "wardrobe"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite new rounded hair cap",
+          "object": "Sky02 fam.grandmother BlondWhite new rounded hair cap",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite silver curl 0",
+          "object": "Sky02 fam.grandmother BlondWhite silver curl 0",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite silver curl 1",
+          "object": "Sky02 fam.grandmother BlondWhite silver curl 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite silver curl 2",
+          "object": "Sky02 fam.grandmother BlondWhite silver curl 2",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite silver curl 3",
+          "object": "Sky02 fam.grandmother BlondWhite silver curl 3",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite silver curl 4",
+          "object": "Sky02 fam.grandmother BlondWhite silver curl 4",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite silver bun",
+          "object": "Sky02 fam.grandmother BlondWhite silver bun",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite original lens frame -1 0",
+          "object": "Sky02 fam.grandmother BlondWhite original lens frame -1 0",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite original lens frame -1 1",
+          "object": "Sky02 fam.grandmother BlondWhite original lens frame -1 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite original lens frame -1 2",
+          "object": "Sky02 fam.grandmother BlondWhite original lens frame -1 2",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite original lens frame -1 3",
+          "object": "Sky02 fam.grandmother BlondWhite original lens frame -1 3",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite original lens frame 1 0",
+          "object": "Sky02 fam.grandmother BlondWhite original lens frame 1 0",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite original lens frame 1 1",
+          "object": "Sky02 fam.grandmother BlondWhite original lens frame 1 1",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite original lens frame 1 2",
+          "object": "Sky02 fam.grandmother BlondWhite original lens frame 1 2",
+          "material_roles": {
+            "0": "hair"
+          }
+        },
+        {
+          "part_id": "Sky02 fam.grandmother BlondWhite original lens frame 1 3",
+          "object": "Sky02 fam.grandmother BlondWhite original lens frame 1 3",
+          "material_roles": {
+            "0": "hair"
+          }
+        }
+      ],
+      "absent_regions": {
+        "skin": "Original face mat contains skin; other body regions have neutral clothing in independent donor."
+      }
+    }
+  },
+  "art": {},
+  "cameras": [
+    "Donor evidence camera"
+  ],
+  "prop_anchors": {},
+  "support_probes": []
+}
