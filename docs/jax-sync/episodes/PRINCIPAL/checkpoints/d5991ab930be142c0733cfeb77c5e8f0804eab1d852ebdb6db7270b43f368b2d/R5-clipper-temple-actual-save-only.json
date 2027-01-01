@@ -1,0 +1,252 @@
+{
+  "episode": "PRINCIPAL",
+  "scene_id": "SCENE01",
+  "scope": "actual narrow local V1 source clipper stance f0-72, current full R4b draft and GH complete draft preserved, source QA unresolved; no actual R5 render or source PASS yet",
+  "source_reason": "Actual independent QA5 whole-scene source review found CLIPPER-POSE still materially open: source Mom holds clipper beside temple with diagonal sleeve, R4b held higher/behind. SET-CAMERA residual accepted transparent, no global rebuild.",
+  "actual_save": {
+    "same_original_R4b_base_sha256": "23106cb17b838d091e49f837f1cfcf48fd83d3622a5ab2300384923ae40fff42",
+    "actual_new_R5_native_sha256": "aa1e7e2b167543aa548145df5c86d6f733444fd99adc84195907b3ab80625f42",
+    "source_scope": "f0\u201372 exact existing native Mom Left Arm rotation only; source f73 turn and rest unchanged, root/QA5 approved actual material fix after complete R4b draft; no formal final approval",
+    "source_relative_objective": "actual source grid f0 24 52 71 72 target near Mom temple, diagonal upper hand/grip; current scene camera unchanged; no source 3D guessed",
+    "prior_projection_cost": 1.902920503981915,
+    "actual_new_projection_cost": 0.16804612679767544,
+    "old_native_quaternion": [
+      0.05707956477999687,
+      -0.9898929595947266,
+      0.07870084047317505,
+      0.10324716567993164
+    ],
+    "new_native_quaternion": [
+      -0.415237158536911,
+      -0.6340982913970947,
+      0.6519568562507629,
+      -0.021209154278039932
+    ],
+    "candidate_projection_count": 9449,
+    "actual_early_BVH_zero_unintended": true,
+    "actual_late_arm_curve_keys_identical": true,
+    "actual_late_arm_evaluated_quaternion_identical_all57": true,
+    "native_fixed_clipper_parent_and_local_grip": true,
+    "actual_anchor_projections": [
+      {
+        "ordinal": 0,
+        "source_pts": 0,
+        "old_tip_xy": [
+          0.5801859498023987,
+          0.6200088262557983
+        ],
+        "old_grip_xy": [
+          0.5183204412460327,
+          0.5900670886039734
+        ],
+        "source_relative_tip_target_xy": [
+          0.6410814523696899,
+          0.5683035254478455
+        ],
+        "source_relative_grip_target_xy": [
+          0.6626537442207336,
+          0.506316065788269
+        ],
+        "actual_new_tip_xy": [
+          0.6378329396247864,
+          0.5615032911300659
+        ],
+        "actual_new_grip_xy": [
+          0.6407903432846069,
+          0.5129843950271606
+        ],
+        "actual_grip_gap": 0.0,
+        "all73_actual_triangle_BVH_zero_unintended": true
+      },
+      {
+        "ordinal": 24,
+        "source_pts": 6144,
+        "old_tip_xy": [
+          0.5926294326782227,
+          0.6325132846832275
+        ],
+        "old_grip_xy": [
+          0.521400511264801,
+          0.5977029204368591
+        ],
+        "source_relative_tip_target_xy": [
+          0.6620737314224243,
+          0.5727767944335938
+        ],
+        "source_relative_grip_target_xy": [
+          0.6868457794189453,
+          0.5015308856964111
+        ],
+        "actual_new_tip_xy": [
+          0.6572608351707458,
+          0.5643308758735657
+        ],
+        "actual_new_grip_xy": [
+          0.6606703400611877,
+          0.5091681480407715
+        ],
+        "actual_grip_gap": 0.0,
+        "all73_actual_triangle_BVH_zero_unintended": true
+      },
+      {
+        "ordinal": 38,
+        "source_pts": 9728,
+        "old_tip_xy": [
+          0.6006444096565247,
+          0.6406528353691101
+        ],
+        "old_grip_xy": [
+          0.5233199000358582,
+          0.6026259064674377
+        ],
+        "source_relative_tip_target_xy": [
+          0.6755648255348206,
+          0.5756585001945496
+        ],
+        "source_relative_grip_target_xy": [
+          0.7024109959602356,
+          0.4984005391597748
+        ],
+        "actual_new_tip_xy": [
+          0.6696032881736755,
+          0.56606525182724
+        ],
+        "actual_new_grip_xy": [
+          0.6733075380325317,
+          0.5066644549369812
+        ],
+        "actual_grip_gap": 0.0,
+        "all73_actual_triangle_BVH_zero_unintended": true
+      },
+      {
+        "ordinal": 48,
+        "source_pts": 12288,
+        "old_tip_xy": [
+          0.6067554354667664,
+          0.6469298601150513
+        ],
+        "old_grip_xy": [
+          0.5247478485107422,
+          0.6064066290855408
+        ],
+        "source_relative_tip_target_xy": [
+          0.685796320438385,
+          0.5778805613517761
+        ],
+        "source_relative_grip_target_xy": [
+          0.7142437696456909,
+          0.4960118234157562
+        ],
+        "actual_new_tip_xy": [
+          0.6789245009422302,
+          0.567366361618042
+        ],
+        "actual_new_grip_xy": [
+          0.6828553676605225,
+          0.5047550201416016
+        ],
+        "actual_grip_gap": 0.0,
+        "all73_actual_triangle_BVH_zero_unintended": true
+      },
+      {
+        "ordinal": 52,
+        "source_pts": 13312,
+        "old_tip_xy": [
+          0.609296977519989,
+          0.6495618224143982
+        ],
+        "old_grip_xy": [
+          0.5253325700759888,
+          0.6079890727996826
+        ],
+        "source_relative_tip_target_xy": [
+          0.6900404095649719,
+          0.5788140892982483
+        ],
+        "source_relative_grip_target_xy": [
+          0.7191581130027771,
+          0.4950207769870758
+        ],
+        "actual_new_tip_xy": [
+          0.6827785968780518,
+          0.567905068397522
+        ],
+        "actual_new_grip_xy": [
+          0.6868041753768921,
+          0.5039637088775635
+        ],
+        "actual_grip_gap": 0.0,
+        "all73_actual_triangle_BVH_zero_unintended": true
+      },
+      {
+        "ordinal": 71,
+        "source_pts": 18176,
+        "old_tip_xy": [
+          0.6222034692764282,
+          0.6631453633308411
+        ],
+        "old_grip_xy": [
+          0.5282183289527893,
+          0.6161393523216248
+        ],
+        "source_relative_tip_target_xy": [
+          0.7115384936332703,
+          0.583663821220398
+        ],
+        "source_relative_grip_target_xy": [
+          0.7440820336341858,
+          0.4900345504283905
+        ],
+        "actual_new_tip_xy": [
+          0.7021444439888,
+          0.5706440806388855
+        ],
+        "actual_new_grip_xy": [
+          0.706654965877533,
+          0.49999573826789856
+        ],
+        "actual_grip_gap": 0.0,
+        "all73_actual_triangle_BVH_zero_unintended": true
+      },
+      {
+        "ordinal": 72,
+        "source_pts": 18432,
+        "old_tip_xy": [
+          0.7112948894500732,
+          0.6240634322166443
+        ],
+        "old_grip_xy": [
+          0.6741862893104553,
+          0.5795094966888428
+        ],
+        "source_relative_tip_target_xy": [
+          0.7612805366516113,
+          0.5510253310203552
+        ],
+        "source_relative_grip_target_xy": [
+          0.7737724781036377,
+          0.45907899737358093
+        ],
+        "actual_new_tip_xy": [
+          0.9666012525558472,
+          0.5408270359039307
+        ],
+        "actual_new_grip_xy": [
+          0.9702712893486023,
+          0.4662841856479645
+        ],
+        "actual_grip_gap": 0.0,
+        "all73_actual_triangle_BVH_zero_unintended": true
+      }
+    ],
+    "no_formal_scene_PASS": true
+  },
+  "actual_save_complete_utc": "2026-12-31T00:22:27Z",
+  "actual_save_process_wall_seconds": 11.440056058,
+  "actual_peak_RSS_KiB": 376936,
+  "actual_anchor_guard_pending": "Early source relative projection strongly improved; actual f72 reverse source target still risk right-edge crop due existing camera/pose. Real 0/38/71/72/73 anchors and independent source view required. Do not claim f72 visual pass. If material, solve actual same native shoulder two-camera visibility rather than one-frame camera teleport/fake grip.",
+  "actual_R4b_original_full_native_and_GH_outputs_unchanged": true,
+  "affected_only_reuse_rule": "Current R5 same original native rig, exact unchanged f73-129 shoulder evaluation numerical proof saved; actual full scene dependency equivalence and actual sample frame witness before any prior raw reuse. No unrelated scene changes or old QA signatures reused.",
+  "private_checkpoint_sha256": "a05960d0347c1ba516471b7f1771525754101e383e0bac57e703d5efb629e4a7",
+  "not_formal_PASS": true
+}

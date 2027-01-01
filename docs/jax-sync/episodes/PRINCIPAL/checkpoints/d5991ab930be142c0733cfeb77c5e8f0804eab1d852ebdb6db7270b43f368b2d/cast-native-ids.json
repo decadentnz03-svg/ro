@@ -1,0 +1,2536 @@
+{
+  "upstream_sha": "80a4d152e7f34c38513b5b0d8279552b41dc468f",
+  "asset_version": "PRINCIPAL-RECOVERY-PREFLIGHT-R3",
+  "native_body_fingerprint": "08ad2a3cf26692d2855c1e8619ebe86153bf48b84b74d9ccb35df8330e61a01f",
+  "native_cast_sha256": "ea5532dd23e8616675489b1f9d042465968446b4ad31b8b6e589ea971c658020",
+  "cast": [
+    {
+      "id": "JAX_HAIR",
+      "role": "Jax (same actor as bald)",
+      "actor_root": "Jax",
+      "source_refs": [
+        0,
+        38,
+        72,
+        783
+      ],
+      "actor_scale": 0.92,
+      "skin": "efbd79",
+      "hair_donor": "jax",
+      "hair_tone": "101113",
+      "wardrobe": "jax",
+      "witness_misc": 116,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": null,
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "JAX_BALD",
+      "role": "Jax (explicit shaved story variant)",
+      "actor_root": "JaxBald",
+      "source_refs": [
+        100,
+        130,
+        382,
+        1733,
+        2018,
+        2194
+      ],
+      "actor_scale": 0.92,
+      "skin": "efbd79",
+      "hair_donor": null,
+      "hair_tone": null,
+      "wardrobe": "jax",
+      "witness_misc": 102,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": null,
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "MOM",
+      "role": "Jax mother (not principal mother)",
+      "actor_root": "Mom",
+      "source_refs": [
+        0,
+        38,
+        72,
+        100
+      ],
+      "actor_scale": 1.0,
+      "skin": "edc7a1",
+      "hair_donor": "theo",
+      "hair_tone": "b8c0c8",
+      "wardrobe": "mom",
+      "witness_misc": 24,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Actual source long flowing straight silhouette; removed visible wrong tied bun/short blunt R2 mantle, lengthened exact native donor accessory locally. Original six body pieces, head/misc unchanged.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "BLONDE",
+      "role": "Blonde classmate",
+      "actor_root": "BLONDE",
+      "source_refs": [
+        130,
+        146,
+        174
+      ],
+      "actor_scale": 0.87,
+      "skin": "efd1a0",
+      "hair_donor": "theo",
+      "hair_tone": "d3aa43",
+      "wardrobe": "blonde",
+      "witness_misc": 102,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Source short side-swept blond, remove ponytail donor mismatch.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "BRUNETTE",
+      "role": "Brunette classmate",
+      "actor_root": "BRUNETTE",
+      "source_refs": [
+        130,
+        146
+      ],
+      "actor_scale": 0.87,
+      "skin": "bf8559",
+      "hair_donor": "theo",
+      "hair_tone": "20130f",
+      "wardrobe": "brunette",
+      "witness_misc": 102,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Actual source long flowing straight silhouette; removed visible wrong tied bun/short blunt R2 mantle, lengthened exact native donor accessory locally. Original six body pieces, head/misc unchanged.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "PRINCIPAL",
+      "role": "Principal, independent of Jax Dad",
+      "actor_root": "PRINCIPAL",
+      "source_refs": [
+        174,
+        220,
+        1432,
+        1619,
+        1860
+      ],
+      "actor_scale": 1.045,
+      "skin": "d8b28b",
+      "hair_donor": null,
+      "hair_tone": null,
+      "wardrobe": "principal",
+      "witness_misc": 44,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": null,
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "TEACHER",
+      "role": "Teacher green sweater",
+      "actor_root": "TEACHER",
+      "source_refs": [
+        321,
+        351,
+        382
+      ],
+      "actor_scale": 1.0,
+      "skin": "e4ba90",
+      "hair_donor": "remy",
+      "hair_tone": "4c2218",
+      "wardrobe": "teacher",
+      "witness_misc": 1,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Source swept dark auburn teacher fringe; different from lunchlady.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "BULLY_BACKPACK",
+      "role": "Same bully with red backpack",
+      "actor_root": "BULLY_BACKPACK",
+      "source_refs": [
+        475,
+        500,
+        578
+      ],
+      "actor_scale": 0.93,
+      "skin": "edbe8d",
+      "hair_donor": "cap",
+      "hair_tone": "d51912",
+      "wardrobe": "bully",
+      "witness_misc": 102,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": null,
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "BULLY_NO_BACKPACK",
+      "role": "Same bully after bag transfer",
+      "actor_root": "BULLY_NO_BACKPACK",
+      "source_refs": [
+        620,
+        680
+      ],
+      "actor_scale": 0.93,
+      "skin": "edbe8d",
+      "hair_donor": "cap",
+      "hair_tone": "d51912",
+      "wardrobe": "bully",
+      "witness_misc": 102,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": null,
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "LUNCHLADY",
+      "role": "Lunch staff auburn swept hair",
+      "actor_root": "LUNCHLADY",
+      "source_refs": [
+        836,
+        852,
+        884,
+        1108
+      ],
+      "actor_scale": 1.0,
+      "skin": "e9c7a0",
+      "hair_donor": "remy",
+      "hair_tone": "a64225",
+      "wardrobe": "lunchlady",
+      "witness_misc": 18,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Source distinct swept auburn with extended rear tips.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "TEAM_BLUE",
+      "role": "Blue plaid dark bangs",
+      "actor_root": "TEAM_BLUE",
+      "source_refs": [
+        1150,
+        1165,
+        1295
+      ],
+      "actor_scale": 0.91,
+      "skin": "deb38c",
+      "hair_donor": "jax",
+      "hair_tone": "0d1014",
+      "wardrobe": "team_blue",
+      "witness_misc": 18,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Source dark continuous fringe over eyes; broaden existing hair-only strands, retain native face texture.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "TEAM_RED",
+      "role": "Teammate red sports top",
+      "actor_root": "TEAM_RED",
+      "source_refs": [
+        1150,
+        1165,
+        1190,
+        1295
+      ],
+      "actor_scale": 0.92,
+      "skin": "965830",
+      "hair_donor": "jax",
+      "hair_tone": "14110f",
+      "wardrobe": "team_red",
+      "witness_misc": 18,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": null,
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "OPP_RED",
+      "role": "Opponent red shirt + distressed denim",
+      "actor_root": "OPP_RED",
+      "source_refs": [
+        1224,
+        1259
+      ],
+      "actor_scale": 0.93,
+      "skin": "9e5631",
+      "hair_donor": "jax",
+      "hair_tone": "161017",
+      "wardrobe": "opp_red",
+      "witness_misc": 98,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Source short thick jagged black hair, remove long curly wrong shape.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "OPP_NERD",
+      "role": "Opponent pale N3RD bib",
+      "actor_root": "OPP_NERD",
+      "source_refs": [
+        1224,
+        1259,
+        1921
+      ],
+      "actor_scale": 0.92,
+      "skin": "e6c5a7",
+      "hair_donor": "remy",
+      "hair_tone": "4b2420",
+      "wardrobe": "nerd",
+      "witness_misc": 98,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": null,
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "PRINCIPALS_MOM",
+      "role": "Principal mother, gray rolled coiffure",
+      "actor_root": "PRINCIPALS_MOM",
+      "source_refs": [
+        1806,
+        1860,
+        1921,
+        1979,
+        2018
+      ],
+      "actor_scale": 0.92,
+      "skin": "e3bf9d",
+      "hair_donor": "rolled",
+      "hair_tone": "96999e",
+      "wardrobe": "grandma",
+      "witness_misc": 24,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Three thicker rounded overlapping source gray rolls.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "QUEUE_BROWN",
+      "role": "Brown-haired cafeteria queue extra",
+      "actor_root": "QUEUE_BROWN",
+      "source_refs": [
+        836,
+        852,
+        2059
+      ],
+      "actor_scale": 0.87,
+      "skin": "e1bc91",
+      "hair_donor": "theo",
+      "hair_tone": "56301e",
+      "wardrobe": "queue",
+      "witness_misc": 1,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Actual source long flowing straight silhouette; removed visible wrong tied bun/short blunt R2 mantle, lengthened exact native donor accessory locally. Original six body pieces, head/misc unchanged.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "CAFE_DARK",
+      "role": "Dark-haired cafeteria extra",
+      "actor_root": "CAFE_DARK",
+      "source_refs": [
+        2059,
+        2109,
+        2161
+      ],
+      "actor_scale": 0.88,
+      "skin": "d7ac87",
+      "hair_donor": "theo",
+      "hair_tone": "201710",
+      "wardrobe": "cafe_dark",
+      "witness_misc": 1,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Actual source long flowing straight silhouette; removed visible wrong tied bun/short blunt R2 mantle, lengthened exact native donor accessory locally. Original six body pieces, head/misc unchanged.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    },
+    {
+      "id": "CAFE_PINK",
+      "role": "Brown-haired pink cafeteria extra",
+      "actor_root": "CAFE_PINK",
+      "source_refs": [
+        2059,
+        2109,
+        2161
+      ],
+      "actor_scale": 0.88,
+      "skin": "ddb488",
+      "hair_donor": "theo",
+      "hair_tone": "6e3928",
+      "wardrobe": "cafe_pink",
+      "witness_misc": 1,
+      "native_parts": [
+        {
+          "part": "Torso",
+          "native_geometry_sha256": "676e1ccf17160c4c78288d26c739ca1f58f0d916e86f66fb85cf8c1dbc0fea58",
+          "joint_suffix": "Torso",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Head",
+          "native_geometry_sha256": "0022e05962a209e6a346c551f159b73fe1853fb00163de3efcdc9e235eb7e24d",
+          "joint_suffix": "Head",
+          "pivot": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "topology_vertex_count": 517,
+          "polygon_count": 846,
+          "source_uv_unchanged": false,
+          "head_native_misc_projection": true
+        },
+        {
+          "part": "Left Arm",
+          "native_geometry_sha256": "a874ba875ef2315dbfc27867f7f9fdf84c78e8b5572a3210a217531b250fc56e",
+          "joint_suffix": "Left Arm",
+          "pivot": [
+            -1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Arm",
+          "native_geometry_sha256": "b08652c2f5996e7cc76a2615b3b4cfedcd8e4b2ed1755281c0033273cd6111ab",
+          "joint_suffix": "Right Arm",
+          "pivot": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "center_offset": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Left Leg",
+          "native_geometry_sha256": "5b4f391528b57380e8c759c562077dccb8ba86b840f9d034ad6729e605521964",
+          "joint_suffix": "Left Leg",
+          "pivot": [
+            -0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        },
+        {
+          "part": "Right Leg",
+          "native_geometry_sha256": "b2e7212c2a5ed98e8741b75d8e7d5c48d01ee45d21485858149716310ecae5ee",
+          "joint_suffix": "Right Leg",
+          "pivot": [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          "center_offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "topology_vertex_count": 42,
+          "polygon_count": 44,
+          "source_uv_unchanged": true,
+          "head_native_misc_projection": false
+        }
+      ],
+      "native_geometry_topology_verified": true,
+      "cosmetic_hair_repair": "Actual source long flowing straight silhouette; removed visible wrong tied bun/short blunt R2 mantle, lengthened exact native donor accessory locally. Original six body pieces, head/misc unchanged.",
+      "nonface_head_fix": {
+        "face_polygons_native_misc": 236,
+        "nonface_polygons_matching_skin": 610,
+        "reason": "R1 collapsed nonface UV rendered white back; constant skin material on nonface only; original Misc pixels and UV projection retained."
+      },
+      "qa_status": "FRESH_DUAL_CAST_PASS_ONLY"
+    }
+  ]
+}

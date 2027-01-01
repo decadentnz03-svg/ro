@@ -1,0 +1,15 @@
+# Actual GitHub Actions capability and reconstruction evidence
+
+Scope: technical capability, not source/artistic pass. Only standard public GitHub hosted Ubuntu runner, authorized public inputs. Exact original references, raw native and licensed/restricted rig/texture files not committed or uploaded as output. All user delivery remains video only; internal stills are not final deliverables.
+
+| Actual run | Stage | Result |
+| --- | --- | --- |
+| [52754073861](https://github.com/decadentnz03-svg/ro/actions/runs/52754073861) | Frozen public T1 one frame | SUCCESS; 270x480 RGB decoded actual PNG |
+| [52754901411](https://github.com/decadentnz03-svg/ro/actions/runs/52754901411) | SUPERHERO f77 first reconstruction | FAIL before render: pinned BasisU binary lacked execute bit. Public donor clone, exact cash asset, Blender/dependency setup succeeded. |
+| [52755489021](https://github.com/decadentnz03-svg/ro/actions/runs/52755489021) | SUPERHERO f77 corrected reconstruction | SUCCESS: genuine new native generated and rendered inside runner from authorized public pinned inputs, no raw source/native in artifact. Source visual QA pending. |
+
+T1 run exact native SHA `67e4d38004c58212c52f0a462712dbf6d6ef028e54e1d714bc166599c0d20f19`; commit `a721dd0aad4cec070377a73325a97279894964ac`; actual render 25.802s, Blender4.3.2, 2 threads/2 samples; PNG SHA `c774863e976a8101ae89a06ca57dfd8f5be68654a0ffd16806d59454b3b47d17`; artifact 18242078539, 184598B, downloaded ZIP SHA `6919bc7e452de2699ec5d6a4195c22c58be0f6a83ca84cae007c1bd945092982`, readback PNG actual decoded RGB 270x480. No JAX preview.
+
+SUPERHERO corrected run exact commit `a81e3de06f1bf613e656be96305380c3df0d3945`, public recipe manifest `8f0f60e155171530d8268e3d535b89a9b162f3aeef34a4681f327f1711339911`. Actual render duration logged 17.84s, 540x960 RGB. Artifact 18242778836, 546726B ZIP independently downloaded, SHA `431e4cd1712cb0a1b1b09f7922a18837b3e164604f0635a85e384db2a80e647e`; exactly one derived PNG plus compact numeric proof, PNG SHA `8197720e92dd0e07d4e025e566c97f746e64b8b0c974ed74162248fadb195f66` and actual decoded RGB SHA `a45f5114e817c754a9d7bcc729c3780e12e4c2d0f220b34dc28fb82f34e7633f`. Receipt states original 16 rigid-body fingerprint checks, original Misc clean reopen, exact CC0 model donor and verified conversion, numeric f77 world equivalence passed. Fresh native SHA `0a3d0cd56fee0a28687c6c05a089482afc111559dde8081bacfb20c89c0a4190` is distinct from cloud candidate SHA `55665150591aa55ba83314c07757c81df401985bf60da5b52bbc5cbc52b6e963`; **not the same file or source visual pass**. Never blend frames across these native run identities. Full separate scene render and exact private source-comparison review required.
+
+This demonstrates real standard runner execution; public artifact is accessible under the owner's explicit authorization. Private exact wardrobe or other dependencies require approved restricted runner input rather than a public upload. No unlimited or paid compute promise: observe actual workflow limits and budget. Prior failed attempts retained; never state they rendered.
