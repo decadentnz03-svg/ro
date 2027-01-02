@@ -1,0 +1,45 @@
+{
+  "measured_same_configured_output": "360x640,60fps,20 EEVEE samples,2 threads, one fresh native per hosted job, nine bounded chunks; same configured settings not proof same runner hardware/performance.",
+  "actual_measured_receipts": [
+    {
+      "actual_run_id": "52857862850",
+      "actual_receipt_sha256": "9ed89b670ab4e5daf780b58bbd1ce9a7b402d7d5ab588761ccde7205f4e509ce",
+      "actual_frames": 130,
+      "actual_blender_frame_wall_seconds_sum": 1733.2271116570014,
+      "median_actual_frame_wall_s": 13.183073310000054,
+      "median_warm_frame_wall_s": 13.157559193999987,
+      "median_cold_first_frame_wall_s": 13.540070372999935,
+      "actual_process_chunk_walls_sum_seconds": 1739.241612671,
+      "max_actual_process_peak_RSS_kib": 4416972,
+      "actual_clean_native_readback_s": 3.043855635,
+      "actual_lossless_encode_s": 0.4226219839999885,
+      "actual_compact_encode_s": 0.7792392579999614
+    },
+    {
+      "actual_run_id": "52878194283",
+      "actual_receipt_sha256": "f8493332bc81da44979e8d892dd3523462e887887ca130f2354c2ee1a83a8fda",
+      "actual_frames": 130,
+      "actual_blender_frame_wall_seconds_sum": 2258.256146672998,
+      "median_actual_frame_wall_s": 17.157393004000028,
+      "median_warm_frame_wall_s": 17.147895384000094,
+      "median_cold_first_frame_wall_s": 17.80548146299998,
+      "actual_process_chunk_walls_sum_seconds": 2265.0501563110006,
+      "max_actual_process_peak_RSS_kib": 5097420,
+      "actual_clean_native_readback_s": 3.7682817630000045,
+      "actual_lossless_encode_s": 0.4973737280001842,
+      "actual_compact_encode_s": 0.9832616710000366
+    }
+  ],
+  "actual_current_R5d_log_UTC": {
+    "run_created": "2026-12-31T01:23:28Z",
+    "runner_boot_log": "2026-12-31T01:23:36.0448247Z",
+    "actual_fresh_native_saved": "2026-12-31T01:24:40.1406054Z",
+    "actual_clean_native_readback": "2026-12-31T01:24:43.8955101Z",
+    "first_actual_frame_saved": "2026-12-31T01:25:25.9802870Z",
+    "last_actual_frame_saved": "2026-12-31T02:02:30.052506Z",
+    "first_to_last_actual_frame_saved_seconds": 2224.072219,
+    "actual_artifact_created": "2026-12-31T02:02:36Z"
+  },
+  "causal_limit": "Measured R5d warm/frame process throughput slower than R4b; do not infer cause merely from concurrency or small source correction. Host and resource differences not isolated. Next jobs record queue/setup/native/clean readback/renderer/encode/verification separately; use actual benchmark and fair memory.",
+  "no_extra_rerender_performed_for_benchmark": true
+}

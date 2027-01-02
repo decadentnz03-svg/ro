@@ -1,0 +1,38 @@
+{
+  "schema": "jax-chunks/1",
+  "native": {
+    "path": "owner-authorized-packed-native.blend",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "renderer": {
+    "path": "blender-executable",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "driver": {
+    "path": "blender_chunk_driver.py",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "authorization": {
+    "path": "private-actual-scene-authorization.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "source_timing": {
+    "path": "private-source-pts-index.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "extra_inputs": {},
+  "settings": {
+    "scene": "Scene",
+    "engine": "BLENDER_EEVEE_NEXT",
+    "width": 360,
+    "height": 640,
+    "samples": 8,
+    "threads": 2,
+    "fps_num": 60,
+    "fps_den": 1,
+    "first_native_frame": 1,
+    "first_source_ordinal": 0,
+    "frame_count": 252,
+    "runtime_tag": "replace-with-actual-renderer-build-device-os"
+  }
+}

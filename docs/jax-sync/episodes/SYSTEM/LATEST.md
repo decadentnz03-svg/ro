@@ -1,5 +1,5 @@
 # SYSTEM — latest documentation checkpoint
 
-[Open checkpoint docs](checkpoints/386c137d7fd6c2450b5bb24814537e029461af4244eec2540078b4227009340b/) · 78 files. [Exact inventory](checkpoints/386c137d7fd6c2450b5bb24814537e029461af4244eec2540078b4227009340b/CHECKPOINT.json).
+[Open checkpoint docs](checkpoints/aa92567bbaa3204f016407c6d6c6cc73ad744315ef930a77ffa889e8cf0435f4/) · 88 files. [Exact inventory](checkpoints/aa92567bbaa3204f016407c6d6c6cc73ad744315ef930a77ffa889e8cf0435f4/CHECKPOINT.json).
 
 This is documentation/recovery evidence, not a visual or scene PASS. Native media/rigs remain private.
