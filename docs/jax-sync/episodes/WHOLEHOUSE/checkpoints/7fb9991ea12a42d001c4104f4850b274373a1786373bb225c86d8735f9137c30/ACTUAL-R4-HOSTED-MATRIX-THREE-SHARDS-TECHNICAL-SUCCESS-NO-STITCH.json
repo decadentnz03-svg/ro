@@ -1,0 +1,289 @@
+{
+  "actual_cloud_pixels_mixed": false,
+  "actual_first_strict_block": "actual cross-host complete static/mesh/material/image mismatch",
+  "actual_head": "447436257b5c155c78f41732dd12c3ab9edd1d73",
+  "actual_live_observation_sha256": "80b584b6bee72d18f4240d69ab39167b7ab5e4e0a792160c846a04887a85d368",
+  "actual_pairs": [
+    {
+      "actual_CPU_models": [
+        "Intel(R) Xeon(R) 6975P-C",
+        "Intel(R) Xeon(R) 6973P-C"
+      ],
+      "actual_all453_world_physical_equal": true,
+      "actual_all_common_RGB_exact": true,
+      "actual_changed_mesh_fields": [
+        "ordered_edges_sha256",
+        "ordered_polygon_winding_material_index_smoothing_sha256",
+        "actual_named_UV_layers",
+        "actual_corner_normals_sha256"
+      ],
+      "actual_changed_object_names": [
+        "Detail",
+        "Detail.001",
+        "Detail.002",
+        "Detail.003",
+        "Detail.004",
+        "Detail.005",
+        "Detail.006",
+        "Detail.007"
+      ],
+      "actual_equal_mesh_registry_count": 515,
+      "actual_kernels": [
+        "7.0.0-1021-aws",
+        "7.0.0-1024-azure"
+      ],
+      "actual_mesh_coordinates_equal": true,
+      "actual_mesh_count_each": [
+        516,
+        516
+      ],
+      "actual_mesh_weights_equal": true,
+      "actual_object_count_each": [
+        6343,
+        6343
+      ],
+      "actual_runtime_equal": false,
+      "actual_runtime_mismatched_keys": [
+        "actual_CPU_semantics",
+        "actual_kernel_release"
+      ],
+      "actual_shared_decoded_RGB_witness_ordinals": [
+        0,
+        20,
+        93,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        160,
+        185,
+        265,
+        308,
+        380,
+        440,
+        452
+      ],
+      "actual_single_changed_mesh_vertex_edge_polygon_count": [
+        222,
+        460,
+        240
+      ],
+      "actual_static_equal": false,
+      "pair": [
+        "LEFT",
+        "MIDDLE"
+      ]
+    },
+    {
+      "actual_CPU_models": [
+        "Intel(R) Xeon(R) 6975P-C",
+        "INTEL(R) XEON(R) PLATINUM 8573C"
+      ],
+      "actual_all453_world_physical_equal": true,
+      "actual_all_common_RGB_exact": true,
+      "actual_changed_mesh_fields": [
+        "ordered_edges_sha256",
+        "ordered_polygon_winding_material_index_smoothing_sha256",
+        "actual_named_UV_layers",
+        "actual_corner_normals_sha256"
+      ],
+      "actual_changed_object_names": [
+        "Detail",
+        "Detail.001",
+        "Detail.002",
+        "Detail.003",
+        "Detail.004",
+        "Detail.005",
+        "Detail.006",
+        "Detail.007"
+      ],
+      "actual_equal_mesh_registry_count": 515,
+      "actual_kernels": [
+        "7.0.0-1021-aws",
+        "7.0.0-1024-azure"
+      ],
+      "actual_mesh_coordinates_equal": true,
+      "actual_mesh_count_each": [
+        516,
+        516
+      ],
+      "actual_mesh_weights_equal": true,
+      "actual_object_count_each": [
+        6343,
+        6343
+      ],
+      "actual_runtime_equal": false,
+      "actual_runtime_mismatched_keys": [
+        "actual_CPU_semantics",
+        "actual_kernel_release"
+      ],
+      "actual_shared_decoded_RGB_witness_ordinals": [
+        0,
+        20,
+        93,
+        160,
+        185,
+        265,
+        308,
+        380,
+        440,
+        452
+      ],
+      "actual_single_changed_mesh_vertex_edge_polygon_count": [
+        222,
+        460,
+        240
+      ],
+      "actual_static_equal": false,
+      "pair": [
+        "LEFT",
+        "RIGHT"
+      ]
+    },
+    {
+      "actual_CPU_models": [
+        "Intel(R) Xeon(R) 6973P-C",
+        "INTEL(R) XEON(R) PLATINUM 8573C"
+      ],
+      "actual_all453_world_physical_equal": true,
+      "actual_all_common_RGB_exact": true,
+      "actual_changed_mesh_fields": [
+        "ordered_edges_sha256",
+        "ordered_polygon_winding_material_index_smoothing_sha256",
+        "actual_named_UV_layers",
+        "actual_corner_normals_sha256"
+      ],
+      "actual_changed_object_names": [
+        "Detail",
+        "Detail.001",
+        "Detail.002",
+        "Detail.003",
+        "Detail.004",
+        "Detail.005",
+        "Detail.006",
+        "Detail.007"
+      ],
+      "actual_equal_mesh_registry_count": 515,
+      "actual_kernels": [
+        "7.0.0-1024-azure",
+        "7.0.0-1024-azure"
+      ],
+      "actual_mesh_coordinates_equal": true,
+      "actual_mesh_count_each": [
+        516,
+        516
+      ],
+      "actual_mesh_weights_equal": true,
+      "actual_object_count_each": [
+        6343,
+        6343
+      ],
+      "actual_runtime_equal": false,
+      "actual_runtime_mismatched_keys": [
+        "actual_CPU_semantics"
+      ],
+      "actual_shared_decoded_RGB_witness_ordinals": [
+        0,
+        20,
+        93,
+        160,
+        185,
+        265,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        308,
+        380,
+        440,
+        452
+      ],
+      "actual_single_changed_mesh_vertex_edge_polygon_count": [
+        222,
+        460,
+        240
+      ],
+      "actual_static_equal": false,
+      "pair": [
+        "MIDDLE",
+        "RIGHT"
+      ]
+    }
+  ],
+  "actual_run_conclusion": "success",
+  "actual_run_id": 53074969238,
+  "actual_shards": {
+    "LEFT": {
+      "actual_all453_world_physical_sha256": "7f3d0d8b349877f2f1e8619ad2c7df313b05b6359a62f7af294eddc981515b3d",
+      "actual_extra_witness_count": 12,
+      "actual_fresh_hosted_native_sha256": "5fc5c1e366da6782e1d6e13c438ea6873807bc47d1670229f274fe12d5df825d",
+      "actual_independent_shard_verification_sha256": "860d00522c6a9bfac1f293b25417718051b5afcf54b91327419e2c6f7f7c6cbd",
+      "actual_independently_decoded_core_count": 151,
+      "actual_job_id": "164351045061",
+      "actual_live_log_sha256": "8d43b4b9c09ab7319c93757ec6ffd57ec87998031da65bdfe3f4cf0adaccde23",
+      "actual_own_runner_technical_success": true,
+      "actual_runtime_sha256": "e28cf95df72813abc9baba4039afe34a310e1abaf4f6d0017344c7a516d9387a",
+      "actual_server_artifact_id": "18377362880",
+      "actual_server_zip_bytes": 36504809,
+      "actual_server_zip_sha256": "5b82c100d456457309f49221bf8dd82e9d85a287bb5c45b42339435ff5a8bc52",
+      "actual_static_semantics_sha256": "e78c2123a2efdc61bfa3eb9c45c516fd3c52e7e5ae2695deef9a01413f930da0",
+      "actual_true_saved_ordinals_count": 163
+    },
+    "MIDDLE": {
+      "actual_all453_world_physical_sha256": "7f3d0d8b349877f2f1e8619ad2c7df313b05b6359a62f7af294eddc981515b3d",
+      "actual_extra_witness_count": 17,
+      "actual_fresh_hosted_native_sha256": "c8779252252b7397ff5db459aae26224e2006adf8e12213b5b4c9142219a49e0",
+      "actual_independent_shard_verification_sha256": "4c71b06d7cea9039f44689b28c2480d17cf602fb31da369fa8d3b6800997c716",
+      "actual_independently_decoded_core_count": 151,
+      "actual_job_id": "164351045344",
+      "actual_live_log_sha256": "3bec9f021d26e7f887502932e3d56683d087fdbd268a68efff502bca56f38d68",
+      "actual_own_runner_technical_success": true,
+      "actual_runtime_sha256": "90776e903a983d5f5e4b1a60d23ba65b0d1580856c9b47c2fd64b8f4017dec64",
+      "actual_server_artifact_id": "18378477104",
+      "actual_server_zip_bytes": 36424166,
+      "actual_server_zip_sha256": "acf377112b978b3a4ded54faff782449eb22d997ea6d80a98be12b215d680662",
+      "actual_static_semantics_sha256": "dc3be920b1b63cca035b50051e7df71ce60c2800dce5b30a93281f0eb157e34d",
+      "actual_true_saved_ordinals_count": 168
+    },
+    "RIGHT": {
+      "actual_all453_world_physical_sha256": "7f3d0d8b349877f2f1e8619ad2c7df313b05b6359a62f7af294eddc981515b3d",
+      "actual_extra_witness_count": 11,
+      "actual_fresh_hosted_native_sha256": "13b3a46932bcfdefb83ee009fd639c2725cedaf6b5e0ceed9d6b48e8582b9cd3",
+      "actual_independent_shard_verification_sha256": "7c89d21f3e7f0eb492d25dc7bd4ea792697736687d815c40a1bde4d3e07f2c78",
+      "actual_independently_decoded_core_count": 151,
+      "actual_job_id": "164351045321",
+      "actual_live_log_sha256": "6b0da7cb70f778ded000be97e1459432d6b0ad7779302ecbdebd47a55456736b",
+      "actual_own_runner_technical_success": true,
+      "actual_runtime_sha256": "080abec9948dd78ade521470a9b4884ffd60dd2a93d2d21aa7c8bd1fb1336189",
+      "actual_server_artifact_id": "18377328209",
+      "actual_server_zip_bytes": 26204819,
+      "actual_server_zip_sha256": "2f9c203c063235ea3ff6d60a504375a5e1f73ca02af5091936456eb29063e543",
+      "actual_static_semantics_sha256": "bce39c5191954d75a2699caa26a81933eaefe6e4fb27abdd0383aaefe78541c0",
+      "actual_true_saved_ordinals_count": 162
+    }
+  },
+  "actual_source_cold_scene_PASS": false,
+  "actual_strict_compare_log_sha256": "e28f17f42affe990ed29155adf05d36c62ea528513d800557c126921d129f655",
+  "actual_strict_compare_rc": 1,
+  "actual_strict_compare_receipt_sha256": "5b15c9ac5bc3865dafa23d0c585b3a9cfab03c2d0d5c5b434a730875a5a214bf",
+  "actual_whole_assembly_performed": false,
+  "future_proposal_only": {
+    "actual_affected_source_free_numeric_helpers_hidden_at_current_native_zero_and_declared_hide_render": true,
+    "actual_cause_unordered_iteration_proved": false,
+    "actual_original_procedural_generator": "scripts/stage.py at upstream commit 80a4d152e7f34c38513b5b0d8279552b41dc468f, blob 3dc1077a74761ead32dab404e2d6874d8d2fd294, part/oval/actor lines 69\u201385 and 255\u2013271, shared cached procedural UV sphere segments20/ring_count12",
+    "proposed_future_only": "Exact deterministic explicitly authored primitive vertex/face/edge indices with winding and per-corner UV/normal association preserved, or a pinned self-generated generic procedural helper input; verify exact static guard before render. Different actual CPU/kernel assignments independently prevent strict identical runtime, so use a single uniform standard job unless actual homogeneous compatible runtime plus exact mesh and shared decoded proofs pass. Never waive current mismatch, never mutate upstream or current artifacts. For a separately authorized future test, explicitly verify the hidden helper is outside all render-visible dependency paths (including material, modifiers and shadow/reflection contributions) and preflight static/runtime equivalence before expensive jobs. Any prospective host-independent render-runtime semantic normalization must be separately reviewed against actual projection/raster overlap and exact render-visible dependency evidence; no current scope or acceptance change."
+  },
+  "status": "ACTUAL_GITHUB_THREE_INDEPENDENT_TECHNICAL_SHARD_SUCCESSES_STRICT_CURRENT_MATRIX_ASSEMBLY_BLOCKED"
+}
