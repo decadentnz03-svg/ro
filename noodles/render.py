@@ -41,8 +41,8 @@ scene.render.image_settings.quality=95
 scene.render.use_persistent_data=True
 scene.world=bpy.data.worlds.new('Courtyard light')
 scene.world.use_nodes=True
-scene.world.node_tree.nodes['Background'].inputs[0].default_value=(.62,.78,1.,1.)
-scene.world.node_tree.nodes['Background'].inputs[1].default_value=.68
+scene.world.node_tree.nodes['Background'].inputs[0].default_value=(.49,.71,1.,1.)
+scene.world.node_tree.nodes['Background'].inputs[1].default_value=.47
 scene.cycles.samples=int(os.getenv('SAMPLES','9'))
 scene.render.resolution_percentage=int(os.getenv('SIZE','100'))
 scene.cycles.max_bounces=3
@@ -68,9 +68,9 @@ def light(name, kind, location, target, energy, tint):
     return data
 
 
-light('Amber sun','SUN',(7,11,-7),(0,0,0),3.6,(1,.77,.46)).angle=.14
+light('Amber sun','SUN',(7,11,-7),(0,0,0),4.7,(1,.83,.57)).angle=.14
 light('Softbox','AREA',(-4,8,6),(0,4,0),540,(1,.88,.74)).size=6
-light('Edge','AREA',(4,8,-3),(0,4,0),720,(1,.74,.38)).size=3.2
+light('Edge','AREA',(4,8,-3),(0,4,0),1040,(1,.8,.45)).size=3.2
 
 @lru_cache(None)
 def cast_material(color, atlas, face):
@@ -115,7 +115,7 @@ def cast_mesh(key,color,tex,kind):
         poly.use_smooth=True
         for idx in poly.loop_indices:
             u,v=vertices[mesh.loops[idx].vertex_index][6:8]
-            uvs.data[idx].uv=(u,1-v)
+            uvs.data[idx].uv=(u,1-v+(.065 if key=="head" else 0))
     mesh.normals_split_custom_set_from_vertices([n.normalized() for n in normals])
     return mesh
 

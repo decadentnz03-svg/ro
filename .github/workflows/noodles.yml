@@ -54,12 +54,12 @@ jobs:
       - name: Stage review poses
         working-directory: project/jax_donut
         run: |
-          PYTHONPATH=../../noodles:.:../studio:.. ../../.venv/bin/python ../../noodles/export_cast.py "$RUNNER_TEMP/cast" "0,6,12,16,20,31,47,71"
+          PYTHONPATH=../../noodles:.:../studio:.. ../../.venv/bin/python ../../noodles/export_cast.py "$RUNNER_TEMP/cast" "0,7,13,17,20,30,47,71,112,182,242,314,403,532,622,687,803"
       - name: Check the shove, the falling food and the reaction
         run: SIZE=34 SAMPLES=4 blender -b -t 4 --python-exit-code 1 --python noodles/render.py -- . "$RUNNER_TEMP/cast" stills
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
-          name: hook-check
+          name: staging-check
           path: stills/*.jpg
           if-no-files-found: error
           retention-days: 5
