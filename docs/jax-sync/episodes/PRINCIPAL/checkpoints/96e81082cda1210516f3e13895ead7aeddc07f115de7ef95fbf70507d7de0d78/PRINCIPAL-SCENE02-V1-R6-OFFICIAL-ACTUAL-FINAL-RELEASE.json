@@ -1,0 +1,58 @@
+{
+  "status": "ACTUAL OFFICIAL WHOLE V1 SCENE02 AND TYPED INBOUND STRICT EXIT0 APPROVED",
+  "episode": "PRINCIPAL",
+  "version": "V1",
+  "scene_id": "SCENE02",
+  "source_ordinals": [
+    130,
+    274
+  ],
+  "actual_frames": 145,
+  "actual_fps": 60,
+  "source_sha256": "aecc03f6061811819399625638e9268feda546d54be36248199711124be41dfc",
+  "actual_current_native_sha256": "2b533cc548fe893c291028b70db34c4c6d3c108c5ac04d22da0c4cff49d43408",
+  "actual_current_lossless_RGB_master_sha256": "2472defc993a1ab91d67a1616a5264ee519da0703dde30af0d6bf0dae02c2532",
+  "actual_current_compact_user_delivery_sha256": "d435074705372c193a1517644297bc844f488cd3f9876ccd532cd93e099ae5ee",
+  "actual_user_video_delivered": true,
+  "actual_official_scene_basis_sha256": "c0a5b176e3c74ec657c3a891124ff677df9a3321dbb578a5caa1495e1d300c1b",
+  "actual_official_inbound_basis_sha256": "f9d45ab7e426881bc76b77776bd272fe48b6a8e62a5db944aefc3f787e3f0415",
+  "actual_prior_approved_remote_scene_basis_sha256": "44cedb910a78241b1ca86a199672316ff5e0946ee55b3990bb4dcf7c874e12ad",
+  "actual_exact_final_dual_ledger_sha256": "00f0951aff4949baf824106ff4728abcf7fa87062c7de25aab46cdf216c8f24f",
+  "actual_strict_checker_exit": 0,
+  "actual_gate_log_sha256": "e4bcc9e738089b90571eec27de625fc8a56590cc6d0e09caca310ebe1a0b8367",
+  "actual_checked_source_context_equivalence_sha256": "bb2b4905cdd448ff65716d6898d28aabef02a5d712ff26cf92da155c16db5975",
+  "actual_checked_old_partial65_exclusion_equivalence_sha256": "6863ffbfa8d3c688449d3ea9bf514e9dd35a844fc077040c446504f6cb9b1223",
+  "actual_exact_checker_code": [
+    {
+      "name": "pr_scene2_remote_predecessor.py",
+      "sha256": "06bec2ffc62c4bf563e89e0511bcd17dcf19a0a14f009cab52741e1471a19104"
+    },
+    {
+      "name": "pr_scene2_source_context_rehydration.py",
+      "sha256": "2d8c7d82466c1e1a437b07ab9ca502110cc7caf578fb121922d8cb7fc67dfea8"
+    },
+    {
+      "name": "pr_scene2_old_exclusion_rehydration.py",
+      "sha256": "ea9c65c6236a257c7a719715dbeb51f50961c244422757a653bae05a88c1d514"
+    },
+    {
+      "name": "check_scene_ledger.py",
+      "sha256": "d290256f8af4bba40b9e9636098268fbf86f7367b3e444c4d3703d8264c1930c"
+    },
+    {
+      "name": "check_ledger.py",
+      "sha256": "568d651f8cd240fa42d3aa792fd563378db7a7af8efaf4f34b8f056285ce5500"
+    },
+    {
+      "name": "scene_ledger.schema.json",
+      "sha256": "274aef8dcfefbd111ecc4ed76294050a8be6accfed96b34fd31b488f050b474a"
+    }
+  ],
+  "actual_private_release_receipt_sha256": "b4326b7e84a49b3d9f6108d84536d319ec5c8622200df051b5c0e5982a469631",
+  "actual_independent_five_issue_retests_dual": true,
+  "actual_previous_remote_and_current_local_distinct_no_pixel_mix": true,
+  "no_fake_previous_local_scene_pass": true,
+  "actual_source_residuals_disclosed": "Original larger more frontal faces, less floor, peripheral cuffs, glint intensity and room fixture differences. Core actual original source action/humor/motion, role identity and native physical source correctness accepted by both. Not pixel parity or fake cold.",
+  "separate_V2_R4_current_local_actual_render_in_progress": true,
+  "next_V1_scene3_status": "Source-only exact f275\u2013466 analysis authorized, no new native production until fresh actual scene scope and approvals."
+}

@@ -1,0 +1,126 @@
+{
+  "scope": "Uniform corrected R5d cloud 33 actual raw, no old/GH pixels, independent GH full130 separately running. No formal scene PASS.",
+  "actual_current_native_sha256": "025f9316a5334715908e51168ca15afa4014f7782fc928d8e48e9b039912af8c",
+  "actual_verified_raw_count": 33,
+  "actual_new_batches_since17": [
+    {
+      "actual_batch": 2,
+      "current_native_sha256": "025f9316a5334715908e51168ca15afa4014f7782fc928d8e48e9b039912af8c",
+      "actual_ordinals": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "actual_batch_receipt_sha256": "24c0ebc30a4c068e72986f57ce25005b386d0cb5c0e2be1bae5f389ff2ff82ee",
+      "actual_batch_frame_RGB_SHA256s": [
+        {
+          "ordinal": 9,
+          "source_pts": 2304,
+          "actual_RGB_sha256": "c37c7cd0ef8aa95305e5e9e26150f2d39f94440852e9cc75ce7649b554d85a98"
+        },
+        {
+          "ordinal": 10,
+          "source_pts": 2560,
+          "actual_RGB_sha256": "57d96edf79a3cecf39e9772a6693b4de14522e389129343f8eb43f9f08976587"
+        },
+        {
+          "ordinal": 11,
+          "source_pts": 2816,
+          "actual_RGB_sha256": "0868fede0c6b8621cf1c0a0d66451dac4bf27a8b81e0b3d6e27e2123057edbb1"
+        },
+        {
+          "ordinal": 12,
+          "source_pts": 3072,
+          "actual_RGB_sha256": "b77c8dc46c4617abddfb2508c9bc891628b4e63041212705a094403be89c57bd"
+        },
+        {
+          "ordinal": 13,
+          "source_pts": 3328,
+          "actual_RGB_sha256": "00e2ddce2d6205b8dcd85c75f579df27f164811dd2b8bfc1e34a741be3b0574c"
+        },
+        {
+          "ordinal": 14,
+          "source_pts": 3584,
+          "actual_RGB_sha256": "53ca2a845b6271ff7308785bdfedfc4bb26d2c1420b983cb95b6ac865b51b304"
+        },
+        {
+          "ordinal": 15,
+          "source_pts": 3840,
+          "actual_RGB_sha256": "a26794ff8f4278f2b33daf8243b2783d9180a128f24b81c804dc79a5245f0c33"
+        },
+        {
+          "ordinal": 16,
+          "source_pts": 4096,
+          "actual_RGB_sha256": "94613be341767394ff6a1d4c83a436f6fb0340331a1fe8ad566386f881dec038"
+        }
+      ],
+      "actual_total_after_batch": 25
+    },
+    {
+      "actual_batch": 3,
+      "current_native_sha256": "025f9316a5334715908e51168ca15afa4014f7782fc928d8e48e9b039912af8c",
+      "actual_ordinals": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "actual_batch_receipt_sha256": "83da3404d83bab19123f3a339b71f8cb4d519aa1bfa095223cf4bab2f169f353",
+      "actual_batch_frame_RGB_SHA256s": [
+        {
+          "ordinal": 17,
+          "source_pts": 4352,
+          "actual_RGB_sha256": "07d28a1aae2a73c658f16cb266251a140ed821cb02156dfb3e16611e491c1430"
+        },
+        {
+          "ordinal": 18,
+          "source_pts": 4608,
+          "actual_RGB_sha256": "411d3e8fe986e92a2d6194f94aa0532c2026e8517f516bea20374c20e48238fe"
+        },
+        {
+          "ordinal": 19,
+          "source_pts": 4864,
+          "actual_RGB_sha256": "bcaf858701b4e7bf7abd77d73511ea6c7ad54b59224f89726a151c0b67e9ef44"
+        },
+        {
+          "ordinal": 20,
+          "source_pts": 5120,
+          "actual_RGB_sha256": "759a8b5156b19dea6067a414775388403c5c31b1ea092e7a8419d4938dd10f69"
+        },
+        {
+          "ordinal": 21,
+          "source_pts": 5376,
+          "actual_RGB_sha256": "f77562b8f7b2df6e388b866c633afa1c8a6854194a1bc987ac1b5c3418ef3cd7"
+        },
+        {
+          "ordinal": 22,
+          "source_pts": 5632,
+          "actual_RGB_sha256": "af69e2519b1ff4582d281b10501ac57150572e3350b4469c55aebd7aafc46d0a"
+        },
+        {
+          "ordinal": 23,
+          "source_pts": 5888,
+          "actual_RGB_sha256": "ea87a76542cbb8bfe12925699dae9d37b6e03dcb5eecf31d4750015d7a90d862"
+        },
+        {
+          "ordinal": 24,
+          "source_pts": 6144,
+          "actual_RGB_sha256": "cc0613e4ba7022c5dc595a5dd4cd14fbb73f4c5e3e631dbf2353c93d1bc80753"
+        }
+      ],
+      "actual_total_after_batch": 33
+    }
+  ],
+  "actual_current_GH_run": 52878194283,
+  "actual_GH_current_state_last_connector_check": "build/readback/full130 step in_progress; no artifact yet",
+  "not_scene_approval": true
+}

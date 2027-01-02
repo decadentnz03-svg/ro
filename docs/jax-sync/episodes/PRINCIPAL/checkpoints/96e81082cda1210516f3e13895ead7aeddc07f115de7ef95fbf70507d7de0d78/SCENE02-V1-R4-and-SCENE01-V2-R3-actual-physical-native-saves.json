@@ -1,0 +1,69 @@
+{
+  "status": "ACTUAL_SEPARATE_NATIVE_SAVE_CANDIDATES_ONLY; FULL CURRENT INDEPENDENT NATIVE AUDIT, ACTUAL VISUAL DIRECTION AND FULL VIDEO QA PENDING",
+  "recorded_at": "2026-12-31T03:42:25.983595+00:00",
+  "V1_scene02": {
+    "current_native_sha256": "de9847653251ddb4999aba41c578fd9ca249da3808d5b4e21f1d53eb806a3e59",
+    "actual_save_proof_sha256": "ba7f2e545edb5dd98d914797c32f7954279b1bed109bf19c1cb06988aa6ce54b",
+    "prior_native_sha256": "7f31318948be5681c1283713ca7040eb84903fd4db996def204fa14171459165",
+    "prior_clean_readback_sha256": "e4901791dd0830ad27b4d39399dca040d81cbc442cf96ab138645b3c895237f8",
+    "source_range": [
+      130,
+      274
+    ],
+    "native_source_P03_44_frames_unchanged": true,
+    "actual_prior_R3_P04_contact_classes": [
+      "BLONDE outer arm with locker door/carcass",
+      "Jax outer arm with brunette native hair"
+    ],
+    "minimal_grounded_p04_blonde_X_delta_m": 0.225,
+    "brunette_Y_delta_m": -0.12,
+    "actual_Jax_new_shoulder_delta": 0,
+    "actual_selected_candidate_f174_no_BVH_hits": true,
+    "actual_selected_candidate_face_camera_ray_visibility_three_anchors": true,
+    "all_native_rig_camera_lighting_story_unchanged_from_R3": true,
+    "own_private_checkpoint_saved": true,
+    "independent_full145_native_and_current_source_visual": "PENDING"
+  },
+  "V2_scene01": {
+    "current_native_sha256": "65662c4148f7fee279fcfc5c2f4ba79420b0db758b6dc2b5c60297b59f418116",
+    "actual_save_proof_sha256": "ff3e71c1e90274192230e276cef957d1fe6f7ad4dc700175d6c95b4bae970aff",
+    "prior_native_sha256": "872ea6d411e906a850020aa9bf520873814d90eca943b60fdb83a3c7e420c1db",
+    "prior_full214_actual_readback_sha256": "437d1a4a9fc0111a13c2db2911cc940310b284f87045ae403e3ebd4cf83fd55c",
+    "source_story_reference": [
+      0,
+      129
+    ],
+    "output_range": [
+      0,
+      213
+    ],
+    "output_fps": 60,
+    "previous_actual_unintended_detached_hair_contact_frames": 63,
+    "actual_new_detached_hair_candidate_true_mesh_range": [
+      105,
+      213
+    ],
+    "actual_new_candidate_unintended_hits": 0,
+    "actual_initial_attachment_separation_f105_106_only": [
+      [
+        105,
+        0.34156033920589834
+      ],
+      [
+        106,
+        0.31933171045966446
+      ]
+    ],
+    "actual_source_causal_hair_blob_handoff_visible_core_range": [
+      105,
+      117
+    ],
+    "actual_internal_candidate_core_visibility_frames": 13,
+    "actual_same_hair_compact_blob_and_parent": true,
+    "same_native_cameras_Misc_grip_except_detached_hair_trajectory": true,
+    "own_private_checkpoint_saved": true,
+    "independent_full214_native_and_new_creative_visual_cold_no_words_audio": "PENDING"
+  },
+  "no_prior_V1_relabel_or_claim_detached_hair_guard_existed": true,
+  "no_public_private_native_source_frames_media_or_private_backup_identifiers": true
+}

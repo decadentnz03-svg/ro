@@ -1,5 +1,5 @@
 # PRINCIPAL — latest documentation checkpoint
 
-[Open checkpoint docs](checkpoints/b5e784e693f0985ae4d2d1ad2e9413217f03e8635a46c75b29efaf4f1ca10645/) · 148 files. [Exact inventory](checkpoints/b5e784e693f0985ae4d2d1ad2e9413217f03e8635a46c75b29efaf4f1ca10645/CHECKPOINT.json).
+[Open checkpoint docs](checkpoints/96e81082cda1210516f3e13895ead7aeddc07f115de7ef95fbf70507d7de0d78/) · 149 files. [Exact inventory](checkpoints/96e81082cda1210516f3e13895ead7aeddc07f115de7ef95fbf70507d7de0d78/CHECKPOINT.json).
 
 This is documentation/recovery evidence, not a visual or scene PASS. Native media/rigs remain private.

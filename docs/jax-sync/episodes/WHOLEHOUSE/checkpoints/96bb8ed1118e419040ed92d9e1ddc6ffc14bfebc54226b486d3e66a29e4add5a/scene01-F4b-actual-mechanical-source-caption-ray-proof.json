@@ -1,0 +1,716 @@
+{
+  "current_actual_native_sha256": "5534e63d86b7a97aa4da412e20a7c301f0239c9ee2d30f6b99251099b8900b99",
+  "F4b_actual_source_caption_proof": {
+    "actual_input_F4_sha256": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988",
+    "actual_new_F4b_native_sha256": "5534e63d86b7a97aa4da412e20a7c301f0239c9ee2d30f6b99251099b8900b99",
+    "mechanical_only_native_caption_local_location_and_scale_factor": 0.12,
+    "actual_camera_clip_start": 0.03500000014901161,
+    "actual_projected_screen_bbox_max_abs_error": 7.30752944946289e-05,
+    "actual_before_F4_caption_ray": [
+      {
+        "ordinal": 0,
+        "source_pts": 0,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption",
+            "word": "WE",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.43847548961639404,
+              0.8301843404769897,
+              0.5574783086776733,
+              0.8618841171264648
+            ],
+            "camera_to_caption_distance_m": 1.076854001541778,
+            "actual_visible_ray_first_hit": "WH source native caption.029",
+            "actual_first_hit_distance_m": 1.072830857237366,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.001",
+            "word": "WE",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.4442410469055176,
+              0.8340895175933838,
+              0.5529535412788391,
+              0.8605747222900391
+            ],
+            "camera_to_caption_distance_m": 1.0733593225121634,
+            "actual_visible_ray_first_hit": "WH source native caption.029",
+            "actual_first_hit_distance_m": 1.0733593225121634,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 90,
+        "source_pts": 23040,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.016",
+            "word": "MOM",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.4098122715950012,
+              0.8296716213226318,
+              0.5901777744293213,
+              0.8623631000518799
+            ],
+            "camera_to_caption_distance_m": 1.0686488108178713,
+            "actual_visible_ray_first_hit": "WH source native caption.023",
+            "actual_first_hit_distance_m": 1.0646554562119142,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.017",
+            "word": "MOM",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.41421279311180115,
+              0.8335751295089722,
+              0.5857759714126587,
+              0.8610543012619019
+            ],
+            "camera_to_caption_distance_m": 1.0651274146532899,
+            "actual_visible_ray_first_hit": "WH source native caption.023",
+            "actual_first_hit_distance_m": 1.0651257716982374,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 144,
+        "source_pts": 36864,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.024",
+            "word": "SO",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.44936811923980713,
+              0.8296709060668945,
+              0.5520088076591492,
+              0.8623623847961426
+            ],
+            "camera_to_caption_distance_m": 1.0580920979711672,
+            "actual_visible_ray_first_hit": "WH source native caption.025",
+            "actual_first_hit_distance_m": 1.054140259859853,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.025",
+            "word": "SO",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.4539189636707306,
+              0.8335753083229065,
+              0.547458827495575,
+              0.8610536456108093
+            ],
+            "camera_to_caption_distance_m": 1.0545367363152383,
+            "actual_visible_ray_first_hit": "WH source native caption.025",
+            "actual_first_hit_distance_m": 1.0545364979039444,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 253,
+        "source_pts": 64768,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.048",
+            "word": "STILL",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.4018005132675171,
+              0.82967209815979,
+              0.6010525226593018,
+              0.8623619675636292
+            ],
+            "camera_to_caption_distance_m": 1.3248928969982698,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling",
+            "actual_first_hit_distance_m": 0.9530838352639687,
+            "actual_obstacle_before_caption": true
+          },
+          {
+            "font": "WH source native caption.049",
+            "word": "STILL",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.4061766564846039,
+              0.8335750699043274,
+              0.5966925621032715,
+              0.8610536456108093
+            ],
+            "camera_to_caption_distance_m": 1.3220540230252313,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling",
+            "actual_first_hit_distance_m": 0.9506135088396456,
+            "actual_obstacle_before_caption": true
+          }
+        ]
+      },
+      {
+        "ordinal": 279,
+        "source_pts": 71424,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.050",
+            "word": "INSIDE",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.3784593641757965,
+              0.8296715617179871,
+              0.6227336525917053,
+              0.8623617887496948
+            ],
+            "camera_to_caption_distance_m": 1.31576708209912,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling",
+            "actual_first_hit_distance_m": 0.9677850162494778,
+            "actual_obstacle_before_caption": true
+          },
+          {
+            "font": "WH source native caption.051",
+            "word": "INSIDE",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.3827459514141083,
+              0.8335747122764587,
+              0.6184536218643188,
+              0.8610536456108093
+            ],
+            "camera_to_caption_distance_m": 1.3129082737297975,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling",
+            "actual_first_hit_distance_m": 0.9652250517175278,
+            "actual_obstacle_before_caption": true
+          }
+        ]
+      },
+      {
+        "ordinal": 300,
+        "source_pts": 76800,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.054",
+            "word": "WAS",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.4123779237270355,
+              0.8296715021133423,
+              0.5835700035095215,
+              0.8623608946800232
+            ],
+            "camera_to_caption_distance_m": 1.2467418012425453,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling.001",
+            "actual_first_hit_distance_m": 0.8161689804796649,
+            "actual_obstacle_before_caption": true
+          },
+          {
+            "font": "WH source native caption.055",
+            "word": "WAS",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.41804903745651245,
+              0.8335738182067871,
+              0.5791404843330383,
+              0.8610529899597168
+            ],
+            "camera_to_caption_distance_m": 1.2437254663664326,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling.001",
+            "actual_first_hit_distance_m": 0.809485703132038,
+            "actual_obstacle_before_caption": true
+          }
+        ]
+      },
+      {
+        "ordinal": 310,
+        "source_pts": 79360,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.056",
+            "word": "STILL",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.40180227160453796,
+              0.8296721577644348,
+              0.6010532379150391,
+              0.8623619079589844
+            ],
+            "camera_to_caption_distance_m": 1.258183445157765,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling.001",
+            "actual_first_hit_distance_m": 0.846334887745028,
+            "actual_obstacle_before_caption": true
+          },
+          {
+            "font": "WH source native caption.057",
+            "word": "STILL",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.40617698431015015,
+              0.8335751295089722,
+              0.5966926217079163,
+              0.8610542416572571
+            ],
+            "camera_to_caption_distance_m": 1.2551946113498873,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling.001",
+            "actual_first_hit_distance_m": 0.83989637911371,
+            "actual_obstacle_before_caption": true
+          }
+        ]
+      },
+      {
+        "ordinal": 332,
+        "source_pts": 84992,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.058",
+            "word": "COOKING",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.3299313187599182,
+              0.8296710848808289,
+              0.668527364730835,
+              0.8623620867729187
+            ],
+            "camera_to_caption_distance_m": 1.2709251981960112,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling.001",
+            "actual_first_hit_distance_m": 0.9306125446482664,
+            "actual_obstacle_before_caption": true
+          },
+          {
+            "font": "WH source native caption.059",
+            "word": "COOKING",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.3340352177619934,
+              0.8335742354393005,
+              0.6644178032875061,
+              0.8610531687736511
+            ],
+            "camera_to_caption_distance_m": 1.267966449016239,
+            "actual_visible_ray_first_hit": "Interior integrated Complete interior ceiling.001",
+            "actual_first_hit_distance_m": 0.9243171125631964,
+            "actual_obstacle_before_caption": true
+          }
+        ]
+      },
+      {
+        "ordinal": 350,
+        "source_pts": 89600,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.064",
+            "word": "HIGHWAY",
+            "camera_local_caption_depth": -1.003749966621399,
+            "native_screen_bbox_xy_bottomup": [
+              0.32526323199272156,
+              0.8296713829040527,
+              0.6853051781654358,
+              0.8623619079589844
+            ],
+            "camera_to_caption_distance_m": 1.0589072899815424,
+            "actual_visible_ray_first_hit": "WH source native caption.023",
+            "actual_first_hit_distance_m": 1.0549509072745948,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.065",
+            "word": "HIGHWAY",
+            "camera_local_caption_depth": -1.0,
+            "native_screen_bbox_xy_bottomup": [
+              0.3293503522872925,
+              0.8335748910903931,
+              0.6772046685218811,
+              0.8610537648200989
+            ],
+            "camera_to_caption_distance_m": 1.0553533147883543,
+            "actual_visible_ray_first_hit": "WH source native caption.023",
+            "actual_first_hit_distance_m": 1.055353230070782,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      }
+    ],
+    "actual_after_F4b_caption_ray": [
+      {
+        "ordinal": 0,
+        "source_pts": 0,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption",
+            "word": "WE",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.4384412467479706,
+              0.8301841616630554,
+              0.5574772357940674,
+              0.8618861436843872
+            ],
+            "camera_to_caption_distance_m": 0.12922215541064958,
+            "actual_visible_ray_first_hit": "WH source native caption.001",
+            "actual_first_hit_distance_m": 0.12873956486032265,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.001",
+            "word": "WE",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.4442303776741028,
+              0.8340889811515808,
+              0.5529460310935974,
+              0.8605758547782898
+            ],
+            "camera_to_caption_distance_m": 0.1288029236734933,
+            "actual_visible_ray_first_hit": "WH source native caption.001",
+            "actual_first_hit_distance_m": 0.1288032034070735,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 90,
+        "source_pts": 23040,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.016",
+            "word": "MOM",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.40981659293174744,
+              0.8296735286712646,
+              0.590243399143219,
+              0.8623659014701843
+            ],
+            "camera_to_caption_distance_m": 0.12823832620477785,
+            "actual_visible_ray_first_hit": "WH source native caption.023",
+            "actual_first_hit_distance_m": 0.1277577007611104,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.017",
+            "word": "MOM",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.41424360871315,
+              0.8335813283920288,
+              0.5858433246612549,
+              0.8610627055168152
+            ],
+            "camera_to_caption_distance_m": 0.127815569918942,
+            "actual_visible_ray_first_hit": "WH source native caption.023",
+            "actual_first_hit_distance_m": 0.12781509339519168,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 144,
+        "source_pts": 36864,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.024",
+            "word": "SO",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.4493301808834076,
+              0.8296682238578796,
+              0.551965594291687,
+              0.8623628616333008
+            ],
+            "camera_to_caption_distance_m": 0.1269710837698196,
+            "actual_visible_ray_first_hit": "WH source native caption.025",
+            "actual_first_hit_distance_m": 0.1264968776640757,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.025",
+            "word": "SO",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.45389261841773987,
+              0.8335720300674438,
+              0.5474300384521484,
+              0.8610539436340332
+            ],
+            "camera_to_caption_distance_m": 0.1265441621079496,
+            "actual_visible_ray_first_hit": "WH source native caption.025",
+            "actual_first_hit_distance_m": 0.12654407206702248,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 253,
+        "source_pts": 64768,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.048",
+            "word": "STILL",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.4017965495586395,
+              0.8296713829040527,
+              0.6010591983795166,
+              0.8623682856559753
+            ],
+            "camera_to_caption_distance_m": 0.15898722114939973,
+            "actual_visible_ray_first_hit": "WH source native caption.049",
+            "actual_first_hit_distance_m": 0.15839383689535133,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.049",
+            "word": "STILL",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.4061736464500427,
+              0.8335732817649841,
+              0.5966862440109253,
+              0.8610527515411377
+            ],
+            "camera_to_caption_distance_m": 0.1586475323127023,
+            "actual_visible_ray_first_hit": "WH source native caption.047",
+            "actual_first_hit_distance_m": 0.15864586804896658,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 279,
+        "source_pts": 71424,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.050",
+            "word": "INSIDE",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.3784486651420593,
+              0.8296772837638855,
+              0.6227352619171143,
+              0.8623671531677246
+            ],
+            "camera_to_caption_distance_m": 0.15789257802774626,
+            "actual_visible_ray_first_hit": "WH source native caption.047",
+            "actual_first_hit_distance_m": 0.15729793045393328,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.051",
+            "word": "INSIDE",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.382725328207016,
+              0.8335756659507751,
+              0.6184505820274353,
+              0.8610613942146301
+            ],
+            "camera_to_caption_distance_m": 0.15754954855563882,
+            "actual_visible_ray_first_hit": "WH source native caption.049",
+            "actual_first_hit_distance_m": 0.15754596331167164,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 300,
+        "source_pts": 76800,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.054",
+            "word": "WAS",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.41237351298332214,
+              0.8296679854393005,
+              0.5835608243942261,
+              0.8623591065406799
+            ],
+            "camera_to_caption_distance_m": 0.1496089547788829,
+            "actual_visible_ray_first_hit": "WH source native caption.059",
+            "actual_first_hit_distance_m": 0.14905086993848587,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.055",
+            "word": "WAS",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.41802889108657837,
+              0.83356773853302,
+              0.5791302919387817,
+              0.8610473871231079
+            ],
+            "camera_to_caption_distance_m": 0.1492471791442914,
+            "actual_visible_ray_first_hit": "WH source native caption.059",
+            "actual_first_hit_distance_m": 0.1492471791442914,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 310,
+        "source_pts": 79360,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.056",
+            "word": "STILL",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.40179017186164856,
+              0.82967609167099,
+              0.601054310798645,
+              0.8623663187026978
+            ],
+            "camera_to_caption_distance_m": 0.1509828252549023,
+            "actual_visible_ray_first_hit": "WH source native caption.055",
+            "actual_first_hit_distance_m": 0.1504175365204015,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.057",
+            "word": "STILL",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.4061775803565979,
+              0.8335747122764587,
+              0.5966934561729431,
+              0.861060380935669
+            ],
+            "camera_to_caption_distance_m": 0.1506231340588546,
+            "actual_visible_ray_first_hit": "WH source native caption.059",
+            "actual_first_hit_distance_m": 0.1506231340588546,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 332,
+        "source_pts": 84992,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.058",
+            "word": "COOKING",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.32993149757385254,
+              0.8296692967414856,
+              0.6685253977775574,
+              0.862362802028656
+            ],
+            "camera_to_caption_distance_m": 0.15251136195826442,
+            "actual_visible_ray_first_hit": "WH source native caption.057",
+            "actual_first_hit_distance_m": 0.15193991042040833,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.059",
+            "word": "COOKING",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.3340409994125366,
+              0.8335675001144409,
+              0.664421558380127,
+              0.8610527515411377
+            ],
+            "camera_to_caption_distance_m": 0.1521568347593211,
+            "actual_visible_ray_first_hit": "WH source native caption.057",
+            "actual_first_hit_distance_m": 0.15215440554476806,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      },
+      {
+        "ordinal": 350,
+        "source_pts": 89600,
+        "active_native_caption": [
+          {
+            "font": "WH source native caption.064",
+            "word": "HIGHWAY",
+            "camera_local_caption_depth": -0.12044999748468399,
+            "native_screen_bbox_xy_bottomup": [
+              0.3253009021282196,
+              0.8296749591827393,
+              0.6853782534599304,
+              0.8623692989349365
+            ],
+            "camera_to_caption_distance_m": 0.12706800270062757,
+            "actual_visible_ray_first_hit": "WH source native caption.023",
+            "actual_first_hit_distance_m": 0.1265938829583972,
+            "actual_obstacle_before_caption": false
+          },
+          {
+            "font": "WH source native caption.065",
+            "word": "HIGHWAY",
+            "camera_local_caption_depth": -0.11999999731779099,
+            "native_screen_bbox_xy_bottomup": [
+              0.3293481171131134,
+              0.8335792422294617,
+              0.6771813631057739,
+              0.8610576391220093
+            ],
+            "camera_to_caption_distance_m": 0.1266421415537043,
+            "actual_visible_ray_first_hit": "WH source native caption.023",
+            "actual_first_hit_distance_m": 0.12664116347184917,
+            "actual_obstacle_before_caption": false
+          }
+        ]
+      }
+    ],
+    "actual_original_native_body_rig_camera_world_poses_props_lights_map_unchanged": true,
+    "no_native_text_word_timing_or_visibility_change": true
+  },
+  "actual_F4_material_direction_before": [
+    {
+      "ordinal": 90,
+      "source_pts": 23040,
+      "actual F4 derived render pixel hash only": "d9a2e1533fd5d3b55ac8cb8d54b3da736b42d7c92eab9e2a2691a73ebebb9031",
+      "actual_F4_native_hash_only": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988"
+    },
+    {
+      "ordinal": 144,
+      "source_pts": 36864,
+      "actual F4 derived render pixel hash only": "217b97310ef3ddb07f189eeeb606ccf2f865840810502e13070672b22bfc4910",
+      "actual_F4_native_hash_only": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988"
+    },
+    {
+      "ordinal": 253,
+      "source_pts": 64768,
+      "actual F4 derived render pixel hash only": "b3259be2c474a22aef50e426ecb67c6b016dd5e63e89ac78855c00a8f7e981a4",
+      "actual_F4_native_hash_only": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988"
+    },
+    {
+      "ordinal": 279,
+      "source_pts": 71424,
+      "actual F4 derived render pixel hash only": "2687a5cb26e29846ef95596ff455a31752794fa3547b56c4d5ba298bdf0995f0",
+      "actual_F4_native_hash_only": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988"
+    },
+    {
+      "ordinal": 300,
+      "source_pts": 76800,
+      "actual F4 derived render pixel hash only": "68be0699fd8927928d69b3fcc137a215b501082c9dd8eb8a7f6e2266626280e7",
+      "actual_F4_native_hash_only": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988"
+    },
+    {
+      "ordinal": 310,
+      "source_pts": 79360,
+      "actual F4 derived render pixel hash only": "87bb6a1131c3d0500f9887f0083054f7512344686494bd946fde538968eabe23",
+      "actual_F4_native_hash_only": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988"
+    },
+    {
+      "ordinal": 332,
+      "source_pts": 84992,
+      "actual F4 derived render pixel hash only": "da5b25ce6e0bbcd6fae51cd7a1132ec86e77be1c465336c2fe5b3a5cefb5108d",
+      "actual_F4_native_hash_only": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988"
+    },
+    {
+      "ordinal": 350,
+      "source_pts": 89600,
+      "actual F4 derived render pixel hash only": "8d90de231bf2b74252768e2e4b5c5357a1977f3253a947a4fabf850cef08db0e",
+      "actual_F4_native_hash_only": "a2d6ef852e3502e4de611619d097966adee0d4cc54f69348b7bdd90ec4fbe988"
+    }
+  ],
+  "status": "Actual F4 all eight source anchors rendered: neighborhood rail source clear; source seated native arms/gaze correct; source pan heat/food action legible; source hallway/interior captions still physical ceiling blocked, root authorized only mechanical near-plane F4b. Actual current F4b source caption retests pending at this stage. No other native scene changes. F4 technical hosted proof historical diagnostic only, no stale full.",
+  "hosted_full": "Use current exact F4b numeric and telemetry, independent same reconstructed-native single-runner 369 frames; only after actual source direction+technical source root. No raw source/donor/native artifact and no mixed frame lineage."
+}

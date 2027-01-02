@@ -1,0 +1,51 @@
+{
+  "original_source_glb_sha256": "e18717706f657f93f28d0be374c333168e04ae4c4e8bd5e68b944e2196d4874f",
+  "converted_glb_sha256": "63e4c7882d4a280424d7b8bdea7853579de428837e7eafed28c7bbd6bcd4c277",
+  "converted_bytes": 390236,
+  "license": "CC0-1.0 tevy source asset, source original topology/UV/accessors unchanged",
+  "source": "https://tevy.dev/models/banknote-stack/v1/lod0.glb",
+  "meshopt_decoder": "meshoptimizer 1.3.0 official MeshoptDecoder lossless buffer decompression",
+  "texture_transcoder": "basis_universal 1.16.4-1 BasisU actual donor texture transcode BC7 RGBA PNG mip0",
+  "decoded_buffer_views": [
+    {
+      "view": 3,
+      "decoded_bytes": 3888,
+      "decoded_sha256": "7bf66dcaa23ed01d603d9ace36ca373580c57bd3f22dbc44c8ce573aa36b41c0"
+    },
+    {
+      "view": 4,
+      "decoded_bytes": 2304,
+      "decoded_sha256": "bcafd9c23d8e80545119451da89ff1c9b21f29ce98b4d1480f5a1f41f2baa5e3"
+    },
+    {
+      "view": 5,
+      "decoded_bytes": 4608,
+      "decoded_sha256": "7abbc9a2e25395f78f4a43373fc0cf349bfdf4a33b7e5d51f08755b6762ae373"
+    },
+    {
+      "view": 6,
+      "decoded_bytes": 2304,
+      "decoded_sha256": "a10f1468384dfc5b35d349997f9702631acbc31518d40223cac3ac30d50124a7"
+    }
+  ],
+  "donor_textures": [
+    {
+      "name": "note_stack_normal0",
+      "source_ktx2_sha256": "715898f096fcf42ba6fc8143df8e44c08782910171fbb7c5bd95064b77733aad",
+      "actual_transcoded_png_sha256": "80bceec667b9323887d55dadfb5dd769eed9ce11a21eb6b9768d78dae6f34e69",
+      "decode": "BasisU1.16.4 BC7 RGBA → PNG mip0 source donor; geometry decode exact, texture transcode minor quantization possible"
+    },
+    {
+      "name": "note_stack_orm0",
+      "source_ktx2_sha256": "e1af87db86aed5847add453434af6060754378e2b8cd2eb8fc46f5c62a38bdb7",
+      "actual_transcoded_png_sha256": "b207fa226da49283ef8e6a6895539c20b4aa4a1ca5f1246d760c111ca4498ad1",
+      "decode": "BasisU1.16.4 BC7 RGBA → PNG mip0 source donor; geometry decode exact, texture transcode minor quantization possible"
+    },
+    {
+      "name": "note_stack_color0",
+      "source_ktx2_sha256": "805205a120cf6674f0f0028e27d80c7d400d06b350852aaacb551c5902a0693a",
+      "actual_transcoded_png_sha256": "384ccf91d660111d3de439633bbbba0642f0cfbe66312bd09bcbc76bd2e6183f",
+      "decode": "BasisU1.16.4 BC7 RGBA → PNG mip0 source donor; geometry decode exact, texture transcode minor quantization possible"
+    }
+  ]
+}
