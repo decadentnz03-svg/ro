@@ -1,0 +1,36 @@
+{
+  "episode": "PRINCIPAL",
+  "scene": "SCENE04",
+  "version": "V1",
+  "status": "ACTUAL_R5_SOURCE_SOLVER_REJECTED_PARTIAL_NATIVE_GUARD_STOPPED_R6_GENUINE_DUAL_SCOPE_START",
+  "scene_frames": 369,
+  "previous_actual_R5_preguard_world_rows": 369,
+  "previous_actual_R5_candidate_log_rows": 9257,
+  "previous_actual_R5_scoped_solver_failures": 46,
+  "previous_actual_R5_completed_strict_physical_guard_rows": 1,
+  "previous_actual_R5_native_guard_stopped_on_discrete_selector_interpolation": true,
+  "previous_actual_R5_native_saved": false,
+  "previous_actual_R5_render_output": false,
+  "previous_actual_R5_exit_utc": "2027-01-02T02:06:37.609937139Z",
+  "current_actual_R6_genuine_independent_scope_count": 2,
+  "current_actual_R6_start_utc": "2027-01-02T02:17:41.821764Z",
+  "current_actual_R6_fair_enqueued_utc": "2027-01-02T02:17:41.835400653Z",
+  "current_actual_R6_acquired_utc_observed": null,
+  "current_actual_R6_native_author_status": "ACTUAL_FAIR_NATIVE_AUTHOR_ENQUEUED_NOT_ACQUIRED_AT_CHECK",
+  "current_native_saved_or_rendered": false,
+  "safe_engineering_lessons": [
+    "Source discrete native selector and visibility channels require exact original stepped interpolation, not blanket continuous curve interpolation.",
+    "Preserve previous exact measured native world and successful original asset geometric identity.",
+    "Measure actual original nearer physical cuff-to-cuff reach before validating source-specific contact and a single continuous physical object custody.",
+    "Validate raw material hand/contact feasibility first, before high-cost visible-object trajectory and source camera refinements."
+  ],
+  "actual_integrity_sha256": {
+    "previous_R5_actual_preguard_world": "22fa629e69a3d58cccd6a7b9f8411c33205a568a826e86b14fd9c7387aae688f",
+    "previous_R5_actual_failed_aggregate": "e4bea7499a88dd8d2f21f04c4a8fdb0bd32835f1d61cb7656965664daa8e4a05",
+    "current_R6_exact_source_scope": "6aee23bc35c69399577002de547d3187db47276945fe5fb950bd73d63c1ee9fd",
+    "current_R6_genuine_producer_START": "a3d0821a1e4d86f38d53f5b4b9cfccb58ebea4eedc3984cadf59504300b9d456",
+    "current_R6_author_code": "5a672e4da6da5536079d908234dc17fa03645cbfed30ab2fda7886162046b3c6"
+  },
+  "no_current_scene_PASS": true,
+  "no_user_media_native_or_private_source_details_in_ordinary_stage": true
+}

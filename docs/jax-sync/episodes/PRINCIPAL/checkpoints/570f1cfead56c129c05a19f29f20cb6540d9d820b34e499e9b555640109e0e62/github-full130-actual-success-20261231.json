@@ -1,0 +1,66 @@
+{
+  "episode": "PRINCIPAL",
+  "scene_id": "SCENE01",
+  "actual_GH_full_success": true,
+  "actual_run_url": "https://github.com/decadentnz03-svg/ro/actions/runs/52857862850",
+  "run_id": 52857862850,
+  "job_id": 163631651070,
+  "actual_all_steps_success": true,
+  "workflow_head_sha": "affb11d1b1dfb26bffc08017d9b2c6b76528c934",
+  "recipe_manifest_sha256": "e0d0dafc177656da8e298d1db704c20d3b53fd6b46fb338d5ec959889f22d826",
+  "artifact_id": 18289798569,
+  "actual_server_artifact_sha256": "06e5955ac7b201351269be974df5964a523990bf75d834ced2e6773d5e633ea0",
+  "actual_server_artifact_bytes": 25066882,
+  "artifact_output_allowlist_8_files_actual_verified": true,
+  "fresh_actual_GH_native_sha256": "c66f51f8b9c486d6be3d596aa2e99305598863a62a762fcb76df444e027cc015",
+  "actual_original_cloud_R4b_native_SHA": "23106cb17b838d091e49f837f1cfcf48fd83d3622a5ab2300384923ae40fff42",
+  "separate_provider_native_sha_no_mixing": true,
+  "actual_runner_readback_sha256": "7c56364270aacc38a94be47db841b0db547b8b5b93498567b14ca1e628e3f1b9",
+  "actual_native_readback": {
+    "frames": 130,
+    "actual_max_grip_gap": 4.805480091749757e-07,
+    "actual_max_cuff_gap": 5.057621821307283e-07,
+    "actual_wrong_Misc_count": 0,
+    "actual_expected_source_seat_and_ground_contacts_count": 520,
+    "actual_unintended_triangle_contacts": 0
+  },
+  "actual_GH_output": {
+    "master_lossless_sha256": "002b79d96343047d7def4d275f1bbea76dab0f4d647784b146c7ef570371e2a1",
+    "compact_silent_sha256": "0c66f0dc5c64cfcb5f3d8edea3d6666981dc880cca1d44c2999121b328d4c2cd",
+    "actual_compact_bytes": 351028,
+    "actual_frame_manifest_sha256": "1caec71e422acd2a94e413ce379ba4ef802e2703bb38f2380a103d61285cc6d9",
+    "all130_actual_lossless_RGB_binding": true,
+    "actual_clock_130_at60_fps": true,
+    "actual_resolution": [
+      360,
+      640
+    ],
+    "duration": "13/6",
+    "silent": true,
+    "actual_full_artifact_uploaded_utc": "2026-12-31T00:17:12Z",
+    "delivery": "Actual GH complete scene draft delivered by coordinator; no formal PASS."
+  },
+  "private_actual_source_compare_verified": {
+    "source_sha256": "aecc03f6061811819399625638e9268feda546d54be36248199711124be41dfc",
+    "actual_source_context_174_exact": true,
+    "normal_silent_sha256": "a9704b4cc8881ce86aaffa5e1977e9def1465ee01d1eca6331ea2fcf263ed928",
+    "quarter_silent_sha256": "0368cd61b44d5c67e1d258adee3220e1684d7f047f9d8f61870ff6956b4b7abc",
+    "actual_same_time_cloud_GH_130_common_world_max_abs_diff": {
+      "JAX_root": 0.0,
+      "MOM_root": 0.0,
+      "JAX_cuff_world": 0.0,
+      "MOM_native_distal_grip": 0.0,
+      "clipper_teeth_tip_world": 0.0,
+      "camera_world": 0.0,
+      "camera_lens": 0.0,
+      "hair_parent_world": 0.0,
+      "gum_blob_parent_world": 0.0
+    },
+    "actual_RGB_median_exact_pixels_percent": 85.78081597222223,
+    "actual_RGB_minimum_within3_pixels_percent": 99.28602430555556,
+    "actual_mean_MAE8bit": 0.09608807425213675,
+    "actual_median_PSNR_dB": 53.51017170640032
+  },
+  "source_QA_current": "Actual 130 source/native complete draft known early Mom clipper stance still above Jax rear rather than source beside Mom temple/diagonal sleeve. Independent QA5 confirmed unresolved material issue. Root authorized narrow existing-native shoulder correction f0\u201372 in separate R5 cloud candidate, actual author only pending. Camera residual accepted transparently; no false FIXED, no final scene/V2 pass, no Scene02.",
+  "raw_original_source_native_and_rig_not_published": true
+}

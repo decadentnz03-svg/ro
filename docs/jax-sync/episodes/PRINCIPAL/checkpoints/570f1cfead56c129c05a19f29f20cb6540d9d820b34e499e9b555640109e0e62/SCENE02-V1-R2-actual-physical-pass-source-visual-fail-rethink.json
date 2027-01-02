@@ -1,0 +1,18 @@
+{
+  "status": "ACTUAL_NEW_R2_NATIVE_145_PHYSICAL_CLEARANCE_ZERO_UNINTENDED_BVH_BUT_ACTUAL_SOURCE_ANCHOR_VISUAL_FAIL_CURRENT_R3_PENDING",
+  "actual_native_R2_sha256": "238baba23cfa09f08322f236510ffd4663c8f3c88f12a03f98bccbfefaac1d33",
+  "actual_R1_initial_collision_101_frames_same_peripheral_arm_locker": true,
+  "actual_selected_static_P04_root_x_delta_m": -0.275,
+  "actual_R2_clean_readback_sha256": "eb5ac356ca5e0f7e7c13ecad7f167206e71bd4544d240496a4c31d15ad84e297",
+  "actual_R2_all145_BVH_unintended_frames": 0,
+  "actual_R2_native_rig_parts": 24,
+  "actual_R2_original_Misc_packed": 5,
+  "actual_R2_native_anchor_count": 8,
+  "actual_R2_typed_native_anchor_receipt_sha256": "d3c7e1aeaeabb2c9972f1c5f9c874ae9b12f26f6304979670c34245d6afbcac1",
+  "actual_visual_fail": "P03 peers outside visual crop because prior physical camera too close/wide; oversized peripheral cuffs obscure source Jax/Principal P04; bright glare/clock, dark ceiling fixture and caption contrast. No full145 render or visual approval.",
+  "actual_R3_first_pose_candidates_failed_closed_no_save": true,
+  "actual_R3_second_pair_candidates_failed_closed_no_save": true,
+  "actual_R3_second_failure_diagnostic_sha256": "f0fff00a9afb23c6ff33a085086e34d3c3d458cd01f2530341802b3414909386",
+  "theoretical_lesson_actual_observed": "Source actor geometry physically needs clear spacing. Do not hold close camera as fixed if it prevents character visibility even though central hero pixel fit is excellent. Refit farther/longer physical camera against source hero projected head and background center, stable peer ground positions, actual true BVH. Slight generic background fixture size residual preferable to actor collision or crop.",
+  "current_next": "Root expressly approved bounded source farther-camera rethink; candidate native execution pending at this checkpoint."
+}

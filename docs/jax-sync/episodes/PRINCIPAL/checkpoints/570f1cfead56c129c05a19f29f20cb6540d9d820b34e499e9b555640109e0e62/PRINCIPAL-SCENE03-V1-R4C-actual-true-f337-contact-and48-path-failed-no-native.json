@@ -1,0 +1,32 @@
+{
+  "status": "Actual R4C joint contact f337 exact physical success, source-body all192 clear, first48 chronological physical source contact states valid, later source hidden f323 path solver failed closed no native, next bounded short source-contact path same exact scope.",
+  "episode": "PRINCIPAL",
+  "scene": "SCENE03",
+  "version": "V1",
+  "source_ordinals": [
+    275,
+    466
+  ],
+  "frames": 192,
+  "actual_R4C_log_sha256": "e7adb7dedbd884a8bf56e7594d12ca3b3a6798d125e3d2acec81b7256a2c1a54",
+  "actual_R4C_failed_path_sha256": "f246dfe02f6e35bb8d19852f613929938e1e99a86be4839a9a8ad410db9e08f4",
+  "actual_exit_utc": "2027-01-01T02:07:17.643470326Z",
+  "actual_exit": 1,
+  "actual_no_native_save": true,
+  "actual_body_only_source_192_clear": true,
+  "actual_named_true_distal_cuff_surface_to_same_physical_worksheet_edge_f337_m": 0.00015764666022732854,
+  "actual_native_local_distal_z": -1.5,
+  "actual_nearest_native_cuff_local_z": -1.5,
+  "actual_distal_center_gap_not_touch_m": 0.13969393074512482,
+  "actual_same_worksheet_contact_edge_x": 0.9592356802181631,
+  "actual_source_first48_chronological_candidate_ordinals": [
+    275,
+    322
+  ],
+  "actual_failed_ordinal": 323,
+  "actual_bounded_path_test_count": 600,
+  "actual_material_issue": "Early attempted world-plane preplacement brought same source sheet near Jax before teacher settled f329; physically held end-plane fallback was blocked by the candidate cap. Source actual sheet occluded before its true flat338 reveal.",
+  "approved_same_scope_next": "Preserve exact teacher body route and true f337 final contact, hold same physical cuff end-plane through f329, short native contact-preserving backward physical path f330\u2013337 with exact actual mesh/surface current states and source f338 flat. Actual whole192 gate before native save.",
+  "rendered_frames": 0,
+  "no_private_or_raw_public": true
+}

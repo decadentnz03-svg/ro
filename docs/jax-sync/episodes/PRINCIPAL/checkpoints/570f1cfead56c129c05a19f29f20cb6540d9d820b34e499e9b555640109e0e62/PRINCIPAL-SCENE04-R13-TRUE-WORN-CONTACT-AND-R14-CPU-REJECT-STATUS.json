@@ -1,0 +1,32 @@
+{
+  "episode": "PRINCIPAL",
+  "scene": "SCENE04",
+  "version": "V1",
+  "status": "ACTUAL_R13_TRUE_WORN_CONTACT_CLASS_CURRENT_KEYED_FRAMES_VERIFIED_DETACHED_ROUTE_FAILED_R14_CPU_PATH_REJECTED",
+  "scene_frames": 369,
+  "actual_R13_original_native_contact_anchor_and_prior_worn_approach_verified": true,
+  "actual_R13_current_keyed_existing_true_worn_contact_frames_verified": 2,
+  "actual_R13_previous_current_prop_contact_chain_reverified_frames": 242,
+  "actual_R13_previous_pending_current_other_prop_reclosure_frames": 23,
+  "actual_R13_full_current_native_physical_guard_complete": false,
+  "actual_R13_native_saved": false,
+  "actual_R13_render_output": false,
+  "actual_R13_exit_code": 18,
+  "actual_R13_actual_independent_detached_source_physical_route_rejections": 63,
+  "actual_R14_CPU_proposed_full_source_contact_path_rejected": true,
+  "actual_R14_CPU_candidate_has_no_native_execution_or_actual_physical_pass": true,
+  "actual_R14B_new_CPU_only_coherent_source_contact_feasibility_pending": true,
+  "safe_engineering_classifications": [
+    "Two actual keyed worn source contact states passed the existing unchanged physical contact class, independently verifying real current original surfaces and same physical props.",
+    "Subsequent true detached prop contact failed the original stricter physical conditions; no threshold relaxation, current native save or render.",
+    "One CPU-only continuous detached contact proposal did not produce a feasible whole path or receiver reach, and is preserved as negative evidence.",
+    "No full original source scene, current physical/native or source-aware visual approval is claimed."
+  ],
+  "actual_integrity_sha256": {
+    "R13_actual_material_result": "d28690eced5186daeca89f9437114b2fc63e0f36870baf7334a19c1ed0b238b7",
+    "R13_actual_incremental": "7f61e2b76ede7b95233cb378ae331dc0f03828fdd1e0ed5c765a66139a25df30",
+    "R14_CPU_only_negative_path": "fb9f61fd10713115e37a652bcb656f383eecb64c0e05b7363fe228150dba4b92"
+  },
+  "no_current_scene_PASS": true,
+  "no_user_media_or_private_native_or_source_details": true
+}
