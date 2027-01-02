@@ -1,0 +1,8 @@
+# SUPERHERO V1 Scene004 — measured current physical closure
+
+- One complete source-faithful semantic scene, 85 frames at 30 fps. Previous officially approved scenes and separate V2 remain immutable.
+- Early exact native authors failed closed on genuine evaluated world/actor contact, not a render or scene approval. Finite read-only source-compatible diagnosis obtained a stable whole trajectory on original native geometry; original actors/cast and actual source clock retained.
+- Current actual full85 guard completed on the third bounded version after verified independent scope and actual START. Exact real original body/ground, original native rig, source world movement and camera guards cleared except two concrete local geometry categories. 50 actual errors remained; no native was saved and no scene PASS claimed.
+- Current next correction is narrowly authorized by genuine independent dual scope: true named local physical surface rather than global-height assumption, and actual source-visible existing licensed small prop with genuine physical separation/support. No original geometry deletion, source body or camera redesign, history rewrite, fake proof or old/provider pixels.
+- Genuine separate actual correction START at 2027-01-02T01:57:47Z, one fair native author queued. Only actual strict full85 plus fresh clean reopen and actual source comparison may progress to complete uniform current rendering. No new user stills, no visual/final claim.
+- Public ordinary status only; no original media, private source detail, private reviewer payload, restricted assets, native project, raw frames, or attachment IDs.

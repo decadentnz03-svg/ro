@@ -1,0 +1,335 @@
+#!/usr/bin/env python3
+"""Future optional single-scene GitHub matrix recipe; NO dispatch/API/authentication.
+
+Planning/received artifact byte+clock/world comparisons only. This separate
+experimental lane is NOT the canonical local/remote scene gate, nor source QA.
+Use only after root's actual source-scope approval and independent hosted pilot.
+"""
+import argparse
+import hashlib
+import json
+import math
+import signal
+from datetime import datetime, timezone
+import os
+from fractions import Fraction
+from pathlib import Path
+import re
+import shutil
+import stat
+import subprocess
+import tempfile
+import zipfile
+from PIL import Image
+from check_remote_native import Blocked,need,canon,digest,sha,file_ref,probe,pixel_hashes,stream_rgb,is_sha,matrix,vector,utc
+
+SCHEMA="jax-hosted-matrix-recipe/1.1"
+PIN_FIELDS=("source_sha256","recipe_sha256","input_manifest_sha256","authorization_basis_sha256",
+            "runtime_sha256","original_rig_sha256","original_misc_sha256","static_world_sha256",
+            "workflow_sha256","adapter_sha256","world_exporter_sha256","matrix_policy_sha256","runtime_recipe_sha256")
+RUNTIME_FIELDS={"blender_archive_sha256","blender_version","host_image","mesa_renderer","cpu_arch","threads",
+                "engine","samples","driver_sha256","dependency_manifest_sha256","pixel_format","cpu_model_and_flags_sha256"}
+WORLD_FIELDS={"camera","actors","props","lighting","physical_state"}
+
+
+def validate_scope(s):
+    need(all(is_sha(s[k]) for k in PIN_FIELDS),"exact private scope/recipe/runtime/source pins required")
+    need(isinstance(s["prior_cloud_native_sha256"],list) and all(is_sha(v) for v in s["prior_cloud_native_sha256"]),
+         "declare actual known prior private cloud native hashes to forbid mixed lineage")
+    first,last=s["first"],s["last"]
+    need(type(first) is int and type(last) is int and 0<=first<=last,"bad scene ordinals")
+    need(all(type(s[k]) is int and s[k]>0 for k in ("width","height")),"bad dimensions")
+    fps=Fraction(s["fps"]);tb=Fraction(s["source_time_base"])
+    need(fps>0 and tb>0 and (1/fps/tb).denominator==1 and type(s["source_first_pts"]) is int,
+         "initial recipe supports exact rational CFR only; no retime")
+    need(s["actor_ids"] and len(set(s["actor_ids"]))==len(s["actor_ids"]),"stable actual actors required")
+    need(len(s["required_job_steps"])>=3 and len(set(s["required_job_steps"]))==len(s["required_job_steps"]) and
+         all(isinstance(x,str) and x.strip() for x in s["required_job_steps"]) and
+         len(s["required_log_markers"])>=3 and all(isinstance(x,str) and len(x)>=12 for x in s["required_log_markers"]),
+         "actual reviewed adapter-specific build, clean reopen, render, verify log/step pins required")
+    return int(1/fps/tb)
+
+
+def plan(s,k,halo,anchors):
+    step=validate_scope(s);first,last=s["first"],s["last"];n=last-first+1
+    need(type(k) is int and 2<=k<=4 and type(halo) is int and 3<=halo<=5
+         and n//k>=2*halo+1,"pilot uses 2–4 adequate contiguous cores and 3–5 halo frames")
+    need(anchors and anchors==sorted(set(anchors)) and all(first<=x<=last for x in anchors),
+         "source-defined common anchors required")
+    labels=s["shard_labels"]
+    need(isinstance(labels,list) and len(labels)==k and len(set(labels))==k and
+         all(isinstance(x,str) and re.fullmatch(r"[A-Z0-9]{1,16}",x) for x in labels),
+         "explicit unique approved shard labels required")
+    need(isinstance(s["matrix_job_name_prefix"],str) and s["matrix_job_name_prefix"].strip() and
+         re.fullmatch(r"[A-Za-z0-9_-]{1,64}",s["matrix_artifact_name_prefix"]),
+         "exact approved job/artifact name prefixes required")
+    rows=[];cursor=first
+    for j in range(k):
+        count=n//k+int(j<n%k);a=cursor;b=a+count-1;cursor=b+1
+        lo=max(first,a-halo);hi=min(last,b+halo)
+        extra=[x for x in anchors if x<lo or x>hi]
+        label=labels[j]
+        rows.append({"id":j,"label":label,"job_name":s["matrix_job_name_prefix"]+" "+label,
+                     "artifact_name":s["matrix_artifact_name_prefix"]+"-"+label+"-derived",
+                     "core":[a,b],"render":[lo,hi],"extra_anchor_ordinals":extra})
+    need(cursor==last+1,"bad partition")
+    return {"schema":SCHEMA,"status":"PLAN_ONLY_NOT_AUTHORIZED_OR_DISPATCHED","scope":s,
+            "source_pts_step":step,"halo":halo,"common_anchors":anchors,"shards":rows}
+
+
+def expect_plan(p):
+    v=plan(p["scope"],len(p["shards"]),p["halo"],p["common_anchors"])
+    need(v==p,"scope or shard plan not exact deterministic partition")
+    return v
+
+
+def pts_at(p,n):
+    return p["scope"]["source_first_pts"]+(n-p["scope"]["first"])*p["source_pts_step"]
+
+
+def finite(x):
+    return type(x) in (int,float) and math.isfinite(x)
+
+
+def expected_world(row,s):
+    need(set(row)>=WORLD_FIELDS and all(isinstance(row[k],dict) and row[k] for k in WORLD_FIELDS),
+         "actual structured world/camera/actor/prop/light/physical state needed")
+    camera=row["camera"]
+    need(matrix(camera["world_matrix"]) and finite(camera["lens_mm"]) and camera["lens_mm"]>0,
+         "actual camera matrix/lens absent")
+    actors=row["actors"];need(set(actors)==set(s["actor_ids"]),"stable actor set differs")
+    for name,v in actors.items():
+        joints=v["native_joint_world"]
+        need(isinstance(v,dict) and v.get("native_rig_verified") is True and
+             type(v["misc_id"]) is int and is_sha(v["misc_pixel_sha256"]) and
+             vector(v["root_world_xyz"],3) and matrix(v["root_world_matrix"]) and
+             isinstance(joints,dict) and joints and all(matrix(x) for x in joints.values()),
+             "actual native actor matrices/Misc incomplete "+name)
+        for side in ("left","right"):
+            hand=v[side+"_hand"];foot=v[side+"_foot"]
+            need(vector(hand["distal_endpoint_world_xyz"],3) and hand.get("contact_state") and
+                 "prop_id" in hand and "owner" in hand and "attachment_parent" in hand,
+                 "actual distinct native hand/prop contact absent "+name)
+            sole=foot["evaluated_sole_xyz"];xy=foot["world_xy"];surface=foot["surface_z"];gap=foot["sole_gap_z"]
+            need(vector(sole,3) and vector(xy,2) and all(math.isclose(a,b,abs_tol=1e-4) for a,b in zip(sole[:2],xy)) and
+                 finite(surface) and finite(gap) and math.isclose(gap,sole[2]-surface,abs_tol=1e-4) and
+                 foot["phase"] in ("PLANTED","LIFT","SWING","LAND","OTHER"),
+                 "actual distinct evaluated sole/ground state absent "+name)
+            if foot["phase"]=="PLANTED":
+                ref=foot["plant_reference_world_xy"];drift=foot["planted_drift_xy"]
+                need(vector(ref,2) and vector(drift,2) and
+                     all(math.isclose(z,x-y,abs_tol=1e-4) for z,x,y in zip(drift,xy,ref)),
+                     "actual planted-foot world drift arithmetic missing")
+    for prop,v in row["props"].items():
+        need(matrix(v["world_matrix"]) and "owner" in v and "attachment_parent" in v and v["contact_state"],
+             "actual prop matrix/ownership/contact absent "+prop)
+    light=row["lighting"]
+    need(type(light["global_shadows"]) is bool and light["lights"] and is_sha(light["material_state_sha256"]),
+         "actual scene lighting/material fingerprint absent")
+    for v in light["lights"].values():
+        need(matrix(v["world_matrix"]) and finite(v["energy"]) and vector(v["color"],3),
+             "actual evaluated light values absent")
+    phys=row["physical_state"]
+    need(type(phys["unintended_collision_count"]) is int and phys["unintended_collision_count"]>=0 and
+         phys["source_intentional_contact_exceptions"] is not None and
+         isinstance(phys["actual_contact_witness"],dict),
+         "actual physical/source intentional contact witness absent")
+    return digest(row)
+
+
+def stamp_check(m,p,sh,obs,root):
+    s=p["scope"]
+    need(m["schema"]==SCHEMA and m["provider"]=="GitHub Actions standard hosted" and
+         m["status"]=="ACTUAL_SHARD_TECHNICAL_ONLY" and m["plan_sha256"]==digest(p) and
+         m["shard"]==sh and m["no_private_source_native_rig_artifact"] is True and
+         m["formal_source_qa_pass"] is False and m["no_cloud_pixels"] is True
+         and m["source_media_accessed"] is False,"wrong provider/plan/technical scope")
+    need(all(m[k]==s[k] for k in PIN_FIELDS),"shard immutable input/runtime/rig/Misc/static pin differs")
+    runtime=m["runtime"]
+    need(set(runtime)==RUNTIME_FIELDS and digest(runtime)==s["runtime_sha256"] and
+         runtime["pixel_format"]=="rgb24" and runtime["threads"] in (1,2) and
+         is_sha(runtime["cpu_model_and_flags_sha256"]),
+         "actual runtime fingerprint differs")
+    need(is_sha(m["fresh_native_sha256"]) and m["clean_reopen_actual"] is True and
+         m["same_native_binary_claim"] is False and m["fresh_native_sha256"] not in s["prior_cloud_native_sha256"],
+         "fresh distinct native lineage evidence missing or prior cloud native reused")
+    need(obs["method"]=="independent actual authorized GitHub connector read" and
+         obs["status"]=="completed" and obs["conclusion"]=="success" and
+         obs["all_required_actual_steps_verified"] is True and
+         obs["actual_pinned_input_runtime_native_receipt_reviewed"] is True and
+         str(m["run_id"])==str(obs["run_id"]) and str(m["run_attempt"])==str(obs["run_attempt"]) and
+         m["head_sha"]==obs["head_sha"] and is_sha(m["head_sha"],40) and
+         m["job_name"]==obs["job_name"]==sh["job_name"] and m["artifact_name"]==obs["artifact_name"]==sh["artifact_name"] and
+         type(obs["job_id"]) is int and obs["job_id"]>0 and type(obs["artifact_id"]) is int and obs["artifact_id"]>0,
+         
+         "missing independent actual hosted run/job/artifact observation")
+    # Artifact numeric ID does not exist before upload; obtain that ID from the
+    # independent connector and bind it to actual job upload log name, bytes and digest.
+    need("artifact_id" not in m and "job_id" not in m,"do not fabricate pre-upload numeric job/artifact IDs")
+    need(utc(obs["run_created_utc"])<=utc(obs["observed_utc"])<=datetime.now(timezone.utc),
+         "actual observation chronology invalid")
+    workflow=file_ref(root,obs["actual_workflow_file"])
+    need(sha(workflow)==s["workflow_sha256"],"actual pinned workflow file differs")
+    log=file_ref(root,obs["actual_job_log"]).read_text(encoding="utf-8")
+    steps={x["name"]:x for x in obs["actual_job_steps"]}
+    need(all(k in steps and steps[k]["status"]=="completed" and steps[k]["conclusion"]=="success"
+             for k in s["required_job_steps"]) and all(x in log for x in s["required_log_markers"]),
+          "actual pinned job step/log marker proof missing")
+    aid=obs["artifact_id"];an=obs["artifact_name"];nbytes=obs["artifact_bytes"];zhash=obs["artifact_sha256"]
+    need(f"SHA256 digest of uploaded artifact zip is {zhash}" in log and
+         f"Artifact {an} has been successfully uploaded! Final size is {nbytes} bytes. Artifact ID is {aid}" in log,
+         "actual independently fetched upload log does not bind exact artifact name/ID/server bytes/digest to this job")
+    # Offline records cannot authenticate operator or source visuals; outside real
+    # connector review is mandatory and this output never certifies identities.
+
+
+def extract_shard(packet,root,temp,p,sh):
+    ref=packet["archive"];obs=json.loads(file_ref(root,packet["live_observation_receipt"]).read_text());zpath=file_ref(root,ref)
+    need(obs["artifact_sha256"]==ref["sha256"] and obs["artifact_bytes"]==zpath.stat().st_size,
+         "server artifact digest/size readback differs")
+    names={"manifest.json","native-proof.json","render-lossless.mp4"}|{f"anchor-{n:07d}.png" for n in sh["extra_anchor_ordinals"]}
+    out=temp/str(sh["id"]);out.mkdir()
+    with zipfile.ZipFile(zpath) as z:
+        info=z.infolist();need(len(info)==len(names) and {x.filename for x in info}==names,"strict generated-only shard artifact allowlist mismatch")
+        need(sum(i.file_size for i in info)+128*1024**2<shutil.disk_usage(temp).free,"insufficient private scratch extraction headroom")
+        for i in info:
+            need(i.filename==Path(i.filename).name and not i.is_dir() and not stat.S_ISLNK(i.external_attr>>16)
+                 and 0<i.file_size<=1024**3,"unsafe shard archive")
+            with z.open(i) as f,(out/i.filename).open("xb") as dst:shutil.copyfileobj(f,dst)
+    m=json.loads((out/"manifest.json").read_text());stamp_check(m,p,sh,obs,root)
+    n=json.loads((out/"native-proof.json").read_text());need(sha(out/"native-proof.json")==m["native_proof_sha256"] and
+         n["fresh_native_sha256"]==m["fresh_native_sha256"]==n["actual_clean_reopened_native_sha256"] and n["clean_reopen_actual"] is True
+         and n["actual_required_resources_packed_resolved"] is True and is_sha(n["actual_dependency_audit_sha256"]) and
+         all(n[k]==p["scope"][k] for k in ("original_rig_sha256","original_misc_sha256","static_world_sha256","adapter_sha256","world_exporter_sha256")),
+         "actual same-shard native proof mismatch")
+    video=out/"render-lossless.mp4";need(sha(video)==m["lossless_sha256"],"shard lossless file hash differs")
+    lo,hi=sh["render"];ords=list(range(lo,hi+1));extra=sh["extra_anchor_ordinals"]
+    s=p["scope"];q=probe(video);expected=[(pts_at(p,i)-pts_at(p,lo))*Fraction(s["source_time_base"]) for i in ords]
+    need(q["silent"] and q["size"]==(s["width"],s["height"]) and q["elapsed"]==expected,
+         "shard media clock/size/audio mismatch")
+    rgb=pixel_hashes(video);frames=m["frames"];world=n["rows"]
+    need(n["actual_evaluated_world_row_count"]==len(ords)+len(extra) and len(rgb)==len(ords) and [x["ordinal"] for x in frames]==ords+extra and
+         [x["ordinal"] for x in world]==ords+extra,"shard actual frame/anchor coverage differs")
+    verified={}
+    for i,(row,w) in enumerate(zip(frames,world)):
+        ordinal=row["ordinal"]
+        need(row["source_pts"]==w["source_pts"]==pts_at(p,ordinal) and
+             row["fresh_native_sha256"]==w["fresh_native_sha256"]==m["fresh_native_sha256"],
+             "actual frame lineage/PTS differs")
+        wd=expected_world(w["evaluated_world"],s)
+        need(row["world_sha256"]==wd==w["world_sha256"],"actual world row digest mismatch")
+        if ordinal in extra:
+            png=out/f"anchor-{ordinal:07d}.png"
+            need(sha(png)==row["png_sha256"],"actual generated anchor PNG bytes mismatch")
+            with Image.open(png) as im:
+                need(im.format=="PNG" and im.mode=="RGB" and im.size==q["size"],"generated anchor shape differs")
+                rd=hashlib.sha256(im.tobytes()).hexdigest()
+        else:rd=rgb[i]
+        need(rd==row["rgb_sha256"],"actual decoded RGB differs from shard witness")
+        verified[ordinal]=(rd,wd)
+    return {"video":video,"manifest":m,"observation":obs,"frames":verified,"shard":sh}
+
+
+def verify_stitch(p,pack,root,temp,output):
+    expect_plan(p);s=p["scope"]
+    need(pack["plan_sha256"]==digest(p) and
+         [x["shard_id"] for x in pack["shards"]]==[sh["id"] for sh in p["shards"]],
+         "missing, duplicate or unexpected shard packet")
+    need(not output.exists() and output.suffix==".mp4","fresh lossless MP4 output required")
+    auth=file_ref(root,pack["actual_scope_authorization"])
+    need(sha(auth)==s["authorization_basis_sha256"],"exact independently approved new matrix scope required")
+    auth=json.loads(auth.read_text())
+    need(auth["role"]=="root" and auth["actual_matrix_scope_authorized"] is True and
+         all(auth[k]==s[k] for k in ("source_sha256","recipe_sha256","first","last","workflow_sha256","adapter_sha256","matrix_policy_sha256","runtime_recipe_sha256")),
+         "remote matrix scope/recipe authorization not actual exact current")
+    for item in pack["shards"]:
+        observation=json.loads(file_ref(root,item["live_observation_receipt"]).read_text())
+        need(utc(auth["authorized_utc"])<=utc(observation["run_created_utc"]),"matrix authorization must predate run")
+    remaining=(s["last"]-s["first"]+1)*s["width"]*s["height"]*3+128*1024**2
+    need(remaining<shutil.disk_usage(output.parent).free,"insufficient private stitch output headroom")
+    v=[extract_shard(x,root,temp,p,sh) for x,sh in zip(pack["shards"],p["shards"])]
+    jobs=[x["observation"]["job_id"] for x in v];arts=[x["observation"]["artifact_id"] for x in v]
+    need(len(set(jobs))==len(jobs) and len(set(arts))==len(arts) and
+         len({(x["manifest"]["run_id"],x["manifest"]["run_attempt"],x["manifest"]["head_sha"]) for x in v})==1,
+         "must be distinct jobs/artifacts of one exact current matrix run/commit; no cloud or rerun mixing")
+    observed={}
+    for x in v:
+        for n,h in x["frames"].items():
+            need(n not in observed or observed[n]==h,"overlapping actual decoded RGB/world mismatch; single-runner fallback")
+            observed[n]=h
+    for a,b in zip(v,v[1:]):
+        common=set(a["frames"])&set(b["frames"])
+        lo=max(a["shard"]["render"][0],b["shard"]["render"][0]);hi=min(a["shard"]["render"][1],b["shard"]["render"][1])
+        need(hi-lo+1>=p["halo"] and set(range(lo,hi+1))<=common,"missing adjacent overlap witness")
+    need(all(all(n in x["frames"] for n in p["common_anchors"]) for x in v),"missing shared anchors")
+    expected=[observed[n][0] for n in range(s["first"],s["last"]+1)]
+    # Stitch only each disjoint core from decoded verified lossless RGB; exclude
+    # overlap/extra anchors. No input source, no cloud pixels, no interpolation.
+    tmp=output.with_name(output.stem+".pending.mp4");need(not tmp.exists(),"pending output exists")
+    fps=Fraction(s["fps"]);tb=Fraction(s["source_time_base"])
+    cmd=["ffmpeg","-v","error","-n","-f","rawvideo","-pix_fmt","rgb24","-s",f'{s["width"]}x{s["height"]}',
+         "-framerate",str(fps),"-i","-","-an","-c:v","libx264rgb","-crf","0","-pix_fmt","rgb24","-threads","2",
+         "-video_track_timescale",str(tb.denominator),str(tmp)]
+    proc=subprocess.Popen(cmd,stdin=subprocess.PIPE,stderr=subprocess.PIPE)
+    try:
+        for x in v:
+            lo,hi=x["shard"]["render"];cl,ch=x["shard"]["core"]
+            stream=stream_rgb(x["video"],(s["width"],s["height"]))
+            try:
+                for n,data in enumerate(stream,lo):
+                    if cl<=n<=ch:
+                        need(hashlib.sha256(data).hexdigest()==expected[n-s["first"]],"decode changed during stitch")
+                        proc.stdin.write(data)
+            finally:stream.close()
+        proc.stdin.close();err=proc.stderr.read();need(proc.wait(timeout=300)==0,"lossless stitch encode failed")
+        q=probe(tmp);elapsed=[(pts_at(p,n)-pts_at(p,s["first"]))*tb for n in range(s["first"],s["last"]+1)]
+        need(q["silent"] and q["size"]==(s["width"],s["height"]) and q["elapsed"]==elapsed and pixel_hashes(tmp)==expected,
+             "stitched decoded RGB/PTS not exact core concatenation")
+        # Atomic create, never replace another output or stale attempt.
+        os.link(tmp,output);tmp.unlink()
+    finally:
+        if not proc.stdin.closed:proc.stdin.close()
+        if proc.poll() is None:proc.kill();proc.wait()
+        proc.stderr.close()
+        if tmp.exists():tmp.unlink() # only fresh incomplete derived temporary created above
+    return {"status":"MATRIX_MEDIA_STRUCTURE_READY_NOT_SOURCE_QA_OR_FORMAL_APPROVAL",
+            "plan_sha256":digest(p),"actual_master_sha256":sha(output),"frame_count":len(expected),
+            "actual_core_provenance":[{"shard_id":x["shard"]["id"],"core":x["shard"]["core"],
+              "job_id":x["observation"]["job_id"],"artifact_id":x["observation"]["artifact_id"],
+              "actual_fresh_native_sha256":x["manifest"]["fresh_native_sha256"]} for x in v],
+            "actual_decoded_core_rgb_sha256":expected,"actual_pts":[pts_at(p,n) for n in range(s["first"],s["last"]+1)],
+            "same_native_binary_claim":False,"actual_source_visual_qa_pending":True,
+            "trust_boundary":"Independent real connector logs/artifact observations and actual private whole-scene QA required; this offline helper cannot authenticate identities or art."}
+
+
+def main():
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument("mode",choices=["plan","verify-stitch"])
+    ap.add_argument("--scope",type=Path);ap.add_argument("--shards",type=int,default=2);ap.add_argument("--halo",type=int,default=3)
+    ap.add_argument("--anchor",type=int,action="append",default=[]);ap.add_argument("--plan",type=Path);ap.add_argument("--packet",type=Path)
+    ap.add_argument("--root",type=Path);ap.add_argument("--output",type=Path,required=True)
+    ap.add_argument("--deadline-seconds",type=int,default=600)
+    a=ap.parse_args()
+    try:
+        need(not a.output.exists(),"fresh output required")
+        if a.mode=="plan":
+            result=plan(json.loads(a.scope.read_text()),a.shards,a.halo,sorted(a.anchor))
+            with a.output.open("x") as f:json.dump(result,f,indent=2);f.write("\n")
+        else:
+            p=json.loads(a.plan.read_text());pack=json.loads(a.packet.read_text())
+            receipt=a.output.with_suffix(".matrix-proof.json")
+            need(not receipt.exists(),"fresh proof receipt required")
+            need(1<=a.deadline_seconds<=3600,"bounded local verification deadline required")
+            def expired(_s,_f):raise Blocked("local verification deadline expired; no candidate")
+            old=signal.signal(signal.SIGALRM,expired);signal.setitimer(signal.ITIMER_REAL,a.deadline_seconds)
+            try:
+                with tempfile.TemporaryDirectory(prefix="jax-matrix-verify-") as d:
+                    result=verify_stitch(p,pack,a.root.resolve(),Path(d),a.output)
+            finally:signal.setitimer(signal.ITIMER_REAL,0);signal.signal(signal.SIGALRM,old)
+            with receipt.open("x") as f:json.dump(result,f,indent=2);f.write("\n")
+        print(json.dumps({k:v for k,v in result.items() if k not in ("actual_decoded_core_rgb_sha256","actual_pts")},indent=2));return 0
+    except (Blocked,KeyError,TypeError,ValueError,OSError,AttributeError,zipfile.BadZipFile,subprocess.SubprocessError) as exc:
+        print("BLOCKED:",str(exc),file=__import__('sys').stderr);return 2
+
+
+if __name__=="__main__":
+    raise SystemExit(main())

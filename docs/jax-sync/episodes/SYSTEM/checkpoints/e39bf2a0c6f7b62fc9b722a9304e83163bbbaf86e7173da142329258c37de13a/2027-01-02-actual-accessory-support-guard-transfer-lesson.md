@@ -1,0 +1,5 @@
+# Verified production-guard transfer lesson — 2027-01-02
+
+A source-faithful current scene can pass the original body-only support clearance and still fail broader physical review: visible accessories can actually penetrate the original ground or named architecture. The actual broader evaluated accessory probe exposed that difference. A whole-body height adjustment made the body float and was therefore not an admissible fix. Include the original native visible hair, clothing extensions and accessories in evaluated mesh/ray and swept-route checks, alongside original body/foot support and named architecture triangle contacts. Correct only the measured local source-compatible joint/support route, preserve immutable approved prior geometry, and check the complete current frame range on clean reopen. Do not weaken the physical threshold or fabricate hidden source contacts. A strict native guard PASS is distinct from actual rendered source-aware direction/readability and formal whole-scene/inbound approval.
+
+This is generic reusable engineering guidance from actual observed checks, not public source narrative, media, native asset content, or current scene approval.

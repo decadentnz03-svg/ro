@@ -1,0 +1,50 @@
+{
+  "actual_canonical_pending_BUILD1_start_gate": {
+    "actual_START_receipt_written": false,
+    "actual_authorization_basis_sha256": "e67db31baa8a176b2f016507ea8677e7b4fc8ff48e3bcd492142ae4f4b033122",
+    "actual_checked_dual_pending_ledger_sha256": "eeb7462fd207c887d1f73b69c4771a2471af63b145d6d5c0549f8036346d2324",
+    "actual_companion_sha256": "297e4da79d440ce38f718a207651237fd8d0f755e530095bb473b4f1d04938c1",
+    "actual_completed_utc": "2027-01-01T02:47:17.715945664Z",
+    "actual_exit_code": 0,
+    "actual_log_sha256": "df876e279fed222f90e238e6a709cdf2ae02f8555afc9535806a81b866cccdb4",
+    "actual_native_or_scene_PASS": false,
+    "actual_qa5_static_receipt_sha256": "9403dc3ff977c2a6b32b1cc2ada178a230f6b88d810372573233aa5327f305e7",
+    "actual_receipt_sha256": "feaff47b5f462286b4c3413f055aa5a8dd0fa524ca2944f6e86b47d791a59789",
+    "actual_source_only_prerequisite_sha256": "24a7768fd8bd6055530596920867ed7a822898b8176166fc4ba347755a03d36f",
+    "actual_source_spec_basis_sha256": "b3c3aeeacfbc16b0766d56ec56974346addde8862475b8181ac413c6b944727d",
+    "actual_stage_manifest_sha256": "27a55ab03e84d26d51cda9211a8bf21edc1a4e3afd039c09b107b0e30fa12503",
+    "actual_started_utc": "2027-01-01T02:45:18.628227889Z",
+    "status": "ACTUAL_EXACT_SCENE003_CANONICAL_PENDING_BUILD1_START_GATE_EXECUTION"
+  },
+  "actual_new_native_save_or_scene_PASS_not_claimed": true,
+  "actual_producer_start": {
+    "actual_immutable_started_ledger_sha256": "ffe2b747e28057c204b986c93da7dddffd2acdd460f3c709c6ed1a106c53c3eb",
+    "actual_receipt_sha256": "14d9cebae03b0a88055d909085bce0b138f1f8c8bf488f9fc7886fd24955efe3",
+    "actual_utc": "2027-01-01T02:48:03.333516Z"
+  },
+  "actual_source_only_prerequisite": {
+    "actual_BUILD_START_or_native_or_scene_PASS": false,
+    "actual_checked_ledger_sha256": "54d28af370bb9e37206c49a4c5a378bdded05b376d616330db9a1ad90f6d1418",
+    "actual_companion_sha256": "8172dc554c0bd1a029efaf528293d46c6a3e3424b7976130a4084fb87c793666",
+    "actual_completed_utc": "2027-01-01T02:38:37.795371797Z",
+    "actual_exit_code": 0,
+    "actual_log_sha256": "61f0f530b6089d6f23ef25a72672a4d5d42afcbd02805ac6ce1a7002514046f0",
+    "actual_qa5_static_receipt_sha256": "e691222ab0f965d3dfdad29ce9ddde2561e3d82a6d823f625b436e3fd3a05c29",
+    "actual_receipt_sha256": "24a7768fd8bd6055530596920867ed7a822898b8176166fc4ba347755a03d36f",
+    "actual_result_is_source_prerequisite_only": true,
+    "actual_started_utc": "2027-01-01T02:36:36.769803039Z",
+    "status": "ACTUAL_EXACT_SCENE003_SOURCE_ONLY_PREREQUISITE_EXECUTION"
+  },
+  "actual_tests_pending_start": 9,
+  "actual_tests_source_only": 8,
+  "episode": "SUPERHERO",
+  "new_distinct_reuse_records_only_current_scene": true,
+  "no_historical_missing_document_exact_equivalence_claim": true,
+  "prior_official_scopes_unchanged": true,
+  "prior_scoped_current_material_adapter_not_used_for_new_current_asset_ids": true,
+  "private_source_native_media_and_review_text_not_published": true,
+  "scene": "SCENE003",
+  "scene_first": 250,
+  "scene_last": 393,
+  "status": "ACTUAL_CURRENT_V1_SCENE003_SOURCE_PREREQUISITE_AND_PENDING_START_GATE_PASSED_ACTUAL_START_RECORDED"
+}
