@@ -1,0 +1,73 @@
+{
+  "authorization": {
+    "episode": "SUPERHERO",
+    "scene_id": "SUPERHERO-SCENE001",
+    "scene_first": 0,
+    "scene_last": 101,
+    "shot_ids": [
+      "SUPERHERO-S001",
+      "SUPERHERO-S002",
+      "SUPERHERO-S003",
+      "SUPERHERO-S004",
+      "SUPERHERO-S005",
+      "SUPERHERO-S006"
+    ],
+    "version": "V1",
+    "attempt_index": 1,
+    "produced_by": "producer-agent2",
+    "mode": "BUILD",
+    "prior_receipt_sha256": null,
+    "prerequisites": {
+      "preflight": {
+        "record_id": "scene-preflight:SUPERHERO",
+        "basis_sha256": "7e7bb3437611915ba7d12d384d254b4841fec2e1b1b45a24167b89b3d3131615",
+        "qa5_pass": {
+          "reviewer": "independent-qa5",
+          "role": "qa5",
+          "decision": "PASS",
+          "utc": "2026-12-30T11:50:35.311429Z",
+          "basis_sha256": "7e7bb3437611915ba7d12d384d254b4841fec2e1b1b45a24167b89b3d3131615",
+          "notes": "Independent pinned source exact 1469/PTS, partition 73 angles/9 semantic scenes, all 16 current R3 cast dual signed, source/asset refs exact, actual CC0 cash GLB+license, source plaza/display/piano authored plan explicitly not built, canonical T1 unchanged/not applicable. Global only, no scene approval."
+        },
+        "root_pass": {
+          "reviewer": "root-reviewer",
+          "role": "root",
+          "decision": "PASS",
+          "utc": "2026-12-30T11:51:31Z",
+          "basis_sha256": "7e7bb3437611915ba7d12d384d254b4841fec2e1b1b45a24167b89b3d3131615",
+          "notes": "Root independent checked exact source SHA and actual 1469@30, 73 angles/9 scenes, current native R3 16 cast dual PASS;113 unique current source/base/asset/cast refs all exact; actual free CC0 cash; canonical T1 N/A unchanged. Global preflight only, not scene approval."
+        }
+      },
+      "v1_delivery": null,
+      "previous_scene": null,
+      "previous_inbound_boundary": null
+    },
+    "scope_reason": "Fresh whole-scene native recovery after storage loss, actual R3 dual-signed cast and exact source original current f0–101 six angles. Rebuild all source causal action/piano/cash/contacts; no old native scene or receipt retained, historical actual visual proof only. All source camera/boundaries and original Misc/native rig locked; live source palette and physical shadow. No scene2, no old authorization or per-angle pass.",
+    "scope_evidence": {
+      "path": "source-spec/SCENE001-recovery-scope-planned.json",
+      "sha256": "995aa32c0ec531d1546bd0f25e5e8ee096dc695e660731834bdd7ab6c66cc675"
+    },
+    "retained_from": null,
+    "qa5_review": {
+      "reviewer": "independent-qa5",
+      "role": "qa5",
+      "decision": "PASS",
+      "utc": "2026-12-30T11:53:17.885248Z",
+      "basis_sha256": "930eb1a018ae9ca05e49e10b836dd5a8d71e92fcfccd16acbeda8fa568d61ef9",
+      "notes": "Actual independent fresh whole source scene0–101 six angles, all6 scope refs/source current exact context106 RGB/PTS normal+quarter and R3 current native/CC0 cash; previous loss no native/old scene retained. Source real physical piano precursor f77/airborne78/ground79, dust from79–91 and cash85/88–92, actual native hand contact93 hold94–101, named f101 fragments and main piano floor support; native Misc/rig/local realistic source palette and actual causal full-scene evidence. No next scene/per angle gate. Private backup before heavy render. Authorize scope only, root required before START."
+    },
+    "review": {
+      "reviewer": "root-reviewer",
+      "role": "root",
+      "decision": "PASS",
+      "utc": "2026-12-30T11:53:51Z",
+      "basis_sha256": "930eb1a018ae9ca05e49e10b836dd5a8d71e92fcfccd16acbeda8fa568d61ef9",
+      "notes": "Root independent current exact f0–101 six angles, scope+scene seven refs exact, same source full102 source causal piano shadow/fall/land/dust and cash f93 contact, actual named f101 fragment/main support required; fresh R3 native, all102 rebuild no old native/receipt retained. Whole scene build authority only; real actual proof and dual whole scene review, no scene2."
+    },
+    "scene_index": 0,
+    "scene_spec_basis_sha256": "27384d76cccd4adcbdaa9cc01a667a6d9705a75c354ae876c184476c09ab375a"
+  },
+  "attempt_started_utc": "2026-12-30T11:55:02.190858Z",
+  "voided_utc": null,
+  "void_reason": null
+}

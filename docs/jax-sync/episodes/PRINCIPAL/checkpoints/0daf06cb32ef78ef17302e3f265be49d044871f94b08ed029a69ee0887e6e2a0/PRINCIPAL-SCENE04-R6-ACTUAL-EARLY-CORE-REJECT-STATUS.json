@@ -1,0 +1,35 @@
+{
+  "episode": "PRINCIPAL",
+  "scene": "SCENE04",
+  "version": "V1",
+  "status": "ACTUAL_R6_SOURCE_CORE_CONTACT_FIRST_MATERIAL_REJECTION_EARLY_EXIT_ORIGINAL_DISCRETE_PREFLIGHT_VERIFIED",
+  "scene_frames": 369,
+  "actual_original_discrete_source_preflight_rows": 369,
+  "actual_original_discrete_native_and_material_selector_preflight_verified": true,
+  "actual_previous_measured_world_reconstruction_max_numeric_delta": 3.5762786865234375e-07,
+  "actual_current_native_complete_full_physical_guard": false,
+  "actual_source_core_finite_candidate_attempt_rejected": true,
+  "actual_current_receiver_candidates_screened_before_transition_path_gate": 12,
+  "actual_current_integral_contact_path_not_completed": true,
+  "actual_current_early_stop_before_later_expensive_geometry_source_camera": true,
+  "actual_native_saved": false,
+  "actual_render_output": false,
+  "actual_current_native_acquired_utc": "2027-01-02T02:24:29.014737015Z",
+  "actual_current_native_exit_utc": "2027-01-02T02:26:12.069357391Z",
+  "actual_current_native_exit_code": 18,
+  "safe_engineering_classifications": [
+    "Exact original discrete source channels were verified before authoring.",
+    "Early bounded contact-first physical rejection prevented unnecessary subsequent high-cost native work.",
+    "Actual local prop penetration remained material; finite receiver configurations alone did not prove a continuous source-compatible handover.",
+    "Potential deterministic next method requires exact evaluated native cuff support-plane and full prop geometry, not arbitrary contact-point distance."
+  ],
+  "actual_integrity_sha256": {
+    "current_actual_source_scope": "6aee23bc35c69399577002de547d3187db47276945fe5fb950bd73d63c1ee9fd",
+    "current_genuine_start": "a3d0821a1e4d86f38d53f5b4b9cfccb58ebea4eedc3984cadf59504300b9d456",
+    "actual_original_discrete_preflight": "a46a0519944b593206db33412793e834e82cacaa0bb70733efec81e6fc61e8a7",
+    "actual_early_failure_evidence": "698ec50beaab2b05c026d8a5963bd293258b558710f90a29574b51c380464548",
+    "actual_exact_additive_aggregate": "0b763828585697d7f75a93e2db85cb3f90798fd5c6e2894557c30574188d71cf"
+  },
+  "no_current_scene_PASS": true,
+  "no_user_media_or_private_native_or_source_details": true
+}

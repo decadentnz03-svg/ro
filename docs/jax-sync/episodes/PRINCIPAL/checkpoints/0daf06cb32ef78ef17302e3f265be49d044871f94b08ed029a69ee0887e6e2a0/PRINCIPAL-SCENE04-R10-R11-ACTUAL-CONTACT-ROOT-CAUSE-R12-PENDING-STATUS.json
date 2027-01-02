@@ -1,0 +1,43 @@
+{
+  "episode": "PRINCIPAL",
+  "scene": "SCENE04",
+  "version": "V1",
+  "status": "ACTUAL_R10_CORE_PROP_CONTACT_CHAIN_MEASURED_R11_READONLY_ROOT_CAUSE_R12_WAITING_DIRECT_NATIVE_AUTHORIZATION",
+  "scene_frames": 369,
+  "actual_R10_native_current_contact_chain_frames": 242,
+  "actual_R10_contact_chain_frames_with_other_pending_prop_included": 219,
+  "actual_R10_contact_chain_frames_other_unresolved_prop_provisional": 23,
+  "actual_R10_contact_chain_forbidden_native_mesh_contacts": 0,
+  "actual_R10_full_scene_native_guard_complete": false,
+  "actual_R10_current_native_saved": false,
+  "actual_R10_render_output": false,
+  "actual_R10_exit_code": 18,
+  "actual_R11_native_readonly_completed": true,
+  "actual_R11_existing_candidate_checks": 120,
+  "actual_R11_valid_candidate_count": 0,
+  "actual_R11_exit_code": 0,
+  "actual_R12_independent_exact_scope_reviews_complete": true,
+  "actual_R12_static_author_prepared": true,
+  "actual_R12_native_execution_started": false,
+  "actual_R12_waiting_direct_authorization": true,
+  "actual_R12_native_saved": false,
+  "actual_R12_render_output": false,
+  "actual_R12_formal_scene_PASS": false,
+  "safe_engineering_classifications": [
+    "Actual source-compatible same-prop contact route was verified over its measured current span with explicitly separate provisional interactions pending physical reclosure.",
+    "A sparse sampled-contact false negative was corrected using an independently verified existing named physical surface point without increasing original contact tolerances.",
+    "Inherited discontinuous native shoulder keys were corrected using one deterministic source-supported fixed-endpoint interpolation; original rig and physical checks unchanged.",
+    "Read-only native diagnostics isolated one original joint/body seam intersection; a single bounded radial rotation candidate preserving the selected real cuff point is prepared, but no actual current native execution has begun.",
+    "No current whole-scene source/physical/native or visual approval is claimed."
+  ],
+  "actual_integrity_sha256": {
+    "R10_genuine_material_result": "b7487bfb670abf07911ef7665842345ddf841a495f5a1895fd22c654b925a377",
+    "R10_actual_incremental": "5af4e9edd705cfe39b508c7461fc08dfe61f40a668d34ac0828e9f741f342320",
+    "R11_actual_readonly_result": "02bb93c8a4ce487d2120c1bdf4dabb4443094f8d46805666571d51cc534dd286",
+    "R12_exact_scope": "9259211d7348b3dc3e9e8c50709cf10cd57c5970530c450b21a16c58a2a5b5db",
+    "R12_exact_static_author": "0efdfe764562d4dc09e965aa896dba31024e613c3a0ef162eaf9f93ceb690d44",
+    "R12_actual_blocked_no_start": "2f8d616ae28dc898ad8014b1dbf5628c0c80c9ffe3155b387cc64a6329550ce5"
+  },
+  "no_current_scene_PASS": true,
+  "no_user_media_or_private_native_or_source_details": true
+}

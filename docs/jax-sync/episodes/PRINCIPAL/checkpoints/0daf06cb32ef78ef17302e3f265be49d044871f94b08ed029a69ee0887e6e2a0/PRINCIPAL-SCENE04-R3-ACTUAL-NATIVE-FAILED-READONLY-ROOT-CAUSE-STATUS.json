@@ -1,0 +1,22 @@
+{
+  "episode": "PRINCIPAL",
+  "scene": "SCENE04",
+  "version": "V1",
+  "status": "ACTUAL_NATIVE_SOURCE_GUARD_FAILURE_NO_PREVIEW_OR_SCENE_PASS",
+  "source_frame_count": 369,
+  "prior_stage_R1_actual_failed_frames": 369,
+  "R2C_actual_diagnostic_failed_frames": 199,
+  "R3_actual_failed_frames": 227,
+  "R3_actual_guard_rc": 18,
+  "R3_scoped_solver_unresolved": 346,
+  "R3_native_saved": false,
+  "R3_render_output": false,
+  "actual_protected_prior_world_reconstruction_max_native_float_delta": 3.5762786865234375e-07,
+  "actual_READONLY_native_diagnosis_rc": 0,
+  "generalized_verified_root_causes": [
+    "A negative determinant in licensed thin mesh adaptation reversed all physical face windings; exact same geometry and true triangle count, but false reverse signed nearest depths. Correct outward winding before real contact solve; never waive remaining actual body penetrations.",
+    "Source camera exact selected anchor points are physically feasible but stale per-frame animation keys override interpolation; explicit per-frame camera-key replacement and actual reopen verification are required.",
+    "Source-contact physical route must be informed by visible source geometry, conservative actual original body cross-sections and immutable native proportions; do not force source-hidden ownership or arbitrary full-screen tracking."
+  ],
+  "pending": "Exact measured correction scope independent review before native author. No upload of raw source/native, no current scene approval, no actual render candidate."
+}
