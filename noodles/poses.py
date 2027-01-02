@@ -190,16 +190,16 @@ def hook(f):
     center[1]+=.29*sin(pi*leave)
     pose=T(*center)@Z(22*sin(pi*leave)-4*drop)@X(10*drop-8*recover)
     pasta(pose,exp(-((f-19)/3.1)**2),ramp(f,16,27),f*.28)
-    for j in range(8):
-        t=(f-16-j%2)/30
+    for strand in range(8):
+        t=(f-16-strand%2)/30
         if 0<t<.72:
-            w=(-1 if j%2 else 1)
-            x,y,z=attach
+            w=(-1 if strand%2 else 1)
+            x,y,z=attach.tolist()
             points=[]
             for v in np.linspace(0,1,18):
                 u=max(0,t-v*.10)
-                points.append((x+w*(.41+u*(2+j*.34))+.059*sin(9*v),5.26+.17*v+u*(1+.4*j)-13*u*u,z+.34+u*(1+j%4)))
-            curves.append(('ff9c1e' if j%2 else 'cf3214',.031,points))
+                points.append((x+w*(.41+u*(2+strand*.34))+.059*sin(9*v),5.26+.17*v+u*(1+.4*strand)-13*u*u,z+.34+u*(1+strand%4)))
+            curves.append(('ff9c1e' if strand%2 else 'cf3214',.031,points))
     for i in range(17):
         t=(f-16-i%3)/30
         if 0<t<.79:
