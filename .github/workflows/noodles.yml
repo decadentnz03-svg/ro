@@ -1,0 +1,65 @@
+name: Jax Noodles · Review
+on:
+  push:
+    branches: [review/jax-noodles]
+permissions:
+  contents: read
+concurrency:
+  group: noodles-review
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'decadentnz03-svg/ro'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 37
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      LP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          repository: 18032010thanh-stack/jaxstory
+          ref: 2ae611e48c945a2ec8ca9e4eaf038c248f755edd
+          path: project
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/studio/history/
+      - name: Install Blender and the Jax Studio cast dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libegl1 libegl-mesa0 libgl1-mesa-dri libxrender1 libxi6 libxkbcommon0 libsm6
+          archive=blender-4.3.2-linux-x64.tar.xz
+          digest=4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6
+          for mirror in https://download.blender.org/release https://ftp.halifax.rwth-aachen.de/blender/release https://mirror.clarkson.edu/blender/release; do
+            if curl -fsSL --retry 1 --max-time 95 "$mirror/Blender4.3/$archive" -o "$RUNNER_TEMP/$archive" &&
+               printf '%s  %s\n' "$digest" "$RUNNER_TEMP/$archive" | sha256sum --check; then
+              break
+            fi
+          done
+          printf '%s  %s\n' "$digest" "$RUNNER_TEMP/$archive" | sha256sum --check
+          mkdir "$RUNNER_TEMP/blender"
+          tar -xJf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP/blender" --strip-components=1
+          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/blender/blender" --version
+          python3 -m venv .venv
+          .venv/bin/pip install --disable-pip-version-check -q -r project/studio/renderer.txt
+
+      - name: Stage review poses
+        working-directory: project/jax_donut
+        run: |
+          PYTHONPATH=../../noodles:.:../studio:.. ../../.venv/bin/python ../../noodles/export_cast.py "$RUNNER_TEMP/cast" "0,6,12,16,20,31,47,71"
+      - name: Check the shove, the falling food and the reaction
+        run: SIZE=34 SAMPLES=4 blender -b -t 4 --python-exit-code 1 --python noodles/render.py -- . "$RUNNER_TEMP/cast" stills
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: hook-check
+          path: stills/*.jpg
+          if-no-files-found: error
+          retention-days: 5
