@@ -1,0 +1,80 @@
+{
+  "actual_22x44_world_anchor_max_error": 0.0,
+  "actual_QA5_technical_only_compatibility_receipt_sha256": "c22dd24eff816853dd3d5cebc9fa543886826238f57b64c782c34e3b4941c1d1",
+  "actual_cloud_native_distinct": true,
+  "actual_current_hosted_native_sha256_cross_bound_from_immutable_package_build_render_log": "a092b13209a268c775a08d7e630b826ae5ac714320bcb940b4965f5c6e19a7c5",
+  "actual_current_technical_RGB_comparison_percent_exact": [
+    97.9492,
+    96.0213,
+    98.3338
+  ],
+  "actual_exact_reviewed_physics_and_decoded_RGB_readback_proof_sha256": "e1690170de5bbc318dba23378f7d33a7814b7fe1cb2965bdda75ad936f66a7ca",
+  "actual_formal_scene_or_cold_PASS": false,
+  "actual_head": "a69c3f0a7dad2f16dad606e9af71f57b1cb024c6",
+  "actual_independent_synthetic_readback_proof_sha256": "604b8b2d7253cd8cf4866e41da077f8a8a4ed734a72db52f10286bb8263662ba",
+  "actual_job_id": 164333814833,
+  "actual_negative_normal_upload_skipped": true,
+  "actual_no_cloud_GH_mix": true,
+  "actual_original_completed_job_log_sha256": "7a6a1d043862c4c22ed9adc023e9e1747cdca272c7cffc7cdbd0b576c5c6ae7b",
+  "actual_original_generated_artifact_id": 18373374371,
+  "actual_original_identity_summary_reported_current_native_field": 380,
+  "actual_original_identity_summary_sha256": "d13e0881238b8142148bcaee15e7919fa79086ea77367a86ea77e2939ba6bfb1",
+  "actual_original_rig_and_all7_Misc_verified": true,
+  "actual_original_server_artifact_bytes": 750693,
+  "actual_original_server_artifact_sha256": "d6ad124be18899561b40981fe409837bf977b485c6ce16041ccc6b591bbefd8a",
+  "actual_original_summary_native_field_valid": false,
+  "actual_positive_and_quarantine_readback_gate_passed": true,
+  "actual_producer_source_technical_comparison_sha256": "b7fa5ccd564fa8b879ec854a3a5f4368d1411201a4794d4b24430d4d2bfff362",
+  "actual_render_seconds": [
+    43.628721882000036,
+    18.494266947999904,
+    14.63795016899985
+  ],
+  "actual_root_technical_only_compatibility_receipt_sha256": "c7ebf608fa10763911f8f60a85022349f5a9c946c6d58aa173056e5a33f18f9b",
+  "actual_run_attempt": 1,
+  "actual_run_conclusion": "success",
+  "actual_run_id": 53069622672,
+  "actual_synthetic_expected_failure_quarantine_artifact": {
+    "bytes": 13548,
+    "id": 18373623702,
+    "sha256": "daac25dac70cf8348bdc482d46a99360b34dfde01d57826075353e655446a712"
+  },
+  "actual_synthetic_independent_clock": {
+    "absolute_pts": [
+      0,
+      1000,
+      2000,
+      3000
+    ],
+    "actual_incidental_extra_metadata_keys": [
+      "disposition",
+      "tags"
+    ],
+    "dimensions": [
+      360,
+      640
+    ],
+    "frames": 4,
+    "lossless_all_decoded_RGB_exact": true,
+    "preview_max_MAE": 2.0519907407407407,
+    "rate": "60/1",
+    "time_base": "1/60000",
+    "wrong_59_fps_rejected": true
+  },
+  "actual_synthetic_positive_and_expected_failure_artifacts_same_seven_generated_members_exact": true,
+  "actual_synthetic_positive_artifact": {
+    "bytes": 12687,
+    "id": 18374355447,
+    "sha256": "5267817d9814bf1ea45b37f7d71f80553ada6b6f8ec54269db07047ebcd0bffb"
+  },
+  "actual_three_current_ordinals": [
+    265,
+    308,
+    380
+  ],
+  "future_full_hosted_plan_dispatch_authorized": false,
+  "future_only_fix_inventory_sha256": "50b881f6621f379e46f581c81731fbe777895d3efaad3a7e9923de78aaefb000",
+  "future_only_fixed_verifier_sha256": "7f446c5f98f68c1a8b9d35919cafbf28e20c8ea4dfe32c5a7041ebec71f28c9f",
+  "metadata_bug": "An ordinal loop variable shadowed the correct native SHA in the final identity summary; actual package/build/render proofs agree independently. Historical malformed field remains invalid, server artifact unmodified. Future-only exact rename + 64hex post-loop assertion; synthetic old fails / corrected passes and wrong-type rejects.",
+  "status": "ACTUAL_CURRENT_HOSTED_THREE_ANCHOR_TECHNICAL_COMPATIBILITY_DUAL_ACCEPT_WITH_HISTORICAL_SUMMARY_METADATA_DEFECT_DISCLOSED_ONLY"
+}
