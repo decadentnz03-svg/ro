@@ -11,7 +11,11 @@ jobs:
   render:
     if: github.repository == 'decadentnz03-svg/ro'
     runs-on: ubuntu-24.04
-    timeout-minutes: 37
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8]
     env:
       LIBGL_ALWAYS_SOFTWARE: '1'
       OPENBLAS_NUM_THREADS: '1'
@@ -51,15 +55,69 @@ jobs:
           python3 -m venv .venv
           .venv/bin/pip install --disable-pip-version-check -q -r project/studio/renderer.txt
 
-      - name: Stage review poses
+      - name: Collect only the authorized frames
         working-directory: project/jax_donut
         run: |
-          PYTHONPATH=../../noodles:.:../studio:.. ../../.venv/bin/python ../../noodles/export_cast.py "$RUNNER_TEMP/cast" "0,4,8,13,17,20,28,47,71,112,182,242,314,403,532,622,687,803"
-      - name: Check the shove, the falling food and the reaction
-        run: SIZE=34 SAMPLES=4 blender -b -t 4 --python-exit-code 1 --python noodles/render.py -- . "$RUNNER_TEMP/cast" stills
+          frames=$(../../.venv/bin/python -c 'print(",".join(map(str,(list(range(75))+[112,182,242,314,403,532,622,687,803])[${{ matrix.part }}::9])))')
+          PYTHONPATH=../../noodles:.:../studio:.. ../../.venv/bin/python ../../noodles/export_cast.py "$RUNNER_TEMP/cast" "$frames"
+      - name: Render 1080 x 1920 Cycles
+        run: SAMPLES=9 blender -b -t 4 --python-exit-code 1 --python noodles/render.py -- . "$RUNNER_TEMP/cast" frames
+      - name: Mix the contact sounds
+        if: matrix.part == 0
+        run: |
+          .venv/bin/python noodles/foley.py
+          mv hook.wav frames/
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
-          name: staging-check
-          path: stills/*.jpg
+          name: review-part-${{ matrix.part }}
+          path: frames/
           if-no-files-found: error
-          retention-days: 5
+          retention-days: 2
+  review:
+    needs: render
+    permissions:
+      actions: read
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Collect 75 moving frames and nine additional stills
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir assets
+          for part in {0..8}; do
+            gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" -n "review-part-$part" -D assets
+          done
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg python3-pil
+      - name: Check every frame and prepare eleven originals
+        run: |
+          mkdir stills
+          /usr/bin/python3 - <<'PY'
+          import shutil
+          from pathlib import Path
+          from PIL import Image
+          frames=sorted(Path('assets').glob('*.jpg'))
+          shots=[20,47,112,182,242,314,403,532,622,687,803]
+          assert [int(p.stem) for p in frames]==list(range(75))+shots[2:]
+          for p in frames:
+              with Image.open(p) as im:
+                  assert im.size==(1080,1920)
+                  im.verify()
+          for i,f in enumerate(shots,1):
+              shutil.copyfile(f'assets/{f:04}.jpg',f'stills/Jax-{i:02}-F{f:03}.jpg')
+          PY
+          ffmpeg -loglevel error -framerate 30 -i assets/%04d.jpg -i assets/hook.wav -t 2.5 -c:v libx264 -crf 15 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart JAX-Noodles-Hook.mp4
+          ffprobe -v error -show_entries stream=codec_type,nb_frames,duration,width,height -of json JAX-Noodles-Hook.mp4
+          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 JAX-Noodles-Hook.mp4)" = 75
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: Jax-Hook
+          path: JAX-Noodles-Hook.mp4
+          retention-days: 21
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: Jax-11-Stills
+          path: stills/*.jpg
+          retention-days: 21

@@ -74,7 +74,7 @@ def pasta(m,squash=0,tail=0,time=0):
             if j in (0,1,2,3,4,5) and tail:
                 k=ramp(t,.55,1)
                 side=(-1 if j%2 else 1)
-                x,y,z=blend((x,y,z),(side*(.67-.032*j+.094*sin(t*16+j+.29*time)),.08-(1.34+.22*j)*tail*k,.38+j*.057),k*tail)
+                x,y,z=blend((x,y,z),(side*(.67-.032*j+.094*sin(t*16+j+.25*time)),.08-(1.34+.22*j)*tail*k,.38+j*.057),k*tail)
             pts.append(loc(mound,x,y,z).tolist())
         curves.append((('ffbc39','ec6924','ffdc70','f2922f')[j%4],.044,pts))
     if tail>.01:
@@ -90,6 +90,11 @@ def pasta(m,squash=0,tail=0,time=0):
             curves.append(('fc8b18' if j%2 else 'd23b0a',.045,pts))
         for x,z in [(-.43,.59),(.48,.57),(.72,.12)]:
             ball(m@T(x,-.12*tail,z)@Z(39*x),.145*tail,(.37+.12*sin(11*x))*tail,.105*tail,'d33a0d')
+    if tail:
+        for i in (0,2,5,8,10):
+            a=i*2.4
+            b=min(1,tail*1.3)
+            ball(m@T(.57*cos(a),.19,.58*sin(a))@Z(13*i),.24*b,.16*b,.23*b,'c3280d')
     for i in range(12):
         x=.44*cos(i*2.4)
         z=.44*sin(i*2.4)
@@ -186,7 +191,7 @@ def hook(f):
                turn=15*ramp(f,2,10)-23*drop+14*after,roll=6*recover-7*after,leg=14*hit-12*recover)
     jerk=ramp(f,1,6)-ramp(f,7,19)
     laugh=sin(.42*f)*ramp(f,25,35)
-    zig=T(-2.49+.4*jerk,3.53+.05*laugh,-1.14)@Y(32)@X(11*jerk+3* laugh)
+    zig=T(-2.49+.4*jerk,3.53+.05*laugh,-1.05)@Y(32)@X(11*jerk+3* laugh)
     push=blend(loc(j,-1.5,.64,-.47),(-2.38,2.62,.24),ramp(f,8,22))
     actor('b',zig,95 if f<20 else 58,{1:push},turn=6,nod=5+6*laugh,arms=(13,0))
     mimi=T(2.74-.08*lift+.28*show,3.56+.36*lift-.35*show,.12)@Y(-10)@X(6*(1-lift))
@@ -198,7 +203,7 @@ def hook(f):
     dish(platter)
     # Release in world space, then settle relative to the moving hair.
     leave=ramp(f,10,17)
-    crown=head@T(0,.85,-.03)
+    crown=head@T(0,.81,-.03)
     attach=loc(crown)
     center=blend(loc(platter,0,.09,0),attach,leave)
     center[1]+=.17*sin(pi*leave)
@@ -224,7 +229,7 @@ def hook(f):
         ball(j@T(.51,.83,.53),.34,.2,.04,'b73016')
     punch=exp(-((f-19)/4)**2)
     close=ramp(f,26,58)
-    return camera((.14,4.99-.51*hit,10.6),(.13,4.24-.32*drop+.22*recover,.03),6.57-1.15*punch-3.55*close,-3.4*jerk+2*punch,1.05)
+    return camera((.14,4.99-.51*hit,10.6),(.13,4.13-.32*drop+.22*recover,.03),6.57-1.15*punch-3.55*close,-3.4*jerk+2*punch,1.05)
 
 def frame(f):
     curves.clear()
@@ -283,7 +288,7 @@ def phone_closeup(subscribe):
     m=T(0,3,0)
     phone=T(0,3.52,1.51)@Y(180)@X(-10)@Z(-5 if subscribe else 5)
     first=len(engine.queue)
-    actor(who,m,46,{-1:(-.78,3.29,1.47),1:(.78,3.29,1.47)},nod=17)
+    actor(who,m,46,{-1:(-1.11,3.02,1.54),1:(1.11,3.02,1.54)},nod=17)
     # The phone camera replaces the owner's eyes. Exclude the owner's head and
     # chest in this subjective view, retaining both forearms and sleeve ends.
     offsets=(2,4) if who=='j' else (3,4,5,8,9,10)
@@ -292,7 +297,7 @@ def phone_closeup(subscribe):
     engine.flat(phone@T(0,0,.062),1.24,2.36,recipe_screen(subscribe))
     dish(T(-1.54,2.58,1.93))
     pasta(T(-1.54,2.67,1.93))
-    return camera((-.08,3.92,-.78),(0,3.59,1.52),2.01,stop=5)
+    return camera((-.04,4.19,-1.48),(0,3.59,1.52),2.17,stop=5)
 
 def later(f):
     if f==112:
@@ -321,10 +326,10 @@ def later(f):
         for i in (-1,1):
             cyl(T(.71,3.83+i*.047,1.79)@Z(83),.093,1.59,.1,'657484')
         for j in range(5):
-            curves.append(('ffb322' if j%2 else 'ffd34e',.035,[(.23*sin(t*7+j)+.17*t,2.88+1.02*t,1.95+.17*cos(t*7+j)) for t in np.linspace(0,1,28)]))
+            curves.append(('ffb322' if j%2 else 'ffd34e',.035,[((.24-.14*t)*sin(t*(7+j*.38)+j)+.14*t,2.88+1.02*t,1.95+.14*cos(t*7+j)-.16*t) for t in np.linspace(0,1,28)]))
         return camera((-.95,4.68,6.71),(.24,3.78,1.18),3.73,-5)
     if f==403:
-        actor('k',T(.33,3,4.52)@Y(176),59,{-1:(1.86,3.5,3.06)},arms=(0,135),out=(0,38),turn=6,roll=6)
+        actor('k',T(.33,3,4.52)@Y(176),59,{-1:(1.86,3.5,3.06)},arms=(0,141),out=(0,19),turn=6,roll=6)
         dish(T(.26,2.58,2.09))
         pasta(T(.26,2.67,2.09))
         for i in (-1,1):
@@ -343,7 +348,7 @@ def later(f):
         waiting('lead_m',-.47,7.02,168,46,.79)
         waiting('n',-.95,9.32,168,58,.81)
         waiting('d',-.66,11.8,166,46,.76)
-        return camera((-10.63,10.01,6.44),(-.14,2.7,4.8),11.7,stop=3)
+        return camera((-11.02,10.01,8.4),(-.14,2.57,4.62),14.05,stop=3)
     if f in (622,687):
         return phone_closeup(f==622)
     counter_jax(46,6,20,{-1:(-1.21,3.22,1.38),1:(1.05,2.9,1.41)})
@@ -352,7 +357,7 @@ def later(f):
     waiting('lead_m',.38,4.38,-161,2,.74,arms=(56,64))
     waiting('lead_f',.72,6.79,-160,46,.74)
     actor('b',T(2.35,3,9.11)@Y(-83),23,turn=41,leg=16)
-    actor('a',T(2.34,3,12.05)@Y(-80),114,{-1:(2.23,3.42,9.65)},turn=-41)
+    actor('a',T(2.34,3,11.76)@Y(-80),114,{-1:(2.23,3.42,9.65)},turn=-41)
     for z in (5.6,8.23):
         box(T(.91,.021,z),3,.034,.14,'ef4528')
-    return camera((-11.55,9.87,10.2),(.56,3.0,5.87),13.64,stop=3)
+    return camera((-11.35,9.87,8.4),(.56,2.64,5.88),16.65,stop=3)

@@ -46,6 +46,13 @@ for f in frames:
         mesh_names.add(key)
         if tex:
             texture_names.add(tex)
+    if f < 75:
+        # Shoulder and wrist parts may rotate but must keep their original lengths.
+        for key, matrix, _, _, _ in parts:
+            if key in ('Left Arm', 'Right Arm', 'Torso'):
+                basis = np.array(matrix)[:3,:3]
+                assert np.allclose(basis.T @ basis, np.eye(3), atol=1e-5), (f, key)
+        assert sum(key == 'head' for key,*_ in parts) == 3
     engine.queue.clear()
     scene.update(frame=f, name=title, parts=parts)
     scenes.append(scene)

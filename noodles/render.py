@@ -4,7 +4,6 @@ import json
 import math
 import os
 from pathlib import Path
-import random
 import sys
 
 import bpy
@@ -18,22 +17,15 @@ if not check_only and os.environ.get('GITHUB_ACTIONS') != 'true':
 
 C = Matrix(((1,0,0,0),(0,0,-1,0),(0,1,0,0),(0,0,0,1)))
 assets_data = json.loads((cast_root/'cast.json').read_text())
-rng = random.Random(417)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
 scene.render.engine = 'CYCLES'
-scene.cycles.samples = 12
 scene.cycles.use_denoising = True
-scene.cycles.max_bounces = 4
-scene.cycles.diffuse_bounces = 2
 scene.cycles.glossy_bounces = 2
 scene.cycles.transparent_max_bounces = 4
 scene.render.resolution_x = 1080
 scene.render.resolution_y = 1920
-scene.render.resolution_percentage = 100
-scene.render.image_settings.file_format = 'PNG'
 scene.render.image_settings.color_mode = 'RGB'
-scene.render.image_settings.compression = 22
 scene.view_settings.view_transform = 'AgX'
 scene.view_settings.look = 'AgX - Medium High Contrast'
 scene.render.image_settings.file_format='JPEG'
@@ -81,10 +73,7 @@ def cast_material(color, atlas, face):
     base=tuple(linear(c) for c in color)+(1.,)
     shader.inputs['Roughness'].default_value=.5 if face else .63
     shader.inputs['Base Color'].default_value=base
-    if atlas.startswith('glow'):
-        shader.inputs['Emission Color'].default_value=base
-        shader.inputs['Emission Strength'].default_value=2.4
-    elif atlas:
+    if atlas:
         texture=graph.nodes.new('ShaderNodeTexImage')
         texture.image=bpy.data.images.load(str(cast_root/'textures'/f'{atlas}.png'),check_existing=True)
         texture.extension='EXTEND'
@@ -93,6 +82,9 @@ def cast_material(color, atlas, face):
         graph.links.new(texture.outputs['Alpha'],mix.inputs[0])
         graph.links.new(texture.outputs['Color'],mix.inputs[2])
         graph.links.new(mix.outputs[0],shader.inputs['Base Color'])
+        if atlas in ('lesson','counter'):
+            graph.links.new(mix.outputs[0],shader.inputs['Emission Color'])
+            shader.inputs['Emission Strength'].default_value=.48
     return mat
 
 @lru_cache(None)
